@@ -41,6 +41,24 @@ export async function loadTask(env: Env, familyId: string, id: string): Promise<
 }
 
 /**
+ * The version of a series that is current now. A day the parent opens can
+ * belong to an older version (today, after the series was changed from
+ * tomorrow); "Zmień serię" and "Zakończ serię" on it mean the series as it is
+ * now, not that ended version.
+ */
+export async function seriesHead(env: Env, t: TaskRow): Promise<TaskRow> {
+  if (t.recurrence === null) return t;
+  const head = await first<TaskRow>(
+    env.DB,
+    `SELECT * FROM task WHERE series_id = ? AND family_id = ? AND archived_at IS NULL AND recurrence IS NOT NULL
+      ORDER BY start_date DESC, created_at DESC LIMIT 1`,
+    t.series_id,
+    t.family_id,
+  );
+  return head && head.start_date > t.start_date ? head : t;
+}
+
+/**
  * Deletes occurrences of a task from `from` on that nobody has reported yet.
  * With `keepEdited`, days the parent changed by hand stay: cancelled days (as
  * tombstones) and days with a child taken out, so a regenerated series doesn't

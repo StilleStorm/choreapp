@@ -185,6 +185,27 @@ describe('series from tomorrow and hand-made days', () => {
     const once = await assign(fam, t.body.id, [ola.id], { recurrence: { kind: 'once' } });
     expect((await call('POST', `/v1/tasks/${once.body.id}/end`, { token: fam.parentToken })).status).toBe(409);
   });
+
+  it("today's card of a series changed from tomorrow still changes and ends the current series", async () => {
+    const { fam, ola } = await setup();
+    const t = await newTemplate(fam);
+    const s = await assign(fam, t.body.id, [ola.id], { startDate: addDays(today(), -2) });
+    const json = { title: 'Umyj zęby', icon: 'tooth', recurrence: { kind: 'daily' }, startDate: tomorrow(), assignees: [ola.id], fromTomorrow: true };
+    await call('PATCH', `/v1/tasks/${s.body.id}`, { token: fam.parentToken, json: { ...json, points: 10 } });
+    const card = (await agenda(fam.parentToken))[0];
+    expect(card.taskId).toBe(s.body.id); // today still belongs to the old version
+
+    // "Zmień serię (od jutra)" from today's card: the form shows and changes the current version.
+    expect((await call('GET', `/v1/tasks/${card.taskId}`, { token: fam.parentToken })).body.points).toBe(10);
+    expect((await call('PATCH', `/v1/tasks/${card.taskId}`, { token: fam.parentToken, json: { ...json, points: 20 } })).status).toBe(200);
+    expect((await agenda(ola.token, tomorrow()))[0].points).toBe(20);
+    expect((await agenda(ola.token))[0].points).toBe(5);
+
+    // "Zakończ serię" from today's card: nothing after today.
+    expect((await call('POST', `/v1/tasks/${card.taskId}/end`, { token: fam.parentToken })).status).toBe(200);
+    expect(await agenda(ola.token)).toHaveLength(1);
+    expect(await agenda(ola.token, tomorrow(), addDays(today(), 5))).toEqual([]);
+  });
 });
 
 describe('editing and deleting one day', () => {
