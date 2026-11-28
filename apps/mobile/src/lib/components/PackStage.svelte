@@ -12,6 +12,7 @@
   import { pending } from '../pending.js';
   import { REASON_CAPTION, type Pack } from '../packGroups.js';
   import { RARITY_LABEL } from '../rarity.js';
+  import { TapGuard } from '../tapGuard.js';
 
   let {
     pack,
@@ -27,7 +28,9 @@
   /** The primary button: on to the next pack, or done. */
   /** Leaving the pack: one call to ondone, or a double tap would skip the next pack. */
   const leaving = new Busy();
-  const finish = (album: string | null) => leaving.runSolo(() => ondone(album), album ? 'album' : 'next');
+  /** "Do albumu" takes the place of "Gotowe!": a double tap must not open the album. */
+  const summaryTap = new TapGuard();
+  const finish = (album: string | null) => summaryTap.ready && leaving.runSolo(() => ondone(album), album ? 'album' : 'next');
   const primaryLabel = $derived(waiting > 0 ? `Następna paczka (${waiting})` : 'Super!');
 
   /** Layer geometry from packages/seed/booster-packs.py (720 px tall art). */
@@ -238,6 +241,7 @@
   async function nextSticker() {
     if (last) {
       stage = 'summary';
+      summaryTap.arm();
       return;
     }
     stage = 'anim';
