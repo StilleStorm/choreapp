@@ -335,6 +335,11 @@ export interface CollectionDto {
   albums: AlbumDto[];
   avatars: (ItemDto & { owned: boolean })[];
   frames: (ItemDto & { owned: boolean })[];
+  /**
+   * Name of the child's favourite album, only while it is one of `albums`
+   * (null otherwise). Optional so a newer app keeps working against an older API.
+   */
+  favoriteAlbum?: string | null;
 }
 
 export interface PackDto {
