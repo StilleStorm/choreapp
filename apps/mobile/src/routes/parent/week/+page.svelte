@@ -149,7 +149,7 @@
   </div>
 </Sheet>
 
-<OccurrenceSheet bind:open={occOpen} item={occItem} onchange={load} />
+<OccurrenceSheet bind:open={occOpen} item={occItem} member={dayMember} onchange={load} />
 
 <style>
   .nav {
