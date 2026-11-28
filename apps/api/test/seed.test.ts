@@ -32,6 +32,21 @@ afterAll(async () => {
   );
 });
 
+describe('built-in seed: names', () => {
+  it('never repeats a sticker name inside one album (Zwierzaki already had Kurka)', () => {
+    const seen = new Map<string, string>();
+    for (const l of env.TEST_BUILTIN_SEED.split('\n')) {
+      const m = /^INSERT INTO item \(id, pack_id, kind, name, album,[^)]*\) VALUES \('([^']+)', '[^']+', 'sticker', '([^']+)', '([^']+)'/.exec(l);
+      if (!m) continue;
+      const [, id = '', name, album] = m;
+      const key = `${album} / ${name}`;
+      expect(seen.get(key), `${key}: ${seen.get(key)} and ${id}`).toBeUndefined();
+      seen.set(key, id);
+    }
+    expect(seen.size).toBeGreaterThan(100);
+  });
+});
+
 describe('built-in seed: Ramki Deluxe', () => {
   it('adds the pack and 18 frames (12 + 6 farm animals, 6 per rarity), idempotently', async () => {
     expect(await seedPack(DELUXE)).toBe(19);
@@ -88,7 +103,7 @@ describe('built-in seed: farm animals (1.0.20)', () => {
   it('adds the Kacze rasy and Kurze rasy sets: 11 album stickers each plus one Zwierzaki sticker, idempotently', async () => {
     for (const [packId, album, legendary, extra] of [
       [DUCKS, 'Kacze rasy', 'Gruba Berta', 'Kaczuszka'],
-      [CHICKENS, 'Kurze rasy', 'Kogut Franek', 'Kurka'],
+      [CHICKENS, 'Kurze rasy', 'Kogut Franek', 'Kokoszka'],
     ] as const) {
       expect(await seedPack(packId)).toBe(13);
       await seedPack(packId);
@@ -127,7 +142,7 @@ describe('built-in seed: farm animals (1.0.20)', () => {
     const album = (n: string) => col.body.albums.find((a: any) => a.name === n);
     expect(album('Kacze rasy')).toMatchObject({ total: 11, owned: 0 });
     expect(album('Kurze rasy')).toMatchObject({ total: 11, owned: 0 });
-    expect(album('Zwierzaki').items.map((i: any) => i.name)).toEqual(expect.arrayContaining(['Kaczuszka', 'Kurka']));
+    expect(album('Zwierzaki').items.map((i: any) => i.name)).toEqual(expect.arrayContaining(['Kaczuszka', 'Kokoszka']));
   });
 
   it('adds 6 duck and 6 chicken avatars, sold at the rarity prices, wearable after buying', async () => {
