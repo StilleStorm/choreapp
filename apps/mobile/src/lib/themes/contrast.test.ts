@@ -75,6 +75,18 @@ export const PAIRS: Pair[] = [
   ...own('success-text', 'success', '.btn.success ("Tak, zrobione", "Wydane")'),
   ...own('danger-text', 'danger', 'tab bar .dot, album .cell.new counter (bold, tiny)', LARGE),
   { ctx: 'page', fg: 'tabbar-text', bg: 'tabbar-bg', min: BODY, where: '.tabbar a' },
+  // Sticker album: profile shelf (AlbumShelf.svelte) and display case (album/[name]).
+  // The books and plates sit straight on the page, never inside a .card.
+  { ctx: 'page', fg: 'text', bg: 'surface', min: BODY, where: 'album .plate name plate, book .ribbon "7/10"' },
+  { ctx: 'page', fg: 'muted', bg: 'surface', min: BODY, where: 'album .plate.missing "???"' },
+  { ctx: 'page', fg: 'accent-text', bg: 'accent', min: BODY, where: 'book cover .c1 title, .new-badge "Nowe!"/"Nowa!"' },
+  { ctx: 'page', fg: 'text', bg: 'surface-2', min: BODY, where: 'book cover .c2 title' },
+  { ctx: 'page', fg: 'text', bg: 'accent-soft', min: BODY, where: 'book cover .c3 title' },
+  { ctx: 'page', fg: 'text', bg: 'bg-color', min: BODY, where: 'album .top "7 z 10", missing sticker "?"' },
+  { ctx: 'page', fg: 'muted', bg: 'bg-color', min: BODY, where: 'album .top "Jeszcze 3 do kompletu!"' },
+  // Rarity labels: fixed colours (app.css --r-*), the same in every theme.
+  { ctx: 'page', fg: '#FFFFFF', bg: '#1B5E9E', min: BODY, where: '.chip-r.rare "Rzadka" (--r-rare-chip-text on --r-rare-chip)' },
+  { ctx: 'page', fg: '#FFE9A8', bg: '#5C3D00', min: BODY, where: '.chip-r.legendary, book.done .ribbon (--r-leg-chip-text on --r-leg-chip)' },
   { ctx: 'page', fg: 'tabbar-active-text', bg: 'tabbar-bg', min: BODY, where: '.tabbar a[aria-current] label' },
   { ctx: 'page', fg: 'tabbar-active-ink', bg: 'tabbar-active', min: LARGE, where: '.tabbar a[aria-current] svg (icon on the pill)' },
 ];
@@ -136,6 +148,16 @@ function resolve(vars: Record<string, string>, token: string, theme: string, ctx
 describe('theme contrast (WCAG)', () => {
   it('covers all 25 themes', () => {
     expect(THEMES).toHaveLength(25);
+  });
+
+  it('rarity label pairs above match app.css', () => {
+    const app = decls(readFileSync(join(here, '../../app.css'), 'utf8'));
+    expect([app['r-rare-chip-text'], app['r-rare-chip'], app['r-leg-chip-text'], app['r-leg-chip']].map((c) => c?.toUpperCase())).toEqual([
+      '#FFFFFF',
+      '#1B5E9E',
+      '#FFE9A8',
+      '#5C3D00',
+    ]);
   });
 
   for (const theme of THEMES) {

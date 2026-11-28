@@ -4,6 +4,7 @@
   import { goto } from '$app/navigation';
   import type { Home } from '#lib/homes.js';
   import { api } from '#lib/api.js';
+  import AlbumShelf from '#lib/components/AlbumShelf.svelte';
   import Avatar from '#lib/components/Avatar.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import ItemImage from '#lib/components/ItemImage.svelte';
@@ -130,20 +131,7 @@
       {#if collection}<span class="badge accent">{totals.owned} z {totals.total}</span>{/if}
     </div>
     {#if collection}
-      <div class="albums">
-        {#each collection.albums as a (a.name)}
-          {@const preview = a.items.filter((i) => i.owned).slice(0, 3)}
-          <a class="card album" href="/child/album/{encodeURIComponent(a.name)}">
-            <div class="thumbs">
-              {#each preview as i (i.id)}<img src={i.imageUrl} alt="" />{:else}<span class="muted">?</span>{/each}
-            </div>
-            <span class="album-name">{a.name}</span>
-            <span class="muted small">{a.owned} z {a.total}</span>
-            <span class="bar"><span style:width="{a.total ? (a.owned / a.total) * 100 : 0}%"></span></span>
-            {#if a.items.some((i) => i.isNew)}<span class="badge danger new">Nowe!</span>{/if}
-          </a>
-        {/each}
-      </div>
+      <AlbumShelf albums={collection.albums} />
     {:else if !error}
       <p class="empty">Wczytywanie…</p>
     {/if}
@@ -301,49 +289,6 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-  }
-  .albums {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-  }
-  .album {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    /* A card: its own --text (themes give cards their own text colours). */
-    color: var(--text);
-    text-decoration: none;
-  }
-  .thumbs {
-    display: flex;
-    gap: 4px;
-    height: 44px;
-    align-items: center;
-  }
-  .thumbs img {
-    width: 40px;
-    height: 40px;
-  }
-  .album-name {
-    font-weight: 800;
-  }
-  .bar {
-    height: 6px;
-    border-radius: 3px;
-    background: var(--surface-2);
-    overflow: hidden;
-  }
-  .bar span {
-    display: block;
-    height: 100%;
-    background: var(--progress, var(--accent));
-  }
-  .new {
-    position: absolute;
-    top: 8px;
-    right: 8px;
   }
   .pick-grid {
     display: grid;
