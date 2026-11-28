@@ -78,6 +78,17 @@ export function deviceStatus(n: number): string {
   return n > 0 ? devices(n) : 'Bez telefonu';
 }
 
+/**
+ * Under the streak counter while today is still in progress (the counter only
+ * grows once the whole day is done): "Dzisiaj zostały jeszcze 2 zadania…".
+ * Empty when nothing is left.
+ */
+export function streakHint(left: number): string {
+  if (left <= 0) return '';
+  const verb = plural(left, 'zostało', 'zostały', 'zostało');
+  return `Dzisiaj ${verb} jeszcze ${left} ${plural(left, 'zadanie', 'zadania', 'zadań')}. Zrób je, a seria urośnie!`;
+}
+
 export function days(n: number): string {
   return `${n} ${plural(n, 'dzień', 'dni', 'dni')}`;
 }

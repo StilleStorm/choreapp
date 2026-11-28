@@ -211,6 +211,12 @@ export interface StreakDto {
    * only so a newer app keeps working against an older API.
    */
   shields?: StreakShieldsDto;
+  /**
+   * Today's tasks still open while today can still grow the streak (0 when
+   * nothing is left, today has no tasks or a task of today went overdue).
+   * Optional so a newer app keeps working against an older API.
+   */
+  todayLeft?: number;
 }
 
 export interface StreakShieldsDto {
