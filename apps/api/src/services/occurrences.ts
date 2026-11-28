@@ -22,7 +22,19 @@ export async function ensureOccurrences(db: D1Database, tasks: readonly TaskRow[
       to,
     );
     for (const d of dates) {
-      stmts.push(db.prepare('INSERT OR IGNORE INTO occurrence (id, task_id, date) VALUES (?, ?, ?)').bind(newId(), t.id, d));
+      stmts.push(
+        t.recurrence === null
+          ? db.prepare('INSERT OR IGNORE INTO occurrence (id, task_id, date) VALUES (?, ?, ?)').bind(newId(), t.id, d)
+          : // One day per series: a new version never brings back a day the parent
+            // cancelled or changed by hand, or one an earlier version still holds.
+            db
+              .prepare(
+                `INSERT OR IGNORE INTO occurrence (id, task_id, date) SELECT ?, ?, ?
+                  WHERE NOT EXISTS (SELECT 1 FROM occurrence o JOIN task s ON s.id = o.task_id
+                                     WHERE s.series_id = ? AND o.date = ? AND o.task_id <> ?)`,
+              )
+              .bind(newId(), t.id, d, t.series_id, d, t.id),
+      );
     }
   }
   for (let i = 0; i < stmts.length; i += 50) await db.batch(stmts.slice(i, i + 50));

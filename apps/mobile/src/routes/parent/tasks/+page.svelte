@@ -1,26 +1,28 @@
 <script lang="ts">
-  import type { TaskDto } from '@choreapp/shared';
+  import type { TemplateDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
-  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Avatar from '#lib/components/Avatar.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
-  import { dayMonth } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
+  import { templateBadge } from '#lib/templates.js';
 
-  let tasks = $state<TaskDto[] | null>(null);
+  /** The task menu: templates to assign from, not a history of what was assigned. */
+  let templates = $state<TemplateDto[] | null>(null);
   let error = $state('');
 
   $effect(() => {
     api
-      .get<TaskDto[]>('/v1/tasks')
-      .then((t) => (tasks = t))
+      .get<TemplateDto[]>('/v1/templates')
+      .then((t) => (templates = t))
       .catch((e) => (error = errorMessage(e)));
   });
 
-  const recurring = $derived((tasks ?? []).filter((t) => t.recurrence.kind !== 'once'));
-  const oneOff = $derived((tasks ?? []).filter((t) => t.recurrence.kind === 'once').sort((a, b) => a.startDate.localeCompare(b.startDate)));
+  const recurring = $derived((templates ?? []).filter((t) => t.recurrence.kind !== 'once'));
+  const oneOff = $derived((templates ?? []).filter((t) => t.recurrence.kind === 'once'));
+  const nameOf = (id: string) => session.member(id)?.name;
 </script>
 
 <main class="screen">
@@ -31,27 +33,24 @@
 
   {#if error}<div class="error-box">{error}</div>{/if}
 
-  {#if tasks === null && !error}
+  {#if templates === null && !error}
     <BusyDuck />
-  {:else if tasks && tasks.length === 0}
+  {:else if templates && templates.length === 0}
     <div class="card empty">
       <p>Nie ma jeszcze zadań.</p>
       <a class="btn primary" href="/parent/tasks/new" style="margin-top: 12px">Dodaj pierwsze zadanie</a>
     </div>
   {/if}
 
-  {#snippet row(t: TaskDto)}
+  {#snippet row(t: TemplateDto)}
     <a class="row task-row" href="/parent/tasks/{t.id}">
       <TaskIcon icon={t.icon} size={40} />
       <span class="grow">
         <span class="title">{t.title}</span>
-        <span class="meta">
-          {t.recurrence.kind === 'once' ? dayMonth(t.startDate) : t.recurrenceText}{t.dueTime ? ` · do ${t.dueTime}` : ''}
-          {#if t.assignees.length > 1}· {t.sharedMode === 'any' ? 'wystarczy jedno' : 'każde osobno'}{/if}
-        </span>
+        <span class="meta">{t.recurrence.kind === 'once' ? '' : `${t.recurrenceText} · `}{templateBadge(t, nameOf, session.today)}</span>
       </span>
       <span class="avatars">
-        {#each t.assignees as id (id)}
+        {#each t.activeMembers as id (id)}
           {@const m = session.member(id)}
           {#if m}<Avatar name={m.name} url={m.avatarUrl} size={26} />{/if}
         {/each}

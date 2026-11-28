@@ -34,7 +34,8 @@ export const reviews = new Hono<AppBindings>()
     if (!occ) throw notFound('occurrence_not_found');
     const assigned = await first(
       c.env.DB,
-      'SELECT 1 FROM task_assignee ta JOIN occurrence o ON o.task_id = ta.task_id WHERE o.id = ? AND ta.member_id = ?',
+      `SELECT 1 FROM task_assignee ta JOIN occurrence o ON o.task_id = ta.task_id WHERE o.id = ? AND ta.member_id = ?
+          AND NOT EXISTS (SELECT 1 FROM occurrence_skip s WHERE s.occurrence_id = o.id AND s.member_id = ta.member_id)`,
       occ.id,
       memberId,
     );
@@ -117,7 +118,8 @@ export const reviews = new Hono<AppBindings>()
     const assigned = await first(
       c.env.DB,
       `SELECT 1 FROM task_assignee ta JOIN occurrence o ON o.task_id = ta.task_id JOIN member m ON m.id = ta.member_id
-        WHERE o.id = ? AND ta.member_id = ? AND m.role = 'child' AND m.removed_at IS NULL`,
+        WHERE o.id = ? AND ta.member_id = ? AND m.role = 'child' AND m.removed_at IS NULL
+          AND NOT EXISTS (SELECT 1 FROM occurrence_skip s WHERE s.occurrence_id = o.id AND s.member_id = ta.member_id)`,
       occ.id,
       b.memberId,
     );

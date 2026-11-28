@@ -68,6 +68,24 @@ export interface TaskRow {
   created_by: string;
   created_at: number;
   archived_at: number | null;
+  /** Menu template it was assigned from (migration 0017); absent in rows built by older code paths. */
+  template_id?: string | null;
+}
+
+export interface TemplateRow {
+  id: string;
+  family_id: string;
+  title: string;
+  icon: string;
+  description: string | null;
+  recurrence: string | null;
+  points: number;
+  shared_mode: 'each' | 'any';
+  due_time: string | null;
+  default_assignees: string;
+  created_at: number;
+  updated_at: number;
+  archived_at: number | null;
 }
 
 export interface ItemRow {
@@ -205,6 +223,7 @@ export async function taskDtos(env: Env, tasks: TaskRow[], today: LocalDate): Pr
       assignees: assignees.filter((a) => a.task_id === t.id).map((a) => a.member_id),
       nextDate: nextOccurrence({ recurrence, startDate: t.start_date, endDate: t.end_date }, today),
       hasHistory: withHistory.has(t.id),
+      templateId: t.template_id ?? null,
     };
   });
 }
