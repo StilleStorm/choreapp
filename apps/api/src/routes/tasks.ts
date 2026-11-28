@@ -23,7 +23,7 @@ import type { AppBindings, Env } from '../env.js';
 import { requireParent } from '../lib/auth.js';
 import { newId } from '../lib/crypto.js';
 import { all, first, placeholders, run } from '../lib/db.js';
-import { background, badRequest, body, conflict, notFound, query } from '../lib/http.js';
+import { ApiError, background, badRequest, body, conflict, notFound, query } from '../lib/http.js';
 import { loadFamily, taskDtos, type FamilyRow, type TaskRow } from '../lib/rows.js';
 import { buildAgenda } from '../services/agenda.js';
 import { notifyNewTask } from '../services/notify.js';
@@ -190,7 +190,7 @@ export const tasks = new Hono<AppBindings>()
 
     if (old.recurrence === null) {
       // One-off: editable in place until someone has reported it.
-      if (await hasCompletions(c.env.DB, old.id)) throw conflict('task_has_history');
+      if (await hasCompletions(c.env.DB, old.id)) throw new ApiError(409, 'task_has_history', 'To zadanie jest już zrobione, więc nie można go zmienić. Zaktualizuj aplikację, żeby zlecić je ponownie.');
       const t = rowFromInput(input, assignees, base, input.startDate);
       await dropUnreportedOccurrences(c.env.DB, old.id, null);
       await writeTask(c.env, t, assignees, false);
@@ -217,6 +217,39 @@ export const tasks = new Hono<AppBindings>()
     await writeTask(c.env, next, assignees, true);
     await generateForTask(c.env.DB, next, today);
     return c.json((await taskDtos(c.env, [next], today))[0]);
+  })
+
+  /**
+   * "Zleć ponownie": a one-off task that was already reported can't be edited
+   * (its history would change), so the parent assigns it again. The old row is
+   * archived with its occurrences, completions and points untouched, and a
+   * fresh row with the same series_id takes its place in the task list.
+   */
+  .post('/tasks/:id/reassign', requireParent, async (c) => {
+    const input = await body(c, taskInput);
+    const { familyId, memberId } = c.get('auth');
+    const family = await loadFamily(c.env, familyId);
+    const today = todayOf(family);
+    const old = await loadTask(c.env, familyId, c.req.param('id'));
+    if (old.recurrence !== null) throw conflict('not_one_off');
+    const assignees = await validateAssignees(c.env, familyId, input.assignees);
+    const now = Date.now();
+    const next = rowFromInput(input, assignees, { id: newId(), family_id: familyId, series_id: old.series_id, created_by: memberId, created_at: now }, input.startDate);
+    const archived = await run(c.env.DB, 'UPDATE task SET archived_at = ? WHERE id = ? AND archived_at IS NULL', now, old.id);
+    if (archived.meta.changes !== 1) throw notFound('task_not_found');
+    // Unfinished old days would show up next to the new one.
+    await run(
+      c.env.DB,
+      `UPDATE occurrence SET cancelled_at = ?
+        WHERE task_id = ? AND cancelled_at IS NULL
+          AND NOT EXISTS (SELECT 1 FROM completion c WHERE c.occurrence_id = occurrence.id AND c.status IN ('approved', 'reported'))`,
+      now,
+      old.id,
+    );
+    await writeTask(c.env, next, assignees, true);
+    await generateForTask(c.env.DB, next, today);
+    await background(c, notifyNewTask(c.env, family, assignees, next.title));
+    return c.json((await taskDtos(c.env, [next], today))[0], 201);
   })
 
   /** Deletes the whole series. Finished history stays; open and future days disappear. */

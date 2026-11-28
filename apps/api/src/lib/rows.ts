@@ -176,6 +176,17 @@ export async function taskDtos(env: Env, tasks: TaskRow[], today: LocalDate): Pr
     (ph) => `SELECT task_id, member_id FROM task_assignee WHERE task_id IN (${ph})`,
     tasks.map((t) => t.id),
   );
+  // One-off tasks with a report can't be edited, only assigned again ("Zleć ponownie").
+  const once = tasks.filter((t) => t.recurrence === null).map((t) => t.id);
+  const withHistory = new Set(
+    (
+      await allIn<{ task_id: string }>(
+        env.DB,
+        (ph) => `SELECT DISTINCT o.task_id FROM occurrence o JOIN completion c ON c.occurrence_id = o.id WHERE o.task_id IN (${ph})`,
+        once,
+      )
+    ).map((r) => r.task_id),
+  );
   return tasks.map((t) => {
     const recurrence = parseRRule(t.recurrence);
     return {
@@ -193,6 +204,7 @@ export async function taskDtos(env: Env, tasks: TaskRow[], today: LocalDate): Pr
       recurrenceText: describeRecurrence(recurrence),
       assignees: assignees.filter((a) => a.task_id === t.id).map((a) => a.member_id),
       nextDate: nextOccurrence({ recurrence, startDate: t.start_date, endDate: t.end_date }, today),
+      hasHistory: withHistory.has(t.id),
     };
   });
 }

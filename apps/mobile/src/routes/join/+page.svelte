@@ -2,7 +2,7 @@
   import type { InviteInfoDto, SessionDto } from '@choreapp/shared';
   import { goto } from '$app/navigation';
   import { page } from '$app/state';
-  import { api } from '#lib/api.js';
+  import { api, ApiFailure } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import { errorMessage } from '#lib/messages.js';
@@ -34,6 +34,14 @@
     if (t && !ref) void inspect({ token: t });
   });
 
+  /** Too many wrong codes from this network (the whole household shares it): say how long to wait. */
+  function joinError(e: unknown): string {
+    if (e instanceof ApiFailure && e.code === 'too_many_attempts') {
+      return 'Za dużo prób wpisania kodu. Odczekaj 15 minut i spróbuj jeszcze raz.';
+    }
+    return errorMessage(e);
+  }
+
   async function inspect(r: { token?: string; code?: string }) {
     error = '';
     busy = true;
@@ -41,7 +49,7 @@
       info = await api.post<InviteInfoDto>('/v1/invites/inspect', r, { public: true });
       ref = r;
     } catch (e) {
-      error = errorMessage(e);
+      error = joinError(e);
     } finally {
       busy = false;
     }
@@ -103,7 +111,13 @@
       await session.signIn(s);
       await goto(session.home(), { replace: true });
     } catch (err) {
-      error = errorMessage(err);
+      error = joinError(err);
+      // The code died meanwhile (expired, used on another phone): back to entering a new one.
+      if (err instanceof ApiFailure && (err.code === 'invite_expired' || err.code === 'invite_invalid')) {
+        info = null;
+        ref = null;
+        code = '';
+      }
     } finally {
       busy = false;
     }

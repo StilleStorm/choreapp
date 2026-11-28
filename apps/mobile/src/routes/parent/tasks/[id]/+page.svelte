@@ -2,21 +2,35 @@
   import type { TaskDto, TaskInput } from '@choreapp/shared';
   import { goto } from '$app/navigation';
   import { page } from '$app/state';
-  import { api } from '#lib/api.js';
+  import { api, ApiFailure } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import TaskForm from '#lib/components/TaskForm.svelte';
   import { errorMessage } from '#lib/messages.js';
+  import { session } from '#lib/session.svelte.js';
 
   let task = $state<TaskDto | null>(null);
   let busy = $state(false);
   let error = $state('');
   let confirmDelete = $state(false);
+  /**
+   * A one-off task that was already done can't be edited (its history would
+   * change); "Zleć ponownie" archives it and assigns a fresh copy instead.
+   */
+  let again = $state(false);
+
+  /** The form for assigning again starts from today, not the old (usually past) day. */
+  function againForm(t: TaskDto): TaskDto {
+    return { ...t, startDate: t.startDate < session.today ? session.today : t.startDate };
+  }
 
   $effect(() => {
     api
       .get<TaskDto>(`/v1/tasks/${page.params.id}`)
-      .then((t) => (task = t))
+      .then((t) => {
+        again = t.hasHistory;
+        task = again ? againForm(t) : t;
+      })
       .catch((e) => (error = errorMessage(e)));
   });
 
@@ -24,9 +38,16 @@
     busy = true;
     error = '';
     try {
-      await api.patch(`/v1/tasks/${page.params.id}`, input);
+      if (again) await api.post(`/v1/tasks/${page.params.id}/reassign`, input);
+      else await api.patch(`/v1/tasks/${page.params.id}`, input);
       await goto('/parent/tasks', { replace: true });
     } catch (e) {
+      if (e instanceof ApiFailure && e.code === 'task_has_history' && task) {
+        // Reported in the meantime: offer "Zleć ponownie" instead.
+        again = true;
+        task = againForm(task);
+        return;
+      }
       error = errorMessage(e);
     } finally {
       busy = false;
@@ -44,10 +65,15 @@
 </script>
 
 <main class="screen">
-  <BackHeader title="Edytuj zadanie" back="/parent/tasks" />
+  <BackHeader title={again ? 'Zleć ponownie' : 'Edytuj zadanie'} back="/parent/tasks" />
   {#if error}<div class="error-box">{error}</div>{/if}
   {#if task}
-    <TaskForm initial={task} submitLabel="Zapisz zmiany" {busy} onsubmit={save} />
+    {#if again}
+      <p class="info-box">To zadanie jest już zrobione. Wybierz nowy dzień i zleć je ponownie — historia i zdobyte punkty zostaną.</p>
+    {/if}
+    {#key again}
+      <TaskForm initial={task} submitLabel={again ? 'Zleć ponownie' : 'Zapisz zmiany'} {busy} onsubmit={save} />
+    {/key}
 
     <section class="section">
       {#if confirmDelete}
