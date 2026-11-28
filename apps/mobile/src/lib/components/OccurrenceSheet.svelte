@@ -18,8 +18,15 @@
   let {
     open = $bindable(false),
     item,
+    member,
     onchange,
-  }: { open?: boolean; item: AgendaItemDto | null; onchange: () => void } = $props();
+  }: {
+    open?: boolean;
+    item: AgendaItemDto | null;
+    /** Opened from one child's row (Tydzień): the item lists only that child, and deleting takes out only them. */
+    member?: string;
+    onchange: () => void;
+  } = $props();
 
   let confirm = $state<'day' | 'series' | null>(null);
   /** "Edytuj ten dzień" form open. */
@@ -86,7 +93,9 @@
   );
   const canEditDay = $derived(openKids.length > 0);
   /** A day can go unless someone's work on it was already approved (then only the unfinished children). */
-  const canDelete = $derived(!!item && (openKids.length > 0 || !item.children.some((c) => doneNow[c.memberId] || c.state === 'approved' || c.state === 'closed')));
+  const canDelete = $derived(
+    !!item && (openKids.length > 0 || (!member && !item.children.some((c) => doneNow[c.memberId] || c.state === 'approved' || c.state === 'closed'))),
+  );
 
   function askDelete() {
     deleteFor = [...openKids];
@@ -101,9 +110,12 @@
     if (!item) return;
     error = '';
     try {
-      // Everybody (or a single child): the whole day; otherwise only the chosen children.
-      if (openKids.length <= 1 || deleteFor.length === openKids.length) await api.del(`/v1/occurrences/${item.occurrenceId}`);
-      else for (const m of deleteFor) await api.del(`/v1/occurrences/${item.occurrenceId}?member=${encodeURIComponent(m)}`);
+      // The whole day only when nobody has reported it yet and everybody is chosen;
+      // otherwise only the chosen children, so a sibling's waiting report stays.
+      const chosen = member ? [member] : openKids.length <= 1 ? openKids : deleteFor;
+      const allOpen = !member && item.children.every((c) => openKids.includes(c.memberId));
+      if (chosen.length === 0 || (allOpen && chosen.length === openKids.length)) await api.del(`/v1/occurrences/${item.occurrenceId}`);
+      else for (const m of chosen) await api.del(`/v1/occurrences/${item.occurrenceId}?member=${encodeURIComponent(m)}`);
       open = false;
       onchange();
     } catch (e) {

@@ -7,9 +7,10 @@
  *    the cutoff and a new version (same series_id) starts at it,
  *  - days the parent cancelled or replaced by hand stay as set: cancelled
  *    occurrences are kept as tombstones and generation never adds a second
- *    occurrence of one series on one date (see ensureOccurrences).
+ *    occurrence of one series on one date (see ensureOccurrences); a day with
+ *    one child taken out moves to the new version with its skip.
  */
-import { addDays, diffDays, localDateAt, parseRRule, startOfIsoWeek, toRRule, type LocalDate, type Recurrence } from '@choreapp/core';
+import { addDays, diffDays, expandOccurrences, localDateAt, parseRRule, startOfIsoWeek, toRRule, type LocalDate, type Recurrence } from '@choreapp/core';
 import type { TaskInput } from '@choreapp/shared';
 import type { Env } from '../env.js';
 import { newId } from '../lib/crypto.js';
@@ -41,6 +42,24 @@ export async function loadTask(env: Env, familyId: string, id: string): Promise<
 }
 
 /**
+ * The version of a series that is current now. A day the parent opens can
+ * belong to an older version (today, after the series was changed from
+ * tomorrow); "Zmień serię" and "Zakończ serię" on it mean the series as it is
+ * now, not that ended version.
+ */
+export async function seriesHead(env: Env, t: TaskRow): Promise<TaskRow> {
+  if (t.recurrence === null) return t;
+  const head = await first<TaskRow>(
+    env.DB,
+    `SELECT * FROM task WHERE series_id = ? AND family_id = ? AND archived_at IS NULL AND recurrence IS NOT NULL
+      ORDER BY start_date DESC, created_at DESC LIMIT 1`,
+    t.series_id,
+    t.family_id,
+  );
+  return head && head.start_date > t.start_date ? head : t;
+}
+
+/**
  * Deletes occurrences of a task from `from` on that nobody has reported yet.
  * With `keepEdited`, days the parent changed by hand stay: cancelled days (as
  * tombstones) and days with a child taken out, so a regenerated series doesn't
@@ -63,6 +82,33 @@ export async function dropUnreportedOccurrences(db: D1Database, taskId: string, 
     db.prepare(`DELETE FROM occurrence_skip WHERE occurrence_id IN (SELECT id FROM occurrence WHERE ${where})`).bind(...args),
     db.prepare(`DELETE FROM occurrence WHERE ${where}`).bind(...args),
   ]);
+}
+
+/**
+ * After a series edit, the days kept because a child was taken out of them
+ * ("only for Ola", or deleted for one child) belong to the new version, so the
+ * siblings still on them get the change too; the skips stay. A kept day the
+ * new rule no longer has goes. Cancelled days stay as tombstones.
+ */
+async function adoptEditedDays(db: D1Database, fromTaskId: string, next: TaskRow, from: LocalDate): Promise<void> {
+  const kept = await all<{ id: string; date: LocalDate }>(
+    db,
+    `SELECT id, date FROM occurrence WHERE task_id = ? AND date >= ? AND cancelled_at IS NULL
+        AND NOT EXISTS (SELECT 1 FROM completion c WHERE c.occurrence_id = occurrence.id)
+      ORDER BY date`,
+    fromTaskId,
+    from,
+  );
+  if (kept.length === 0) return;
+  const onRule = new Set(
+    expandOccurrences({ recurrence: parseRRule(next.recurrence), startDate: next.start_date, endDate: next.end_date }, from, kept[kept.length - 1]!.date),
+  );
+  const stmts = kept.flatMap((o) =>
+    onRule.has(o.date)
+      ? [db.prepare('UPDATE occurrence SET task_id = ? WHERE id = ?').bind(next.id, o.id)]
+      : [db.prepare('DELETE FROM occurrence_skip WHERE occurrence_id = ?').bind(o.id), db.prepare('DELETE FROM occurrence WHERE id = ?').bind(o.id)],
+  );
+  await db.batch(stmts);
 }
 
 export async function hasCompletions(db: D1Database, taskId: string, date?: LocalDate): Promise<boolean> {
@@ -151,6 +197,7 @@ export async function editSeries(env: Env, old: TaskRow, input: TaskInput, assig
     const t = rowFromInput(input, assignees, base, input.startDate > cutoff ? input.startDate : cutoff);
     await dropUnreportedOccurrences(env.DB, old.id, null, true);
     await writeTask(env, t, assignees, false);
+    await adoptEditedDays(env.DB, old.id, t, cutoff);
     await generateForTask(env.DB, t, today);
     return t;
   }
@@ -161,6 +208,7 @@ export async function editSeries(env: Env, old: TaskRow, input: TaskInput, assig
   await dropUnreportedOccurrences(env.DB, old.id, cutoff, true);
   const next = rowFromInput(input, assignees, { ...base, id: newId(), created_at: Date.now() }, start);
   await writeTask(env, next, assignees, true);
+  await adoptEditedDays(env.DB, old.id, next, cutoff);
   await generateForTask(env.DB, next, today);
   return next;
 }

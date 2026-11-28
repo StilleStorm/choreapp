@@ -185,6 +185,27 @@ describe('series from tomorrow and hand-made days', () => {
     const once = await assign(fam, t.body.id, [ola.id], { recurrence: { kind: 'once' } });
     expect((await call('POST', `/v1/tasks/${once.body.id}/end`, { token: fam.parentToken })).status).toBe(409);
   });
+
+  it("today's card of a series changed from tomorrow still changes and ends the current series", async () => {
+    const { fam, ola } = await setup();
+    const t = await newTemplate(fam);
+    const s = await assign(fam, t.body.id, [ola.id], { startDate: addDays(today(), -2) });
+    const json = { title: 'Umyj zęby', icon: 'tooth', recurrence: { kind: 'daily' }, startDate: tomorrow(), assignees: [ola.id], fromTomorrow: true };
+    await call('PATCH', `/v1/tasks/${s.body.id}`, { token: fam.parentToken, json: { ...json, points: 10 } });
+    const card = (await agenda(fam.parentToken))[0];
+    expect(card.taskId).toBe(s.body.id); // today still belongs to the old version
+
+    // "Zmień serię (od jutra)" from today's card: the form shows and changes the current version.
+    expect((await call('GET', `/v1/tasks/${card.taskId}`, { token: fam.parentToken })).body.points).toBe(10);
+    expect((await call('PATCH', `/v1/tasks/${card.taskId}`, { token: fam.parentToken, json: { ...json, points: 20 } })).status).toBe(200);
+    expect((await agenda(ola.token, tomorrow()))[0].points).toBe(20);
+    expect((await agenda(ola.token))[0].points).toBe(5);
+
+    // "Zakończ serię" from today's card: nothing after today.
+    expect((await call('POST', `/v1/tasks/${card.taskId}/end`, { token: fam.parentToken })).status).toBe(200);
+    expect(await agenda(ola.token)).toHaveLength(1);
+    expect(await agenda(ola.token, tomorrow(), addDays(today(), 5))).toEqual([]);
+  });
 });
 
 describe('editing and deleting one day', () => {
@@ -264,6 +285,34 @@ describe('editing and deleting one day', () => {
     expect((await call('DELETE', `/v1/occurrences/${day.occurrenceId}?member=${zosia.id}`, { token: fam.parentToken })).status).toBe(200);
     const row = await env.DB.prepare('SELECT cancelled_at FROM occurrence WHERE id = ?').bind(day.occurrenceId).first<{ cancelled_at: number | null }>();
     expect(row?.cancelled_at).not.toBeNull();
+  });
+
+  it('a series change reaches siblings on days changed "only for Ola"; Ola stays out', async () => {
+    const { fam, ola, zosia } = await setup();
+    const t = await newTemplate(fam);
+    await assign(fam, t.body.id, [ola.id, zosia.id]);
+    const d2 = addDays(today(), 2);
+    const d3 = addDays(today(), 3);
+    const occ2 = (await agenda(fam.parentToken, d2))[0];
+    await call('PATCH', `/v1/occurrences/${occ2.occurrenceId}`, { token: fam.parentToken, json: { memberIds: [ola.id], title: 'Dla Oli', icon: 'tooth', points: 20 } });
+    const occ3 = (await agenda(fam.parentToken, d3))[0];
+    await call('DELETE', `/v1/occurrences/${occ3.occurrenceId}?member=${zosia.id}`, { token: fam.parentToken });
+
+    const patch = { title: 'Umyj zęby', icon: 'tooth', recurrence: { kind: 'daily' }, points: 10, dueTime: '20:00', defaultAssignees: [], applyToSeries: true };
+    expect((await call('PATCH', `/v1/templates/${t.body.id}`, { token: fam.parentToken, json: patch })).status).toBe(200);
+    const pts = async (token: string, day: string) => (await agenda(token, day)).map((i) => [i.title, i.points]);
+    expect(await pts(zosia.token, d2)).toEqual([['Umyj zęby', 10]]);
+    expect(await pts(ola.token, d2)).toEqual([['Dla Oli', 20]]);
+    expect(await pts(ola.token, d3)).toEqual([['Umyj zęby', 10]]);
+    expect(await pts(zosia.token, d3)).toEqual([]);
+
+    // A rule without that weekday drops the kept day for the sibling too.
+    const dow = (d: string) => ((new Date(d + 'T12:00:00Z').getUTCDay() + 6) % 7) + 1; // 1 = Monday
+    const others = [1, 2, 3, 4, 5, 6, 7].filter((n) => n !== dow(d3));
+    const r = await call('PATCH', `/v1/templates/${t.body.id}`, { token: fam.parentToken, json: { ...patch, recurrence: { kind: 'weekly', interval: 1, days: others } } });
+    expect(r.status).toBe(200);
+    expect(await agenda(ola.token, d3)).toEqual([]);
+    expect(await pts(ola.token, d2)).toEqual([['Dla Oli', 20]]);
   });
 
   it('deleting a day with an approved sibling takes out only the unfinished child', async () => {

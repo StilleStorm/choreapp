@@ -74,6 +74,10 @@
     overflow-y: auto;
     animation: up 0.2s ease-out;
   }
+  /* Long content scrolls; it must never squash a block (a list with overflow: hidden shrinks to nothing). */
+  .sheet > :global(*) {
+    flex-shrink: 0;
+  }
   .handle {
     width: 40px;
     height: 5px;

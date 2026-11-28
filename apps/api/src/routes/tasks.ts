@@ -31,6 +31,7 @@ import {
   hasCompletions,
   loadTask,
   rowFromInput,
+  seriesHead,
   templateForLegacy,
   todayOf,
   validateAssignees,
@@ -125,7 +126,7 @@ export const tasks = new Hono<AppBindings>()
 
   .get('/tasks/:id', requireParent, async (c) => {
     const family = await loadFamily(c.env, c.get('auth').familyId);
-    const t = await loadTask(c.env, family.id, c.req.param('id'));
+    const t = await seriesHead(c.env, await loadTask(c.env, family.id, c.req.param('id')));
     return c.json((await taskDtos(c.env, [t], todayOf(family)))[0]);
   })
 
@@ -162,7 +163,8 @@ export const tasks = new Hono<AppBindings>()
     const { familyId } = c.get('auth');
     const family = await loadFamily(c.env, familyId);
     const today = todayOf(family);
-    const old = await loadTask(c.env, familyId, c.req.param('id'));
+    const asked = await loadTask(c.env, familyId, c.req.param('id'));
+    const old = await seriesHead(c.env, asked);
     if (old.end_date && old.end_date < today) throw conflict('task_ended');
     const assignees = await validateAssignees(c.env, familyId, input.assignees);
 
@@ -182,7 +184,9 @@ export const tasks = new Hono<AppBindings>()
     }
 
     // The series editor (1.0.21+) changes only tomorrow on; older apps keep their cutoff.
-    const cutoff = input.fromTomorrow || (await hasCompletions(c.env.DB, old.id, today)) ? addDays(today, 1) : today;
+    let cutoff = input.fromTomorrow || (await hasCompletions(c.env.DB, old.id, today)) ? addDays(today, 1) : today;
+    // Asked via an older version's day: the newer version is changed from its own start.
+    if (old.id !== asked.id && cutoff < old.start_date) cutoff = old.start_date;
     const next = await editSeries(c.env, old, input, assignees, cutoff, today);
     return c.json((await taskDtos(c.env, [next], today))[0]);
   })
@@ -230,7 +234,7 @@ export const tasks = new Hono<AppBindings>()
   .post('/tasks/:id/end', requireParent, async (c) => {
     const { familyId } = c.get('auth');
     const family = await loadFamily(c.env, familyId);
-    const t = await loadTask(c.env, familyId, c.req.param('id'));
+    const t = await seriesHead(c.env, await loadTask(c.env, familyId, c.req.param('id')));
     if (t.recurrence === null) throw conflict('not_recurring');
     await endSeries(c.env, t, todayOf(family));
     return c.json({ ok: true });
