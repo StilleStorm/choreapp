@@ -4,12 +4,14 @@
   import { api } from '#lib/api.js';
   import Avatar from '#lib/components/Avatar.svelte';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import ShieldMeter from '#lib/components/ShieldMeter.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { dateTime, dayMonth } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
 
   const child = $derived(session.member(page.params.id!));
@@ -186,7 +188,7 @@
       </div>
     {/if}
   {:else if !error}
-    <p class="empty">Wczytywanie…</p>
+    <BusyDuck />
   {/if}
 </main>
 
@@ -218,7 +220,7 @@
         <p>za: {bonusReason.trim()}</p>
       </div>
       {#if bonusError}<div class="error-box">{bonusError}</div>{/if}
-      <button class="btn success block" disabled={bonusBusy} onclick={giveBonus}>Tak, daj +{bonusAmount} pkt</button>
+      <button class="btn success block" use:pending={bonusBusy} onclick={giveBonus}>Tak, daj +{bonusAmount} pkt</button>
       <button class="btn ghost block" disabled={bonusBusy} onclick={() => (bonusStep = 'form')}>Wróć i popraw</button>
     </div>
   {/if}

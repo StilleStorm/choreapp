@@ -5,6 +5,7 @@
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
 
   let step = $state<'email' | 'code'>('email');
@@ -17,6 +18,7 @@
 
   async function sendCode(e?: SubmitEvent) {
     e?.preventDefault();
+    if (busy) return;
     error = '';
     busy = true;
     try {
@@ -31,6 +33,7 @@
 
   async function reset(e: SubmitEvent) {
     e.preventDefault();
+    if (busy) return;
     error = '';
     const digits = code.replace(/\D/g, '');
     if (digits.length !== 6) {
@@ -69,7 +72,7 @@
         <input type="email" bind:value={email} required autocomplete="email" />
       </label>
       {#if error}<div class="error-box" role="alert">{error}</div>{/if}
-      <button class="btn primary block" disabled={busy}>{busy ? 'Wysyłanie…' : 'Wyślij kod'}</button>
+      <button class="btn primary block" use:pending={busy}>Wyślij kod</button>
     </form>
   {:else}
     <p>
@@ -96,7 +99,7 @@
         <input type="password" bind:value={password2} required minlength="8" autocomplete="new-password" />
       </label>
       {#if error}<div class="error-box" role="alert">{error}</div>{/if}
-      <button class="btn primary block" disabled={busy}>{busy ? 'Chwileczkę…' : 'Zmień hasło i zaloguj'}</button>
+      <button class="btn primary block" use:pending={busy}>Zmień hasło i zaloguj</button>
     </form>
     <button class="btn ghost block" type="button" onclick={() => sendCode()} disabled={busy}>Wyślij kod ponownie</button>
   {/if}

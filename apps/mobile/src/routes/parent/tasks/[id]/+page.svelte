@@ -3,14 +3,17 @@
   import { goto } from '$app/navigation';
   import { page } from '$app/state';
   import { api, ApiFailure } from '#lib/api.js';
+  import { Busy } from '#lib/busy.svelte.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import TaskForm from '#lib/components/TaskForm.svelte';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
 
   let task = $state<TaskDto | null>(null);
-  let busy = $state(false);
+  const busy = new Busy();
   let error = $state('');
   let confirmDelete = $state(false);
   /**
@@ -34,8 +37,8 @@
       .catch((e) => (error = errorMessage(e)));
   });
 
-  async function save(input: TaskInput) {
-    busy = true;
+  const save = (input: TaskInput) => busy.run(() => doSave(input));
+  async function doSave(input: TaskInput) {
     error = '';
     try {
       if (again) await api.post(`/v1/tasks/${page.params.id}/reassign`, input);
@@ -49,12 +52,11 @@
         return;
       }
       error = errorMessage(e);
-    } finally {
-      busy = false;
     }
   }
 
-  async function remove() {
+  const remove = () => busy.run(doRemove);
+  async function doRemove() {
     try {
       await api.del(`/v1/tasks/${page.params.id}`);
       await goto('/parent/tasks', { replace: true });
@@ -72,7 +74,7 @@
       <p class="info-box">To zadanie jest już zrobione. Wybierz nowy dzień i zleć je ponownie — historia i zdobyte punkty zostaną.</p>
     {/if}
     {#key again}
-      <TaskForm initial={task} submitLabel={again ? 'Zleć ponownie' : 'Zapisz zmiany'} {busy} onsubmit={save} />
+      <TaskForm initial={task} submitLabel={again ? 'Zleć ponownie' : 'Zapisz zmiany'} busy={busy.on} onsubmit={save} />
     {/key}
 
     <section class="section">
@@ -86,7 +88,7 @@
           <p class="muted small">Pojedynczy dzień usuniesz w zakładce Dziś albo Tydzień.</p>
           <div class="inline">
             <button class="btn grow" onclick={() => (confirmDelete = false)}>Anuluj</button>
-            <button class="btn danger grow" onclick={remove}>Usuń</button>
+            <button class="btn danger grow" onclick={remove} use:pending={busy.on}>Usuń</button>
           </div>
         </div>
       {:else}
@@ -97,7 +99,7 @@
       {/if}
     </section>
   {:else if !error}
-    <p class="empty">Wczytywanie…</p>
+    <BusyDuck />
   {/if}
 </main>
 

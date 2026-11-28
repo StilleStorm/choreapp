@@ -1,6 +1,8 @@
 <script lang="ts">
   import type { ItemDto, RewardDto, ShopDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
+  import { Busy } from '#lib/busy.svelte.js';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import ItemImage from '#lib/components/ItemImage.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
@@ -9,6 +11,7 @@
   import { errorMessage } from '#lib/messages.js';
   import { KIND_LABEL, RARITY_LABEL } from '#lib/rarity.js';
   import { packs } from '#lib/packs.svelte.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
 
   let shop = $state<ShopDto | null>(null);
@@ -30,7 +33,7 @@
   let open = $state(false);
   let reward = $state<RewardDto | null>(null);
   let item = $state<ItemDto | null>(null);
-  let busy = $state(false);
+  const busy = new Busy();
   let result = $state('');
   let buyError = $state('');
 
@@ -52,8 +55,8 @@
   const cost = $derived(reward?.cost ?? item?.price ?? 0);
   const enough = $derived((shop?.balance ?? 0) >= cost);
 
-  async function buy() {
-    busy = true;
+  const buy = () => busy.run(doBuy);
+  async function doBuy() {
     buyError = '';
     try {
       if (reward) {
@@ -70,8 +73,6 @@
       await load();
     } catch (e) {
       buyError = errorMessage(e);
-    } finally {
-      busy = false;
     }
   }
 
@@ -158,7 +159,7 @@
       {/each}
     </section>
   {:else if !error}
-    <p class="empty">Wczytywanie…</p>
+    <BusyDuck />
   {/if}
 </main>
 
@@ -182,8 +183,8 @@
         <p class="muted">Brakuje Ci {cost - (shop?.balance ?? 0)} {plural(cost - (shop?.balance ?? 0), 'punktu', 'punktów', 'punktów')}. Zrób jeszcze kilka zadań!</p>
       {/if}
       {#if buyError}<div class="error-box">{buyError}</div>{/if}
-      <button class="btn primary block" disabled={!enough || busy} onclick={buy}>
-        {busy ? 'Chwileczkę…' : reward ? 'Wybieram!' : 'Kupuję!'}
+      <button class="btn primary block" use:pending={{ busy: busy.on, disabled: !enough }} onclick={buy}>
+        {reward ? 'Wybieram!' : 'Kupuję!'}
       </button>
     {/if}
   </div>

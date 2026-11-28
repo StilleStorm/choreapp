@@ -2,6 +2,7 @@
   import { addDays } from '@choreapp/core';
   import type { AgendaDto, AgendaItemDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { capitalize, dayMonth, weekdayName } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
@@ -57,7 +58,7 @@
       </section>
     {/each}
   {:else if !error}
-    <p class="empty">Wczytywanie…</p>
+    <BusyDuck />
   {/if}
 </main>
 

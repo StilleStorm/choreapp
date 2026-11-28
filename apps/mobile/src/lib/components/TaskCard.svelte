@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { AgendaChildDto, AgendaItemDto } from '@choreapp/shared';
   import { relativeDay } from '../format.js';
+  import { pending as busyButton } from '../pending.js';
   import TaskIcon from './TaskIcon.svelte';
 
   let {
@@ -10,6 +11,7 @@
     parentLabel = 'mamę/tatę',
     pending = false,
     doneText = 'Zrobiłem!',
+    busy = false,
     onreport,
   }: {
     item: AgendaItemDto;
@@ -19,6 +21,8 @@
     /** Report queued offline, not yet confirmed by the server. */
     pending?: boolean;
     doneText?: string;
+    /** The report is on its way: duck on the button, no second tap. */
+    busy?: boolean;
     onreport?: () => void;
   } = $props();
 
@@ -52,7 +56,7 @@
       <!-- "Wystarczy jedno": a sibling did it and got the points. -->
       <span class="status sibling">Zrobione przez rodzeństwo</span>
     {:else if child.canReport && onreport}
-      <button class="done-btn" onclick={onreport}>{doneText}</button>
+      <button class="done-btn" onclick={onreport} use:busyButton={busy}>{doneText}</button>
     {/if}
   </div>
 </article>

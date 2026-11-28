@@ -2,17 +2,23 @@
   import { SUPPORT_LABEL, SUPPORT_URL, showSupport } from '#lib/support.js';
   import type { FamilyDto, ItemDto, MemberDto, Role } from '@choreapp/shared';
   import { api } from '#lib/api.js';
+  import { Busy } from '#lib/busy.svelte.js';
   import Avatar from '#lib/components/Avatar.svelte';
   import AvatarPicker from '#lib/components/AvatarPicker.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import InviteSheet from '#lib/components/InviteSheet.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import ThemeAvatarGrid from '#lib/components/ThemeAvatarGrid.svelte';
   import { deviceStatus, devices } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
   import { ADULT_THEMES, NEUTRAL } from '#lib/themes/pickable.js';
   import { selfUpdates } from '#lib/update.svelte.js';
+
+  /** Requests in flight, one per sheet/form (keys below); a second tap is ignored. */
+  const busy = new Busy();
 
   // Invite sheet
   let inviteOpen = $state(false);
@@ -39,7 +45,6 @@
   let newChildName = $state('');
   let newChild = $state<MemberDto | null>(null);
   let addChildError = $state('');
-  let addChildBusy = $state(false);
   function openAddChild() {
     addChildStep = 'choose';
     newChildName = '';
@@ -47,31 +52,29 @@
     addChildError = '';
     addChildOpen = true;
   }
-  async function createChild(e: SubmitEvent) {
+  function createChild(e: SubmitEvent) {
     e.preventDefault();
+    void busy.run(doCreateChild, 'addChild');
+  }
+  async function doCreateChild() {
     addChildError = '';
-    addChildBusy = true;
     try {
       newChild = await api.post<MemberDto>('/v1/members', { name: newChildName.trim() });
       await session.refresh();
       addChildStep = 'created';
     } catch (err) {
       addChildError = errorMessage(err);
-    } finally {
-      addChildBusy = false;
     }
   }
-  async function swapToNewChild() {
+  const swapToNewChild = () => busy.run(doSwapToNewChild, 'addChild');
+  async function doSwapToNewChild() {
     if (!newChild) return;
     addChildError = '';
-    addChildBusy = true;
     try {
       await session.swapToChild(newChild.id);
       addChildOpen = false;
     } catch (err) {
       addChildError = errorMessage(err);
-    } finally {
-      addChildBusy = false;
     }
   }
 
@@ -102,7 +105,8 @@
   /** Children are everyone's; other adults are managed by the family administrator. */
   const canEdit = $derived(isMe || selected?.role === 'child' || session.isAdmin);
 
-  async function saveMember() {
+  const saveMember = () => busy.run(doSaveMember, 'member');
+  async function doSaveMember() {
     if (!selected) return;
     memberError = '';
     try {
@@ -132,7 +136,8 @@
       avatarsError = errorMessage(e);
     }
   }
-  async function wearAvatar(itemId: string | null) {
+  const wearAvatar = (itemId: string | null) => busy.run(() => doWearAvatar(itemId), 'wear');
+  async function doWearAvatar(itemId: string | null) {
     avatarsError = '';
     try {
       await api.put('/v1/me/appearance', { avatarItemId: itemId, frameItemId: session.me?.frameItemId ?? null });
@@ -143,7 +148,8 @@
     }
   }
 
-  async function removeMember() {
+  const removeMember = () => busy.run(doRemoveMember, 'member');
+  async function doRemoveMember() {
     if (!selected) return;
     try {
       await api.del(`/v1/members/${selected.id}`);
@@ -162,7 +168,6 @@
   let newPassword = $state('');
   let newPassword2 = $state('');
   let loginError = $state('');
-  let loginBusy = $state(false);
   let loginDone = $state('');
   function openLogin(what: 'email' | 'password') {
     currentPassword = '';
@@ -175,8 +180,11 @@
     loginOpen = true;
   }
 
-  async function saveLogin(e: SubmitEvent) {
+  function saveLogin(e: SubmitEvent) {
     e.preventDefault();
+    void busy.run(doSaveLogin, 'login');
+  }
+  async function doSaveLogin() {
     loginError = '';
     if (loginKind === 'password' && newPassword.length < 8) {
       loginError = 'Hasło musi mieć co najmniej 8 znaków.';
@@ -186,7 +194,6 @@
       loginError = 'Hasła nie są takie same.';
       return;
     }
-    loginBusy = true;
     try {
       if (loginKind === 'email') {
         await api.post('/v1/me/email', { currentPassword, newEmail: newEmail.trim() });
@@ -198,8 +205,6 @@
       }
     } catch (err) {
       loginError = errorMessage(err);
-    } finally {
-      loginBusy = false;
     }
   }
 
@@ -211,41 +216,38 @@
   let adminTarget = $state('');
   let adminPassword = $state('');
   let adminError = $state('');
-  let adminBusy = $state(false);
   function openAdmin() {
     adminTarget = otherAdults[0]?.id ?? '';
     adminPassword = '';
     adminError = '';
     adminOpen = true;
   }
-  async function transferAdmin(e: SubmitEvent) {
+  function transferAdmin(e: SubmitEvent) {
     e.preventDefault();
+    void busy.run(doTransferAdmin, 'admin');
+  }
+  async function doTransferAdmin() {
     adminError = '';
-    adminBusy = true;
     try {
       await api.post('/v1/family/admin', { memberId: adminTarget, currentPassword: adminPassword });
       await session.refresh();
       adminOpen = false;
     } catch (err) {
       adminError = errorMessage(err);
-    } finally {
-      adminBusy = false;
     }
   }
 
   // An adult deletes their own account; the administrator can only delete the whole family
   // (or hand the role on first, in its own sheet, and then delete their account).
   let logoutOpen = $state(false);
-  let logoutBusy = $state(false);
-  async function logout() {
-    logoutBusy = true;
-    try {
-      await session.signOut();
-    } finally {
-      logoutBusy = false;
-      logoutOpen = false;
-    }
-  }
+  const logout = () =>
+    busy.run(async () => {
+      try {
+        await session.signOut();
+      } finally {
+        logoutOpen = false;
+      }
+    }, 'logout');
 
   let deleteOpen = $state(false);
   let deleteMode = $state<'me' | 'family'>('me');
@@ -255,7 +257,6 @@
     deleteMode !== 'family' || deleteConfirmName.trim().toLocaleLowerCase('pl') === (session.family?.name ?? '').trim().toLocaleLowerCase('pl'),
   );
   let deleteError = $state('');
-  let deleteBusy = $state(false);
   function openDelete() {
     deleteMode = session.isAdmin ? 'family' : 'me';
     deletePassword = '';
@@ -264,10 +265,12 @@
     deleteOpen = true;
   }
 
-  async function deleteAccount(e: SubmitEvent) {
+  function deleteAccount(e: SubmitEvent) {
     e.preventDefault();
+    void busy.run(doDeleteAccount, 'delete');
+  }
+  async function doDeleteAccount() {
     deleteError = '';
-    deleteBusy = true;
     try {
       await api.post(deleteMode === 'family' ? '/v1/family/delete' : '/v1/me/delete', { currentPassword: deletePassword });
       deleteOpen = false;
@@ -275,8 +278,6 @@
       await session.signOut(false);
     } catch (err) {
       deleteError = errorMessage(err);
-    } finally {
-      deleteBusy = false;
     }
   }
 
@@ -289,6 +290,7 @@
     swapOpen = true;
   }
   async function swapTo(m: MemberDto) {
+    if (swapBusy) return;
     swapError = '';
     swapBusy = m.id;
     try {
@@ -308,12 +310,14 @@
   let quietTo = $state(f.quietTo);
   let reminderTime = $state(f.reminderTime);
   let quietEnabled = $state(f.quietFrom !== f.quietTo);
-  let saving = $state(false);
   let saved = $state(false);
   let settingsError = $state('');
 
-  async function saveSettings(e: SubmitEvent) {
+  function saveSettings(e: SubmitEvent) {
     e.preventDefault();
+    void busy.run(doSaveSettings, 'settings');
+  }
+  async function doSaveSettings() {
     saved = false;
     settingsError = '';
     // The same start and end means "no quiet hours" to the server.
@@ -321,7 +325,6 @@
       settingsError = 'Godziny ciszy muszą się zaczynać i kończyć o różnych godzinach.';
       return;
     }
-    saving = true;
     try {
       await api.patch<FamilyDto>('/v1/family', {
         name: familyName.trim(),
@@ -333,8 +336,6 @@
       saved = true;
     } catch (err) {
       settingsError = errorMessage(err);
-    } finally {
-      saving = false;
     }
   }
 </script>
@@ -411,7 +412,7 @@
           <span class="hint muted small">W tych godzinach nikt nie dostaje powiadomień. Wstrzymane przyjdą rano jako jedno zbiorcze.</span>
         {/if}
         {#if settingsError}<div class="error-box">{settingsError}</div>{/if}
-        <button class="btn primary" disabled={saving}>{saving ? 'Zapisywanie…' : saved ? 'Zapisano ✓' : 'Zapisz'}</button>
+        <button class="btn primary" use:pending={busy.is('settings')}>{saved ? 'Zapisano ✓' : 'Zapisz'}</button>
       </div>
     </form>
   {/if}
@@ -533,7 +534,7 @@
       {#if addChildError}<div class="error-box" role="alert">{addChildError}</div>{/if}
       <div class="inline">
         <button type="button" class="btn grow" onclick={() => (addChildStep = 'choose')}>Wstecz</button>
-        <button class="btn primary grow" disabled={addChildBusy || !newChildName.trim()}>{addChildBusy ? 'Dodawanie…' : 'Dodaj'}</button>
+        <button class="btn primary grow" use:pending={{ busy: busy.is('addChild'), disabled: !newChildName.trim() }}>Dodaj</button>
       </div>
     </form>
   {:else if newChild}
@@ -543,8 +544,8 @@
       <p class="muted small">{deviceStatus(0)}. Przełącz telefon na konto dziecka, żeby mogło zobaczyć swoje zadania.</p>
     </div>
     {#if addChildError}<div class="error-box" role="alert">{addChildError}</div>{/if}
-    <button class="btn primary block" onclick={swapToNewChild} disabled={addChildBusy}>
-      <Icon name="phone" /> {addChildBusy ? 'Przełączanie…' : 'Przełącz teraz'}
+    <button class="btn primary block" onclick={swapToNewChild} use:pending={busy.is('addChild')}>
+      <Icon name="phone" /> Przełącz teraz
     </button>
     <button class="btn block" onclick={() => (addChildOpen = false)}>Zamknij</button>
   {/if}
@@ -563,7 +564,7 @@
         <input type="text" bind:value={editName} maxlength="40" autocomplete="off" />
         {#if selected.role === 'child'}<span class="hint muted small">Może być pseudonim. Nie wpisuj nazwiska.</span>{/if}
       </label>
-      <button class="btn primary block" onclick={saveMember}>Zapisz</button>
+      <button class="btn primary block" onclick={saveMember} use:pending={busy.is('member')}>Zapisz</button>
     {:else}
       <p class="hint muted small">Profile innych dorosłych zmienia administrator rodziny.</p>
     {/if}
@@ -606,7 +607,7 @@
         </div>
         <div class="inline">
           <button class="btn grow" onclick={() => (confirmRemove = false)}>Anuluj</button>
-          <button class="btn danger grow" onclick={removeMember}>Usuń z rodziny</button>
+          <button class="btn danger grow" onclick={removeMember} use:pending={busy.is('member')}>Usuń z rodziny</button>
         </div>
       {:else}
         <button class="btn ghost block danger-text" onclick={() => (confirmRemove = true)}>
@@ -627,7 +628,7 @@
       <button class="row member" onclick={() => swapTo(m)} disabled={!!swapBusy}>
         <Avatar name={m.name} url={m.avatarUrl} frameUrl={m.frameUrl} />
         <span class="grow title">{m.name}</span>
-        {#if swapBusy === m.id}<span class="meta">Przełączanie…</span>{:else}<Icon name="chevron" size={20} />{/if}
+        {#if swapBusy === m.id}<BusyDuck inline size={24} delay={0} />{:else}<Icon name="chevron" size={20} />{/if}
       </button>
     {/each}
   </div>
@@ -639,10 +640,10 @@
   {#if session.me}
     <ThemeAvatarGrid avatars={themeAvatars} theme={session.me.theme} selectedId={session.me.avatarItemId} onpick={(a) => wearAvatar(a.id)}>
       {#if session.me.avatarItemId}
-        <button class="btn block" onclick={() => wearAvatar(null)}>Bez awatara (zdjęcie albo inicjały)</button>
+        <button class="btn block" onclick={() => wearAvatar(null)} use:pending={busy.is('wear')}>Bez awatara (zdjęcie albo inicjały)</button>
       {/if}
     </ThemeAvatarGrid>
-    {#if !themeAvatars.length && !avatarsError}<p class="empty">Wczytywanie…</p>{/if}
+    {#if !themeAvatars.length && !avatarsError}<BusyDuck />{/if}
   {/if}
 </Sheet>
 
@@ -673,7 +674,7 @@
         <input type="password" bind:value={currentPassword} required autocomplete="current-password" />
       </label>
       {#if loginError}<div class="error-box" role="alert">{loginError}</div>{/if}
-      <button class="btn primary block" disabled={loginBusy}>{loginBusy ? 'Zapisywanie…' : 'Zapisz'}</button>
+      <button class="btn primary block" use:pending={busy.is('login')}>Zapisz</button>
     </form>
   {/if}
 </Sheet>
@@ -697,8 +698,8 @@
     {#if adminError}<div class="error-box" role="alert">{adminError}</div>{/if}
     <div class="inline">
       <button type="button" class="btn grow" onclick={() => (adminOpen = false)}>Anuluj</button>
-      <button class="btn primary grow" disabled={adminBusy || !adminPassword || !adminTarget}>
-        {adminBusy ? 'Zapisywanie…' : 'Przekaż rolę'}
+      <button class="btn primary grow" use:pending={{ busy: busy.is('admin'), disabled: !adminPassword || !adminTarget }}>
+        Przekaż rolę
       </button>
     </div>
   </form>
@@ -709,8 +710,8 @@
     <p class="muted">Żeby wrócić, zalogujesz się ponownie e-mailem i hasłem. Zadania, punkty i nagrody zostają bez zmian.</p>
     <div class="inline">
       <button type="button" class="btn grow" onclick={() => (logoutOpen = false)}>Anuluj</button>
-      <button type="button" class="btn danger grow" disabled={logoutBusy} onclick={logout}>
-        {logoutBusy ? 'Wylogowywanie…' : 'Wyloguj się'}
+      <button type="button" class="btn danger grow" use:pending={busy.is('logout')} onclick={logout}>
+        Wyloguj się
       </button>
     </div>
   </div>
@@ -753,8 +754,8 @@
     {#if deleteError}<div class="error-box" role="alert">{deleteError}</div>{/if}
     <div class="inline">
       <button type="button" class="btn grow" onclick={() => (deleteOpen = false)}>Anuluj</button>
-      <button class="btn danger grow" disabled={deleteBusy || !deletePassword || !deleteNameOk}>
-        {deleteBusy ? 'Usuwanie…' : deleteMode === 'family' ? 'Usuń rodzinę' : 'Usuń konto'}
+      <button class="btn danger grow" use:pending={{ busy: busy.is('delete'), disabled: !deletePassword || !deleteNameOk }}>
+        {deleteMode === 'family' ? 'Usuń rodzinę' : 'Usuń konto'}
       </button>
     </div>
   </form>

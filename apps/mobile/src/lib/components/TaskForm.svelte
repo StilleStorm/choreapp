@@ -3,6 +3,7 @@
   import type { TaskDto, TaskInput } from '@choreapp/shared';
   import { untrack } from 'svelte';
   import { plural } from '../format.js';
+  import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
   import { DEFAULT_TASK_ICON } from '../taskIcons.js';
   import Avatar from './Avatar.svelte';
@@ -199,7 +200,7 @@
   </div>
 
   {#if error}<div class="error-box" role="alert">{error}</div>{/if}
-  <button class="btn primary block" disabled={busy}>{busy ? 'Zapisywanie…' : submitLabel}</button>
+  <button class="btn primary block" use:pending={busy}>{submitLabel}</button>
 </form>
 
 <style>

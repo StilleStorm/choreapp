@@ -2,6 +2,7 @@
   import { addDays, startOfIsoWeek, type LocalDate } from '@choreapp/core';
   import type { AgendaDto, AgendaItemDto, WeekCellDto, WeekDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Avatar from '#lib/components/Avatar.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import OccurrenceSheet from '#lib/components/OccurrenceSheet.svelte';
@@ -122,7 +123,7 @@
       </div>
     {/if}
   {:else if !error}
-    <p class="empty">Wczytywanie…</p>
+    <BusyDuck />
   {/if}
 </main>
 

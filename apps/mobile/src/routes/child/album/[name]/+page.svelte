@@ -6,11 +6,13 @@
   import { percent, rows, toGoText } from '#lib/album.js';
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import { errorMessage } from '#lib/messages.js';
   import { RARITY_LABEL } from '#lib/rarity.js';
 
   let album = $state<AlbumDto | null>(null);
   let error = $state('');
+  let loaded = $state(false);
   let filter = $state<'all' | 'owned' | 'missing'>('all');
 
   $effect(() => {
@@ -18,7 +20,8 @@
     api
       .get<CollectionDto>('/v1/members/me/collection')
       .then((c) => (album = c.albums.find((a) => a.name === name) ?? null))
-      .catch((e) => (error = errorMessage(e)));
+      .catch((e) => (error = errorMessage(e)))
+      .finally(() => (loaded = true));
   });
 
   const shown = $derived(
@@ -96,6 +99,8 @@
         </div>
       {/each}
     </section>
+  {:else if !error && !loaded}
+    <BusyDuck />
   {/if}
 </main>
 

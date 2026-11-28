@@ -7,6 +7,7 @@
   import Icon from './Icon.svelte';
   import Sheet from './Sheet.svelte';
   import { errorMessage } from '../messages.js';
+  import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
   import { unlockPhone } from '../unlock.js';
 
@@ -19,6 +20,7 @@
   let passwordError = $state('');
 
   async function start() {
+    if (busy) return;
     error = '';
     busy = true;
     try {
@@ -38,6 +40,7 @@
 
   async function withPassword(e: SubmitEvent) {
     e.preventDefault();
+    if (busy) return;
     passwordError = '';
     busy = true;
     try {
@@ -53,7 +56,7 @@
 </script>
 
 {#if session.swapped}
-  <button class="btn {prominent ? 'primary block' : 'ghost small'}" onclick={start} disabled={busy}>
+  <button class="btn {prominent ? 'primary block' : 'ghost small'}" onclick={start} use:pending={busy}>
     <Icon name="key" size={18} /> Wróć do rodzica
   </button>
   {#if error}<div class="error-box" role="alert">{error}</div>{/if}
@@ -68,7 +71,7 @@
       {#if passwordError}<div class="error-box" role="alert">{passwordError}</div>{/if}
       <div class="inline">
         <button type="button" class="btn grow" onclick={() => (passwordOpen = false)}>Anuluj</button>
-        <button class="btn primary grow" disabled={busy || !password}>{busy ? 'Sprawdzanie…' : 'Wróć'}</button>
+        <button class="btn primary grow" use:pending={{ busy, disabled: !password }}>Wróć</button>
       </div>
     </form>
   </Sheet>

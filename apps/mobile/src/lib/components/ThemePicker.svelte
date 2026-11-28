@@ -1,5 +1,6 @@
 <script lang="ts">
   import { api } from '#lib/api.js';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
   import type { ThemeInfo } from '#lib/themes/themes.js';
@@ -11,7 +12,7 @@
   let busy = $state<string | null>(null);
 
   async function choose(id: string) {
-    if (id === session.me?.theme) return;
+    if (id === session.me?.theme || busy) return;
     busy = id;
     error = '';
     try {
@@ -34,6 +35,7 @@
       aria-pressed={session.me?.theme === t.id}
       onclick={() => choose(t.id)}
       disabled={busy !== null}
+      aria-busy={busy === t.id || undefined}
       style:background={t.preview.bg}
     >
       <span
@@ -47,7 +49,7 @@
         <span class="mini-title">Pokój</span>
         <span class="mini-btn" style:background={t.preview.accent}>{buttonLabel(t)}</span>
       </span>
-      <span class="name">{t.title}</span>
+      <span class="name">{t.title}{#if busy === t.id} <BusyDuck inline size={20} delay={0} />{/if}</span>
       {#if session.me?.theme === t.id}<span class="current">Wybrany</span>{/if}
     </button>
   {/each}

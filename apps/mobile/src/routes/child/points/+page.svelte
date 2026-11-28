@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { PointsDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import ShieldMeter from '#lib/components/ShieldMeter.svelte';
   import ShieldSavedNotice from '#lib/components/ShieldSavedNotice.svelte';
@@ -89,7 +90,7 @@
       </div>
     </section>
   {:else if !error}
-    <p class="empty">Wczytywanie…</p>
+    <BusyDuck />
   {/if}
 </main>
 

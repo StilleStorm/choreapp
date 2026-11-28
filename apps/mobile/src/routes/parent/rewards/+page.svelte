@@ -4,12 +4,14 @@
   import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
   import { pendingCounts } from '#lib/badges.svelte.js';
+  import { Busy } from '#lib/busy.svelte.js';
   import Icon from '#lib/components/Icon.svelte';
   import IconPicker from '#lib/components/IconPicker.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { dateTime } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
   import { DEFAULT_REWARD_ICON } from '#lib/taskIcons.js';
 
@@ -40,10 +42,13 @@
     setTimeout(() => (toast = ''), 2500);
   }
 
-  const pending = $derived(redemptions.filter((r) => r.status === 'requested'));
+  const requested = $derived(redemptions.filter((r) => r.status === 'requested'));
+  /** Requests in flight; keys: redemption id, `reward`, `restore:<id>`, `prices`, `pack:<id>`, `newPack`. */
+  const busy = new Busy();
   const recent = $derived(redemptions.filter((r) => r.status !== 'requested').slice(0, 10));
 
-  async function resolve(r: RedemptionDto, action: 'deliver' | 'cancel') {
+  const resolve = (r: RedemptionDto, action: 'deliver' | 'cancel') => busy.run(() => doResolve(r, action), r.id);
+  async function doResolve(r: RedemptionDto, action: 'deliver' | 'cancel') {
     try {
       await api.post(`/v1/redemptions/${r.id}/${action}`);
       flash(action === 'deliver' ? 'Oznaczone jako wydane.' : `Anulowane, ${r.memberName} dostaje ${r.cost} pkt z powrotem.`);
@@ -72,8 +77,11 @@
     rError = '';
     rewardOpen = true;
   }
-  async function saveReward(e: SubmitEvent) {
+  function saveReward(e: SubmitEvent) {
     e.preventDefault();
+    void busy.run(doSaveReward, 'reward');
+  }
+  async function doSaveReward() {
     rError = '';
     const json = { name: rName.trim(), icon: rIcon, cost: Number(rCost), active: rActive, oneTime: rOneTime };
     try {
@@ -86,7 +94,8 @@
     }
   }
   /** Puts a used one-time reward back on the shelf. */
-  async function reenable(r: RewardDto) {
+  const reenable = (r: RewardDto) => busy.run(() => doReenable(r), `restore:${r.id}`);
+  async function doReenable(r: RewardDto) {
     try {
       await api.post(`/v1/rewards/${r.id}/restore`);
       flash(r.active ? `${r.name} znowu jest w sklepie.` : `${r.name} znowu do wzięcia (gdy ją pokażesz w sklepie).`);
@@ -96,11 +105,16 @@
     }
   }
 
-  async function deleteReward() {
+  const deleteReward = () => busy.run(doDeleteReward, 'reward');
+  async function doDeleteReward() {
     if (!editing) return;
-    await api.del(`/v1/rewards/${editing.id}`);
-    rewardOpen = false;
-    await load();
+    try {
+      await api.del(`/v1/rewards/${editing.id}`);
+      rewardOpen = false;
+      await load();
+    } catch (err) {
+      rError = errorMessage(err);
+    }
   }
 
   // Prices
@@ -108,8 +122,11 @@
   let pCommon = $state(prices.common);
   let pRare = $state(prices.rare);
   let pLegendary = $state(prices.legendary);
-  async function savePrices(e: SubmitEvent) {
+  function savePrices(e: SubmitEvent) {
     e.preventDefault();
+    void busy.run(doSavePrices, 'prices');
+  }
+  async function doSavePrices() {
     try {
       await api.patch<FamilyDto>('/v1/family', { priceCommon: Number(pCommon), priceRare: Number(pRare), priceLegendary: Number(pLegendary) });
       await session.refresh();
@@ -120,7 +137,8 @@
   }
 
   // Packs
-  async function togglePack(p: PackDto) {
+  const togglePack = (p: PackDto) => busy.run(() => doTogglePack(p), `pack:${p.id}`);
+  async function doTogglePack(p: PackDto) {
     try {
       await api.patch(`/v1/packs/${p.id}`, { active: !p.active });
       await load();
@@ -134,8 +152,11 @@
   let pkSource = $state('');
   let pkAttribution = $state('');
   let pkError = $state('');
-  async function createPack(e: SubmitEvent) {
+  function createPack(e: SubmitEvent) {
     e.preventDefault();
+    void busy.run(doCreatePack, 'newPack');
+  }
+  async function doCreatePack() {
     pkError = '';
     try {
       const r = await api.post<{ id: string }>('/v1/packs', {
@@ -157,8 +178,8 @@
   {#if error}<div class="error-box">{error}</div>{/if}
 
   <section class="section">
-    <h2 class="section-title">Do wydania {pending.length ? `(${pending.length})` : ''}</h2>
-    {#each pending as r (r.id)}
+    <h2 class="section-title">Do wydania {requested.length ? `(${requested.length})` : ''}</h2>
+    {#each requested as r (r.id)}
       <article class="card redemption">
         <div class="inline">
           <TaskIcon icon={r.rewardIcon} size={40} />
@@ -168,8 +189,8 @@
           </div>
         </div>
         <div class="actions">
-          <button class="btn danger" onclick={() => resolve(r, 'cancel')}>Anuluj i zwróć</button>
-          <button class="btn success" onclick={() => resolve(r, 'deliver')}><Icon name="check" size={20} /> Wydane</button>
+          <button class="btn danger" onclick={() => resolve(r, 'cancel')} use:pending={busy.is(r.id)}>Anuluj i zwróć</button>
+          <button class="btn success" onclick={() => resolve(r, 'deliver')} use:pending={busy.is(r.id)}><Icon name="check" size={20} /> Wydane</button>
         </div>
       </article>
     {:else}
@@ -195,7 +216,7 @@
             <span class="badge accent">{r.cost} pkt</span>
           </button>
           {#if r.used}
-            <button class="btn small" onclick={() => reenable(r)}>Przywróć</button>
+            <button class="btn small" onclick={() => reenable(r)} use:pending={busy.is(`restore:${r.id}`)}>Przywróć</button>
           {/if}
         </div>
       {:else}
@@ -225,7 +246,7 @@
       <label class="field"><span>Zwykła</span><input type="number" min="1" bind:value={pCommon} /></label>
       <label class="field"><span>Rzadka</span><input type="number" min="1" bind:value={pRare} /></label>
       <label class="field"><span>Legendarna</span><input type="number" min="1" bind:value={pLegendary} /></label>
-      <button class="btn primary">Zapisz ceny</button>
+      <button class="btn primary" use:pending={busy.is('prices')}>Zapisz ceny</button>
     </div>
   </form>
 
@@ -244,7 +265,7 @@
             <span class="meta">{p.itemCount} szt. · {p.license === 'private' ? 'prywatna' : p.license}{p.builtIn ? ' · wbudowana' : ''}</span>
           </a>
           <label class="switch" aria-label="Włączona">
-            <input type="checkbox" checked={p.active} onchange={() => togglePack(p)} />
+            <input type="checkbox" checked={p.active} disabled={busy.is(`pack:${p.id}`)} onchange={() => togglePack(p)} />
             <span></span>
           </label>
         </div>
@@ -282,8 +303,8 @@
     </fieldset>
     <label class="inline"><input type="checkbox" bind:checked={rActive} /> <span>Widoczna w sklepie</span></label>
     {#if rError}<div class="error-box">{rError}</div>{/if}
-    <button class="btn primary block">Zapisz</button>
-    {#if editing}<button type="button" class="btn ghost block danger-text" onclick={deleteReward}>Usuń nagrodę</button>{/if}
+    <button class="btn primary block" use:pending={busy.is('reward')}>Zapisz</button>
+    {#if editing}<button type="button" class="btn ghost block danger-text" onclick={deleteReward} disabled={busy.is('reward')}>Usuń nagrodę</button>{/if}
   </form>
 </Sheet>
 
@@ -305,7 +326,7 @@
       <label class="field"><span>Podpis autora</span><input type="text" bind:value={pkAttribution} maxlength="500" /></label>
     {/if}
     {#if pkError}<div class="error-box">{pkError}</div>{/if}
-    <button class="btn primary block">Utwórz i dodaj obrazki</button>
+    <button class="btn primary block" use:pending={busy.is('newPack')}>Utwórz i dodaj obrazki</button>
   </form>
 </Sheet>
 
