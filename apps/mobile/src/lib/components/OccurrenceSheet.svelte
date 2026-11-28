@@ -101,9 +101,12 @@
     if (!item) return;
     error = '';
     try {
-      // Everybody (or a single child): the whole day; otherwise only the chosen children.
-      if (openKids.length <= 1 || deleteFor.length === openKids.length) await api.del(`/v1/occurrences/${item.occurrenceId}`);
-      else for (const m of deleteFor) await api.del(`/v1/occurrences/${item.occurrenceId}?member=${encodeURIComponent(m)}`);
+      // The whole day only when nobody has reported it yet and everybody is chosen;
+      // otherwise only the chosen children, so a sibling's waiting report stays.
+      const chosen = openKids.length <= 1 ? openKids : deleteFor;
+      const allOpen = item.children.every((c) => openKids.includes(c.memberId));
+      if (chosen.length === 0 || (allOpen && chosen.length === openKids.length)) await api.del(`/v1/occurrences/${item.occurrenceId}`);
+      else for (const m of chosen) await api.del(`/v1/occurrences/${item.occurrenceId}?member=${encodeURIComponent(m)}`);
       open = false;
       onchange();
     } catch (e) {
