@@ -4,6 +4,7 @@
   import { api, PRIVACY_URL } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
   import { leaveIfSignedIn } from '#lib/guards.svelte.js';
 
@@ -19,6 +20,7 @@
 
   async function submit(e: SubmitEvent) {
     e.preventDefault();
+    if (busy) return;
     error = '';
     if (password.length < 8) {
       error = 'Hasło musi mieć co najmniej 8 znaków.';
@@ -68,7 +70,7 @@
       <input type="password" bind:value={password2} required minlength="8" autocomplete="new-password" />
     </label>
     {#if error}<div class="error-box" role="alert">{error}</div>{/if}
-    <button class="btn primary block" disabled={busy}>{busy ? 'Zakładanie…' : 'Załóż rodzinę'}</button>
+    <button class="btn primary block" use:pending={busy}>Załóż rodzinę</button>
     <p class="muted small">
       Zakładając rodzinę, potwierdzasz, że znasz <a href={PRIVACY_URL} target="_blank" rel="noopener">politykę prywatności</a>.
     </p>

@@ -697,3 +697,81 @@ html:not([data-theme]) {
   border: 2px solid #4a2a14;
   background: url('/logo.png') center / cover;
 }
+
+/*
+ * Busy duck ---------------------------------------------------------------
+ * A button with use:pending (src/lib/pending.ts) while its request is in
+ * flight: label hidden (it keeps its size), the duck wobbles in the middle.
+ * Transform-only animation; with reduced motion the duck stays still and
+ * pulses gently. Plain CSS for old WebViews (Chrome 88): no nesting,
+ * color-mix or :has().
+ */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.is-busy {
+  position: relative;
+  color: transparent !important;
+  text-shadow: none !important;
+  cursor: progress;
+}
+.is-busy > :not(.busy-sr) {
+  visibility: hidden;
+}
+.is-busy::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 30px;
+  height: 30px;
+  margin: -15px 0 0 -15px;
+  background: url('/ducks/spinner-64.webp') center / contain no-repeat;
+  background-image: -webkit-image-set(url('/ducks/spinner-64.webp') 1x, url('/ducks/spinner-128.webp') 2x);
+  pointer-events: none;
+  animation: duck-wobble 0.9s ease-in-out infinite alternate;
+}
+.btn.small.is-busy::after {
+  width: 24px;
+  height: 24px;
+  margin: -12px 0 0 -12px;
+}
+/* Inactive, but the duck itself must stay clearly visible. */
+.btn.is-busy:disabled,
+.is-busy:disabled {
+  opacity: 0.8;
+}
+.busy-duck {
+  display: block;
+  animation: duck-wobble 0.9s ease-in-out infinite alternate;
+}
+@keyframes duck-wobble {
+  from {
+    transform: translateY(1px) rotate(-12deg);
+  }
+  to {
+    transform: translateY(-2px) rotate(12deg);
+  }
+}
+@keyframes duck-pulse {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.55;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .is-busy::after,
+  .busy-duck {
+    animation: duck-pulse 1.2s ease-in-out infinite alternate;
+  }
+}

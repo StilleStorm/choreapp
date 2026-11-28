@@ -5,6 +5,7 @@
   import type { Home } from '#lib/homes.js';
   import { api } from '#lib/api.js';
   import AlbumShelf from '#lib/components/AlbumShelf.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Avatar from '#lib/components/Avatar.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import ItemImage from '#lib/components/ItemImage.svelte';
@@ -12,6 +13,7 @@
   import Sheet from '#lib/components/Sheet.svelte';
   import ThemeAvatarGrid from '#lib/components/ThemeAvatarGrid.svelte';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
 
   const me = $derived(session.me!);
@@ -51,6 +53,7 @@
     editOpen = true;
   }
   async function saveEdit() {
+    if (busy) return;
     busy = true;
     editError = '';
     try {
@@ -66,12 +69,18 @@
 
   // Avatar item / frame
   let lookOpen = $state(false);
+  /** One look change at a time (a child tapping through avatars sends one request, not a race). */
+  let wearing = false;
   async function wear(avatarItemId: string | null, frameItemId: string | null) {
+    if (wearing) return;
+    wearing = true;
     try {
       await api.put('/v1/me/appearance', { avatarItemId, frameItemId });
       await session.refresh();
     } catch (e) {
       error = errorMessage(e);
+    } finally {
+      wearing = false;
     }
   }
   // Homes ("domy"): a phone can belong to mum's home, dad's home, grandparents'…
@@ -84,6 +93,7 @@
     void session.checkHomes();
   });
   async function switchTo(h: Home) {
+    if (switching) return;
     homeError = '';
     switching = h.token;
     try {
@@ -133,7 +143,7 @@
     {#if collection}
       <AlbumShelf albums={collection.albums} />
     {:else if !error}
-      <p class="empty">Wczytywanie…</p>
+      <BusyDuck />
     {/if}
   </section>
 
@@ -179,7 +189,7 @@
     <span class="hint muted small">Może być pseudonim. Nie wpisuj nazwiska.</span>
   </label>
   {#if editError}<div class="error-box">{editError}</div>{/if}
-  <button class="btn primary block" onclick={saveEdit} disabled={busy}>{busy ? 'Zapisywanie…' : 'Zapisz'}</button>
+  <button class="btn primary block" onclick={saveEdit} use:pending={busy}>Zapisz</button>
 </Sheet>
 
 <Sheet bind:open={leaveOpen} title="Usuń ten dom z telefonu">

@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { TaskDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Avatar from '#lib/components/Avatar.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
@@ -31,7 +32,7 @@
   {#if error}<div class="error-box">{error}</div>{/if}
 
   {#if tasks === null && !error}
-    <p class="empty">Wczytywanie…</p>
+    <BusyDuck />
   {:else if tasks && tasks.length === 0}
     <div class="card empty">
       <p>Nie ma jeszcze zadań.</p>

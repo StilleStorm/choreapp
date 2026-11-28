@@ -2,8 +2,10 @@
   import type { AgendaChildDto, AgendaItemDto, ParentCompleteResultDto } from '@choreapp/shared';
   import { goto } from '$app/navigation';
   import { api } from '../api.js';
+  import { Busy } from '../busy.svelte.js';
   import { longDate } from '../format.js';
   import { errorMessage } from '../messages.js';
+  import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
   import Avatar from './Avatar.svelte';
   import Icon from './Icon.svelte';
@@ -21,7 +23,7 @@
   let error = $state('');
   /** "Zrobione" waiting for the parent's confirmation (member id). */
   let doneFor = $state<string | null>(null);
-  let busy = $state(false);
+  const busy = new Busy();
   let doneMsg = $state('');
   /** Marked done while the sheet is open (the agenda reloads behind it). */
   let doneNow = $state<Record<string, true>>({});
@@ -46,9 +48,9 @@
     return !doneNow[ch.memberId] && ['todo', 'overdue', 'reported'].includes(ch.state);
   }
 
-  async function markDone(memberId: string) {
-    if (!item || busy) return;
-    busy = true;
+  const markDone = (memberId: string) => busy.run(() => doMarkDone(memberId));
+  async function doMarkDone(memberId: string) {
+    if (!item) return;
     error = '';
     const name = session.member(memberId)?.name ?? '';
     try {
@@ -68,12 +70,11 @@
       error = errorMessage(e);
       doneFor = null;
       onchange();
-    } finally {
-      busy = false;
     }
   }
 
-  async function deleteDay() {
+  const deleteDay = () => busy.run(doDeleteDay);
+  async function doDeleteDay() {
     if (!item) return;
     try {
       await api.del(`/v1/occurrences/${item.occurrenceId}`);
@@ -84,7 +85,8 @@
     }
   }
 
-  async function deleteSeries() {
+  const deleteSeries = () => busy.run(doDeleteSeries);
+  async function doDeleteSeries() {
     if (!item) return;
     try {
       await api.del(`/v1/tasks/${item.taskId}`);
@@ -117,7 +119,7 @@
             state={doneNow[ch.memberId] ? 'approved' : item.sharedMode === 'any' && Object.keys(doneNow).length > 0 ? 'closed' : ch.state}
           />
           {#if canMarkDone(ch) && !confirm}
-            <button class="btn small success" disabled={busy} onclick={() => (doneFor = ch.memberId)}>
+            <button class="btn small success" disabled={busy.on} onclick={() => (doneFor = ch.memberId)}>
               {ch.state === 'reported' ? 'Zatwierdź' : 'Zrobione'}
             </button>
           {/if}
@@ -132,8 +134,8 @@
       <div class="card stack">
         <p>Oznaczyć jako zrobione przez: <strong>{name}</strong>? {name} dostanie {item.points} pkt.</p>
         <div class="inline">
-          <button class="btn grow" disabled={busy} onclick={() => (doneFor = null)}>Anuluj</button>
-          <button class="btn success grow" disabled={busy} onclick={() => doneFor && markDone(doneFor)}>Tak, zrobione</button>
+          <button class="btn grow" disabled={busy.on} onclick={() => (doneFor = null)}>Anuluj</button>
+          <button class="btn success grow" use:pending={busy.on} onclick={() => doneFor && markDone(doneFor)}>Tak, zrobione</button>
         </div>
       </div>
     {/if}
@@ -145,7 +147,7 @@
         <p>Usunąć zadanie tylko z tego dnia?</p>
         <div class="inline">
           <button class="btn grow" onclick={() => (confirm = null)}>Anuluj</button>
-          <button class="btn danger grow" onclick={deleteDay}>Usuń ten dzień</button>
+          <button class="btn danger grow" onclick={deleteDay} use:pending={busy.on}>Usuń ten dzień</button>
         </div>
       </div>
     {:else if confirm === 'series'}
@@ -153,7 +155,7 @@
         <p>Usunąć całą serię? Przyszłe i zaległe dni znikną, zrobione zostają w historii.</p>
         <div class="inline">
           <button class="btn grow" onclick={() => (confirm = null)}>Anuluj</button>
-          <button class="btn danger grow" onclick={deleteSeries}>Usuń serię</button>
+          <button class="btn danger grow" onclick={deleteSeries} use:pending={busy.on}>Usuń serię</button>
         </div>
       </div>
     {:else if !doneFor}
