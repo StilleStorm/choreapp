@@ -203,6 +203,20 @@ describe('editing and deleting one day', () => {
     expect((await agenda(ola.token, tomorrow()))[0].title).toBe('Umyj zęby');
   });
 
+  it('a day can be moved to a later day, not to the past', async () => {
+    const { fam, ola } = await setup();
+    const t = await newTemplate(fam, { recurrence: { kind: 'once' } });
+    await assign(fam, t.body.id, [ola.id], { recurrence: { kind: 'once' } });
+    const occ = (await agenda(ola.token))[0];
+    const body = { memberIds: [ola.id], title: 'Umyj zęby', icon: 'tooth', points: 5 };
+    const past = await call('PATCH', `/v1/occurrences/${occ.occurrenceId}`, { token: fam.parentToken, json: { ...body, date: addDays(today(), -1) } });
+    expect(past.status).toBe(409);
+    const moved = await call('PATCH', `/v1/occurrences/${occ.occurrenceId}`, { token: fam.parentToken, json: { ...body, date: tomorrow() } });
+    expect(moved.status).toBe(200);
+    expect(await agenda(ola.token)).toEqual([]);
+    expect((await agenda(ola.token, tomorrow())).map((i) => i.title)).toEqual(['Umyj zęby']);
+  });
+
   it('"only for Ola": the sibling keeps her approved card and her streak day', async () => {
     const { fam, ola, zosia } = await setup();
     const t = await newTemplate(fam, { title: 'Wypuść kaczki', icon: 'duck' });

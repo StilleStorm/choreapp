@@ -225,6 +225,8 @@ export const occurrenceEdit = z.object({
   description: z.string().trim().max(500).nullable().optional(),
   points: z.union([z.literal(5), z.literal(10), z.literal(20)]),
   dueTime: localTime.nullable().optional(),
+  /** Move the day (today or later); omitted = the same day. */
+  date: localDate.optional(),
 });
 export type OccurrenceEdit = z.infer<typeof occurrenceEdit>;
 

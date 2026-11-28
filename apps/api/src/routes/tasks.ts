@@ -269,7 +269,9 @@ export const tasks = new Hono<AppBindings>()
       if (!onIt.includes(m)) throw new ApiError(403, 'not_assigned');
       if (finished.has(m)) throw new ApiError(409, 'already_reported');
     }
-    if (occ.date < today) throw conflict('past_day');
+    const date = input.date ?? occ.date;
+    // An overdue day may be moved to today or later; nothing is set in the past.
+    if (date < today) throw conflict('past_day');
     const everybody = onIt.every((m) => chosen.includes(m));
     await takeOut(c.env, occ.id, chosen, everybody && !anyCompletion);
     const id = newId();
@@ -282,12 +284,12 @@ export const tasks = new Hono<AppBindings>()
         dueTime: input.dueTime,
         assignees: chosen,
         sharedMode: occ.shared_mode,
-        startDate: occ.date,
+        startDate: date,
         recurrence: { kind: 'once' },
       },
       chosen,
       { id, family_id: familyId, series_id: id, created_by: memberId, created_at: Date.now(), template_id: occ.template_id },
-      occ.date,
+      date,
     );
     await writeTask(c.env, t, chosen, true);
     await generateForTask(c.env.DB, t, today);
