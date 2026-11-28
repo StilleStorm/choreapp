@@ -1,36 +1,32 @@
 <script lang="ts">
-  import { isoWeekday, parseDate, POINT_SIZES, type Recurrence, type Weekday } from '@choreapp/core';
+  import { POINT_SIZES } from '@choreapp/core';
   import type { TaskDto, TaskInput } from '@choreapp/shared';
   import { untrack } from 'svelte';
-  import { plural } from '../format.js';
   import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
   import { DEFAULT_TASK_ICON } from '../taskIcons.js';
+  import { recurrenceOf, recurrenceState } from '../templates.js';
   import Avatar from './Avatar.svelte';
   import IconPicker from './IconPicker.svelte';
+  import RecurrenceFields from './RecurrenceFields.svelte';
 
   let {
     initial = null,
     busy = false,
     submitLabel,
     onsubmit,
-  }: { initial?: TaskDto | null; busy?: boolean; submitLabel: string; onsubmit: (input: TaskInput) => void } = $props();
-
-  type Mode = 'once' | 'daily' | 'days' | 'everyN' | 'monthly';
-  const DAY_LABELS: [Weekday, string][] = [
-    [1, 'Pn'],
-    [2, 'Wt'],
-    [3, 'Śr'],
-    [4, 'Cz'],
-    [5, 'Pt'],
-    [6, 'So'],
-    [7, 'Nd'],
-  ];
-
-  function modeOf(r: Recurrence): Mode {
-    if (r.kind === 'weekly') return r.interval > 1 ? 'everyN' : 'days';
-    return r.kind;
-  }
+    minDate,
+    dateHint,
+  }: {
+    initial?: TaskDto | null;
+    busy?: boolean;
+    submitLabel: string;
+    onsubmit: (input: TaskInput) => void;
+    /** Earliest date the form allows (the series editor: tomorrow). */
+    minDate?: string;
+    /** Hint under the date; undefined = the default for editing a series, null = none. */
+    dateHint?: string | null;
+  } = $props();
 
   // The form is seeded once from `initial`; later prop changes don't reset typing.
   const init = untrack(() => initial);
@@ -44,41 +40,28 @@
   let startDate = $state(init ? (init.startDate < today && init.recurrence.kind !== 'once' ? today : init.startDate) : today);
   let hasDueTime = $state(!!init?.dueTime);
   let dueTime = $state(init?.dueTime ?? '18:00');
-  let mode = $state<Mode>(init ? modeOf(init.recurrence) : 'once');
-  let days = $state<Weekday[]>(init?.recurrence.kind === 'weekly' ? [...init.recurrence.days] : [isoWeekday(today) as Weekday]);
-  let interval = $state(init?.recurrence.kind === 'weekly' && init.recurrence.interval > 1 ? init.recurrence.interval : 2);
-  let monthDay = $state(init?.recurrence.kind === 'monthly' ? init.recurrence.day : parseDate(today).d);
+  let rec = $state(recurrenceState(init?.recurrence, today));
   let points = $state<number>(init?.points ?? POINT_SIZES.medium);
   let error = $state('');
 
   function toggleChild(id: string) {
     assignees = assignees.includes(id) ? assignees.filter((a) => a !== id) : [...assignees, id];
   }
-  function toggleDay(d: Weekday) {
-    days = days.includes(d) ? days.filter((x) => x !== d) : [...days, d].sort();
-  }
-
-  function recurrence(): Recurrence {
-    switch (mode) {
-      case 'once':
-        return { kind: 'once' };
-      case 'daily':
-        return { kind: 'daily' };
-      case 'days':
-        return { kind: 'weekly', interval: 1, days };
-      case 'everyN':
-        return { kind: 'weekly', interval, days };
-      case 'monthly':
-        return { kind: 'monthly', day: monthDay };
-    }
-  }
+  const hint = $derived(
+    dateHint !== undefined
+      ? dateHint
+      : initial && initial.recurrence.kind !== 'once'
+        ? 'Zmiany dotyczą tylko przyszłości. Zrobione zadania zostają bez zmian.'
+        : null,
+  );
 
   function submit(e: SubmitEvent) {
     e.preventDefault();
     error = '';
     if (!title.trim()) return void (error = 'Wpisz nazwę zadania.');
     if (assignees.length === 0) return void (error = 'Wybierz, kto ma zrobić zadanie.');
-    if ((mode === 'days' || mode === 'everyN') && days.length === 0) return void (error = 'Wybierz co najmniej jeden dzień tygodnia.');
+    if ((rec.mode === 'days' || rec.mode === 'everyN') && rec.days.length === 0) return void (error = 'Wybierz co najmniej jeden dzień tygodnia.');
+    if (minDate && startDate < minDate) return void (error = 'Wybierz jutrzejszy albo późniejszy dzień.');
     onsubmit({
       title: title.trim(),
       icon,
@@ -87,7 +70,7 @@
       sharedMode: assignees.length > 1 ? sharedMode : 'each',
       startDate,
       dueTime: hasDueTime ? dueTime : null,
-      recurrence: recurrence() as TaskInput['recurrence'],
+      recurrence: recurrenceOf(rec) as TaskInput['recurrence'],
       points: points as 5 | 10 | 20,
     });
   }
@@ -134,48 +117,12 @@
     </div>
   {/if}
 
-  <div class="field">
-    <span>Powtarzanie</span>
-    <select bind:value={mode}>
-      <option value="once">Jednorazowo</option>
-      <option value="daily">Codziennie</option>
-      <option value="days">Wybrane dni tygodnia</option>
-      <option value="everyN">Co kilka tygodni</option>
-      <option value="monthly">Co miesiąc</option>
-    </select>
-  </div>
-
-  {#if mode === 'everyN'}
-    <label class="field">
-      <span>Co ile tygodni</span>
-      <select bind:value={interval}>
-        {#each [2, 3, 4, 5, 6, 8, 12] as n (n)}<option value={n}>co {n} {plural(n, 'tydzień', 'tygodnie', 'tygodni')}</option>{/each}
-      </select>
-    </label>
-  {/if}
-  {#if mode === 'days' || mode === 'everyN'}
-    <div class="days" role="group" aria-label="Dni tygodnia">
-      {#each DAY_LABELS as [d, label] (d)}
-        <button type="button" class="day" aria-pressed={days.includes(d)} onclick={() => toggleDay(d)}>{label}</button>
-      {/each}
-    </div>
-  {/if}
-  {#if mode === 'monthly'}
-    <label class="field">
-      <span>Dzień miesiąca</span>
-      <select bind:value={monthDay}>
-        {#each Array.from({ length: 31 }, (_, i) => i + 1) as d (d)}<option value={d}>{d}.</option>{/each}
-      </select>
-      {#if monthDay > 28}<span class="hint">W krótszych miesiącach zadanie wypadnie ostatniego dnia.</span>{/if}
-    </label>
-  {/if}
+  <RecurrenceFields bind:value={rec} />
 
   <label class="field">
-    <span>{mode === 'once' ? 'Termin' : 'Od kiedy'}</span>
-    <input type="date" bind:value={startDate} required />
-    {#if initial && initial.recurrence.kind !== 'once'}
-      <span class="hint">Zmiany dotyczą tylko przyszłości. Zrobione zadania zostają bez zmian.</span>
-    {/if}
+    <span>{rec.mode === 'once' ? 'Termin' : 'Od kiedy'}</span>
+    <input type="date" bind:value={startDate} min={minDate} required />
+    {#if hint}<span class="hint">{hint}</span>{/if}
   </label>
 
   <label class="inline">
@@ -202,27 +149,3 @@
   {#if error}<div class="error-box" role="alert">{error}</div>{/if}
   <button class="btn primary block" use:pending={busy}>{submitLabel}</button>
 </form>
-
-<style>
-  .days {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    gap: 6px;
-  }
-  .day {
-    appearance: none;
-    border: 1.5px solid var(--border);
-    background: var(--surface);
-    border-radius: 10px;
-    min-height: 44px;
-    font: inherit;
-    font-weight: 700;
-    color: var(--text);
-    cursor: pointer;
-  }
-  .day[aria-pressed='true'] {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: var(--accent-text);
-  }
-</style>

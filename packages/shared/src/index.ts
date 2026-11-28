@@ -109,6 +109,11 @@ export const appearanceBody = z.object({
   frameItemId: id.nullable(),
 });
 
+/** The child's favourite sticker album (an album name from the collection); null clears it. */
+export const favoriteAlbumBody = z.object({
+  album: z.string().min(1).max(100).nullable(),
+});
+
 export const updateFamilyBody = z.object({
   name: name.optional(),
   timezone: timeZone.optional(),
@@ -190,8 +195,45 @@ export const taskInput = z.object({
   dueTime: localTime.nullable().optional(),
   recurrence: recurrenceInput,
   points: z.union([z.literal(5), z.literal(10), z.literal(20)]).default(10),
+  /** The menu template this assignment is made from (1.0.21+). Older apps omit it. */
+  templateId: id.optional(),
+  /** PATCH of a series from the series editor (1.0.21+): changes start tomorrow, today stays as it is. */
+  fromTomorrow: z.boolean().optional(),
 });
 export type TaskInput = z.infer<typeof taskInput>;
+
+/** A menu template ("Zadania"): what to do plus the defaults an assignment starts from. */
+export const templateInput = z.object({
+  title: z.string().trim().min(1).max(80),
+  icon: z.string().min(1).max(60),
+  description: z.string().trim().max(500).nullable().optional(),
+  recurrence: recurrenceInput,
+  points: z.union([z.literal(5), z.literal(10), z.literal(20)]).default(10),
+  dueTime: localTime.nullable().optional(),
+  sharedMode: z.enum(['each', 'any']).default('each'),
+  /** Children suggested when assigning (the last ones used). */
+  defaultAssignees: z.array(id).max(20).default([]),
+});
+export type TemplateInput = z.infer<typeof templateInput>;
+
+export const templatePatch = templateInput.extend({
+  /** Also apply the changed fields to the template's active series, from tomorrow. */
+  applyToSeries: z.boolean().default(false),
+});
+export type TemplatePatch = z.infer<typeof templatePatch>;
+
+/** "Edytuj ten dzień": a changed copy of one day for some (or all) of its unfinished children. */
+export const occurrenceEdit = z.object({
+  memberIds: z.array(id).min(1).max(20),
+  title: z.string().trim().min(1).max(80),
+  icon: z.string().min(1).max(60),
+  description: z.string().trim().max(500).nullable().optional(),
+  points: z.union([z.literal(5), z.literal(10), z.literal(20)]),
+  dueTime: localTime.nullable().optional(),
+  /** Move the day (today or later); omitted = the same day. */
+  date: localDate.optional(),
+});
+export type OccurrenceEdit = z.infer<typeof occurrenceEdit>;
 
 export const reportBody = z.object({
   /** Idempotency key generated on the phone; lets the offline queue retry safely. */

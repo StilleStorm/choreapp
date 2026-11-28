@@ -1,6 +1,7 @@
 <script lang="ts">
-  import type { AgendaChildDto, AgendaItemDto, ParentCompleteResultDto } from '@choreapp/shared';
+  import type { AgendaChildDto, AgendaItemDto, OccurrenceEdit, ParentCompleteResultDto } from '@choreapp/shared';
   import { goto } from '$app/navigation';
+  import { page } from '$app/state';
   import { api } from '../api.js';
   import { Busy } from '../busy.svelte.js';
   import { longDate } from '../format.js';
@@ -8,6 +9,7 @@
   import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
   import Avatar from './Avatar.svelte';
+  import DayEditForm from './DayEditForm.svelte';
   import Icon from './Icon.svelte';
   import Sheet from './Sheet.svelte';
   import StateBadge from './StateBadge.svelte';
@@ -16,10 +18,21 @@
   let {
     open = $bindable(false),
     item,
+    member,
     onchange,
-  }: { open?: boolean; item: AgendaItemDto | null; onchange: () => void } = $props();
+  }: {
+    open?: boolean;
+    item: AgendaItemDto | null;
+    /** Opened from one child's row (Tydzień): the item lists only that child, and deleting takes out only them. */
+    member?: string;
+    onchange: () => void;
+  } = $props();
 
   let confirm = $state<'day' | 'series' | null>(null);
+  /** "Edytuj ten dzień" form open. */
+  let editingDay = $state(false);
+  /** Children chosen in "Usuń ten dzień" when several haven't finished. */
+  let deleteFor = $state<string[]>([]);
   let error = $state('');
   /** "Zrobione" waiting for the parent's confirmation (member id). */
   let doneFor = $state<string | null>(null);
@@ -33,6 +46,7 @@
   $effect(() => {
     if (open) {
       confirm = null;
+      editingDay = false;
       error = '';
       doneFor = null;
       doneMsg = '';
@@ -73,11 +87,49 @@
     }
   }
 
+  /** Children who haven't reported or finished this day: they can still be changed or taken out. */
+  const openKids = $derived(
+    item ? item.children.filter((c) => !doneNow[c.memberId] && ['upcoming', 'todo', 'overdue'].includes(c.state)).map((c) => c.memberId) : [],
+  );
+  const canEditDay = $derived(openKids.length > 0);
+  /** A day can go unless someone's work on it was already approved (then only the unfinished children). */
+  const canDelete = $derived(
+    !!item && (openKids.length > 0 || (!member && !item.children.some((c) => doneNow[c.memberId] || c.state === 'approved' || c.state === 'closed'))),
+  );
+
+  function askDelete() {
+    deleteFor = [...openKids];
+    confirm = 'day';
+  }
+  function toggleDeleteFor(id: string) {
+    deleteFor = deleteFor.includes(id) ? deleteFor.filter((d) => d !== id) : [...deleteFor, id];
+  }
+
   const deleteDay = () => busy.run(doDeleteDay);
   async function doDeleteDay() {
     if (!item) return;
+    error = '';
     try {
-      await api.del(`/v1/occurrences/${item.occurrenceId}`);
+      // The whole day only when nobody has reported it yet and everybody is chosen;
+      // otherwise only the chosen children, so a sibling's waiting report stays.
+      const chosen = member ? [member] : openKids.length <= 1 ? openKids : deleteFor;
+      const allOpen = !member && item.children.every((c) => openKids.includes(c.memberId));
+      if (chosen.length === 0 || (allOpen && chosen.length === openKids.length)) await api.del(`/v1/occurrences/${item.occurrenceId}`);
+      else for (const m of chosen) await api.del(`/v1/occurrences/${item.occurrenceId}?member=${encodeURIComponent(m)}`);
+      open = false;
+      onchange();
+    } catch (e) {
+      error = errorMessage(e);
+      onchange();
+    }
+  }
+
+  const saveDay = (edit: OccurrenceEdit) => busy.run(() => doSaveDay(edit));
+  async function doSaveDay(edit: OccurrenceEdit) {
+    if (!item) return;
+    error = '';
+    try {
+      await api.patch(`/v1/occurrences/${item.occurrenceId}`, edit);
       open = false;
       onchange();
     } catch (e) {
@@ -85,16 +137,24 @@
     }
   }
 
-  const deleteSeries = () => busy.run(doDeleteSeries);
-  async function doDeleteSeries() {
+  /** "Zakończ serię": stops after today; today and the past stay. */
+  const endSeries = () => busy.run(doEndSeries);
+  async function doEndSeries() {
     if (!item) return;
+    error = '';
     try {
-      await api.del(`/v1/tasks/${item.taskId}`);
+      await api.post(`/v1/tasks/${item.taskId}/end`, {});
       open = false;
       onchange();
     } catch (e) {
       error = errorMessage(e);
     }
+  }
+
+  function editSeries() {
+    if (!item) return;
+    open = false;
+    void goto(`/parent/tasks/edit/${item.taskId}?back=${encodeURIComponent(page.url.pathname)}`);
   }
 </script>
 
@@ -142,34 +202,62 @@
 
     {#if error}<div class="error-box">{error}</div>{/if}
 
-    {#if confirm === 'day'}
+    {#if editingDay}
+      <DayEditForm {item} memberIds={openKids} busy={busy.on} onsubmit={saveDay} oncancel={() => (editingDay = false)} />
+    {:else if confirm === 'day'}
       <div class="card stack">
-        <p>Usunąć zadanie tylko z tego dnia?</p>
+        {#if openKids.length > 1}
+          <p>Usunąć zadanie z tego dnia? Wybierz, u kogo.</p>
+          <div class="chips">
+            {#each openKids as id (id)}
+              {@const m = session.member(id)}
+              <button type="button" class="chip" aria-pressed={deleteFor.includes(id)} onclick={() => toggleDeleteFor(id)}>
+                <Avatar name={m?.name ?? '?'} url={m?.avatarUrl} size={26} />
+                {m?.name}
+              </button>
+            {/each}
+          </div>
+        {:else}
+          <p>Usunąć zadanie tylko z tego dnia?</p>
+        {/if}
         <div class="inline">
           <button class="btn grow" onclick={() => (confirm = null)}>Anuluj</button>
-          <button class="btn danger grow" onclick={deleteDay} use:pending={busy.on}>Usuń ten dzień</button>
+          <button class="btn danger grow" disabled={openKids.length > 1 && deleteFor.length === 0} onclick={deleteDay} use:pending={busy.on}>Usuń</button>
         </div>
       </div>
     {:else if confirm === 'series'}
       <div class="card stack">
-        <p>Usunąć całą serię? Przyszłe i zaległe dni znikną, zrobione zostają w historii.</p>
+        <p>Zakończyć serię od jutra? Dzisiejsze i wcześniejsze zadania zostają.</p>
         <div class="inline">
           <button class="btn grow" onclick={() => (confirm = null)}>Anuluj</button>
-          <button class="btn danger grow" onclick={deleteSeries} use:pending={busy.on}>Usuń serię</button>
+          <button class="btn danger grow" onclick={endSeries} use:pending={busy.on}>Zakończ serię</button>
         </div>
       </div>
     {:else if !doneFor}
       <div class="stack">
-        <button class="btn block" onclick={() => goto(`/parent/tasks/${item.taskId}`)}>
-          <Icon name="edit" size={20} />
-          {item.recurring ? 'Edytuj serię' : 'Edytuj zadanie'}
-        </button>
-        <button class="btn block danger" onclick={() => (confirm = 'day')}>
-          <Icon name="trash" size={20} />
-          {item.recurring ? 'Usuń tylko ten dzień' : 'Usuń zadanie'}
-        </button>
+        {#if canEditDay}
+          <button class="btn block" onclick={() => (editingDay = true)}>
+            <Icon name="edit" size={20} />
+            {item.recurring ? 'Zmień tylko ten dzień' : 'Zmień zadanie'}
+          </button>
+        {/if}
         {#if item.recurring}
-          <button class="btn ghost block danger-text" onclick={() => (confirm = 'series')}>Usuń całą serię</button>
+          <button class="btn block" onclick={editSeries}>
+            <Icon name="edit" size={20} />
+            Zmień serię (od jutra)
+          </button>
+        {/if}
+        {#if canDelete}
+          <button class="btn block danger" onclick={askDelete}>
+            <Icon name="trash" size={20} />
+            {item.recurring ? 'Usuń tylko ten dzień' : 'Usuń zadanie'}
+          </button>
+        {/if}
+        {#if item.recurring}
+          <button class="btn ghost block danger-text" onclick={() => (confirm = 'series')}>Zakończ serię</button>
+        {/if}
+        {#if item.templateId}
+          <button class="btn ghost block" onclick={() => item?.templateId && goto(`/parent/tasks/${item.templateId}`)}>Szablon w menu zadań</button>
         {/if}
       </div>
     {/if}

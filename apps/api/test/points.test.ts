@@ -113,6 +113,21 @@ describe('streak', () => {
     expect(p.body.streak).toMatchObject({ current: 3, longest: 3, nextPack: { threshold: 7, daysLeft: 4, rarity: 'rare' } });
   });
 
+  it('tells the child how many of today’s tasks are left before the streak grows', async () => {
+    const { fam, ola } = await setup();
+    const left = async () => (await call('GET', '/v1/members/me/points', { token: ola.token })).body.streak.todayLeft;
+    expect(await left()).toBe(0); // no tasks today
+    await createTask(fam, [ola.id], { title: 'Pościel łóżko' });
+    await createTask(fam, [ola.id], { title: 'Lekcje' });
+    expect(await left()).toBe(2);
+    const items = (await call('GET', '/v1/agenda', { token: ola.token })).body.items;
+    // A report waiting for the parent already counts as done.
+    await call('POST', `/v1/occurrences/${items[0].occurrenceId}/report`, { token: ola.token, json: { clientOpId: opId() } });
+    expect(await left()).toBe(1);
+    await reportAndApprove(fam, ola, items[1].occurrenceId);
+    expect(await left()).toBe(0);
+  });
+
   it('a day missed breaks the streak but late work still pays full points', async () => {
     const { fam, ola } = await setup();
     const task = await createTask(fam, [ola.id], { recurrence: { kind: 'daily' }, startDate: addDays(today(), -3), points: 20 });

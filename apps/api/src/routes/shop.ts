@@ -3,6 +3,7 @@
  * sticker packs and the licence list.
  */
 import {
+  favoriteAlbumBody,
   itemUpdate,
   packInput,
   packUpdate,
@@ -436,13 +437,42 @@ export const shop = new Hono<AppBindings>()
       if (owned.has(i.id)) a.owned++;
       albums.set(i.album, a);
     }
+    const fav = await first<{ favorite_album: string | null }>(c.env.DB, 'SELECT favorite_album FROM member WHERE id = ?', memberId);
     const dto: CollectionDto = {
       albums: [...albums.values()],
+      // An album that disappeared (pack switched off, stickers deleted) is simply no favourite any more.
+      favoriteAlbum: fav?.favorite_album && albums.has(fav.favorite_album) ? fav.favorite_album : null,
       // Theme avatars are free for everyone, so they are not collectibles: GET /avatars/themes lists them.
       avatars: await Promise.all(items.filter((i) => i.kind === 'avatar' && !i.theme).map(toDto)),
       frames: await Promise.all(items.filter((i) => i.kind === 'frame').map(toDto)),
     };
     return c.json(dto);
+  })
+
+  /**
+   * The child marks one album as favourite (shown next to the avatar), or clears it
+   * with null. Only an album in their own collection: a sticker of it is active
+   * in the family or owned by the child.
+   */
+  .put('/me/favorite-album', requireChild, async (c) => {
+    const { album } = await body(c, favoriteAlbumBody);
+    const { familyId, memberId } = c.get('auth');
+    if (album !== null) {
+      const exists = await first(
+        c.env.DB,
+        `SELECT 1 FROM item i
+          WHERE i.kind = 'sticker' AND i.album = ?2
+            AND ((i.deleted_at IS NULL AND i.pack_id IN (${ACTIVE_PACKS}))
+                 OR EXISTS (SELECT 1 FROM member_item mi WHERE mi.member_id = ?3 AND mi.item_id = i.id))
+          LIMIT 1`,
+        familyId,
+        album,
+        memberId,
+      );
+      if (!exists) throw notFound('album_not_found');
+    }
+    await run(c.env.DB, 'UPDATE member SET favorite_album = ? WHERE id = ?', album, memberId);
+    return c.json({ favoriteAlbum: album });
   })
 
   /** Built-in theme avatars any member may wear without buying (children and adults), in theme order. */

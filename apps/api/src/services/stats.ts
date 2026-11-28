@@ -52,6 +52,7 @@ export async function loadHistory(db: D1Database, family: FamilyRow, memberId: s
        JOIN task t ON t.id = o.task_id
        JOIN task_assignee ta ON ta.task_id = t.id AND ta.member_id = ?
       WHERE t.family_id = ? AND o.date BETWEEN ? AND ?
+        AND NOT EXISTS (SELECT 1 FROM occurrence_skip s WHERE s.occurrence_id = o.id AND s.member_id = ta.member_id)
       ORDER BY o.date`,
     memberId,
     family.id,

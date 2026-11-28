@@ -35,6 +35,7 @@ const MESSAGES: Record<string, string> = {
   empty_image: 'Zdjęcie jest puste.',
   image_too_large: 'Zdjęcie jest za duże.',
   item_not_owned: 'Tego jeszcze nie masz w kolekcji.',
+  album_not_found: 'Tego albumu już nie ma.',
   bad_signature: 'Link do pliku wygasł.',
   // Tasks and reviews
   invalid_recurrence: 'Sprawdź ustawienia powtarzania.',
@@ -44,6 +45,9 @@ const MESSAGES: Record<string, string> = {
   task_ended: 'To zadanie już się zakończyło.',
   not_one_off: 'Ponownie można zlecić tylko zadanie jednorazowe.',
   occurrence_not_found: 'To zadanie już nie istnieje.',
+  template_not_found: 'Tego zadania nie ma już w menu.',
+  not_recurring: 'To nie jest zadanie powtarzające się.',
+  past_day: 'Minionego dnia nie można już zmienić. Wybierz dzisiejszy albo późniejszy.',
   not_assigned: 'To zadanie nie jest przypisane do Ciebie.',
   not_reportable: 'Tego zadania nie można teraz zgłosić.',
   future_task: 'To zadanie jest na inny dzień. Zgłosić można tylko dzisiejsze i zaległe.',

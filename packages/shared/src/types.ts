@@ -107,6 +107,31 @@ export interface TaskDto {
   nextDate: LocalDate | null;
   /** A one-off task someone has already reported: it can't be edited, only assigned again (POST /tasks/:id/reassign). */
   hasHistory: boolean;
+  /** The menu template it was assigned from (1.0.21+), null if none. */
+  templateId?: string | null;
+}
+
+/** A menu template ("Zadania") with what is currently assigned from it. */
+export interface TemplateDto {
+  id: string;
+  title: string;
+  icon: string;
+  description: string | null;
+  recurrence: Recurrence;
+  recurrenceText: string;
+  points: number;
+  dueTime: LocalTime | null;
+  sharedMode: 'each' | 'any';
+  /** Suggested children (still in the family). */
+  defaultAssignees: string[];
+  /** Recurring series assigned from it that have not ended (filled by GET /templates/:id; the list sends []). */
+  activeSeries: TaskDto[];
+  /** Children with an active series or an upcoming one-off from it. */
+  activeMembers: string[];
+  /** Latest date it was assigned for (one-offs), or null. */
+  lastDate: LocalDate | null;
+  /** Upcoming one-off days assigned from it (today or later). */
+  upcoming: number;
 }
 
 export interface AgendaChildDto {
@@ -131,6 +156,8 @@ export interface AgendaItemDto {
   dueTime: LocalTime | null;
   recurring: boolean;
   children: AgendaChildDto[];
+  /** The menu template of the task (1.0.21+). */
+  templateId?: string | null;
 }
 
 export interface AgendaDto {
@@ -211,6 +238,12 @@ export interface StreakDto {
    * only so a newer app keeps working against an older API.
    */
   shields?: StreakShieldsDto;
+  /**
+   * Today's tasks still open while today can still grow the streak (0 when
+   * nothing is left, today has no tasks or a task of today went overdue).
+   * Optional so a newer app keeps working against an older API.
+   */
+  todayLeft?: number;
 }
 
 export interface StreakShieldsDto {
@@ -329,6 +362,11 @@ export interface CollectionDto {
   albums: AlbumDto[];
   avatars: (ItemDto & { owned: boolean })[];
   frames: (ItemDto & { owned: boolean })[];
+  /**
+   * Name of the child's favourite album, only while it is one of `albums`
+   * (null otherwise). Optional so a newer app keeps working against an older API.
+   */
+  favoriteAlbum?: string | null;
 }
 
 export interface PackDto {

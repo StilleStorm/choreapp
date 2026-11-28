@@ -85,6 +85,19 @@ export function dayResults(occurrences: readonly StreakOccurrence[], opts: Strea
 }
 
 /**
+ * Streak hint for the child ("Dzisiaj zostały 2 zadania, a seria urośnie"):
+ * how many of `today`'s tasks are still open while the day can still become
+ * complete. 0 when today has no tasks, everything is done (or reported), or
+ * the day has already failed (then finishing the rest won't grow the streak).
+ * Display mode: a report waiting for review counts as done.
+ */
+export function tasksLeftToday(occurrences: readonly StreakOccurrence[], today: LocalDate, now: number): number {
+  const results = occurrences.filter((o) => o.date === today).map((o) => occurrenceResult(o, { now }));
+  if (results.includes('failed')) return 0;
+  return results.filter((r) => r === 'pending').length;
+}
+
+/**
  * "Tarcza" (streak shield). Earned by keeping the streak going, used up
  * automatically on a failed day so the streak survives it.
  *

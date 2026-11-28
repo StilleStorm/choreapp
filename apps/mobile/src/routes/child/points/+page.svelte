@@ -5,7 +5,7 @@
   import Icon from '#lib/components/Icon.svelte';
   import ShieldMeter from '#lib/components/ShieldMeter.svelte';
   import ShieldSavedNotice from '#lib/components/ShieldSavedNotice.svelte';
-  import { dateTime, days, plural } from '#lib/format.js';
+  import { dateTime, days, plural, streakHint } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
 
@@ -53,6 +53,10 @@
         <span class="muted small">najdłuższa seria</span>
       </div>
     </section>
+    {#if data.streak.todayLeft}
+      <!-- The counter grows only once the whole day is done: say what is left. -->
+      <p class="info-box streak-hint"><span class="hint-icon"><Icon name="flame" size={20} /></span> {streakHint(data.streak.todayLeft)}</p>
+    {/if}
 
     <section class="card next">
       <div class="inline">
@@ -137,6 +141,18 @@
   }
   .shield-meter {
     margin-top: 6px;
+  }
+  .streak-hint {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: -4px 0 0;
+    font-weight: 600;
+  }
+  .hint-icon {
+    display: flex;
+    flex-shrink: 0;
+    color: var(--accent-ink);
   }
   .flame {
     color: var(--muted);
