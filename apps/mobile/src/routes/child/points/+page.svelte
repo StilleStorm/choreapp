@@ -2,6 +2,8 @@
   import type { PointsDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
   import Icon from '#lib/components/Icon.svelte';
+  import ShieldMeter from '#lib/components/ShieldMeter.svelte';
+  import ShieldSavedNotice from '#lib/components/ShieldSavedNotice.svelte';
   import { dateTime, days, plural } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
@@ -29,6 +31,7 @@
   {#if error}<div class="error-box">{error}</div>{/if}
 
   {#if data}
+    <ShieldSavedNotice used={data.streak.shields?.used} />
     <section class="balance card">
       <span class="label">Masz</span>
       <span class="value">{data.balance}</span>
@@ -41,6 +44,7 @@
         <span class="flame" class:lit={data.streak.current > 0}><Icon name="flame" size={30} /></span>
         <span class="num">{data.streak.current}</span>
         <span class="muted small">{data.streak.current === 1 ? 'dzień' : 'dni'} z rzędu</span>
+        {#if data.streak.shields}<span class="shield-meter"><ShieldMeter shields={data.streak.shields} /></span>{/if}
       </div>
       <div class="card stat">
         <span class="trophy"><Icon name="trophy" size={30} /></span>
@@ -60,6 +64,12 @@
         {data.streak.nextPack.rarity === 'legendary' ? 'jedną legendarną' : 'jedną rzadką'}!
       </p>
       <p class="muted small">Seria rośnie, gdy zrobisz wszystkie zadania danego dnia w terminie.</p>
+      {#if data.streak.shields}
+        <p class="muted small">
+          Za każde {days(data.streak.shields.every)} bez wpadki dostajesz tarczę (najwyżej {data.streak.shields.max}). Gdy
+          coś się nie uda, tarcza uratuje serię, ale ten dzień nie przybliża paczki.
+        </p>
+      {/if}
     </section>
 
     <section class="section">
@@ -123,6 +133,9 @@
     font-family: var(--font-display);
     font-size: 2rem;
     font-weight: 900;
+  }
+  .shield-meter {
+    margin-top: 6px;
   }
   .flame {
     color: var(--muted);

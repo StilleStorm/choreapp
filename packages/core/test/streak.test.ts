@@ -4,8 +4,11 @@ import { type CompletionRecord, dueInstant } from '../src/status.js';
 import {
   type StreakOccurrence,
   computeStreak,
+  dayResults,
   guaranteedRarityFor,
   newStreakAwards,
+  SHIELD_EVERY,
+  SHIELD_MAX,
   streakThresholdsUpTo,
 } from '../src/streak.js';
 
@@ -35,7 +38,7 @@ function perfectDays(last: string, n: number): StreakOccurrence[] {
 describe('streak counting', () => {
   it('counts consecutive complete days', () => {
     const r = computeStreak(perfectDays('2026-11-23', 5), { now: at('2026-11-24', '09:00') });
-    expect(r).toEqual({ current: 5, currentStart: '2026-11-19', longest: 5 });
+    expect(r).toEqual({ current: 5, currentStart: '2026-11-19', longest: 5, shields: { held: 0, progress: 5, used: [] } });
   });
 
   it('uses the report date, not the approval date', () => {
@@ -173,5 +176,208 @@ describe('streak packs', () => {
     // day on the 11th was approved later, so the streak now starts on the 11th.
     const summary = { current: 8, currentStart: '2026-11-11', longest: 8 };
     expect(newStreakAwards(summary, '2026-11-18', [{ threshold: 7, streakStart: '2026-11-12' }])).toEqual([]);
+  });
+});
+
+describe('streak shield (Tarcza)', () => {
+  const NOW = at('2026-12-31', '09:00');
+  /** A day whose only task went overdue. */
+  const missed = (d: string) => occ(d, []);
+  /** Days built from a pattern: c = complete, x = failed, e = empty (no tasks), p = pending report. */
+  function pattern(first: string, p: string): StreakOccurrence[] {
+    const out: StreakOccurrence[] = [];
+    [...p].forEach((ch, i) => {
+      const d = addDays(first, i);
+      if (ch === 'c') out.push(occ(d, [done(d)]));
+      else if (ch === 'x') out.push(missed(d));
+      else if (ch === 'p') out.push(occ(d, [done(d, '18:00', 'reported')]));
+      else if (ch === 'k') out.push(occ(d, [], { cancelled: true }));
+      // 'e': no occurrence at all
+    });
+    return out;
+  }
+  const run = (p: string, strict = false) => computeStreak(pattern('2026-11-01', p), { now: NOW, strict });
+
+  it('constants match the parent\'s rules', () => {
+    expect(SHIELD_EVERY).toBe(7);
+    expect(SHIELD_MAX).toBe(2);
+  });
+
+  describe('earning', () => {
+    it('earns nothing before 7 complete days and shows progress', () => {
+      expect(run('cccccc').shields).toEqual({ held: 0, progress: 6, used: [] });
+    });
+    it('earns one shield on the 7th complete day', () => {
+      expect(run('ccccccc').shields).toEqual({ held: 1, progress: 0, used: [] });
+      expect(run('cccccccccc').shields).toEqual({ held: 1, progress: 3, used: [] });
+    });
+    it('earns a second shield after 14 complete days', () => {
+      expect(run('c'.repeat(14)).shields).toEqual({ held: 2, progress: 0, used: [] });
+    });
+    it('empty days in between neither count nor reset progress', () => {
+      expect(run('ccceeecccc').shields).toEqual({ held: 1, progress: 0, used: [] });
+      expect(run('cckkcc').shields.progress).toBe(4); // cancelled-only days are empty too
+    });
+    it('a broken streak (no shield) resets progress', () => {
+      expect(run('ccccccxcc').shields).toEqual({ held: 0, progress: 2, used: [] });
+      expect(run('ccccccxcc').current).toBe(2);
+    });
+  });
+
+  describe('cap of 2', () => {
+    it('never holds more than 2 shields', () => {
+      expect(run('c'.repeat(40)).shields).toEqual({ held: 2, progress: 0, used: [] });
+    });
+    it('progress stays at 0 while at the cap, so a use does not refund it', () => {
+      // 30 complete days at the cap, then a miss: one shield left, start over.
+      const r = run('c'.repeat(30) + 'x');
+      expect(r.shields).toEqual({ held: 1, progress: 0, used: ['2026-12-01'] });
+      expect(run('c'.repeat(30) + 'xcccccc').shields).toEqual({ held: 1, progress: 6, used: ['2026-12-01'] });
+      expect(run('c'.repeat(30) + 'xccccccc').shields).toEqual({ held: 2, progress: 0, used: ['2026-12-01'] });
+    });
+  });
+
+  describe('auto-use', () => {
+    it('a held shield is used on a failed day and the streak continues', () => {
+      const r = run('cccccccxcc');
+      expect(r.shields).toEqual({ held: 0, progress: 2, used: ['2026-11-08'] });
+      expect(r.current).toBe(9); // shielded day is not counted
+      expect(r.currentStart).toBe('2026-11-01');
+      expect(r.longest).toBe(9);
+    });
+    it('without a shield the failed day breaks the streak', () => {
+      const r = run('ccccccxcc');
+      expect(r.current).toBe(2);
+      expect(r.currentStart).toBe('2026-11-08');
+      expect(r.longest).toBe(6);
+    });
+    it('two shields cover two failed days, a third breaks', () => {
+      const base = 'c'.repeat(14);
+      const two = run(base + 'xx');
+      expect(two.current).toBe(14);
+      expect(two.shields).toEqual({ held: 0, progress: 0, used: ['2026-11-15', '2026-11-16'] });
+      const three = run(base + 'xxxc');
+      expect(three.current).toBe(1);
+      expect(three.longest).toBe(14);
+      expect(three.shields.used).toEqual(['2026-11-15', '2026-11-16']);
+    });
+    it('a failed today (task already overdue) uses the shield right away', () => {
+      const occs = [...perfectDays('2026-11-23', 7), occ('2026-11-24', [], { dueTime: '10:00' }), occ('2026-11-24', [], { dueTime: '20:00' })];
+      const r = computeStreak(occs, { now: at('2026-11-24', '12:00') });
+      expect(r.current).toBe(7);
+      expect(r.shields).toEqual({ held: 0, progress: 0, used: ['2026-11-24'] });
+    });
+    it('only touches the streak: the day itself stays failed', () => {
+      const occs = pattern('2026-11-01', 'cccccccx');
+      expect(dayResults(occs, { now: NOW }).get('2026-11-08')).toBe('failed');
+    });
+  });
+
+  describe('no chaining', () => {
+    it('2 on / 1 off never earns a shield after the first is used', () => {
+      const r = run('ccccccc' + 'ccx'.repeat(6));
+      // The first miss is shielded, the next one breaks: progress restarted at 0 after the use.
+      expect(r.shields.used).toEqual(['2026-11-10']);
+      expect(r.shields.held).toBe(0);
+      expect(r.current).toBe(0);
+    });
+    it('a shield must be earned again in full after use', () => {
+      expect(run('ccccccc' + 'x' + 'cccccc' + 'x').current).toBe(0);
+      expect(run('ccccccc' + 'x' + 'ccccccc' + 'x').current).toBe(14);
+    });
+    it('progress made before a use does not carry over', () => {
+      // 13 days: 1 shield + 6/7. Miss: shield used, progress back to 0, not 6.
+      const r = run('c'.repeat(13) + 'x' + 'c');
+      expect(r.shields).toEqual({ held: 0, progress: 1, used: ['2026-11-14'] });
+    });
+  });
+
+  describe('empty and pending days', () => {
+    it('empty days never consume a shield', () => {
+      expect(run('ccccccc' + 'eeee' + 'c').shields).toEqual({ held: 1, progress: 1, used: [] });
+    });
+    it('a day still in progress never consumes a shield', () => {
+      const occs = [...perfectDays('2026-11-23', 7), occ('2026-11-24', [], { dueTime: '20:00' })];
+      const r = computeStreak(occs, { now: at('2026-11-24', '12:00') });
+      expect(r.shields).toEqual({ held: 1, progress: 0, used: [] });
+      expect(r.current).toBe(7);
+    });
+    it('a report awaiting review never consumes a shield in strict mode', () => {
+      const r = run('ccccccc' + 'p', true);
+      expect(r.shields).toEqual({ held: 1, progress: 0, used: [] });
+      expect(r.current).toBe(7);
+    });
+  });
+
+  describe('strict vs display mode', () => {
+    it('display counts reports awaiting review towards a shield, strict does not', () => {
+      expect(run('ccccccp').shields.held).toBe(1);
+      expect(run('ccccccp', true).shields).toEqual({ held: 0, progress: 6, used: [] });
+    });
+    it('strict may break where display is shielded, until the review comes in', () => {
+      const disp = run('ccccccpxc');
+      expect(disp.current).toBe(8);
+      expect(disp.shields.used).toEqual(['2026-11-08']);
+      const strict = run('ccccccpxc', true);
+      expect(strict.current).toBe(1);
+      expect(strict.shields.used).toEqual([]);
+      // After approval strict agrees with display.
+      expect(run('cccccccxc', true)).toEqual(disp);
+    });
+    it('strict never holds more shields or a longer streak than display', () => {
+      const pats = ['ccpcccccxcc', 'pcccccccxxc', 'c'.repeat(13) + 'pxx', 'cpcpcpcpcpcpcpxc', 'ccccccppxpc'];
+      for (const p of pats) {
+        const d = run(p);
+        const s = run(p, true);
+        expect(s.shields.held).toBeLessThanOrEqual(d.shields.held);
+        expect(s.current).toBeLessThanOrEqual(d.current);
+      }
+    });
+    it('approving a pending day never breaks a strict streak or moves its start later', () => {
+      const pats = ['ccccccpxcc', 'pccccccxcc', 'c'.repeat(7) + 'xp' + 'c'.repeat(6) + 'xc', 'cccpccccxpccccccxc'];
+      for (const p of pats) {
+        const before = run(p, true);
+        const after = run(p.replace(/p/g, 'c'), true);
+        expect(after.current).toBeGreaterThanOrEqual(before.current);
+        if (before.currentStart && after.currentStart) expect(after.currentStart <= before.currentStart).toBe(true);
+      }
+    });
+  });
+
+  describe('streak-pack thresholds', () => {
+    it('a shielded day does not count towards a pack', () => {
+      // 7 complete (pack 7), miss shielded, 6 more: 13 complete days, no 14 yet.
+      const r = run('ccccccc' + 'x' + 'cccccc', true);
+      expect(r.current).toBe(13);
+      expect(newStreakAwards(r, '2026-12-31', [{ threshold: 7, streakStart: '2026-11-01' }])).toEqual([]);
+      // The 14th complete day earns the 14-day pack, same streak start.
+      const r2 = run('ccccccc' + 'x' + 'ccccccc', true);
+      expect(r2.current).toBe(14);
+      expect(r2.currentStart).toBe('2026-11-01');
+      expect(newStreakAwards(r2, '2026-12-31', [{ threshold: 7, streakStart: '2026-11-01' }])).toEqual([14]);
+    });
+    it('a pack already awarded in the shielded streak is not given again', () => {
+      const r = run('c'.repeat(14) + 'x' + 'c'.repeat(3), true);
+      expect(r.currentStart).toBe('2026-11-01');
+      expect(
+        newStreakAwards(r, '2026-12-31', [
+          { threshold: 7, streakStart: '2026-11-01' },
+          { threshold: 14, streakStart: '2026-11-01' },
+        ]),
+      ).toEqual([]);
+    });
+    it('reaching 7 with a shield in between still needs 7 complete days', () => {
+      const r = run('c'.repeat(7) + 'x' + 'c'.repeat(7) + 'x' + 'c', true);
+      // 15 complete days, two misses (both shielded: 7th and 14th complete day earned them).
+      expect(r.current).toBe(15);
+      expect(r.shields.used).toEqual(['2026-11-08', '2026-11-16']);
+      expect(newStreakAwards(r, '2026-12-31', [])).toEqual([7, 14]);
+    });
+    it('the 30-day legendary pack needs 30 complete days, not 30 calendar days', () => {
+      const thirty = 'c'.repeat(14) + 'xx' + 'c'.repeat(14);
+      const r = run(thirty, true);
+      expect(r.current).toBe(28);
+      expect(newStreakAwards(r, '2026-12-31', [])).toEqual([7, 14]);
+    });
   });
 });

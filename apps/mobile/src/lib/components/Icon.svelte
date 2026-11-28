@@ -23,6 +23,7 @@
     chevron: 'M9 18l6-6-6-6',
     back: 'M15 18l-6-6 6-6',
     logout: 'M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9',
+    shield: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z',
     flame: 'M12 22c4.4 0 7-3 7-7 0-3-2-6-4-8 0 3-2 4-3 4 0-3-1-6-4-9 0 4-3 6-3 11 0 5 3 9 7 9z',
     bell: 'M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0',
     moon: 'M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z',
@@ -42,14 +43,15 @@
 </script>
 
 <script lang="ts">
-  let { name, size = 24, stroke = 2 }: { name: IconName; size?: number; stroke?: number } = $props();
+  // `filled` paints the inside too (e.g. a held shield vs an empty one).
+  let { name, size = 24, stroke = 2, filled = false }: { name: IconName; size?: number; stroke?: number; filled?: boolean } = $props();
 </script>
 
 <svg
   width={size}
   height={size}
   viewBox="0 0 24 24"
-  fill="none"
+  fill={filled ? 'currentColor' : 'none'}
   stroke="currentColor"
   stroke-width={stroke}
   stroke-linecap="round"

@@ -132,6 +132,26 @@ describe('streak', () => {
     expect(p.body.streak.longest).toBe(2);
   });
 
+  it('a shield ("Tarcza") saves the streak after 7 good days; the missed task stays overdue', async () => {
+    const { fam, ola } = await setup();
+    const task = await createTask(fam, [ola.id], { recurrence: { kind: 'daily' }, startDate: addDays(today(), -8), points: 20 });
+    await backfillDays(task.id, ola.id, fam.parentId, 8);
+    const before = (await call('GET', `/v1/members/${ola.id}/points`, { token: fam.parentToken })).body;
+    expect(before.streak.shields).toEqual({ held: 1, max: 2, progress: 1, every: 7, used: [] });
+    await env.DB.prepare('DELETE FROM completion WHERE occurrence_id = (SELECT id FROM occurrence WHERE task_id = ? AND date = ?)')
+      .bind(task.id, addDays(today(), -1))
+      .run();
+    const p = (await call('GET', `/v1/members/${ola.id}/points`, { token: ola.token })).body;
+    expect(p.streak.current).toBe(7); // the shielded day keeps the streak but is not counted
+    expect(p.streak.shields).toEqual({ held: 0, max: 2, progress: 0, every: 7, used: [addDays(today(), -1)] });
+    expect(p.balance).toBe(before.balance);
+    const overdue = (await call('GET', '/v1/agenda?overdue=1', { token: ola.token })).body.items.filter((i: any) => i.date < today());
+    expect(overdue.map((i: any) => i.date)).toEqual([addDays(today(), -1)]);
+    // The parent sees the same on the child's stats.
+    const s = (await call('GET', `/v1/members/${ola.id}/stats`, { token: fam.parentToken })).body;
+    expect(s.streak.shields.used).toEqual([addDays(today(), -1)]);
+  });
+
   describe('parent "Zrobione" for a past day counts on time (the parent vouches)', () => {
     /** Daily task with 3 good days, then yesterday's completion removed (overdue). */
     async function yesterdayOverdue() {
@@ -315,6 +335,46 @@ describe('streak packs', () => {
       .bind(ola.id)
       .first<any>();
     expect(leg.n).toBeGreaterThanOrEqual(1);
+  });
+});
+
+describe('streak packs and shields', () => {
+  /** n good days before today, with the day `missDaysAgo` ago missed. */
+  async function streakWithMiss(n: number, missDaysAgo: number) {
+    const { fam, ola } = await setup();
+    await seedPack(fam.familyId, { common: 30, rare: 8, legendary: 2 });
+    const task = await createTask(fam, [ola.id], { recurrence: { kind: 'daily' }, startDate: addDays(today(), -n) });
+    await backfillDays(task.id, ola.id, fam.parentId, n);
+    await env.DB.prepare('DELETE FROM completion WHERE occurrence_id = (SELECT id FROM occurrence WHERE task_id = ? AND date = ?)')
+      .bind(task.id, addDays(today(), -missDaysAgo))
+      .run();
+    // 7 was given during this streak.
+    await env.DB.prepare('INSERT INTO streak_award (id, member_id, threshold, streak_start, created_at) VALUES (?, ?, ?, ?, ?)')
+      .bind(crypto.randomUUID(), ola.id, 7, addDays(today(), -n), Date.now())
+      .run();
+    rewardRng.rng = seededRng(5);
+    return { fam, ola };
+  }
+
+  it('a shielded day does not count towards a pack: 14 calendar days, 13 complete, no pack', async () => {
+    const { fam, ola } = await streakWithMiss(13, 6);
+    const item = (await call('GET', '/v1/agenda', { token: ola.token })).body.items[0];
+    const r = await reportAndApprove(fam, ola, item.occurrenceId);
+    expect(r.body.drop.streakPack).toBeNull();
+    const p = (await call('GET', `/v1/members/${ola.id}/points`, { token: ola.token })).body;
+    expect(p.streak.current).toBe(13);
+    expect(p.streak.nextPack).toMatchObject({ threshold: 14, daysLeft: 1 });
+    expect(p.streak.shields.used).toEqual([addDays(today(), -6)]);
+  });
+
+  it('the 14th complete day across a shielded day gives the 14-day pack', async () => {
+    const { fam, ola } = await streakWithMiss(14, 7);
+    const item = (await call('GET', '/v1/agenda', { token: ola.token })).body.items[0];
+    const r = await reportAndApprove(fam, ola, item.occurrenceId);
+    expect(r.body.drop.streakPack).toEqual({ threshold: 14 });
+    const awards = await env.DB.prepare('SELECT threshold, streak_start FROM streak_award WHERE member_id = ? ORDER BY threshold').bind(ola.id).all<any>();
+    expect(awards.results.map((a: any) => a.threshold)).toEqual([7, 14]);
+    expect(awards.results[1].streak_start).toBe(addDays(today(), -14));
   });
 });
 

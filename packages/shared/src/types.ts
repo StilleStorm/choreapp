@@ -204,6 +204,21 @@ export interface StreakDto {
   longest: number;
   /** Next pack threshold and how many days are left. */
   nextPack: { threshold: number; daysLeft: number; rarity: 'rare' | 'legendary' };
+  /**
+   * "Tarcza": shields protecting the streak (see core/streak.ts). Optional
+   * only so a newer app keeps working against an older API.
+   */
+  shields?: StreakShieldsDto;
+}
+
+export interface StreakShieldsDto {
+  held: number;
+  max: number;
+  /** Complete days towards the next shield, out of `every`. */
+  progress: number;
+  every: number;
+  /** Days a shield saved the streak, newest first (at most 10). */
+  used: string[];
 }
 
 export interface PointsDto {

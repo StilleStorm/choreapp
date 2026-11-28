@@ -9,6 +9,7 @@
  *  - A rejected report counts only if re-reported before the deadline.
  *  - Shared "any one of you" tasks done on time by a sibling are neutral.
  *  - Days still in progress (something not yet due) neither count nor break.
+ *  - A held shield ("Tarcza", below) turns a failed day into a neutral one.
  */
 import type { LocalDate } from './date.js';
 import type { CompletionRecord } from './status.js';
@@ -83,36 +84,86 @@ export function dayResults(occurrences: readonly StreakOccurrence[], opts: Strea
   return out;
 }
 
+/**
+ * "Tarcza" (streak shield). Earned by keeping the streak going, used up
+ * automatically on a failed day so the streak survives it.
+ *
+ * Rules (decided by the parent):
+ *  - 1 shield for every SHIELD_EVERY complete days, at most SHIELD_MAX held.
+ *  - Progress counts complete days since the last earn or use, so a shield
+ *    has to be earned again in full after it is used: 2 days on / 1 day off
+ *    can never chain shields. A broken streak (failed day, no shield) also
+ *    resets progress. At the cap, progress stays at 0 (nothing to earn).
+ *  - A shield protects only the streak. The overdue task stays overdue and
+ *    points do not change; this module only decides whether the streak lives.
+ *  - A shielded day is NOT a complete day: it keeps the streak alive but
+ *    does not add to its length, so it never moves the child closer to a
+ *    streak pack (7/14/30...). Packs follow `current`, which counts complete
+ *    days only, so no pack is ever handed out for a shielded day.
+ *  - Empty and pending days never consume (or earn) a shield.
+ *  - Computed from history like the streak itself; nothing is stored.
+ *
+ * Strict vs display mode: shields are computed per mode from that mode's
+ * day results. Strict mode has the same failed days and only fewer complete
+ * days (unapproved reports are pending), so it never holds more shields than
+ * display mode. Approving a pending day can only add shields at every later
+ * point (the shield state is monotone in complete days), so a strict streak
+ * never gets broken by an approval and its start only moves earlier, which
+ * newStreakAwards already handles.
+ */
+export const SHIELD_EVERY = 7;
+export const SHIELD_MAX = 2;
+
+export interface ShieldState {
+  /** Shields held now, 0..SHIELD_MAX. */
+  held: number;
+  /** Complete days towards the next shield, 0..SHIELD_EVERY-1 (0 at the cap). */
+  progress: number;
+  /** Days a shield saved the streak, oldest first. */
+  used: LocalDate[];
+}
+
 export interface StreakSummary {
+  /** Complete days in the current streak (shielded days are not counted). */
   current: number;
   /** First day of the current streak, or null when it is 0. */
   currentStart: LocalDate | null;
   longest: number;
+  shields: ShieldState;
 }
 
 export function computeStreak(occurrences: readonly StreakOccurrence[], opts: StreakOptions): StreakSummary {
   const days = dayResults(occurrences, opts);
   const dates = [...days.keys()].sort();
 
-  let current = 0;
-  let currentStart: LocalDate | null = null;
-  for (let i = dates.length - 1; i >= 0; i--) {
-    const r = days.get(dates[i]!)!;
-    if (r === 'failed') break;
-    if (r === 'complete') {
-      current++;
-      currentStart = dates[i]!;
-    }
-  }
-
-  let longest = 0;
   let run = 0;
+  let runStart: LocalDate | null = null;
+  let longest = 0;
+  let held = 0;
+  let progress = 0;
+  const used: LocalDate[] = [];
   for (const d of dates) {
     const r = days.get(d)!;
-    if (r === 'failed') run = 0;
-    else if (r === 'complete') longest = Math.max(longest, ++run);
+    if (r === 'complete') {
+      if (run === 0) runStart = d;
+      longest = Math.max(longest, ++run);
+      if (held < SHIELD_MAX && ++progress >= SHIELD_EVERY) {
+        held++;
+        progress = 0;
+      }
+    } else if (r === 'failed') {
+      progress = 0;
+      if (held > 0) {
+        held--;
+        used.push(d);
+      } else {
+        run = 0;
+        runStart = null;
+      }
+    }
+    // 'empty' and 'pending' days change nothing.
   }
-  return { current, currentStart, longest: Math.max(longest, current) };
+  return { current: run, currentStart: runStart, longest, shields: { held, progress, used } };
 }
 
 // ---------------------------------------------------------------------------
@@ -146,7 +197,7 @@ export interface AwardedThreshold {
  * start date inside it.
  */
 export function newStreakAwards(
-  summary: StreakSummary,
+  summary: Pick<StreakSummary, 'current' | 'currentStart'>,
   today: LocalDate,
   awarded: readonly AwardedThreshold[],
 ): number[] {
