@@ -155,7 +155,7 @@ for (const album of ALBUMS) {
 // animal sets (Kacze rasy, Kurze rasy) have 11 album stickers each.
 // A sticker may name another album ("album" in the JSON): it then drops and
 // shows in that album (e.g. Zwierzaki) while staying in its set's pack, so
-// the licence row stays right. Kaczuszka and Kurka do this, with "drop": true
+// the licence row stays right. Kaczuszka and Kokoszka do this, with "drop": true
 // so they always drop like the rest of Zwierzaki's droppable stickers.
 // ---------------------------------------------------------------------------
 
