@@ -34,7 +34,7 @@
 
   $effect(() => {
     const t = page.url.searchParams.get('t');
-    if (t && !ref) void busy.run(() => inspect({ token: t }));
+    if (t && !ref) void busy.runSolo(() => inspect({ token: t }), 'code');
   });
 
   /** Too many wrong codes from this network (the whole household shares it): say how long to wait. */
@@ -56,7 +56,7 @@
   }
 
   /** Busy from opening the camera until the code is checked (no second scanner, no second request). */
-  const scan = () => busy.run(scanAndInspect);
+  const scan = () => busy.runSolo(scanAndInspect, 'scan');
   async function scanAndInspect() {
     error = '';
     try {
@@ -83,7 +83,7 @@
       error = 'Kod ma 6 cyfr.';
       return;
     }
-    void busy.run(() => inspect({ code: digits }));
+    void busy.runSolo(() => inspect({ code: digits }), 'code');
   }
 
   function redeem(e: SubmitEvent) {
@@ -138,7 +138,7 @@
       <p class="muted">Rodzic pokazuje kod QR i 6 cyfr w swojej aplikacji: Ustawienia → Dodaj dziecko.</p>
     {/if}
     {#if isNative}
-      <button class="btn primary block big" onclick={scan} use:pending={busy.on}>
+      <button class="btn primary block big" onclick={scan} use:pending={{ busy: busy.is('scan'), disabled: busy.on }}>
         <Icon name="qr" size={28} /> Zeskanuj kod QR
       </button>
       <p class="center muted small">albo wpisz kod</p>
@@ -154,7 +154,7 @@
         bind:value={code}
         aria-label="Kod z 6 cyfr"
       />
-      <button class="btn block" class:primary={!isNative} use:pending={busy.on}>Dalej</button>
+      <button class="btn block" class:primary={!isNative} use:pending={{ busy: busy.is('code'), disabled: busy.on }}>Dalej</button>
     </form>
   {:else}
     <div class="card family">

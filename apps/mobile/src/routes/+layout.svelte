@@ -7,6 +7,7 @@
   import { page } from '$app/state';
   import { installNativeHandlers } from '#lib/native.js';
   import BackNotice from '#lib/components/BackNotice.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import NoticeBanner from '#lib/components/NoticeBanner.svelte';
   import { setupPush } from '#lib/push.js';
   import { update } from '#lib/update.svelte.js';
@@ -53,7 +54,8 @@
   <NoticeBanner />
   <BackNotice />
 {:else}
-  <div class="splash" aria-busy="true"></div>
+  <!-- Session restore waits for /v1/me: on a slow server the duck shows after 300 ms. -->
+  <div class="splash"><BusyDuck /></div>
 {/if}
 
 <style>
@@ -61,5 +63,8 @@
     min-height: 100vh;
     min-height: 100dvh;
     background: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 </style>

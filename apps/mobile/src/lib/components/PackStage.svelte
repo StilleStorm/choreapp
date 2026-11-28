@@ -27,7 +27,7 @@
   /** The primary button: on to the next pack, or done. */
   /** Leaving the pack: one call to ondone, or a double tap would skip the next pack. */
   const leaving = new Busy();
-  const finish = (album: string | null) => !leaving.on && leaving.run(() => ondone(album), album ? 'album' : 'next');
+  const finish = (album: string | null) => leaving.runSolo(() => ondone(album), album ? 'album' : 'next');
   const primaryLabel = $derived(waiting > 0 ? `Następna paczka (${waiting})` : 'Super!');
 
   /** Layer geometry from packages/seed/booster-packs.py (720 px tall art). */

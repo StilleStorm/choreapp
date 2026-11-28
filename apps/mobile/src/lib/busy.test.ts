@@ -47,3 +47,21 @@ describe('Busy (double-submit guard)', () => {
     expect(busy.on).toBe(false);
   });
 });
+
+describe('Busy.runSolo', () => {
+  it('ignores a different button while another request is in flight', async () => {
+    const busy = new Busy();
+    const d = deferred();
+    const scan = vi.fn(() => d.promise);
+    const code = vi.fn(async () => {});
+    void busy.runSolo(scan, 'scan');
+    await busy.runSolo(code, 'code');
+    expect(code).not.toHaveBeenCalled();
+    expect(busy.is('scan')).toBe(true);
+    d.resolve();
+    await d.promise;
+    await Promise.resolve();
+    await busy.runSolo(code, 'code');
+    expect(code).toHaveBeenCalledTimes(1);
+  });
+});

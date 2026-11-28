@@ -36,4 +36,14 @@ export class Busy {
       this.#keys = untrack(() => this.#keys.filter((k) => k !== key));
     }
   }
+
+  /**
+   * Like run(), but ignored while anything else is in flight too: for
+   * buttons on one screen that must not overlap (scan vs. code). The duck
+   * goes on the tapped one via is(key); the others are just disabled.
+   */
+  async runSolo<T>(fn: () => Promise<T> | T, key: string): Promise<T | undefined> {
+    if (untrack(() => this.#keys.length > 0)) return undefined;
+    return this.run(fn, key);
+  }
 }
