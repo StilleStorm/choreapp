@@ -35,6 +35,7 @@ const MESSAGES: Record<string, string> = {
   empty_image: 'Zdjęcie jest puste.',
   image_too_large: 'Zdjęcie jest za duże.',
   item_not_owned: 'Tego jeszcze nie masz w kolekcji.',
+  album_not_found: 'Tego albumu już nie ma.',
   bad_signature: 'Link do pliku wygasł.',
   // Tasks and reviews
   invalid_recurrence: 'Sprawdź ustawienia powtarzania.',

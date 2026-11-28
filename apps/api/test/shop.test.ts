@@ -378,6 +378,75 @@ describe('collection', () => {
   });
 });
 
+describe('favourite album', () => {
+  const favorite = (token: string, album: string | null) => call('PUT', '/v1/me/favorite-album', { token, json: { album } });
+  const collectionFav = async (token: string) => (await call('GET', '/v1/members/me/collection', { token })).body.favoriteAlbum;
+
+  it('migration 0016 adds a nullable member.favorite_album', async () => {
+    const cols = await env.DB.prepare('PRAGMA table_info(member)').all<{ name: string; notnull: number; dflt_value: unknown }>();
+    expect(cols.results.find((c) => c.name === 'favorite_album')).toMatchObject({ notnull: 0, dflt_value: null });
+    const { ola } = await setup();
+    expect(await collectionFav(ola.token)).toBeNull();
+  });
+
+  it('a child marks one album as favourite, switches it and clears it', async () => {
+    const { ola, kuba } = await setup();
+    const a = `Ulubiony-${crypto.randomUUID()}`;
+    const b = `Drugi-${crypto.randomUUID()}`;
+    await builtInPack([
+      { rarity: 'common', price: null, album: a },
+      { rarity: 'common', price: null, album: b },
+    ]);
+    const r = await favorite(ola.token, a);
+    expect(r.status).toBe(200);
+    expect(r.body).toEqual({ favoriteAlbum: a });
+    expect(await collectionFav(ola.token)).toBe(a);
+    // Exactly one: picking another replaces it. Siblings keep their own.
+    await favorite(ola.token, b);
+    expect(await collectionFav(ola.token)).toBe(b);
+    expect(await collectionFav(kuba.token)).toBeNull();
+    expect((await favorite(ola.token, null)).body).toEqual({ favoriteAlbum: null });
+    expect(await collectionFav(ola.token)).toBeNull();
+  });
+
+  it('only an album of the child’s own collection; only children', async () => {
+    const { fam, ola } = await setup();
+    expect((await favorite(ola.token, 'Nie ma takiego albumu')).status).toBe(404);
+    expect((await favorite(ola.token, '')).status).toBe(400);
+    // Another family's private pack is not in this child's collection.
+    const other = await registerFamily('Inni');
+    const album = `Prywatny-${crypto.randomUUID()}`;
+    const packId = crypto.randomUUID();
+    await env.DB.prepare("INSERT INTO pack (id, family_id, name, source, license, active, created_at) VALUES (?, ?, 'P', 'własne', 'private', 1, ?)")
+      .bind(packId, other.familyId, Date.now())
+      .run();
+    await env.DB.prepare("INSERT INTO item (id, pack_id, kind, name, album, rarity, image_key, price, droppable) VALUES (?, ?, 'sticker', 'X', ?, 'common', 'k', 0, 1)")
+      .bind(crypto.randomUUID(), packId, album)
+      .run();
+    expect((await favorite(ola.token, album)).status).toBe(404);
+    expect((await call('PUT', '/v1/me/favorite-album', { token: fam.parentToken, json: { album: 'Zwierzaki' } })).status).toBe(403);
+  });
+
+  it('an album that disappears is quietly no favourite; an owned one stays', async () => {
+    const { fam, ola } = await setup();
+    const gone = `Znika-${crypto.randomUUID()}`;
+    const kept = `Zostaje-${crypto.randomUUID()}`;
+    const p1 = await builtInPack([{ rarity: 'common', price: null, album: gone }]);
+    const p2 = await builtInPack([{ rarity: 'common', price: null, album: kept }]);
+    await favorite(ola.token, gone);
+    await call('PATCH', `/v1/packs/${p1.packId}`, { token: fam.parentToken, json: { active: false } });
+    expect(await collectionFav(ola.token)).toBeNull();
+    expect((await favorite(ola.token, gone)).status).toBe(404);
+    // An owned sticker keeps its album in the collection even with the pack off.
+    await env.DB.prepare("INSERT INTO member_item (id, member_id, item_id, acquired_at, how) VALUES (?, ?, ?, ?, 'drop')")
+      .bind(crypto.randomUUID(), ola.id, p2.ids[0], Date.now())
+      .run();
+    await call('PATCH', `/v1/packs/${p2.packId}`, { token: fam.parentToken, json: { active: false } });
+    expect((await favorite(ola.token, kept)).status).toBe(200);
+    expect(await collectionFav(ola.token)).toBe(kept);
+  });
+});
+
 describe('packs panel', () => {
   it('lists built-in packs with source and licence; a family can switch one off just for itself', async () => {
     const { fam } = await setup();

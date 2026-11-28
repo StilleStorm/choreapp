@@ -109,6 +109,11 @@ export const appearanceBody = z.object({
   frameItemId: id.nullable(),
 });
 
+/** The child's favourite sticker album (an album name from the collection); null clears it. */
+export const favoriteAlbumBody = z.object({
+  album: z.string().min(1).max(100).nullable(),
+});
+
 export const updateFamilyBody = z.object({
   name: name.optional(),
   timezone: timeZone.optional(),

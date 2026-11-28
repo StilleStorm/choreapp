@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { capitalize, dayMonth, deviceStatus, devices, longDate, parentAccusative, plural, points, relativeDay } from './format.js';
+import { capitalize, dayMonth, deviceStatus, devices, longDate, parentAccusative, plural, points, relativeDay, streakHint } from './format.js';
 
 describe('Polish formatting', () => {
   it('plural forms', () => {
@@ -8,6 +8,17 @@ describe('Polish formatting', () => {
       '21 punktów', '22 punkty', '25 punktów', '112 punktów', '122 punkty',
     ]);
     expect(plural(0, 'zadanie', 'zadania', 'zadań')).toBe('zadań');
+  });
+
+  it('streak hint: tasks left today', () => {
+    expect(streakHint(0)).toBe('');
+    expect(streakHint(-1)).toBe('');
+    expect(streakHint(1)).toBe('Dzisiaj zostało jeszcze 1 zadanie. Zrób je, a seria urośnie!');
+    expect(streakHint(2)).toBe('Dzisiaj zostały jeszcze 2 zadania. Zrób je, a seria urośnie!');
+    expect(streakHint(4)).toBe('Dzisiaj zostały jeszcze 4 zadania. Zrób je, a seria urośnie!');
+    expect(streakHint(5)).toBe('Dzisiaj zostało jeszcze 5 zadań. Zrób je, a seria urośnie!');
+    expect(streakHint(12)).toBe('Dzisiaj zostało jeszcze 12 zadań. Zrób je, a seria urośnie!');
+    expect(streakHint(22)).toBe('Dzisiaj zostały jeszcze 22 zadania. Zrób je, a seria urośnie!');
   });
 
   it('device counts', () => {

@@ -1,5 +1,5 @@
 /** Points, streak and statistics per child. */
-import { localDateAt, computeStreak } from '@choreapp/core';
+import { localDateAt, computeStreak, tasksLeftToday } from '@choreapp/core';
 import { bonusBody, type BonusResultDto, type PointsDto, type StatsDto } from '@choreapp/shared';
 import { Hono } from 'hono';
 import type { AppBindings, Env, AuthInfo } from '../env.js';
@@ -33,10 +33,11 @@ export const points = new Hono<AppBindings>()
       ledger(c.env.DB, memberId),
       loadHistory(c.env.DB, family, memberId, today),
     ]);
+    const occs = streakOccurrences(history);
     const dto: PointsDto = {
       balance: b.balance,
       earnedTotal: b.earned,
-      streak: streakDto(computeStreak(streakOccurrences(history), { now })),
+      streak: { ...streakDto(computeStreak(occs, { now })), todayLeft: tasksLeftToday(occs, today, now) },
       ledger: entries,
     };
     return c.json(dto);

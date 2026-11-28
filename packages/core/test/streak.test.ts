@@ -10,6 +10,7 @@ import {
   SHIELD_EVERY,
   SHIELD_MAX,
   streakThresholdsUpTo,
+  tasksLeftToday,
 } from '../src/streak.js';
 
 const WAW = 'Europe/Warsaw';
@@ -379,5 +380,42 @@ describe('streak shield (Tarcza)', () => {
       expect(r.current).toBe(28);
       expect(newStreakAwards(r, '2026-12-31', [])).toEqual([7, 14]);
     });
+  });
+});
+
+describe('tasks left today (streak hint)', () => {
+  const today = '2026-11-24';
+  const now = at(today, '12:00');
+
+  it('counts open tasks of today only', () => {
+    const occs = [
+      occ('2026-11-23', [done('2026-11-23')]),
+      occ(today),
+      occ(today),
+      occ(today, [done(today, '10:00')]),
+      occ('2026-11-25'),
+    ];
+    expect(tasksLeftToday(occs, today, now)).toBe(2);
+  });
+
+  it('a report waiting for review counts as done; a rejected one is still open', () => {
+    const occs = [occ(today, [done(today, '10:00', 'reported')]), occ(today, [done(today, '10:00', 'rejected')])];
+    expect(tasksLeftToday(occs, today, now)).toBe(1);
+  });
+
+  it('is 0 when today has no tasks or everything is done', () => {
+    expect(tasksLeftToday([], today, now)).toBe(0);
+    expect(tasksLeftToday([occ(today, [done(today, '10:00')])], today, now)).toBe(0);
+  });
+
+  it('ignores cancelled tasks and shared tasks a sibling already did', () => {
+    const sib: CompletionRecord = { memberId: 'sib', status: 'approved', reportedAt: at(today, '09:00') };
+    const occs = [occ(today, [], { cancelled: true }), occ(today, [], { sharedMode: 'any', others: [sib] }), occ(today)];
+    expect(tasksLeftToday(occs, today, now)).toBe(1);
+  });
+
+  it('is 0 once a task of today went overdue (the streak cannot grow today)', () => {
+    const occs = [occ(today, [], { dueTime: '08:00' }), occ(today)];
+    expect(tasksLeftToday(occs, today, now)).toBe(0);
   });
 });
