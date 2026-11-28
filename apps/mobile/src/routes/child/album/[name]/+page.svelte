@@ -7,7 +7,9 @@
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
+  import Icon from '#lib/components/Icon.svelte';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { RARITY_LABEL } from '#lib/rarity.js';
 
   let album = $state<AlbumDto | null>(null);
@@ -19,10 +21,31 @@
     const name = decodeURIComponent(page.params.name!);
     api
       .get<CollectionDto>('/v1/members/me/collection')
-      .then((c) => (album = c.albums.find((a) => a.name === name) ?? null))
+      .then((c) => {
+        album = c.albums.find((a) => a.name === name) ?? null;
+        favorite = !!album && c.favoriteAlbum === album.name;
+      })
       .catch((e) => (error = errorMessage(e)))
       .finally(() => (loaded = true));
   });
+
+  // "Ulubiony": exactly one album lies next to the avatar on the profile.
+  let favorite = $state(false);
+  let favBusy = $state(false);
+  let favError = $state('');
+  async function toggleFavorite() {
+    if (!album || favBusy) return;
+    favBusy = true;
+    favError = '';
+    try {
+      const r = await api.put<{ favoriteAlbum: string | null }>('/v1/me/favorite-album', { album: favorite ? null : album.name });
+      favorite = r.favoriteAlbum === album.name;
+    } catch (e) {
+      favError = errorMessage(e);
+    } finally {
+      favBusy = false;
+    }
+  }
 
   const shown = $derived(
     (album?.items ?? []).filter((i) => (filter === 'owned' ? i.owned : filter === 'missing' ? !i.owned : true)),
@@ -66,6 +89,11 @@
       <span class="muted small">{toGoText(album.owned, album.total)}</span>
     </div>
     <p class="muted small">Brakujące wypadają za zadania, część kupisz w Sklepie.</p>
+    <button class="chip fav" aria-pressed={favorite} onclick={toggleFavorite} use:pending={favBusy}>
+      <Icon name="star" size={18} filled={favorite} />
+      {favorite ? 'Mój ulubiony album' : 'Ustaw jako ulubiony'}
+    </button>
+    {#if favError}<div class="error-box" role="alert">{favError}</div>{/if}
     <div class="segmented">
       <button aria-pressed={filter === 'all'} onclick={() => (filter = 'all')}>Wszystkie</button>
       <button aria-pressed={filter === 'owned'} onclick={() => (filter = 'owned')}>Mam</button>
@@ -105,6 +133,9 @@
 </main>
 
 <style>
+  .fav {
+    align-self: flex-start;
+  }
   .top {
     display: flex;
     align-items: center;

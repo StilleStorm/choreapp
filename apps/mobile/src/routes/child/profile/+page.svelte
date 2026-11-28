@@ -4,6 +4,7 @@
   import { goto } from '$app/navigation';
   import type { Home } from '#lib/homes.js';
   import { api } from '#lib/api.js';
+  import AlbumBook from '#lib/components/AlbumBook.svelte';
   import AlbumShelf from '#lib/components/AlbumShelf.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Avatar from '#lib/components/Avatar.svelte';
@@ -39,6 +40,8 @@
   const totals = $derived(
     (collection?.albums ?? []).reduce((acc, a) => ({ owned: acc.owned + a.owned, total: acc.total + a.total }), { owned: 0, total: 0 }),
   );
+  // A favourite whose album is gone is just not shown (the API already drops it).
+  const favorite = $derived(collection?.albums.find((a) => a.name === collection?.favoriteAlbum) ?? null);
   const ownedAvatars = $derived((collection?.avatars ?? []).filter((a) => a.owned));
   const ownedFrames = $derived((collection?.frames ?? []).filter((f) => f.owned));
 
@@ -128,9 +131,16 @@
     </div>
   {/if}
   <section class="profile-head">
-    <button class="avatar-btn" onclick={() => (lookOpen = true)} aria-label="Zmień wygląd">
-      <Avatar name={me.name} url={me.avatarUrl} frameUrl={me.frameUrl} size={112} />
-    </button>
+    <div class="hero">
+      <span></span>
+      <button class="avatar-btn" onclick={() => (lookOpen = true)} aria-label="Zmień wygląd">
+        <Avatar name={me.name} url={me.avatarUrl} frameUrl={me.frameUrl} size={112} />
+      </button>
+      {#if favorite}
+        <!-- The favourite album lies next to the avatar, nudged at its top-left corner. -->
+        <div class="favorite"><AlbumBook album={favorite} tone="c1" label="Ulubiony album " /></div>
+      {/if}
+    </div>
     <h1>{me.name}</h1>
     <div class="inline">
       <button class="btn small" onclick={openEdit}><Icon name="edit" size={18} /> Nazwa</button>
@@ -250,6 +260,27 @@
     align-items: center;
     gap: 10px;
     padding-top: 8px;
+  }
+  /* Avatar centred; the favourite album in the right-hand column. */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: end;
+    width: 100%;
+  }
+  .favorite {
+    width: 84px;
+    max-width: 100%;
+    margin-bottom: 14px;
+    justify-self: start;
+    /* Pushed with a finger at the top-left corner, the bottom-right one stays put. */
+    transform: rotate(9deg);
+    transform-origin: bottom right;
+  }
+  .favorite :global(.book),
+  .favorite :global(.book.done) {
+    min-height: 128px;
+    padding-top: 18px;
   }
   .avatar-btn {
     appearance: none;

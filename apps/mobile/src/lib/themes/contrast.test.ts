@@ -58,13 +58,13 @@ export const PAIRS: Pair[] = [
   // Surfaces with their own text (plain buttons, fields, chips, tiles)
   ...own('text', 'surface-2', '.btn ("Nazwa", "Awatar i ramka"), .pick, .icon-cell, week .cell'),
   ...own('muted', 'surface-2', '.badge, .segmented, TaskCard .status.sibling'),
-  ...own('text', 'surface', 'inputs, .chip, .segmented [aria-pressed], TaskForm .day, PackStage .why, shop .cell, points .balance .btn'),
+  ...own('text', 'surface', 'inputs, .chip (album "Ustaw jako ulubiony"), .segmented [aria-pressed], TaskForm .day, PackStage .why, shop .cell, points .balance .btn'),
   ...own('points', 'surface', 'shop .cell .price'),
   ...own('muted', 'surface', 'shop .cell .price.short, .no-frame'),
   ...own('success', 'surface', 'shop .cell .owned'),
   ...own('surface', 'text', 'BackNotice (inverted)'),
   ...own('text', 'accent-soft', '.info-box (ShieldSavedNotice, points .streak-hint), .pick/.icon-cell [aria-pressed], .home-pick current'),
-  ...own('accent-ink', 'accent-soft', '.badge.accent (parent "Tarcza uratowała serię"), .chip [aria-pressed], ShieldSavedNotice icon, points .streak-hint flame'),
+  ...own('accent-ink', 'accent-soft', '.badge.accent (parent "Tarcza uratowała serię"), .chip [aria-pressed] (album "Mój ulubiony album"), ShieldSavedNotice icon, points .streak-hint flame'),
   ...own('danger', 'danger-soft', '.badge.danger, .error-box, .btn.danger, week .has-overdue'),
   ...own('success', 'success-soft', '.badge.success, TaskCard .status.done, InviteSheet .tick'),
   ...own('warning', 'warning-soft', '.badge.warning, TaskCard .rejection/.status.waiting'),
@@ -75,7 +75,7 @@ export const PAIRS: Pair[] = [
   ...own('success-text', 'success', '.btn.success ("Tak, zrobione", "Wydane")'),
   ...own('danger-text', 'danger', 'tab bar .dot, album .cell.new counter (bold, tiny)', LARGE),
   { ctx: 'page', fg: 'tabbar-text', bg: 'tabbar-bg', min: BODY, where: '.tabbar a' },
-  // Sticker album: profile shelf (AlbumShelf.svelte) and display case (album/[name]).
+  // Sticker album: profile shelf and favourite album (AlbumBook.svelte) and display case (album/[name]).
   // The books and plates sit straight on the page, never inside a .card.
   { ctx: 'page', fg: 'text', bg: 'surface', min: BODY, where: 'album .plate name plate, book .ribbon "7/10"' },
   { ctx: 'page', fg: 'muted', bg: 'surface', min: BODY, where: 'album .plate.missing "???"' },
