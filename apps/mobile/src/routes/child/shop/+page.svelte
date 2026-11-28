@@ -209,7 +209,8 @@
     appearance: none;
     border: var(--card-border, 0);
     font: inherit;
-    color: inherit;
+    /* A card: its own --text (themes give cards their own text colours). */
+    color: var(--text);
     display: flex;
     flex-direction: column;
     align-items: center;

@@ -53,7 +53,8 @@
     display: flex;
     align-items: center;
     gap: 14px;
-    color: inherit;
+    /* A card: its own --text (themes give cards their own text colours). */
+    color: var(--text);
     text-decoration: none;
   }
   .grow {

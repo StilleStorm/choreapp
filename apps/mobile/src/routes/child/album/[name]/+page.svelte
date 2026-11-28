@@ -65,7 +65,7 @@
     top: -6px;
     right: 2px;
     background: var(--danger);
-    color: #fff;
+    color: var(--danger-text);
     font-size: 0.65rem;
     font-weight: 800;
     border-radius: 999px;

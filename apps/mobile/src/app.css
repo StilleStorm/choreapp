@@ -14,12 +14,16 @@
   --accent: #3858e9;
   --accent-text: #ffffff;
   --accent-soft: #e6ebfd;
+  /* The accent as text (links, ghost buttons, accent badges); themes adjust it to stay readable. */
+  --accent-ink: #3858e9;
   --success: #1c7c4a;
   --success-soft: #e2f4ea;
+  --success-text: #ffffff;
   --warning: #9a5b00;
   --warning-soft: #fdf0d9;
   --danger: #c22b2b;
   --danger-soft: #fbe5e5;
+  --danger-text: #ffffff;
   --radius: 14px;
   --radius-sm: 10px;
   --shadow: 0 1px 2px rgb(16 24 40 / 6%), 0 1px 3px rgb(16 24 40 / 10%);
@@ -71,7 +75,7 @@ p {
   margin: 0;
 }
 a {
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 img {
@@ -220,11 +224,11 @@ img {
 }
 .btn.success {
   background: var(--success);
-  color: #fff;
+  color: var(--success-text);
 }
 .btn.ghost {
   background: transparent;
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .btn.small {
   min-height: 36px;
@@ -343,7 +347,7 @@ select:focus {
 .chip[aria-pressed='true'] {
   border-color: var(--accent);
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 .error-box {
@@ -387,7 +391,7 @@ select:focus {
 }
 .badge.accent {
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 /* Tab bar ------------------------------------------------------------------ */
@@ -422,9 +426,10 @@ select:focus {
   color: var(--tabbar-active-text, var(--accent));
 }
 [data-theme] .tabbar a[aria-current='page'] {
-  color: var(--text);
+  color: var(--tabbar-active-text);
 }
 [data-theme] .tabbar a[aria-current='page'] svg {
+  color: var(--tabbar-active-ink);
   background: var(--tabbar-active, transparent);
   border-radius: 12px;
   padding: 2px 10px;
@@ -438,7 +443,7 @@ select:focus {
   height: 18px;
   border-radius: 9px;
   background: var(--danger);
-  color: #fff;
+  color: var(--danger-text);
   font-size: 0.7rem;
   display: flex;
   align-items: center;
