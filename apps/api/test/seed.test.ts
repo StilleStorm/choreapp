@@ -38,9 +38,10 @@ describe('built-in seed: names', () => {
     for (const l of env.TEST_BUILTIN_SEED.split('\n')) {
       const m = /^INSERT INTO item \(id, pack_id, kind, name, album,[^)]*\) VALUES \('([^']+)', '[^']+', 'sticker', '([^']+)', '([^']+)'/.exec(l);
       if (!m) continue;
-      const key = `${m[3]} / ${m[2]}`;
-      expect(seen.get(key), `${key}: ${seen.get(key)} and ${m[1]}`).toBeUndefined();
-      seen.set(key, m[1]);
+      const [, id = '', name, album] = m;
+      const key = `${album} / ${name}`;
+      expect(seen.get(key), `${key}: ${seen.get(key)} and ${id}`).toBeUndefined();
+      seen.set(key, id);
     }
     expect(seen.size).toBeGreaterThan(100);
   });
