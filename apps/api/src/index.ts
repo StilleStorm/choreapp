@@ -13,6 +13,7 @@ import { points } from './routes/points.js';
 import { reviews } from './routes/reviews.js';
 import { shop } from './routes/shop.js';
 import { tasks } from './routes/tasks.js';
+import { templates } from './routes/templates.js';
 import { runCron } from './services/cron.js';
 
 export const app = new Hono<AppBindings>();
@@ -28,7 +29,7 @@ app.route('/', pages);
 
 // Everything mounted on `authed` requires a session. Public routes are
 // registered first so they answer before the auth middleware runs.
-const authed = new Hono<AppBindings>().use(requireAuth).route('/', invites).route('/', account).route('/', tasks).route('/', reviews).route('/', points).route('/', shop).route('/', appRelease);
+const authed = new Hono<AppBindings>().use(requireAuth).route('/', invites).route('/', account).route('/', tasks).route('/', templates).route('/', reviews).route('/', points).route('/', shop).route('/', appRelease);
 
 const v1 = new Hono<AppBindings>()
   .route('/', files)
