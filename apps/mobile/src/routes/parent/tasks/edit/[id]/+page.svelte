@@ -109,6 +109,6 @@
     flex: 1;
   }
   .danger-text {
-    color: var(--danger-text, var(--danger));
+    color: var(--danger);
   }
 </style>

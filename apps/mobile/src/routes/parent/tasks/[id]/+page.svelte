@@ -103,34 +103,34 @@
     {#if tpl.activeSeries.length > 0}
       <section class="section">
         <h2 class="section-title">Aktywne serie</h2>
-        <div class="list">
+        <div class="stack">
           {#each tpl.activeSeries as s (s.id)}
-            <div class="row series">
-              <span class="avatars">
-                {#each s.assignees as id (id)}
-                  {@const m = session.member(id)}
-                  {#if m}<Avatar name={m.name} url={m.avatarUrl} size={28} />{/if}
-                {/each}
-              </span>
-              <span class="grow">
-                <span class="title">{names(s.assignees)}</span>
-                <span class="meta">{s.recurrenceText}{s.dueTime ? ` · do ${s.dueTime}` : ''} · {s.points} pkt</span>
-              </span>
-            </div>
-            {#if stopping === s.id}
-              <div class="card stack">
+            <div class="card stack series">
+              <div class="series-head">
+                <span class="avatars">
+                  {#each s.assignees as id (id)}
+                    {@const m = session.member(id)}
+                    {#if m}<Avatar name={m.name} url={m.avatarUrl} size={32} />{/if}
+                  {/each}
+                </span>
+                <span class="grow">
+                  <span class="title">{names(s.assignees)}</span>
+                  <span class="muted small">{s.recurrenceText}{s.dueTime ? ` · do ${s.dueTime}` : ''} · {s.points} pkt</span>
+                </span>
+              </div>
+              {#if stopping === s.id}
                 <p>Zatrzymać tę serię od jutra? Dzisiejsze i wcześniejsze zadania zostają.</p>
                 <div class="inline">
-                  <button class="btn grow" onclick={() => (stopping = null)}>Anuluj</button>
-                  <button class="btn danger grow" use:pending={busy.on} onclick={() => stop(s)}>Zatrzymaj</button>
+                  <button class="btn small grow" onclick={() => (stopping = null)}>Anuluj</button>
+                  <button class="btn small danger grow" use:pending={busy.on} onclick={() => stop(s)}>Zatrzymaj</button>
                 </div>
-              </div>
-            {:else}
-              <div class="inline series-actions">
-                <a class="btn small grow" href="/parent/tasks/edit/{s.id}?back={encodeURIComponent(`/parent/tasks/${tpl.id}`)}"><Icon name="edit" size={18} /> Zmień</a>
-                <button class="btn small grow" onclick={() => (stopping = s.id)}>Zatrzymaj</button>
-              </div>
-            {/if}
+              {:else}
+                <div class="inline">
+                  <a class="btn small grow" href="/parent/tasks/edit/{s.id}?back={encodeURIComponent(`/parent/tasks/${tpl.id}`)}"><Icon name="edit" size={18} /> Zmień</a>
+                  <button class="btn small grow" onclick={() => (stopping = s.id)}>Zatrzymaj</button>
+                </div>
+              {/if}
+            </div>
           {/each}
         </div>
       </section>
@@ -192,12 +192,14 @@
   .title {
     font-weight: 700;
   }
-  .series .grow {
+  .series-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .series-head .grow {
     display: flex;
     flex-direction: column;
-  }
-  .series-actions {
-    margin: 4px 0 10px;
   }
   .avatars {
     display: flex;
@@ -206,6 +208,6 @@
     margin-left: -8px;
   }
   .danger-text {
-    color: var(--danger-text, var(--danger));
+    color: var(--danger);
   }
 </style>
