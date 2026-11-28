@@ -287,6 +287,34 @@ describe('editing and deleting one day', () => {
     expect(row?.cancelled_at).not.toBeNull();
   });
 
+  it('a series change reaches siblings on days changed "only for Ola"; Ola stays out', async () => {
+    const { fam, ola, zosia } = await setup();
+    const t = await newTemplate(fam);
+    await assign(fam, t.body.id, [ola.id, zosia.id]);
+    const d2 = addDays(today(), 2);
+    const d3 = addDays(today(), 3);
+    const occ2 = (await agenda(fam.parentToken, d2))[0];
+    await call('PATCH', `/v1/occurrences/${occ2.occurrenceId}`, { token: fam.parentToken, json: { memberIds: [ola.id], title: 'Dla Oli', icon: 'tooth', points: 20 } });
+    const occ3 = (await agenda(fam.parentToken, d3))[0];
+    await call('DELETE', `/v1/occurrences/${occ3.occurrenceId}?member=${zosia.id}`, { token: fam.parentToken });
+
+    const patch = { title: 'Umyj zęby', icon: 'tooth', recurrence: { kind: 'daily' }, points: 10, dueTime: '20:00', defaultAssignees: [], applyToSeries: true };
+    expect((await call('PATCH', `/v1/templates/${t.body.id}`, { token: fam.parentToken, json: patch })).status).toBe(200);
+    const pts = async (token: string, day: string) => (await agenda(token, day)).map((i) => [i.title, i.points]);
+    expect(await pts(zosia.token, d2)).toEqual([['Umyj zęby', 10]]);
+    expect(await pts(ola.token, d2)).toEqual([['Dla Oli', 20]]);
+    expect(await pts(ola.token, d3)).toEqual([['Umyj zęby', 10]]);
+    expect(await pts(zosia.token, d3)).toEqual([]);
+
+    // A rule without that weekday drops the kept day for the sibling too.
+    const dow = (d: string) => ((new Date(d + 'T12:00:00Z').getUTCDay() + 6) % 7) + 1; // 1 = Monday
+    const others = [1, 2, 3, 4, 5, 6, 7].filter((n) => n !== dow(d3));
+    const r = await call('PATCH', `/v1/templates/${t.body.id}`, { token: fam.parentToken, json: { ...patch, recurrence: { kind: 'weekly', interval: 1, days: others } } });
+    expect(r.status).toBe(200);
+    expect(await agenda(ola.token, d3)).toEqual([]);
+    expect(await pts(ola.token, d2)).toEqual([['Dla Oli', 20]]);
+  });
+
   it('deleting a day with an approved sibling takes out only the unfinished child', async () => {
     const { fam, ola, zosia } = await setup();
     const t = await newTemplate(fam);
