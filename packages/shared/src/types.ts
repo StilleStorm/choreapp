@@ -105,6 +105,8 @@ export interface TaskDto {
   recurrenceText: string;
   assignees: string[];
   nextDate: LocalDate | null;
+  /** A one-off task someone has already reported: it can't be edited, only assigned again (POST /tasks/:id/reassign). */
+  hasHistory: boolean;
 }
 
 export interface AgendaChildDto {

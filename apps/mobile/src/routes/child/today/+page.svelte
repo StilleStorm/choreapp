@@ -75,7 +75,10 @@
 
 <main class="screen child-today">
   <header class="hello">
-    <Avatar name={me.name} url={me.avatarUrl} frameUrl={me.frameUrl} size={56} />
+    <!-- A second way to the profile (the tab stays); 56px is already a big enough touch target. -->
+    <a class="me-link" href="/child/profile" aria-label="Mój profil">
+      <Avatar name={me.name} url={me.avatarUrl} frameUrl={me.frameUrl} size={56} />
+    </a>
     <div>
       <h1>Cześć, {me.name}!</h1>
       <p class="sub">{longDate(today)}</p>
@@ -128,6 +131,14 @@
     display: flex;
     align-items: center;
     gap: 12px;
+  }
+  .me-link {
+    display: flex;
+    flex-shrink: 0;
+    min-width: 48px;
+    min-height: 48px;
+    color: inherit;
+    text-decoration: none;
   }
   .hello .sub {
     color: var(--muted);

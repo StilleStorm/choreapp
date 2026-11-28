@@ -41,7 +41,7 @@ const OCC_SELECT = `
 /** Occurrences before `before` that some assigned child has not finished. */
 const OPEN_PAST = `
   ${OCC_SELECT}
-   WHERE t.family_id = ? AND o.date < ? AND o.cancelled_at IS NULL
+   WHERE t.family_id = ? AND o.date < ? AND o.cancelled_at IS NULL AND t.archived_at IS NULL
      AND (
        (t.shared_mode = 'any' AND NOT EXISTS (
           SELECT 1 FROM completion c WHERE c.occurrence_id = o.id AND c.status = 'approved'))

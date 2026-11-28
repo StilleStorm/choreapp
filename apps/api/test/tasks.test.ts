@@ -257,6 +257,95 @@ describe('editing a series changes only the future', () => {
   });
 });
 
+describe('"Zleć ponownie" for a finished one-off task', () => {
+  const opId = () => crypto.randomUUID();
+
+  async function doneOneOff() {
+    const { fam, ola, kuba } = await setup();
+    const created = await task(fam, [ola.id], { points: 20 });
+    const occ = (await agenda(ola.token)).items[0];
+    const rep = await call('POST', `/v1/occurrences/${occ.occurrenceId}/report`, { token: ola.token, json: { clientOpId: opId() } });
+    expect((await call('POST', `/v1/completions/${rep.body.completionId}/approve`, { token: fam.parentToken })).status).toBe(200);
+    return { fam, ola, kuba, created: created.body };
+  }
+
+  const again = (fam: Family, id: string, extra: Record<string, unknown> = {}) =>
+    call('POST', `/v1/tasks/${id}/reassign`, {
+      token: fam.parentToken,
+      json: { title: 'Posprzątaj pokój', icon: 'broom', assignees: [], startDate: addDays(today(), 2), recurrence: { kind: 'once' }, points: 20, ...extra },
+    });
+
+  it('the edit is refused with task_has_history and the task says it has history', async () => {
+    const { fam, ola, created } = await doneOneOff();
+    const r = await call('PATCH', `/v1/tasks/${created.id}`, {
+      token: fam.parentToken,
+      json: { title: 'X', icon: 'broom', assignees: [ola.id], startDate: today(), recurrence: { kind: 'once' } },
+    });
+    expect(r.status).toBe(409);
+    expect(r.body.error).toBe('task_has_history');
+    expect(r.body.message).toMatch(/zrobione/);
+    expect((await call('GET', `/v1/tasks/${created.id}`, { token: fam.parentToken })).body.hasHistory).toBe(true);
+    const fresh = await task(fam, [ola.id], { title: 'Nowe' });
+    expect(fresh.body.hasHistory).toBe(false);
+  });
+
+  it('keeps history and points, shows one item in the list and a new task for the child', async () => {
+    const { fam, ola, kuba, created } = await doneOneOff();
+    const pointsBefore = (await call('GET', '/v1/members/me/points', { token: ola.token })).body;
+    const historyBefore = (await call('GET', `/v1/members/${ola.id}/stats`, { token: fam.parentToken })).body.history;
+    expect(historyBefore).toEqual([expect.objectContaining({ date: today(), status: 'approved', points: 20 })]);
+
+    const r = await again(fam, created.id, { assignees: [ola.id, kuba.id] });
+    expect(r.status).toBe(201);
+    expect(r.body).toMatchObject({ seriesId: created.seriesId, startDate: addDays(today(), 2), hasHistory: false });
+    expect([...r.body.assignees].sort()).toEqual([ola.id, kuba.id].sort());
+    expect(r.body.id).not.toBe(created.id);
+
+    // The parent's list: one item, the new one.
+    const list = (await call('GET', '/v1/tasks', { token: fam.parentToken })).body;
+    expect(list.map((t: any) => t.id)).toEqual([r.body.id]);
+    expect((await call('GET', `/v1/tasks/${created.id}`, { token: fam.parentToken })).status).toBe(404);
+
+    // History and points are untouched.
+    const pointsAfter = (await call('GET', '/v1/members/me/points', { token: ola.token })).body;
+    expect(pointsAfter.balance).toBe(pointsBefore.balance);
+    expect(pointsAfter.ledger).toEqual(pointsBefore.ledger);
+    expect((await call('GET', `/v1/members/${ola.id}/stats`, { token: fam.parentToken })).body.history).toEqual(historyBefore);
+
+    // The child sees today's finished task, and the new one to do on the new date.
+    const days = `?from=${today()}&to=${addDays(today(), 6)}&overdue=1`;
+    const a = await agenda(ola.token, days);
+    expect(a.items.map((i: any) => [i.date, i.children[0].state])).toEqual([
+      [today(), 'approved'],
+      [addDays(today(), 2), 'upcoming'],
+    ]);
+    const k = await agenda(kuba.token, days);
+    expect(k.items.map((i: any) => i.date)).toEqual([addDays(today(), 2)]);
+  });
+
+  it('an unfinished old day does not stay overdue next to the new one', async () => {
+    const { fam, ola, kuba } = await setup();
+    const created = await task(fam, [ola.id, kuba.id], { startDate: addDays(today(), -1) });
+    const occ = (await agenda(ola.token, `?from=${addDays(today(), -1)}`)).items[0];
+    await report(ola.id, occ.occurrenceId, 'approved');
+    const r = await again(fam, created.body.id, { assignees: [kuba.id], startDate: today() });
+    expect(r.status).toBe(201);
+    const k = await agenda(kuba.token, '?overdue=1');
+    expect(k.items.map((i: any) => [i.taskId, i.date])).toEqual([[r.body.id, today()]]);
+  });
+
+  it('only for one-off tasks of the own family, by a parent', async () => {
+    const { fam, ola, created } = await doneOneOff();
+    const other = await registerFamily('Obcy');
+    expect((await call('POST', `/v1/tasks/${created.id}/reassign`, { token: other.parentToken, json: {} })).status).toBe(400);
+    const json = { title: 'X', icon: 'broom', assignees: [ola.id], startDate: today(), recurrence: { kind: 'once' } };
+    expect((await call('POST', `/v1/tasks/${created.id}/reassign`, { token: other.parentToken, json })).status).toBe(404);
+    expect((await call('POST', `/v1/tasks/${created.id}/reassign`, { token: ola.token, json })).status).toBe(403);
+    const daily = await task(fam, [ola.id], { recurrence: { kind: 'daily' } });
+    expect((await call('POST', `/v1/tasks/${daily.body.id}/reassign`, { token: fam.parentToken, json })).status).toBe(409);
+  });
+});
+
 describe('deleting', () => {
   it('deletes a single occurrence', async () => {
     const { fam, ola } = await setup();

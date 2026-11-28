@@ -46,8 +46,19 @@ describe('child joins with QR or code', () => {
     const inv = await call('POST', '/v1/invites', { token: fam.parentToken, json: { role: 'child' } });
     await call('POST', '/v1/invites/redeem', { json: { code: inv.body.code, name: 'A' } });
     const again = await call('POST', '/v1/invites/redeem', { json: { code: inv.body.code, name: 'B' } });
-    expect(again.status).toBe(404);
-    expect(again.body.error).toBe('invite_invalid');
+    expect(again.status).toBe(410);
+    expect(again.body.error).toBe('invite_expired');
+    // The QR link of a used invite says the same.
+    const byLink = await call('POST', '/v1/invites/inspect', { json: { token: inv.body.token } });
+    expect(byLink.status).toBe(410);
+    expect(byLink.body.error).toBe('invite_expired');
+  });
+
+  it('a wrong code stays generic, with a readable message for older apps', async () => {
+    const r = await call('POST', '/v1/invites/inspect', { ip: '198.51.100.40', json: { code: '000000' } });
+    expect(r.status).toBe(404);
+    expect(r.body.error).toBe('invite_invalid');
+    expect(r.body.message).toMatch(/Poproś rodzica/);
   });
 
   it('requires a name and does not burn the code when missing', async () => {
@@ -61,7 +72,9 @@ describe('child joins with QR or code', () => {
     const fam = await registerFamily();
     const inv = await call('POST', '/v1/invites', { token: fam.parentToken, json: { role: 'child' } });
     await env.DB.prepare('UPDATE invite SET expires_at = ? WHERE id = ?').bind(Date.now() - 1, inv.body.id).run();
-    expect((await call('POST', '/v1/invites/redeem', { json: { code: inv.body.code, name: 'A' } })).status).toBe(404);
+    const r = await call('POST', '/v1/invites/redeem', { json: { code: inv.body.code, name: 'A' } });
+    expect(r.status).toBe(410);
+    expect(r.body.error).toBe('invite_expired');
   });
 
   it('a new code replaces the previous pending one', async () => {
@@ -106,9 +119,19 @@ describe('child joins with QR or code', () => {
     expect(r.body.expiresAt - r.body.now).toBe(15 * 60_000);
   });
 
-  it('blocks guessing after 10 wrong codes from one address', async () => {
+  it('lets a household behind one address make some mistakes', async () => {
+    const ip = '198.51.100.24';
+    for (let i = 0; i < 29; i++) {
+      await call('POST', '/v1/invites/inspect', { ip, json: { code: String(200000 + i) } });
+    }
+    const fam = await registerFamily();
+    const inv = await call('POST', '/v1/invites', { token: fam.parentToken, json: { role: 'child' } });
+    expect((await call('POST', '/v1/invites/redeem', { ip, json: { code: inv.body.code, name: 'A' } })).status).toBe(201);
+  });
+
+  it('blocks guessing after 30 wrong codes from one address', async () => {
     const ip = '198.51.100.23';
-    for (let i = 0; i < 10; i++) {
+    for (let i = 0; i < 30; i++) {
       await call('POST', '/v1/invites/inspect', { ip, json: { code: String(100000 + i) } });
     }
     const fam = await registerFamily();
