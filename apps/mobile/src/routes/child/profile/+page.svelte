@@ -121,6 +121,12 @@
 </script>
 
 <main class="screen">
+  {#if session.swapped}
+    <!-- A parent's phone lent to this child: the way back comes first, no scrolling (no other homes here). -->
+    <div class="swap-back">
+      <ParentReturn />
+    </div>
+  {/if}
   <section class="profile-head">
     <button class="avatar-btn" onclick={() => (lookOpen = true)} aria-label="Zmień wygląd">
       <Avatar name={me.name} url={me.avatarUrl} frameUrl={me.frameUrl} size={112} />
@@ -147,12 +153,7 @@
     {/if}
   </section>
 
-  {#if session.swapped}
-    <!-- A parent's phone lent to this child: no other homes here, only the way back. -->
-    <section class="section swap-back">
-      <ParentReturn />
-    </section>
-  {:else}
+  {#if !session.swapped}
   <section class="section">
     <h2 class="section-title">Domy</h2>
     <div class="card homes">
