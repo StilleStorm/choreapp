@@ -9,6 +9,8 @@ import {
   guaranteedRarityFor,
   latestCompletion,
   localDateAt,
+  SHIELD_EVERY,
+  SHIELD_MAX,
   type CompletionRecord,
   type LocalDate,
   type StreakOccurrence,
@@ -97,7 +99,18 @@ export function nextPack(current: number): StreakDto['nextPack'] {
 }
 
 export function streakDto(s: StreakSummary): StreakDto {
-  return { current: s.current, longest: s.longest, nextPack: nextPack(s.current) };
+  return {
+    current: s.current,
+    longest: s.longest,
+    nextPack: nextPack(s.current),
+    shields: {
+      held: s.shields.held,
+      max: SHIELD_MAX,
+      progress: s.shields.progress,
+      every: SHIELD_EVERY,
+      used: s.shields.used.slice(-10).reverse(),
+    },
+  };
 }
 
 export async function memberStreak(db: D1Database, family: FamilyRow, memberId: string, now: number, strict = false): Promise<StreakSummary> {

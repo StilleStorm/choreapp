@@ -1,7 +1,8 @@
 <script lang="ts">
-  import type { AgendaDto, AgendaItemDto } from '@choreapp/shared';
+  import type { AgendaDto, AgendaItemDto, PointsDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
   import Avatar from '#lib/components/Avatar.svelte';
+  import ShieldSavedNotice from '#lib/components/ShieldSavedNotice.svelte';
   import TaskCard from '#lib/components/TaskCard.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { longDate, parentAccusative } from '#lib/format.js';
@@ -13,6 +14,8 @@
   let agenda = $state<AgendaDto | null>(null);
   let error = $state('');
   let toast = $state('');
+  // Days a shield saved the streak, for the one-time notice (once per screen visit).
+  let shieldUsed = $state<string[] | undefined>(undefined);
 
   async function load() {
     try {
@@ -22,6 +25,13 @@
       error = errorMessage(e);
     }
   }
+
+  $effect(() => {
+    api
+      .get<PointsDto>('/v1/members/me/points')
+      .then((p) => (shieldUsed = p.streak.shields?.used))
+      .catch(() => {});
+  });
 
   $effect(() => {
     void load();
@@ -76,6 +86,7 @@
     <div class="info-box">Brak internetu. „Zrobiłem” zapisze się na telefonie i wyśle później.</div>
   {/if}
   {#if error}<div class="error-box">{error}</div>{/if}
+  {#if shieldUsed}<ShieldSavedNotice used={shieldUsed} />{/if}
 
   {#if agenda}
     {#if mine.length > 0}
