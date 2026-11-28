@@ -14,6 +14,8 @@ export default defineConfig(async () => {
             // The generated built-in seed, so tests can check what it adds.
             TEST_BUILTIN_SEED: readFileSync('./seed/builtin.sql', 'utf8'),
             FILE_SIGNING_KEY: 'test-signing-key',
+            // The task-template migration, so a test can re-run its backfill on legacy rows.
+            TEST_TEMPLATE_MIGRATION: readFileSync('./migrations/0017_task_templates.sql', 'utf8'),
           },
         },
       }),

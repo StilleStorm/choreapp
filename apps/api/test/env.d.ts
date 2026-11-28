@@ -10,6 +10,7 @@ declare global {
       FCM_SERVICE_ACCOUNT?: string;
       TEST_MIGRATIONS: D1Migration[];
       TEST_BUILTIN_SEED: string;
+      TEST_TEMPLATE_MIGRATION: string;
     }
   }
 }
