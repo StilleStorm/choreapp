@@ -4,6 +4,7 @@
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
   import { leaveIfSignedIn } from '#lib/guards.svelte.js';
 
@@ -16,6 +17,7 @@
 
   async function submit(e: SubmitEvent) {
     e.preventDefault();
+    if (busy) return;
     error = '';
     busy = true;
     try {
@@ -42,7 +44,7 @@
       <input type="password" bind:value={password} required autocomplete="current-password" />
     </label>
     {#if error}<div class="error-box" role="alert">{error}</div>{/if}
-    <button class="btn primary block" disabled={busy}>{busy ? 'Logowanie…' : 'Zaloguj się'}</button>
+    <button class="btn primary block" use:pending={busy}>Zaloguj się</button>
   </form>
   <a class="btn ghost block" href={email ? `/forgot?email=${encodeURIComponent(email)}` : '/forgot'}>Nie pamiętam hasła</a>
   <p class="muted small">

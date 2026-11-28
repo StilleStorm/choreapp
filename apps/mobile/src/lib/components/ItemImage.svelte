@@ -37,12 +37,12 @@
     object-fit: contain;
   }
   .item[data-rarity='rare'] {
-    box-shadow: inset 0 0 0 3px #4ea8de;
-    background: #e3f2fd;
+    box-shadow: inset 0 0 0 3px var(--r-rare);
+    background: var(--r-rare-bg);
   }
   .item[data-rarity='legendary'] {
-    box-shadow: inset 0 0 0 3px #e0a800;
-    background: linear-gradient(135deg, #fff6cc, #ffe08a);
+    box-shadow: inset 0 0 0 3px var(--r-leg);
+    background: linear-gradient(135deg, var(--r-leg-bg1), var(--r-leg-bg2));
   }
   .silhouette {
     display: block;

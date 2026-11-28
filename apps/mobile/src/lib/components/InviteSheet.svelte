@@ -2,8 +2,11 @@
   import type { InviteDto, InviteStatusDto, Role } from '@choreapp/shared';
   import { untrack } from 'svelte';
   import { api } from '../api.js';
+  import { Busy } from '../busy.svelte.js';
   import { errorMessage } from '../messages.js';
+  import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
+  import BusyDuck from './BusyDuck.svelte';
   import QrCode from './QrCode.svelte';
   import Sheet from './Sheet.svelte';
 
@@ -46,7 +49,9 @@
   const remaining = $derived(invite ? Math.max(0, deadline - now) : 0);
   const expired = $derived(!!invite && (gone || remaining === 0));
 
-  async function create() {
+  const busy = new Busy();
+  const create = () => busy.run(doCreate);
+  async function doCreate() {
     error = '';
     done = false;
     gone = false;
@@ -141,9 +146,9 @@
     {/if}
   {:else if error}
     <div class="error-box">{error}</div>
-    <button class="btn block" onclick={create}>Spróbuj ponownie</button>
+    <button class="btn block" onclick={create} use:pending={busy.on}>Spróbuj ponownie</button>
   {:else}
-    <p class="center muted">Tworzenie kodu…</p>
+    <BusyDuck />
   {/if}
 </Sheet>
 

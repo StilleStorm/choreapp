@@ -122,6 +122,18 @@ pnpm run db:seed:remote      # 3. paczki i pozycje zestawów (seed jest idempote
 
 Oryginały PNG 1024 px (poza repo) leżą w `~/choreapp-assets/sticker-sets-png/`.
 
+## Zwierzęta z farmy (wersja 1.0.20, bez migracji)
+
+Zestawy „Kacze rasy” i „Kurze rasy” (po 11 naklejek, paczki `builtin-set-kacze-rasy` / `builtin-set-kurze-rasy`), „Kaczuszka” i „Kurka” w albumie Zwierzaki (w paczkach swoich zestawów), awatary `builtin-avatars-kaczki` / `builtin-avatars-kury` (po 6) i 6 ramek dopisanych do Ramek Deluxe (`builtin/frames-v2/`). Nowe paczki nie mają wierszy `pack_setting`, więc są włączone dla wszystkich rodzin bez migracji. Seed tylko dodaje wiersze, żaden istniejący obrazek się nie zmienia:
+
+```bash
+cd apps/api
+pnpm run deploy              # 1. Worker z nowymi assetami (naklejki, awatary, ramki)
+pnpm run db:seed:remote      # 2. paczki i pozycje (seed jest idempotentny)
+```
+
+Oryginały PNG (poza repo): `~/choreapp-assets/ducks/`, `~/choreapp-assets/chickens/`, `~/choreapp-assets/frames-animals/`.
+
 ## Kilka urządzeń dziecka (migracja 0011, wersja 1.0.16)
 
 `0011_child_devices.sql` dodaje `session.kind` (`device` / `swap`) i `invite.add_device`, a istniejące, niewylogowane sesje przełączenia (z telefonu dorosłego) oznacza jako `swap`: najstarsza żywa sesja dziecka to jego telefon (dotąd każdy nowy kod wylogowywał resztę), nowsze bez tokenu push to przełączenia. Nowy kod API zapisuje i czyta te kolumny, więc **migracja idzie pierwsza**:

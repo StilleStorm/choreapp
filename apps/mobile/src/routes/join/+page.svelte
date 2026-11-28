@@ -2,11 +2,13 @@
   import type { InviteInfoDto, SessionDto } from '@choreapp/shared';
   import { goto } from '$app/navigation';
   import { page } from '$app/state';
-  import { api } from '#lib/api.js';
+  import { api, ApiFailure } from '#lib/api.js';
+  import { Busy } from '#lib/busy.svelte.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import { errorMessage } from '#lib/messages.js';
   import { inviteTokenFrom, isNative, scanQr } from '#lib/native.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
 
   let ref = $state<{ token?: string; code?: string } | null>(null);
@@ -17,7 +19,8 @@
   let password = $state('');
   let password2 = $state('');
   let error = $state('');
-  let busy = $state(false);
+  /** One request at a time: a child tapping again while the server is slow hit the rate limit. */
+  const busy = new Busy();
   /** A child already logged in is adding another home (mum's, dad's, grandparents'). */
   const addingHome = !!session.me && !session.isParent;
   /** Came from "Drugi rodzic? Mam kod" on the welcome screen: a second parent or guardian. */
@@ -31,23 +34,30 @@
 
   $effect(() => {
     const t = page.url.searchParams.get('t');
-    if (t && !ref) void inspect({ token: t });
+    if (t && !ref) void busy.runSolo(() => inspect({ token: t }), 'code');
   });
+
+  /** Too many wrong codes from this network (the whole household shares it): say how long to wait. */
+  function joinError(e: unknown): string {
+    if (e instanceof ApiFailure && e.code === 'too_many_attempts') {
+      return 'Za dużo prób wpisania kodu. Odczekaj 15 minut i spróbuj jeszcze raz.';
+    }
+    return errorMessage(e);
+  }
 
   async function inspect(r: { token?: string; code?: string }) {
     error = '';
-    busy = true;
     try {
       info = await api.post<InviteInfoDto>('/v1/invites/inspect', r, { public: true });
       ref = r;
     } catch (e) {
-      error = errorMessage(e);
-    } finally {
-      busy = false;
+      error = joinError(e);
     }
   }
 
-  async function scan() {
+  /** Busy from opening the camera until the code is checked (no second scanner, no second request). */
+  const scan = () => busy.runSolo(scanAndInspect, 'scan');
+  async function scanAndInspect() {
     error = '';
     try {
       const text = await scanQr();
@@ -73,11 +83,14 @@
       error = 'Kod ma 6 cyfr.';
       return;
     }
-    void inspect({ code: digits });
+    void busy.runSolo(() => inspect({ code: digits }), 'code');
   }
 
-  async function redeem(e: SubmitEvent) {
+  function redeem(e: SubmitEvent) {
     e.preventDefault();
+    void busy.run(doRedeem);
+  }
+  async function doRedeem() {
     if (!ref || !info) return;
     error = '';
     if ((info.kind === 'reset' || (info.kind === 'join' && info.role === 'parent')) && password.length < 8) {
@@ -88,7 +101,6 @@
       error = 'Hasła nie są takie same.';
       return;
     }
-    busy = true;
     try {
       const s = await api.post<SessionDto>(
         '/v1/invites/redeem',
@@ -103,9 +115,13 @@
       await session.signIn(s);
       await goto(session.home(), { replace: true });
     } catch (err) {
-      error = errorMessage(err);
-    } finally {
-      busy = false;
+      error = joinError(err);
+      // The code died meanwhile (expired, used on another phone): back to entering a new one.
+      if (err instanceof ApiFailure && (err.code === 'invite_expired' || err.code === 'invite_invalid')) {
+        info = null;
+        ref = null;
+        code = '';
+      }
     }
   }
 </script>
@@ -122,7 +138,7 @@
       <p class="muted">Rodzic pokazuje kod QR i 6 cyfr w swojej aplikacji: Ustawienia → Dodaj dziecko.</p>
     {/if}
     {#if isNative}
-      <button class="btn primary block big" onclick={scan} disabled={busy}>
+      <button class="btn primary block big" onclick={scan} use:pending={{ busy: busy.is('scan'), disabled: busy.on }}>
         <Icon name="qr" size={28} /> Zeskanuj kod QR
       </button>
       <p class="center muted small">albo wpisz kod</p>
@@ -138,7 +154,7 @@
         bind:value={code}
         aria-label="Kod z 6 cyfr"
       />
-      <button class="btn block" class:primary={!isNative} disabled={busy}>Dalej</button>
+      <button class="btn block" class:primary={!isNative} use:pending={{ busy: busy.is('code'), disabled: busy.on }}>Dalej</button>
     </form>
   {:else}
     <div class="card family">
@@ -198,8 +214,8 @@
         </label>
       {/if}
       {#if error}<div class="error-box" role="alert">{error}</div>{/if}
-      <button class="btn primary block" disabled={busy}>
-        {busy ? 'Chwileczkę…' : info.kind === 'reset' ? 'Zapisz hasło' : info.kind === 'reconnect' ? 'Połącz urządzenie' : 'Dołącz'}
+      <button class="btn primary block" use:pending={busy.on}>
+        {info.kind === 'reset' ? 'Zapisz hasło' : info.kind === 'reconnect' ? 'Połącz urządzenie' : 'Dołącz'}
       </button>
     </form>
   {/if}

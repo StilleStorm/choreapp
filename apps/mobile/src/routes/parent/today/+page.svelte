@@ -1,7 +1,9 @@
 <script lang="ts">
   import type { AgendaDto, AgendaItemDto, ApprovalDto, ApproveResultDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
+  import { Busy } from '#lib/busy.svelte.js';
   import Avatar from '#lib/components/Avatar.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import OccurrenceSheet from '#lib/components/OccurrenceSheet.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
@@ -9,6 +11,7 @@
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { clockTime, longDate, relativeDay } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
   import { pendingCounts } from '#lib/badges.svelte.js';
 
@@ -16,7 +19,8 @@
   let agenda = $state<AgendaDto | null>(null);
   let error = $state('');
   let toast = $state('');
-  let busyId = $state<string | null>(null);
+  /** Approving or rejecting one completion; keyed by completionId. */
+  const busy = new Busy();
 
   async function load() {
     try {
@@ -46,8 +50,8 @@
     setTimeout(() => (toast = ''), 3000);
   }
 
-  async function approve(a: ApprovalDto) {
-    busyId = a.completionId;
+  const approve = (a: ApprovalDto) => busy.run(() => doApprove(a), a.completionId);
+  async function doApprove(a: ApprovalDto) {
     try {
       const r = await api.post<ApproveResultDto>(`/v1/completions/${a.completionId}/approve`);
       const extras: string[] = [];
@@ -58,8 +62,6 @@
     } catch (e) {
       showToast(errorMessage(e));
       await load();
-    } finally {
-      busyId = null;
     }
   }
 
@@ -72,8 +74,8 @@
     comment = '';
     rejectOpen = true;
   }
-  async function reject() {
-    if (!rejecting) return;
+  const reject = () => rejecting && busy.run(() => doReject(rejecting!), rejecting.completionId);
+  async function doReject(rejecting: ApprovalDto) {
     try {
       await api.post(`/v1/completions/${rejecting.completionId}/reject`, { comment: comment.trim() || null });
       rejectOpen = false;
@@ -108,7 +110,9 @@
 
   <section class="section">
     <h2 class="section-title">Do sprawdzenia {approvals.length > 0 ? `(${approvals.length})` : ''}</h2>
-    {#if approvals.length === 0}
+    {#if !agenda && !error}
+      <BusyDuck />
+    {:else if approvals.length === 0}
       <p class="card muted small">Nic nie czeka na sprawdzenie.</p>
     {:else}
       {#each approvals as a (a.completionId)}
@@ -130,10 +134,10 @@
             <span class="badge accent">+{a.points}</span>
           </div>
           <div class="actions">
-            <button class="btn danger" onclick={() => openReject(a)} disabled={busyId === a.completionId}>
+            <button class="btn danger" onclick={() => openReject(a)} disabled={busy.is(a.completionId)}>
               <Icon name="x" size={20} /> Do poprawki
             </button>
-            <button class="btn success" onclick={() => approve(a)} disabled={busyId === a.completionId}>
+            <button class="btn success" onclick={() => approve(a)} use:pending={busy.is(a.completionId)}>
               <Icon name="check" size={20} /> Zatwierdź
             </button>
           </div>
@@ -192,7 +196,7 @@
       <span>Co poprawić? (opcjonalnie)</span>
       <textarea bind:value={comment} maxlength="300" placeholder="np. Pod łóżkiem dalej są klocki"></textarea>
     </label>
-    <button class="btn danger block" onclick={reject}>Odeślij do poprawki</button>
+    <button class="btn danger block" onclick={reject} use:pending={!!rejecting && busy.is(rejecting.completionId)}>Odeślij do poprawki</button>
   {/if}
 </Sheet>
 

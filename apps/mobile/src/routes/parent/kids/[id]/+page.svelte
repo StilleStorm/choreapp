@@ -4,11 +4,14 @@
   import { api } from '#lib/api.js';
   import Avatar from '#lib/components/Avatar.svelte';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import ShieldMeter from '#lib/components/ShieldMeter.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { dateTime, dayMonth } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
 
   const child = $derived(session.member(page.params.id!));
@@ -119,6 +122,21 @@
         </div>
         <div><span class="num">{stats.stickersOwned}/{stats.stickersTotal}</span><span class="muted small">naklejki</span></div>
       </div>
+      {#if stats.streak.shields}
+        {@const sh = stats.streak.shields}
+        <div class="shield-info">
+          <ShieldMeter shields={sh} />
+          <p class="muted small">
+            {#if sh.used.length > 0}
+              Tarcza uratowała serię: {sh.used.slice(0, 3).map(dayMonth).join(', ')}.
+            {:else}
+              Tarcza jeszcze nie była użyta.
+            {/if}
+            Za każde 7 dni bez wpadki dziecko dostaje tarczę (najwyżej 2). Chroni tylko serię: zadanie zostaje zaległe, a ten dzień
+            nie liczy się do paczki naklejek.
+          </p>
+        </div>
+      {/if}
     </section>
 
     <button class="btn primary block" onclick={openBonus}><Icon name="plus" size={20} /> Daj punkty</button>
@@ -131,7 +149,12 @@
     {#if tab === 'tasks'}
       {#each byDay as g (g.date)}
         <section class="section">
-          <h2 class="section-title">{dayMonth(g.date)}</h2>
+          <h2 class="section-title">
+            {dayMonth(g.date)}
+            {#if stats.streak.shields?.used.includes(g.date)}
+              <span class="badge accent shield-badge"><Icon name="shield" size={12} filled /> Tarcza uratowała serię</span>
+            {/if}
+          </h2>
           <div class="list">
             {#each g.items as h, i (i)}
               <div class="row">
@@ -165,7 +188,7 @@
       </div>
     {/if}
   {:else if !error}
-    <p class="empty">Wczytywanie…</p>
+    <BusyDuck />
   {/if}
 </main>
 
@@ -197,7 +220,7 @@
         <p>za: {bonusReason.trim()}</p>
       </div>
       {#if bonusError}<div class="error-box">{bonusError}</div>{/if}
-      <button class="btn success block" disabled={bonusBusy} onclick={giveBonus}>Tak, daj +{bonusAmount} pkt</button>
+      <button class="btn success block" use:pending={bonusBusy} onclick={giveBonus}>Tak, daj +{bonusAmount} pkt</button>
       <button class="btn ghost block" disabled={bonusBusy} onclick={() => (bonusStep = 'form')}>Wróć i popraw</button>
     </div>
   {/if}
@@ -233,6 +256,24 @@
     flex-direction: column;
     align-items: center;
     gap: 14px;
+  }
+  .shield-info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    text-align: center;
+  }
+  .shield-info p {
+    margin: 0;
+  }
+  .shield-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 6px;
+    vertical-align: middle;
   }
   .grid {
     width: 100%;

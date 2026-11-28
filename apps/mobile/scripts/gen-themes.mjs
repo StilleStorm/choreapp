@@ -105,40 +105,157 @@ if (!skipFonts) {
 // ---------------------------------------------------------------------------
 // Theme CSS
 // ---------------------------------------------------------------------------
-// Light tints keep the coloured badge and button text near WCAG AA.
-// Precomputed (same result as `color-mix(in srgb, c pct%, surface)`) because
-// color-mix needs Chrome 111 and children's phones can have an older WebView.
+// Colour helpers. Everything is precomputed hex: color-mix() needs Chrome 111
+// and children's phones can have an older WebView.
 const hex = (c) => {
-  if (!/^#[0-9a-f]{6}$/i.test(c)) throw new Error(`soft(): expected #rrggbb, got ${c}`);
+  if (!/^#[0-9a-f]{6}$/i.test(c)) throw new Error(`expected #rrggbb, got ${c}`);
   return [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
 };
-const soft = (c, pct, surface) => {
+/** Same result as `color-mix(in srgb, c pct%, base)`. */
+const mix = (c, pct, base) => {
   const a = hex(c);
-  const b = hex(surface);
+  const b = hex(base);
   return `#${a.map((v, i) => Math.round((v * pct + b[i] * (100 - pct)) / 100).toString(16).padStart(2, '0')).join('').toUpperCase()}`;
 };
+const lum = (c) => {
+  const [r, g, b] = hex(c).map((v) => {
+    const s = v / 255;
+    return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+};
+const contrast = (a, b) => {
+  const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p);
+  return (x + 0.05) / (y + 0.05);
+};
+const AA = 4.5;
+const passes = (fg, bgs, min = AA) => bgs.every((b) => contrast(fg, b) >= min);
+/**
+ * Text colour readable (WCAG AA) on every background in `bgs`: the colour
+ * itself when it already is, otherwise the smallest step towards white (dark
+ * backgrounds) or black (light ones), so the theme keeps its hue.
+ */
+const ink = (c, bgs, min = AA) => {
+  const toward = bgs.every((b) => lum(b) < 0.18) ? '#FFFFFF' : '#000000';
+  for (let pct = 0; pct <= 100; pct += 2) {
+    const v = mix(toward, pct, c);
+    if (passes(v, bgs, min)) return v;
+  }
+  throw new Error(`no readable shade of ${c} on ${bgs.join(', ')}`);
+};
+/** First candidate readable on `bg` (for text on filled buttons, dots and pills). */
+const firstReadable = (bg, candidates, min = AA) => {
+  const hit = candidates.find((c) => contrast(c, bg) >= min);
+  if (!hit) throw new Error(`nothing readable on ${bg}: ${candidates.join(', ')}`);
+  return hit;
+};
+/**
+ * Light tints behind badges, info boxes and the selected tile: `pct`% of the
+ * colour over the surface, less when that is needed for the text on it.
+ */
+const soft = (c, pct, surface, texts) => {
+  for (let p = pct; p > 0; p--) {
+    const v = mix(c, p, surface);
+    if (passes(v, texts)) return v;
+  }
+  return surface;
+};
+
+/**
+ * Token values of one context. Page: text sits on the page background, plain
+ * buttons (--surface-2), fields and chips (--surface). Card: inside .card,
+ * .list, .task-card and .sheet, on the card colour and the light surfaces.
+ * Every colour used as text is made readable on the backgrounds it meets in
+ * that context (pairs: src/lib/themes/contrast.test.ts).
+ */
+function context(c) {
+  const out = {};
+  for (const k of ['accent', 'success', 'warning', 'danger']) {
+    const pct = c.dark ? 18 : k === 'danger' ? 10 : 12;
+    // The tint carries its colour as text (badges) and --text (.info-box, selected tiles).
+    out[`${k}-soft`] = soft(c[k], pct, c.surface, [c.text]);
+  }
+  const plain = [c.bg, c.cardBg, c.surface];
+  out['accent-ink'] = ink(c.accent, [...plain, out['accent-soft']]);
+  out.muted = ink(c.muted, [...plain, c.surface2]);
+  out.danger = ink(c.danger, [...plain, out['danger-soft']]);
+  out.success = ink(c.success, [...plain, out['success-soft']]);
+  out.warning = ink(c.warning, [c.cardBg, out['warning-soft']]);
+  out.points = ink(c.points, [c.cardBg, c.surface]);
+  // Text on a --success / --danger fill (.btn.success, counter dots).
+  out['success-text'] = firstReadable(out.success, ['#FFFFFF', '#1A1A1A']);
+  out['danger-text'] = firstReadable(out.danger, ['#FFFFFF', '#1A1A1A'], 3);
+  return out;
+}
+
 const blocks = [];
 const list = [];
 for (const raw of themes) {
   const fix = FIXES[raw.id] ?? {};
   const t = { ...raw, ...(fix.theme ?? {}) };
-  const vars = {
-    bg: t.bg,
-    surface: t.surface,
-    'surface-2': t.surface2,
+  // The page background can be a pattern; colour-only values also feed --bg-color.
+  const bgColor = /^#[0-9a-f]{3,8}$/i.test(t.bg) ? t.bg : (t.bg.match(/#[0-9a-f]{6}\b/gi) ?? [t.surface]).at(-1);
+  // Light cards inside dark pages need their own text colours.
+  const cardFix = fix.card ?? (t.dark && t.cardText !== t.text ? { muted: t.cardText } : null);
+
+  // Page surfaces carry --text. Dark themes whose mockup surface is light
+  // parchment or paper (guild, lanterns, detective) get a shade of the page
+  // for them instead; the light ones stay on cards and sheets.
+  const pageSurface = (s, pct) => (contrast(t.text, s) >= AA ? s : mix(t.text, pct, bgColor));
+  const page = {
+    dark: t.dark,
+    bg: bgColor,
+    cardBg: cardFix ? bgColor : t.cardBg,
+    surface: pageSurface(t.surface, 10),
+    surface2: pageSurface(t.surface2, 18),
     text: t.text,
     muted: t.muted,
+    accent: t.accent,
+    success: t.success,
+    warning: t.warning,
+    danger: t.danger,
+    points: t.points,
+  };
+  const pageVars = context(page);
+  let cardVars = null;
+  if (cardFix) {
+    const c = {
+      dark: t.dark,
+      bg: t.cardBg,
+      cardBg: t.cardBg,
+      surface: t.surface,
+      surface2: cardFix['surface-2'] ?? t.surface2,
+      text: t.cardText,
+      muted: cardFix.muted ?? t.cardText,
+      accent: cardFix.accent ?? t.accent,
+      success: cardFix.success ?? t.success,
+      warning: cardFix.warning ?? t.warning,
+      danger: cardFix.danger ?? t.danger,
+      points: cardFix.points ?? t.points,
+    };
+    cardVars = { ...cardFix, text: c.text, surface: c.surface, 'surface-2': c.surface2, ...context(c) };
+  }
+  const tabbarActive = /^#[0-9a-f]{6}$/i.test(t.tabbarActive) ? t.tabbarActive : t.tabbarBg;
+  const vars = {
+    bg: t.bg,
+    surface: page.surface,
+    'surface-2': page.surface2,
+    text: t.text,
+    muted: pageVars.muted,
     border: t.border,
     accent: t.accent,
     'accent-text': t.accentText,
-    'accent-soft': soft(t.accent, t.dark ? 18 : 12, t.surface),
-    success: t.success,
-    'success-soft': soft(t.success, t.dark ? 18 : 12, t.surface),
-    warning: t.warning,
-    'warning-soft': soft(t.warning, t.dark ? 18 : 12, t.surface),
-    danger: t.danger,
-    'danger-soft': soft(t.danger, t.dark ? 18 : 10, t.surface),
-    points: t.points,
+    'accent-ink': pageVars['accent-ink'],
+    'accent-soft': pageVars['accent-soft'],
+    success: pageVars.success,
+    'success-soft': pageVars['success-soft'],
+    'success-text': pageVars['success-text'],
+    warning: pageVars.warning,
+    'warning-soft': pageVars['warning-soft'],
+    danger: pageVars.danger,
+    'danger-soft': pageVars['danger-soft'],
+    'danger-text': pageVars['danger-text'],
+    points: pageVars.points,
     'card-bg': t.cardBg,
     'card-text': t.cardText,
     'card-border': t.cardBorder,
@@ -157,6 +274,9 @@ for (const raw of themes) {
     'tabbar-bg': t.tabbarBg,
     'tabbar-text': t.tabbarText,
     'tabbar-active': t.tabbarActive,
+    // Current tab: its label on the bar, its icon on the --tabbar-active pill.
+    'tabbar-active-text': firstReadable(t.tabbarBg, [t.text, t.tabbarText]),
+    'tabbar-active-ink': firstReadable(tabbarActive, [t.text, t.tabbarBg, t.tabbarText, t.cardText, '#FFFFFF', '#111111'], 3),
     'heading-transform': t.headingTransform,
     'heading-spacing': t.headingLetterSpacing,
     font: t.fontBody,
@@ -168,16 +288,12 @@ for (const raw of themes) {
   const decl = Object.entries(vars)
     .map(([k, v]) => `  --${k}: ${v};`)
     .join('\n');
-  // The page background can be a pattern; colour-only values also feed --bg-color.
-  const bgColor = /^#[0-9a-f]{3,8}$/i.test(t.bg) ? t.bg : (t.bg.match(/#[0-9a-f]{6}\b/gi) ?? [t.surface]).at(-1);
   let block = `[data-theme='${t.id}'] {\n${decl}\n  --bg-color: ${bgColor};\n  color-scheme: ${t.dark ? 'dark' : 'light'};\n}`;
-  // Light cards inside dark pages need their own text colours.
-  const card = fix.card ?? (t.dark && t.cardText !== t.text ? { muted: t.cardText } : null);
-  if (card) {
-    const cardVars = Object.entries({ text: t.cardText, ...card })
+  if (cardVars) {
+    const body = Object.entries(cardVars)
       .map(([k, v]) => `  --${k}: ${v};`)
       .join('\n');
-    block += `\n[data-theme='${t.id}'] :is(.task-card, .card, .list, .sheet) {\n${cardVars}\n}`;
+    block += `\n[data-theme='${t.id}'] :is(.task-card, .card, .list, .sheet) {\n${body}\n}`;
   }
   blocks.push(block);
   list.push({

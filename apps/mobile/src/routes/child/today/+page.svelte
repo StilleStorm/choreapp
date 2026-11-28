@@ -1,7 +1,10 @@
 <script lang="ts">
-  import type { AgendaDto, AgendaItemDto } from '@choreapp/shared';
+  import type { AgendaDto, AgendaItemDto, PointsDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
+  import { Busy } from '#lib/busy.svelte.js';
   import Avatar from '#lib/components/Avatar.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
+  import ShieldSavedNotice from '#lib/components/ShieldSavedNotice.svelte';
   import TaskCard from '#lib/components/TaskCard.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { longDate, parentAccusative } from '#lib/format.js';
@@ -13,6 +16,8 @@
   let agenda = $state<AgendaDto | null>(null);
   let error = $state('');
   let toast = $state('');
+  // Days a shield saved the streak, for the one-time notice (once per screen visit).
+  let shieldUsed = $state<string[] | undefined>(undefined);
 
   async function load() {
     try {
@@ -22,6 +27,13 @@
       error = errorMessage(e);
     }
   }
+
+  $effect(() => {
+    api
+      .get<PointsDto>('/v1/members/me/points')
+      .then((p) => (shieldUsed = p.streak.shields?.used))
+      .catch(() => {});
+  });
 
   $effect(() => {
     void load();
@@ -49,7 +61,10 @@
   // "Czeka na mamę/tatę"
   const parentLabel = $derived(parentAccusative(session.parents.map((p) => p.name)));
 
-  async function report(item: AgendaItemDto) {
+  /** Reporting a task, keyed by occurrence: one request per card however many taps. */
+  const busy = new Busy();
+  const report = (item: AgendaItemDto) => busy.run(() => doReport(item), item.occurrenceId);
+  async function doReport(item: AgendaItemDto) {
     try {
       const r = await offline.report(item.occurrenceId);
       toast = r === 'queued' ? 'Zapisane! Wyślę, gdy wróci internet.' : 'Super! Czeka na sprawdzenie.';
@@ -65,7 +80,10 @@
 
 <main class="screen child-today">
   <header class="hello">
-    <Avatar name={me.name} url={me.avatarUrl} frameUrl={me.frameUrl} size={56} />
+    <!-- A second way to the profile (the tab stays); 56px is already a big enough touch target. -->
+    <a class="me-link" href="/child/profile" aria-label="Mój profil">
+      <Avatar name={me.name} url={me.avatarUrl} frameUrl={me.frameUrl} size={56} />
+    </a>
     <div>
       <h1>Cześć, {me.name}!</h1>
       <p class="sub">{longDate(today)}</p>
@@ -76,6 +94,7 @@
     <div class="info-box">Brak internetu. „Zrobiłem” zapisze się na telefonie i wyśle później.</div>
   {/if}
   {#if error}<div class="error-box">{error}</div>{/if}
+  {#if shieldUsed}<ShieldSavedNotice used={shieldUsed} />{/if}
 
   {#if agenda}
     {#if mine.length > 0}
@@ -89,7 +108,7 @@
       <section class="section">
         <h2 class="section-title overdue-title">Zaległe</h2>
         {#each overdue as item (item.occurrenceId)}
-          <TaskCard {item} child={child(item)} {today} {parentLabel} pending={offline.isQueued(item.occurrenceId)} doneText={doneLabel.for(me.theme)} onreport={() => report(item)} />
+          <TaskCard {item} child={child(item)} {today} {parentLabel} pending={offline.isQueued(item.occurrenceId)} doneText={doneLabel.for(me.theme)} busy={busy.is(item.occurrenceId)} onreport={() => report(item)} />
         {/each}
       </section>
     {/if}
@@ -97,7 +116,7 @@
     <section class="section">
       <h2 class="section-title">Na dziś</h2>
       {#each todays as item (item.occurrenceId)}
-        <TaskCard {item} child={child(item)} {today} {parentLabel} pending={offline.isQueued(item.occurrenceId)} doneText={doneLabel.for(me.theme)} onreport={() => report(item)} />
+        <TaskCard {item} child={child(item)} {today} {parentLabel} pending={offline.isQueued(item.occurrenceId)} doneText={doneLabel.for(me.theme)} busy={busy.is(item.occurrenceId)} onreport={() => report(item)} />
       {:else}
         <div class="card empty">
           <p class="big-emoji"><TaskIcon icon="party" size={64} /></p>
@@ -106,7 +125,7 @@
       {/each}
     </section>
   {:else if !error}
-    <p class="empty">Wczytywanie…</p>
+    <BusyDuck />
   {/if}
 </main>
 
@@ -117,6 +136,14 @@
     display: flex;
     align-items: center;
     gap: 12px;
+  }
+  .me-link {
+    display: flex;
+    flex-shrink: 0;
+    min-width: 48px;
+    min-height: 48px;
+    color: inherit;
+    text-decoration: none;
   }
   .hello .sub {
     color: var(--muted);

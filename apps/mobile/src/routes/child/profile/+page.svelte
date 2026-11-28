@@ -4,6 +4,8 @@
   import { goto } from '$app/navigation';
   import type { Home } from '#lib/homes.js';
   import { api } from '#lib/api.js';
+  import AlbumShelf from '#lib/components/AlbumShelf.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Avatar from '#lib/components/Avatar.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import ItemImage from '#lib/components/ItemImage.svelte';
@@ -11,6 +13,7 @@
   import Sheet from '#lib/components/Sheet.svelte';
   import ThemeAvatarGrid from '#lib/components/ThemeAvatarGrid.svelte';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
 
   const me = $derived(session.me!);
@@ -50,6 +53,7 @@
     editOpen = true;
   }
   async function saveEdit() {
+    if (busy) return;
     busy = true;
     editError = '';
     try {
@@ -65,12 +69,18 @@
 
   // Avatar item / frame
   let lookOpen = $state(false);
+  /** One look change at a time (a child tapping through avatars sends one request, not a race). */
+  let wearing = false;
   async function wear(avatarItemId: string | null, frameItemId: string | null) {
+    if (wearing) return;
+    wearing = true;
     try {
       await api.put('/v1/me/appearance', { avatarItemId, frameItemId });
       await session.refresh();
     } catch (e) {
       error = errorMessage(e);
+    } finally {
+      wearing = false;
     }
   }
   // Homes ("domy"): a phone can belong to mum's home, dad's home, grandparents'…
@@ -83,6 +93,7 @@
     void session.checkHomes();
   });
   async function switchTo(h: Home) {
+    if (switching) return;
     homeError = '';
     switching = h.token;
     try {
@@ -130,22 +141,9 @@
       {#if collection}<span class="badge accent">{totals.owned} z {totals.total}</span>{/if}
     </div>
     {#if collection}
-      <div class="albums">
-        {#each collection.albums as a (a.name)}
-          {@const preview = a.items.filter((i) => i.owned).slice(0, 3)}
-          <a class="card album" href="/child/album/{encodeURIComponent(a.name)}">
-            <div class="thumbs">
-              {#each preview as i (i.id)}<img src={i.imageUrl} alt="" />{:else}<span class="muted">?</span>{/each}
-            </div>
-            <span class="album-name">{a.name}</span>
-            <span class="muted small">{a.owned} z {a.total}</span>
-            <span class="bar"><span style:width="{a.total ? (a.owned / a.total) * 100 : 0}%"></span></span>
-            {#if a.items.some((i) => i.isNew)}<span class="badge danger new">Nowe!</span>{/if}
-          </a>
-        {/each}
-      </div>
+      <AlbumShelf albums={collection.albums} />
     {:else if !error}
-      <p class="empty">Wczytywanie…</p>
+      <BusyDuck />
     {/if}
   </section>
 
@@ -191,7 +189,7 @@
     <span class="hint muted small">Może być pseudonim. Nie wpisuj nazwiska.</span>
   </label>
   {#if editError}<div class="error-box">{editError}</div>{/if}
-  <button class="btn primary block" onclick={saveEdit} disabled={busy}>{busy ? 'Zapisywanie…' : 'Zapisz'}</button>
+  <button class="btn primary block" onclick={saveEdit} use:pending={busy}>Zapisz</button>
 </Sheet>
 
 <Sheet bind:open={leaveOpen} title="Usuń ten dom z telefonu">
@@ -301,48 +299,6 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-  }
-  .albums {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-  }
-  .album {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    color: inherit;
-    text-decoration: none;
-  }
-  .thumbs {
-    display: flex;
-    gap: 4px;
-    height: 44px;
-    align-items: center;
-  }
-  .thumbs img {
-    width: 40px;
-    height: 40px;
-  }
-  .album-name {
-    font-weight: 800;
-  }
-  .bar {
-    height: 6px;
-    border-radius: 3px;
-    background: var(--surface-2);
-    overflow: hidden;
-  }
-  .bar span {
-    display: block;
-    height: 100%;
-    background: var(--progress, var(--accent));
-  }
-  .new {
-    position: absolute;
-    top: 8px;
-    right: 8px;
   }
   .pick-grid {
     display: grid;

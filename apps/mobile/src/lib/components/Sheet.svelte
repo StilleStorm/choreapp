@@ -62,6 +62,8 @@
   }
   .sheet {
     background: var(--surface);
+    /* Re-read here: themes give sheets (like cards) their own --text. */
+    color: var(--text);
     border-radius: 22px 22px 0 0;
     padding: 8px 16px calc(var(--safe-bottom) + 20px);
     display: flex;

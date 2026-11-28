@@ -4,15 +4,21 @@
   import type { ItemDto, PackDto } from '@choreapp/shared';
   import { page } from '$app/state';
   import { api, request } from '#lib/api.js';
+  import { Busy } from '#lib/busy.svelte.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import BusyDuck from '#lib/components/BusyDuck.svelte';
   import ItemImage from '#lib/components/ItemImage.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import { errorMessage } from '#lib/messages.js';
+  import { pending } from '#lib/pending.js';
   import { KIND_LABEL, RARITY_LABEL } from '#lib/rarity.js';
 
   let pack = $state<PackDto | null>(null);
   let items = $state<ItemDto[]>([]);
   let error = $state('');
+  let loaded = $state(false);
+  /** Keys: `upload`, `item` (save or delete). */
+  const busy = new Busy();
 
   async function load() {
     try {
@@ -22,6 +28,7 @@
     } catch (e) {
       error = errorMessage(e);
     }
+    loaded = true;
   }
   $effect(() => {
     void load();
@@ -38,8 +45,11 @@
   let progress = $state('');
   let uploadError = $state('');
 
-  async function upload(e: SubmitEvent) {
+  function upload(e: SubmitEvent) {
     e.preventDefault();
+    void busy.run(doUpload, 'upload');
+  }
+  async function doUpload() {
     if (!files || files.length === 0) return void (uploadError = 'Wybierz obrazki.');
     if (!album.trim()) return void (uploadError = 'Wpisz nazwę albumu.');
     uploadError = '';
@@ -76,7 +86,8 @@
     eAvail = i.price === null ? 'drop' : i.droppable ? 'both' : 'shop';
     editOpen = true;
   }
-  async function saveItem() {
+  const saveItem = () => busy.run(doSaveItem, 'item');
+  async function doSaveItem() {
     if (!editing) return;
     try {
       await api.patch(`/v1/items/${editing.id}`, {
@@ -92,11 +103,16 @@
       error = errorMessage(e);
     }
   }
-  async function deleteItem() {
+  const deleteItem = () => busy.run(doDeleteItem, 'item');
+  async function doDeleteItem() {
     if (!editing) return;
-    await api.del(`/v1/items/${editing.id}`);
-    editOpen = false;
-    await load();
+    try {
+      await api.del(`/v1/items/${editing.id}`);
+      editOpen = false;
+      await load();
+    } catch (e) {
+      error = errorMessage(e);
+    }
   }
 </script>
 
@@ -147,7 +163,7 @@
         <p class="hint muted small">Obrazki do 512 KB: PNG, WebP, JPG lub SVG. Nazwa pliku stanie się nazwą naklejki.</p>
         {#if uploadError}<div class="error-box">{uploadError}</div>{/if}
         {#if progress}<p class="small">{progress}</p>{/if}
-        <button class="btn primary">Wyślij</button>
+        <button class="btn primary" use:pending={busy.is('upload')}>Wyślij</button>
       </form>
     {/if}
 
@@ -167,6 +183,8 @@
     {:else}
       <p class="empty">Ta paczka jest pusta.</p>
     {/each}
+  {:else if !error && !loaded}
+    <BusyDuck />
   {/if}
 </main>
 
@@ -187,8 +205,8 @@
         <option value="both">Losowanie i sklep</option>
       </select>
     {/if}
-    <button class="btn primary block" onclick={saveItem}>Zapisz</button>
-    <button class="btn ghost block danger-text" onclick={deleteItem}>Usuń z paczki</button>
+    <button class="btn primary block" onclick={saveItem} use:pending={busy.is('item')}>Zapisz</button>
+    <button class="btn ghost block danger-text" onclick={deleteItem} disabled={busy.is('item')}>Usuń z paczki</button>
   {/if}
 </Sheet>
 

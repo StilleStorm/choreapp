@@ -28,8 +28,8 @@ import { sessionResponse } from './account.js';
 
 export const INVITE_TTL_MS = 15 * 60_000;
 const FAIL_WINDOW = 15 * 60_000;
-/** Wrong codes or links from one IP per window. */
-const FAIL_LIMIT = 10;
+/** Wrong codes or links from one IP per window. A household shares one NAT IP. */
+export const FAIL_LIMIT = 30;
 /**
  * A 6-digit code can't tell which invite a wrong guess was aimed at, so every
  * wrong code counts against every live invite: after this many the code stops
@@ -40,6 +40,10 @@ export const CODE_MISS_LIMIT = 20;
 /** Wrong codes from all IPs together per window; above it code entry pauses (QR links still work). */
 export const GLOBAL_CODE_FAIL_LIMIT = 50;
 const GLOBAL_CODE_FAIL_KEY = 'invite-code-fail:all';
+
+// Polish messages ride along so app versions that don't know a code still show something readable.
+const INVITE_INVALID_MESSAGE = 'Kod nie działa — mógł wygasnąć. Poproś rodzica o nowy kod i spróbuj jeszcze raz.';
+const inviteExpired = () => new ApiError(410, 'invite_expired', 'Ten kod wygasł albo został już użyty — poproś rodzica o nowy kod.');
 
 interface InviteRow {
   id: string;
@@ -77,7 +81,16 @@ async function findInvite(env: Env, ip: string, ref: { token?: string; code?: st
       await hit(env.DB, GLOBAL_CODE_FAIL_KEY, 1_000_000, FAIL_WINDOW);
       await run(env.DB, 'UPDATE invite SET code_misses = code_misses + 1 WHERE used_at IS NULL AND expires_at > ?', now);
     }
-    throw new ApiError(404, 'invite_invalid');
+    // A code or link that was real but is used up or expired gets its own answer: it can't be
+    // used any more, so saying so leaks nothing (a live code locked by misses stays generic).
+    // Revoked invites are deleted and old ones are cleaned up after a day, so those stay generic.
+    const dead = await first<{ used_at: number | null; expires_at: number }>(
+      env.DB,
+      `SELECT used_at, expires_at FROM invite WHERE ${byCode ? 'code_hash' : 'token_hash'} = ?`,
+      hash,
+    );
+    if (dead && (dead.used_at !== null || dead.expires_at <= now)) throw inviteExpired();
+    throw new ApiError(404, 'invite_invalid', INVITE_INVALID_MESSAGE);
   }
   return row;
 }
@@ -116,7 +129,7 @@ export const publicInvites = new Hono<AppBindings>()
     if (kind === 'reset' && !b.password) throw badRequest('password_required');
     if (kind !== 'join') {
       const m = await first(c.env.DB, 'SELECT 1 FROM member WHERE id = ? AND removed_at IS NULL', i.member_id);
-      if (!m) throw new ApiError(404, 'invite_invalid');
+      if (!m) throw new ApiError(404, 'invite_invalid', INVITE_INVALID_MESSAGE);
     }
     if (kind === 'join' && i.role === 'parent') {
       const taken = await first(c.env.DB, 'SELECT 1 FROM parent_login WHERE email = ?', b.email!);
@@ -125,7 +138,7 @@ export const publicInvites = new Hono<AppBindings>()
 
     // Single use, even under concurrent redemption.
     const claimed = await run(c.env.DB, 'UPDATE invite SET used_at = ? WHERE id = ? AND used_at IS NULL', now, i.id);
-    if (claimed.meta.changes !== 1) throw new ApiError(404, 'invite_invalid');
+    if (claimed.meta.changes !== 1) throw inviteExpired();
 
     let memberId: string;
     if (kind === 'join') {

@@ -7,9 +7,12 @@
    */
   import type { Rarity } from '@choreapp/core';
   import { onDestroy } from 'svelte';
+  import { Busy } from '../busy.svelte.js';
   import { haptic } from '../native.js';
+  import { pending } from '../pending.js';
   import { REASON_CAPTION, type Pack } from '../packGroups.js';
   import { RARITY_LABEL } from '../rarity.js';
+  import { TapGuard } from '../tapGuard.js';
 
   let {
     pack,
@@ -19,9 +22,15 @@
     pack: Pack;
     /** Packs still queued after this one. */
     waiting?: number;
-    ondone: (album: string | null) => void;
+    /** May wait for the server (marks the stickers seen); a second tap meanwhile is ignored. */
+    ondone: (album: string | null) => void | Promise<void>;
   } = $props();
   /** The primary button: on to the next pack, or done. */
+  /** Leaving the pack: one call to ondone, or a double tap would skip the next pack. */
+  const leaving = new Busy();
+  /** "Do albumu" takes the place of "Gotowe!": a double tap must not open the album. */
+  const summaryTap = new TapGuard();
+  const finish = (album: string | null) => summaryTap.ready && leaving.runSolo(() => ondone(album), album ? 'album' : 'next');
   const primaryLabel = $derived(waiting > 0 ? `Następna paczka (${waiting})` : 'Super!');
 
   /** Layer geometry from packages/seed/booster-packs.py (720 px tall art). */
@@ -232,6 +241,7 @@
   async function nextSticker() {
     if (last) {
       stage = 'summary';
+      summaryTap.arm();
       return;
     }
     stage = 'anim';
@@ -369,8 +379,8 @@
         <p class="muted small">{RARITY_LABEL[item.rarity]} · album {item.album}</p>
         {#if last && pack.items.length === 1}
           <div class="actions">
-            <button class="btn primary" onclick={() => ondone(null)}>{primaryLabel}</button>
-            <button class="btn" onclick={() => ondone(item.album)}>Do albumu</button>
+            <button class="btn primary" onclick={() => finish(null)} use:pending={leaving.is('next')}>{primaryLabel}</button>
+            <button class="btn" onclick={() => finish(item.album)} use:pending={leaving.is('album')}>Do albumu</button>
           </div>
         {:else}
           <button class="btn primary block" onclick={nextSticker}>{last ? 'Gotowe!' : 'Następna!'}</button>
@@ -388,8 +398,8 @@
           {/each}
         </div>
         <div class="actions">
-          <button class="btn primary" onclick={() => ondone(null)}>{primaryLabel}</button>
-          <button class="btn" onclick={() => ondone(pack.items[pack.items.length - 1]!.album)}>Do albumu</button>
+          <button class="btn primary" onclick={() => finish(null)} use:pending={leaving.is('next')}>{primaryLabel}</button>
+          <button class="btn" onclick={() => finish(pack.items[pack.items.length - 1]!.album)} use:pending={leaving.is('album')}>Do albumu</button>
         </div>
       </div>
     {/if}

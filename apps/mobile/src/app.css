@@ -14,12 +14,16 @@
   --accent: #3858e9;
   --accent-text: #ffffff;
   --accent-soft: #e6ebfd;
+  /* The accent as text (links, ghost buttons, accent badges); themes adjust it to stay readable. */
+  --accent-ink: #3858e9;
   --success: #1c7c4a;
   --success-soft: #e2f4ea;
+  --success-text: #ffffff;
   --warning: #9a5b00;
   --warning-soft: #fdf0d9;
   --danger: #c22b2b;
   --danger-soft: #fbe5e5;
+  --danger-text: #ffffff;
   --radius: 14px;
   --radius-sm: 10px;
   --shadow: 0 1px 2px rgb(16 24 40 / 6%), 0 1px 3px rgb(16 24 40 / 10%);
@@ -28,6 +32,20 @@
   --tabbar-h: 64px;
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
+  /*
+   * Sticker rarity: the same in every theme (ItemImage.svelte, album shelf and
+   * display case). Each label pairs its own background and text, so its
+   * contrast never depends on the theme (checked in contrast.test.ts).
+   */
+  --r-rare: #4ea8de;
+  --r-rare-bg: #e3f2fd;
+  --r-rare-chip: #1b5e9e;
+  --r-rare-chip-text: #ffffff;
+  --r-leg: #e0a800;
+  --r-leg-bg1: #fff6cc;
+  --r-leg-bg2: #ffe08a;
+  --r-leg-chip: #5c3d00;
+  --r-leg-chip-text: #ffe9a8;
   color-scheme: light;
 }
 
@@ -71,7 +89,7 @@ p {
   margin: 0;
 }
 a {
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 img {
@@ -220,11 +238,11 @@ img {
 }
 .btn.success {
   background: var(--success);
-  color: #fff;
+  color: var(--success-text);
 }
 .btn.ghost {
   background: transparent;
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .btn.small {
   min-height: 36px;
@@ -343,7 +361,7 @@ select:focus {
 .chip[aria-pressed='true'] {
   border-color: var(--accent);
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 .error-box {
@@ -387,7 +405,7 @@ select:focus {
 }
 .badge.accent {
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 /* Tab bar ------------------------------------------------------------------ */
@@ -422,9 +440,10 @@ select:focus {
   color: var(--tabbar-active-text, var(--accent));
 }
 [data-theme] .tabbar a[aria-current='page'] {
-  color: var(--text);
+  color: var(--tabbar-active-text);
 }
 [data-theme] .tabbar a[aria-current='page'] svg {
+  color: var(--tabbar-active-ink);
   background: var(--tabbar-active, transparent);
   border-radius: 12px;
   padding: 2px 10px;
@@ -438,7 +457,7 @@ select:focus {
   height: 18px;
   border-radius: 9px;
   background: var(--danger);
-  color: #fff;
+  color: var(--danger-text);
   font-size: 0.7rem;
   display: flex;
   align-items: center;
@@ -457,6 +476,63 @@ select:focus {
   color: #fff;
   font-size: 0.85rem;
   text-align: center;
+}
+
+/* Sticker album (profile shelf, album display case) -------------------------- */
+
+/* "Nowe!"/"Nowa!" sticker marker: the accent pair, readable in every theme. */
+.new-badge {
+  position: absolute;
+  top: -7px;
+  right: -4px;
+  z-index: 3;
+  background: var(--accent);
+  color: var(--accent-text);
+  border: 2px solid var(--accent-text);
+  font-size: 0.66rem;
+  font-weight: 800;
+  line-height: 1.4;
+  border-radius: 999px;
+  padding: 0 7px;
+  transform: rotate(6deg);
+  pointer-events: none;
+}
+/* Sticker not owned yet: its shape as a silhouette in the text colour (a mask, no CSS filter). */
+.sil {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: currentColor;
+  opacity: 0.22;
+  -webkit-mask: var(--src) center / contain no-repeat;
+  mask: var(--src) center / contain no-repeat;
+}
+/* A shelf board under a row of books or stickers. */
+.plank {
+  display: block;
+  grid-column: 1 / -1;
+  height: 14px;
+  background: var(--surface-2);
+  border-top: 3px solid var(--border);
+  border-radius: 2px;
+  box-shadow: 0 9px 10px -5px rgba(0, 0, 0, 0.4);
+}
+.chip-r {
+  display: inline-block;
+  font-size: 0.62rem;
+  font-weight: 800;
+  line-height: 1.5;
+  border-radius: 999px;
+  padding: 0 7px;
+  white-space: nowrap;
+}
+.chip-r.rare {
+  background: var(--r-rare-chip);
+  color: var(--r-rare-chip-text);
+}
+.chip-r.legendary {
+  background: var(--r-leg-chip);
+  color: var(--r-leg-chip-text);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -620,4 +696,82 @@ html:not([data-theme]) {
   border-radius: 12px;
   border: 2px solid #4a2a14;
   background: url('/logo.png') center / cover;
+}
+
+/*
+ * Busy duck ---------------------------------------------------------------
+ * A button with use:pending (src/lib/pending.ts) while its request is in
+ * flight: label hidden (it keeps its size), the duck wobbles in the middle.
+ * Transform-only animation; with reduced motion the duck stays still and
+ * pulses gently. Plain CSS for old WebViews (Chrome 88): no nesting,
+ * color-mix or :has().
+ */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.is-busy {
+  position: relative;
+  color: transparent !important;
+  text-shadow: none !important;
+  cursor: progress;
+}
+.is-busy > :not(.busy-sr) {
+  visibility: hidden;
+}
+.is-busy::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 30px;
+  height: 30px;
+  margin: -15px 0 0 -15px;
+  background: url('/ducks/spinner-64.webp') center / contain no-repeat;
+  background-image: -webkit-image-set(url('/ducks/spinner-64.webp') 1x, url('/ducks/spinner-128.webp') 2x);
+  pointer-events: none;
+  animation: duck-wobble 0.9s ease-in-out infinite alternate;
+}
+.btn.small.is-busy::after {
+  width: 24px;
+  height: 24px;
+  margin: -12px 0 0 -12px;
+}
+/* Inactive, but the duck itself must stay clearly visible. */
+.btn.is-busy:disabled,
+.is-busy:disabled {
+  opacity: 0.8;
+}
+.busy-duck {
+  display: block;
+  animation: duck-wobble 0.9s ease-in-out infinite alternate;
+}
+@keyframes duck-wobble {
+  from {
+    transform: translateY(1px) rotate(-12deg);
+  }
+  to {
+    transform: translateY(-2px) rotate(12deg);
+  }
+}
+@keyframes duck-pulse {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.55;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .is-busy::after,
+  .busy-duck {
+    animation: duck-pulse 1.2s ease-in-out infinite alternate;
+  }
 }
