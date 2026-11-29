@@ -38,6 +38,8 @@
   onDestroy(takeBack(() => phase === 'done' && ondone()));
 
   if (!reduce) {
+    // Loaded now, so the broken piggy doesn't blink in empty after the third strike.
+    new Image().src = '/piggy/piggy-broken.webp';
     let t = 650;
     for (let i = 1; i <= STRIKES; i++) {
       at(t, () => {
