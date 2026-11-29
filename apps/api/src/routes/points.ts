@@ -13,7 +13,7 @@ import { notifyBonus } from '../services/notify.js';
 import { balances, historyEntries, ledger, ledgerEntry, loadHistory, onTimeRate, streakDto, streakOccurrences } from '../services/stats.js';
 
 /** Parents see any child in the family; a child only themselves. */
-async function resolveChild(env: Env, auth: AuthInfo, id: string): Promise<string> {
+export async function resolveChild(env: Env, auth: AuthInfo, id: string): Promise<string> {
   const memberId = id === 'me' ? auth.memberId : id;
   if (auth.role === 'child' && memberId !== auth.memberId) throw new ApiError(403, 'forbidden');
   const m = await first(env.DB, "SELECT 1 FROM member WHERE id = ? AND family_id = ? AND role = 'child'", memberId, auth.familyId);
