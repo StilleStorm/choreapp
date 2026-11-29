@@ -108,7 +108,16 @@
   }
   .flag.overdue {
     color: var(--danger);
-    font-weight: 700;
+    background: var(--danger-soft);
+    border-radius: 999px;
+    padding: 0 8px;
+    font-weight: 800;
+  }
+  /* Past its time (also today's task with an hour): a red ring, clear in every theme. */
+  .task-card[data-state='overdue'] {
+    box-shadow:
+      0 0 0 2px var(--danger),
+      var(--card-shadow, var(--shadow));
   }
   .desc {
     font-size: 0.9rem;
