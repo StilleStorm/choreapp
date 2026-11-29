@@ -41,7 +41,7 @@ describe('piggy helpers', () => {
         { id: 'f1', kind: 'frame', name: 'Ramka', price: 80, owned: false, imageUrl: 'u', rarity: 'rare' },
       ],
     } as unknown as ShopDto;
-    expect(goalChoices(shop, 30).map((g) => g.id)).toEqual(['c', 'b', 's1']);
+    expect(goalChoices(shop, 30).map((g) => g.id)).toEqual(['c', 'b']);
   });
 
   it('parent warning', () => {

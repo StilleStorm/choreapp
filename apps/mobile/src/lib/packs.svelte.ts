@@ -39,9 +39,9 @@ class PackQueue {
     }
   }
 
-  /** A sticker bought in the shop (already in the album; the pack is just for fun). */
-  showPurchase(item: ItemDto): void {
-    this.queue = [...this.queue, { key: `shop:${item.id}`, rarity: item.rarity, reason: 'shop', streakDays: null, items: [item], fromServer: false }];
+  /** A sticker bought in the shop or from the piggy bank (already in the album; the pack is just for fun). */
+  showPurchase(item: ItemDto, from: 'shop' | 'piggy' = 'shop'): void {
+    this.queue = [...this.queue, { key: `${from}:${item.id}`, rarity: item.rarity, reason: from, streakDays: null, items: [item], fromServer: false }];
   }
 
   /** The current pack is done (opened or skipped). */

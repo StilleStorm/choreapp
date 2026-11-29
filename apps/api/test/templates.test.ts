@@ -237,7 +237,7 @@ describe('editing and deleting one day', () => {
     expect(moved.status).toBe(200);
     expect((await call('POST', `/v1/tasks/${s.body.id}/end`, { token: fam.parentToken })).status).toBe(200);
     const detail = (await call('GET', `/v1/templates/${t.body.id}`, { token: fam.parentToken })).body;
-    expect(detail).toMatchObject({ activeSeries: [], activeMembers: [], upcoming: 1, lastDate: day });
+    expect(detail).toMatchObject({ activeSeries: [], activeMembers: [], upcomingMembers: [ola.id], upcoming: 1, lastDate: day });
   });
 
   it('a day can be moved to a later day, not to the past', async () => {

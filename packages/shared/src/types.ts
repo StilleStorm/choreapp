@@ -128,6 +128,8 @@ export interface TemplateDto {
   activeSeries: TaskDto[];
   /** Children with an active series or an upcoming one-off from it. */
   activeMembers: string[];
+  /** Children on its upcoming one-off days (for a recurring template: days changed by hand). Since 1.0.22. */
+  upcomingMembers?: string[];
   /** Latest date it was assigned for (one-offs), or null. */
   lastDate: LocalDate | null;
   /** Upcoming one-off days assigned from it (today or later). */

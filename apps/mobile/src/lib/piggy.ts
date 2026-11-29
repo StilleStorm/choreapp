@@ -43,16 +43,16 @@ export interface GoalChoice {
   cost: number;
 }
 
-/** What can be a goal: parent rewards and stickers not yet owned, priced at least `min`. Cheapest first. */
+/**
+ * The goal list: the parent's rewards priced at least `min`, cheapest first.
+ * Stickers are left out (there are hundreds); one becomes a goal from its own
+ * card in the shop ("Odkładaj w skarbonce").
+ */
 export function goalChoices(shop: ShopDto, min: number): GoalChoice[] {
-  const rewards: GoalChoice[] = shop.rewards
+  return shop.rewards
     .filter((r) => r.cost >= min)
-    .map((r) => ({ kind: 'reward', id: r.id, name: r.name, icon: r.icon, imageUrl: null, rarity: null, cost: r.cost }));
-  const items: GoalChoice[] = shop.items
-    .filter((i) => i.kind === 'sticker' && !i.owned && (i.price ?? 0) >= min)
-    .map((i) => ({ kind: 'item', id: i.id, name: i.name, icon: null, imageUrl: i.imageUrl, rarity: i.rarity, cost: i.price ?? 0 }));
-  const byCost = (a: GoalChoice, b: GoalChoice) => a.cost - b.cost || a.name.localeCompare(b.name, 'pl');
-  return rewards.sort(byCost).concat(items.sort(byCost));
+    .map((r): GoalChoice => ({ kind: 'reward', id: r.id, name: r.name, icon: r.icon, imageUrl: null, rarity: null, cost: r.cost }))
+    .sort((a, b) => a.cost - b.cost || a.name.localeCompare(b.name, 'pl'));
 }
 
 /** Parent's warning line for a reward children save for, or '' when nobody does. */

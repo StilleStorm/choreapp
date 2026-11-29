@@ -1,6 +1,7 @@
 <script lang="ts">
   /** Skarbonka (1.0.22): goal, putting in and taking out, breaking it with the hammer. */
   import type { ItemDto, PiggyBreakDto, PiggyDto, ShopDto } from '@choreapp/shared';
+  import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
   import { Busy } from '#lib/busy.svelte.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
@@ -112,9 +113,13 @@
       await load();
     }
   }
+  function toStickers() {
+    goalOpen = false;
+    void goto('/child/shop');
+  }
   async function afterBreak() {
     // A sticker comes as a pack to open, like one bought in the shop.
-    if (broke?.item) packs.showPurchase(broke.item);
+    if (broke?.item) packs.showPurchase(broke.item, 'piggy');
     broke = null;
     await load();
   }
@@ -203,7 +208,7 @@
     {#if piggy && piggy.saved > 0}<p class="muted small">Punkty w skarbonce ({piggy.saved}) zostają przy zmianie celu.</p>{/if}
     {#if goalError}<div class="error-box">{goalError}</div>{/if}
     {#if choices.length === 0}
-      <p class="muted">W sklepie nie ma teraz nic za co najmniej {piggy?.minGoal ?? 30} pkt. Poproś rodzica o nagrodę!</p>
+      <p class="muted">Rodzic nie dodał jeszcze nagrody za co najmniej {piggy?.minGoal ?? 30} pkt. Poproś go o nagrodę!</p>
     {/if}
     <div class="choices">
       {#each choices as g (g.kind + g.id)}
@@ -215,6 +220,8 @@
         </button>
       {/each}
     </div>
+    <p class="muted small">Chcesz zbierać na naklejkę? Wybierz ją w sklepie i stuknij „Odkładaj w skarbonce”.</p>
+    <button class="btn block" onclick={toStickers}>Naklejki w sklepie ›</button>
   </div>
 </Sheet>
 
