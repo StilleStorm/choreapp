@@ -49,5 +49,6 @@ describe('groupPacks', () => {
     expect(REASON_CAPTION.bonus_task(null)).toBe('Bonus za zadanie!');
     expect(REASON_CAPTION.streak(14)).toBe('Paczka za serię 14 dni!');
     expect(REASON_CAPTION.shop(null)).toBe('Kupione w sklepie');
+    expect(REASON_CAPTION.piggy(null)).toBe('Ze skarbonki!');
   });
 });

@@ -19,7 +19,30 @@ export type LedgerReason =
   | 'streak_fallback' // streak pack slot could not be filled
   | 'shop' // digital item bought (negative)
   | 'reward' // parent reward chosen (negative)
-  | 'reward_refund'; // parent cancelled a chosen reward
+  | 'reward_refund' // parent cancelled a chosen reward
+  | 'bonus' // bonus points from a parent
+  | 'piggy_in' // put into the piggy bank (negative)
+  | 'piggy_out' // taken out of the piggy bank, or the piggy broken (positive)
+  | 'piggy_bonus'; // saving bonus, paid when the piggy is broken at its goal
+
+/** Smallest goal a piggy bank can be started with (keeps the rounded-up bonus fair). */
+export const PIGGY_MIN_GOAL = 30;
+
+/** The saving bonus for a goal: 10% of its price, rounded up. */
+export function piggyBonus(cost: number): number {
+  return Math.ceil(cost / 10);
+}
+
+/**
+ * The bonus the piggy shows on the way: it grows at 25/50/75/100% of the goal.
+ * Only a promise; it is paid in full only when the piggy is broken at the goal,
+ * and it drops again if points are taken out.
+ */
+export function piggyShownBonus(saved: number, cost: number): number {
+  if (cost <= 0) return 0;
+  const quarters = Math.min(4, Math.floor((4 * saved) / cost));
+  return Math.ceil((piggyBonus(cost) * quarters) / 4);
+}
 
 export function balanceOf(entries: readonly { amount: number }[]): number {
   return entries.reduce((s, e) => s + e.amount, 0);

@@ -1,10 +1,14 @@
 <script lang="ts">
-  import type { ItemDto, RewardDto, ShopDto } from '@choreapp/shared';
+  import { PIGGY_MIN_GOAL } from '@choreapp/core';
+  import type { ItemDto, PiggyDto, RewardDto, ShopDto } from '@choreapp/shared';
+  import { tick } from 'svelte';
+  import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
   import { Busy } from '#lib/busy.svelte.js';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import ItemImage from '#lib/components/ItemImage.svelte';
+  import PiggyTile from '#lib/components/PiggyTile.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { plural } from '#lib/format.js';
@@ -15,12 +19,20 @@
   import { session } from '#lib/session.svelte.js';
 
   let shop = $state<ShopDto | null>(null);
+  /** Null also while an older server has no piggy bank: then the card just isn't shown. */
+  let piggy = $state<PiggyDto | null>(null);
   let error = $state('');
   let tab = $state<'sticker' | 'avatar' | 'frame'>('sticker');
 
   async function load() {
     try {
-      shop = await api.get<ShopDto>('/v1/shop');
+      [shop, piggy] = await Promise.all([api.get<ShopDto>('/v1/shop'), api.get<PiggyDto>('/v1/members/me/piggy').catch(() => null)]);
+      // From the piggy's goal list ("Naklejki w sklepie"): land on the stickers.
+      if (new URLSearchParams(location.search).has('naklejki')) {
+        tab = 'sticker';
+        await tick();
+        document.getElementById('digital')?.scrollIntoView({ block: 'start' });
+      }
     } catch (e) {
       error = errorMessage(e);
     }
@@ -54,6 +66,21 @@
   }
   const cost = $derived(reward?.cost ?? item?.price ?? 0);
   const enough = $derived((shop?.balance ?? 0) >= cost);
+
+  /** Not enough points yet: save for it in the piggy bank instead (rewards and stickers from the minimum up). */
+  const canSave = $derived(!!piggy && !enough && cost >= PIGGY_MIN_GOAL && (!!reward || item?.kind === 'sticker'));
+  const isGoal = $derived(!!piggy?.goal && piggy.goal.id === (reward?.id ?? item?.id));
+  const save = () => busy.run(doSave, 'save');
+  async function doSave() {
+    buyError = '';
+    try {
+      if (!isGoal) await api.put('/v1/piggy/goal', reward ? { kind: 'reward', id: reward.id } : { kind: 'item', id: item!.id });
+      open = false;
+      await goto('/child/piggy');
+    } catch (e) {
+      buyError = errorMessage(e);
+    }
+  }
 
   const buy = () => busy.run(doBuy);
   async function doBuy() {
@@ -94,6 +121,7 @@
   {#if error}<div class="error-box">{error}</div>{/if}
 
   {#if shop}
+    {#if piggy}<section class="section"><PiggyTile {piggy} /></section>{/if}
     {#if shop.pending.length > 0}
       <section class="section">
         <h2 class="section-title">Czekają na wydanie</h2>
@@ -125,7 +153,7 @@
       </section>
     {/if}
 
-    <section class="section">
+    <section class="section" id="digital">
       <h2 class="section-title">Rzeczy cyfrowe</h2>
       <div class="segmented" role="tablist">
         <button aria-pressed={tab === 'sticker'} onclick={() => (tab = 'sticker')}>Naklejki</button>
@@ -183,9 +211,17 @@
         <p class="muted">Brakuje Ci {cost - (shop?.balance ?? 0)} {plural(cost - (shop?.balance ?? 0), 'punktu', 'punktów', 'punktów')}. Zrób jeszcze kilka zadań!</p>
       {/if}
       {#if buyError}<div class="error-box">{buyError}</div>{/if}
-      <button class="btn primary block" use:pending={{ busy: busy.on, disabled: !enough }} onclick={buy}>
-        {reward ? 'Wybieram!' : 'Kupuję!'}
-      </button>
+      {#if canSave}
+        <button class="btn primary block" use:pending={busy.is('save')} onclick={save}>
+          <img src="/piggy/piggy-normal.webp" alt="" width="28" height="28" />
+          {isGoal ? 'Do skarbonki' : 'Odkładaj w skarbonce'}
+        </button>
+        {#if piggy?.goal && !isGoal}<p class="muted small">Zmieni cel skarbonki ({piggy.goal.name}). Zebrane punkty zostają.</p>{/if}
+      {:else}
+        <button class="btn primary block" use:pending={{ busy: busy.on, disabled: !enough }} onclick={buy}>
+          {reward ? 'Wybieram!' : 'Kupuję!'}
+        </button>
+      {/if}
     {/if}
   </div>
 </Sheet>

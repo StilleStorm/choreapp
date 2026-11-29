@@ -15,12 +15,18 @@ export function nameList(names: string[]): string {
 
 /** The short status under a menu entry. */
 export function templateBadge(t: TemplateDto, nameOf: (id: string) => string | undefined, today: LocalDate): string {
-  const names = t.activeMembers.map(nameOf).filter((n): n is string => !!n);
-  if (t.recurrence.kind !== 'once') return names.length > 0 ? `Trwa: ${nameList(names)}` : 'Nie zlecone';
+  const namesOf = (ids: string[]) => ids.map(nameOf).filter((n): n is string => !!n);
+  const recurring = t.recurrence.kind !== 'once';
+  const running = namesOf(t.activeMembers);
+  if (recurring && running.length > 0) return `Trwa: ${nameList(running)}`;
   if (t.upcoming > 0 && t.lastDate) {
+    // An older server sends no upcomingMembers; its activeMembers are the one-offs' children.
+    const names = namesOf(t.upcomingMembers ?? (recurring ? [] : t.activeMembers));
+    // For a recurring template this is a day changed by hand after its series ended.
     const when = t.lastDate === today ? 'dziś' : t.lastDate === addDays(today, 1) ? 'jutro' : dayMonth(t.lastDate);
     return names.length > 0 ? `Zlecone na ${when}: ${nameList(names)}` : `Zlecone na ${when}`;
   }
+  if (recurring) return 'Nie zlecone';
   if (t.lastDate) return `Ostatnio ${dayMonth(t.lastDate)}`;
   return 'Jeszcze nie zlecone';
 }

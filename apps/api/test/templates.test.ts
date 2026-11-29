@@ -224,6 +224,22 @@ describe('editing and deleting one day', () => {
     expect((await agenda(ola.token, tomorrow()))[0].title).toBe('Umyj zęby');
   });
 
+  it('an ended series with a hand-changed day still ahead is no longer active', async () => {
+    const { fam, ola } = await setup();
+    const t = await newTemplate(fam);
+    const s = await assign(fam, t.body.id, [ola.id]);
+    const occ = (await agenda(ola.token, tomorrow()))[0];
+    const day = addDays(today(), 3);
+    const moved = await call('PATCH', `/v1/occurrences/${occ.occurrenceId}`, {
+      token: fam.parentToken,
+      json: { memberIds: [ola.id], title: 'Umyj zęby', icon: 'tooth', points: 5, dueTime: '20:00', date: day },
+    });
+    expect(moved.status).toBe(200);
+    expect((await call('POST', `/v1/tasks/${s.body.id}/end`, { token: fam.parentToken })).status).toBe(200);
+    const detail = (await call('GET', `/v1/templates/${t.body.id}`, { token: fam.parentToken })).body;
+    expect(detail).toMatchObject({ activeSeries: [], activeMembers: [], upcomingMembers: [ola.id], upcoming: 1, lastDate: day });
+  });
+
   it('a day can be moved to a later day, not to the past', async () => {
     const { fam, ola } = await setup();
     const t = await newTemplate(fam, { recurrence: { kind: 'once' } });

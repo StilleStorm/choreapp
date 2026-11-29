@@ -1,12 +1,15 @@
 import { guaranteedRarityFor, type Rarity } from '@choreapp/core';
 import type { ItemDto, NewItemDto, RevealReason } from '@choreapp/shared';
 
+export type PackReason = RevealReason | 'piggy';
+
 /** One pack to open: a single sticker, or the 3 stickers of a streak pack. */
 export interface Pack {
   key: string;
   /** Pack colour: the sticker's rarity, or the streak pack's guaranteed rarity. */
   rarity: Rarity;
-  reason: RevealReason;
+  /** 'piggy' is app-only: a sticker the child broke the piggy bank for. */
+  reason: PackReason;
   streakDays: number | null;
   items: ItemDto[];
   /** From GET /v1/collection/new (marked seen once opened). */
@@ -15,7 +18,7 @@ export interface Pack {
 
 const ORDER: Rarity[] = ['common', 'rare', 'legendary'];
 
-export function packRarity(reason: RevealReason, streakDays: number | null, rarities: readonly Rarity[]): Rarity {
+export function packRarity(reason: PackReason, streakDays: number | null, rarities: readonly Rarity[]): Rarity {
   if (reason === 'streak' && streakDays) return guaranteedRarityFor(streakDays);
   return rarities.reduce<Rarity>((best, r) => (ORDER.indexOf(r) > ORDER.indexOf(best) ? r : best), 'common');
 }
@@ -37,9 +40,10 @@ export function groupPacks(items: readonly NewItemDto[]): Pack[] {
 }
 
 /** Why the child got the pack, so they learn what earns stickers. */
-export const REASON_CAPTION: Record<RevealReason, (days: number | null) => string> = {
+export const REASON_CAPTION: Record<PackReason, (days: number | null) => string> = {
   first_task: () => 'Za pierwsze zadanie dnia!',
   bonus_task: () => 'Bonus za zadanie!',
   streak: (days) => (days ? `Paczka za serię ${days} dni!` : 'Paczka za serię!'),
   shop: () => 'Kupione w sklepie',
+  piggy: () => 'Ze skarbonki!',
 };

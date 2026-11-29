@@ -371,6 +371,14 @@ select:focus {
   padding: 10px 12px;
   font-size: 0.9rem;
 }
+.warning-box {
+  background: var(--warning-soft);
+  color: var(--warning);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
 .info-box {
   background: var(--accent-soft);
   color: var(--text);
