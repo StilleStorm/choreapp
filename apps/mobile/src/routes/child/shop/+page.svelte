@@ -27,7 +27,7 @@
   async function load() {
     try {
       [shop, piggy] = await Promise.all([api.get<ShopDto>('/v1/shop'), api.get<PiggyDto>('/v1/members/me/piggy').catch(() => null)]);
-      // From the piggy's goal list ("Lub wybierz naklejkę w albumie"): land on the sticker albums.
+      // From the piggy's goal list ("Lub wybierz naklejkę, awatar albo ramkę"): land on the sticker albums.
       if (new URLSearchParams(location.search).has('naklejki')) {
         tab = 'sticker';
         await tick();
@@ -225,7 +225,12 @@
           <img src="/piggy/piggy-normal.webp" alt="" width="28" height="28" />
           {isGoal ? 'Do skarbonki' : 'Odkładaj w skarbonce'}
         </button>
-        {#if piggy?.goal && !isGoal}<p class="muted small">Zmieni cel skarbonki ({piggy.goal.name}). Zebrane punkty zostają.</p>{/if}
+        {#if piggy?.goal && !isGoal}
+          <p class="muted small">
+            Zmieni cel skarbonki ({piggy.goal.name}).
+            {#if piggy.saved > cost}Skarbonka będzie pełna, a {piggy.saved - cost} pkt wróci do Ciebie.{:else}Zebrane punkty zostają.{/if}
+          </p>
+        {/if}
       {:else if !enough}
         <button class="btn primary block" disabled>{reward ? 'Wybieram!' : 'Kupuję!'}</button>
       {/if}

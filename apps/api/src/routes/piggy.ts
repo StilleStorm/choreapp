@@ -8,7 +8,7 @@ import { newId } from '../lib/crypto.js';
 import { first, run } from '../lib/db.js';
 import { ApiError, background, body, conflict, notFound } from '../lib/http.js';
 import { loadFamily } from '../lib/rows.js';
-import { goalOf, piggyState, SAVED_SQL } from '../services/piggy.js';
+import { goalOf, piggyState, SAVED_SQL, savedOf } from '../services/piggy.js';
 import { notifyRewardChosen } from '../services/notify.js';
 import { balances } from '../services/stats.js';
 import { resolveChild } from './points.js';
@@ -44,7 +44,18 @@ export const piggy = new Hono<AppBindings>()
       input.id,
       Date.now(),
     );
-    return c.json((await piggyState(c.env, family, memberId, origin)).dto);
+    // A cheaper goal than what is saved: the piggy is full and the surplus goes
+    // straight back to the wallet (only if nothing moved since, so a double tap returns it once).
+    const saved = await savedOf(c.env, memberId);
+    if (saved > goal.cost) {
+      await c.env.DB.prepare(
+        `INSERT INTO points_ledger (id, member_id, amount, reason, created_at)
+         SELECT ?1, ?2, ?3, 'piggy_out', ?4 WHERE ${SAVED_SQL('?2')} = ?5`,
+      )
+        .bind(newId(), memberId, saved - goal.cost, Date.now(), saved)
+        .run();
+    }
+    return c.json({ ...(await piggyState(c.env, family, memberId, origin)).dto, balance: (await balances(c.env.DB, memberId)).balance });
   })
 
   /** Put points in: only towards an available goal, and never past its price. */

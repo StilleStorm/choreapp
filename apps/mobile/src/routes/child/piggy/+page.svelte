@@ -48,7 +48,10 @@
   async function doPick(g: GoalChoice) {
     goalError = '';
     try {
-      piggy = await api.put<PiggyDto>('/v1/piggy/goal', { kind: g.kind, id: g.id });
+      // A cheaper goal than what is saved sends the surplus back to the wallet (1.0.24 API returns the balance).
+      const r = await api.put<PiggyDto & { balance?: number }>('/v1/piggy/goal', { kind: g.kind, id: g.id });
+      piggy = r;
+      if (shop && typeof r.balance === 'number') shop = { ...shop, balance: r.balance };
       goalOpen = false;
     } catch (e) {
       goalError = errorMessage(e);
@@ -205,7 +208,7 @@
 
 <Sheet bind:open={goalOpen} title="Wybierz cel">
   <div class="stack">
-    {#if piggy && piggy.saved > 0}<p class="muted small">Punkty w skarbonce ({piggy.saved}) zostają przy zmianie celu.</p>{/if}
+    {#if piggy && piggy.saved > 0}<p class="muted small">Punkty w skarbonce ({piggy.saved}) zostają przy zmianie celu. Jeśli nowy cel kosztuje mniej, reszta wróci do Ciebie.</p>{/if}
     {#if goalError}<div class="error-box">{goalError}</div>{/if}
     {#if choices.length === 0}
       <p class="muted">Rodzic nie dodał jeszcze nagrody za co najmniej {piggy?.minGoal ?? 30} pkt. Poproś go o nagrodę!</p>
