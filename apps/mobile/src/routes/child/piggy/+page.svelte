@@ -48,7 +48,10 @@
   async function doPick(g: GoalChoice) {
     goalError = '';
     try {
-      piggy = await api.put<PiggyDto>('/v1/piggy/goal', { kind: g.kind, id: g.id });
+      // A cheaper goal than what is saved sends the surplus back to the wallet (1.0.24 API returns the balance).
+      const r = await api.put<PiggyDto & { balance?: number }>('/v1/piggy/goal', { kind: g.kind, id: g.id });
+      piggy = r;
+      if (shop && typeof r.balance === 'number') shop = { ...shop, balance: r.balance };
       goalOpen = false;
     } catch (e) {
       goalError = errorMessage(e);
@@ -119,7 +122,7 @@
   }
   async function afterBreak() {
     // A sticker comes as a pack to open, like one bought in the shop.
-    if (broke?.item) packs.showPurchase(broke.item, 'piggy');
+    if (broke?.item?.kind === 'sticker') packs.showPurchase(broke.item, 'piggy');
     broke = null;
     await load();
   }
@@ -150,7 +153,7 @@
     {#if !piggy.goal}
       <section class="card stack intro">
         <h2>Na co zbierasz?</h2>
-        <p>Wybierz nagrodę albo naklejkę ze sklepu i wrzucaj do skarbonki punkty. Gdy uzbierasz całość, rozbijesz skarbonkę, dostaniesz nagrodę i jeszcze <strong>premię 10%</strong>!</p>
+        <p>Wybierz nagrodę od rodziców albo naklejkę, awatar lub ramkę ze sklepu i wrzucaj do skarbonki punkty. Gdy uzbierasz całość, rozbijesz skarbonkę, dostaniesz to, na co zbierasz, i jeszcze <strong>premię 10%</strong>!</p>
         <p class="muted small">Cel musi kosztować co najmniej {piggy.minGoal} pkt.</p>
         <button class="btn primary block" onclick={openGoals}>Wybierz cel</button>
       </section>
@@ -178,7 +181,7 @@
             <PiggyCoins lit={litCoins(piggy)} bonus={piggy.shownBonus} big />
           </div>
           {#if stage === 'reached'}
-            <p class="ready">Uzbierane! Rozbij skarbonkę, a dostaniesz nagrodę i <strong>+{piggy.bonus} pkt premii</strong>.</p>
+            <p class="ready">Uzbierane! Rozbij skarbonkę: cel będzie Twój, a do tego <strong>+{piggy.bonus} pkt premii</strong>.</p>
             <button class="btn primary block smash" use:pending={busy.is('break')} onclick={smash}>🔨 Rozbij skarbonkę!</button>
           {:else}
             <p class="muted small">
@@ -205,7 +208,7 @@
 
 <Sheet bind:open={goalOpen} title="Wybierz cel">
   <div class="stack">
-    {#if piggy && piggy.saved > 0}<p class="muted small">Punkty w skarbonce ({piggy.saved}) zostają przy zmianie celu.</p>{/if}
+    {#if piggy && piggy.saved > 0}<p class="muted small">Punkty w skarbonce ({piggy.saved}) zostają przy zmianie celu. Jeśli nowy cel kosztuje mniej, reszta wróci do Ciebie.</p>{/if}
     {#if goalError}<div class="error-box">{goalError}</div>{/if}
     {#if choices.length === 0}
       <p class="muted">Rodzic nie dodał jeszcze nagrody za co najmniej {piggy?.minGoal ?? 30} pkt. Poproś go o nagrodę!</p>
@@ -221,7 +224,7 @@
       {/each}
     </div>
     <!-- Stickers are picked in the shop's albums ("Odkładaj w skarbonce" on the sticker). -->
-    <button class="btn block" onclick={toStickers}>Lub wybierz naklejkę w albumie</button>
+    <button class="btn block" onclick={toStickers}>Lub wybierz naklejkę, awatar albo ramkę</button>
   </div>
 </Sheet>
 
@@ -253,7 +256,7 @@
 </Sheet>
 
 {#if broke}
-  <PiggyBreak result={broke.result} goalName={broke.name} cost={broke.cost} kind={broke.kind} ondone={afterBreak} />
+  <PiggyBreak result={broke.result} goalName={broke.name} cost={broke.cost} kind={broke.kind} itemKind={broke.item?.kind ?? 'sticker'} ondone={afterBreak} />
 {/if}
 
 <style>

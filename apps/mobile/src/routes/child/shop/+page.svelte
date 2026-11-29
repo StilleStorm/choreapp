@@ -27,7 +27,7 @@
   async function load() {
     try {
       [shop, piggy] = await Promise.all([api.get<ShopDto>('/v1/shop'), api.get<PiggyDto>('/v1/members/me/piggy').catch(() => null)]);
-      // From the piggy's goal list ("Lub wybierz naklejkę w albumie"): land on the sticker albums.
+      // From the piggy's goal list ("Lub wybierz naklejkę, awatar albo ramkę"): land on the sticker albums.
       if (new URLSearchParams(location.search).has('naklejki')) {
         tab = 'sticker';
         await tick();
@@ -67,8 +67,12 @@
   const cost = $derived(reward?.cost ?? item?.price ?? 0);
   const enough = $derived((shop?.balance ?? 0) >= cost);
 
-  /** Not enough points yet: save for it in the piggy bank instead (rewards and stickers from the minimum up). */
-  const canSave = $derived(!!piggy && !enough && cost >= PIGGY_MIN_GOAL && (!!reward || item?.kind === 'sticker'));
+  /**
+   * Anything from the minimum up can be a piggy goal: a parent reward, a
+   * sticker, an avatar or a frame. With enough points "Kupuję!" comes first
+   * and saving is the second choice (it earns the bonus); without, saving is the only one.
+   */
+  const canSave = $derived(!!piggy && cost >= PIGGY_MIN_GOAL && (!!reward || (!!item && !item.theme)));
   const isGoal = $derived(!!piggy?.goal && piggy.goal.id === (reward?.id ?? item?.id));
   const save = () => busy.run(doSave, 'save');
   async function doSave() {
@@ -211,16 +215,24 @@
         <p class="muted">Brakuje Ci {cost - (shop?.balance ?? 0)} {plural(cost - (shop?.balance ?? 0), 'punktu', 'punktów', 'punktów')}. Zrób jeszcze kilka zadań!</p>
       {/if}
       {#if buyError}<div class="error-box">{buyError}</div>{/if}
+      {#if enough}
+        <button class="btn primary block" use:pending={{ busy: busy.on }} onclick={buy}>
+          {reward ? 'Wybieram!' : 'Kupuję!'}
+        </button>
+      {/if}
       {#if canSave}
-        <button class="btn primary block" use:pending={busy.is('save')} onclick={save}>
+        <button class="btn block" class:primary={!enough} use:pending={busy.is('save')} onclick={save}>
           <img src="/piggy/piggy-normal.webp" alt="" width="28" height="28" />
           {isGoal ? 'Do skarbonki' : 'Odkładaj w skarbonce'}
         </button>
-        {#if piggy?.goal && !isGoal}<p class="muted small">Zmieni cel skarbonki ({piggy.goal.name}). Zebrane punkty zostają.</p>{/if}
-      {:else}
-        <button class="btn primary block" use:pending={{ busy: busy.on, disabled: !enough }} onclick={buy}>
-          {reward ? 'Wybieram!' : 'Kupuję!'}
-        </button>
+        {#if piggy?.goal && !isGoal}
+          <p class="muted small">
+            Zastąpi obecny cel skarbonki: {piggy.goal.name}.
+            {#if piggy.saved > cost}Skarbonka będzie pełna, a {piggy.saved - cost} pkt wróci do Ciebie.{:else}Zebrane punkty zostają.{/if}
+          </p>
+        {/if}
+      {:else if !enough}
+        <button class="btn primary block" disabled>{reward ? 'Wybieram!' : 'Kupuję!'}</button>
       {/if}
     {/if}
   </div>

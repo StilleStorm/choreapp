@@ -21,14 +21,14 @@ async function addReward(fam: Family, name: string, cost: number, extra: Record<
   return (await call('POST', '/v1/rewards', { token: fam.parentToken, json: { name, icon: 'money', cost, ...extra } })).body;
 }
 
-async function sticker(price: number) {
+async function sticker(price: number, kind: 'sticker' | 'frame' | 'avatar' = 'sticker') {
   const packId = crypto.randomUUID();
   await env.DB.prepare("INSERT INTO pack (id, family_id, name, source, license, attribution, active, created_at) VALUES (?, NULL, 'W', 'https://x.org', 'CC0-1.0', NULL, 1, ?)")
     .bind(packId, Date.now())
     .run();
   const id = crypto.randomUUID();
-  await env.DB.prepare("INSERT INTO item (id, pack_id, kind, name, album, rarity, image_key, price, droppable) VALUES (?, ?, 'sticker', 'Lis', 'Las', 'rare', ?, ?, 1)")
-    .bind(id, packId, `builtin/${id}.svg`, price)
+  await env.DB.prepare("INSERT INTO item (id, pack_id, kind, name, album, rarity, image_key, price, droppable) VALUES (?, ?, ?, 'Lis', 'Las', 'rare', ?, ?, 1)")
+    .bind(id, packId, kind, `builtin/${id}.svg`, price)
     .run();
   return id;
 }
@@ -108,16 +108,35 @@ describe('skarbonka', () => {
     expect(gaveUp.body).toMatchObject({ goal: null, saved: 0, balance: 100 });
   });
 
-  it('a new goal keeps the saved points; a cheaper price leaves the surplus in the wallet', async () => {
+  it('a dearer goal keeps the saved points; a cheaper one returns the surplus to the wallet at once', async () => {
     const { fam, ola } = await setup();
     const a = await addReward(fam, 'Kino', 60);
     const b = await addReward(fam, 'Basen', 50);
+    const c = await addReward(fam, 'Rower', 200);
     await give(ola.id, 100);
     await goal(ola.token, 'reward', a.id);
     await deposit(ola.token, 55);
-    expect((await goal(ola.token, 'reward', b.id)).body).toMatchObject({ saved: 55, reached: true, bonus: 5 });
+    expect((await goal(ola.token, 'reward', c.id)).body).toMatchObject({ saved: 55, reached: false, bonus: 20, balance: 45 });
+    expect((await goal(ola.token, 'reward', b.id)).body).toMatchObject({ saved: 50, reached: true, bonus: 5, room: 0, balance: 50 });
     const br = (await call('POST', '/v1/piggy/break', { token: ola.token })).body;
-    expect(br).toMatchObject({ returned: 55, bonus: 5, balance: 100 - 55 + 55 + 5 - 50 });
+    expect(br).toMatchObject({ returned: 50, bonus: 5, balance: 50 + 50 + 5 - 50 });
+  });
+
+  it('changing to a goal under the saved points: piggy full, surplus back once, break pays the bonus only', async () => {
+    const { fam, ola } = await setup();
+    const big = await addReward(fam, 'Kino', 80);
+    const id = await sticker(30);
+    await give(ola.id, 50);
+    await goal(ola.token, 'reward', big.id);
+    await deposit(ola.token, 50);
+    expect(await balance(ola.token)).toBe(0);
+    const [r1, r2] = await Promise.all([goal(ola.token, 'item', id), goal(ola.token, 'item', id)]);
+    for (const r of [r1, r2]) expect(r.status).toBe(200);
+    expect(await state(ola.token)).toMatchObject({ saved: 30, reached: true, room: 0 });
+    expect(await balance(ola.token)).toBe(20);
+    expect((await goal(ola.token, 'item', id)).body).toMatchObject({ saved: 30, balance: 20 });
+    const br = (await call('POST', '/v1/piggy/break', { token: ola.token })).body;
+    expect(br).toMatchObject({ returned: 30, bonus: 3, itemId: id, balance: 20 + 30 + 3 - 30 });
   });
 
   it('a one-time reward taken by a sibling first leaves the other piggy untouched', async () => {
@@ -143,6 +162,18 @@ describe('skarbonka', () => {
     const br = (await call('POST', '/v1/piggy/break', { token: ola.token })).body;
     expect(br).toMatchObject({ itemId: id, bonus: 4, balance: 4 });
     expect((await call('POST', `/v1/shop/items/${id}/buy`, { token: ola.token })).body.error).toBe('already_owned');
+  });
+
+  it('a frame or an avatar can be the goal too, even with enough points to buy it', async () => {
+    const { ola } = await setup();
+    for (const kind of ['frame', 'avatar'] as const) {
+      const id = await sticker(50, kind);
+      await give(ola.id, 50);
+      expect((await goal(ola.token, 'item', id)).body.goal).toMatchObject({ kind: 'item', cost: 50, available: true });
+      await deposit(ola.token, 50);
+      expect((await call('POST', '/v1/piggy/break', { token: ola.token })).body).toMatchObject({ itemId: id, bonus: 5 });
+      expect((await call('POST', `/v1/shop/items/${id}/buy`, { token: ola.token })).body.error).toBe('already_owned');
+    }
   });
 
   it('only the child changes their piggy; a parent can look', async () => {
