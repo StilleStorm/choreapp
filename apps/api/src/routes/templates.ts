@@ -66,7 +66,10 @@ function toDto(t: TemplateRow, usage: Usage, children: Set<string>, today: Local
   const heads = usage.heads.filter((h) => h.template_id === t.id).map((h) => h.id);
   const once = usage.onceRows.filter((r) => r.template_id === t.id);
   const upcoming = once.filter((r) => r.start_date >= today);
-  const taskIds = new Set([...heads, ...upcoming.map((r) => r.id)]);
+  // A recurring template's children are those on its running series only: a
+  // day changed by hand is a one-off from the same template and must not keep
+  // an ended series showing "Trwa" (it counts in `upcoming` instead).
+  const taskIds = new Set(recurrence.kind === 'once' ? upcoming.map((r) => r.id) : heads);
   const members = [...new Set(usage.assignees.filter((a) => taskIds.has(a.task_id) && children.has(a.member_id)).map((a) => a.member_id))];
   const lastDate = once.reduce<string | null>((m, r) => (m === null || r.start_date > m ? r.start_date : m), null);
   return {

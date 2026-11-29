@@ -37,6 +37,9 @@ describe('template helpers', () => {
   it('badges for recurring and one-off templates', () => {
     expect(templateBadge(tpl({ recurrence: { kind: 'daily' }, activeMembers: ['o', 'z'] }), nameOf, today)).toBe('Trwa: Ola i Zosia');
     expect(templateBadge(tpl({ recurrence: { kind: 'daily' } }), nameOf, today)).toBe('Nie zlecone');
+    // Ended series, one hand-changed day still ahead: not "Trwa".
+    expect(templateBadge(tpl({ recurrence: { kind: 'daily' }, lastDate: '2026-12-02', upcoming: 1 }), nameOf, today)).toBe('Zlecone na 2 grudnia');
+    expect(templateBadge(tpl({ recurrence: { kind: 'daily' }, lastDate: '2026-11-10' }), nameOf, today)).toBe('Nie zlecone');
     expect(templateBadge(tpl(), nameOf, today)).toBe('Jeszcze nie zlecone');
     expect(templateBadge(tpl({ lastDate: '2026-11-12' }), nameOf, today)).toBe('Ostatnio 12 listopada');
     expect(templateBadge(tpl({ lastDate: '2026-11-29', upcoming: 1, activeMembers: ['o'] }), nameOf, today)).toBe('Zlecone na jutro: Ola');
