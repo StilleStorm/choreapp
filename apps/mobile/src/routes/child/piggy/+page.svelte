@@ -153,7 +153,7 @@
     {#if !piggy.goal}
       <section class="card stack intro">
         <h2>Na co zbierasz?</h2>
-        <p>Wybierz nagrodę od rodziców albo naklejkę, awatar lub ramkę ze sklepu i wrzucaj do skarbonki punkty. Gdy uzbierasz całość, rozbijesz skarbonkę, dostaniesz nagrodę i jeszcze <strong>premię 10%</strong>!</p>
+        <p>Wybierz nagrodę od rodziców albo naklejkę, awatar lub ramkę ze sklepu i wrzucaj do skarbonki punkty. Gdy uzbierasz całość, rozbijesz skarbonkę, dostaniesz to, na co zbierasz, i jeszcze <strong>premię 10%</strong>!</p>
         <p class="muted small">Cel musi kosztować co najmniej {piggy.minGoal} pkt.</p>
         <button class="btn primary block" onclick={openGoals}>Wybierz cel</button>
       </section>
@@ -181,7 +181,7 @@
             <PiggyCoins lit={litCoins(piggy)} bonus={piggy.shownBonus} big />
           </div>
           {#if stage === 'reached'}
-            <p class="ready">Uzbierane! Rozbij skarbonkę, a dostaniesz nagrodę i <strong>+{piggy.bonus} pkt premii</strong>.</p>
+            <p class="ready">Uzbierane! Rozbij skarbonkę: cel będzie Twój, a do tego <strong>+{piggy.bonus} pkt premii</strong>.</p>
             <button class="btn primary block smash" use:pending={busy.is('break')} onclick={smash}>🔨 Rozbij skarbonkę!</button>
           {:else}
             <p class="muted small">
