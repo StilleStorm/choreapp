@@ -1,6 +1,7 @@
 <script lang="ts">
   import { PIGGY_MIN_GOAL } from '@choreapp/core';
   import type { ItemDto, PiggyDto, RewardDto, ShopDto } from '@choreapp/shared';
+  import { tick } from 'svelte';
   import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
   import { Busy } from '#lib/busy.svelte.js';
@@ -26,6 +27,12 @@
   async function load() {
     try {
       [shop, piggy] = await Promise.all([api.get<ShopDto>('/v1/shop'), api.get<PiggyDto>('/v1/members/me/piggy').catch(() => null)]);
+      // From the piggy's goal list ("Naklejki w sklepie"): land on the stickers.
+      if (new URLSearchParams(location.search).has('naklejki')) {
+        tab = 'sticker';
+        await tick();
+        document.getElementById('digital')?.scrollIntoView({ block: 'start' });
+      }
     } catch (e) {
       error = errorMessage(e);
     }
@@ -146,7 +153,7 @@
       </section>
     {/if}
 
-    <section class="section">
+    <section class="section" id="digital">
       <h2 class="section-title">Rzeczy cyfrowe</h2>
       <div class="segmented" role="tablist">
         <button aria-pressed={tab === 'sticker'} onclick={() => (tab = 'sticker')}>Naklejki</button>

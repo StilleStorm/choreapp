@@ -115,7 +115,7 @@
   }
   function toStickers() {
     goalOpen = false;
-    void goto('/child/shop');
+    void goto('/child/shop?naklejki');
   }
   async function afterBreak() {
     // A sticker comes as a pack to open, like one bought in the shop.

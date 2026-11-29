@@ -389,7 +389,7 @@
     {:else if stage === 'summary'}
       <div class="card result">
         <h2>{pack.items.length > 1 ? 'Nowe naklejki!' : 'Nowa naklejka!'}</h2>
-        <div class="row-items">
+        <div class="row-items" class:single={pack.items.length === 1}>
           {#each pack.items as it (it.id)}
             <figure data-rarity={it.rarity}>
               <img src={it.imageUrl} alt={it.name} />
@@ -811,26 +811,55 @@
     width: 100%;
     margin-top: 6px;
   }
+  /* Full card width: the card is a centred column, so without it the row
+     shrink-wraps and the figures collapse to a few px. Fixed px sizes, no
+     aspect-ratio (old WebViews). */
   .row-items {
     display: flex;
     justify-content: center;
-    gap: 10px;
-    margin: 6px 0 4px;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+    margin: 8px 0 6px;
   }
   .row-items figure {
     margin: 0;
-    width: 30%;
-    max-width: 110px;
+    flex: 0 1 100px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
   }
   .row-items img {
-    width: 100%;
-    aspect-ratio: 1;
+    display: block;
+    width: 88px;
+    height: 88px;
+    max-width: 100%;
     object-fit: contain;
   }
   .row-items figcaption {
-    font-size: 0.75rem;
+    width: 100%;
+    font-size: 0.8rem;
     font-weight: 700;
-    line-height: 1.15;
+    line-height: 1.2;
+    overflow-wrap: break-word;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+  .row-items.single figure {
+    flex: 0 1 220px;
+  }
+  .row-items.single img {
+    width: 140px;
+    height: 140px;
+  }
+  .row-items.single figcaption {
+    font-size: 1.05rem;
+    font-weight: 800;
   }
   /* Visually hidden, reachable by TalkBack and the keyboard. */
   .sr-open {
