@@ -68,9 +68,12 @@ describe('reporting', () => {
 
   it('can report overdue tasks; the parent sees them flagged late', async () => {
     const { fam, ola } = await setup();
-    await makeTask(fam, [ola.id], { startDate: addDays(today(), -2) });
+    const t = await makeTask(fam, [ola.id], { startDate: addDays(today(), -2) });
+    // The task existed before its deadline (one added afterwards is never late).
+    await env.DB.prepare('UPDATE task SET created_at = ? WHERE id = ?').bind(Date.now() - 4 * 86_400_000, t.id).run();
     const item = await occurrenceFor(ola.token);
     expect(item.children[0].state).toBe('overdue');
+    expect(item.addedLate).toBe(false);
     const r = await call('POST', `/v1/occurrences/${item.occurrenceId}/report`, { token: ola.token, json: { clientOpId: opId() } });
     expect(r.status).toBe(201);
     expect((await call('GET', '/v1/approvals', { token: fam.parentToken })).body[0].late).toBe(true);

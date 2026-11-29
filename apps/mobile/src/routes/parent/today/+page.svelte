@@ -7,7 +7,7 @@
   import Icon from '#lib/components/Icon.svelte';
   import OccurrenceSheet from '#lib/components/OccurrenceSheet.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
-  import StateBadge from '#lib/components/StateBadge.svelte';
+  import StateBadge, { shownState } from '#lib/components/StateBadge.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { clockTime, longDate, relativeDay } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
@@ -172,7 +172,7 @@
                 <span class="title">{item.title}</span>
                 {#if item.date !== today}<span class="meta">{relativeDay(item.date, today)}</span>{/if}
               </span>
-              <StateBadge state={stateOf(item, child.id)} />
+              <StateBadge state={shownState(stateOf(item, child.id), item.addedLate)} />
             </button>
           {:else}
             <p class="empty small">Brak zadań na dziś.</p>

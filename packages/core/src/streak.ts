@@ -10,9 +10,12 @@
  *  - Shared "any one of you" tasks done on time by a sibling are neutral.
  *  - Days still in progress (something not yet due) neither count nor break.
  *  - A held shield ("Tarcza", below) turns a failed day into a neutral one.
+ *  - A task added at or after its due instant (a parent adding a task today
+ *    on a past day) never breaks a streak: done on time (a parent's
+ *    "Zrobione" vouches the due instant) it counts, otherwise it is neutral.
  */
 import type { LocalDate } from './date.js';
-import type { CompletionRecord } from './status.js';
+import { addedAfterDue, type CompletionRecord } from './status.js';
 
 export interface StreakOccurrence {
   date: LocalDate;
@@ -25,6 +28,8 @@ export interface StreakOccurrence {
   own: readonly CompletionRecord[];
   /** Siblings' completions (only relevant for "any" tasks). */
   others?: readonly CompletionRecord[];
+  /** When the task was created; at/after `due` the occurrence can't fail. */
+  addedAt?: number;
 }
 
 export type DayResult = 'complete' | 'failed' | 'pending' | 'empty';
@@ -61,6 +66,8 @@ function occurrenceResult(o: StreakOccurrence, opts: StreakOptions): OccResult {
     if (o.own.some((c) => maybeOnTime(c, o.due))) return 'pending';
     if (o.sharedMode === 'any' && (o.others ?? []).some((c) => maybeOnTime(c, o.due))) return 'pending';
   }
+  // Added after its deadline: nobody could have done it on time.
+  if (addedAfterDue(o.addedAt, o.due)) return 'neutral';
   return opts.now >= o.due ? 'failed' : 'pending';
 }
 

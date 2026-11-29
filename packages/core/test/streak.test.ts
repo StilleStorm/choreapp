@@ -419,3 +419,48 @@ describe('tasks left today (streak hint)', () => {
     expect(tasksLeftToday(occs, today, now)).toBe(0);
   });
 });
+
+describe('backdated tasks (added at/after their due instant)', () => {
+  const now = at('2026-11-24', '12:00');
+  const added = at('2026-11-24', '10:00');
+
+  it('a backdated task left undone is neutral, not a failed day', () => {
+    const occs = [...perfectDays('2026-11-23', 3), occ('2026-11-22', [], { addedAt: added })];
+    expect(dayResults(occs, { now }).get('2026-11-22')).toBe('complete');
+    expect(computeStreak(occs, { now }).current).toBe(3);
+    expect(computeStreak(occs, { now, strict: true }).current).toBe(3);
+    // Alone on its day it neither counts nor breaks.
+    expect(dayResults([occ('2026-11-20', [], { addedAt: added })], { now }).get('2026-11-20')).toBe('empty');
+  });
+
+  it('a backdated task ticked off by the parent (vouched at the due instant) counts', () => {
+    const vouched: CompletionRecord = { memberId: 'kid', status: 'approved', reportedAt: dueInstant('2026-11-20', null, WAW) };
+    const occs = [...perfectDays('2026-11-23', 3), occ('2026-11-20', [vouched], { addedAt: added })];
+    expect(dayResults(occs, { now }).get('2026-11-20')).toBe('complete');
+    expect(computeStreak(occs, { now }).current).toBe(4) // the vouched day extends the run;
+  });
+
+  it('a backdated task the child reports late is still neutral', () => {
+    const lateReport = done('2026-11-24', '11:00');
+    const occs = [...perfectDays('2026-11-23', 3), occ('2026-11-23', [lateReport], { addedAt: added })];
+    expect(computeStreak(occs, { now }).current).toBe(3);
+  });
+
+  it('a series created with a past start date: past days are neutral, today still counts', () => {
+    const series = ['2026-11-20', '2026-11-21', '2026-11-22', '2026-11-23', '2026-11-24'].map((d) => occ(d, [], { addedAt: added }));
+    const occs = [...perfectDays('2026-11-23', 4), ...series];
+    expect(computeStreak(occs, { now }).current).toBe(4);
+    expect(dayResults(occs, { now }).get('2026-11-24')).toBe('pending');
+    expect(tasksLeftToday(occs, '2026-11-24', now)).toBe(1);
+    const doneToday = [...occs.slice(0, -1), occ('2026-11-24', [done('2026-11-24', '11:30')], { addedAt: added })];
+    expect(computeStreak(doneToday, { now }).current).toBe(5);
+  });
+
+  it('a task added before its deadline and missed still breaks the streak', () => {
+    const occs = [...perfectDays('2026-11-22', 3), occ('2026-11-23', [], { addedAt: at('2026-11-23', '08:00') })];
+    expect(computeStreak(occs, { now }).current).toBe(0);
+    // Added today with a due time already passed: not the child's to miss.
+    const passed = occ('2026-11-24', [], { dueTime: '09:00', addedAt: added });
+    expect(computeStreak([...perfectDays('2026-11-23', 2), passed], { now }).current).toBe(2);
+  });
+});

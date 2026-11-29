@@ -4,6 +4,7 @@
  */
 import {
   addDays,
+  addedAfterDue,
   computeStreak,
   dueInstant,
   guaranteedRarityFor,
@@ -29,6 +30,8 @@ interface MemberOccRow {
   title: string;
   icon: string;
   points: number;
+  /** task.created_at: a task added after an occurrence's due instant never counts against the child. */
+  created_at: number;
 }
 
 interface ComplRow {
@@ -47,7 +50,7 @@ export interface MemberHistory {
 export async function loadHistory(db: D1Database, family: FamilyRow, memberId: string, today: LocalDate, days = 400): Promise<MemberHistory> {
   const occs = await all<MemberOccRow>(
     db,
-    `SELECT o.id AS occurrence_id, o.date, t.due_time, t.shared_mode, o.cancelled_at, t.title, t.icon, t.points
+    `SELECT o.id AS occurrence_id, o.date, t.due_time, t.shared_mode, o.cancelled_at, t.title, t.icon, t.points, t.created_at
        FROM occurrence o
        JOIN task t ON t.id = o.task_id
        JOIN task_assignee ta ON ta.task_id = t.id AND ta.member_id = ?
@@ -91,6 +94,7 @@ export function streakOccurrences(h: MemberHistory): StreakOccurrence[] {
     cancelled: o.cancelled_at !== null,
     own: o.own.map(toRecord),
     others: o.others.map(toRecord),
+    addedAt: o.created_at,
   }));
 }
 
@@ -224,7 +228,7 @@ export function historyEntries(h: MemberHistory, today: LocalDate, now: number, 
       icon: o.icon,
       status,
       points: status === 'approved' ? o.points : 0,
-      late: !!latest && latest.reportedAt > o.due,
+      late: !!latest && latest.reportedAt > o.due && !addedAfterDue(o.created_at, o.due),
       at: latest?.reportedAt ?? null,
     });
   }
@@ -243,6 +247,8 @@ export function onTimeRate(h: MemberHistory, today: LocalDate, days = 30): { rat
     const mine = o.own.some((c) => c.status === 'approved' && c.reported_at <= o.due);
     const sibling = o.shared_mode === 'any' && o.others.some((c) => c.status === 'approved' && c.reported_at <= o.due);
     if (sibling && !mine) continue;
+    // Added after its deadline and not done on time: not the child's to miss.
+    if (!mine && addedAfterDue(o.created_at, o.due)) continue;
     due++;
     if (mine) onTime++;
   }

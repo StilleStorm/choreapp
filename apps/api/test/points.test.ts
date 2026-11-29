@@ -1,6 +1,8 @@
 import { addDays, localDateAt, seededRng, zonedToEpoch } from '@choreapp/core';
 import { afterEach, describe, expect, it } from 'vitest';
+import type { FamilyRow } from '../src/lib/rows.js';
 import { rewardRng } from '../src/services/rewards.js';
+import { memberStreak } from '../src/services/stats.js';
 import { addChild, call, env, registerFamily, type Family } from './helpers.js';
 
 const TZ = 'Europe/Warsaw';
@@ -63,8 +65,15 @@ async function reportAndApprove(fam: Family, child: { token: string }, occurrenc
   return call('POST', `/v1/completions/${rep.body.completionId}/approve`, { token: fam.parentToken });
 }
 
-/** Writes past days of a daily task as approved on time (what would have happened). */
+/**
+ * Writes past days of a daily task as approved on time (what would have happened).
+ * The task is dated back to the first day: it existed then (a task added after
+ * a day's deadline never counts against the child, see "backdated tasks").
+ */
 async function backfillDays(taskId: string, memberId: string, reviewerId: string, days: number) {
+  await env.DB.prepare('UPDATE task SET created_at = MIN(created_at, ?) WHERE id = ?')
+    .bind(zonedToEpoch(addDays(today(), -days), '06:00', TZ), taskId)
+    .run();
   for (let d = days; d >= 1; d--) {
     const date = addDays(today(), -d);
     const occId = crypto.randomUUID();
@@ -295,6 +304,47 @@ describe('random stickers', () => {
     const r = await reportAndApprove(fam, ola, item.occurrenceId);
     expect(r.body.drop.items).toHaveLength(0);
     expect(r.body.drop.fallbackPoints).toBe(5);
+  });
+});
+
+describe('backdated tasks (added today on a past day)', () => {
+  it('never break a streak the child already had, done or not, and are not shown late', async () => {
+    const { fam, ola } = await setup();
+    const daily = await createTask(fam, [ola.id], { recurrence: { kind: 'daily' }, startDate: addDays(today(), -3) });
+    await backfillDays(daily.id, ola.id, fam.parentId, 3);
+    const streak = async () => (await call('GET', `/v1/members/${ola.id}/points`, { token: fam.parentToken })).body.streak.current;
+    expect(await streak()).toBe(3);
+
+    // The parent adds a one-off on the day before yesterday and nobody does it.
+    await createTask(fam, [ola.id], { title: 'Zapomniane', startDate: addDays(today(), -2) });
+    expect(await streak()).toBe(3);
+    // Strict mode (streak packs) agrees.
+    const family = await env.DB.prepare('SELECT * FROM family WHERE id = ?').bind(fam.familyId).first<FamilyRow>();
+    expect((await memberStreak(env.DB, family!, ola.id, Date.now(), true)).current).toBe(3);
+    const agenda = (await call('GET', '/v1/agenda?overdue=1', { token: ola.token })).body.items;
+    const late = agenda.find((i: any) => i.title === 'Zapomniane');
+    expect(late.children[0].state).toBe('overdue'); // older apps still list it to do
+    expect(late.addedLate).toBe(true);
+    expect(agenda.find((i: any) => i.title !== 'Zapomniane').addedLate).toBe(false);
+    const week = (await call('GET', `/v1/week?start=${addDays(today(), -2)}`, { token: fam.parentToken })).body;
+    const cells = week.rows.find((r: any) => r.memberId === ola.id).cells;
+    expect(cells.find((c: any) => c.date === addDays(today(), -2))).toMatchObject({ overdue: 0 });
+    let s = (await call('GET', `/v1/members/${ola.id}/stats`, { token: fam.parentToken })).body;
+    expect(s.onTimeRate30).toBe(1);
+
+    // The child reports it now: not "po terminie" for the parent, streak unchanged.
+    const rep = await call('POST', `/v1/occurrences/${late.occurrenceId}/report`, { token: ola.token, json: { clientOpId: opId() } });
+    const approvals = (await call('GET', '/v1/approvals', { token: fam.parentToken })).body;
+    expect(approvals.find((a: any) => a.completionId === rep.body.completionId).late).toBe(false);
+    // The parent ticks it off with "Zrobione": done on time, streak keeps going .
+    const done = await call('POST', `/v1/occurrences/${late.occurrenceId}/complete`, {
+      token: fam.parentToken,
+      json: { memberId: ola.id, clientOpId: opId() },
+    });
+    expect(done.status).toBe(201);
+    s = (await call('GET', `/v1/members/${ola.id}/stats`, { token: fam.parentToken })).body;
+    expect(s.streak.current).toBe(3);
+    expect(s.history.find((h: any) => h.title === 'Zapomniane')).toMatchObject({ status: 'approved', late: false });
   });
 });
 

@@ -160,6 +160,12 @@ export interface AgendaItemDto {
   children: AgendaChildDto[];
   /** The menu template of the task (1.0.21+). */
   templateId?: string | null;
+  /**
+   * The task was added at/after this day's deadline (a parent put it on a past
+   * day). Its children's state still says 'overdue' (older apps), but it is not
+   * late: show it as to do, it never breaks a streak. Since 1.0.23.
+   */
+  addedLate?: boolean;
 }
 
 export interface AgendaDto {

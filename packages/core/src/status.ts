@@ -25,6 +25,15 @@ export function dueInstant(date: LocalDate, dueTime: LocalTime | null, tz: strin
 }
 
 /**
+ * A task added at or after an occurrence's due instant ("backdated": a parent
+ * puts today a task on a past day). Such an occurrence was never the child's
+ * to miss: it never breaks a streak and is not shown as late or overdue.
+ */
+export function addedAfterDue(addedAt: number | null | undefined, due: number): boolean {
+  return addedAt != null && addedAt >= due;
+}
+
+/**
  * The completion that decides the state: an approved one if there is one (it is
  * final; a parent's "Zrobione" may carry an earlier, vouched report time than a
  * rejected late report), otherwise the most recent by report time.

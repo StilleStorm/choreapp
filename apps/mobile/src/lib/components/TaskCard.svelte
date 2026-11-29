@@ -2,6 +2,7 @@
   import type { AgendaChildDto, AgendaItemDto } from '@choreapp/shared';
   import { relativeDay } from '../format.js';
   import { pending as busyButton } from '../pending.js';
+  import { shownState } from './StateBadge.svelte';
   import TaskIcon from './TaskIcon.svelte';
 
   let {
@@ -26,7 +27,7 @@
     onreport?: () => void;
   } = $props();
 
-  const state = $derived(pending ? 'reported' : child.state);
+  const state = $derived(pending ? 'reported' : shownState(child.state, item.addedLate));
 </script>
 
 <article class="task-card" data-state={state}>

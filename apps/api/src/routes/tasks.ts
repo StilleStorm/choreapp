@@ -374,8 +374,8 @@ export const tasks = new Hono<AppBindings>()
           if (!s) continue;
           if (s === 'approved' || s === 'closed') cell.done++;
           else if (s === 'reported') cell.waiting++;
-          else if (s === 'overdue') cell.overdue++;
-          else if (s === 'todo') cell.todo++;
+          else if (s === 'overdue' && !item.addedLate) cell.overdue++;
+          else if (s === 'todo' || s === 'overdue') cell.todo++;
           else cell.upcoming++;
         }
         return cell;

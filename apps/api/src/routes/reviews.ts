@@ -1,5 +1,5 @@
 /** Reporting "Zrobiłem", the approvals queue, approve and reject. */
-import { childState, dueInstant, type CompletionRecord } from '@choreapp/core';
+import { addedAfterDue, childState, dueInstant, type CompletionRecord } from '@choreapp/core';
 import { parentCompleteBody, rejectBody, reportBody, type ApprovalDto, type ApproveResultDto, type ParentCompleteResultDto } from '@choreapp/shared';
 import { Hono } from 'hono';
 import type { AppBindings } from '../env.js';
@@ -198,9 +198,10 @@ export const reviews = new Hono<AppBindings>()
       date: string;
       due_time: string | null;
       reported_at: number;
+      created_at: number;
     }>(
       c.env.DB,
-      `SELECT c.id, c.occurrence_id, c.member_id, m.name AS member_name, t.title, t.icon, t.points, o.date, t.due_time, c.reported_at
+      `SELECT c.id, c.occurrence_id, c.member_id, m.name AS member_name, t.title, t.icon, t.points, o.date, t.due_time, c.reported_at, t.created_at
          FROM completion c
          JOIN occurrence o ON o.id = c.occurrence_id
          JOIN task t ON t.id = o.task_id
@@ -209,7 +210,9 @@ export const reviews = new Hono<AppBindings>()
         ORDER BY c.reported_at`,
       family.id,
     );
-    const dto: ApprovalDto[] = rows.map((r) => ({
+    const dto: ApprovalDto[] = rows.map((r) => {
+      const due = dueInstant(r.date, r.due_time, family.timezone);
+      return {
       completionId: r.id,
       occurrenceId: r.occurrence_id,
       memberId: r.member_id,
@@ -219,8 +222,10 @@ export const reviews = new Hono<AppBindings>()
       points: r.points,
       date: r.date,
       reportedAt: r.reported_at,
-      late: r.reported_at > dueInstant(r.date, r.due_time, family.timezone),
-    }));
+      // A task added after its deadline is never "po terminie".
+      late: r.reported_at > due && !addedAfterDue(r.created_at, due),
+      };
+    });
     return c.json(dto);
   })
 

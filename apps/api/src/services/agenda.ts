@@ -2,7 +2,7 @@
  * The agenda: occurrences in a date range (plus anything still overdue) with
  * each assigned child's state computed from completions and the clock.
  */
-import { childState, latestCompletion, type CompletionRecord, type LocalDate } from '@choreapp/core';
+import { addedAfterDue, childState, dueInstant, latestCompletion, type CompletionRecord, type LocalDate } from '@choreapp/core';
 import type { AgendaChildDto, AgendaItemDto } from '@choreapp/shared';
 import { all, allIn } from '../lib/db.js';
 import type { FamilyRow } from '../lib/rows.js';
@@ -21,6 +21,7 @@ export interface OccurrenceJoinRow {
   due_time: string | null;
   recurrence: string | null;
   template_id: string | null;
+  created_at: number;
 }
 
 export interface CompletionRow {
@@ -36,7 +37,7 @@ export interface CompletionRow {
 
 const OCC_SELECT = `
   SELECT o.id AS occurrence_id, o.date, t.id AS task_id, t.series_id, t.title, t.icon, t.description,
-         t.points, t.shared_mode, t.due_time, t.recurrence, t.template_id
+         t.points, t.shared_mode, t.due_time, t.recurrence, t.template_id, t.created_at
     FROM occurrence o JOIN task t ON t.id = o.task_id`;
 
 /** Occurrences before `before` that some assigned child has not finished. */
@@ -165,6 +166,7 @@ export async function buildAgenda(db: D1Database, family: FamilyRow, opts: Agend
       recurring: r.recurrence !== null,
       children: childDtos,
       templateId: r.template_id,
+      addedLate: addedAfterDue(r.created_at, dueInstant(r.date, r.due_time, family.timezone)),
     });
   }
   items.sort(

@@ -12,7 +12,7 @@
   import DayEditForm from './DayEditForm.svelte';
   import Icon from './Icon.svelte';
   import Sheet from './Sheet.svelte';
-  import StateBadge from './StateBadge.svelte';
+  import StateBadge, { shownState } from './StateBadge.svelte';
   import TaskIcon from './TaskIcon.svelte';
 
   let {
@@ -176,7 +176,7 @@
           <Avatar name={m?.name ?? '?'} url={m?.avatarUrl} size={32} />
           <span class="grow">{m?.name}</span>
           <StateBadge
-            state={doneNow[ch.memberId] ? 'approved' : item.sharedMode === 'any' && Object.keys(doneNow).length > 0 ? 'closed' : ch.state}
+            state={doneNow[ch.memberId] ? 'approved' : item.sharedMode === 'any' && Object.keys(doneNow).length > 0 ? 'closed' : shownState(ch.state, item.addedLate)}
           />
           {#if canMarkDone(ch) && !confirm}
             <button class="btn small success" disabled={busy.on} onclick={() => (doneFor = ch.memberId)}>
