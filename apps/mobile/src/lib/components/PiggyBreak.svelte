@@ -19,8 +19,17 @@
     goalName,
     cost,
     kind,
+    itemKind = 'sticker',
     ondone,
-  }: { result: PiggyBreakDto; goalName: string; cost: number; kind: 'reward' | 'item'; ondone: () => void } = $props();
+  }: {
+    result: PiggyBreakDto;
+    goalName: string;
+    cost: number;
+    kind: 'reward' | 'item';
+    itemKind?: 'sticker' | 'avatar' | 'frame';
+    ondone: () => void;
+  } = $props();
+  const TITLE = { sticker: 'Naklejka Twoja!', avatar: 'Awatar Twój!', frame: 'Ramka Twoja!' } as const;
 
   const reduce = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
   /** Strike pacing (ms): raise, hit, settle. */
@@ -96,9 +105,9 @@
 
   {#if phase === 'done'}
     <div class="caption">
-      <h2>{kind === 'item' ? 'Naklejka Twoja!' : 'Nagroda Twoja!'}</h2>
+      <h2>{kind === 'item' ? TITLE[itemKind] : 'Nagroda Twoja!'}</h2>
       <p class="goal">{goalName}</p>
-      {#if kind === 'reward'}<p class="small">Rodzic dostał powiadomienie.</p>{/if}
+      {#if kind === 'reward'}<p class="small">Rodzic dostał powiadomienie.</p>{:else if itemKind !== 'sticker'}<p class="small">Ustawisz w Profilu.</p>{/if}
       <p class="bonus">+{result.bonus} {plural(result.bonus, 'punkt', 'punkty', 'punktów')} premii za oszczędzanie!</p>
       {#if surplus > 0}<p class="small">Reszta ze skarbonki wraca do Ciebie: {surplus} pkt.</p>{/if}
       <button class="btn primary block" onclick={ondone}>Super!</button>

@@ -119,7 +119,7 @@
   }
   async function afterBreak() {
     // A sticker comes as a pack to open, like one bought in the shop.
-    if (broke?.item) packs.showPurchase(broke.item, 'piggy');
+    if (broke?.item?.kind === 'sticker') packs.showPurchase(broke.item, 'piggy');
     broke = null;
     await load();
   }
@@ -150,7 +150,7 @@
     {#if !piggy.goal}
       <section class="card stack intro">
         <h2>Na co zbierasz?</h2>
-        <p>Wybierz nagrodę albo naklejkę ze sklepu i wrzucaj do skarbonki punkty. Gdy uzbierasz całość, rozbijesz skarbonkę, dostaniesz nagrodę i jeszcze <strong>premię 10%</strong>!</p>
+        <p>Wybierz nagrodę od rodziców albo naklejkę, awatar lub ramkę ze sklepu i wrzucaj do skarbonki punkty. Gdy uzbierasz całość, rozbijesz skarbonkę, dostaniesz nagrodę i jeszcze <strong>premię 10%</strong>!</p>
         <p class="muted small">Cel musi kosztować co najmniej {piggy.minGoal} pkt.</p>
         <button class="btn primary block" onclick={openGoals}>Wybierz cel</button>
       </section>
@@ -221,7 +221,7 @@
       {/each}
     </div>
     <!-- Stickers are picked in the shop's albums ("Odkładaj w skarbonce" on the sticker). -->
-    <button class="btn block" onclick={toStickers}>Lub wybierz naklejkę w albumie</button>
+    <button class="btn block" onclick={toStickers}>Lub wybierz naklejkę, awatar albo ramkę</button>
   </div>
 </Sheet>
 
@@ -253,7 +253,7 @@
 </Sheet>
 
 {#if broke}
-  <PiggyBreak result={broke.result} goalName={broke.name} cost={broke.cost} kind={broke.kind} ondone={afterBreak} />
+  <PiggyBreak result={broke.result} goalName={broke.name} cost={broke.cost} kind={broke.kind} itemKind={broke.item?.kind ?? 'sticker'} ondone={afterBreak} />
 {/if}
 
 <style>

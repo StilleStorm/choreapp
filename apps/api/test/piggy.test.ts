@@ -21,14 +21,14 @@ async function addReward(fam: Family, name: string, cost: number, extra: Record<
   return (await call('POST', '/v1/rewards', { token: fam.parentToken, json: { name, icon: 'money', cost, ...extra } })).body;
 }
 
-async function sticker(price: number) {
+async function sticker(price: number, kind: 'sticker' | 'frame' | 'avatar' = 'sticker') {
   const packId = crypto.randomUUID();
   await env.DB.prepare("INSERT INTO pack (id, family_id, name, source, license, attribution, active, created_at) VALUES (?, NULL, 'W', 'https://x.org', 'CC0-1.0', NULL, 1, ?)")
     .bind(packId, Date.now())
     .run();
   const id = crypto.randomUUID();
-  await env.DB.prepare("INSERT INTO item (id, pack_id, kind, name, album, rarity, image_key, price, droppable) VALUES (?, ?, 'sticker', 'Lis', 'Las', 'rare', ?, ?, 1)")
-    .bind(id, packId, `builtin/${id}.svg`, price)
+  await env.DB.prepare("INSERT INTO item (id, pack_id, kind, name, album, rarity, image_key, price, droppable) VALUES (?, ?, ?, 'Lis', 'Las', 'rare', ?, ?, 1)")
+    .bind(id, packId, kind, `builtin/${id}.svg`, price)
     .run();
   return id;
 }
@@ -143,6 +143,18 @@ describe('skarbonka', () => {
     const br = (await call('POST', '/v1/piggy/break', { token: ola.token })).body;
     expect(br).toMatchObject({ itemId: id, bonus: 4, balance: 4 });
     expect((await call('POST', `/v1/shop/items/${id}/buy`, { token: ola.token })).body.error).toBe('already_owned');
+  });
+
+  it('a frame or an avatar can be the goal too, even with enough points to buy it', async () => {
+    const { ola } = await setup();
+    for (const kind of ['frame', 'avatar'] as const) {
+      const id = await sticker(50, kind);
+      await give(ola.id, 50);
+      expect((await goal(ola.token, 'item', id)).body.goal).toMatchObject({ kind: 'item', cost: 50, available: true });
+      await deposit(ola.token, 50);
+      expect((await call('POST', '/v1/piggy/break', { token: ola.token })).body).toMatchObject({ itemId: id, bonus: 5 });
+      expect((await call('POST', `/v1/shop/items/${id}/buy`, { token: ola.token })).body.error).toBe('already_owned');
+    }
   });
 
   it('only the child changes their piggy; a parent can look', async () => {
