@@ -348,6 +348,87 @@ describe('backdated tasks (added today on a past day)', () => {
   });
 });
 
+describe('late but the same day: the parent decides ("Zalicz", "Zalicz za mniej", "Odrzuć")', () => {
+  /** 3 good days of a daily task, plus yesterday's 17:00 one-off reported at `reportedTime` (yesterday, or today with `nextDay`). */
+  async function lateReport(reportedTime = '19:30', nextDay = false) {
+    const { fam, ola } = await setup();
+    const daily = await createTask(fam, [ola.id], { recurrence: { kind: 'daily' }, startDate: addDays(today(), -3) });
+    await backfillDays(daily.id, ola.id, fam.parentId, 3);
+    const y = addDays(today(), -1);
+    const t = await createTask(fam, [ola.id], { title: 'Na 17', startDate: y, dueTime: '17:00', points: 10 });
+    await env.DB.prepare('UPDATE task SET created_at = ? WHERE id = ?').bind(zonedToEpoch(y, '08:00', TZ), t.id).run();
+    const occ = await env.DB.prepare('SELECT id FROM occurrence WHERE task_id = ?').bind(t.id).first<{ id: string }>();
+    const completionId = crypto.randomUUID();
+    const at = zonedToEpoch(nextDay ? today() : y, reportedTime, TZ);
+    await env.DB.prepare("INSERT INTO completion (id, occurrence_id, member_id, status, reported_at) VALUES (?, ?, ?, 'reported', ?)")
+      .bind(completionId, occ!.id, ola.id, at)
+      .run();
+    return { fam, ola, completionId };
+  }
+  const streak = async (fam: Family, id: string) => (await call('GET', `/v1/members/${id}/stats`, { token: fam.parentToken })).body;
+  const approveWith = (fam: Family, id: string, json?: Record<string, unknown>) =>
+    call('POST', `/v1/completions/${id}/approve`, { token: fam.parentToken, ...(json ? { json } : {}) });
+
+  it('waiting: flagged late for the parent, the streak is not broken', async () => {
+    const { fam, ola, completionId } = await lateReport();
+    const a = (await call('GET', '/v1/approvals', { token: fam.parentToken })).body.find((x: any) => x.completionId === completionId);
+    expect(a).toMatchObject({ late: true, lateSameDay: true });
+    expect((await streak(fam, ola.id)).streak.current).toBe(2); // yesterday pending: not counted, not broken
+  });
+
+  it('"Zalicz" (1.0.22-style approve without a body): full points, counts on time', async () => {
+    const { fam, ola, completionId } = await lateReport();
+    const r = await approveWith(fam, completionId);
+    expect(r.status).toBe(200);
+    expect(r.body.drop.points).toBe(10);
+    const s = await streak(fam, ola.id);
+    expect(s.streak.current).toBe(3);
+    expect(s.history.find((h: any) => h.title === 'Na 17')).toMatchObject({ status: 'approved', late: false, points: 10 });
+  });
+
+  it('"Zalicz za mniej": the chosen points (0 too) land in the ledger, the streak counts', async () => {
+    const a = await lateReport();
+    const r = await approveWith(a.fam, a.completionId, { points: 5 });
+    expect(r.status).toBe(200);
+    expect(r.body.drop.points).toBe(5);
+    const row = await env.DB.prepare("SELECT amount FROM points_ledger WHERE completion_id = ? AND reason = 'task'").bind(a.completionId).first<any>();
+    expect(row.amount).toBe(5);
+    const s = await streak(a.fam, a.ola.id);
+    expect(s.streak.current).toBe(3);
+    expect(s.history.find((h: any) => h.title === 'Na 17')).toMatchObject({ status: 'approved', points: 5 });
+    const pts = (await call('GET', `/v1/members/${a.ola.id}/points`, { token: a.fam.parentToken })).body;
+    expect(pts.ledger.find((l: any) => l.label === 'Na 17').amount).toBe(5);
+
+    const b = await lateReport();
+    expect((await approveWith(b.fam, b.completionId, { points: 0 })).body.drop.points).toBe(0);
+    expect((await streak(b.fam, b.ola.id)).streak.current).toBe(3);
+  });
+
+  it('points are checked: never more than the task, never negative or fractional', async () => {
+    const { fam, completionId } = await lateReport();
+    expect((await approveWith(fam, completionId, { points: 11 })).status).toBe(400);
+    expect((await approveWith(fam, completionId, { points: -1 })).status).toBe(400);
+    expect((await approveWith(fam, completionId, { points: 2.5 })).status).toBe(400);
+    expect((await approveWith(fam, completionId, { points: 10 })).status).toBe(200);
+  });
+
+  it('"Odrzuć": the day breaks the streak', async () => {
+    const { fam, ola, completionId } = await lateReport();
+    await call('POST', `/v1/completions/${completionId}/reject`, { token: fam.parentToken, json: { comment: null } });
+    expect((await streak(fam, ola.id)).streak.current).toBe(0);
+  });
+
+  it('a report late into the next day still breaks the streak, even approved', async () => {
+    const { fam, ola, completionId } = await lateReport('00:30', true);
+    const a = (await call('GET', '/v1/approvals', { token: fam.parentToken })).body.find((x: any) => x.completionId === completionId);
+    expect(a).toMatchObject({ late: true, lateSameDay: false });
+    await approveWith(fam, completionId);
+    const s = await streak(fam, ola.id);
+    expect(s.streak.current).toBe(0);
+    expect(s.history.find((h: any) => h.title === 'Na 17').late).toBe(true);
+  });
+});
+
 describe('streak packs', () => {
   it('7 days in a row give a pack of 3 with a guaranteed rare, once', async () => {
     const { fam, ola } = await setup();

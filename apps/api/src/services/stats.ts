@@ -6,6 +6,7 @@ import {
   addDays,
   addedAfterDue,
   computeStreak,
+  dayEndInstant,
   dueInstant,
   guaranteedRarityFor,
   latestCompletion,
@@ -40,10 +41,12 @@ interface ComplRow {
   status: CompletionRecord['status'];
   reported_at: number;
   reviewed_at: number | null;
+  /** Points the approval gave ("Zalicz za mniej" can give fewer), null if none. */
+  awarded: number | null;
 }
 
 export interface MemberHistory {
-  occurrences: (MemberOccRow & { due: number; own: ComplRow[]; others: ComplRow[] })[];
+  occurrences: (MemberOccRow & { due: number; dayEnd: number; own: ComplRow[]; others: ComplRow[] })[];
 }
 
 /** The child's occurrences up to today (most recent `days` days), with completions. */
@@ -64,7 +67,9 @@ export async function loadHistory(db: D1Database, family: FamilyRow, memberId: s
   );
   const completions = await allIn<ComplRow>(
     db,
-    (ph) => `SELECT occurrence_id, member_id, status, reported_at, reviewed_at FROM completion WHERE occurrence_id IN (${ph})`,
+    (ph) => `SELECT occurrence_id, member_id, status, reported_at, reviewed_at,
+              (SELECT SUM(l.amount) FROM points_ledger l WHERE l.completion_id = completion.id AND l.reason = 'task') AS awarded
+         FROM completion WHERE occurrence_id IN (${ph})`,
     occs.map((o) => o.occurrence_id),
   );
   const byOcc = new Map<string, ComplRow[]>();
@@ -75,6 +80,7 @@ export async function loadHistory(db: D1Database, family: FamilyRow, memberId: s
       return {
         ...o,
         due: dueInstant(o.date, o.due_time, family.timezone),
+        dayEnd: dayEndInstant(o.date, family.timezone),
         own: cs.filter((c) => c.member_id === memberId),
         others: cs.filter((c) => c.member_id !== memberId),
       };
@@ -95,6 +101,7 @@ export function streakOccurrences(h: MemberHistory): StreakOccurrence[] {
     own: o.own.map(toRecord),
     others: o.others.map(toRecord),
     addedAt: o.created_at,
+    dayEnd: o.dayEnd,
   }));
 }
 
@@ -227,7 +234,7 @@ export function historyEntries(h: MemberHistory, today: LocalDate, now: number, 
       title: o.title,
       icon: o.icon,
       status,
-      points: status === 'approved' ? o.points : 0,
+      points: status === 'approved' ? (o.own.find((c) => c.status === 'approved')?.awarded ?? o.points) : 0,
       late: !!latest && latest.reportedAt > o.due && !addedAfterDue(o.created_at, o.due),
       at: latest?.reportedAt ?? null,
     });

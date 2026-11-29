@@ -185,6 +185,11 @@ export interface ApprovalDto {
   date: LocalDate;
   reportedAt: number;
   late: boolean;
+  /**
+   * Late, but still on the task's own day: "Zalicz" (also for fewer points)
+   * keeps the streak, "Odrzuć" breaks it. Since 1.0.23.
+   */
+  lateSameDay?: boolean;
 }
 
 export interface ItemDto {

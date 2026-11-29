@@ -1,6 +1,6 @@
 /** Reporting "Zrobiłem", the approvals queue, approve and reject. */
-import { addedAfterDue, childState, dueInstant, type CompletionRecord } from '@choreapp/core';
-import { parentCompleteBody, rejectBody, reportBody, type ApprovalDto, type ApproveResultDto, type ParentCompleteResultDto } from '@choreapp/shared';
+import { addedAfterDue, childState, dayEndInstant, dueInstant, type CompletionRecord } from '@choreapp/core';
+import { approveBody, parentCompleteBody, rejectBody, reportBody, type ApprovalDto, type ApproveResultDto, type ParentCompleteResultDto } from '@choreapp/shared';
 import { Hono } from 'hono';
 import type { AppBindings } from '../env.js';
 import { requireChild, requireParent } from '../lib/auth.js';
@@ -224,6 +224,8 @@ export const reviews = new Hono<AppBindings>()
       reportedAt: r.reported_at,
       // A task added after its deadline is never "po terminie".
       late: r.reported_at > due && !addedAfterDue(r.created_at, due),
+      // Late but on the day itself: approving keeps the streak (1.0.23+).
+      lateSameDay: r.reported_at > due && r.reported_at < dayEndInstant(r.date, family.timezone) && !addedAfterDue(r.created_at, due),
       };
     });
     return c.json(dto);
@@ -232,9 +234,25 @@ export const reviews = new Hono<AppBindings>()
   .post('/completions/:id/approve', requireParent, async (c) => {
     const { familyId, memberId } = c.get('auth');
     const family = await loadFamily(c.env, familyId);
+    // Older apps send no body: full points.
+    const raw = await c.req.text();
+    let b: { points?: number } = {};
+    if (raw.trim()) {
+      let json: unknown;
+      try {
+        json = JSON.parse(raw);
+      } catch {
+        throw new ApiError(400, 'invalid_json');
+      }
+      const parsed = approveBody.safeParse(json);
+      if (!parsed.success) throw new ApiError(400, 'invalid_input', parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; '));
+      b = parsed.data;
+    }
     const pending = await loadPendingCompletion(c.env, familyId, c.req.param('id'));
-    const drop = await approve(c.env, family, pending, memberId, new URL(c.req.url).origin);
-    await background(c, notifyReviewed(c.env, family, pending, true, null, drop));
+    // "Zalicz za mniej" never gives more than the task is worth (to give more, edit the task).
+    if (b.points !== undefined && b.points > pending.points) throw new ApiError(400, 'points_too_high', 'Nie więcej niż punkty zadania.');
+    const drop = await approve(c.env, family, pending, memberId, new URL(c.req.url).origin, Date.now(), b.points);
+    await background(c, notifyReviewed(c.env, family, { ...pending, points: drop.points }, true, null, drop));
     const dto: ApproveResultDto = { completionId: pending.id, drop };
     return c.json(dto);
   })

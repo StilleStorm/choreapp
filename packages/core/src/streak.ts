@@ -6,6 +6,10 @@
  *  - What counts is when the child reported, not when the parent approved.
  *  - Days without tasks neither extend nor break a streak.
  *  - A task that went overdue breaks it, even if done later (full points).
+ *    Except a report late but still on the occurrence's own day: the parent
+ *    decides. While it waits the day is pending; approving it ("Zalicz",
+ *    also "za mniej") moves its report time back to the due instant (the API
+ *    does that), so it counts on time; a rejection leaves the day failed.
  *  - A rejected report counts only if re-reported before the deadline.
  *  - Shared "any one of you" tasks done on time by a sibling are neutral.
  *  - Days still in progress (something not yet due) neither count nor break.
@@ -30,6 +34,8 @@ export interface StreakOccurrence {
   others?: readonly CompletionRecord[];
   /** When the task was created; at/after `due` the occurrence can't fail. */
   addedAt?: number;
+  /** End of the occurrence's local day (start of the next). Reports after `due` but before it wait for the parent. */
+  dayEnd?: number;
 }
 
 export type DayResult = 'complete' | 'failed' | 'pending' | 'empty';
@@ -54,6 +60,11 @@ function maybeOnTime(c: CompletionRecord, due: number): boolean {
   return c.reportedAt <= due && (c.status === 'approved' || c.status === 'reported');
 }
 
+/** A report after the due time but still on the occurrence's day, waiting for review. */
+function sameDayLate(c: CompletionRecord, o: StreakOccurrence): boolean {
+  return c.status === 'reported' && c.reportedAt > o.due && o.dayEnd !== undefined && c.reportedAt < o.dayEnd;
+}
+
 type OccResult = 'ok' | 'failed' | 'pending' | 'neutral';
 
 function occurrenceResult(o: StreakOccurrence, opts: StreakOptions): OccResult {
@@ -66,6 +77,8 @@ function occurrenceResult(o: StreakOccurrence, opts: StreakOptions): OccResult {
     if (o.own.some((c) => maybeOnTime(c, o.due))) return 'pending';
     if (o.sharedMode === 'any' && (o.others ?? []).some((c) => maybeOnTime(c, o.due))) return 'pending';
   }
+  // Late but the same day and waiting for review: the parent decides.
+  if (o.dayEnd !== undefined && o.own.some((c) => sameDayLate(c, o))) return 'pending';
   // Added after its deadline: nobody could have done it on time.
   if (addedAfterDue(o.addedAt, o.due)) return 'neutral';
   return opts.now >= o.due ? 'failed' : 'pending';
@@ -99,9 +112,10 @@ export function dayResults(occurrences: readonly StreakOccurrence[], opts: Strea
  * Display mode: a report waiting for review counts as done.
  */
 export function tasksLeftToday(occurrences: readonly StreakOccurrence[], today: LocalDate, now: number): number {
-  const results = occurrences.filter((o) => o.date === today).map((o) => occurrenceResult(o, { now }));
-  if (results.includes('failed')) return 0;
-  return results.filter((r) => r === 'pending').length;
+  const todays = occurrences.filter((o) => o.date === today);
+  if (todays.some((o) => occurrenceResult(o, { now }) === 'failed')) return 0;
+  // A late report waiting for the parent is pending too, but nothing is left to do.
+  return todays.filter((o) => occurrenceResult(o, { now }) === 'pending' && !o.own.some((c) => c.status === 'reported')).length;
 }
 
 /**

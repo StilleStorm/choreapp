@@ -24,6 +24,22 @@ export function dueInstant(date: LocalDate, dueTime: LocalTime | null, tz: strin
   return dueTime ? zonedToEpoch(date, dueTime, tz) : startOfLocalDay(addDays(date, 1), tz);
 }
 
+/** End of an occurrence's local day (the start of the next day). */
+export function dayEndInstant(date: LocalDate, tz: string): number {
+  return startOfLocalDay(addDays(date, 1), tz);
+}
+
+/**
+ * Report time an approval keeps. A report after the due time but still on the
+ * occurrence's own day is the parent's call: approving it ("Zalicz", also
+ * "Zalicz za mniej") counts it on time, so its time moves back to the due
+ * instant (like the parent's "Zrobione"). Later reports stay late.
+ */
+export function approvedReportTime(reportedAt: number, date: LocalDate, dueTime: LocalTime | null, tz: string): number {
+  const due = dueInstant(date, dueTime, tz);
+  return reportedAt > due && reportedAt < dayEndInstant(date, tz) ? due : reportedAt;
+}
+
 /**
  * A task added at or after an occurrence's due instant ("backdated": a parent
  * puts today a task on a past day). Such an occurrence was never the child's

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { addDays, zonedToEpoch } from '../src/date.js';
-import { type CompletionRecord, dueInstant } from '../src/status.js';
+import { type CompletionRecord, approvedReportTime, dayEndInstant, dueInstant } from '../src/status.js';
 import {
   type StreakOccurrence,
   computeStreak,
@@ -462,5 +462,57 @@ describe('backdated tasks (added at/after their due instant)', () => {
     // Added today with a due time already passed: not the child's to miss.
     const passed = occ('2026-11-24', [], { dueTime: '09:00', addedAt: added });
     expect(computeStreak([...perfectDays('2026-11-23', 2), passed], { now }).current).toBe(2);
+  });
+});
+
+describe('late but the same day: the parent decides', () => {
+  const D = '2026-11-23';
+  const due = { dueTime: '17:00' };
+  const dayEnd = dayEndInstant(D, WAW);
+  const sameDay = (status: CompletionRecord['status'], time = '19:30'): CompletionRecord => ({ memberId: 'kid', status, reportedAt: at(D, time) });
+  const lateOcc = (cs: CompletionRecord[]) => occ(D, cs, { ...due, dayEnd });
+  const now = at('2026-11-24', '09:00');
+  const base = () => perfectDays('2026-11-22', 3);
+
+  it('waiting for review: the day is pending, the streak is not broken (display and strict)', () => {
+    const occs = [...base(), lateOcc([sameDay('reported')])];
+    expect(dayResults(occs, { now }).get(D)).toBe('pending');
+    expect(computeStreak(occs, { now }).current).toBe(3);
+    expect(computeStreak(occs, { now, strict: true }).current).toBe(3);
+  });
+
+  it('"Zalicz" / "Zalicz za mniej" (report time moved back to due by the API) counts on time', () => {
+    const t = approvedReportTime(at(D, '19:30'), D, '17:00', WAW);
+    expect(t).toBe(at(D, '17:00'));
+    const occs = [...base(), lateOcc([{ memberId: 'kid', status: 'approved', reportedAt: t }])];
+    expect(computeStreak(occs, { now }).current).toBe(4);
+    expect(computeStreak(occs, { now, strict: true }).current).toBe(4);
+  });
+
+  it('"Odrzuć": the day fails', () => {
+    const occs = [...base(), lateOcc([sameDay('rejected')])];
+    expect(computeStreak(occs, { now }).current).toBe(0);
+  });
+
+  it('a report late into the next day still breaks the streak, even approved', () => {
+    const next: CompletionRecord = { memberId: 'kid', status: 'reported', reportedAt: at('2026-11-24', '08:00') };
+    expect(computeStreak([...base(), lateOcc([next])], { now }).current).toBe(0);
+    expect(approvedReportTime(next.reportedAt, D, '17:00', WAW)).toBe(next.reportedAt);
+    expect(computeStreak([...base(), lateOcc([{ ...next, status: 'approved' }])], { now }).current).toBe(0);
+  });
+
+  it('a task without a due time is untouched (its due is the end of the day)', () => {
+    expect(approvedReportTime(at('2026-11-24', '00:30'), D, null, WAW)).toBe(at('2026-11-24', '00:30'));
+  });
+
+  it('a waiting late report today is not a task left to do', () => {
+    const today = '2026-11-24';
+    const n = at(today, '20:00');
+    const end = dayEndInstant(today, WAW);
+    const occs = [
+      occ(today, [{ memberId: 'kid', status: 'reported', reportedAt: at(today, '19:00') }], { dueTime: '18:00', dayEnd: end }),
+      occ(today, [], { dayEnd: end }),
+    ];
+    expect(tasksLeftToday(occs, today, n)).toBe(1);
   });
 });

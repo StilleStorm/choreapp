@@ -3,6 +3,7 @@
  * points land in the ledger, a shared "any" task closes for the siblings,
  * and rewards (random sticker, streak pack) are evaluated.
  */
+import { approvedReportTime } from '@choreapp/core';
 import type { DropResultDto } from '@choreapp/shared';
 import type { Env } from '../env.js';
 import { newId } from '../lib/crypto.js';
@@ -45,19 +46,24 @@ export async function approve(
   reviewerId: string,
   origin: string,
   now = Date.now(),
+  /** "Zalicz za mniej": 0..task points (checked by the caller). Default: the task's points. */
+  points?: number,
 ): Promise<DropResultDto> {
+  const amount = points ?? completion.points;
+  // A report late but on the occurrence's own day counts on time once approved (the parent decided).
+  const reportedAt = approvedReportTime(completion.reported_at, completion.date, completion.due_time, family.timezone);
   // Claim the review atomically so two parents tapping at once can't double-pay.
   const claimed = await env.DB.prepare(
-    "UPDATE completion SET status = 'approved', reviewed_at = ?, reviewed_by = ? WHERE id = ? AND status = 'reported'",
+    "UPDATE completion SET status = 'approved', reviewed_at = ?, reviewed_by = ?, reported_at = ? WHERE id = ? AND status = 'reported'",
   )
-    .bind(now, reviewerId, completion.id)
+    .bind(now, reviewerId, reportedAt, completion.id)
     .run();
   if (claimed.meta.changes !== 1) throw new ApiError(409, 'not_pending');
 
   const stmts = [
     env.DB.prepare(
       "INSERT INTO points_ledger (id, member_id, amount, reason, completion_id, created_at) VALUES (?, ?, ?, 'task', ?, ?)",
-    ).bind(newId(), completion.member_id, completion.points, completion.id, now),
+    ).bind(newId(), completion.member_id, amount, completion.id, now),
   ];
   if (completion.shared_mode === 'any') {
     stmts.push(
@@ -69,5 +75,5 @@ export async function approve(
   await env.DB.batch(stmts);
 
   const rewards = await rollRewards(env, family, completion.member_id, completion.id, now, origin);
-  return { points: completion.points, ...rewards };
+  return { points: amount, ...rewards };
 }
