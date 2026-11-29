@@ -1,6 +1,6 @@
 import { addDays, localDateAt } from '@choreapp/core';
 import { describe, expect, it } from 'vitest';
-import { addChild, call, env, registerFamily, type Family } from './helpers.js';
+import { addChild, call, env, postTask, registerFamily, type Family } from './helpers.js';
 
 const today = () => localDateAt(Date.now(), 'Europe/Warsaw');
 let op = 0;
@@ -14,10 +14,7 @@ async function setup() {
 }
 
 async function makeTask(fam: Family, assignees: string[], extra: Record<string, unknown> = {}) {
-  const r = await call('POST', '/v1/tasks', {
-    token: fam.parentToken,
-    json: { title: 'Pokój', icon: 'broom', assignees, startDate: today(), recurrence: { kind: 'once' }, points: 10, ...extra },
-  });
+  const r = await postTask(fam.parentToken, { title: 'Pokój', icon: 'broom', assignees, startDate: today(), recurrence: { kind: 'once' }, points: 10, ...extra });
   return r.body;
 }
 
@@ -68,9 +65,12 @@ describe('reporting', () => {
 
   it('can report overdue tasks; the parent sees them flagged late', async () => {
     const { fam, ola } = await setup();
-    await makeTask(fam, [ola.id], { startDate: addDays(today(), -2) });
+    const t = await makeTask(fam, [ola.id], { startDate: addDays(today(), -2) });
+    // The task existed before its deadline (one added afterwards is never late).
+    await env.DB.prepare('UPDATE task SET created_at = ? WHERE id = ?').bind(Date.now() - 4 * 86_400_000, t.id).run();
     const item = await occurrenceFor(ola.token);
     expect(item.children[0].state).toBe('overdue');
+    expect(item.addedLate).toBe(false);
     const r = await call('POST', `/v1/occurrences/${item.occurrenceId}/report`, { token: ola.token, json: { clientOpId: opId() } });
     expect(r.status).toBe(201);
     expect((await call('GET', '/v1/approvals', { token: fam.parentToken })).body[0].late).toBe(true);
@@ -234,14 +234,20 @@ describe('parent marks a task done ("Zrobione")', () => {
     expect((await call('GET', '/v1/approvals', { token: fam.parentToken })).body).toHaveLength(0);
   });
 
-  it('works for a child without a phone and for overdue days; refuses future days', async () => {
+  it('works for a child without a phone today; an older or a future day has to be moved to today first', async () => {
     const { fam } = await setup();
     const kid = (await call('POST', '/v1/members', { token: fam.parentToken, json: { name: 'Zosia' } })).body;
-    await makeTask(fam, [kid.id], { startDate: addDays(today(), -1) });
-    const agenda = (await call('GET', '/v1/agenda?overdue=1', { token: fam.parentToken })).body;
-    const r = await complete(fam, agenda.items[0].occurrenceId, kid.id);
-    expect(r.status).toBe(201);
+    await makeTask(fam, [kid.id]);
+    const todays = (await call('GET', '/v1/agenda', { token: fam.parentToken })).body;
+    expect((await complete(fam, todays.items[0].occurrenceId, kid.id)).status).toBe(201);
     expect(await balance(kid.id)).toBeGreaterThanOrEqual(10);
+
+    // Two days ago: past the grace (05:00 the next morning).
+    await makeTask(fam, [kid.id], { startDate: addDays(today(), -2), title: 'Dawno' });
+    const old = (await call('GET', '/v1/agenda?overdue=1', { token: fam.parentToken })).body.items.find((i: any) => i.title === 'Dawno');
+    const p = await complete(fam, old.occurrenceId, kid.id);
+    expect(p.status).toBe(409);
+    expect(p.body).toMatchObject({ error: 'move_to_today', message: 'Żeby zaliczyć zadanie po terminie, przenieś je na dziś.' });
 
     await makeTask(fam, [kid.id], { startDate: addDays(today(), 1), title: 'Jutro' });
     const fut = (await call('GET', `/v1/agenda?from=${addDays(today(), 1)}`, { token: fam.parentToken })).body.items.find(
@@ -249,7 +255,46 @@ describe('parent marks a task done ("Zrobione")', () => {
     );
     const f = await complete(fam, fut.occurrenceId, kid.id);
     expect(f.status).toBe(409);
-    expect(f.body.error).toBe('future_task');
+    expect(f.body).toMatchObject({ error: 'move_to_today_future', message: 'Żeby zaliczyć to zadanie, przenieś je na dziś.' });
+
+    // Moved to today, it can be ticked off.
+    const moved = await call('PATCH', `/v1/occurrences/${old.occurrenceId}`, {
+      token: fam.parentToken,
+      json: { memberIds: [kid.id], title: 'Dawno', icon: 'broom', points: 10, date: today() },
+    });
+    expect(moved.status).toBe(200);
+    const now = (await call('GET', '/v1/agenda', { token: fam.parentToken })).body.items.find((i: any) => i.title === 'Dawno');
+    expect((await complete(fam, now.occurrenceId, kid.id)).status).toBe(201);
+  });
+
+  it('no new tasks on past days: "add it for today and tick it off there"', async () => {
+    const { fam, ola } = await setup();
+    const r = await call('POST', '/v1/tasks', {
+      token: fam.parentToken,
+      json: { title: 'Wczoraj', icon: 'broom', assignees: [ola.id], startDate: addDays(today(), -1), recurrence: { kind: 'once' }, points: 10 },
+    });
+    expect(r.status).toBe(409);
+    expect(r.body).toMatchObject({ error: 'date_in_past', message: 'Nie można dodać zadania na miniony dzień. Dodaj je na dziś.' });
+    const series = await call('POST', '/v1/tasks', {
+      token: fam.parentToken,
+      json: { title: 'Seria', icon: 'broom', assignees: [ola.id], startDate: addDays(today(), -3), recurrence: { kind: 'daily' }, points: 5 },
+    });
+    expect(series.body.error).toBe('date_in_past');
+    // A one-off can't be moved into the past by editing it either; keeping its date is fine.
+    const t = (await makeTask(fam, [ola.id])) as any;
+    const edit = (startDate: string) =>
+      call('PATCH', `/v1/tasks/${t.id}`, {
+        token: fam.parentToken,
+        json: { title: 'Pokój 2', icon: 'broom', assignees: [ola.id], startDate, recurrence: { kind: 'once' }, points: 10 },
+      });
+    expect((await edit(addDays(today(), -1))).body.error).toBe('date_in_past');
+    expect((await edit(today())).status).toBe(200);
+    // "Zleć ponownie" from older apps neither.
+    const re = await call('POST', `/v1/tasks/${t.id}/reassign`, {
+      token: fam.parentToken,
+      json: { title: 'Pokój', icon: 'broom', assignees: [ola.id], startDate: addDays(today(), -1), recurrence: { kind: 'once' }, points: 10 },
+    });
+    expect(re.body.error).toBe('date_in_past');
   });
 
   it('"any" mode: done for one child closes it for the siblings', async () => {

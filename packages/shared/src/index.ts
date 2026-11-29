@@ -271,6 +271,14 @@ export const bonusBody = z.object({
   clientOpId: z.string().min(8).max(64),
 });
 
+/**
+ * Optional body of POST /completions/:id/approve (1.0.23+). "Zalicz za mniej":
+ * fewer points than the task's, never more (the server checks). No body or no
+ * points = the task's full points (older apps).
+ */
+export const approveBody = z.object({ points: z.number().int().min(0).max(1000).optional() });
+export type ApproveBody = z.infer<typeof approveBody>;
+
 export const rejectBody = z.object({ comment: z.string().trim().max(300).nullable().optional() });
 
 // ---------------------------------------------------------------------------

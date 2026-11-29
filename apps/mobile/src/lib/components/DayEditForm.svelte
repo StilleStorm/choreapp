@@ -15,15 +15,24 @@
     item,
     memberIds,
     busy = false,
+    toToday = false,
     onsubmit,
     oncancel,
-  }: { item: AgendaItemDto; memberIds: string[]; busy?: boolean; onsubmit: (edit: OccurrenceEdit) => void; oncancel: () => void } = $props();
+  }: {
+    item: AgendaItemDto;
+    memberIds: string[];
+    busy?: boolean;
+    /** "Przenieś na dziś": the day starts at today (a waiting report moves along). */
+    toToday?: boolean;
+    onsubmit: (edit: OccurrenceEdit) => void;
+    oncancel: () => void;
+  } = $props();
 
   const init = untrack(() => item);
   let chosen = $state<string[]>(untrack(() => [...memberIds]));
   let title = $state(init.title);
   let icon = $state(init.icon);
-  let date = $state(init.date < session.today ? session.today : init.date);
+  let date = $state(untrack(() => toToday) || init.date < session.today ? session.today : init.date);
   let hasDueTime = $state(!!init.dueTime);
   let dueTime = $state(init.dueTime ?? '18:00');
   let points = $state<number>(init.points);
@@ -52,7 +61,7 @@
 </script>
 
 <form class="card stack" onsubmit={submit}>
-  <p class="form-title">Zmień tylko ten dzień</p>
+  <p class="form-title">{toToday ? 'Przenieś na dziś' : 'Zmień tylko ten dzień'}</p>
   {#if memberIds.length > 1}
     <div class="field">
       <span>Dla kogo</span>

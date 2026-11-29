@@ -1,4 +1,5 @@
 import { env } from 'cloudflare:workers';
+import { localDateAt, startOfLocalDay } from '@choreapp/core';
 import { app } from '../src/index.js';
 import { features } from '../src/lib/features.js';
 
@@ -95,4 +96,26 @@ export async function withCustomPacks<T>(fn: () => Promise<T>): Promise<T> {
   } finally {
     features.customPacks = was;
   }
+}
+
+/**
+ * POST /v1/tasks for tests that need a task that already existed on past days.
+ * The API refuses past start dates (1.0.23+), so the task is created for today
+ * and then dated back: start date and created_at (the day before it starts,
+ * so it was never "added after its deadline"); a one-off's day moves along.
+ * Past days of a series are not generated (as when a series is created).
+ */
+export async function postTask<T = any>(token: string, json: Record<string, any>): Promise<Res<T>> {
+  const today = localDateAt(Date.now(), 'Europe/Warsaw');
+  const start = json.startDate as string | undefined;
+  if (!start || start >= today) return call<T>('POST', '/v1/tasks', { token, json });
+  const r = await call<any>('POST', '/v1/tasks', { token, json: { ...json, startDate: today } });
+  if (r.status !== 201) return r;
+  const created = startOfLocalDay(start, 'Europe/Warsaw') - 3_600_000;
+  await env.DB.prepare('UPDATE task SET start_date = ?, created_at = ? WHERE id = ?').bind(start, created, r.body.id).run();
+  if (json.recurrence?.kind === 'once' || !json.recurrence) {
+    await env.DB.prepare('UPDATE occurrence SET date = ? WHERE task_id = ?').bind(start, r.body.id).run();
+  }
+  r.body.startDate = start;
+  return r;
 }

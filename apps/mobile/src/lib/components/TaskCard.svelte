@@ -2,6 +2,7 @@
   import type { AgendaChildDto, AgendaItemDto } from '@choreapp/shared';
   import { relativeDay } from '../format.js';
   import { pending as busyButton } from '../pending.js';
+  import { shownState } from './StateBadge.svelte';
   import TaskIcon from './TaskIcon.svelte';
 
   let {
@@ -26,7 +27,7 @@
     onreport?: () => void;
   } = $props();
 
-  const state = $derived(pending ? 'reported' : child.state);
+  const state = $derived(pending ? 'reported' : shownState(child.state, item.addedLate));
 </script>
 
 <article class="task-card" data-state={state}>
@@ -107,7 +108,16 @@
   }
   .flag.overdue {
     color: var(--danger);
-    font-weight: 700;
+    background: var(--danger-soft);
+    border-radius: 999px;
+    padding: 0 8px;
+    font-weight: 800;
+  }
+  /* Past its time (also today's task with an hour): a red ring, clear in every theme. */
+  .task-card[data-state='overdue'] {
+    /* Not combined with the theme's shadow: a theme's 'none' would void the whole value. */
+    border-color: var(--danger);
+    box-shadow: 0 0 0 2px var(--danger);
   }
   .desc {
     font-size: 0.9rem;

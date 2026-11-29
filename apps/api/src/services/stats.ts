@@ -4,9 +4,11 @@
  */
 import {
   addDays,
+  addedAfterDue,
   computeStreak,
   dueInstant,
   guaranteedRarityFor,
+  lateGraceEnd,
   latestCompletion,
   localDateAt,
   SHIELD_EVERY,
@@ -29,6 +31,8 @@ interface MemberOccRow {
   title: string;
   icon: string;
   points: number;
+  /** task.created_at: a task added after an occurrence's due instant never counts against the child. */
+  created_at: number;
 }
 
 interface ComplRow {
@@ -37,17 +41,19 @@ interface ComplRow {
   status: CompletionRecord['status'];
   reported_at: number;
   reviewed_at: number | null;
+  /** Points the approval gave ("Zalicz za mniej" can give fewer), null if none. */
+  awarded: number | null;
 }
 
 export interface MemberHistory {
-  occurrences: (MemberOccRow & { due: number; own: ComplRow[]; others: ComplRow[] })[];
+  occurrences: (MemberOccRow & { due: number; graceEnd: number; own: ComplRow[]; others: ComplRow[] })[];
 }
 
 /** The child's occurrences up to today (most recent `days` days), with completions. */
 export async function loadHistory(db: D1Database, family: FamilyRow, memberId: string, today: LocalDate, days = 400): Promise<MemberHistory> {
   const occs = await all<MemberOccRow>(
     db,
-    `SELECT o.id AS occurrence_id, o.date, t.due_time, t.shared_mode, o.cancelled_at, t.title, t.icon, t.points
+    `SELECT o.id AS occurrence_id, o.date, t.due_time, t.shared_mode, o.cancelled_at, t.title, t.icon, t.points, t.created_at
        FROM occurrence o
        JOIN task t ON t.id = o.task_id
        JOIN task_assignee ta ON ta.task_id = t.id AND ta.member_id = ?
@@ -61,7 +67,9 @@ export async function loadHistory(db: D1Database, family: FamilyRow, memberId: s
   );
   const completions = await allIn<ComplRow>(
     db,
-    (ph) => `SELECT occurrence_id, member_id, status, reported_at, reviewed_at FROM completion WHERE occurrence_id IN (${ph})`,
+    (ph) => `SELECT occurrence_id, member_id, status, reported_at, reviewed_at,
+              (SELECT SUM(l.amount) FROM points_ledger l WHERE l.completion_id = completion.id AND l.reason = 'task') AS awarded
+         FROM completion WHERE occurrence_id IN (${ph})`,
     occs.map((o) => o.occurrence_id),
   );
   const byOcc = new Map<string, ComplRow[]>();
@@ -72,6 +80,7 @@ export async function loadHistory(db: D1Database, family: FamilyRow, memberId: s
       return {
         ...o,
         due: dueInstant(o.date, o.due_time, family.timezone),
+        graceEnd: lateGraceEnd(o.date, family.timezone),
         own: cs.filter((c) => c.member_id === memberId),
         others: cs.filter((c) => c.member_id !== memberId),
       };
@@ -91,6 +100,8 @@ export function streakOccurrences(h: MemberHistory): StreakOccurrence[] {
     cancelled: o.cancelled_at !== null,
     own: o.own.map(toRecord),
     others: o.others.map(toRecord),
+    addedAt: o.created_at,
+    graceEnd: o.graceEnd,
   }));
 }
 
@@ -223,8 +234,8 @@ export function historyEntries(h: MemberHistory, today: LocalDate, now: number, 
       title: o.title,
       icon: o.icon,
       status,
-      points: status === 'approved' ? o.points : 0,
-      late: !!latest && latest.reportedAt > o.due,
+      points: status === 'approved' ? (o.own.find((c) => c.status === 'approved')?.awarded ?? o.points) : 0,
+      late: !!latest && latest.reportedAt > o.due && !addedAfterDue(o.created_at, o.due),
       at: latest?.reportedAt ?? null,
     });
   }
@@ -243,6 +254,8 @@ export function onTimeRate(h: MemberHistory, today: LocalDate, days = 30): { rat
     const mine = o.own.some((c) => c.status === 'approved' && c.reported_at <= o.due);
     const sibling = o.shared_mode === 'any' && o.others.some((c) => c.status === 'approved' && c.reported_at <= o.due);
     if (sibling && !mine) continue;
+    // Added after its deadline and not done on time: not the child's to miss.
+    if (!mine && addedAfterDue(o.created_at, o.due)) continue;
     due++;
     if (mine) onTime++;
   }

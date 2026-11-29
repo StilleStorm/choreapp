@@ -1,6 +1,6 @@
 import { addDays, localDateAt } from '@choreapp/core';
 import { describe, expect, it } from 'vitest';
-import { addChild, call, env, registerFamily, type Family } from './helpers.js';
+import { addChild, call, env, postTask, registerFamily, type Family } from './helpers.js';
 
 const today = () => localDateAt(Date.now(), 'Europe/Warsaw');
 const tomorrow = () => addDays(today(), 1);
@@ -20,10 +20,7 @@ function newTemplate(fam: Family, extra: Record<string, unknown> = {}) {
 }
 
 function assign(fam: Family, templateId: string, assignees: string[], extra: Record<string, unknown> = {}) {
-  return call('POST', '/v1/tasks', {
-    token: fam.parentToken,
-    json: { title: 'Umyj zęby', icon: 'tooth', recurrence: { kind: 'daily' }, points: 5, dueTime: '20:00', startDate: today(), assignees, templateId, ...extra },
-  });
+  return postTask(fam.parentToken, { title: 'Umyj zęby', icon: 'tooth', recurrence: { kind: 'daily' }, points: 5, dueTime: '20:00', startDate: today(), assignees, templateId, ...extra });
 }
 
 async function agenda(token: string, from = today(), to = from) {

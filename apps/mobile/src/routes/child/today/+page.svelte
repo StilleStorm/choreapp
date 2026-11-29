@@ -48,7 +48,10 @@
 
   const me = $derived(session.me!);
   const today = $derived(agenda?.today ?? session.today);
-  const overdue = $derived(agenda?.items.filter((i) => i.date < today) ?? []);
+  const past = $derived(agenda?.items.filter((i) => i.date < today) ?? []);
+  // Added later on a past day (a parent's catch-up): not late, so not under "Zaległe".
+  const overdue = $derived(past.filter((i) => !i.addedLate));
+  const catchUp = $derived(past.filter((i) => i.addedLate));
   const todays = $derived(agenda?.items.filter((i) => i.date === today) ?? []);
   // A "wystarczy jedno" task a sibling did is no longer this child's: not in the progress.
   const mine = $derived(todays.filter((i) => child(i).state !== 'closed'));
@@ -108,6 +111,15 @@
       <section class="section">
         <h2 class="section-title overdue-title">Zaległe</h2>
         {#each overdue as item (item.occurrenceId)}
+          <TaskCard {item} child={child(item)} {today} {parentLabel} pending={offline.isQueued(item.occurrenceId)} doneText={doneLabel.for(me.theme)} busy={busy.is(item.occurrenceId)} onreport={() => report(item)} />
+        {/each}
+      </section>
+    {/if}
+
+    {#if catchUp.length > 0}
+      <section class="section">
+        <h2 class="section-title">Z poprzednich dni</h2>
+        {#each catchUp as item (item.occurrenceId)}
           <TaskCard {item} child={child(item)} {today} {parentLabel} pending={offline.isQueued(item.occurrenceId)} doneText={doneLabel.for(me.theme)} busy={busy.is(item.occurrenceId)} onreport={() => report(item)} />
         {/each}
       </section>

@@ -1,7 +1,7 @@
 import { addDays, localDateAt, startOfIsoWeek } from '@choreapp/core';
 import { describe, expect, it } from 'vitest';
 import { alignWeeklyStart } from '../src/routes/tasks.js';
-import { addChild, call, env, registerFamily, type Family } from './helpers.js';
+import { addChild, call, env, postTask, registerFamily, type Family } from './helpers.js';
 
 const today = () => localDateAt(Date.now(), 'Europe/Warsaw');
 
@@ -13,9 +13,7 @@ async function setup() {
 }
 
 function task(fam: Family, assignees: string[], extra: Record<string, unknown> = {}) {
-  return call('POST', '/v1/tasks', {
-    token: fam.parentToken,
-    json: {
+  return postTask(fam.parentToken, {
       title: 'Posprzątaj pokój',
       icon: 'broom',
       assignees,
@@ -23,7 +21,6 @@ function task(fam: Family, assignees: string[], extra: Record<string, unknown> =
       recurrence: { kind: 'once' },
       points: 10,
       ...extra,
-    },
   });
 }
 

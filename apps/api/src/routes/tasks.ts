@@ -11,7 +11,7 @@
  * The parent's menu is in routes/templates.ts. Every assignment links to a
  * template; assignments from older apps get one found or made for them.
  */
-import { addDays, diffDays, isLocalDate, startOfIsoWeek, type LocalDate } from '@choreapp/core';
+import { addDays, diffDays, dueInstant, isLocalDate, startOfIsoWeek, type LocalDate } from '@choreapp/core';
 import { occurrenceEdit, taskInput, type AgendaDto, type WeekCellDto, type WeekDto } from '@choreapp/shared';
 import { Hono } from 'hono';
 import { z } from 'zod';
@@ -100,6 +100,15 @@ async function takeOut(env: Env, occurrenceId: string, memberIds: string[], canc
   );
 }
 
+/**
+ * No tasks on past days (1.0.23+): add it for today and tick it off there.
+ * The message is Polish because older apps show the server's text for codes
+ * they don't know.
+ */
+function assertNotPast(startDate: LocalDate, today: LocalDate): void {
+  if (startDate < today) throw new ApiError(409, 'date_in_past', 'Nie można dodać zadania na miniony dzień. Dodaj je na dziś.');
+}
+
 const agendaQuery = z.object({
   from: z.string().refine(isLocalDate).optional(),
   to: z.string().refine(isLocalDate).optional(),
@@ -140,6 +149,7 @@ export const tasks = new Hono<AppBindings>()
     const input = await body(c, taskInput);
     const { familyId, memberId } = c.get('auth');
     const family = await loadFamily(c.env, familyId);
+    assertNotPast(input.startDate, todayOf(family));
     const assignees = await validateAssignees(c.env, familyId, input.assignees);
     if (input.templateId) await requireTemplate(c.env, familyId, input.templateId);
     const id = newId();
@@ -169,6 +179,8 @@ export const tasks = new Hono<AppBindings>()
     const assignees = await validateAssignees(c.env, familyId, input.assignees);
 
     if (old.recurrence === null) {
+      // Kept as it was is fine; moving it (or anything new) into the past is not.
+      if (input.startDate !== old.start_date) assertNotPast(input.startDate, today);
       // One-off: editable in place until someone has reported it.
       if (await hasCompletions(c.env.DB, old.id)) throw new ApiError(409, 'task_has_history', 'To zadanie jest już zrobione, więc nie można go zmienić. Zaktualizuj aplikację, żeby zlecić je ponownie.');
       const t = rowFromInput(
@@ -205,6 +217,7 @@ export const tasks = new Hono<AppBindings>()
     const today = todayOf(family);
     const old = await loadTask(c.env, familyId, c.req.param('id'));
     if (old.recurrence !== null) throw conflict('not_one_off');
+    assertNotPast(input.startDate, today);
     const assignees = await validateAssignees(c.env, familyId, input.assignees);
     const now = Date.now();
     const next = rowFromInput(
@@ -267,15 +280,18 @@ export const tasks = new Hono<AppBindings>()
     const { familyId, memberId } = c.get('auth');
     const family = await loadFamily(c.env, familyId);
     const today = todayOf(family);
-    const { occ, onIt, finished, anyCompletion } = await loadOccurrence(c.env, familyId, c.req.param('id'));
+    const { occ, onIt, finished, approved, anyCompletion } = await loadOccurrence(c.env, familyId, c.req.param('id'));
     const chosen = [...new Set(input.memberIds)];
-    for (const m of chosen) {
-      if (!onIt.includes(m)) throw new ApiError(403, 'not_assigned');
-      if (finished.has(m)) throw new ApiError(409, 'already_reported');
-    }
     const date = input.date ?? occ.date;
     // An overdue day may be moved to today or later; nothing is set in the past.
     if (date < today) throw conflict('past_day');
+    // "Przenieś na dziś" (1.0.23+): a child's report waiting for review moves along to
+    // today, so the parent can approve it there. Approved work never moves.
+    const carry = date === today && date !== occ.date ? chosen.filter((m) => finished.has(m) && !approved.has(m)) : [];
+    for (const m of chosen) {
+      if (!onIt.includes(m)) throw new ApiError(403, 'not_assigned');
+      if (finished.has(m) && !carry.includes(m)) throw new ApiError(409, 'already_reported');
+    }
     const everybody = onIt.every((m) => chosen.includes(m));
     await takeOut(c.env, occ.id, chosen, everybody && !anyCompletion);
     const id = newId();
@@ -297,6 +313,22 @@ export const tasks = new Hono<AppBindings>()
     );
     await writeTask(c.env, t, chosen, true);
     await generateForTask(c.env.DB, t, today);
+    if (carry.length > 0) {
+      // Counted for today, on time (the parent moved it to approve it): the old day
+      // is skipped for these children, so it counts as if the task never existed.
+      const moved = await first<{ id: string }>(c.env.DB, 'SELECT id FROM occurrence WHERE task_id = ? AND date = ?', t.id, date);
+      const at = Math.min(Date.now(), dueInstant(date, t.due_time, family.timezone));
+      await c.env.DB.batch(
+        carry.map((m) =>
+          c.env.DB.prepare("UPDATE completion SET occurrence_id = ?, reported_at = ? WHERE occurrence_id = ? AND member_id = ? AND status = 'reported'").bind(
+            moved!.id,
+            at,
+            occ.id,
+            m,
+          ),
+        ),
+      );
+    }
     return c.json((await taskDtos(c.env, [t], today))[0]);
   })
 
@@ -374,8 +406,8 @@ export const tasks = new Hono<AppBindings>()
           if (!s) continue;
           if (s === 'approved' || s === 'closed') cell.done++;
           else if (s === 'reported') cell.waiting++;
-          else if (s === 'overdue') cell.overdue++;
-          else if (s === 'todo') cell.todo++;
+          else if (s === 'overdue' && !item.addedLate) cell.overdue++;
+          else if (s === 'todo' || s === 'overdue') cell.todo++;
           else cell.upcoming++;
         }
         return cell;

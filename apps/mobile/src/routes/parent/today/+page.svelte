@@ -7,7 +7,7 @@
   import Icon from '#lib/components/Icon.svelte';
   import OccurrenceSheet from '#lib/components/OccurrenceSheet.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
-  import StateBadge from '#lib/components/StateBadge.svelte';
+  import StateBadge, { shownState } from '#lib/components/StateBadge.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { clockTime, longDate, relativeDay } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
@@ -50,10 +50,12 @@
     setTimeout(() => (toast = ''), 3000);
   }
 
-  const approve = (a: ApprovalDto) => busy.run(() => doApprove(a), a.completionId);
-  async function doApprove(a: ApprovalDto) {
+  const approve = (a: ApprovalDto, points?: number) => busy.run(() => doApprove(a, points), a.completionId);
+  async function doApprove(a: ApprovalDto, points?: number) {
     try {
-      const r = await api.post<ApproveResultDto>(`/v1/completions/${a.completionId}/approve`);
+      // "Zalicz za mniej" sends the points; a full approve sends no body (as before 1.0.23).
+      const r = await api.post<ApproveResultDto>(`/v1/completions/${a.completionId}/approve`, points === undefined ? undefined : { points });
+      lessOpen = false;
       const extras: string[] = [];
       if (r.drop.items.length > 0) extras.push(r.drop.items.length === 1 ? 'naklejka' : `${r.drop.items.length} naklejki`);
       if (r.drop.fallbackPoints > 0) extras.push(`+${r.drop.fallbackPoints} pkt bonusu`);
@@ -63,6 +65,22 @@
       showToast(errorMessage(e));
       await load();
     }
+  }
+
+  // "Zalicz za mniej" for a late report: fewer points, never more than the task.
+  let lessOpen = $state(false);
+  let lessFor = $state<ApprovalDto | null>(null);
+  let lessPoints = $state(0);
+  function openLess(a: ApprovalDto) {
+    lessFor = a;
+    lessPoints = Math.round(a.points / 2);
+    lessOpen = true;
+  }
+  /** Chips below the task's points: every value for small tasks, else 0, ¼, ½, ¾ and one less. */
+  function lessChoices(points: number): number[] {
+    if (points <= 6) return Array.from({ length: points }, (_, i) => i);
+    const out = [0, Math.round(points / 4), Math.round(points / 2), Math.round((points * 3) / 4), points - 1];
+    return out.filter((v, i) => out.indexOf(v) === i && v < points);
   }
 
   // Reject with comment
@@ -97,6 +115,15 @@
 
   let occOpen = $state(false);
   let occItem = $state<AgendaItemDto | null>(null);
+  /** The sheet opens straight in "Przenieś na dziś". */
+  let occMove = $state(false);
+  function moveToToday(a: ApprovalDto) {
+    const item = agenda?.items.find((i) => i.occurrenceId === a.occurrenceId);
+    if (!item) return showToast('Nie znalazłem tego zadania. Odśwież ekran.');
+    occItem = item;
+    occMove = true;
+    occOpen = true;
+  }
 </script>
 
 <main class="screen">
@@ -133,14 +160,37 @@
             <span class="grow title">{a.title}</span>
             <span class="badge accent">+{a.points}</span>
           </div>
-          <div class="actions">
-            <button class="btn danger" onclick={() => openReject(a)} disabled={busy.is(a.completionId)}>
-              <Icon name="x" size={20} /> Do poprawki
-            </button>
-            <button class="btn success" onclick={() => approve(a)} use:pending={busy.is(a.completionId)}>
-              <Icon name="check" size={20} /> Zatwierdź
-            </button>
-          </div>
+          {#if a.late && a.lateSameDay === false}
+            <!-- Reported after the grace (05:00 the next morning): approve only after a move to today. -->
+            <p class="muted small late-hint">Zgłoszone za późno na tamten dzień. Żeby zaliczyć zadanie po terminie, przenieś je na dziś.</p>
+            <div class="actions">
+              <button class="btn danger" onclick={() => openReject(a)} disabled={busy.is(a.completionId)}>
+                <Icon name="x" size={20} /> Odrzuć
+              </button>
+              <button class="btn primary" onclick={() => moveToToday(a)}>Przenieś na dziś</button>
+            </div>
+          {:else if a.late}
+            {#if a.lateSameDay}<p class="muted small late-hint">Spóźnione, ale tego samego dnia. Zaliczone nie przerwie serii.</p>{/if}
+            <!-- Late: the parent decides. "Zalicz za mniej" gives fewer points. -->
+            <div class="actions three">
+              <button class="btn danger" onclick={() => openReject(a)} disabled={busy.is(a.completionId)}>
+                <Icon name="x" size={20} /> Odrzuć
+              </button>
+              <button class="btn" onclick={() => openLess(a)} disabled={busy.is(a.completionId)}>Za mniej</button>
+              <button class="btn success" onclick={() => approve(a)} use:pending={busy.is(a.completionId)}>
+                <Icon name="check" size={20} /> Zalicz
+              </button>
+            </div>
+          {:else}
+            <div class="actions">
+              <button class="btn danger" onclick={() => openReject(a)} disabled={busy.is(a.completionId)}>
+                <Icon name="x" size={20} /> Do poprawki
+              </button>
+              <button class="btn success" onclick={() => approve(a)} use:pending={busy.is(a.completionId)}>
+                <Icon name="check" size={20} /> Zatwierdź
+              </button>
+            </div>
+          {/if}
         </article>
       {/each}
     {/if}
@@ -164,6 +214,7 @@
               class="row item-row"
               onclick={() => {
                 occItem = item;
+                occMove = false;
                 occOpen = true;
               }}
             >
@@ -172,7 +223,7 @@
                 <span class="title">{item.title}</span>
                 {#if item.date !== today}<span class="meta">{relativeDay(item.date, today)}</span>{/if}
               </span>
-              <StateBadge state={stateOf(item, child.id)} />
+              <StateBadge state={shownState(stateOf(item, child.id), item.addedLate)} />
             </button>
           {:else}
             <p class="empty small">Brak zadań na dziś.</p>
@@ -200,7 +251,23 @@
   {/if}
 </Sheet>
 
-<OccurrenceSheet bind:open={occOpen} item={occItem} onchange={load} />
+<Sheet bind:open={lessOpen} title="Zalicz za mniej">
+  {#if lessFor}
+    {@const lf = lessFor}
+    <p><strong>{lf.memberName}</strong>: {lf.title}</p>
+    <p class="muted small">Ile punktów? Zadanie jest za {lf.points} pkt.</p>
+    <div class="amounts">
+      {#each lessChoices(lf.points) as v (v)}
+        <button class="chip" aria-pressed={lessPoints === v} onclick={() => (lessPoints = v)}>{v} pkt</button>
+      {/each}
+    </div>
+    <button class="btn success block" onclick={() => approve(lf, lessPoints)} use:pending={busy.is(lf.completionId)}>
+      Zalicz za {lessPoints} pkt
+    </button>
+  {/if}
+</Sheet>
+
+<OccurrenceSheet bind:open={occOpen} item={occItem} moveNow={occMove} onchange={load} />
 
 {#if toast}<div class="toast" role="status">{toast}</div>{/if}
 
@@ -228,6 +295,18 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
+  }
+  .actions.three {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .late-hint {
+    margin: 0;
+  }
+  .amounts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 16px;
   }
   .actions .btn {
     padding: 0 8px;

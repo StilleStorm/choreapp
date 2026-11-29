@@ -24,6 +24,40 @@ export function dueInstant(date: LocalDate, dueTime: LocalTime | null, tz: strin
   return dueTime ? zonedToEpoch(date, dueTime, tz) : startOfLocalDay(addDays(date, 1), tz);
 }
 
+/** Local time the next morning until which a late report still counts as "late the same day". */
+export const LATE_GRACE_TIME: LocalTime = '05:00';
+
+/**
+ * End of the grace for late work on an occurrence: 05:00 local time the next
+ * morning. A report after the due time but before it is the parent's call
+ * ("Zalicz" counts on time); from it on the day is past: the work breaks the
+ * streak even if approved, and the parent has to move the task to today to
+ * tick it off. The one place this boundary is defined.
+ */
+export function lateGraceEnd(date: LocalDate, tz: string): number {
+  return zonedToEpoch(addDays(date, 1), LATE_GRACE_TIME, tz);
+}
+
+/**
+ * Report time an approval keeps. A report after the due time but within the
+ * grace (see lateGraceEnd) is the parent's call: approving it ("Zalicz", also
+ * "Zalicz za mniej") counts it on time, so its time moves back to the due
+ * instant (like the parent's "Zrobione"). Earlier reports keep their time.
+ */
+export function approvedReportTime(reportedAt: number, date: LocalDate, dueTime: LocalTime | null, tz: string): number {
+  const due = dueInstant(date, dueTime, tz);
+  return reportedAt > due && reportedAt < lateGraceEnd(date, tz) ? due : reportedAt;
+}
+
+/**
+ * A task added at or after an occurrence's due instant ("backdated": a parent
+ * puts today a task on a past day). Such an occurrence was never the child's
+ * to miss: it never breaks a streak and is not shown as late or overdue.
+ */
+export function addedAfterDue(addedAt: number | null | undefined, due: number): boolean {
+  return addedAt != null && addedAt >= due;
+}
+
 /**
  * The completion that decides the state: an approved one if there is one (it is
  * final; a parent's "Zrobione" may carry an earlier, vouched report time than a

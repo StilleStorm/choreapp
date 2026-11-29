@@ -17,6 +17,14 @@
     approved: 'success',
     closed: 'success',
   };
+
+  /**
+   * The state to show: a task added after its deadline (a parent put it on a
+   * past day, `addedLate` since API 1.0.23) is not late, just to do.
+   */
+  export function shownState(state: ChildTaskState, addedLate: boolean | undefined): ChildTaskState {
+    return state === 'overdue' && addedLate ? 'todo' : state;
+  }
 </script>
 
 <script lang="ts">

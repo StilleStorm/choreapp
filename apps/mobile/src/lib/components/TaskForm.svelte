@@ -55,6 +55,9 @@
         : null,
   );
 
+  /** No past days to pick; an edited one-off that already is in the past keeps its date valid. */
+  const pickerMin = $derived(minDate ?? (init && init.startDate < today ? init.startDate : today));
+
   function submit(e: SubmitEvent) {
     e.preventDefault();
     error = '';
@@ -62,6 +65,8 @@
     if (assignees.length === 0) return void (error = 'Wybierz, kto ma zrobić zadanie.');
     if ((rec.mode === 'days' || rec.mode === 'everyN') && rec.days.length === 0) return void (error = 'Wybierz co najmniej jeden dzień tygodnia.');
     if (minDate && startDate < minDate) return void (error = 'Wybierz jutrzejszy albo późniejszy dzień.');
+    // No tasks on past days (1.0.23): add it for today and tick it off there. An edited task may keep its date.
+    if (startDate < today && startDate !== init?.startDate) return void (error = 'Nie można dodać zadania na miniony dzień. Dodaj je na dziś.');
     onsubmit({
       title: title.trim(),
       icon,
@@ -121,7 +126,7 @@
 
   <label class="field">
     <span>{rec.mode === 'once' ? 'Termin' : 'Od kiedy'}</span>
-    <input type="date" bind:value={startDate} min={minDate} required />
+    <input type="date" bind:value={startDate} min={pickerMin} required />
     {#if hint}<span class="hint">{hint}</span>{/if}
   </label>
 

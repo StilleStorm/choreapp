@@ -7,7 +7,7 @@
   import Icon from '#lib/components/Icon.svelte';
   import OccurrenceSheet from '#lib/components/OccurrenceSheet.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
-  import StateBadge from '#lib/components/StateBadge.svelte';
+  import StateBadge, { shownState } from '#lib/components/StateBadge.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { dayMonth, longDate, weekdayShort } from '#lib/format.js';
   import { errorMessage } from '#lib/messages.js';
@@ -141,7 +141,7 @@
       >
         <TaskIcon icon={item.icon} size={36} />
         <span class="grow title">{item.title}</span>
-        {#if ch}<StateBadge state={ch.state} />{/if}
+        {#if ch}<StateBadge state={shownState(ch.state, item.addedLate)} />{/if}
       </button>
     {:else}
       <p class="empty">Brak zadań.</p>
