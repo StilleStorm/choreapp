@@ -115,9 +115,9 @@
   }
   /* Past its time (also today's task with an hour): a red ring, clear in every theme. */
   .task-card[data-state='overdue'] {
-    box-shadow:
-      0 0 0 2px var(--danger),
-      var(--card-shadow, var(--shadow));
+    /* Not combined with the theme's shadow: a theme's 'none' would void the whole value. */
+    border-color: var(--danger);
+    box-shadow: 0 0 0 2px var(--danger);
   }
   .desc {
     font-size: 0.9rem;

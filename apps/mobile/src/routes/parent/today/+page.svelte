@@ -162,7 +162,7 @@
           </div>
           {#if a.late && a.lateSameDay === false}
             <!-- Reported after the grace (05:00 the next morning): approve only after a move to today. -->
-            <p class="muted small late-hint">Zgłoszone dopiero następnego dnia. Żeby zaliczyć zadanie po terminie, przenieś je na dziś.</p>
+            <p class="muted small late-hint">Zgłoszone za późno na tamten dzień. Żeby zaliczyć zadanie po terminie, przenieś je na dziś.</p>
             <div class="actions">
               <button class="btn danger" onclick={() => openReject(a)} disabled={busy.is(a.completionId)}>
                 <Icon name="x" size={20} /> Odrzuć
