@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { backNotice, createBackHandler, EXIT_WINDOW_MS } from './back.svelte.js';
+import { backNotice, createBackHandler, EXIT_WINDOW_MS, takeBack } from './back.svelte.js';
 
 function setup(opts: { dialog?: boolean; pack?: boolean } = {}) {
   let t = 1_000_000;
@@ -60,6 +60,21 @@ describe('Android back', () => {
     b.back({ canGoBack: false });
     expect(b.deps.goBack).not.toHaveBeenCalled();
     expect(b.deps.exit).not.toHaveBeenCalled();
+  });
+
+  it('a full-screen moment that took the button gets it instead of going back, until released', () => {
+    const { deps, back } = setup();
+    const onBack = vi.fn();
+    const release = takeBack(onBack);
+    back({ canGoBack: true });
+    back({ canGoBack: false });
+    expect(onBack).toHaveBeenCalledTimes(2);
+    expect(deps.goBack).not.toHaveBeenCalled();
+    expect(deps.exit).not.toHaveBeenCalled();
+    expect(backNotice.shown).toBe(false);
+    release();
+    back({ canGoBack: true });
+    expect(deps.goBack).toHaveBeenCalledOnce();
   });
 
   it('the notice stays for the whole window and disappears when it ends', () => {

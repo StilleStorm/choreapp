@@ -10,6 +10,7 @@
    */
   import type { PiggyBreakDto } from '@choreapp/shared';
   import { onDestroy } from 'svelte';
+  import { takeBack } from '../back.svelte.js';
   import { haptic } from '../native.js';
   import { plural } from '../format.js';
 
@@ -32,6 +33,9 @@
   const timers: ReturnType<typeof setTimeout>[] = [];
   const at = (ms: number, fn: () => void) => timers.push(setTimeout(fn, ms));
   onDestroy(() => timers.forEach(clearTimeout));
+  // Android back: nothing while the hammer works (like a pack opening), then
+  // the same as "Super!", so the reward screen and a sticker's pack aren't skipped.
+  onDestroy(takeBack(() => phase === 'done' && ondone()));
 
   if (!reduce) {
     let t = 650;
