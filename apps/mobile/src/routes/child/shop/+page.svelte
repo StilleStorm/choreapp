@@ -27,7 +27,7 @@
   async function load() {
     try {
       [shop, piggy] = await Promise.all([api.get<ShopDto>('/v1/shop'), api.get<PiggyDto>('/v1/members/me/piggy').catch(() => null)]);
-      // From the piggy's goal list ("Naklejki w sklepie"): land on the stickers.
+      // From the piggy's goal list ("Lub wybierz naklejkę w albumie"): land on the sticker albums.
       if (new URLSearchParams(location.search).has('naklejki')) {
         tab = 'sticker';
         await tick();

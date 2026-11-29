@@ -220,8 +220,8 @@
         </button>
       {/each}
     </div>
-    <p class="muted small">Chcesz zbierać na naklejkę? Wybierz ją w sklepie i stuknij „Odkładaj w skarbonce”.</p>
-    <button class="btn block" onclick={toStickers}>Naklejki w sklepie ›</button>
+    <!-- Stickers are picked in the shop's albums ("Odkładaj w skarbonce" on the sticker). -->
+    <button class="btn block" onclick={toStickers}>Lub wybierz naklejkę w albumie</button>
   </div>
 </Sheet>
 
