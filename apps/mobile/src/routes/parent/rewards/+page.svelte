@@ -13,6 +13,7 @@
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
+  import { saversNote } from '#lib/piggy.js';
   import { DEFAULT_REWARD_ICON } from '#lib/taskIcons.js';
 
   let rewards = $state<RewardDto[]>([]);
@@ -67,6 +68,9 @@
   let rActive = $state(true);
   let rOneTime = $state(false);
   let rError = $state('');
+  /** A reward children save for asks once more before it goes. */
+  let confirmDelete = $state(false);
+  const savers = $derived(editing ? saversNote(editing) : '');
   function openReward(r: RewardDto | null) {
     editing = r;
     rName = r?.name ?? '';
@@ -75,6 +79,7 @@
     rActive = r?.active ?? true;
     rOneTime = r?.oneTime ?? false;
     rError = '';
+    confirmDelete = false;
     rewardOpen = true;
   }
   function saveReward(e: SubmitEvent) {
@@ -108,6 +113,10 @@
   const deleteReward = () => busy.run(doDeleteReward, 'reward');
   async function doDeleteReward() {
     if (!editing) return;
+    if (savers && !confirmDelete) {
+      confirmDelete = true;
+      return;
+    }
     try {
       await api.del(`/v1/rewards/${editing.id}`);
       rewardOpen = false;
@@ -211,6 +220,7 @@
             <span class="grow">
               <span class="title">{r.name}</span>
               {#if r.oneTime}<span class="meta">{r.used ? 'jednorazowa · wykorzystana' : 'jednorazowa'}</span>{/if}
+              {#if r.savers && r.savers.length > 0}<span class="meta">w skarbonce: {r.savers.map((x) => x.name).join(', ')}</span>{/if}
             </span>
             {#if !r.active}<span class="badge">ukryta</span>{/if}
             <span class="badge accent">{r.cost} pkt</span>
@@ -302,9 +312,16 @@
       </span>
     </fieldset>
     <label class="inline"><input type="checkbox" bind:checked={rActive} /> <span>Widoczna w sklepie</span></label>
+    {#if savers && (confirmDelete || !rActive)}
+      <div class="warning-box">
+        {savers} Jeśli ją {confirmDelete ? 'usuniesz' : 'ukryjesz'}, nie będzie można rozbić skarbonki dla tej nagrody. Zebrane punkty nie przepadną: dziecko wybierze nowy cel albo je zabierze.
+      </div>
+    {:else if savers}
+      <p class="saver-hint">{savers}</p>
+    {/if}
     {#if rError}<div class="error-box">{rError}</div>{/if}
     <button class="btn primary block" use:pending={busy.is('reward')}>Zapisz</button>
-    {#if editing}<button type="button" class="btn ghost block danger-text" onclick={deleteReward} disabled={busy.is('reward')}>Usuń nagrodę</button>{/if}
+    {#if editing}<button type="button" class="btn ghost block danger-text" onclick={deleteReward} disabled={busy.is('reward')}>{confirmDelete ? 'Usuń mimo to' : 'Usuń nagrodę'}</button>{/if}
   </form>
 </Sheet>
 
@@ -333,6 +350,11 @@
 {#if toast}<div class="toast" role="status">{toast}</div>{/if}
 
 <style>
+  .saver-hint {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin: 0;
+  }
   .grow {
     flex: 1;
     min-width: 0;
