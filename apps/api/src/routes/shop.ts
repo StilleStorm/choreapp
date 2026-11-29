@@ -31,9 +31,10 @@ import { itemDto, loadFamily, priceOf, type ItemRow } from '../lib/rows.js';
 import { ACTIVE_PACKS, activeItems } from '../services/catalog.js';
 import { notifyRewardChosen } from '../services/notify.js';
 import { revealReasons, type NewItemRow } from '../services/rewards.js';
+import { rewardSavers } from '../services/piggy.js';
 import { balances } from '../services/stats.js';
 
-interface RewardRow {
+export interface RewardRow {
   id: string;
   family_id: string;
   name: string;
@@ -82,6 +83,75 @@ async function spend(env: Env, memberId: string, cost: number, reason: 'shop' | 
     .run();
   if (res.meta.changes !== 1) throw new ApiError(409, 'insufficient_points');
   return id;
+}
+
+/** Buys a sticker for its price; points back if it was bought twice at the same moment. */
+export async function buyItem(env: Env, memberId: string, itemId: string, price: number): Promise<string> {
+  const ledgerId = await spend(env, memberId, price, 'shop', {});
+  const memberItemId = newId();
+  try {
+    await env.DB.batch([
+      env.DB.prepare("INSERT INTO member_item (id, member_id, item_id, acquired_at, how, seen_at) VALUES (?, ?, ?, ?, 'shop', ?)").bind(
+        memberItemId,
+        memberId,
+        itemId,
+        Date.now(),
+        Date.now(),
+      ),
+      env.DB.prepare('UPDATE points_ledger SET member_item_id = ? WHERE id = ?').bind(memberItemId, ledgerId),
+    ]);
+  } catch (e) {
+    // Bought twice at the same moment: give the points back.
+    await run(env.DB, 'DELETE FROM points_ledger WHERE id = ?', ledgerId);
+    if (isUniqueViolation(e)) throw conflict('already_owned');
+    throw e;
+  }
+  return memberItemId;
+}
+
+/**
+ * Chooses a parent reward: a one-time reward is taken off the shelf first,
+ * then the redemption is written and paid; any failure undoes the earlier steps.
+ */
+export async function redeemReward(env: Env, memberId: string, reward: RewardRow): Promise<string> {
+  if (!reward.active || (reward.one_time && reward.used_at !== null)) throw conflict('reward_inactive');
+  if (reward.one_time) {
+    // Take a one-time reward off the shelf first: of two children choosing it
+    // at once only one switches it off, the other gets a conflict before any points move.
+    const claim = await run(
+      env.DB,
+      'UPDATE reward SET used_at = ? WHERE id = ? AND one_time = 1 AND active = 1 AND used_at IS NULL AND deleted_at IS NULL',
+      Date.now(),
+      reward.id,
+    );
+    if (claim.meta.changes !== 1) throw conflict('reward_inactive');
+  }
+  const putBack = async () => {
+    if (reward.one_time) await run(env.DB, 'UPDATE reward SET used_at = NULL WHERE id = ?', reward.id);
+  };
+  const redemptionId = newId();
+  try {
+    await run(
+      env.DB,
+      "INSERT INTO redemption (id, reward_id, member_id, cost, status, created_at) VALUES (?, ?, ?, ?, 'requested', ?)",
+      redemptionId,
+      reward.id,
+      memberId,
+      reward.cost,
+      Date.now(),
+    );
+  } catch (e) {
+    await putBack();
+    throw e;
+  }
+  try {
+    await spend(env, memberId, reward.cost, 'reward', { redemptionId });
+  } catch (e) {
+    await run(env.DB, 'DELETE FROM redemption WHERE id = ?', redemptionId);
+    await putBack();
+    throw e;
+  }
+  return redemptionId;
 }
 
 async function redemptions(env: Env, familyId: string, where: string, ...args: (string | number)[]): Promise<RedemptionDto[]> {
@@ -200,25 +270,7 @@ export const shop = new Hono<AppBindings>()
     if (price === null) throw conflict('not_for_sale');
     if (await first(c.env.DB, 'SELECT 1 FROM member_item WHERE member_id = ? AND item_id = ?', memberId, item.id)) throw conflict('already_owned');
 
-    const ledgerId = await spend(c.env, memberId, price, 'shop', {});
-    const memberItemId = newId();
-    try {
-      await c.env.DB.batch([
-        c.env.DB.prepare("INSERT INTO member_item (id, member_id, item_id, acquired_at, how, seen_at) VALUES (?, ?, ?, ?, 'shop', ?)").bind(
-          memberItemId,
-          memberId,
-          item.id,
-          Date.now(),
-          Date.now(),
-        ),
-        c.env.DB.prepare('UPDATE points_ledger SET member_item_id = ? WHERE id = ?').bind(memberItemId, ledgerId),
-      ]);
-    } catch (e) {
-      // Bought twice at the same moment: give the points back.
-      await run(c.env.DB, 'DELETE FROM points_ledger WHERE id = ?', ledgerId);
-      if (isUniqueViolation(e)) throw conflict('already_owned');
-      throw e;
-    }
+    await buyItem(c.env, memberId, item.id, price);
     return c.json({ ok: true, balance: (await balances(c.env.DB, memberId)).balance });
   })
 
@@ -231,7 +283,9 @@ export const shop = new Hono<AppBindings>()
       'SELECT * FROM reward WHERE family_id = ? AND deleted_at IS NULL ORDER BY active DESC, cost',
       c.get('auth').familyId,
     );
-    return c.json(rows.map(rewardDto));
+    // Who saves for which reward, so hiding or switching one off can warn first.
+    const savers = await rewardSavers(c.env, c.get('auth').familyId);
+    return c.json(rows.map((r) => ({ ...rewardDto(r), savers: savers.get(r.id) ?? [] })));
   })
 
   .post('/rewards', requireParent, async (c) => {
@@ -295,43 +349,7 @@ export const shop = new Hono<AppBindings>()
     const family = await loadFamily(c.env, familyId);
     const reward = await first<RewardRow>(c.env.DB, 'SELECT * FROM reward WHERE id = ? AND family_id = ? AND deleted_at IS NULL', c.req.param('id'), familyId);
     if (!reward) throw notFound();
-    if (!reward.active || (reward.one_time && reward.used_at !== null)) throw conflict('reward_inactive');
-    if (reward.one_time) {
-      // Take a one-time reward off the shelf first: of two children choosing it
-      // at once only one switches it off, the other gets a conflict before any points move.
-      const claim = await run(
-        c.env.DB,
-        'UPDATE reward SET used_at = ? WHERE id = ? AND one_time = 1 AND active = 1 AND used_at IS NULL AND deleted_at IS NULL',
-        Date.now(),
-        reward.id,
-      );
-      if (claim.meta.changes !== 1) throw conflict('reward_inactive');
-    }
-    const putBack = async () => {
-      if (reward.one_time) await run(c.env.DB, 'UPDATE reward SET used_at = NULL WHERE id = ?', reward.id);
-    };
-    const redemptionId = newId();
-    try {
-      await run(
-        c.env.DB,
-        "INSERT INTO redemption (id, reward_id, member_id, cost, status, created_at) VALUES (?, ?, ?, ?, 'requested', ?)",
-        redemptionId,
-        reward.id,
-        memberId,
-        reward.cost,
-        Date.now(),
-      );
-    } catch (e) {
-      await putBack();
-      throw e;
-    }
-    try {
-      await spend(c.env, memberId, reward.cost, 'reward', { redemptionId });
-    } catch (e) {
-      await run(c.env.DB, 'DELETE FROM redemption WHERE id = ?', redemptionId);
-      await putBack();
-      throw e;
-    }
+    const redemptionId = await redeemReward(c.env, memberId, reward);
     await background(c, notifyRewardChosen(c.env, family, memberId, reward.name, reward.cost));
     return c.json({ ok: true, redemptionId, balance: (await balances(c.env.DB, memberId)).balance }, 201);
   })

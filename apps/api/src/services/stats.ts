@@ -123,7 +123,7 @@ export async function balances(db: D1Database, memberId: string): Promise<{ bala
   const r = await first<{ balance: number; earned: number; spent: number }>(
     db,
     `SELECT COALESCE(SUM(amount), 0) AS balance,
-            COALESCE(SUM(CASE WHEN reason IN ('task', 'drop_fallback', 'streak_fallback', 'bonus') THEN amount ELSE 0 END), 0) AS earned,
+            COALESCE(SUM(CASE WHEN reason IN ('task', 'drop_fallback', 'streak_fallback', 'bonus', 'piggy_bonus') THEN amount ELSE 0 END), 0) AS earned,
             COALESCE(-SUM(CASE WHEN reason IN ('shop', 'reward', 'reward_refund') THEN amount ELSE 0 END), 0) AS spent
        FROM points_ledger WHERE member_id = ?`,
     memberId,
@@ -193,7 +193,13 @@ export function ledgerEntry(r: LedgerRow): LedgerEntryDto {
               ? `Sklep: ${r.item_name ?? 'przedmiot'}`
               : r.reason === 'reward'
                 ? `Nagroda: ${r.reward_name ?? ''}`
-                : `Zwrot: ${r.reward_name ?? ''}`,
+                : r.reason === 'piggy_in'
+                  ? 'Do skarbonki'
+                  : r.reason === 'piggy_out'
+                    ? 'Ze skarbonki'
+                    : r.reason === 'piggy_bonus'
+                      ? 'Premia za oszczędzanie'
+                      : `Zwrot: ${r.reward_name ?? ''}`,
   };
 }
 

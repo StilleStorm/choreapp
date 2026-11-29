@@ -255,6 +255,15 @@ export const BONUS_MAX = 500;
 export const BONUS_REASON_MAX = 60;
 
 /** Bonus points from a parent: only ever added (taking points away is not offered). */
+export const piggyGoalBody = z.object({
+  kind: z.enum(['reward', 'item']),
+  id,
+});
+
+export const piggyAmountBody = z.object({
+  amount: z.number().int().min(1).max(100_000),
+});
+
 export const bonusBody = z.object({
   amount: z.number().int().min(1).max(BONUS_MAX),
   reason: z.string().trim().min(1).max(BONUS_REASON_MAX),

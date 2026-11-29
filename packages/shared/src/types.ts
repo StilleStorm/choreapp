@@ -266,7 +266,7 @@ export interface PointsDto {
 export interface LedgerEntryDto {
   id: string;
   amount: number;
-  /** task, drop_fallback, streak_fallback, shop, reward, reward_refund, bonus */
+  /** task, drop_fallback, streak_fallback, shop, reward, reward_refund, bonus, piggy_in, piggy_out, piggy_bonus */
   reason: string;
   label: string;
   createdAt: number;
@@ -329,6 +329,48 @@ export interface RewardDto {
   oneTime?: boolean;
   /** One-time reward that a child has already chosen (switched off until a refund or until the parent re-enables it). */
   used?: boolean;
+  /** Parent list only (1.0.22+): children saving for this reward in their piggy bank. */
+  savers?: { memberId: string; name: string; saved: number }[];
+}
+
+/** Skarbonka (1.0.22+): one goal from the shop, points saved towards it. */
+export interface PiggyDto {
+  goal: PiggyGoalDto | null;
+  /** Points in the piggy (they left the wallet and come back on a withdrawal or break). */
+  saved: number;
+  /** The bonus paid on breaking at the goal (10% of the price, rounded up); 0 without an available goal. */
+  bonus: number;
+  /** What the piggy shows on the way (grows at 25/50/75/100%); a promise, paid only at the goal. */
+  shownBonus: number;
+  /** Saved covers the current price and the goal is still in the shop: it can be broken for the reward. */
+  reached: boolean;
+  /** How much more can go in now (0 without an available goal). */
+  room: number;
+  minGoal: number;
+}
+
+export interface PiggyGoalDto {
+  kind: 'reward' | 'item';
+  id: string;
+  name: string;
+  /** reward: task icon key; item: null (use imageUrl). */
+  icon: string | null;
+  imageUrl: string | null;
+  /** Current shop price (the goal follows price changes). */
+  cost: number;
+  /** false: no longer in the shop (hidden, switched off, chosen by a sibling, or the sticker is already owned). */
+  available: boolean;
+}
+
+export interface PiggyBreakDto {
+  /** Points back in the wallet from the piggy (including any surplus over the price). */
+  returned: number;
+  bonus: number;
+  /** Set when broken for a parent reward (it waits for the parent like a normal choice). */
+  redemptionId: string | null;
+  /** Set when broken for a sticker (it is now the child's). */
+  itemId: string | null;
+  balance: number;
 }
 
 export interface RedemptionDto {
