@@ -115,6 +115,15 @@
 
   let occOpen = $state(false);
   let occItem = $state<AgendaItemDto | null>(null);
+  /** The sheet opens straight in "Przenieś na dziś". */
+  let occMove = $state(false);
+  function moveToToday(a: ApprovalDto) {
+    const item = agenda?.items.find((i) => i.occurrenceId === a.occurrenceId);
+    if (!item) return showToast('Nie znalazłem tego zadania. Odśwież ekran.');
+    occItem = item;
+    occMove = true;
+    occOpen = true;
+  }
 </script>
 
 <main class="screen">
@@ -151,7 +160,16 @@
             <span class="grow title">{a.title}</span>
             <span class="badge accent">+{a.points}</span>
           </div>
-          {#if a.late}
+          {#if a.late && a.lateSameDay === false}
+            <!-- Reported after the grace (05:00 the next morning): approve only after a move to today. -->
+            <p class="muted small late-hint">Zgłoszone dopiero następnego dnia. Żeby zaliczyć zadanie po terminie, przenieś je na dziś.</p>
+            <div class="actions">
+              <button class="btn danger" onclick={() => openReject(a)} disabled={busy.is(a.completionId)}>
+                <Icon name="x" size={20} /> Odrzuć
+              </button>
+              <button class="btn primary" onclick={() => moveToToday(a)}>Przenieś na dziś</button>
+            </div>
+          {:else if a.late}
             {#if a.lateSameDay}<p class="muted small late-hint">Spóźnione, ale tego samego dnia. Zaliczone nie przerwie serii.</p>{/if}
             <!-- Late: the parent decides. "Zalicz za mniej" gives fewer points. -->
             <div class="actions three">
@@ -196,6 +214,7 @@
               class="row item-row"
               onclick={() => {
                 occItem = item;
+                occMove = false;
                 occOpen = true;
               }}
             >
@@ -248,7 +267,7 @@
   {/if}
 </Sheet>
 
-<OccurrenceSheet bind:open={occOpen} item={occItem} onchange={load} />
+<OccurrenceSheet bind:open={occOpen} item={occItem} moveNow={occMove} onchange={load} />
 
 {#if toast}<div class="toast" role="status">{toast}</div>{/if}
 

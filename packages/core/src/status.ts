@@ -24,20 +24,29 @@ export function dueInstant(date: LocalDate, dueTime: LocalTime | null, tz: strin
   return dueTime ? zonedToEpoch(date, dueTime, tz) : startOfLocalDay(addDays(date, 1), tz);
 }
 
-/** End of an occurrence's local day (the start of the next day). */
-export function dayEndInstant(date: LocalDate, tz: string): number {
-  return startOfLocalDay(addDays(date, 1), tz);
+/** Local time the next morning until which a late report still counts as "late the same day". */
+export const LATE_GRACE_TIME: LocalTime = '05:00';
+
+/**
+ * End of the grace for late work on an occurrence: 05:00 local time the next
+ * morning. A report after the due time but before it is the parent's call
+ * ("Zalicz" counts on time); from it on the day is past: the work breaks the
+ * streak even if approved, and the parent has to move the task to today to
+ * tick it off. The one place this boundary is defined.
+ */
+export function lateGraceEnd(date: LocalDate, tz: string): number {
+  return zonedToEpoch(addDays(date, 1), LATE_GRACE_TIME, tz);
 }
 
 /**
- * Report time an approval keeps. A report after the due time but still on the
- * occurrence's own day is the parent's call: approving it ("Zalicz", also
+ * Report time an approval keeps. A report after the due time but within the
+ * grace (see lateGraceEnd) is the parent's call: approving it ("Zalicz", also
  * "Zalicz za mniej") counts it on time, so its time moves back to the due
- * instant (like the parent's "Zrobione"). Later reports stay late.
+ * instant (like the parent's "Zrobione"). Earlier reports keep their time.
  */
 export function approvedReportTime(reportedAt: number, date: LocalDate, dueTime: LocalTime | null, tz: string): number {
   const due = dueInstant(date, dueTime, tz);
-  return reportedAt > due && reportedAt < dayEndInstant(date, tz) ? due : reportedAt;
+  return reportedAt > due && reportedAt < lateGraceEnd(date, tz) ? due : reportedAt;
 }
 
 /**

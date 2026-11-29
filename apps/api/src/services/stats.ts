@@ -6,9 +6,9 @@ import {
   addDays,
   addedAfterDue,
   computeStreak,
-  dayEndInstant,
   dueInstant,
   guaranteedRarityFor,
+  lateGraceEnd,
   latestCompletion,
   localDateAt,
   SHIELD_EVERY,
@@ -46,7 +46,7 @@ interface ComplRow {
 }
 
 export interface MemberHistory {
-  occurrences: (MemberOccRow & { due: number; dayEnd: number; own: ComplRow[]; others: ComplRow[] })[];
+  occurrences: (MemberOccRow & { due: number; graceEnd: number; own: ComplRow[]; others: ComplRow[] })[];
 }
 
 /** The child's occurrences up to today (most recent `days` days), with completions. */
@@ -80,7 +80,7 @@ export async function loadHistory(db: D1Database, family: FamilyRow, memberId: s
       return {
         ...o,
         due: dueInstant(o.date, o.due_time, family.timezone),
-        dayEnd: dayEndInstant(o.date, family.timezone),
+        graceEnd: lateGraceEnd(o.date, family.timezone),
         own: cs.filter((c) => c.member_id === memberId),
         others: cs.filter((c) => c.member_id !== memberId),
       };
@@ -101,7 +101,7 @@ export function streakOccurrences(h: MemberHistory): StreakOccurrence[] {
     own: o.own.map(toRecord),
     others: o.others.map(toRecord),
     addedAt: o.created_at,
-    dayEnd: o.dayEnd,
+    graceEnd: o.graceEnd,
   }));
 }
 

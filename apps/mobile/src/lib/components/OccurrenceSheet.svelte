@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { lateGraceEnd } from '@choreapp/core';
   import type { AgendaChildDto, AgendaItemDto, OccurrenceEdit, ParentCompleteResultDto } from '@choreapp/shared';
   import { goto } from '$app/navigation';
   import { page } from '$app/state';
@@ -19,18 +20,23 @@
     open = $bindable(false),
     item,
     member,
+    moveNow = false,
     onchange,
   }: {
     open?: boolean;
     item: AgendaItemDto | null;
     /** Opened from one child's row (Tydzień): the item lists only that child, and deleting takes out only them. */
     member?: string;
+    /** Open straight in "Przenieś na dziś" (from a late report in the approvals). */
+    moveNow?: boolean;
     onchange: () => void;
   } = $props();
 
   let confirm = $state<'day' | 'series' | null>(null);
   /** "Edytuj ten dzień" form open. */
   let editingDay = $state(false);
+  /** "Przenieś na dziś" form open (the same form, the day set to today). */
+  let moving = $state(false);
   /** Children chosen in "Usuń ten dzień" when several haven't finished. */
   let deleteFor = $state<string[]>([]);
   let error = $state('');
@@ -47,6 +53,7 @@
     if (open) {
       confirm = null;
       editingDay = false;
+      moving = moveNow;
       error = '';
       doneFor = null;
       doneMsg = '';
@@ -55,11 +62,27 @@
     }
   });
 
-  /** The parent can tick off today's and overdue tasks, and approve a waiting report. */
+  /**
+   * Has to be moved to today before it can be ticked off (1.0.23): a future
+   * day, or an older one once its grace is over (05:00 the next morning, see
+   * lateGraceEnd); a waiting report too when it came after the grace.
+   */
+  function mustMove(ch: AgendaChildDto): boolean {
+    if (!item || doneNow[ch.memberId]) return false;
+    const graceEnd = lateGraceEnd(item.date, session.family?.timezone ?? 'Europe/Warsaw');
+    if (ch.state === 'upcoming') return true;
+    if (ch.state === 'todo' || ch.state === 'overdue') return Date.now() >= graceEnd;
+    if (ch.state === 'reported') return ch.reportedAt !== null && ch.reportedAt >= graceEnd;
+    return false;
+  }
+  const moveKids = $derived(item ? item.children.filter(mustMove).map((c) => c.memberId) : []);
+  const moveFuture = $derived(!!item && item.date > session.today);
+
+  /** The parent can tick off today's tasks (yesterday's until 05:00), and approve a waiting report. */
   function canMarkDone(ch: AgendaChildDto): boolean {
     // "Wystarczy jedno": once one child has it, it's closed for the others.
     if (item?.sharedMode === 'any' && Object.keys(doneNow).length > 0) return false;
-    return !doneNow[ch.memberId] && ['todo', 'overdue', 'reported'].includes(ch.state);
+    return !doneNow[ch.memberId] && ['todo', 'overdue', 'reported'].includes(ch.state) && !mustMove(ch);
   }
 
   const markDone = (memberId: string) => busy.run(() => doMarkDone(memberId));
@@ -202,7 +225,9 @@
 
     {#if error}<div class="error-box">{error}</div>{/if}
 
-    {#if editingDay}
+    {#if moving && moveKids.length > 0}
+      <DayEditForm {item} memberIds={moveKids} toToday busy={busy.on} onsubmit={saveDay} oncancel={() => (moving = false)} />
+    {:else if editingDay}
       <DayEditForm {item} memberIds={openKids} busy={busy.on} onsubmit={saveDay} oncancel={() => (editingDay = false)} />
     {:else if confirm === 'day'}
       <div class="card stack">
@@ -235,6 +260,12 @@
       </div>
     {:else if !doneFor}
       <div class="stack">
+        {#if moveKids.length > 0}
+          <div class="card stack move-hint">
+            <p>{moveFuture ? 'Żeby zaliczyć to zadanie, przenieś je na dziś.' : 'Żeby zaliczyć zadanie po terminie, przenieś je na dziś.'}</p>
+            <button class="btn primary block" onclick={() => (moving = true)}>Przenieś na dziś</button>
+          </div>
+        {/if}
         {#if canEditDay}
           <button class="btn block" onclick={() => (editingDay = true)}>
             <Icon name="edit" size={20} />
@@ -276,6 +307,9 @@
   .done-msg {
     color: var(--success);
     font-weight: 700;
+  }
+  .move-hint p {
+    font-weight: 600;
   }
   .danger-text {
     color: var(--danger);

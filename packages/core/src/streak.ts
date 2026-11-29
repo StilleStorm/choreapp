@@ -6,7 +6,8 @@
  *  - What counts is when the child reported, not when the parent approved.
  *  - Days without tasks neither extend nor break a streak.
  *  - A task that went overdue breaks it, even if done later (full points).
- *    Except a report late but still on the occurrence's own day: the parent
+ *    Except a report late but within the grace (until 05:00 the next
+ *    morning, see lateGraceEnd), "the same day" for a child: the parent
  *    decides. While it waits the day is pending; approving it ("Zalicz",
  *    also "za mniej") moves its report time back to the due instant (the API
  *    does that), so it counts on time; a rejection leaves the day failed.
@@ -34,8 +35,8 @@ export interface StreakOccurrence {
   others?: readonly CompletionRecord[];
   /** When the task was created; at/after `due` the occurrence can't fail. */
   addedAt?: number;
-  /** End of the occurrence's local day (start of the next). Reports after `due` but before it wait for the parent. */
-  dayEnd?: number;
+  /** lateGraceEnd of the occurrence (05:00 next morning). Reports after `due` but before it wait for the parent. */
+  graceEnd?: number;
 }
 
 export type DayResult = 'complete' | 'failed' | 'pending' | 'empty';
@@ -60,9 +61,9 @@ function maybeOnTime(c: CompletionRecord, due: number): boolean {
   return c.reportedAt <= due && (c.status === 'approved' || c.status === 'reported');
 }
 
-/** A report after the due time but still on the occurrence's day, waiting for review. */
+/** A report after the due time but within the grace (lateGraceEnd), waiting for review. */
 function sameDayLate(c: CompletionRecord, o: StreakOccurrence): boolean {
-  return c.status === 'reported' && c.reportedAt > o.due && o.dayEnd !== undefined && c.reportedAt < o.dayEnd;
+  return c.status === 'reported' && c.reportedAt > o.due && o.graceEnd !== undefined && c.reportedAt < o.graceEnd;
 }
 
 type OccResult = 'ok' | 'failed' | 'pending' | 'neutral';
@@ -78,7 +79,7 @@ function occurrenceResult(o: StreakOccurrence, opts: StreakOptions): OccResult {
     if (o.sharedMode === 'any' && (o.others ?? []).some((c) => maybeOnTime(c, o.due))) return 'pending';
   }
   // Late but the same day and waiting for review: the parent decides.
-  if (o.dayEnd !== undefined && o.own.some((c) => sameDayLate(c, o))) return 'pending';
+  if (o.graceEnd !== undefined && o.own.some((c) => sameDayLate(c, o))) return 'pending';
   // Added after its deadline: nobody could have done it on time.
   if (addedAfterDue(o.addedAt, o.due)) return 'neutral';
   return opts.now >= o.due ? 'failed' : 'pending';

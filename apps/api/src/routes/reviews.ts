@@ -1,5 +1,5 @@
 /** Reporting "Zrobiłem", the approvals queue, approve and reject. */
-import { addedAfterDue, childState, dayEndInstant, dueInstant, type CompletionRecord } from '@choreapp/core';
+import { addedAfterDue, childState, dueInstant, lateGraceEnd, localDateAt, type CompletionRecord } from '@choreapp/core';
 import { approveBody, parentCompleteBody, rejectBody, reportBody, type ApprovalDto, type ApproveResultDto, type ParentCompleteResultDto } from '@choreapp/shared';
 import { Hono } from 'hono';
 import type { AppBindings } from '../env.js';
@@ -9,7 +9,7 @@ import { all, first, isUniqueViolation, run } from '../lib/db.js';
 import { ApiError, background, body, notFound } from '../lib/http.js';
 import { loadFamily } from '../lib/rows.js';
 import type { CompletionRow } from '../services/agenda.js';
-import { approve, loadPendingCompletion } from '../services/approval.js';
+import { approve, loadPendingCompletion, moveToToday, moveToTodayFuture } from '../services/approval.js';
 import { notifyParentsOfReport, notifyReviewed } from '../services/notify.js';
 
 /** How far back an offline-queued report may claim to have been made. */
@@ -84,11 +84,15 @@ export const reviews = new Hono<AppBindings>()
    * streaks and the child's notification behave the same. A report already
    * waiting for review is simply approved.
    *
-   * The parent vouches that the child did it, so a past day's task counts as
-   * done on that day (on time): the completion's report time is capped at the
-   * occurrence's due instant, and a late report waiting for review is moved
-   * back the same way. Streaks don't break and history doesn't show it late.
-   * Normal child reports and approvals keep the usual timing rules.
+   * The parent vouches that the child did it, so it counts on time: the
+   * completion's report time is capped at the occurrence's due instant.
+   *
+   * Only today's tasks, and yesterday's until 05:00 (lateGraceEnd). An older
+   * day or a future one has to be moved to today first ("Przenieś na dziś",
+   * PATCH /occurrences/:id), then the original day counts as if the task
+   * never existed. A report waiting for review is approved like any other
+   * (on time stays on time, late within the grace counts on time, later
+   * needs the move).
    */
   .post('/occurrences/:id/complete', requireParent, async (c) => {
     const b = await body(c, parentCompleteBody);
@@ -133,20 +137,18 @@ export const reviews = new Hono<AppBindings>()
       .map((r) => ({ memberId: r.member_id, status: r.status, reportedAt: r.reported_at, reviewedAt: r.reviewed_at, comment: r.comment }));
     const closedBySibling = occ.shared_mode === 'any' && rows.some((r) => r.member_id !== b.memberId && r.status === 'approved');
     const state = childState({ date: occ.date, dueTime: occ.due_time, tz: family.timezone, now, own, closedBySibling });
-    if (state.state === 'upcoming') throw new ApiError(409, 'future_task');
     if (state.state === 'approved' || state.state === 'closed') throw new ApiError(409, 'already_done');
+    if (occ.date > localDateAt(now, family.timezone)) throw moveToTodayFuture();
 
     // On time as vouched by the parent: never later than the occurrence's due instant.
     const vouchedAt = Math.min(now, dueInstant(occ.date, occ.due_time, family.timezone));
     let completionId: string;
     if (state.state === 'reported') {
-      // The child already reported it: "Zrobione" approves that report.
+      // The child already reported it: "Zrobione" approves that report (approve() checks its time).
       const waiting = rows.filter((r) => r.member_id === b.memberId && r.status === 'reported').sort((x, y) => y.reported_at - x.reported_at)[0]!;
       completionId = waiting.id;
-      if (waiting.reported_at > vouchedAt) {
-        await run(c.env.DB, "UPDATE completion SET reported_at = ? WHERE id = ? AND status = 'reported'", vouchedAt, completionId);
-      }
     } else {
+      if (now >= lateGraceEnd(occ.date, family.timezone)) throw moveToToday();
       completionId = newId();
       // One statement, so two parents tapping at once can't create two completions
       // (nor one for a sibling of an already finished "one of" task).
@@ -224,8 +226,9 @@ export const reviews = new Hono<AppBindings>()
       reportedAt: r.reported_at,
       // A task added after its deadline is never "po terminie".
       late: r.reported_at > due && !addedAfterDue(r.created_at, due),
-      // Late but on the day itself: approving keeps the streak (1.0.23+).
-      lateSameDay: r.reported_at > due && r.reported_at < dayEndInstant(r.date, family.timezone) && !addedAfterDue(r.created_at, due),
+      // Late but within the grace (till 05:00 next morning): approving keeps the streak (1.0.23+).
+      // Late and not lateSameDay: approving needs a move to today first.
+      lateSameDay: r.reported_at > due && r.reported_at < lateGraceEnd(r.date, family.timezone) && !addedAfterDue(r.created_at, due),
       };
     });
     return c.json(dto);

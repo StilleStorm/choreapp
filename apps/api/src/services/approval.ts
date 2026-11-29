@@ -3,7 +3,7 @@
  * points land in the ledger, a shared "any" task closes for the siblings,
  * and rewards (random sticker, streak pack) are evaluated.
  */
-import { approvedReportTime } from '@choreapp/core';
+import { approvedReportTime, lateGraceEnd } from '@choreapp/core';
 import type { DropResultDto } from '@choreapp/shared';
 import type { Env } from '../env.js';
 import { newId } from '../lib/crypto.js';
@@ -11,6 +11,12 @@ import { first } from '../lib/db.js';
 import { ApiError } from '../lib/http.js';
 import type { FamilyRow } from '../lib/rows.js';
 import { rollRewards } from './rewards.js';
+
+/** Polish texts travel in the error message too: older apps show the server's message for codes they don't know. */
+export const MOVE_TO_TODAY = 'Żeby zaliczyć zadanie po terminie, przenieś je na dziś.';
+export const MOVE_TO_TODAY_FUTURE = 'Żeby zaliczyć to zadanie, przenieś je na dziś.';
+export const moveToToday = () => new ApiError(409, 'move_to_today', MOVE_TO_TODAY);
+export const moveToTodayFuture = () => new ApiError(409, 'move_to_today_future', MOVE_TO_TODAY_FUTURE);
 
 export interface PendingCompletion {
   id: string;
@@ -49,6 +55,9 @@ export async function approve(
   /** "Zalicz za mniej": 0..task points (checked by the caller). Default: the task's points. */
   points?: number,
 ): Promise<DropResultDto> {
+  // Reported after the grace (from 05:00 the next morning): the day is past. The
+  // parent may still reject it, but to approve it they move it to today first.
+  if (completion.reported_at >= lateGraceEnd(completion.date, family.timezone)) throw moveToToday();
   const amount = points ?? completion.points;
   // A report late but on the occurrence's own day counts on time once approved (the parent decided).
   const reportedAt = approvedReportTime(completion.reported_at, completion.date, completion.due_time, family.timezone);

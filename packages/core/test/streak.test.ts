@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { addDays, zonedToEpoch } from '../src/date.js';
-import { type CompletionRecord, approvedReportTime, dayEndInstant, dueInstant } from '../src/status.js';
+import { type CompletionRecord, approvedReportTime, lateGraceEnd, dueInstant } from '../src/status.js';
 import {
   type StreakOccurrence,
   computeStreak,
@@ -468,9 +468,9 @@ describe('backdated tasks (added at/after their due instant)', () => {
 describe('late but the same day: the parent decides', () => {
   const D = '2026-11-23';
   const due = { dueTime: '17:00' };
-  const dayEnd = dayEndInstant(D, WAW);
+  const graceEnd = lateGraceEnd(D, WAW);
   const sameDay = (status: CompletionRecord['status'], time = '19:30'): CompletionRecord => ({ memberId: 'kid', status, reportedAt: at(D, time) });
-  const lateOcc = (cs: CompletionRecord[]) => occ(D, cs, { ...due, dayEnd });
+  const lateOcc = (cs: CompletionRecord[]) => occ(D, cs, { ...due, graceEnd });
   const now = at('2026-11-24', '09:00');
   const base = () => perfectDays('2026-11-22', 3);
 
@@ -494,24 +494,35 @@ describe('late but the same day: the parent decides', () => {
     expect(computeStreak(occs, { now }).current).toBe(0);
   });
 
-  it('a report late into the next day still breaks the streak, even approved', () => {
-    const next: CompletionRecord = { memberId: 'kid', status: 'reported', reportedAt: at('2026-11-24', '08:00') };
+  it('the grace ends at 05:00 the next morning', () => {
+    expect(lateGraceEnd(D, WAW)).toBe(at('2026-11-24', '05:00'));
+    // 04:59 the next morning: still the parent's call.
+    expect(approvedReportTime(at('2026-11-24', '04:59'), D, '17:00', WAW)).toBe(at(D, '17:00'));
+    expect(dayResults([lateOcc([{ memberId: 'kid', status: 'reported', reportedAt: at('2026-11-24', '04:59') }])], { now }).get(D)).toBe('pending');
+    // A task without a time (due at midnight) reported at 00:30: late within the grace too.
+    expect(approvedReportTime(at('2026-11-24', '00:30'), D, null, WAW)).toBe(dueInstant(D, null, WAW));
+  });
+
+  it('an on-time report approved days later still counts on time', () => {
+    const onTime: CompletionRecord = { memberId: 'kid', status: 'approved', reportedAt: at(D, '16:00'), reviewedAt: at('2026-11-26', '10:00') };
+    expect(computeStreak([...base(), lateOcc([onTime])], { now: at('2026-11-26', '12:00') }).current).toBe(4);
+  });
+
+  it('a report from 05:00 the next morning on still breaks the streak, even approved', () => {
+    const next: CompletionRecord = { memberId: 'kid', status: 'reported', reportedAt: at('2026-11-24', '05:00') };
     expect(computeStreak([...base(), lateOcc([next])], { now }).current).toBe(0);
     expect(approvedReportTime(next.reportedAt, D, '17:00', WAW)).toBe(next.reportedAt);
     expect(computeStreak([...base(), lateOcc([{ ...next, status: 'approved' }])], { now }).current).toBe(0);
   });
 
-  it('a task without a due time is untouched (its due is the end of the day)', () => {
-    expect(approvedReportTime(at('2026-11-24', '00:30'), D, null, WAW)).toBe(at('2026-11-24', '00:30'));
-  });
 
   it('a waiting late report today is not a task left to do', () => {
     const today = '2026-11-24';
     const n = at(today, '20:00');
-    const end = dayEndInstant(today, WAW);
+    const end = lateGraceEnd(today, WAW);
     const occs = [
-      occ(today, [{ memberId: 'kid', status: 'reported', reportedAt: at(today, '19:00') }], { dueTime: '18:00', dayEnd: end }),
-      occ(today, [], { dayEnd: end }),
+      occ(today, [{ memberId: 'kid', status: 'reported', reportedAt: at(today, '19:00') }], { dueTime: '18:00', graceEnd: end }),
+      occ(today, [], { graceEnd: end }),
     ];
     expect(tasksLeftToday(occs, today, n)).toBe(1);
   });

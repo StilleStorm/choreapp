@@ -52,6 +52,10 @@ const MESSAGES: Record<string, string> = {
   not_reportable: 'Tego zadania nie można teraz zgłosić.',
   future_task: 'To zadanie jest na inny dzień. Zgłosić można tylko dzisiejsze i zaległe.',
   already_reported: 'To zadanie jest już zgłoszone.',
+  move_to_today: 'Żeby zaliczyć zadanie po terminie, przenieś je na dziś.',
+  move_to_today_future: 'Żeby zaliczyć to zadanie, przenieś je na dziś.',
+  date_in_past: 'Nie można dodać zadania na miniony dzień. Dodaj je na dziś.',
+  points_too_high: 'Nie więcej niż punkty zadania.',
   already_done: 'To zadanie jest już zrobione.',
   not_pending: 'To zgłoszenie zostało już sprawdzone.',
   // Shop
