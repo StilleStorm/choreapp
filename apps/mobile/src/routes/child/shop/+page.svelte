@@ -227,7 +227,7 @@
         </button>
         {#if piggy?.goal && !isGoal}
           <p class="muted small">
-            Zmieni cel skarbonki ({piggy.goal.name}).
+            Zastąpi obecny cel skarbonki: {piggy.goal.name}.
             {#if piggy.saved > cost}Skarbonka będzie pełna, a {piggy.saved - cost} pkt wróci do Ciebie.{:else}Zebrane punkty zostają.{/if}
           </p>
         {/if}
