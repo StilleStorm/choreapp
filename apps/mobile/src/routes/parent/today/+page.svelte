@@ -107,7 +107,14 @@
   // Day state per child
   const today = $derived(agenda?.today ?? session.today);
   function childItems(id: string): AgendaItemDto[] {
-    return agenda?.items.filter((i) => i.children.some((c) => c.memberId === id)) ?? [];
+    // Past days: only what this child still has to do. Their waiting work is under
+    // "Do sprawdzenia" and done work belongs to the week view, not to today.
+    return (
+      agenda?.items.filter((i) => {
+        const c = i.children.find((x) => x.memberId === id);
+        return c !== undefined && (i.date >= today || c.state === 'overdue');
+      }) ?? []
+    );
   }
   function stateOf(i: AgendaItemDto, id: string) {
     return i.children.find((c) => c.memberId === id)!.state;

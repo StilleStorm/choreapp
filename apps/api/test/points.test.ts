@@ -145,7 +145,7 @@ describe('streak', () => {
       .run();
     const streak = async () => (await call('GET', `/v1/members/${ola.id}/points`, { token: fam.parentToken })).body.streak;
     expect((await streak()).current).toBe(1);
-    const overdue = (await call('GET', '/v1/agenda?overdue=1', { token: ola.token })).body.items.find((i: any) => i.date === missed);
+    const overdue = (await call('GET', `/v1/agenda?from=${missed}&to=${missed}`, { token: ola.token })).body.items.find((i: any) => i.date === missed);
     const rep = await call('POST', `/v1/occurrences/${overdue.occurrenceId}/report`, { token: ola.token, json: { clientOpId: opId() } });
     // The parent can't approve it on the old day (but could still reject it).
     const no = await call('POST', `/v1/completions/${rep.body.completionId}/approve`, { token: fam.parentToken });
@@ -177,7 +177,7 @@ describe('streak', () => {
       await env.DB.prepare('DELETE FROM completion WHERE occurrence_id = (SELECT id FROM occurrence WHERE task_id = ? AND date = ?)')
         .bind(task.id, addDays(today(), -2))
         .run();
-      const occ = (await call('GET', '/v1/agenda?overdue=1', { token: ola.token })).body.items.find((i: any) => i.date < today());
+      const occ = (await call('GET', `/v1/agenda?from=${addDays(today(), -2)}`, { token: ola.token })).body.items.find((i: any) => i.date < today());
       const streak = async () => (await call('GET', `/v1/members/${ola.id}/points`, { token: fam.parentToken })).body.streak.current;
       expect(await streak()).toBe(1);
       return { fam, ola, kuba, occ, streak };
@@ -249,7 +249,7 @@ describe('streak', () => {
       await env.DB.prepare('DELETE FROM completion WHERE occurrence_id = (SELECT id FROM occurrence WHERE task_id = ? AND date = ?)')
         .bind(task.id, addDays(today(), -2))
         .run();
-      const occ = (await call('GET', '/v1/agenda?overdue=1', { token: ola.token })).body.items.find((i: any) => i.date < today());
+      const occ = (await call('GET', `/v1/agenda?from=${addDays(today(), -2)}`, { token: ola.token })).body.items.find((i: any) => i.date < today());
       expect((await complete(fam, occ.occurrenceId, ola.id)).body.error).toBe('move_to_today');
       await call('PATCH', `/v1/occurrences/${occ.occurrenceId}`, {
         token: fam.parentToken,

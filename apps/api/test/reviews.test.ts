@@ -68,7 +68,7 @@ describe('reporting', () => {
     const t = await makeTask(fam, [ola.id], { startDate: addDays(today(), -2) });
     // The task existed before its deadline (one added afterwards is never late).
     await env.DB.prepare('UPDATE task SET created_at = ? WHERE id = ?').bind(Date.now() - 4 * 86_400_000, t.id).run();
-    const item = await occurrenceFor(ola.token);
+    const item = await occurrenceFor(ola.token, `?from=${addDays(today(), -2)}`);
     expect(item.children[0].state).toBe('overdue');
     expect(item.addedLate).toBe(false);
     const r = await call('POST', `/v1/occurrences/${item.occurrenceId}/report`, { token: ola.token, json: { clientOpId: opId() } });
@@ -244,7 +244,7 @@ describe('parent marks a task done ("Zrobione")', () => {
 
     // Two days ago: past the grace (05:00 the next morning).
     await makeTask(fam, [kid.id], { startDate: addDays(today(), -2), title: 'Dawno' });
-    const old = (await call('GET', '/v1/agenda?overdue=1', { token: fam.parentToken })).body.items.find((i: any) => i.title === 'Dawno');
+    const old = (await call('GET', `/v1/agenda?from=${addDays(today(), -2)}`, { token: fam.parentToken })).body.items.find((i: any) => i.title === 'Dawno');
     const p = await complete(fam, old.occurrenceId, kid.id);
     expect(p.status).toBe(409);
     expect(p.body).toMatchObject({ error: 'move_to_today', message: 'Żeby zaliczyć zadanie po terminie, przenieś je na dziś.' });

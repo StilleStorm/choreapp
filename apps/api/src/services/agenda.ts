@@ -2,7 +2,7 @@
  * The agenda: occurrences in a date range (plus anything still overdue) with
  * each assigned child's state computed from completions and the clock.
  */
-import { addedAfterDue, childState, dueInstant, latestCompletion, type CompletionRecord, type LocalDate } from '@choreapp/core';
+import { addDays, addedAfterDue, childState, dueInstant, latestCompletion, type CompletionRecord, type LocalDate } from '@choreapp/core';
 import type { AgendaChildDto, AgendaItemDto } from '@choreapp/shared';
 import { all, allIn } from '../lib/db.js';
 import type { FamilyRow } from '../lib/rows.js';
@@ -149,8 +149,15 @@ export async function buildAgenda(db: D1Database, family: FamilyRow, opts: Agend
       };
     });
 
-    // Past days only show while something is still open for the shown children.
-    if (r.date < opts.from && !childDtos.some((c) => c.state === 'overdue' || c.state === 'reported')) continue;
+    const addedLate = addedAfterDue(r.created_at, dueInstant(r.date, r.due_time, family.timezone));
+    // Past days only show while something is still open for the shown children, and
+    // unfinished work only from the day before `from`: older misses would clutter
+    // "Dziś" (the week view still has them). Work waiting for review stays at any
+    // age (the parent may move it to today), and so does a parent's catch-up task.
+    if (r.date < opts.from) {
+      const recent = addedLate || r.date >= addDays(opts.from, -1);
+      if (!childDtos.some((c) => c.state === 'reported' || (recent && c.state === 'overdue'))) continue;
+    }
 
     items.push({
       occurrenceId: r.occurrence_id,
@@ -166,7 +173,7 @@ export async function buildAgenda(db: D1Database, family: FamilyRow, opts: Agend
       recurring: r.recurrence !== null,
       children: childDtos,
       templateId: r.template_id,
-      addedLate: addedAfterDue(r.created_at, dueInstant(r.date, r.due_time, family.timezone)),
+      addedLate,
     });
   }
   items.sort(

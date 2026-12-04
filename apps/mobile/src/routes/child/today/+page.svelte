@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { addDays } from '@choreapp/core';
   import type { AgendaDto, AgendaItemDto, PointsDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
   import { Busy } from '#lib/busy.svelte.js';
@@ -48,7 +49,13 @@
 
   const me = $derived(session.me!);
   const today = $derived(agenda?.today ?? session.today);
-  const past = $derived(agenda?.items.filter((i) => i.date < today) ?? []);
+  // Past days: only what is still to do, plus yesterday's work waiting for review.
+  // Older waiting work is the parent's to check; it would only clutter today.
+  const past = $derived(
+    agenda?.items.filter(
+      (i) => i.date < today && (child(i).state === 'overdue' || (child(i).state === 'reported' && i.date >= addDays(today, -1))),
+    ) ?? [],
+  );
   // Added later on a past day (a parent's catch-up): not late, so not under "Zaległe".
   const overdue = $derived(past.filter((i) => !i.addedLate));
   const catchUp = $derived(past.filter((i) => i.addedLate));
