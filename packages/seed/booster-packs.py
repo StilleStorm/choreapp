@@ -12,14 +12,14 @@
 # area is printed as fractions of the body image for PackOpening.svelte.
 #
 # Usage: python3 packages/seed/booster-packs.py [raw_dir] [out_dir]
-#   raw_dir default: ~/choreapp-assets/booster-samples
+#   raw_dir default: ~/Dev/ChoreApp/local-assets/booster-samples
 #   out_dir default: apps/mobile/static/packs  (WebP, ~720 px tall, alpha)
 import math, os, random, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageChops, ImageOps
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-RAW = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/choreapp-assets/booster-samples')
+RAW = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser('~/Dev/ChoreApp/local-assets/booster-samples')
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, 'apps/mobile/static/packs')
 ST = os.path.join(ROOT, 'apps/api/public/builtin/stickers')
 LOGO = Image.open(os.path.join(ROOT, 'docs/play/icon-source-1024.png')).convert('RGBA')

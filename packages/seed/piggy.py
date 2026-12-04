@@ -11,7 +11,7 @@ out as haze); the subtle drop shadow is added here, the same for all four.
   python3 -I piggy.py finish                # raw -> final PNG + 512 px WebP + contact sheet
   python3 -I piggy.py cost                  # spend so far
 
-Output: ~/choreapp-assets/piggy/ (raw/ = API originals, <name>.png final,
+Output: ~/Dev/ChoreApp/local-assets/piggy/ (raw/ = API originals, <name>.png final,
 <name>.webp 512 px, contact.png). The key is read from ~/.config/choreapp/openai.key.
 """
 import base64
@@ -26,7 +26,7 @@ import uuid
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
-OUT = os.path.expanduser('~/choreapp-assets/piggy')
+OUT = os.path.expanduser('~/Dev/ChoreApp/local-assets/piggy')
 RAW = os.path.join(OUT, 'raw')
 USAGE = os.path.join(RAW, 'usage.jsonl')
 MODEL = 'gpt-image-1.5'

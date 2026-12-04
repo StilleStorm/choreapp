@@ -4,7 +4,7 @@ Google Play Developer API. Committing the edit sends it for Google review."""
 import json, sys, time, glob, os
 import jwt, requests
 
-KEY = os.path.expanduser(os.environ.get("PLAY_SA_KEY", "~/Pobrane/familychores-11226-firebase-adminsdk-fbsvc-37f18dfdfe.json"))
+KEY = os.path.expanduser(os.environ.get("PLAY_SA_KEY", "~/.config/choreapp/play-service-account.json"))
 PKG = "app.choreapp.family"
 TRACK = "alpha"
 AAB, VNAME, NOTES, SHOTS = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
