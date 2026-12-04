@@ -120,7 +120,7 @@ pnpm run db:migrate:remote   # 2. 0009 (image_key .svg -> .webp) i 0010 (nowe pa
 pnpm run db:seed:remote      # 3. paczki i pozycje zestawów (seed jest idempotentny)
 ```
 
-Oryginały PNG 1024 px (poza repo) leżą w `~/Dev/choreapp-assets/sticker-sets-png/`.
+Oryginały PNG 1024 px (poza repo) leżą w `~/Dev/ChoreApp/local-assets/sticker-sets-png/`.
 
 ## Zwierzęta z farmy (wersja 1.0.20, bez migracji)
 
@@ -132,7 +132,7 @@ pnpm run deploy              # 1. Worker z nowymi assetami (naklejki, awatary, r
 pnpm run db:seed:remote      # 2. paczki i pozycje (seed jest idempotentny)
 ```
 
-Oryginały PNG (poza repo): `~/Dev/choreapp-assets/ducks/`, `~/Dev/choreapp-assets/chickens/`, `~/Dev/choreapp-assets/frames-animals/`.
+Oryginały PNG (poza repo): `~/Dev/ChoreApp/local-assets/ducks/`, `~/Dev/ChoreApp/local-assets/chickens/`, `~/Dev/ChoreApp/local-assets/frames-animals/`.
 
 ## Kilka urządzeń dziecka (migracja 0011, wersja 1.0.16)
 
