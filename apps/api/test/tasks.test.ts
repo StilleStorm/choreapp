@@ -107,7 +107,7 @@ describe('agenda', () => {
 
   it('keeps overdue tasks on the list until done', async () => {
     const { fam, ola } = await setup();
-    await task(fam, [ola.id], { startDate: addDays(today(), -3), title: 'Zaległe' });
+    await task(fam, [ola.id], { startDate: addDays(today(), -1), title: 'Zaległe' });
     const withOverdue = await agenda(ola.token, '?overdue=1');
     expect(withOverdue.items).toHaveLength(1);
     expect(withOverdue.items[0].children[0]).toMatchObject({ state: 'overdue', canReport: true });
@@ -115,6 +115,28 @@ describe('agenda', () => {
 
     await report(ola.id, withOverdue.items[0].occurrenceId, 'approved');
     expect((await agenda(ola.token, '?overdue=1')).items).toHaveLength(0);
+  });
+
+  it('"Dziś" lists misses only from yesterday; older waiting work and catch-up tasks stay', async () => {
+    const { fam, ola } = await setup();
+    const longAgo = Date.now() - 10 * 86_400_000;
+    const old = await task(fam, [ola.id], { startDate: addDays(today(), -3), title: 'Stare' });
+    const waiting = await task(fam, [ola.id], { startDate: addDays(today(), -3), title: 'Czeka' });
+    const yesterday = await task(fam, [ola.id], { startDate: addDays(today(), -1), title: 'Wczoraj' });
+    for (const t of [old, waiting, yesterday]) {
+      await env.DB.prepare('UPDATE task SET created_at = ? WHERE id = ?').bind(longAgo, t.body.id).run();
+    }
+    // A one-off added today on an old day (a parent's catch-up) is not a miss.
+    const catchUp = await task(fam, [ola.id], { startDate: addDays(today(), -3), title: 'Nadrobić' });
+    await env.DB.prepare('UPDATE task SET created_at = ? WHERE id = ?').bind(Date.now(), catchUp.body.id).run();
+    const w = (await agenda(ola.token, `?from=${addDays(today(), -3)}`)).items.find((i: any) => i.title === 'Czeka');
+    await report(ola.id, w.occurrenceId);
+
+    const titles = (await agenda(fam.parentToken, '?overdue=1')).items.map((i: any) => i.title).sort();
+    expect(titles).toEqual(['Czeka', 'Nadrobić', 'Wczoraj']);
+    // The week view (explicit range) still has the old miss.
+    const week = await agenda(fam.parentToken, `?from=${addDays(today(), -3)}&to=${addDays(today(), -3)}`);
+    expect(week.items.map((i: any) => i.title)).toContain('Stare');
   });
 
   it('a reported overdue task stays visible as waiting', async () => {
@@ -359,8 +381,9 @@ describe('deleting', () => {
     for (const d of [-2, -1]) {
       await env.DB.prepare('INSERT INTO occurrence (id, task_id, date) VALUES (?, ?, ?)').bind(crypto.randomUUID(), created.body.id, addDays(today(), d)).run();
     }
+    // The day before yesterday is too old for "Dziś": yesterday and today.
     const overdue = await agenda(ola.token, '?overdue=1');
-    expect(overdue.items).toHaveLength(3);
+    expect(overdue.items).toHaveLength(2);
     await report(ola.id, overdue.items[0].occurrenceId, 'approved');
 
     await call('DELETE', `/v1/tasks/${created.body.id}`, { token: fam.parentToken });
