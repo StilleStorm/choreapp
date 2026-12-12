@@ -356,6 +356,7 @@
           <Icon name="chevron" />
         </button>
       </nav>
+      <p class="muted small hint">Brakujące naklejki wypadają za zadania, a część z nich kupisz w Sklepie.</p>
 
       {#if !opened}
         <button class="bk-cover {tone}" class:opening onclick={openCover} aria-label="Otwórz album {album.name}, {album.owned} z {album.total}">
@@ -469,6 +470,14 @@
     background: var(--accent-soft);
     color: var(--text);
   }
+  /* The pale tones melt into light page backgrounds: a darker edge keeps the book's outline. */
+  .bk-board.c2,
+  .bk-board.c3 {
+    box-shadow:
+      inset 0 0 0 2px rgba(0, 0, 0, 0.2),
+      inset 5px 0 0 rgba(0, 0, 0, 0.22),
+      0 10px 18px -8px rgba(0, 0, 0, 0.45);
+  }
   .bk-stack {
     position: relative;
     perspective: 1800px;
@@ -482,12 +491,12 @@
     border-radius: 2px 8px 8px 2px;
   }
   /* A page: the .card token block (paper in guild, lanterns, detective) without the card's frame decorations. */
-  /* A page fits the screen with the pager under it (header, filter, pager and tab bar take
-     about 335px), between a floor that still shows three rows and the mockup's height. */
+  /* A page fits the screen with the pager under it (header, filter, pager, hint and tab bar
+     take about 375px), between a floor that still shows three rows and the mockup's height. */
   .leaf.card {
     position: relative;
     height: 548px;
-    height: clamp(420px, calc(100vh - 335px), 548px);
+    height: clamp(420px, calc(100vh - 375px), 548px);
     padding: 10px 12px 8px 22px;
     border: 0;
     border-radius: 2px 8px 8px 2px;
@@ -763,6 +772,10 @@
     font-size: 0.82rem;
     font-weight: 700;
   }
+  .hint {
+    margin: 0;
+    text-align: center;
+  }
   .dots {
     display: flex;
     flex-wrap: wrap;
@@ -888,6 +901,18 @@
       0 14px 24px -10px rgba(0, 0, 0, 0.55);
     /* the book comes off the shelf and grows into the cover */
     animation: cover-in 0.5s cubic-bezier(0.25, 0.8, 0.3, 1) backwards;
+  }
+  .bk-cover.c2,
+  .bk-cover.c3 {
+    box-shadow:
+      inset 0 0 0 2px rgba(0, 0, 0, 0.2),
+      inset 18px 0 0 rgba(0, 0, 0, 0.2),
+      inset 21px 0 0 rgba(255, 255, 255, 0.12),
+      6px 0 0 -2px var(--card-bg),
+      7px 0 0 -2px rgba(0, 0, 0, 0.25),
+      10px 0 0 -4px var(--card-bg),
+      11px 0 0 -4px rgba(0, 0, 0, 0.25),
+      0 14px 24px -10px rgba(0, 0, 0, 0.55);
   }
   @keyframes cover-in {
     0% {
