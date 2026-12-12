@@ -1,6 +1,6 @@
 import type { AlbumDto } from '@choreapp/shared';
 import { describe, expect, it } from 'vitest';
-import { coverItem, percent, rows, titleFit, toGoText } from './album.js';
+import { albumPages, bookTone, coverItem, pageRange, percent, perPage, rows, tilt, titleFit, toGoText } from './album.js';
 
 const item = (id: string, rarity: 'common' | 'rare' | 'legendary', owned: boolean) =>
   ({ id, name: id, rarity, owned, isNew: false, imageUrl: `/${id}.webp` }) as unknown as AlbumDto['items'][number];
@@ -40,5 +40,46 @@ describe('album helpers', () => {
     expect(titleFit('Dino Odkrywcy')).toBe('');
     expect(titleFit('Kieszonkowe Stworki')).toBe('long');
     expect(titleFit('Pluszaki Niespodzianki')).toBe('longer');
+  });
+
+  it('book tone follows the place on the shelf', () => {
+    expect([0, 1, 2, 3, 4, 5].map(bookTone)).toEqual(['c1', 'c2', 'c3', 'c1', 'c2', 'c3']);
+    expect(bookTone(-1)).toBe('c1');
+  });
+
+  it('6 stickers per page, 9 in big albums', () => {
+    expect(perPage(10)).toBe(6);
+    expect(perPage(30)).toBe(6);
+    expect(perPage(31)).toBe(9);
+    expect(perPage(400)).toBe(9);
+  });
+
+  it('cuts the album into numbered pages', () => {
+    const items = Array.from({ length: 14 }, (_, i) => item(`s${i + 1}`, 'common', i % 3 === 0));
+    const pages = albumPages(items, 'all', 6);
+    expect(pages.map((p) => p.length)).toEqual([6, 6, 2]);
+    expect(pages[2]!.map((s) => s.no)).toEqual([13, 14]);
+    expect(pages[0]![0]!.item).toBe(items[0]);
+  });
+
+  it('filters keep each sticker its own number', () => {
+    const items = Array.from({ length: 14 }, (_, i) => item(`s${i + 1}`, 'common', i % 3 === 0));
+    const owned = albumPages(items, 'owned', 6);
+    expect(owned.flat().map((s) => s.no)).toEqual([1, 4, 7, 10, 13]);
+    const missing = albumPages(items, 'missing', 6);
+    expect(missing.map((p) => p.map((s) => s.no))).toEqual([[2, 3, 5, 6, 8, 9], [11, 12, 14]]);
+  });
+
+  it('an empty result is one empty page', () => {
+    expect(albumPages([item('a', 'common', true)], 'missing', 6)).toEqual([[]]);
+    expect(albumPages([], 'all', 9)).toEqual([[]]);
+  });
+
+  it('page header range and fixed tilts', () => {
+    expect(pageRange([{ no: 1 }, { no: 6 }])).toBe('naklejki 1–6');
+    expect(pageRange([{ no: 13 }])).toBe('naklejka 13');
+    expect(pageRange([])).toBe('');
+    expect(tilt(5)).toBe(tilt(5));
+    expect(Math.abs(tilt(3))).toBeLessThanOrEqual(2.5);
   });
 });

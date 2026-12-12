@@ -42,8 +42,8 @@ export const PAIRS: Pair[] = [
   { ctx: 'page', fg: 'success', bg: 'bg-color', min: BODY, where: 'update .success-text' },
   // Text on cards and list rows
   { ctx: 'card', fg: 'card-text', bg: 'card-bg', min: BODY, where: 'decorations.css .card/.list/.task-card' },
-  { ctx: 'card', fg: 'text', bg: 'card-bg', min: BODY, where: 'album name, reward name, row titles (color: var(--text) inside cards)' },
-  { ctx: 'card', fg: 'muted', bg: 'card-bg', min: BODY, where: '.muted/.meta in cards ("0 z 10", "?"), TaskCard .meta/.desc, ShieldMeter empty shield + "do następnej tarczy"' },
+  { ctx: 'card', fg: 'text', bg: 'card-bg', min: BODY, where: 'album name, reward name, row titles (color: var(--text) inside cards), album page .nm sticker name and .lf-head title' },
+  { ctx: 'card', fg: 'muted', bg: 'card-bg', min: BODY, where: '.muted/.meta in cards ("0 z 10", "?"), album page .nm "???", "naklejki 1–6", "— 1 —", TaskCard .meta/.desc, ShieldMeter empty shield + "do następnej tarczy"' },
   { ctx: 'card', fg: 'points', bg: 'card-bg', min: BODY, where: 'TaskCard .points, shop .reward .price' },
   { ctx: 'card', fg: 'danger', bg: 'card-bg', min: BODY, where: 'TaskCard .flag.overdue, points .amount.neg, settings .danger-text row' },
   { ctx: 'card', fg: 'success', bg: 'card-bg', min: BODY, where: 'points .amount, kids .plus' },
@@ -75,17 +75,18 @@ export const PAIRS: Pair[] = [
   ...own('success-text', 'success', '.btn.success ("Tak, zrobione", "Wydane")'),
   ...own('danger-text', 'danger', 'tab bar .dot, album .cell.new counter (bold, tiny)', LARGE),
   { ctx: 'page', fg: 'tabbar-text', bg: 'tabbar-bg', min: BODY, where: '.tabbar a' },
-  // Sticker album: profile shelf and favourite album (AlbumBook.svelte) and display case (album/[name]).
-  // The books and plates sit straight on the page, never inside a .card.
-  { ctx: 'page', fg: 'text', bg: 'surface', min: BODY, where: 'album .plate name plate, book .ribbon "7/10"' },
-  { ctx: 'page', fg: 'muted', bg: 'surface', min: BODY, where: 'album .plate.missing "???"' },
-  { ctx: 'page', fg: 'accent-text', bg: 'accent', min: BODY, where: 'book cover .c1 title, .new-badge "Nowe!"/"Nowa!"' },
-  { ctx: 'page', fg: 'text', bg: 'surface-2', min: BODY, where: 'book cover .c2 title' },
-  { ctx: 'page', fg: 'text', bg: 'accent-soft', min: BODY, where: 'book cover .c3 title' },
-  { ctx: 'page', fg: 'text', bg: 'bg-color', min: BODY, where: 'album .top "7 z 10", missing sticker "?"' },
-  { ctx: 'page', fg: 'muted', bg: 'bg-color', min: BODY, where: 'album .top "Jeszcze 3 do kompletu!"' },
+  // Sticker album: profile shelf and favourite album (AlbumBook.svelte) and the opened album (album/[name]).
+  // Books, the cover and the ribbon sit straight on the page. The opened album's pages are a .card
+  // (card pairs above); on them slots use text/muted on surface and surface-2 (the own() pairs).
+  { ctx: 'page', fg: 'text', bg: 'surface', min: BODY, where: 'book .ribbon "7/10", album cover .ribbon' },
+  { ctx: 'page', fg: 'accent-text', bg: 'accent', min: BODY, where: 'book cover and album cover .c1 title, .new-badge "Nowe!"/"Nowa!"' },
+  { ctx: 'page', fg: 'text', bg: 'surface-2', min: BODY, where: 'book cover and album cover .c2 title' },
+  { ctx: 'page', fg: 'text', bg: 'accent-soft', min: BODY, where: 'book cover and album cover .c3 title' },
+  { ctx: 'page', fg: 'text', bg: 'bg-color', min: BODY, where: 'album .top "7 z 10"' },
+  { ctx: 'page', fg: 'muted', bg: 'bg-color', min: BODY, where: 'album .top "Jeszcze 3 do kompletu!", pager "Strona 1 z 2"' },
   // Rarity labels: fixed colours (app.css --r-*), the same in every theme.
   { ctx: 'page', fg: '#FFFFFF', bg: '#1B5E9E', min: BODY, where: '.chip-r.rare "Rzadka" (--r-rare-chip-text on --r-rare-chip)' },
+  { ctx: 'page', fg: '#5C3D00', bg: '#FFE08A', min: BODY, where: 'album page legendary slot number (--r-leg-chip on --r-leg-bg2, the darker end)' },
   { ctx: 'page', fg: '#FFE9A8', bg: '#5C3D00', min: BODY, where: '.chip-r.legendary, book.done .ribbon (--r-leg-chip-text on --r-leg-chip)' },
   { ctx: 'page', fg: 'tabbar-active-text', bg: 'tabbar-bg', min: BODY, where: '.tabbar a[aria-current] label' },
   { ctx: 'page', fg: 'tabbar-active-ink', bg: 'tabbar-active', min: LARGE, where: '.tabbar a[aria-current] svg (icon on the pill)' },
