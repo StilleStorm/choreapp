@@ -413,7 +413,8 @@
   .closed > .top,
   .closed > .segmented,
   .closed > .bk-stage,
-  .closed > .pager {
+  .closed > .pager,
+  .closed > .hint {
     visibility: hidden;
   }
   .top {
@@ -496,7 +497,7 @@
   .leaf.card {
     position: relative;
     height: 548px;
-    height: clamp(420px, calc(100vh - 375px), 548px);
+    height: clamp(390px, calc(100vh - 375px), 548px);
     padding: 10px 12px 8px 22px;
     border: 0;
     border-radius: 2px 8px 8px 2px;
@@ -773,7 +774,7 @@
     font-weight: 700;
   }
   .hint {
-    margin: 0;
+    margin: -6px 0 0;
     text-align: center;
   }
   .dots {
