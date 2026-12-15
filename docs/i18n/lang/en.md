@@ -45,6 +45,8 @@ chore(s), duty/duties, housework, homework (w znaczeniu zadań w aplikacji), tas
 - „Zrobiłem/Zrobiłam” = „I did it!” – w en jedna forma.
 - Przycisk powitalny dziecka: „I have a parent’s code” – instrukcje cytują dokładnie ten tekst.
 - Przykład kwot: 10 zł ≈ $3.
+- Karta sklepu: jeden tekst dla en-US i en-GB, więc unikamy słów z różną pisownią (Mom/Mum, color/colour) – pisać neutralnie („two places”). Osobny wariant en-GB dopiero przy realnej potrzebie.
+- Sklep i paczki w karcie sklepu: zawsze z dopowiedzeniem „za punkty, nigdy za pieniądze”; paczki to nagroda za serię (nie zakup).
 - Do dziecka „grown-up”, nie „adult”; skrót punktów „pts”; Sign in / Sign out.
 
 ## Przykłady z aplikacji (dobre)
