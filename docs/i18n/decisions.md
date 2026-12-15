@@ -21,3 +21,32 @@ Najnowsze na dole. Wpisy arbitra według wzoru z ARBITER.md; decyzje redaktora (
 - „shop” w opisie z dopowiedzeniem „paid for in points, never money” – rozwinięcie istniejącej obietnicy „bez zakupów w aplikacji”, nie nowa obietnica.
 - Paczki: w aplikacji paczki dostaje się za serię (7/14/30 dni, rewards.ts), nie kupuje za punkty → „Bonus sticker packs for keeping a streak going”.
 - „Mom’s place and Dad’s place” → „for families who live in two places” (jeden tekst en-US/en-GB).
+
+### 2026-12-15 · de · parent_kid.status_rejected
+- Tłumacz: „Zurückgegeben“
+- Recenzent naturalności: brak uwag (recenzent znaczenia: „Zurückgeschickt“, 15 znaków > max 14)
+- Wybór: „Zurückgegeben“ (tłumaczenie zwrotne: „Oddane (do poprawki)”)
+- Powód: kryterium 1 – mieści się w max 14 (max nie podnosimy); ten sam łagodny sens co glosariuszowe „zurückschicken“, status jednoznaczny
+- Źródło (teksty prawne): –
+
+### 2026-12-15 · de · pack_stage.skip
+- Tłumacz: „Weiter“
+- Recenzent naturalności: brak uwag (recenzent znaczenia: „Überspringen“ 12 > max 8)
+- Wybór: „Weiter“ (tłumaczenie zwrotne: „Dalej”)
+- Powód: kryterium 1 – max 8 wyklucza „Überspringen“/„Auslassen“; „Weiter“ to typowy niemiecki napis pomijania animacji, skutek ten sam; aria-label przycisku już brzmi „Überspringen (…)“
+- Źródło (teksty prawne): –
+
+### 2026-12-15 · de · pending.busy_label
+- Tłumacz: „Wird geladen …“
+- Recenzent naturalności: „Wird gesendet …“
+- Wybór: „Bitte warten …“ – trzecia wersja (tłumaczenie zwrotne: „Proszę czekać…”)
+- Powód: kryterium 1 – ukryty tekst czytnika ekranu w przycisku w trakcie akcji; „geladen“ myli przy wysyłaniu, „gesendet“ jest węższe niż generyczny pl; „Bitte warten …“ prawdziwe w każdym użyciu i naturalne (kryterium 2)
+- Źródło (teksty prawne): –
+
+## 2026-12-15 · fala 1 (część): de, uk (redaktor)
+- Przebieg na prośbę Pjotera (przez Studio Manager) tylko dla de i uk – pomiar zużycia; es i fr wstrzymane (agenci przygotowawczy es/fr zatrzymani po ok. 2 min, bez plików).
+- Nowy krok procesu: agent przygotowawczy (karta + glosariusz) przed tłumaczeniem; po równoległych partiach – redaktor spójności (partia B cytuje nazwy z ekranów partii A).
+- uk: 0 sporów. de: 3 spory → arbiter (wpisy wyżej).
+- de: „Auf heute verschieben“ (21 > 20) → „Auf heute schieben“ we wszystkich 3 miejscach (redaktor, kryterium długości).
+- de: recenzent znaczenia przeczytał przycisk dziecka przed wyrównaniem – 5 poprawek cofniętych do „Code von Mama oder Papa“ (redaktor). Lekcja: recenzja znaczenia dopiero po redakcji spójności.
+- Do etapu kodu: słowa rezygnacji z maili testerów „abmelden“ (de), «відписатися» (uk); wołacz w uk; `{days}` w de; Suppi w support.label – serwis polski, dla innych języków do wyboru (BMC zachowany w kodzie).

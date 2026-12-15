@@ -1,0 +1,120 @@
+{
+ "parent_tasks_assign.saved_info": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "parent_week.legend_waiting": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "parent_task.stop_series_confirm": {
+  "decision": "use_naturalness",
+  "reason": "heute und davor = bis einschließlich heute"
+ },
+ "parent_task.end_series_too_hint": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich, klarer"
+ },
+ "parent_task_edit.end_series_confirm": {
+  "decision": "use_naturalness",
+  "reason": "wie oben"
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "parent_settings.has_phone_sub": {
+  "decision": "use_naturalness",
+  "reason": "6-stelliger Code laut Karte"
+ },
+ "parent_settings.transfer_admin_warning": {
+  "decision": "use_naturalness",
+  "reason": "Folge (kein Admin mehr, nicht selbst rückgängig) bleibt erhalten"
+ },
+ "parent_rewards.empty": {
+  "decision": "use_naturalness",
+  "reason": "Sinn: Regal für Kinder verborgen bis erste Belohnung; ok"
+ },
+ "parent_rewards.permanent_hint": {
+  "decision": "use_naturalness",
+  "reason": "einlösen statt kaufen; Shop nie echtes Geld"
+ },
+ "child_shop.choose_button": {
+  "decision": "use_naturalness",
+  "reason": "Wybieram = Wunsch bestätigen; ok"
+ },
+ "child_shop.save_in_piggy_button": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "child_piggy.take_points_button": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "child_piggy.take_all_title": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "child_piggy.take_all_button": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "child_profile.add_home_hint": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich, 6-stelliger Code"
+ },
+ "child_album.filter_missing": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "child_today.toast_reported": {
+  "decision": "fix",
+  "text": "Super! Deine Eltern schauen es sich an.",
+  "reason": "Vorschlag fügt „gleich“ (Zeitversprechen) hinzu; PL: nur „wartet auf Prüfung“"
+ },
+ "child_shop.section_pending": {
+  "decision": "fix",
+  "text": "Warten auf deine Eltern",
+  "reason": "„Bekommst du bald“ verspricht Zeitpunkt, den PL nicht nennt; PL: warten auf Übergabe"
+ },
+ "parent_rewards.title": {
+  "decision": "fix",
+  "text": "Belohnungen",
+  "reason": "Überschrift max 24 passt; Glossar reward=Belohnung; Tab darf „Prämien“ bleiben (max 10)"
+ },
+ "parent_settings.title": {
+  "decision": "fix",
+  "text": "Einstellungen",
+  "reason": "Überschrift max 24 passt (13); Tab bleibt „Optionen“ (max 10)"
+ },
+ "parent_today.move_to_today_button": {
+  "decision": "fix",
+  "text": "Auf heute verschieben",
+  "reason": "wie occurrence_sheet.move_today/day_edit_form; passt in max 20"
+ },
+ "parent_kid.status_rejected": {
+  "decision": "dispute",
+  "text": "Zurückgeschickt",
+  "reason": "Glossar zurückschicken = 15 Zeichen > max 14; „Zurückgegeben“ ist nah, aber nicht der Button-Begriff. Entweder max auf 15 oder Zurückgegeben behalten"
+ },
+ "parent_kid.tab_tasks": {
+  "decision": "fix",
+  "text": "Missionen 30 Tage",
+  "reason": "PL „Zadania (30 dni)“: Zeitraum ging verloren; 17 Zeichen passen in max 18"
+ },
+ "parent_rewards.add_button": {
+  "decision": "fix",
+  "text": "Hinzufügen",
+  "reason": "PL „Dodaj“ (hinzufügen), nicht „Neu“; 10 Zeichen = max 10"
+ },
+ "parent_rewards.cancel_refund_button": {
+  "decision": "fix",
+  "text": "Zurückbuchen",
+  "reason": "PL „Anuluj i zwróć“: Rückerstattung der Punkte fehlte bei „Stornieren“; 12 ≤ 16"
+ },
+ "child_points.next_pack_title": {
+  "decision": "fix",
+  "text": "Stickerpäckchen für {days} in Folge",
+  "reason": "{days} ist Phrase aus days() (z. B. „7 Tage“), keine Zahl; „in {days}“ bräuchte Dativ (7 Tagen) – „für“ (PL za) nimmt Akkusativ = gleiche Form wie in progress/shield_rule. Hilfsfunktion days() muss deutsch „1 Tag“/„7 Tage“ liefern"
+ }
+}

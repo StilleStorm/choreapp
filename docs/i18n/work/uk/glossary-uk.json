@@ -1,0 +1,272 @@
+{
+ "terms": {
+  "task": {
+   "t": "місія",
+   "avoid": [
+    "завдання (jako główny termin)",
+    "обов’язок",
+    "домашні справи"
+   ],
+   "note": "główny termin = місія, spójnie z nazwą «Місії»; „завдання” tylko technicznie w tekstach rodzica, gdy „місія” brzmi sztucznie; nigdy „домашнє завдання”"
+  },
+  "mission": {
+   "t": "місія",
+   "avoid": [],
+   "note": "місія, місії, місій; „виконати місію”"
+  },
+  "done_button": {
+   "t": "Я зробив! / Я зробила!",
+   "avoid": [
+    "Зробив! (bez zaimka)",
+    "Виконано!"
+   ],
+   "note": "dwie formy rodzaju jak w pl; bez znanego rodzaju: „Готово!”"
+  },
+  "approve": {
+   "t": "підтвердити",
+   "avoid": [
+    "затвердити",
+    "схвалити (jako przycisk)"
+   ],
+   "note": "przycisk „Підтвердити”; stan „Підтверджено”; CELOWO inne niż pass_late"
+  },
+  "reject": {
+   "t": "повернути",
+   "avoid": [
+    "відхилити",
+    "відмовити",
+    "забракувати"
+   ],
+   "note": "łagodnie: „Повернути”, „Спробуй ще раз”; bez karania"
+  },
+  "points": {
+   "t": "бали",
+   "avoid": [
+    "очки",
+    "поінти",
+    "пойнти"
+   ],
+   "note": "бал/бали/балів/бала; „заробити бали”; skrót przy ciasnym max: „бал.”"
+  },
+  "sticker": {
+   "t": "наліпка",
+   "avoid": [
+    "наклейка",
+    "стікер"
+   ],
+   "note": "наліпка, наліпки, наліпок; rodzaj żeński (zgodność z rzadkością)"
+  },
+  "album": {
+   "t": "альбом",
+   "avoid": [],
+   "note": "альбом для наліпок"
+  },
+  "pack": {
+   "t": "пакунок",
+   "avoid": [
+    "пачка",
+    "пак",
+    "бустер",
+    "пакет"
+   ],
+   "note": "пакунок наліпок; „Відкрий пакунок!”; pl „paczka” ≠ uk „пачка”"
+  },
+  "piggy_bank": {
+   "t": "скарбничка",
+   "avoid": [
+    "копилка",
+    "копілка"
+   ],
+   "note": "„покласти у скарбничку”, „розбити скарбничку”"
+  },
+  "reward": {
+   "t": "нагорода",
+   "avoid": [
+    "винагорода",
+    "приз (jako termin)"
+   ],
+   "note": "винагорода = wynagrodzenie (pieniądze)"
+  },
+  "shop": {
+   "t": "крамниця",
+   "avoid": [
+    "лавка",
+    "магазинчик",
+    "шоп"
+   ],
+   "note": "zakładka „Крамниця” (9 zn.); bez prawdziwych pieniędzy"
+  },
+  "streak": {
+   "t": "серія",
+   "avoid": [
+    "стрік",
+    "стрик",
+    "підряд"
+   ],
+   "note": "„серія 7 днів поспіль”; nigdy dla powtarzania zadania (schedule)"
+  },
+  "bonus": {
+   "t": "бонус",
+   "avoid": [
+    "премія"
+   ],
+   "note": "премія = premia pracownicza"
+  },
+  "theme": {
+   "t": "тема",
+   "avoid": [
+    "мотив",
+    "скін"
+   ],
+   "note": "тема оформлення; 25 тем"
+  },
+  "avatar": {
+   "t": "аватар",
+   "avoid": [
+    "аватарка (w tekstach formalnych)"
+   ],
+   "note": "rodzaj męski: звичайний/рідкісний аватар"
+  },
+  "frame": {
+   "t": "рамка",
+   "avoid": [
+    "обрамлення"
+   ],
+   "note": "рамка для аватара; rodzaj żeński"
+  },
+  "rarity_common": {
+   "t": "звичайна",
+   "avoid": [
+    "проста",
+    "звичайненька"
+   ],
+   "note": "zgodność rodzaju z rzeczownikiem (звичайний аватар)"
+  },
+  "rarity_rare": {
+   "t": "рідкісна",
+   "avoid": [
+    "рідка"
+   ],
+   "note": "рідкий = płynny/rzadki w sensie gęstości; zgodność rodzaju"
+  },
+  "rarity_legendary": {
+   "t": "легендарна",
+   "avoid": [],
+   "note": "zgodność rodzaju"
+  },
+  "family": {
+   "t": "родина",
+   "avoid": [
+    "фамілія"
+   ],
+   "note": "przymiotnik: сімейний (jak w «Сімейні місії»); „сім’я” też poprawne; фамілія = nazwisko; „назва родини” = nazwa w aplikacji"
+  },
+  "home": {
+   "t": "дім",
+   "avoid": [
+    "хата",
+    "квартира"
+   ],
+   "note": "„у мами”, „у тата”, „два доми”; dziecko może mieć kilka domów"
+  },
+  "parent": {
+   "t": "батьки",
+   "avoid": [
+    "батько (jako ogólny rodzic)",
+    "родитель",
+    "предок"
+   ],
+   "note": "uk nie ma neutralnej l.poj.: батько = ojciec; w l.poj. obejść: „дорослий”, „мама чи тато”; prawnie „один із батьків”; „для батьків”, „батьківський”"
+  },
+  "adult": {
+   "t": "дорослий",
+   "avoid": [
+    "взрослий",
+    "старший (jako termin)"
+   ],
+   "note": "do dziecka: „дорослі”, „хтось із дорослих” (brak rozróżnienia adult/grown-up)"
+  },
+  "child": {
+   "t": "дитина",
+   "avoid": [
+    "ребьонок",
+    "дитинка (poza tekstami ciepłymi)"
+   ],
+   "note": "l.mn. діти; zakładka „Діти”"
+  },
+  "today": {
+   "t": "Сьогодні",
+   "avoid": [
+    
+   ],
+   "note": "zakładka i ekran główny"
+  },
+  "invite_code": {
+   "t": "код",
+   "avoid": [
+    "пароль",
+    "інвайт"
+   ],
+   "note": "6-cyfrowy kod albo QR-код"
+  },
+  "device": {
+   "t": "пристрій",
+   "avoid": [
+    "девайс",
+    "устройство"
+   ],
+   "note": "телефон w tekstach do dziecka"
+  },
+  "profile": {
+   "t": "профіль",
+   "avoid": [],
+   "note": "rodzaj męski"
+  },
+  "collection": {
+   "t": "колекція",
+   "avoid": [],
+   "note": "„моя колекція”"
+  },
+  "pass_late": {
+   "t": "зарахувати",
+   "avoid": [
+    "підтвердити",
+    "прийняти"
+   ],
+   "note": "przyjęcie zgłoszenia po terminie; „Зарахувати”, „Зараховано!”; CELOWO inne niż approve"
+  },
+  "template_list": {
+   "t": "Місії (zakładka)",
+   "avoid": [
+    "меню"
+   ],
+   "note": "zakładka rodzica z szablonami misji"
+  },
+  "schedule": {
+   "t": "розклад",
+   "avoid": [
+    "серія",
+    "графік (do dziecka)"
+   ],
+   "note": "powtarzanie misji; „Змінити розклад (з завтра)”; NIE streak"
+  },
+  "shield": {
+   "t": "щит",
+   "avoid": [
+    "щиток"
+   ],
+   "note": "щиток = tablica elektryczna/ochraniacz; „Щит урятував твою серію!”"
+  }
+ },
+ "forbidden": [
+  "обов['’ʼ]яз(ок|ку|ком|ки|ків|кам|ками|ках)\\b",
+  "домашн\\w*\\s+(справ|робот|обов|завдан)\\w*",
+  "хатн\\w*\\s+(справ|робот)\\w*",
+  "по\\s+господарству",
+  "\\bнаклейк\\w*",
+  "\\bкоп[иі]лк\\w*",
+  "\\bочк(и|ів|ами|ам|ах)\\b",
+  "\\bподряд\\b",
+  "\\bребьон\\w*"
+ ]
+}

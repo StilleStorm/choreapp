@@ -9,178 +9,599 @@
    "duty",
    "task (jako główny termin)"
   ],
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Mission",
+  "de_status": "approved",
+  "de_avoid": [
+   "Aufgabe (als Hauptbegriff)",
+   "Pflicht",
+   "Hausarbeit",
+   "Auftrag",
+   "Job"
+  ],
+  "note_de": "Hauptbegriff wie der App-Name; Plural Missionen",
+  "uk": "місія",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "завдання (jako główny termin)",
+   "обов’язок",
+   "домашні справи"
+  ],
+  "note_uk": "główny termin = місія, spójnie z nazwą «Місії»; „завдання” tylko technicznie w tekstach rodzica, gdy „місія” brzmi sztucznie; nigdy „домашнє завдання”"
  },
  "mission": {
   "pl": "misja",
   "note": "synonim zadania w tonie zabawy",
   "en": "mission",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Mission",
+  "de_status": "approved",
+  "note_de": "identisch mit task",
+  "uk": "місія",
+  "uk_status": "approved",
+  "note_uk": "місія, місії, місій; „виконати місію”"
  },
  "done_button": {
   "pl": "Zrobiłem! / Zrobiłam!",
   "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
   "en": "I did it!",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Geschafft!",
+  "de_status": "approved",
+  "de_avoid": [
+   "Erledigt!",
+   "Gemacht!",
+   "Fertig!"
+  ],
+  "note_de": "eine Form ohne Genus; Stolz-Ausruf; 'erledigt' klingt nach Pflichten",
+  "uk": "Я зробив! / Я зробила!",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "Зробив! (bez zaimka)",
+   "Виконано!"
+  ],
+  "note_uk": "dwie formy rodzaju jak w pl; bez znanego rodzaju: „Готово!”"
  },
  "approve": {
   "pl": "zatwierdzić",
   "note": "rodzic potwierdza wykonanie",
   "en": "approve",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "bestätigen",
+  "de_status": "approved",
+  "de_avoid": [
+   "genehmigen",
+   "akzeptieren",
+   "freigeben"
+  ],
+  "note_de": "Button: Bestätigen; bewusst anders als pass_late",
+  "uk": "підтвердити",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "затвердити",
+   "схвалити (jako przycisk)"
+  ],
+  "note_uk": "przycisk „Підтвердити”; stan „Підтверджено”; CELOWO inne niż pass_late"
  },
  "reject": {
   "pl": "odrzucić / do poprawki",
   "note": "rodzic odsyła zadanie; łagodnie, bez karania",
   "en": "send back",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "zurückschicken",
+  "de_status": "approved",
+  "de_avoid": [
+   "ablehnen",
+   "zurückweisen",
+   "abweisen"
+  ],
+  "note_de": "sanft, ohne Strafe; Button: Zurückschicken; Kind sieht z. B. 'Noch mal versuchen'",
+  "uk": "повернути",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "відхилити",
+   "відмовити",
+   "забракувати"
+  ],
+  "note_uk": "łagodnie: „Повернути”, „Спробуй ще раз”; bez karania"
  },
  "points": {
   "pl": "punkty",
   "note": "waluta w aplikacji, nie pieniądze",
   "en": "points",
   "en_status": "approved",
-  "note_en": "skrót: pts"
+  "note_en": "skrót: pts",
+  "de": "Punkte",
+  "de_status": "approved",
+  "de_avoid": [
+   "Münzen",
+   "Geld"
+  ],
+  "note_de": "Singular Punkt; Abkürzung Pkt. ('50 Pkt.'); keine echte Währung",
+  "uk": "бали",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "очки",
+   "поінти",
+   "пойнти"
+  ],
+  "note_uk": "бал/бали/балів/бала; „заробити бали”; skrót przy ciasnym max: „бал.”"
  },
  "sticker": {
   "pl": "naklejka",
   "en": "sticker",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Sticker",
+  "de_status": "approved",
+  "de_avoid": [
+   "Aufkleber (als Hauptbegriff)",
+   "Pickerl",
+   "Klebebild",
+   "Stickerchen"
+  ],
+  "note_de": "der Sticker, Plural die Sticker",
+  "uk": "наліпка",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "наклейка",
+   "стікер"
+  ],
+  "note_uk": "наліпка, наліпки, наліпок; rodzaj żeński (zgodność z rzadkością)"
  },
  "album": {
   "pl": "album",
   "note": "album na naklejki (książka z kartkami)",
   "en": "album",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Album",
+  "de_status": "approved",
+  "de_avoid": [
+   "Heft",
+   "Buch"
+  ],
+  "note_de": "Stickeralbum (zusammengeschrieben); Plural Alben",
+  "uk": "альбом",
+  "uk_status": "approved",
+  "note_uk": "альбом для наліпок"
  },
  "pack": {
   "pl": "paczka / booster",
   "note": "paczka losowych naklejek do otwarcia",
   "en": "pack",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Päckchen",
+  "de_status": "approved",
+  "de_avoid": [
+   "Tüte",
+   "Booster",
+   "Paket",
+   "Sackerl"
+  ],
+  "note_de": "Stickerpäckchen; überall in DE/AT/CH verständlich; Tüte/Sackerl regional, Booster = Sammelkarten-Jargon",
+  "uk": "пакунок",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "пачка",
+   "пак",
+   "бустер",
+   "пакет"
+  ],
+  "note_uk": "пакунок наліпок; „Відкрий пакунок!”; pl „paczka” ≠ uk „пачка”"
  },
  "piggy_bank": {
   "pl": "skarbonka",
   "note": "oszczędzanie punktów na cel; rozbija się na końcu",
   "en": "piggy bank",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Sparschwein",
+  "de_status": "approved",
+  "de_avoid": [
+   "Spardose",
+   "Sparkonto"
+  ],
+  "note_de": "am Ende 'knacken' oder 'öffnen', nicht 'schlachten'",
+  "uk": "скарбничка",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "копилка",
+   "копілка"
+  ],
+  "note_uk": "„покласти у скарбничку”, „розбити скарбничку”"
  },
  "reward": {
   "pl": "nagroda",
   "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
   "en": "reward",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Belohnung",
+  "de_status": "approved",
+  "de_avoid": [
+   "Preis",
+   "Prämie (außer Platznot)",
+   "Gewinn"
+  ],
+  "note_de": "Plural Belohnungen (11 Zeichen – Tab max 10 prüfen)",
+  "uk": "нагорода",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "винагорода",
+   "приз (jako termin)"
+  ],
+  "note_uk": "винагорода = wynagrodzenie (pieniądze)"
  },
  "shop": {
   "pl": "sklep / sklepik",
   "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
   "en": "shop",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Shop",
+  "de_status": "approved",
+  "de_avoid": [
+   "Laden",
+   "Geschäft",
+   "Kaufladen",
+   "Store",
+   "Lädchen"
+  ],
+  "note_de": "nur Punkte, nie echtes Geld",
+  "uk": "крамниця",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "лавка",
+   "магазинчик",
+   "шоп"
+  ],
+  "note_uk": "zakładka „Крамниця” (9 zn.); bez prawdziwych pieniędzy"
  },
  "streak": {
   "pl": "seria",
   "note": "dni z rzędu z wykonanymi zadaniami",
   "en": "streak",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Serie",
+  "de_status": "approved",
+  "de_avoid": [
+   "Streak",
+   "Strähne",
+   "Wiederholung"
+  ],
+  "note_de": "Tage in Folge; wie Duolingo DE ('Serie', 'Serienschutz'); NICHT für schedule",
+  "uk": "серія",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "стрік",
+   "стрик",
+   "підряд"
+  ],
+  "note_uk": "„серія 7 днів поспіль”; nigdy dla powtarzania zadania (schedule)"
  },
  "bonus": {
   "pl": "bonus / premia",
   "en": "bonus",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Bonus",
+  "de_status": "approved",
+  "de_avoid": [
+   "Prämie",
+   "Extra"
+  ],
+  "note_de": "Plural Boni vermeiden – 'Bonuspunkte' o. Ä.",
+  "uk": "бонус",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "премія"
+  ],
+  "note_uk": "премія = premia pracownicza"
  },
  "theme": {
   "pl": "motyw",
   "note": "wygląd aplikacji (25 do wyboru)",
   "en": "theme",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Design",
+  "de_status": "approved",
+  "de_avoid": [
+   "Motiv",
+   "Thema",
+   "Theme",
+   "Skin"
+  ],
+  "note_de": "wie Android DE ('Dunkles Design'); 25 Designs",
+  "uk": "тема",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "мотив",
+   "скін"
+  ],
+  "note_uk": "тема оформлення; 25 тем"
  },
  "avatar": {
   "pl": "awatar",
   "en": "avatar",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Avatar",
+  "de_status": "approved",
+  "de_avoid": [
+   "Profilbild (außer im Sinne Foto)"
+  ],
+  "note_de": "der Avatar",
+  "uk": "аватар",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "аватарка (w tekstach formalnych)"
+  ],
+  "note_uk": "rodzaj męski: звичайний/рідкісний аватар"
  },
  "frame": {
   "pl": "ramka",
   "note": "ozdobna ramka wokół awatara",
   "en": "frame",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Rahmen",
+  "de_status": "approved",
+  "de_avoid": [
+   "Umrandung",
+   "Bilderrahmen"
+  ],
+  "note_de": "Avatar-Rahmen",
+  "uk": "рамка",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "обрамлення"
+  ],
+  "note_uk": "рамка для аватара; rodzaj żeński"
  },
  "rarity_common": {
   "pl": "zwykła",
   "en": "common",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "gewöhnlich",
+  "de_status": "approved",
+  "de_avoid": [
+   "normal",
+   "häufig",
+   "standard"
+  ],
+  "note_de": "wie in Spielen: gewöhnlich / selten / legendär; Adjektiv an Genus anpassen (gewöhnlicher Sticker)",
+  "uk": "звичайна",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "проста",
+   "звичайненька"
+  ],
+  "note_uk": "zgodność rodzaju z rzeczownikiem (звичайний аватар)"
  },
  "rarity_rare": {
   "pl": "rzadka",
   "en": "rare",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "selten",
+  "de_status": "approved",
+  "de_avoid": [
+   "rar"
+  ],
+  "note_de": "seltener Sticker",
+  "uk": "рідкісна",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "рідка"
+  ],
+  "note_uk": "рідкий = płynny/rzadki w sensie gęstości; zgodność rodzaju"
  },
  "rarity_legendary": {
   "pl": "legendarna",
   "en": "legendary",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "legendär",
+  "de_status": "approved",
+  "de_avoid": [
+   "episch",
+   "sagenhaft"
+  ],
+  "note_de": "legendärer Sticker",
+  "uk": "легендарна",
+  "uk_status": "approved",
+  "note_uk": "zgodność rodzaju"
  },
  "family": {
   "pl": "rodzina",
   "en": "family",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Familie",
+  "de_status": "approved",
+  "note_de": "'Name der Familie', nie 'Familienname' (= Nachname)",
+  "uk": "родина",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "фамілія"
+  ],
+  "note_uk": "przymiotnik: сімейний (jak w «Сімейні місії»); „сім’я” też poprawne; фамілія = nazwisko; „назва родини” = nazwa w aplikacji"
  },
  "home": {
   "pl": "dom",
   "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
   "en": "home",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Zuhause",
+  "de_status": "approved",
+  "de_avoid": [
+   "Haushalt",
+   "Heim",
+   "Haus",
+   "Wohnung"
+  ],
+  "note_de": "das Zuhause, Plural unverändert ('zwei Zuhause'); Kind: 'bei Mama', 'bei Papa'; 'Haushalt' klingt nach Hausarbeit",
+  "uk": "дім",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "хата",
+   "квартира"
+  ],
+  "note_uk": "„у мами”, „у тата”, „два доми”; dziecko może mieć kilka domów"
  },
  "parent": {
   "pl": "rodzic",
   "en": "parent",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Elternteil / Eltern",
+  "de_status": "approved",
+  "de_avoid": [
+   "Erziehungsberechtigter (außer Rechtstexte)"
+  ],
+  "note_de": "'Elternteil' nur in Einstellungen/Rechtstexten; sonst 'Eltern', im Kindertext 'Mama oder Papa', 'deine Eltern'",
+  "uk": "батьки",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "батько (jako ogólny rodzic)",
+   "родитель",
+   "предок"
+  ],
+  "note_uk": "uk nie ma neutralnej l.poj.: батько = ojciec; w l.poj. obejść: „дорослий”, „мама чи тато”; prawnie „один із батьків”; „для батьків”, „батьківський”"
  },
  "adult": {
   "pl": "dorosły",
   "note": "dorosły członek rodziny (nie tylko rodzic)",
   "en": "adult",
   "en_status": "approved",
-  "note_en": "w tekstach do dziecka: grown-up"
+  "note_en": "w tekstach do dziecka: grown-up",
+  "de": "Erwachsene",
+  "de_status": "approved",
+  "de_avoid": [
+   "Erziehungsberechtigte",
+   "Großer"
+  ],
+  "note_de": "möglichst Plural 'Erwachsene' (genderneutral); im Kindertext auch 'Mama, Papa oder andere Erwachsene'",
+  "uk": "дорослий",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "взрослий",
+   "старший (jako termin)"
+  ],
+  "note_uk": "do dziecka: „дорослі”, „хтось із дорослих” (brak rozróżnienia adult/grown-up)"
  },
  "child": {
   "pl": "dziecko",
   "en": "child / kid",
   "note_en": "'kid' w tekstach do dziecka i swobodnych; 'child' w ustawieniach i prawnych",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Kind",
+  "de_status": "approved",
+  "de_avoid": [
+   "Kid",
+   "Nachwuchs",
+   "Sprössling"
+  ],
+  "note_de": "Plural Kinder",
+  "uk": "дитина",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "ребьонок",
+   "дитинка (poza tekstami ciepłymi)"
+  ],
+  "note_uk": "l.mn. діти; zakładka „Діти”"
  },
  "today": {
   "pl": "Dziś",
   "note": "główny ekran z listą na dziś",
   "en": "Today",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Heute",
+  "de_status": "approved",
+  "de_avoid": [
+   "Tagesübersicht"
+  ],
+  "note_de": "Tab/Hauptbildschirm",
+  "uk": "Сьогодні",
+  "uk_status": "approved",
+  "note_uk": "zakładka i ekran główny"
  },
  "invite_code": {
   "pl": "kod",
   "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
   "en": "code",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Code",
+  "de_status": "approved",
+  "de_avoid": [
+   "PIN",
+   "Passwort",
+   "Einladungscode (außer Platz reicht und Klarheit nötig)"
+  ],
+  "note_de": "6-stelliger Code oder QR-Code",
+  "uk": "код",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "пароль",
+   "інвайт"
+  ],
+  "note_uk": "6-cyfrowy kod albo QR-код"
  },
  "device": {
   "pl": "urządzenie",
   "en": "device",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Gerät",
+  "de_status": "approved",
+  "de_avoid": [
+   "Device",
+   "Apparat"
+  ],
+  "note_de": "im Kindertext auch 'Handy'/'Tablet'",
+  "uk": "пристрій",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "девайс",
+   "устройство"
+  ],
+  "note_uk": "телефон w tekstach do dziecka"
  },
  "profile": {
   "pl": "profil",
   "en": "profile",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Profil",
+  "de_status": "approved",
+  "de_avoid": [
+   "Konto (anderer Begriff)"
+  ],
+  "uk": "профіль",
+  "uk_status": "approved",
+  "note_uk": "rodzaj męski"
  },
  "collection": {
   "pl": "kolekcja",
   "en": "collection",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Sammlung",
+  "de_status": "approved",
+  "de_avoid": [
+   "Kollektion"
+  ],
+  "uk": "колекція",
+  "uk_status": "approved",
+  "note_uk": "„моя колекція”"
  },
  "pass_late": {
   "pl": "zaliczyć / Zalicz",
   "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
   "en": "accept",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "anrechnen",
+  "de_status": "approved",
+  "de_avoid": [
+   "bestätigen",
+   "zählen",
+   "bestehen",
+   "gelten lassen"
+  ],
+  "note_de": "verspätete Meldung annehmen – BEWUSST anders als approve; Button: Anrechnen, 'Für {points} Pkt. anrechnen'",
+  "uk": "зарахувати",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "підтвердити",
+   "прийняти"
+  ],
+  "note_uk": "przyjęcie zgłoszenia po terminie; „Зарахувати”, „Зараховано!”; CELOWO inne niż approve"
  },
  "template_list": {
   "pl": "menu (lista szablonów misji)",
@@ -189,17 +610,90 @@
   "en_avoid": [
    "menu"
   ],
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Missionen",
+  "de_status": "approved",
+  "de_avoid": [
+   "Menü",
+   "Vorlagen (als Tab-Name)",
+   "Katalog"
+  ],
+  "note_de": "Eltern-Tab mit Missionsvorlagen",
+  "uk": "Місії (zakładka)",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "меню"
+  ],
+  "note_uk": "zakładka rodzica z szablonami misji"
  },
  "schedule": {
   "pl": "seria (powtarzanie zadania)",
   "note": "cykliczne przypisanie zadania – NIE streak",
   "en": "schedule",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Wiederholung",
+  "de_status": "approved",
+  "de_avoid": [
+   "Serie",
+   "Zeitplan (als Hauptbegriff)",
+   "Plan"
+  ],
+  "note_de": "wiederkehrende Zuweisung; 'Wiederholung beenden', 'aktive Wiederholungen' – NICHT streak",
+  "uk": "розклад",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "серія",
+   "графік (do dziecka)"
+  ],
+  "note_uk": "powtarzanie misji; „Змінити розклад (з завтра)”; NIE streak"
  },
  "shield": {
   "pl": "tarcza",
   "en": "shield",
-  "en_status": "approved"
+  "en_status": "approved",
+  "de": "Schild",
+  "de_status": "approved",
+  "de_avoid": [
+   "Schutz",
+   "Schutzschild (außer Platz reicht)"
+  ],
+  "note_de": "der Schild (maskulin! das Schild = Verkehrsschild)",
+  "uk": "щит",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "щиток"
+  ],
+  "note_uk": "щиток = tablica elektryczna/ochraniacz; „Щит урятував твою серію!”"
+ },
+ "_forbidden": {
+  "en": [
+   "\\bchores?\\b",
+   "\\bduty\\b",
+   "\\bduties\\b",
+   "\\bhousework\\b"
+  ],
+  "de": [
+   "\\bpflichten?\\b",
+   "haushaltspflicht",
+   "\\bhausarbeit(en)?\\b",
+   "haushaltsarbeit",
+   "haushaltsaufgabe",
+   "hausaufgabe",
+   "\\bämtli",
+   "\\bhausdienst",
+   "\\bputzplan",
+   "\\bhaushaltsdienst"
+  ],
+  "uk": [
+   "обов['’ʼ]яз(ок|ку|ком|ки|ків|кам|ками|ках)\\b",
+   "домашн\\w*\\s+(справ|робот|обов|завдан)\\w*",
+   "хатн\\w*\\s+(справ|робот)\\w*",
+   "по\\s+господарству",
+   "\\bнаклейк\\w*",
+   "\\bкоп[иі]лк\\w*",
+   "\\bочк(и|ів|ами|ам|ах)\\b",
+   "\\bподряд\\b",
+   "\\bребьон\\w*"
+  ]
  }
 }
