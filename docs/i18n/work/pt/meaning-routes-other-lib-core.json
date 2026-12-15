@@ -1,0 +1,101 @@
+{
+ "login.reset_hint": {
+  "decision": "use_naturalness",
+  "reason": "sentido igual; botão citado correto"
+ },
+ "join.too_many_attempts": {
+  "decision": "use_naturalness",
+  "reason": "contexto: demasiados códigos errados; ok"
+ },
+ "join.parent_intro": {
+  "decision": "fix",
+  "text": "Vai juntar-se à família como mãe ou pai. Depois, use o e-mail e a senha para entrar.",
+  "reason": "proposta acrescenta 'sempre' e 'entra' ambíguo; tradutor repetia 'entrar'"
+ },
+ "join.reconnect_add_device": {
+  "decision": "use_naturalness",
+  "reason": "sentido igual (outros dispositivos continuam abertos)"
+ },
+ "join.reconnect_replace_device": {
+  "decision": "use_naturalness",
+  "reason": "sentido igual"
+ },
+ "forgot.intro": {
+  "decision": "use_naturalness",
+  "reason": "sentido igual"
+ },
+ "forgot.code_sent": {
+  "decision": "use_naturalness",
+  "reason": "mantém a não-revelação de existência da conta"
+ },
+ "err.too_many_attempts": {
+  "decision": "use_naturalness",
+  "reason": "15 minutos mantido"
+ },
+ "templates.badge_assigned_names": {
+  "decision": "use_naturalness",
+  "reason": "agendada = zlecone; sem sentido novo"
+ },
+ "templates.badge_assigned": {
+  "decision": "use_naturalness",
+  "reason": "idem"
+ },
+ "err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "mesmo sentido"
+ },
+ "task_icon.basketball": {
+  "decision": "use_naturalness",
+  "reason": "mesmo desporto; neutro PT/BR"
+ },
+ "task_icon.latenight": {
+  "decision": "fix",
+  "text": "Deitar-se mais tarde",
+  "reason": "pl = deitar mais tarde (recompensa); 'dormir mais tarde' = acordar tarde, outro sentido; 20 ≤ 20"
+ },
+ "register.privacy_consent": {
+  "decision": "fix",
+  "text": "Ao criar a família, confirma que conhece a <link>política de privacidade</link>.",
+  "reason": "pl 'znasz' (conhece), não 'leu': obrigação mais forte"
+ },
+ "about.privacy_note": {
+  "decision": "fix",
+  "text": "Não recolhemos dados das crianças além do nome escolhido para cada uma.",
+  "reason": "pl 'nie zbiera' (recolher), 'guardamos' muda a promessa"
+ },
+ "licenses.intro": {
+  "decision": "fix",
+  "text": "Todas as imagens vêm de fontes que permitem o seu uso ou foram criadas por nós. Alguns stickers, avatares e molduras são ilustrações originais geradas com ajuda de IA para a Stille Storm Studio: não representam personagens nem símbolos de desenhos animados, jogos ou filmes existentes. Eis de onde vêm:",
+  "reason": "pl 'wygenerowane' (geradas por IA); 'criadas' atenuava a divulgação de IA"
+ },
+ "updater_err.wrong_package": {
+  "decision": "fix",
+  "text": "O que foi recebido não é uma atualização deste programa.",
+  "reason": "pl: não é atualização desta aplicação; 'válida' mudava o sentido"
+ },
+ "task_icon.skate": {
+  "decision": "fix",
+  "text": "Patins de gelo",
+  "reason": "pl Łyżwy = patins de gelo; 'patins' (rodas) é outro objeto"
+ },
+ "theme.ghosts.title": {
+  "decision": "fix",
+  "text": "Fantasminhas fofos de arrepiar",
+  "reason": "pl 'straszne, ale słodkie': 'fofos' recupera o lado doce (30 ≤ 30)"
+ },
+ "theme.axolotl.title": {
+  "decision": "fix",
+  "text": "Axolote e rãs",
+  "reason": "żabki = rãs; 'sapinhos' = sapos, outro animal"
+ },
+ "task_icon.bread": {
+  "decision": "dispute",
+  "text": "Pão",
+  "reason": "pl Śniadanie = pequeno-almoço/café da manhã (regional); 'Lanche' = merenda, outro sentido. Árbitro: escolher entre sentido (regional) e neutro 'Pão'"
+ },
+ "task_icon.icecream": {
+  "decision": "dispute",
+  "text": "Sorvete",
+  "reason": "pl Lody = gelado/sorvete (regional); 'Sobremesa' é mais amplo, ícone é um gelado. Árbitro decide"
+ }
+}

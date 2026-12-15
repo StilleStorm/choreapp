@@ -142,3 +142,73 @@ Najnowsze na dole. Wpisy arbitra według wzoru z ARBITER.md; decyzje redaktora (
 - Spory: 0 (arbiter nie wywołany). Poprawki: 41 użytych propozycji naturalności + 14 fix recenzenta znaczenia (m.in. Neuznať, Šermiari duchov, Ponožkochobotnica, Drak z Visly, Niekam von, Axolotl a žaby); redaktor spójności 0 kluczy; lead: 1 (ramka Berty, max 28 → „Rámček: Bertin rybník”).
 - Do kodu: {parent} w bierniku, many = ułamki (5+ i 21–24 = other), prefiks „Rámček: ”, {date} jako data, słowo wypisu „odhlásiť”.
 - Do oryginału PL: etykieta „…i usuń tylko moje konto” bez klucza w aplikacji; pending.busy_label „loading” vs „wysyłanie”.
+
+### 2026-12-15 · nl · item.set-kacze-rasy-gruba-berta
+- Tłumacz: „Dikke Berta”
+- Recenzent naturalności: „Grote Berta” („Dikke Bertha” to przydomek działa z I wojny, „dik” może brzmieć kpiąco); recenzent znaczenia: „Dikke Berta” (zachowuje sens i grę słów)
+- Wybór: „Mollige Berta” (tłumaczenie zwrotne: „Pulchna Berta”) – trzecia wersja
+- Powód: kryterium 2+3 – „mollig” zachowuje „gruba” (pulchna kaczka), którego „Grote” nie oddaje, bez kpiącego tonu „dik” wobec postaci w aplikacji dla dzieci; gra słów z działem przepada (dzieci jej nie znają); spójne z de „Pummelige”, sv „Knubbiga”, sk „Bucľatá”, fr „dodue”; 13 ≤ max 28, max bez zmian
+- Źródło (teksty prawne): –
+
+## 2026-12-15 · nl (lead)
+- Spory: 1 (Gruba Berta -> arbiter: „Mollige Berta”). Poprawki: 51 użytych propozycji naturalności + 17 fix recenzentów znaczenia + 1 poprawka redaktora (update.download_install -> „Downloaden + installeren”, max 24).
+- Do kodu: słowo wypisu „afmelden”, ukrycie przełącznika rodzaju „Gelukt!”, plural one/other.
+- Do oryginału PL: etykieta „…i usuń tylko moje konto” bez klucza w aplikacji; do ujednolicenia „achterstallig”/„Te laat”.
+
+### 2026-12-15 · it · routes-other-lib-core:theme.lanterns.done_label
+- Tłumacz: „Accendi!”
+- Recenzent naturalności: „Accesa!” (rozkaz brzmi jak polecenie, nie okrzyk zakończonej misji); recenzent znaczenia: „Accendi!” (pl „Zapal!” to rozkaz, „Accesa!” to stan i zmienia funkcję)
+- Wybór: „Accendi!” (tłumaczenie zwrotne: „Zapal!”)
+- Powód: kryterium 1+3 – na nienaciśniętym przycisku stan „Accesa!” może sugerować, że latarnia już świeci (misja zrobiona); rozkaz mówi, co się stanie po kliknięciu. Karta it: przyciski w trybie rozkazującym, więc „Accendi!” jest naturalne (kryterium 2 nie przeważa). Zgodne z pl i en „Light it!”, cs „Rozsviť!”, nb „Tenn!”, sv „Tänd!”; 8 ≤ max 14, max bez zmian
+- Źródło (teksty prawne): –
+
+## 2026-12-15 · it (lead)
+- Spory: 1 (theme.lanterns.done_label -> arbiter: „Accendi!”). Poprawki: 52 użyte propozycje naturalności + 16 fix recenzentów znaczenia + 6 poprawek redaktora spójności (join.intro_*, page_delete.in_app_p1, noty).
+- Do kodu: chip rzadkości żeński vs „avatar”; słowo wypisu „disiscrivimi”/„cancellami”; „il 1º”; „gg”; pack_meta liczby.
+- Do oryginału PL: etykieta „…i usuń tylko moje konto” bez klucza w aplikacji.
+
+### 2026-12-15 · pt · catalog:item.fluent-broccoli
+- Tłumacz: „Brócolo”
+- Recenzent naturalności: „Arvorezinha verde” („Brócolo”/„brócolis” zdradzają kraj); recenzent znaczenia: „Brócolos” („Arvorezinha verde” nierozpoznawalne, myli się z naklejką „Árvore”)
+- Wybór: „Brócolo” (tłumaczenie zwrotne: „Brokuł”)
+- Powód: kryterium 1+3 – naklejka musi być rozpoznawalna; „Brócolo” to słownikowa l.poj. zrozumiała w PT i BR, „Brócolos” to forma portugalska; 7 ≤ max 28, max bez zmian
+- Źródło (teksty prawne): –
+
+### 2026-12-15 · pt · catalog:pack.builtin-fluent-sport-i-zabawa
+- Tłumacz: „Jogos e brincadeiras (Fluent Emoji)”
+- Recenzent naturalności: brak uwag (recenzent znaczenia: zgubiony „sport”; desporto/esporte różnią się regionalnie)
+- Wybór: „Jogos e brincadeiras (Fluent Emoji)” (tłumaczenie zwrotne: „Gry i zabawy (Fluent Emoji)”)
+- Powód: kryterium 2 – „desporto”/„esporte” zdradzają kraj; „jogos” obejmuje mecze i zawody („jogo de futebol”, „Jogos Olímpicos”); 35 ≤ max 40, max bez zmian
+- Źródło (teksty prawne): –
+
+### 2026-12-15 · pt · catalog:album.Sport i zabawa
+- Tłumacz: „Jogos e brincadeiras”
+- Recenzent naturalności: brak uwag (recenzent znaczenia: jak wyżej)
+- Wybór: „Jogos e brincadeiras” (tłumaczenie zwrotne: „Gry i zabawy”)
+- Powód: kryterium 2 – jak paczka; spójne nazwy albumu i paczki; 20 ≤ max 28, max bez zmian
+- Źródło (teksty prawne): –
+
+### 2026-12-15 · pt · catalog:item.set-dino-odkrywcy-ptero-kite
+- Tłumacz: „Pterossauro nas alturas”
+- Recenzent naturalności: brak uwag (recenzent znaczenia: „Pterossauro e papagaio” – zgubiony latawiec)
+- Wybór: „Pterossauro nas alturas” (tłumaczenie zwrotne: „Pterozaur w przestworzach”)
+- Powód: kryterium 1+2 – samo „papagaio” czyta się jako papuga; „papagaio de papel” się nie mieści, „pipa” to w PT beczka; nota źródła pozwala tłumaczyć nie dosłownie, latawiec jest na obrazku; 23 ≤ max 28, max bez zmian
+- Źródło (teksty prawne): –
+
+### 2026-12-15 · pt · routes-other-lib-core:task_icon.bread
+- Tłumacz: „Lanche”
+- Recenzent naturalności: brak uwag (recenzent znaczenia: „Pão” – „Lanche” to inny posiłek, „Śniadanie” regionalne)
+- Wybór: „Lanche” (tłumaczenie zwrotne: „Posiłek / przekąska”)
+- Powód: kryterium 1+2 – „pequeno-almoço”/„café da manhã” zdradzają kraj; „Lanche” to posiłek w obu krajach, równoległy do „Almoço” w grupie Kuchnia, i działa jako domyślny tytuł misji, a „Pão” (przedmiot) jako tytuł misji jest niejasny; 6 ≤ max 20, max bez zmian
+- Źródło (teksty prawne): –
+
+### 2026-12-15 · pt · routes-other-lib-core:task_icon.icecream
+- Tłumacz: „Sobremesa”
+- Recenzent naturalności: brak uwag (recenzent znaczenia: „Sorvete” – „Sobremesa” szersze niż ikona lodów)
+- Wybór: „Gelato” (tłumaczenie zwrotne: „Lody”) – trzecia wersja
+- Powód: kryterium 3 przy równym 1 i 2 – „gelado”/„sorvete” zdradzają kraj; „Gelato” zrozumiałe w PT i BR, zachowuje „lody” i jest spójne z naklejką item.fluent-ice-cream = „Gelato”; 6 ≤ max 20, max bez zmian
+- Źródło (teksty prawne): –
+
+## 2026-12-15 · pt (lead)
+- Dyskusje: 6, rozstrzygnięte przez arbitra (5× tekst tłumacza, 1× „Gelato” dla task_icon.icecream). Poprawki redaktora (ręczne): 0; merge: 51 use_nat + 38 fix = 89 poprawek.
+- Do etapu kodu: Intl.PluralRules('pt') „one” dla 0; ukrycie przełącznika rodzaju Consegui!; słowo rezygnacji „cancelar”; plural dla album.to_go; sprawdzić flow kodu drugiego dorosłego (hint_join_parent).

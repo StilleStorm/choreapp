@@ -1,0 +1,67 @@
+{
+ "login.reset_hint": {
+  "verdict": "change",
+  "proposed": "O código para mudar a senha chega por e-mail. Também pode pedir ao administrador da família que crie um código em Ajustes e depois escolher “Código da mãe ou do pai”.",
+  "reason": "ordem «pedir ao administrador um código em Ajustes» ambígua; rótulo citado mantido"
+ },
+ "join.too_many_attempts": {
+  "verdict": "change",
+  "proposed": "Muitas tentativas erradas. Aguarde 15 minutos e tente de novo.",
+  "reason": "«Tentativas a mais com o código» é decalque; «muitas tentativas» natural em PT e BR"
+ },
+ "err.too_many_attempts": {
+  "verdict": "change",
+  "proposed": "Muitas tentativas. Aguarde 15 minutos e tente de novo.",
+  "reason": "idem join.too_many_attempts; consistência"
+ },
+ "join.parent_intro": {
+  "verdict": "change",
+  "proposed": "Vai entrar na família como mãe ou pai. Depois, entra sempre com o e-mail e a senha.",
+  "reason": "repetição «entrar… Para entrar»"
+ },
+ "join.reconnect_add_device": {
+  "verdict": "change",
+  "proposed": "Os outros dispositivos não saem da conta.",
+  "reason": "consistência com Ajustes/convite («sair da conta»)"
+ },
+ "join.reconnect_replace_device": {
+  "verdict": "change",
+  "proposed": "Os outros dispositivos vão sair da conta.",
+  "reason": "consistência com Ajustes/convite («sair da conta»)"
+ },
+ "forgot.intro": {
+  "verdict": "change",
+  "proposed": "Indique o e-mail da conta. Vamos enviar um código para mudar a senha.",
+  "reason": "«enviar para lá» soa forçado; dzierżawczy dispensável"
+ },
+ "forgot.code_sent": {
+  "verdict": "change",
+  "proposed": "Se existir uma conta com <b>{email}</b>, vai receber em breve um código de 6 dígitos. O código é válido durante 15 minutos.",
+  "reason": "«Se {email} tiver conta» é decalque; e-mail não «tem conta»"
+ },
+ "err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Não pode dar mais pontos do que a missão vale.",
+  "reason": "frase elíptica pouco clara para o pai"
+ },
+ "templates.badge_assigned_names": {
+  "verdict": "change",
+  "proposed": "Agendada para {when}: {names}",
+  "reason": "«Marcada» colide com «marcar como feita» usado nos erros da criança"
+ },
+ "templates.badge_assigned": {
+  "verdict": "change",
+  "proposed": "Agendada para {when}",
+  "reason": "idem; «agendada» claro em PT e BR"
+ },
+ "task_icon.latenight": {
+  "verdict": "change",
+  "proposed": "Dormir mais tarde",
+  "reason": "«deitar mais tarde» sem «-se» soa incompleto em PT; «dormir» neutro"
+ },
+ "task_icon.basketball": {
+  "verdict": "change",
+  "proposed": "Basquete",
+  "reason": "«basquetebol» só PT-formal; «basquete» corrente no BR e compreendido em PT"
+ }
+}

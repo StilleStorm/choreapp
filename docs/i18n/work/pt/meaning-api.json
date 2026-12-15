@@ -1,0 +1,53 @@
+{
+ "notify.digest_body_more": {
+  "decision": "use_naturalness",
+  "reason": "sentido igual"
+ },
+ "api_err.task_has_history": {
+  "decision": "use_naturalness",
+  "reason": "sentido igual"
+ },
+ "api_err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "mesmo sentido: máximo = pontos da missão"
+ },
+ "email_reset.not_you": {
+  "decision": "use_naturalness",
+  "reason": "sentido igual"
+ },
+ "page_privacy.s3_item1": {
+  "decision": "use_naturalness",
+  "reason": "clarifica 6 dígitos; promessa igual"
+ },
+ "page_privacy.s6_item1": {
+  "decision": "use_naturalness",
+  "reason": "apagar = eliminar; prazo 'de imediato' mantido"
+ },
+ "page_delete.what_deleted_item1": {
+  "decision": "use_naturalness",
+  "reason": "mesmo conteúdo, ordem mais clara"
+ },
+ "tester_email.intro_html": {
+  "decision": "use_naturalness",
+  "reason": "perde 'razem z nami', irrelevante"
+ },
+ "tester_email.intro_text": {
+  "decision": "use_naturalness",
+  "reason": "idem"
+ },
+ "page_privacy.s2_p2": {
+  "decision": "fix",
+  "text": "O código QR para entrar na família é lido pelo leitor da Google (Google ML Kit / serviços Google Play) diretamente no telefone; o serviço não tem acesso à câmara nem às imagens que ela capta.",
+  "reason": "pl: a app não tem acesso à câmera nem às fotos; tradutor mudou para 'não recebemos imagem' (outra promessa). Ortografia câmara/câmera difere PT/BR: árbitro pode escolher."
+ },
+ "tester_email.store_button": {
+  "decision": "fix",
+  "text": "Abrir na loja Google Play",
+  "reason": "pl 'Otwórz' = abrir, não 'ver' (25 ≤ 28)"
+ },
+ "tester_email.kids_apk_button": {
+  "decision": "fix",
+  "text": "Obter no telefone da criança",
+  "reason": "pl 'Pobierz' (descarregar) perdido; 'obter' neutro PT/BR (28 ≤ 28)"
+ }
+}

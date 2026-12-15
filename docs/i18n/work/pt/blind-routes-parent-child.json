@@ -1,0 +1,3020 @@
+{
+ "parent_layout.tab_today": {
+  "text": "Hoje",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_week": {
+  "text": "Semana",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_tasks": {
+  "text": "Missões",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_kids": {
+  "text": "Crianças",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_rewards": {
+  "text": "Mimos",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_settings": {
+  "text": "Ajustes",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon (6 tabs, narrow space)"
+ },
+ "child_layout.tab_today": {
+  "text": "Hoje",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_week": {
+  "text": "Semana",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_points": {
+  "text": "Pontos",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_shop": {
+  "text": "Loja",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_profile": {
+  "text": "Perfil",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "parent_kids.title": {
+  "text": "Crianças",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Children screen, screen heading"
+ },
+ "parent_kids.balance": {
+  "text": "{points} pts",
+  "who": "parent",
+  "where": "Child card in the list, points balance (bold number)",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_kids.streak_days": {
+  "plural": {
+   "one": "{count} dia",
+   "many": "{count} dias",
+   "other": "{count} dias"
+  },
+  "who": "parent",
+  "where": "Child card, next to the flame icon: current streak of consecutive days",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_kids.streak_record": {
+  "text": "recorde: {count}",
+  "who": "parent",
+  "where": "Child card, grey text: longest streak",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_kids.empty": {
+  "text": "Ainda não há crianças.",
+  "who": "parent",
+  "where": "Children screen, empty state"
+ },
+ "parent_kids.add_child_button": {
+  "text": "Adicionar criança",
+  "who": "parent",
+  "max": 24,
+  "where": "Children screen, button in the empty state (leads to Settings)"
+ },
+ "parent_tasks.title": {
+  "text": "Missões",
+  "who": "parent",
+  "max": 24,
+  "where": "Missions screen (template menu), heading"
+ },
+ "parent_tasks.new_button": {
+  "text": "Nova",
+  "who": "parent",
+  "max": 10,
+  "where": "Missions screen, small button with a plus in the header"
+ },
+ "parent_tasks.empty": {
+  "text": "Ainda não há missões.",
+  "who": "parent",
+  "where": "Missions screen, empty state"
+ },
+ "parent_tasks.add_first_button": {
+  "text": "Adicionar a primeira missão",
+  "who": "parent",
+  "max": 28,
+  "where": "Missions screen, button in the empty state"
+ },
+ "parent_tasks.row_meta": {
+  "text": "{recurrence} · {badge}",
+  "who": "parent",
+  "where": "Template row in the list, grey caption under the title (for one-time missions only the badge)",
+  "vars": [
+   "recurrence",
+   "badge"
+  ]
+ },
+ "parent_tasks.section_recurring": {
+  "text": "Com repetição",
+  "who": "parent",
+  "max": 30,
+  "where": "Missions screen, list section title"
+ },
+ "parent_tasks.section_one_off": {
+  "text": "Sem repetição",
+  "who": "parent",
+  "max": 30,
+  "where": "Missions screen, list section title"
+ },
+ "parent_settings_theme.title": {
+  "text": "Aparência",
+  "who": "parent",
+  "max": 28,
+  "where": "Parent's theme picker screen, heading with a back button"
+ },
+ "parent_settings_theme.hint": {
+  "text": "Só esta conta vê o tema, em qualquer telefone onde entrar.",
+  "who": "parent",
+  "where": "Parent's theme picker screen, grey description under the heading"
+ },
+ "parent_settings_theme.apply_button": {
+  "text": "Aplicar",
+  "who": "parent",
+  "max": 16,
+  "where": "Button under each theme preview"
+ },
+ "parent_tasks_new.title": {
+  "text": "Nova missão",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission template screen, heading"
+ },
+ "parent_tasks_new.submit_button": {
+  "text": "Adicionar modelo",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission form, main button (then immediately the choice of whom to assign it to)"
+ },
+ "parent_tasks_new.submit_hint": {
+  "text": "A seguir, vai escolher para quem é a missão e para quando.",
+  "who": "parent",
+  "where": "New mission form, hint next to the button"
+ },
+ "parent_tasks_new.save_only_button": {
+  "text": "Só guardar em Missões",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission form, second button (save without assigning)"
+ },
+ "parent_tasks_assign.title": {
+  "text": "Atribuir missão",
+  "who": "parent",
+  "max": 28,
+  "where": "Screen for assigning a mission from a template, heading"
+ },
+ "parent_tasks_assign.saved_info": {
+  "text": "Guardada em Missões. Agora escolha quem e quando.",
+  "who": "parent",
+  "where": "Info box shown after a template is created"
+ },
+ "parent_tasks_assign.submit_button": {
+  "text": "Atribuir",
+  "who": "parent",
+  "max": 16,
+  "where": "Assignment form, main button (assigns the mission)"
+ },
+ "child_themes.title": {
+  "text": "Aparência",
+  "who": "child",
+  "max": 28,
+  "where": "Child's theme screen, heading with a back button"
+ },
+ "child_themes.button_says_heading": {
+  "text": "O botão diz",
+  "who": "child",
+  "max": 30,
+  "where": "Card for choosing the wording form of the \"done\" button label"
+ },
+ "child_themes.done_masculine": {
+  "text": "Consegui!",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control: masculine form of the mission-submit button label"
+ },
+ "child_themes.done_feminine": {
+  "text": "Consegui!",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control: feminine form of the mission-submit button label"
+ },
+ "child_themes.pick_theme_heading": {
+  "text": "Escolher tema",
+  "who": "child",
+  "max": 30,
+  "where": "Child's theme screen, section title above the theme grid"
+ },
+ "child_week.title": {
+  "text": "Semana",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Week screen, heading"
+ },
+ "child_week.subtitle": {
+  "text": "O que vem nos próximos dias",
+  "who": "child",
+  "where": "Child's Week screen, subtitle under the heading"
+ },
+ "child_week.day_title": {
+  "text": "{weekday} {date}",
+  "who": "child",
+  "where": "Day header: weekday name in capitals plus the date in grey",
+  "vars": [
+   "weekday",
+   "date"
+  ]
+ },
+ "child_week.free_day": {
+  "text": "Dia livre!",
+  "who": "child",
+  "max": 16,
+  "where": "Empty day in the week (no missions)"
+ },
+ "child_week.due_time": {
+  "text": "até {time}",
+  "who": "child",
+  "max": 12,
+  "where": "Mission row, grey text: time by which to do it",
+  "vars": [
+   "time"
+  ]
+ },
+ "child_week.points_badge": {
+  "text": "+{points}",
+  "who": "child",
+  "where": "Mission row, badge with the points value",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.toast_approved": {
+  "text": "{name}: +{points} pts{extras}",
+  "who": "parent",
+  "where": "Toast after a submission is approved",
+  "vars": [
+   "name",
+   "points",
+   "extras"
+  ]
+ },
+ "parent_today.toast_extras_joiner": {
+  "text": " e {list}",
+  "who": "parent",
+  "where": "Toast after approval: connector word before the list of extras (stickers, bonus)",
+  "vars": [
+   "list"
+  ]
+ },
+ "parent_today.toast_extra_stickers": {
+  "plural": {
+   "one": "um sticker",
+   "many": "{count} stickers",
+   "other": "{count} stickers"
+  },
+  "who": "parent",
+  "where": "Toast after approval, extra: how many stickers the child received",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_today.toast_extra_bonus": {
+  "text": "+{points} pts extra",
+  "who": "parent",
+  "where": "Toast after approval, extra: bonus points instead of a sticker",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.toast_sent_back": {
+  "text": "Missão devolvida.",
+  "who": "parent",
+  "where": "Toast after a mission is sent back for correction"
+ },
+ "parent_today.toast_task_not_found": {
+  "text": "Não encontramos esta missão. Atualize e tente de novo.",
+  "who": "parent",
+  "where": "Toast when the mission to be moved cannot be opened"
+ },
+ "parent_today.title": {
+  "text": "Hoje",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Today screen, heading"
+ },
+ "parent_today.section_to_review": {
+  "text": "Para aprovar",
+  "who": "parent",
+  "max": 30,
+  "where": "Today screen, title of the submissions section; when there are some, the count is appended in parentheses",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_today.no_approvals": {
+  "text": "Nenhuma missão para aprovar.",
+  "who": "parent",
+  "where": "Today screen, empty state of the to-review section"
+ },
+ "parent_today.reported_at": {
+  "text": "enviada às {time}",
+  "who": "parent",
+  "where": "Submission card, grey text under the child's name",
+  "vars": [
+   "time"
+  ]
+ },
+ "parent_today.task_from_day": {
+  "text": " · missão de {day}",
+  "who": "parent",
+  "where": "Submission card, note shown when the mission is from another day",
+  "vars": [
+   "day"
+  ]
+ },
+ "parent_today.late_badge": {
+  "text": "com atraso",
+  "who": "parent",
+  "max": 14,
+  "where": "Submission card, red badge"
+ },
+ "parent_today.late_other_day_hint": {
+  "text": "Enviada tarde demais para aquele dia. Para aceitar a missão com atraso, mova-a para hoje.",
+  "who": "parent",
+  "where": "Late submission card (after 05:00 the next day), grey text"
+ },
+ "parent_today.reject_button": {
+  "text": "Não aceitar",
+  "who": "parent",
+  "max": 14,
+  "where": "Late submission card, red button with an X"
+ },
+ "parent_today.move_to_today_button": {
+  "text": "Mover para hoje",
+  "who": "parent",
+  "max": 20,
+  "where": "Late submission card, main button"
+ },
+ "parent_today.late_same_day_hint": {
+  "text": "Com atraso, mas no mesmo dia. Se aceitar, a sequência não se perde.",
+  "who": "parent",
+  "where": "Card of a submission late on the same day, grey text"
+ },
+ "parent_today.less_button": {
+  "text": "Por menos",
+  "who": "parent",
+  "max": 10,
+  "where": "Late submission card, middle of three buttons (accept for fewer points)"
+ },
+ "parent_today.pass_button": {
+  "text": "Aceitar",
+  "who": "parent",
+  "max": 10,
+  "where": "Late submission card, green button with a checkmark (three buttons in a row)"
+ },
+ "parent_today.redo_button": {
+  "text": "Devolver",
+  "who": "parent",
+  "max": 16,
+  "where": "Submission card, red button with an X (send back for correction)"
+ },
+ "parent_today.approve_button": {
+  "text": "Aprovar",
+  "who": "parent",
+  "max": 16,
+  "where": "Submission card, green button with a checkmark"
+ },
+ "parent_today.child_done_count": {
+  "text": "{done} de {total} feitas",
+  "who": "parent",
+  "where": "Today screen, child section header, on the right",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "parent_today.child_no_tasks": {
+  "text": "Hoje não há missões.",
+  "who": "parent",
+  "where": "Today screen, child's empty mission list"
+ },
+ "parent_today.no_children": {
+  "text": "Adicione uma criança em Ajustes e depois a primeira missão.",
+  "who": "parent",
+  "where": "Today screen, empty state when there are no children"
+ },
+ "parent_today.go_to_settings_button": {
+  "text": "Ir para Ajustes",
+  "who": "parent",
+  "max": 24,
+  "where": "Today screen, button in the empty state"
+ },
+ "parent_today.reject_sheet_title": {
+  "text": "Devolver missão",
+  "who": "parent",
+  "max": 24,
+  "where": "Slide-up panel for sending back for correction, title"
+ },
+ "parent_today.sheet_task_line": {
+  "text": "{name}: {task}",
+  "who": "parent",
+  "where": "\"Send back\" and \"accept for fewer points\" panels: child's name (bold) and mission title",
+  "vars": [
+   "name",
+   "task"
+  ]
+ },
+ "parent_today.reject_comment_label": {
+  "text": "O que corrigir? (opcional)",
+  "who": "parent",
+  "where": "Send-back panel, label of the text field"
+ },
+ "parent_today.reject_comment_placeholder": {
+  "text": "ex.: Ainda há brinquedos debaixo da cama",
+  "who": "parent",
+  "where": "Send-back panel, placeholder of the comment field (max 300 characters of input)"
+ },
+ "parent_today.reject_submit_button": {
+  "text": "Devolver para corrigir",
+  "who": "parent",
+  "max": 28,
+  "where": "Send-back panel, full-width red button"
+ },
+ "parent_today.less_sheet_title": {
+  "text": "Aceitar por menos",
+  "who": "parent",
+  "max": 24,
+  "where": "Slide-up panel for accepting for fewer points, title"
+ },
+ "parent_today.less_question": {
+  "text": "Quantos pontos? A missão vale {points} pts.",
+  "who": "parent",
+  "where": "Accept-for-fewer-points panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.less_chip": {
+  "text": "{points} pts",
+  "who": "parent",
+  "max": 8,
+  "where": "Accept-for-fewer-points panel, chips for choosing the number of points",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.less_submit_button": {
+  "text": "Aceitar por {points} pts",
+  "who": "parent",
+  "max": 24,
+  "where": "Accept-for-fewer-points panel, green button",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_week.title": {
+  "text": "Semana",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Week screen, heading"
+ },
+ "parent_week.prev_week_aria": {
+  "text": "Semana anterior",
+  "who": "parent",
+  "where": "Week screen, aria-label of the left arrow button"
+ },
+ "parent_week.next_week_aria": {
+  "text": "Semana seguinte",
+  "who": "parent",
+  "where": "Week screen, aria-label of the right arrow button"
+ },
+ "parent_week.no_children": {
+  "text": "Adicione crianças em Ajustes para ver a semana.",
+  "who": "parent",
+  "where": "Week screen, empty state when there are no children"
+ },
+ "parent_week.cell_aria": {
+  "text": "{name}, {date}: {done} de {total} feitas",
+  "who": "parent",
+  "where": "Week grid, aria-label of a child's day cell (the visible text is done/total)",
+  "vars": [
+   "name",
+   "date",
+   "done",
+   "total"
+  ]
+ },
+ "parent_week.legend_all_done": {
+  "text": "tudo feito",
+  "who": "parent",
+  "where": "Legend under the week grid (coloured square plus text)"
+ },
+ "parent_week.legend_waiting": {
+  "text": "para aprovar",
+  "who": "parent",
+  "where": "Legend under the week grid"
+ },
+ "parent_week.legend_overdue": {
+  "text": "atrasadas",
+  "who": "parent",
+  "where": "Legend under the week grid"
+ },
+ "parent_week.day_sheet_title": {
+  "text": "{name}: {date}",
+  "who": "parent",
+  "where": "Slide-up panel for a child's day, title",
+  "vars": [
+   "name",
+   "date"
+  ]
+ },
+ "parent_week.day_sheet_empty": {
+  "text": "Sem missões.",
+  "who": "parent",
+  "where": "Child's day panel, empty list"
+ },
+ "parent_task.fallback_title": {
+  "text": "Missão",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission template screen, heading before the title has loaded"
+ },
+ "parent_task.head_meta": {
+  "text": "{recurrence} · {points} pts{due}",
+  "who": "parent",
+  "where": "Template card, grey text under the title",
+  "vars": [
+   "recurrence",
+   "points",
+   "due"
+  ]
+ },
+ "parent_task.due_suffix": {
+  "text": " · até {time}",
+  "who": "parent",
+  "where": "Time note in the template/series description",
+  "vars": [
+   "time"
+  ]
+ },
+ "parent_task.assign_button": {
+  "text": "Atribuir",
+  "who": "parent",
+  "max": 16,
+  "where": "Template screen, main button with a plus"
+ },
+ "parent_task.active_series_heading": {
+  "text": "Repetições ativas",
+  "who": "parent",
+  "max": 30,
+  "where": "Template screen, section title"
+ },
+ "parent_task.series_meta": {
+  "text": "{recurrence}{due} · {points} pts",
+  "who": "parent",
+  "where": "Series card, grey text under the children's names",
+  "vars": [
+   "recurrence",
+   "due",
+   "points"
+  ]
+ },
+ "parent_task.series_assignees": {
+  "text": "{names}",
+  "who": "parent",
+  "where": "Series card, names of the assigned children",
+  "vars": [
+   "names"
+  ]
+ },
+ "parent_task.stop_series_confirm": {
+  "text": "Parar esta repetição a partir de amanhã? As missões de hoje e dos dias anteriores não mudam.",
+  "who": "parent",
+  "where": "Series card, confirmation question"
+ },
+ "parent_task.cancel_button": {
+  "text": "Cancelar",
+  "who": "parent",
+  "max": 14,
+  "where": "Template screen, cancel button (confirmations, editing)"
+ },
+ "parent_task.stop_button": {
+  "text": "Parar",
+  "who": "parent",
+  "max": 14,
+  "where": "Series card, stop button (and confirmation)"
+ },
+ "parent_task.change_series_button": {
+  "text": "Alterar",
+  "who": "parent",
+  "max": 12,
+  "where": "Series card, small button with a pencil"
+ },
+ "parent_task.apply_to_series_question": {
+  "text": "Alterar também as repetições ativas a partir de amanhã?",
+  "who": "parent",
+  "where": "Confirmation card after editing a template"
+ },
+ "parent_task.apply_to_series_hint": {
+  "text": "Só mudam os campos alterados. As missões de hoje continuam iguais.",
+  "who": "parent",
+  "where": "Confirmation card after editing a template, grey text"
+ },
+ "parent_task.apply_yes_button": {
+  "text": "Sim, a partir de amanhã",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit confirmation card, main button"
+ },
+ "parent_task.apply_template_only_button": {
+  "text": "Só o modelo",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit confirmation card, second button"
+ },
+ "parent_task.edit_template": {
+  "text": "Editar modelo",
+  "who": "parent",
+  "max": 28,
+  "where": "Template screen: button with a pencil and the title of the edit form section"
+ },
+ "parent_task.save_template_button": {
+  "text": "Guardar modelo",
+  "who": "parent",
+  "max": 28,
+  "where": "Template edit form, main button"
+ },
+ "parent_task.end_series_too_question": {
+  "text": "Parar também as repetições a partir de amanhã?",
+  "who": "parent",
+  "where": "Delete confirmation from the menu when there are active series"
+ },
+ "parent_task.end_series_too_hint": {
+  "text": "A missão sai da lista Missões. As missões de hoje e as já feitas não mudam.",
+  "who": "parent",
+  "where": "Delete confirmation from the menu, grey text"
+ },
+ "parent_task.end_series_yes_button": {
+  "text": "Sim, parar as repetições",
+  "who": "parent",
+  "max": 28,
+  "where": "Delete confirmation, red button"
+ },
+ "parent_task.remove_only_button": {
+  "text": "Não, só remover de Missões",
+  "who": "parent",
+  "max": 28,
+  "where": "Delete confirmation, second button"
+ },
+ "parent_task.remove_confirm": {
+  "text": "Remover de Missões? As missões já atribuídas continuam com as crianças.",
+  "who": "parent",
+  "where": "Delete confirmation when there are no active series"
+ },
+ "parent_task.remove_button": {
+  "text": "Remover de Missões",
+  "who": "parent",
+  "max": 24,
+  "where": "Template screen: button with a trash can and the red confirmation button"
+ },
+ "parent_task_edit.title_series": {
+  "text": "Alterar repetição",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit screen of an assigned mission (recurring), heading"
+ },
+ "parent_task_edit.title_task": {
+  "text": "Alterar missão",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit screen of an assigned mission (one-time), heading"
+ },
+ "parent_task_edit.done_locked_info": {
+  "text": "Esta missão já foi feita e não pode ser alterada. Pode atribuí-la outra vez em Missões.",
+  "who": "parent",
+  "where": "Info box shown when the mission has history"
+ },
+ "parent_task_edit.assign_again_button": {
+  "text": "Atribuir de novo",
+  "who": "parent",
+  "max": 24,
+  "where": "Button under the info box"
+ },
+ "parent_task_edit.save_button": {
+  "text": "Guardar alterações",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission edit form, main button"
+ },
+ "parent_task_edit.series_date_hint": {
+  "text": "As alterações valem a partir de amanhã. A missão de hoje pode ser alterada em Hoje.",
+  "who": "parent",
+  "where": "Series edit form, hint next to the date"
+ },
+ "parent_task_edit.end_series_confirm": {
+  "text": "Parar de repetir a partir de amanhã? As missões de hoje e dos dias anteriores não mudam.",
+  "who": "parent",
+  "where": "Confirmation card for ending a series"
+ },
+ "parent_task_edit.cancel_button": {
+  "text": "Cancelar",
+  "who": "parent",
+  "max": 14,
+  "where": "Confirmation card, cancel button"
+ },
+ "parent_task_edit.end_series_button": {
+  "text": "Parar de repetir",
+  "who": "parent",
+  "max": 24,
+  "where": "Button with a trash can and the red confirmation button"
+ },
+ "parent_task_edit.template_link": {
+  "text": "Ver modelo em Missões",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button at the bottom of the edit screen leading to the template"
+ },
+ "parent_settings.err_password_too_short": {
+  "text": "A senha deve ter pelo menos 8 caracteres.",
+  "who": "parent",
+  "where": "Change-password panel, error message (red frame)"
+ },
+ "parent_settings.err_passwords_differ": {
+  "text": "As senhas não são iguais.",
+  "who": "parent",
+  "where": "Change-password panel, error message"
+ },
+ "parent_settings.email_changed": {
+  "text": "O e-mail foi alterado.",
+  "who": "parent",
+  "where": "Change-email panel, message after success"
+ },
+ "parent_settings.password_changed": {
+  "text": "A senha foi alterada. Os outros telefones saíram da conta.",
+  "who": "parent",
+  "where": "Change-password panel, message after success"
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "text": "O início e o fim das horas de silêncio devem ser diferentes.",
+  "who": "parent",
+  "where": "Family settings form, validation error"
+ },
+ "parent_settings.title": {
+  "text": "Ajustes",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Settings screen, heading"
+ },
+ "parent_settings.family_subtitle": {
+  "text": "Família: {family_name}",
+  "who": "parent",
+  "where": "Settings screen, subtitle under the heading",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.section_children": {
+  "text": "Crianças",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, section title"
+ },
+ "parent_settings.no_children": {
+  "text": "Ainda não há crianças.",
+  "who": "parent",
+  "where": "Settings screen, empty list of children"
+ },
+ "parent_settings.add_child": {
+  "text": "Adicionar criança",
+  "who": "parent",
+  "max": 28,
+  "where": "Settings screen: button with a plus; title of the add-child panel"
+ },
+ "parent_settings.section_adults": {
+  "text": "Pais e outros adultos",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, title of the adults section"
+ },
+ "parent_settings.you_suffix": {
+  "text": "{name} (eu)",
+  "who": "parent",
+  "where": "Adults list, own name with a note",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.admin_label": {
+  "text": "Admin",
+  "who": "parent",
+  "max": 16,
+  "where": "Adults list, grey caption under the name (may include an email after a separator)"
+ },
+ "parent_settings.add_adult_button": {
+  "text": "Adicionar outro adulto",
+  "who": "parent",
+  "max": 32,
+  "where": "Settings screen, button with a plus under the list of adults"
+ },
+ "parent_settings.transfer_admin": {
+  "text": "Passar a administração",
+  "who": "parent",
+  "max": 32,
+  "where": "Button with a key (Settings and the removal panel) and the title of the role-transfer panel"
+ },
+ "parent_settings.section_family": {
+  "text": "Família e notificações",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen (admin only), title of the form section"
+ },
+ "parent_settings.family_name_label": {
+  "text": "Nome da família",
+  "who": "parent",
+  "where": "Family form, field label (max 40 characters of input)"
+ },
+ "parent_settings.reminder_label": {
+  "text": "Lembrete diário das missões",
+  "who": "parent",
+  "where": "Family form, label of the time field"
+ },
+ "parent_settings.reminder_hint": {
+  "text": "As crianças com missões pendentes recebem um lembrete por dia.",
+  "who": "parent",
+  "where": "Family form, hint under the time field"
+ },
+ "parent_settings.quiet_hours_label": {
+  "text": "Horas de silêncio",
+  "who": "parent",
+  "where": "Family form, label of the checkbox"
+ },
+ "parent_settings.quiet_from_label": {
+  "text": "De",
+  "who": "parent",
+  "max": 8,
+  "where": "Quiet hours, label of the start time field"
+ },
+ "parent_settings.quiet_to_label": {
+  "text": "Até",
+  "who": "parent",
+  "max": 8,
+  "where": "Quiet hours, label of the end time field"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "text": "Nestas horas ninguém recebe notificações. As que ficarem em espera chegam de manhã, todas juntas num só aviso.",
+  "who": "parent",
+  "where": "Quiet hours, grey hint"
+ },
+ "parent_settings.saved_button": {
+  "text": "Guardado ✓",
+  "who": "parent",
+  "max": 16,
+  "where": "Family form, button after a successful save"
+ },
+ "parent_settings.save_button": {
+  "text": "Guardar",
+  "who": "parent",
+  "max": 16,
+  "where": "Save button (family form, member panel, login panel)"
+ },
+ "parent_settings.section_account": {
+  "text": "Conta",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, section title"
+ },
+ "parent_settings.change_email": {
+  "text": "Alterar e-mail",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section and title of the change-email panel"
+ },
+ "parent_settings.change_password": {
+  "text": "Alterar senha",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section and title of the change-password panel"
+ },
+ "parent_settings.switch_to_child": {
+  "text": "Passar para a conta da criança",
+  "who": "parent",
+  "max": 32,
+  "where": "Row in the Account section and title of the switching panel"
+ },
+ "parent_settings.switch_to_child_sub": {
+  "text": "Para crianças sem telefone próprio",
+  "who": "parent",
+  "where": "Row for switching to the child's account, grey caption"
+ },
+ "parent_settings.app_look": {
+  "text": "Aparência",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section (the name of the chosen theme appears under it)"
+ },
+ "parent_settings.app_version": {
+  "text": "Versão",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section (self-updating version only)"
+ },
+ "parent_settings.support_sub": {
+  "text": "É grátis e sem anúncios",
+  "who": "parent",
+  "where": "Support row (label from lib/support), grey caption"
+ },
+ "parent_settings.about": {
+  "text": "Sobre",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section"
+ },
+ "parent_settings.logout": {
+  "text": "Sair da conta",
+  "who": "parent",
+  "max": 20,
+  "where": "Separate row below the Account section and the red button in the confirmation panel"
+ },
+ "parent_settings.delete_family": {
+  "text": "Apagar família",
+  "who": "parent",
+  "max": 24,
+  "where": "Red row at the bottom (admin) and the confirm button in the removal panel"
+ },
+ "parent_settings.delete_account": {
+  "text": "Apagar conta",
+  "who": "parent",
+  "max": 24,
+  "where": "Red row at the bottom (non-admin), panel title and confirm button"
+ },
+ "parent_settings.add_child_question": {
+  "text": "A criança tem telefone ou tablet próprio?",
+  "who": "parent",
+  "where": "Add-child panel, step 1, grey text"
+ },
+ "parent_settings.has_phone": {
+  "text": "Tem telefone próprio",
+  "who": "parent",
+  "max": 28,
+  "where": "Add-child panel, step 1, option"
+ },
+ "parent_settings.has_phone_sub": {
+  "text": "Associar com código QR ou 6 dígitos",
+  "who": "parent",
+  "where": "Option for a child who has their own phone, grey caption"
+ },
+ "parent_settings.no_phone": {
+  "text": "Não tem telefone",
+  "who": "parent",
+  "max": 28,
+  "where": "Add-child panel, step 1, option"
+ },
+ "parent_settings.no_phone_sub": {
+  "text": "Vai usar o seu telefone",
+  "who": "parent",
+  "where": "Option for a child without a phone, grey caption"
+ },
+ "parent_settings.child_name_label": {
+  "text": "Como chamar a criança?",
+  "who": "parent",
+  "where": "Add-child panel, step 2, label of the name field (max 40 characters)"
+ },
+ "parent_settings.nickname_hint": {
+  "text": "Pode ser só o primeiro nome ou um nome inventado. Não escreva o nome completo.",
+  "who": "parent",
+  "where": "Hint under the child's name field (adding and editing)"
+ },
+ "parent_settings.add_child_no_phone_info": {
+  "text": "A criança vai usar o seu telefone (“Passar para a conta da criança”). Pode adicionar um telefone mais tarde, no perfil da criança.",
+  "who": "parent",
+  "where": "Add-child panel, step 2, grey text"
+ },
+ "parent_settings.back_button": {
+  "text": "Voltar",
+  "who": "parent",
+  "max": 14,
+  "where": "Add-child panel, step 2, back button"
+ },
+ "parent_settings.add_button": {
+  "text": "Adicionar",
+  "who": "parent",
+  "max": 14,
+  "where": "Add-child panel, step 2, main button"
+ },
+ "parent_settings.child_added": {
+  "text": "{name} já faz parte da família.",
+  "who": "parent",
+  "where": "Add-child panel, step 3, name in bold",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.child_added_hint": {
+  "text": "{device_status}. Passe o telefone para a conta da criança para ela poder ver as missões.",
+  "who": "parent",
+  "where": "Add-child panel, step 3, grey text",
+  "vars": [
+   "device_status"
+  ]
+ },
+ "parent_settings.switch_now_button": {
+  "text": "Passar agora",
+  "who": "parent",
+  "max": 24,
+  "where": "Add-child panel, step 3, main button"
+ },
+ "parent_settings.close_button": {
+  "text": "Fechar",
+  "who": "parent",
+  "max": 14,
+  "where": "Panel close button (add child, change login)"
+ },
+ "parent_settings.choose_avatar_button": {
+  "text": "Ou escolher avatar",
+  "who": "parent",
+  "max": 24,
+  "where": "Adult's own profile panel, small button under the photo picker"
+ },
+ "parent_settings.name_label_child": {
+  "text": "Nome",
+  "who": "parent",
+  "max": 16,
+  "where": "Member panel (child), label of the name/nickname field"
+ },
+ "parent_settings.name_label_adult": {
+  "text": "Nome",
+  "who": "parent",
+  "max": 16,
+  "where": "Member panel (adult), label of the name field"
+ },
+ "parent_settings.others_edit_by_admin": {
+  "text": "Só o admin da família pode alterar o perfil dos outros adultos.",
+  "who": "parent",
+  "where": "Panel of another adult (no permissions), grey text"
+ },
+ "parent_settings.add_device_button": {
+  "text": "Adicionar outro dispositivo",
+  "who": "parent",
+  "max": 28,
+  "where": "Child panel, button with a plus"
+ },
+ "parent_settings.add_device_hint": {
+  "text": "Telefone ou tablet. Os outros dispositivos da criança não saem da conta.",
+  "who": "parent",
+  "where": "Child panel, grey text under the button"
+ },
+ "parent_settings.move_confirm": {
+  "text": "Todos os outros dispositivos de {name} vão sair da conta (agora: {devices}). Os pontos, stickers e missões não se perdem.",
+  "who": "parent",
+  "where": "Child panel, red warning box before moving to a new phone",
+  "vars": [
+   "name",
+   "devices"
+  ]
+ },
+ "parent_settings.cancel_button": {
+  "text": "Cancelar",
+  "who": "parent",
+  "max": 14,
+  "where": "Cancel button in Settings panels (transfer, removal, admin role, logout, account deletion)"
+ },
+ "parent_settings.move_button": {
+  "text": "Mudar",
+  "who": "parent",
+  "max": 14,
+  "where": "Child panel, confirm button for the transfer"
+ },
+ "parent_settings.move_to_new_phone": {
+  "text": "Mudar para telefone novo",
+  "who": "parent",
+  "max": 28,
+  "where": "Child panel, button with a phone icon"
+ },
+ "parent_settings.move_hint": {
+  "text": "A criança mantém os pontos, os stickers e o histórico. Todos os outros dispositivos saem da conta.",
+  "who": "parent",
+  "where": "Child panel, grey text under the transfer button"
+ },
+ "parent_settings.password_reset_code": {
+  "text": "Código para nova senha",
+  "who": "parent",
+  "max": 28,
+  "where": "Panel of another adult (seen by the admin), button with a key"
+ },
+ "parent_settings.remove_child_confirm": {
+  "text": "O perfil de {name} vai ser apagado com os pontos, os stickers, o histórico de missões e a foto. Todos os dispositivos saem da conta. Não é possível desfazer.",
+  "who": "parent",
+  "where": "Child panel, red box confirming removal",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.remove_adult_confirm": {
+  "text": "A conta de {name} vai ser apagada (e-mail, senha, foto) e o telefone sai da conta. As missões criadas por essa pessoa passam para a sua conta.",
+  "who": "parent",
+  "where": "Adult panel, red box confirming removal",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.remove_from_family": {
+  "text": "Remover da família",
+  "who": "parent",
+  "max": 24,
+  "where": "Member panel: button with a trash can and the red confirm button"
+ },
+ "parent_settings.switch_info": {
+  "text": "A criança usa o seu telefone e só vê a parte dela. A sua conta continua aberta. Para voltar, toque em “Passar à mãe ou ao pai” no perfil da criança e desbloqueie o telefone (impressão digital, rosto, PIN ou padrão) ou escreva a sua senha.",
+  "who": "parent",
+  "where": "Switch-to-child-account panel, grey description above the list of children"
+ },
+ "parent_settings.avatar_sheet_title": {
+  "text": "Avatar",
+  "who": "parent",
+  "max": 20,
+  "where": "Theme avatar picker panel, title"
+ },
+ "parent_settings.no_avatar_button": {
+  "text": "Sem avatar (foto ou iniciais)",
+  "who": "parent",
+  "max": 36,
+  "where": "Avatar picker panel, button for the avatar photo"
+ },
+ "parent_settings.new_email_label": {
+  "text": "E-mail novo",
+  "who": "parent",
+  "where": "Change-email panel, field label"
+ },
+ "parent_settings.new_password_label": {
+  "text": "Senha nova",
+  "who": "parent",
+  "where": "Change-password panel, field label"
+ },
+ "parent_settings.new_password_hint": {
+  "text": "Pelo menos 8 caracteres. Os outros telefones vão sair da conta.",
+  "who": "parent",
+  "where": "Change-password panel, hint under the field"
+ },
+ "parent_settings.repeat_password_label": {
+  "text": "Repetir a senha nova",
+  "who": "parent",
+  "where": "Change-password panel, field label"
+ },
+ "parent_settings.current_password_label": {
+  "text": "Senha atual",
+  "who": "parent",
+  "where": "Change-email/password panel, field label"
+ },
+ "parent_settings.new_admin_label": {
+  "text": "Quem vai administrar",
+  "who": "parent",
+  "where": "Role-transfer panel, label of the dropdown"
+ },
+ "parent_settings.admin_option": {
+  "text": "{name} ({email})",
+  "who": "parent",
+  "where": "Role-transfer panel, dropdown option (email in brackets only if present)",
+  "vars": [
+   "name",
+   "email"
+  ]
+ },
+ "parent_settings.transfer_admin_warning": {
+  "text": "{name} vai poder alterar os ajustes da família, administrar os adultos e remover membros. A sua conta passa a ser igual à dos outros adultos, e não é possível voltar atrás por conta própria.",
+  "who": "parent",
+  "where": "Role-transfer panel, red warning box",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.this_person": {
+  "text": "Esta pessoa",
+  "who": "parent",
+  "where": "Name placeholder in the role-transfer warning"
+ },
+ "parent_settings.your_password_label": {
+  "text": "A sua senha",
+  "who": "parent",
+  "where": "Role-transfer panel, label of the password field"
+ },
+ "parent_settings.transfer_admin_button": {
+  "text": "Passar administração",
+  "who": "parent",
+  "max": 20,
+  "where": "Role-transfer panel, main button"
+ },
+ "parent_settings.logout_sheet_title": {
+  "text": "Sair da conta?",
+  "who": "parent",
+  "max": 24,
+  "where": "Logout confirmation panel, title"
+ },
+ "parent_settings.logout_info": {
+  "text": "Para voltar, entre de novo com e-mail e senha. As missões, os pontos e as recompensas não mudam.",
+  "who": "parent",
+  "where": "Logout confirmation panel, grey text"
+ },
+ "parent_settings.delete_family_sheet_title": {
+  "text": "Apagar a família toda",
+  "who": "parent",
+  "max": 24,
+  "where": "Removal panel (admin), title"
+ },
+ "parent_settings.delete_family_warning": {
+  "text": "Vai apagar a família “{family_name}” e tudo o que tem: perfis das crianças, missões, pontos, stickers, recompensas, pacotes próprios e fotos, e também as contas de todos os adultos. <strong>A sua conta também vai ser apagada</strong> e não vai poder entrar de novo com este e-mail. Todos os telefones saem da conta.",
+  "who": "parent",
+  "where": "Family removal panel, red warning box (bold fragment)",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.delete_account_warning": {
+  "text": "Vai apagar a sua conta: e-mail, senha, nome e foto. A família e as crianças continuam, e as missões que criou passam para o admin.",
+  "who": "parent",
+  "where": "Account removal panel (non-admin), red warning box"
+ },
+ "parent_settings.cannot_undo": {
+  "text": "Não é possível desfazer.",
+  "who": "parent",
+  "where": "Removal panel, bold sentence at the end of the warning box"
+ },
+ "parent_settings.leave_only_hint": {
+  "text": "Quer só sair e deixar a família? Primeiro passe a administração a outro adulto e depois apague a sua conta.",
+  "who": "parent",
+  "where": "Family removal panel (when other adults exist), grey text"
+ },
+ "parent_settings.type_family_name_label": {
+  "text": "Escreva o nome da família: {family_name}",
+  "who": "parent",
+  "where": "Family removal panel, label of the confirmation field",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.password_label": {
+  "text": "Senha",
+  "who": "parent",
+  "max": 16,
+  "where": "Removal panel, label of the password field"
+ },
+ "parent_rewards.toast_delivered": {
+  "text": "Marcada como entregue.",
+  "who": "parent",
+  "where": "Toast after a reward is marked as handed over"
+ },
+ "parent_rewards.toast_cancelled": {
+  "text": "Cancelado. {name} recebe de volta {points} pts.",
+  "who": "parent",
+  "where": "Toast after a reward redemption is cancelled",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_rewards.toast_restored_visible": {
+  "text": "{reward} voltou à loja.",
+  "who": "parent",
+  "where": "Toast after a used one-time reward is restored (visible)",
+  "vars": [
+   "reward"
+  ]
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "text": "{reward} está disponível de novo (quando a mostrar na loja).",
+  "who": "parent",
+  "where": "Toast after a hidden one-time reward is restored",
+  "vars": [
+   "reward"
+  ]
+ },
+ "parent_rewards.toast_prices_saved": {
+  "text": "Preços guardados.",
+  "who": "parent",
+  "where": "Toast after shop prices are saved"
+ },
+ "parent_rewards.pack_source_own": {
+  "text": "criação própria",
+  "who": "parent",
+  "where": "Default source of a private sticker pack (stored, visible e.g. in licences)"
+ },
+ "parent_rewards.title": {
+  "text": "Recompensas",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Rewards screen, heading"
+ },
+ "parent_rewards.section_to_deliver": {
+  "text": "Para entregar",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the reward requests section; when there are some, the count is appended in parentheses",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_rewards.request_meta": {
+  "text": "{name} · {points} pts · {date}",
+  "who": "parent",
+  "where": "Reward request card, grey text",
+  "vars": [
+   "name",
+   "points",
+   "date"
+  ]
+ },
+ "parent_rewards.cancel_refund_button": {
+  "text": "Devolver pontos",
+  "who": "parent",
+  "max": 16,
+  "where": "Request card, red button (cancels and refunds the points)"
+ },
+ "parent_rewards.delivered_button": {
+  "text": "Entregue",
+  "who": "parent",
+  "max": 16,
+  "where": "Request card, green button with a checkmark"
+ },
+ "parent_rewards.no_requests": {
+  "text": "Não há recompensas para entregar.",
+  "who": "parent",
+  "where": "Empty state of the section of rewards to hand over"
+ },
+ "parent_rewards.section_your_rewards": {
+  "text": "Recompensas da família",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the parents' rewards section"
+ },
+ "parent_rewards.add_button": {
+  "text": "Adicionar",
+  "who": "parent",
+  "max": 10,
+  "where": "Small button with a plus next to the rewards section title"
+ },
+ "parent_rewards.one_time_used": {
+  "text": "uso único · já usada",
+  "who": "parent",
+  "where": "Reward row, grey caption"
+ },
+ "parent_rewards.one_time": {
+  "text": "uso único",
+  "who": "parent",
+  "where": "Reward row, grey caption"
+ },
+ "parent_rewards.savers": {
+  "text": "no cofrinho: {names}",
+  "who": "parent",
+  "where": "Reward row, grey caption: who is saving up for it",
+  "vars": [
+   "names"
+  ]
+ },
+ "parent_rewards.hidden_badge": {
+  "text": "oculta",
+  "who": "parent",
+  "max": 10,
+  "where": "Reward row, badge for a reward not visible in the shop"
+ },
+ "parent_rewards.cost_badge": {
+  "text": "{points} pts",
+  "who": "parent",
+  "where": "Reward row, badge with the cost",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_rewards.restore_button": {
+  "text": "Restaurar",
+  "who": "parent",
+  "max": 12,
+  "where": "Row of a used one-time reward, small button"
+ },
+ "parent_rewards.empty": {
+  "text": "As crianças só veem a prateleira de recompensas depois de adicionar a primeira.",
+  "who": "parent",
+  "where": "Empty state of the rewards list"
+ },
+ "parent_rewards.section_recent": {
+  "text": "Recentes",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the recent redemptions section"
+ },
+ "parent_rewards.recent_row": {
+  "text": "{name}: {reward}",
+  "who": "parent",
+  "where": "Recent redemption row",
+  "vars": [
+   "name",
+   "reward"
+  ]
+ },
+ "parent_rewards.status_delivered": {
+  "text": "entregue",
+  "who": "parent",
+  "max": 12,
+  "where": "Status badge of a recent redemption"
+ },
+ "parent_rewards.status_cancelled": {
+  "text": "cancelada",
+  "who": "parent",
+  "max": 12,
+  "where": "Status badge of a recent redemption"
+ },
+ "parent_rewards.section_prices": {
+  "text": "Preços na loja (stickers, avatares, molduras)",
+  "who": "parent",
+  "where": "Title of the item price form section"
+ },
+ "parent_rewards.price_common": {
+  "text": "Comum",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label (common rarity)"
+ },
+ "parent_rewards.price_rare": {
+  "text": "Raro",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label"
+ },
+ "parent_rewards.price_legendary": {
+  "text": "Lendário",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label"
+ },
+ "parent_rewards.save_prices_button": {
+  "text": "Guardar preços",
+  "who": "parent",
+  "max": 16,
+  "where": "Price form, button"
+ },
+ "parent_rewards.section_packs": {
+  "text": "Pacotes de stickers",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the sticker packs section"
+ },
+ "parent_rewards.custom_pack": {
+  "text": "Pacote próprio",
+  "who": "parent",
+  "max": 20,
+  "where": "Small button with a plus (when custom packs are enabled) and the title of the pack-creation panel"
+ },
+ "parent_rewards.pack_meta": {
+  "text": "{count} un. · {license}{built_in}",
+  "who": "parent",
+  "where": "Pack row, grey caption",
+  "vars": [
+   "count",
+   "license",
+   "built_in"
+  ]
+ },
+ "parent_rewards.license_private": {
+  "text": "privada",
+  "who": "parent",
+  "where": "Pack row, licence of a private pack"
+ },
+ "parent_rewards.built_in_suffix": {
+  "text": " · incluído",
+  "who": "parent",
+  "where": "Pack row, note for a built-in pack"
+ },
+ "parent_rewards.pack_enabled_aria": {
+  "text": "Ativado",
+  "who": "parent",
+  "where": "aria-label of the toggle that enables a pack"
+ },
+ "parent_rewards.licenses_link": {
+  "text": "Licenças das imagens",
+  "who": "parent",
+  "max": 20,
+  "where": "Small link-style button under the pack list"
+ },
+ "parent_rewards.edit_reward_title": {
+  "text": "Editar recompensa",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward edit panel, title"
+ },
+ "parent_rewards.new_reward_title": {
+  "text": "Nova recompensa",
+  "who": "parent",
+  "max": 24,
+  "where": "New reward panel, title"
+ },
+ "parent_rewards.name_label": {
+  "text": "Nome",
+  "who": "parent",
+  "max": 16,
+  "where": "Name field label (reward panel and pack panel)"
+ },
+ "parent_rewards.reward_name_placeholder": {
+  "text": "ex.: Uma hora de jogos",
+  "who": "parent",
+  "where": "Reward panel, placeholder of the name field"
+ },
+ "parent_rewards.cost_label": {
+  "text": "Custo em pontos",
+  "who": "parent",
+  "where": "Reward panel, field label"
+ },
+ "parent_rewards.cost_hint": {
+  "text": "Um dia de missões costuma dar uns 30 pontos.",
+  "who": "parent",
+  "where": "Reward panel, hint under the cost field"
+ },
+ "parent_rewards.kind_label": {
+  "text": "Tipo de recompensa",
+  "who": "parent",
+  "where": "Reward panel, toggle label"
+ },
+ "parent_rewards.kind_permanent": {
+  "text": "Permanente",
+  "who": "parent",
+  "max": 14,
+  "where": "Reward panel, segmented control option"
+ },
+ "parent_rewards.kind_one_time": {
+  "text": "Uso único",
+  "who": "parent",
+  "max": 14,
+  "where": "Reward panel, segmented control option"
+ },
+ "parent_rewards.one_time_hint": {
+  "text": "Sai da loja quando uma criança a escolher (ex.: ida ao cinema). Volta se cancelar e devolver os pontos.",
+  "who": "parent",
+  "where": "Reward panel, hint for a one-time reward"
+ },
+ "parent_rewards.permanent_hint": {
+  "text": "A criança pode escolhê-la várias vezes, ex.: 30 minutos de tablet por 100 pts.",
+  "who": "parent",
+  "where": "Reward panel, hint for a permanent reward"
+ },
+ "parent_rewards.visible_in_shop": {
+  "text": "Visível na loja",
+  "who": "parent",
+  "where": "Reward panel, checkbox label"
+ },
+ "parent_rewards.savers_warning_delete": {
+  "text": "{savers_note} Se a apagar, deixa de ser possível quebrar o cofrinho para esta recompensa. Os pontos guardados não se perdem: a criança escolhe outra meta ou tira os pontos.",
+  "who": "parent",
+  "where": "Reward panel, yellow warning box before deleting a reward someone is saving up for",
+  "vars": [
+   "savers_note"
+  ]
+ },
+ "parent_rewards.savers_warning_hide": {
+  "text": "{savers_note} Se a ocultar, deixa de ser possível quebrar o cofrinho para esta recompensa. Os pontos guardados não se perdem: a criança escolhe outra meta ou tira os pontos.",
+  "who": "parent",
+  "where": "Reward panel, yellow warning box when hiding a reward someone is saving up for",
+  "vars": [
+   "savers_note"
+  ]
+ },
+ "parent_rewards.save_button": {
+  "text": "Guardar",
+  "who": "parent",
+  "max": 16,
+  "where": "Reward panel, main button"
+ },
+ "parent_rewards.delete_anyway_button": {
+  "text": "Apagar mesmo assim",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward panel, delete button after the warning"
+ },
+ "parent_rewards.delete_reward_button": {
+  "text": "Apagar recompensa",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward panel, red text button"
+ },
+ "parent_rewards.pack_name_placeholder": {
+  "text": "ex.: Desenhos da Ana",
+  "who": "parent",
+  "where": "Custom pack panel, placeholder of the name field"
+ },
+ "parent_rewards.license_label": {
+  "text": "Licença",
+  "who": "parent",
+  "where": "Custom pack panel, label of the dropdown"
+ },
+ "parent_rewards.license_opt_private": {
+  "text": "Privada (desenhos e fotos próprios)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_cc0": {
+  "text": "CC0 (domínio público)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_cc_by": {
+  "text": "CC BY 4.0 (é preciso indicar o autor)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_other": {
+  "text": "Outra",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option (the other options are an untranslated licence name)"
+ },
+ "parent_rewards.source_label": {
+  "text": "Fonte (link)",
+  "who": "parent",
+  "where": "Custom pack panel, field label"
+ },
+ "parent_rewards.attribution_label": {
+  "text": "Crédito do autor",
+  "who": "parent",
+  "where": "Custom pack panel, field label"
+ },
+ "parent_rewards.create_pack_button": {
+  "text": "Criar e adicionar imagens",
+  "who": "parent",
+  "max": 28,
+  "where": "Custom pack panel, main button"
+ },
+ "parent_pack.err_pick_images": {
+  "text": "Escolha as imagens.",
+  "who": "parent",
+  "where": "Image upload form, validation error"
+ },
+ "parent_pack.err_album_name": {
+  "text": "Escreva o nome do álbum.",
+  "who": "parent",
+  "where": "Image upload form, validation error"
+ },
+ "parent_pack.upload_progress": {
+  "text": "Envio {current} de {total}…",
+  "who": "parent",
+  "where": "Image upload form, upload progress",
+  "vars": [
+   "current",
+   "total"
+  ]
+ },
+ "parent_pack.default_sticker_name": {
+  "text": "Sticker",
+  "who": "parent",
+  "max": 20,
+  "where": "Default sticker name when the file name is empty (stored and visible)"
+ },
+ "parent_pack.upload_file_error": {
+  "text": "{file}: {error}",
+  "who": "parent",
+  "where": "Image upload form, error for a specific file",
+  "vars": [
+   "file",
+   "error"
+  ]
+ },
+ "parent_pack.upload_done": {
+  "text": "{done} de {total} adicionadas.",
+  "who": "parent",
+  "where": "Image upload form, summary after upload",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "parent_pack.fallback_title": {
+  "text": "Pacote",
+  "who": "parent",
+  "max": 28,
+  "where": "Sticker pack screen, heading before the name has loaded"
+ },
+ "parent_pack.info_line": {
+  "text": "Licença: {license} · fonte: {source}{attribution}{built_in}",
+  "who": "parent",
+  "where": "Pack screen, grey description under the heading",
+  "vars": [
+   "license",
+   "source",
+   "attribution",
+   "built_in"
+  ]
+ },
+ "parent_pack.license_private": {
+  "text": "privada",
+  "who": "parent",
+  "where": "Pack screen, name of the private licence"
+ },
+ "parent_pack.built_in_suffix": {
+  "text": " · pacote incluído (só pode ser ativado ou desativado)",
+  "who": "parent",
+  "where": "Pack screen, note for a built-in pack"
+ },
+ "parent_pack.add_images_heading": {
+  "text": "Adicionar imagens",
+  "who": "parent",
+  "max": 28,
+  "where": "Pack screen, heading of the form card"
+ },
+ "parent_pack.album_label": {
+  "text": "Álbum",
+  "who": "parent",
+  "max": 16,
+  "where": "Album name field label (form and edit panel)"
+ },
+ "parent_pack.album_placeholder": {
+  "text": "ex.: Os nossos animais",
+  "who": "parent",
+  "where": "Image upload form, placeholder of the album field"
+ },
+ "parent_pack.kind_label": {
+  "text": "Tipo",
+  "who": "parent",
+  "max": 16,
+  "where": "Image upload form, label of the dropdown"
+ },
+ "parent_pack.kind_stickers": {
+  "text": "Stickers",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.kind_avatars": {
+  "text": "Avatares",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.kind_frames": {
+  "text": "Molduras",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.rarity_label": {
+  "text": "Raridade",
+  "who": "parent",
+  "max": 16,
+  "where": "Image upload form, toggle label (options from lib/rarity RARITY_LABEL)"
+ },
+ "parent_pack.availability_label": {
+  "text": "Como se ganha",
+  "who": "parent",
+  "where": "Image upload form, dropdown label (stickers only)"
+ },
+ "parent_pack.avail_drop": {
+  "text": "Só em pacotes",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option (form and edit panel)"
+ },
+ "parent_pack.avail_shop": {
+  "text": "Só na loja",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option"
+ },
+ "parent_pack.avail_both": {
+  "text": "Pacotes e loja",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option"
+ },
+ "parent_pack.upload_hint": {
+  "text": "Imagens até 512 KB: PNG, WebP, JPG ou SVG. O nome de cada imagem passa a ser o nome do sticker.",
+  "who": "parent",
+  "where": "Image upload form, grey hint"
+ },
+ "parent_pack.send_button": {
+  "text": "Enviar",
+  "who": "parent",
+  "max": 14,
+  "where": "Image upload form, button"
+ },
+ "parent_pack.item_meta_drop": {
+  "text": "{kind} · pacotes",
+  "who": "parent",
+  "where": "Item tile, grey caption (available only from the draw)",
+  "vars": [
+   "kind"
+  ]
+ },
+ "parent_pack.item_meta_price": {
+  "text": "{kind} · {price} pts",
+  "who": "parent",
+  "where": "Item tile, grey caption with the price",
+  "vars": [
+   "kind",
+   "price"
+  ]
+ },
+ "parent_pack.empty": {
+  "text": "Este pacote está vazio.",
+  "who": "parent",
+  "where": "Pack screen, empty state"
+ },
+ "parent_pack.edit_sheet_title": {
+  "text": "Editar",
+  "who": "parent",
+  "max": 20,
+  "where": "Item edit panel, title"
+ },
+ "parent_pack.name_label": {
+  "text": "Nome",
+  "who": "parent",
+  "max": 16,
+  "where": "Item edit panel, field label"
+ },
+ "parent_pack.save_button": {
+  "text": "Guardar",
+  "who": "parent",
+  "max": 16,
+  "where": "Item edit panel, main button"
+ },
+ "parent_pack.remove_button": {
+  "text": "Tirar do pacote",
+  "who": "parent",
+  "max": 24,
+  "where": "Item edit panel, red text button"
+ },
+ "parent_kid.err_bonus_amount": {
+  "text": "Escreva um número de pontos de 1 a {max}.",
+  "who": "parent",
+  "where": "Give-points panel, validation error",
+  "vars": [
+   "max"
+  ]
+ },
+ "parent_kid.err_bonus_reason": {
+  "text": "Escreva o motivo dos pontos.",
+  "who": "parent",
+  "where": "Give-points panel, validation error"
+ },
+ "parent_kid.toast_bonus": {
+  "text": "{name}: +{points} pts",
+  "who": "parent",
+  "where": "Toast after bonus points are awarded",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_kid.status_approved": {
+  "text": "Feita",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, green status badge"
+ },
+ "parent_kid.status_reported": {
+  "text": "Para aprovar",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission history, yellow status badge"
+ },
+ "parent_kid.status_rejected": {
+  "text": "Devolvida",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, red status badge"
+ },
+ "parent_kid.status_missed": {
+  "text": "Não feita",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, red status badge"
+ },
+ "parent_kid.status_closed": {
+  "text": "Feita por outra criança",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission history, grey badge (a shared mission was done by a sibling)"
+ },
+ "parent_kid.fallback_title": {
+  "text": "Criança",
+  "who": "parent",
+  "max": 20,
+  "where": "Child details screen, heading before the name has loaded; also used instead of the name in the bonus hint"
+ },
+ "parent_kid.stat_balance": {
+  "text": "saldo",
+  "who": "parent",
+  "max": 14,
+  "where": "Child stats card, caption under a number"
+ },
+ "parent_kid.stat_earned_total": {
+  "text": "ganhos no total",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_streak": {
+  "text": "sequência (dias)",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_longest": {
+  "text": "a mais longa",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number (longest streak)"
+ },
+ "parent_kid.stat_on_time_value": {
+  "text": "{percent}%",
+  "who": "parent",
+  "where": "Stats card, percentage of missions done on time (a dash when there is no data)",
+  "vars": [
+   "percent"
+  ]
+ },
+ "parent_kid.stat_on_time": {
+  "text": "no prazo (30 dias)",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_stickers": {
+  "text": "stickers",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under the owned/total figure"
+ },
+ "parent_kid.shield_saved_on": {
+  "text": "O escudo salvou a sequência: {dates}.",
+  "who": "parent",
+  "where": "Stats card, info about shields (grey text)",
+  "vars": [
+   "dates"
+  ]
+ },
+ "parent_kid.shield_not_used": {
+  "text": "O escudo ainda não foi usado.",
+  "who": "parent",
+  "where": "Stats card, info about shields"
+ },
+ "parent_kid.shield_explainer": {
+  "text": "A cada 7 dias sem falhas, a criança ganha um escudo (no máximo 2). Só protege a sequência: a missão continua atrasada e esse dia não conta para o pacote de stickers.",
+  "who": "parent",
+  "where": "Stats card, shield explanation (one of the two sentences above)"
+ },
+ "parent_kid.give_points": {
+  "text": "Dar pontos",
+  "who": "parent",
+  "max": 20,
+  "where": "Button with a plus on the child screen and the panel title"
+ },
+ "parent_kid.tab_tasks": {
+  "text": "Missões (30 dias)",
+  "who": "parent",
+  "max": 18,
+  "where": "Segmented control (tabs) of the history"
+ },
+ "parent_kid.tab_points": {
+  "text": "Pontos",
+  "who": "parent",
+  "max": 18,
+  "where": "Segmented control (tabs) of the history"
+ },
+ "parent_kid.shield_badge": {
+  "text": "Salva pelo escudo",
+  "who": "parent",
+  "max": 26,
+  "where": "Mission history, badge with a shield next to the date"
+ },
+ "parent_kid.reported_late": {
+  "text": "enviada com atraso",
+  "who": "parent",
+  "where": "Mission history, grey caption under the title"
+ },
+ "parent_kid.history_empty": {
+  "text": "Sem histórico nos últimos 30 dias.",
+  "who": "parent",
+  "where": "Missions tab, empty state"
+ },
+ "parent_kid.ledger_empty": {
+  "text": "Ainda não há movimentos.",
+  "who": "parent",
+  "where": "Points tab, empty state"
+ },
+ "parent_kid.bonus_amount_label": {
+  "text": "Quantos pontos?",
+  "who": "parent",
+  "where": "Give-points panel, field label (chips for quick amounts and a number field)"
+ },
+ "parent_kid.bonus_amount_placeholder": {
+  "text": "ou escreva um número",
+  "who": "parent",
+  "max": 20,
+  "where": "Give-points panel, placeholder of the number field"
+ },
+ "parent_kid.bonus_amount_hint": {
+  "text": "De 1 a {max}. Só é possível dar pontos, não tirar.",
+  "who": "parent",
+  "where": "Give-points panel, hint",
+  "vars": [
+   "max"
+  ]
+ },
+ "parent_kid.bonus_reason_label": {
+  "text": "Motivo",
+  "who": "parent",
+  "where": "Give-points panel, label of the reason field"
+ },
+ "parent_kid.bonus_reason_placeholder": {
+  "text": "ex.: ajudou a avó",
+  "who": "parent",
+  "where": "Give-points panel, placeholder of the reason field"
+ },
+ "parent_kid.bonus_reason_hint": {
+  "text": "{name} vai ver isto no histórico de pontos.",
+  "who": "parent",
+  "where": "Give-points panel, hint under the reason field",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_kid.next_button": {
+  "text": "Continuar",
+  "who": "parent",
+  "max": 14,
+  "where": "Give-points panel, button that moves to the confirmation step"
+ },
+ "parent_kid.bonus_summary": {
+  "text": "{name} recebe +{points} pts",
+  "who": "parent",
+  "where": "Give-points panel, summary (large text, name and points in bold)",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_kid.bonus_summary_reason": {
+  "text": "motivo: {reason}",
+  "who": "parent",
+  "where": "Give-points panel, summary: the reason",
+  "vars": [
+   "reason"
+  ]
+ },
+ "parent_kid.bonus_confirm_button": {
+  "text": "Sim, dar +{points} pts",
+  "who": "parent",
+  "max": 24,
+  "where": "Give-points panel, green confirm button",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_kid.bonus_back_button": {
+  "text": "Voltar e corrigir",
+  "who": "parent",
+  "max": 24,
+  "where": "Give-points panel, button back to the form"
+ },
+ "child_points.title": {
+  "text": "Pontos",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Points screen, heading"
+ },
+ "child_points.balance_you_have": {
+  "text": "No total",
+  "who": "child",
+  "max": 12,
+  "where": "Balance card, small caption above the large number"
+ },
+ "child_points.balance_unit": {
+  "plural": {
+   "one": "ponto",
+   "many": "pontos",
+   "other": "pontos"
+  },
+  "who": "child",
+  "max": 20,
+  "where": "Balance card, caption under the large points number (the number itself is separate, in a larger font)",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_points.to_shop_button": {
+  "text": "Ir à loja",
+  "who": "child",
+  "max": 16,
+  "where": "Balance card, button with a shop icon"
+ },
+ "child_points.streak_days_in_row": {
+  "plural": {
+   "one": "dia seguido",
+   "many": "dias seguidos",
+   "other": "dias seguidos"
+  },
+  "who": "child",
+  "max": 18,
+  "where": "Streak tile, caption under the number of days (flame)",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_points.longest_streak": {
+  "text": "maior sequência",
+  "who": "child",
+  "max": 18,
+  "where": "Trophy tile, caption under the number"
+ },
+ "child_points.next_pack_title": {
+  "text": "Pacote de stickers: {days} seguidos",
+  "who": "child",
+  "where": "Next-pack card, bold heading",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.next_pack_progress_legendary": {
+  "text": "Mais {days} sem falhas e vêm aí 3 stickers, um deles lendário!",
+  "who": "child",
+  "where": "Next-pack card, grey text (pack with a legendary sticker)",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.next_pack_progress_rare": {
+  "text": "Mais {days} sem falhas e vêm aí 3 stickers, um deles raro!",
+  "who": "child",
+  "where": "Next-pack card, grey text (pack with a rare sticker)",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.streak_rule": {
+  "text": "A sequência cresce quando todas as missões do dia são feitas a tempo.",
+  "who": "child",
+  "where": "Next-pack card, grey text"
+ },
+ "child_points.shield_rule": {
+  "text": "A cada {days} sem falhas, vem um escudo novo (no máximo {max}). Se algo falhar, o escudo salva a sequência, mas esse dia não aproxima o pacote.",
+  "who": "child",
+  "where": "Next-pack card, grey text about shields",
+  "vars": [
+   "days",
+   "max"
+  ]
+ },
+ "child_points.history_heading": {
+  "text": "Histórico",
+  "who": "child",
+  "max": 30,
+  "where": "Points screen, title of the points history section"
+ },
+ "child_points.history_empty": {
+  "text": "Os pontos ganhos aparecem aqui.",
+  "who": "child",
+  "where": "Points screen, empty history"
+ },
+ "child_today.toast_queued": {
+  "text": "Guardado! Vai ser enviado quando a internet voltar.",
+  "who": "child",
+  "where": "Toast after a mission is submitted while offline"
+ },
+ "child_today.toast_reported": {
+  "text": "Boa! Enviada para aprovação.",
+  "who": "child",
+  "where": "Toast after a mission is submitted"
+ },
+ "child_today.profile_aria": {
+  "text": "O meu perfil",
+  "who": "child",
+  "where": "aria-label of the avatar in the header (link to the profile)"
+ },
+ "child_today.greeting": {
+  "text": "Olá, {name}!",
+  "who": "child",
+  "where": "Child's Today screen, large greeting in the header",
+  "vars": [
+   "name"
+  ]
+ },
+ "child_today.offline_info": {
+  "text": "Sem internet. O “Consegui!” fica guardado neste telefone e é enviado depois.",
+  "who": "child",
+  "where": "Info box shown when offline"
+ },
+ "child_today.progress_aria": {
+  "text": "{done} de {total} feitas",
+  "who": "child",
+  "where": "aria-label of the day progress bar",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "child_today.progress_label": {
+  "text": "{done} de {total}",
+  "who": "child",
+  "max": 10,
+  "where": "Text next to the day progress bar",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "child_today.section_overdue": {
+  "text": "Atrasadas",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, red section title"
+ },
+ "child_today.section_catch_up": {
+  "text": "Dos dias anteriores",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, title of the section of missions added later for a past day"
+ },
+ "child_today.section_today": {
+  "text": "Para hoje",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, section title"
+ },
+ "child_today.empty": {
+  "text": "Hoje não há missões. Dia livre!",
+  "who": "child",
+  "where": "Child's Today screen, empty state with a party icon"
+ },
+ "child_shop.redeemed_one_parent": {
+  "text": "Escolhida! A mãe ou o pai já recebeu um aviso.",
+  "who": "child",
+  "where": "Reward purchase panel, green message after choosing (one parent in the family)"
+ },
+ "child_shop.redeemed_parents": {
+  "text": "Escolhida! Os pais já receberam um aviso.",
+  "who": "child",
+  "where": "Reward purchase panel, green message after choosing (several parents)"
+ },
+ "child_shop.bought_item": {
+  "text": "Já está na coleção! Para usar, é só ir ao Perfil.",
+  "who": "child",
+  "where": "Avatar/frame purchase panel, green message after buying"
+ },
+ "child_shop.title": {
+  "text": "Loja",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Shop screen, heading (balance with a star next to it)"
+ },
+ "child_shop.section_pending": {
+  "text": "Para receber",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, title of the section of chosen rewards waiting for a parent"
+ },
+ "child_shop.pending_badge": {
+  "text": "pendente",
+  "who": "child",
+  "max": 10,
+  "where": "Row of a waiting reward, yellow badge"
+ },
+ "child_shop.section_rewards": {
+  "text": "Recompensas dos pais",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, section title"
+ },
+ "child_shop.one_time_badge": {
+  "text": "só uma vez",
+  "who": "child",
+  "max": 14,
+  "where": "Reward tile, badge"
+ },
+ "child_shop.price": {
+  "text": "{points} pts",
+  "who": "child",
+  "max": 8,
+  "where": "Price on a reward/item tile",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_shop.section_digital": {
+  "text": "Coisas digitais",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, title of the section of stickers/avatars/frames"
+ },
+ "child_shop.tab_stickers": {
+  "text": "Stickers",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.tab_avatars": {
+  "text": "Avatares",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.tab_frames": {
+  "text": "Molduras",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.item_aria": {
+  "plural": {
+   "one": "{name}, {count} ponto",
+   "many": "{name}, {count} pontos",
+   "other": "{name}, {count} pontos"
+  },
+  "who": "child",
+  "where": "aria-label of an item tile in the shop",
+  "vars": [
+   "name",
+   "count"
+  ]
+ },
+ "child_shop.owned": {
+  "text": "Já é seu ✓",
+  "who": "child",
+  "max": 10,
+  "where": "Tile of an owned item, shown instead of the price"
+ },
+ "child_shop.show_all": {
+  "text": "Ver todos ({count})",
+  "who": "child",
+  "max": 24,
+  "where": "Small button under the album, expands the list",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_shop.empty": {
+  "text": "Por agora não há nada aqui.",
+  "who": "child",
+  "where": "Empty state of a shop tab"
+ },
+ "child_shop.sheet_reward_title": {
+  "text": "Recompensa",
+  "who": "child",
+  "max": 20,
+  "where": "Reward purchase confirmation panel, title (for items: the item kind from lib/rarity KIND_LABEL)"
+ },
+ "child_shop.one_time_info": {
+  "text": "Só uma vez: depois de escolhida, sai da loja.",
+  "who": "child",
+  "where": "One-time reward panel, grey text"
+ },
+ "child_shop.super_button": {
+  "text": "Boa!",
+  "who": "child",
+  "max": 14,
+  "where": "Purchase panel after success, close button"
+ },
+ "child_shop.cost_line": {
+  "text": "Custa {cost} pts · saldo: {balance}",
+  "who": "child",
+  "where": "Purchase panel, line with the cost (cost in bold) and the balance",
+  "vars": [
+   "cost",
+   "balance"
+  ]
+ },
+ "child_shop.missing_points": {
+  "plural": {
+   "one": "Falta {count} ponto. Vamos fazer mais algumas missões!",
+   "many": "Faltam {count} pontos. Vamos fazer mais algumas missões!",
+   "other": "Faltam {count} pontos. Vamos fazer mais algumas missões!"
+  },
+  "who": "child",
+  "where": "Purchase panel, grey text when points are missing",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_shop.choose_button": {
+  "text": "Quero esta!",
+  "who": "child",
+  "max": 16,
+  "where": "Purchase panel for a parents' reward, main button (also disabled when points are missing)"
+ },
+ "child_shop.buy_button": {
+  "text": "Quero!",
+  "who": "child",
+  "max": 16,
+  "where": "Purchase panel for a digital item, main button (also disabled when points are missing)"
+ },
+ "child_shop.to_piggy_button": {
+  "text": "Ir ao cofrinho",
+  "who": "child",
+  "max": 20,
+  "where": "Purchase panel, button with a piggy bank icon, when it is already the piggy bank goal"
+ },
+ "child_shop.save_in_piggy_button": {
+  "text": "Guardar no cofrinho",
+  "who": "child",
+  "max": 24,
+  "where": "Purchase panel, button with a piggy bank icon (sets the piggy bank goal)"
+ },
+ "child_shop.replace_goal": {
+  "text": "Substitui a meta atual do cofrinho: {goal}.",
+  "who": "child",
+  "where": "Purchase panel, grey text when the piggy bank has a different goal",
+  "vars": [
+   "goal"
+  ]
+ },
+ "child_shop.replace_goal_overflow": {
+  "text": "O cofrinho fica cheio e {points} pts voltam para o saldo.",
+  "who": "child",
+  "where": "Purchase panel, note when the saved points exceed the new goal",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_shop.replace_goal_keep": {
+  "text": "Os pontos guardados não se perdem.",
+  "who": "child",
+  "where": "Purchase panel, note when the saved points fit within the new goal"
+ },
+ "child_piggy.title": {
+  "text": "Cofrinho",
+  "who": "child",
+  "max": 24,
+  "where": "Piggy bank screen, heading with a back button (balance with a star next to it)"
+ },
+ "child_piggy.inside": {
+  "text": "No cofrinho: {points} pts",
+  "who": "child",
+  "where": "Under the piggy bank image, how many points are in it (bold number)",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.intro_title": {
+  "text": "Vamos poupar para quê?",
+  "who": "child",
+  "max": 30,
+  "where": "Introduction card (no goal), heading"
+ },
+ "child_piggy.intro_text": {
+  "text": "Escolha uma recompensa dos pais, ou um sticker, avatar ou moldura da loja, e vá pondo pontos no cofrinho. Com o valor completo, o cofrinho pode ser quebrado: vem o que escolheu e ainda <strong>um extra de 10%</strong>!",
+  "who": "child",
+  "where": "Introduction card, description of the rules"
+ },
+ "child_piggy.min_goal": {
+  "text": "A meta deve custar pelo menos {points} pts.",
+  "who": "child",
+  "where": "Introduction card, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.choose_goal": {
+  "text": "Escolher meta",
+  "who": "child",
+  "max": 20,
+  "where": "Button in the introduction card and the title of the goal picker panel"
+ },
+ "child_piggy.goal_label": {
+  "text": "Meta",
+  "who": "child",
+  "max": 10,
+  "where": "Goal card, small caption above the goal name"
+ },
+ "child_piggy.points_value": {
+  "text": "{points} pts",
+  "who": "child",
+  "max": 8,
+  "where": "Cost of the goal on the goal card and in the goal list",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.goal_gone_warning": {
+  "text": "Esta recompensa já não está na loja. Os {points} pts estão seguros: escolha outra meta ou tire os pontos.",
+  "who": "child",
+  "where": "Goal card, yellow box when the goal has disappeared from the shop",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.choose_new_goal_button": {
+  "text": "Escolher nova meta",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card (goal gone), main button"
+ },
+ "child_piggy.take_points_button": {
+  "text": "Tirar os pontos",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card (goal gone), button"
+ },
+ "child_piggy.progress_nums": {
+  "text": "{saved} / {cost} pts",
+  "who": "child",
+  "where": "Goal card, under the progress bar",
+  "vars": [
+   "saved",
+   "cost"
+  ]
+ },
+ "child_piggy.ready": {
+  "text": "Completo! Vamos quebrar o cofrinho: a meta é sua e ainda vem <strong>+{bonus} pts de extra</strong>.",
+  "who": "child",
+  "where": "Goal card after the full amount is saved",
+  "vars": [
+   "bonus"
+  ]
+ },
+ "child_piggy.smash_button": {
+  "text": "🔨 Quebrar o cofrinho!",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card after saving is complete, large button with a hammer"
+ },
+ "child_piggy.missing_explainer": {
+  "plural": {
+   "one": "Falta {count} ponto. A cada quarto da meta, uma moeda dourada fica acesa. O extra de +{bonus} pts chega quando o cofrinho for quebrado; se tirar pontos, as moedas ficam apagadas.",
+   "many": "Faltam {count} pontos. A cada quarto da meta, uma moeda dourada fica acesa. O extra de +{bonus} pts chega quando o cofrinho for quebrado; se tirar pontos, as moedas ficam apagadas.",
+   "other": "Faltam {count} pontos. A cada quarto da meta, uma moeda dourada fica acesa. O extra de +{bonus} pts chega quando o cofrinho for quebrado; se tirar pontos, as moedas ficam apagadas."
+  },
+  "who": "child",
+  "where": "Goal card, grey text under the progress bar",
+  "vars": [
+   "count",
+   "bonus"
+  ]
+ },
+ "child_piggy.put_in_button": {
+  "text": "Pôr pontos",
+  "who": "child",
+  "max": 12,
+  "where": "Goal card, main button (half width)"
+ },
+ "child_piggy.take_out_button": {
+  "text": "Tirar pontos",
+  "who": "child",
+  "max": 12,
+  "where": "Goal card, second button (half width)"
+ },
+ "child_piggy.no_balance_hint": {
+  "text": "Com missões feitas, há pontos para pôr no cofrinho.",
+  "who": "child",
+  "where": "Goal card, grey text when the balance is zero"
+ },
+ "child_piggy.take_out_points_button": {
+  "text": "Tirar pontos",
+  "who": "child",
+  "max": 20,
+  "where": "Goal card after saving is complete, small button"
+ },
+ "child_piggy.change_goal_button": {
+  "text": "Mudar meta",
+  "who": "child",
+  "max": 20,
+  "where": "Goal card, small button"
+ },
+ "child_piggy.goal_change_keeps_points": {
+  "text": "Os pontos no cofrinho ({points}) não se perdem quando a meta muda. Se a meta nova custar menos, o resto volta para o saldo.",
+  "who": "child",
+  "where": "Goal picker panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.no_goals": {
+  "text": "Ainda não há recompensas de pelo menos {points} pts. Vamos pedir uma à mãe ou ao pai!",
+  "who": "child",
+  "where": "Goal picker panel, empty state",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.goal_current": {
+  "text": "atual",
+  "who": "child",
+  "max": 8,
+  "where": "Goal list, shown instead of the price for the current goal"
+ },
+ "child_piggy.pick_sticker_button": {
+  "text": "Ou escolher sticker, avatar ou moldura",
+  "who": "child",
+  "max": 40,
+  "where": "Goal picker panel, button leading to the albums in the shop"
+ },
+ "child_piggy.put_in_title": {
+  "text": "Pôr no cofrinho",
+  "who": "child",
+  "max": 24,
+  "where": "Add-points-to-piggy-bank panel, title"
+ },
+ "child_piggy.take_out_title": {
+  "text": "Tirar do cofrinho",
+  "who": "child",
+  "max": 24,
+  "where": "Take-points-out panel, title"
+ },
+ "child_piggy.put_in_info": {
+  "text": "Saldo: {balance} pts · faltam {missing} pts para a meta",
+  "who": "child",
+  "where": "Add panel, grey text",
+  "vars": [
+   "balance",
+   "missing"
+  ]
+ },
+ "child_piggy.take_out_info": {
+  "text": "No cofrinho: {points} pts. Os pontos tirados voltam para o saldo e o extra fica menor.",
+  "who": "child",
+  "where": "Take-out panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.amount_all": {
+  "text": "Tudo ({points})",
+  "who": "child",
+  "max": 16,
+  "where": "Amount chip: the maximum amount (the other chips are plain numbers)",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.put_in_submit": {
+  "text": "Pôr {points} pts",
+  "who": "child",
+  "max": 20,
+  "where": "Add panel, main button",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_out_submit": {
+  "text": "Tirar {points} pts",
+  "who": "child",
+  "max": 20,
+  "where": "Take-out panel, main button",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_all_title": {
+  "text": "Tirar os pontos?",
+  "who": "child",
+  "max": 24,
+  "where": "Take-all-points panel, title"
+ },
+ "child_piggy.take_all_info": {
+  "text": "Os {points} pts voltam todos para o saldo, sem extra. Depois dá para escolher outra meta.",
+  "who": "child",
+  "where": "Take-points panel, text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_all_button": {
+  "text": "Tirar os pontos",
+  "who": "child",
+  "max": 24,
+  "where": "Take-points panel, main button"
+ },
+ "child_profile.change_look_aria": {
+  "text": "Mudar o visual",
+  "who": "child",
+  "where": "aria-label of the large avatar in the profile (opens the avatar and frame picker)"
+ },
+ "child_profile.favorite_album_label": {
+  "text": "Álbum favorito: ",
+  "who": "child",
+  "where": "Label passed to the favourite-album cover next to the avatar (AlbumBook label)"
+ },
+ "child_profile.name_button": {
+  "text": "Nome",
+  "who": "child",
+  "max": 12,
+  "where": "Small button with a pencil under the name; title of the rename panel"
+ },
+ "child_profile.avatar_frame": {
+  "text": "Avatar e moldura",
+  "who": "child",
+  "max": 20,
+  "where": "Small button under the name and the title of the appearance panel"
+ },
+ "child_profile.app_look_button": {
+  "text": "Aparência",
+  "who": "child",
+  "max": 24,
+  "where": "Small button with a palette (leads to themes)"
+ },
+ "child_profile.my_collection": {
+  "text": "A minha coleção",
+  "who": "child",
+  "max": 30,
+  "where": "Title of the sticker collection section"
+ },
+ "child_profile.collection_count": {
+  "text": "{owned} de {total}",
+  "who": "child",
+  "max": 12,
+  "where": "Badge next to the collection title",
+  "vars": [
+   "owned",
+   "total"
+  ]
+ },
+ "child_profile.homes_heading": {
+  "text": "Casas",
+  "who": "child",
+  "max": 30,
+  "where": "Title of the section of homes (families) on this phone"
+ },
+ "child_profile.home_active": {
+  "text": "Agora aqui",
+  "who": "child",
+  "where": "Home row, grey caption (active home), followed by a separator and the name"
+ },
+ "child_profile.home_switching": {
+  "text": "Um momento…",
+  "who": "child",
+  "where": "Home row, grey caption while switching"
+ },
+ "child_profile.home_tap_to_switch": {
+  "text": "Tocar para mudar",
+  "who": "child",
+  "where": "Home row, grey caption (inactive home)"
+ },
+ "child_profile.remove_home": {
+  "text": "Tirar esta casa do telefone",
+  "who": "child",
+  "max": 28,
+  "where": "aria-label of the trash icon in the home row and the title of the confirmation panel"
+ },
+ "child_profile.add_home_button": {
+  "text": "Adicionar outra casa",
+  "who": "child",
+  "max": 28,
+  "where": "Button with a plus under the list of homes"
+ },
+ "child_profile.add_home_hint": {
+  "text": "Por exemplo, a casa do pai ou dos avós. Peça a um adulto dessa casa o código QR ou os 6 dígitos.",
+  "who": "child",
+  "where": "Grey text under the add-home button"
+ },
+ "child_profile.about_link": {
+  "text": "Sobre",
+  "who": "child",
+  "max": 20,
+  "where": "Small link-style button at the bottom of the profile"
+ },
+ "child_profile.your_name_label": {
+  "text": "Nome",
+  "who": "child",
+  "where": "Rename panel, field label (max 40 characters)"
+ },
+ "child_profile.nickname_hint": {
+  "text": "Pode ser um nome inventado. Não escreva o nome completo.",
+  "who": "child",
+  "where": "Rename panel, hint"
+ },
+ "child_profile.save_button": {
+  "text": "Guardar",
+  "who": "child",
+  "max": 16,
+  "where": "Rename panel, button"
+ },
+ "child_profile.leave_home_text": {
+  "text": "Este telefone deixa de mostrar a casa “{home}”.",
+  "who": "child",
+  "where": "Remove-home panel, text (name in bold)",
+  "vars": [
+   "home"
+  ]
+ },
+ "child_profile.leave_home_info": {
+  "text": "Os pontos e stickers desta casa não se perdem. Para voltar, vai ser preciso um código novo de um adulto desta casa.",
+  "who": "child",
+  "where": "Remove-home panel, grey text"
+ },
+ "child_profile.cancel_button": {
+  "text": "Cancelar",
+  "who": "child",
+  "max": 14,
+  "where": "Remove-home panel, button"
+ },
+ "child_profile.remove_button": {
+  "text": "Remover",
+  "who": "child",
+  "max": 14,
+  "where": "Remove-home panel, red button"
+ },
+ "child_profile.my_avatars": {
+  "text": "Os meus avatares",
+  "who": "child",
+  "max": 30,
+  "where": "Appearance panel, section title"
+ },
+ "child_profile.default_avatar": {
+  "text": "Original",
+  "who": "child",
+  "max": 12,
+  "where": "Appearance panel, caption under the default avatar (initials)"
+ },
+ "child_profile.more_avatars_hint": {
+  "text": "Há mais avatares na Loja.",
+  "who": "child",
+  "where": "Appearance panel, grey text when no avatars have been bought"
+ },
+ "child_profile.frame_heading": {
+  "text": "Moldura",
+  "who": "child",
+  "max": 30,
+  "where": "Appearance panel, section title"
+ },
+ "child_profile.no_frame": {
+  "text": "Nenhuma",
+  "who": "child",
+  "max": 10,
+  "where": "Appearance panel, the \"no frame\" tile"
+ },
+ "child_profile.frame_name_prefix": {
+  "text": "Moldura: ",
+  "who": "child",
+  "where": "Prefix of a frame name that is stripped on display (item names start with the word for frame and a colon)"
+ },
+ "child_profile.frames_hint": {
+  "text": "As molduras estão na Loja.",
+  "who": "child",
+  "where": "Appearance panel, grey text when no frames have been bought"
+ },
+ "child_album.new_badge": {
+  "text": "Novo!",
+  "who": "child",
+  "max": 8,
+  "where": "Badge on a freshly obtained sticker in an album slot"
+ },
+ "child_album.missing_slot_aria": {
+  "text": "Sticker {number}: ainda não está na coleção",
+  "who": "child",
+  "where": "aria-label of an empty slot (silhouette of a missing sticker)",
+  "vars": [
+   "number"
+  ]
+ },
+ "child_album.unknown_name": {
+  "text": "???",
+  "who": "child",
+  "where": "Caption under a missing sticker instead of the name"
+ },
+ "child_album.all_owned": {
+  "text": "Todos os stickers já estão na coleção!",
+  "who": "child",
+  "where": "Album page with the missing-stickers filter, when nothing is missing"
+ },
+ "child_album.nothing_here": {
+  "text": "Ainda não há nada aqui.",
+  "who": "child",
+  "where": "Empty album page (e.g. the owned-stickers filter with no stickers)"
+ },
+ "child_album.fallback_title": {
+  "text": "Álbum",
+  "who": "child",
+  "max": 24,
+  "where": "Album screen heading before the name has loaded"
+ },
+ "child_album.favorite_on_aria": {
+  "text": "O meu álbum favorito",
+  "who": "child",
+  "where": "aria-label of the star in the header (the album is a favourite)"
+ },
+ "child_album.favorite_off_aria": {
+  "text": "Marcar como álbum favorito",
+  "who": "child",
+  "where": "aria-label of the star in the header (the album is not a favourite)"
+ },
+ "child_album.progress": {
+  "text": "{owned} de {total}",
+  "who": "child",
+  "max": 12,
+  "where": "Above the album book, bold, next to the progress bar (followed by text from lib/album toGoText)",
+  "vars": [
+   "owned",
+   "total"
+  ]
+ },
+ "child_album.filter_aria": {
+  "text": "Mostrar",
+  "who": "child",
+  "where": "aria-label of the album filter group"
+ },
+ "child_album.filter_all": {
+  "text": "Todos",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter"
+ },
+ "child_album.filter_owned": {
+  "text": "Tenho",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter (owned stickers)"
+ },
+ "child_album.filter_missing": {
+  "text": "Faltam",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter (missing stickers)"
+ },
+ "child_album.page_aria": {
+  "text": "Página {page}",
+  "who": "child",
+  "where": "aria-label of the album page area and of the navigation dots",
+  "vars": [
+   "page"
+  ]
+ },
+ "child_album.pager_aria": {
+  "text": "Páginas do álbum",
+  "who": "child",
+  "where": "aria-label of the page navigation under the album"
+ },
+ "child_album.prev_page_aria": {
+  "text": "Página anterior",
+  "who": "child",
+  "where": "aria-label of the left arrow"
+ },
+ "child_album.page_of": {
+  "text": "Página {page} de {total}",
+  "who": "child",
+  "max": 20,
+  "where": "Text between the page navigation arrows (aria-live)",
+  "vars": [
+   "page",
+   "total"
+  ]
+ },
+ "child_album.next_page_aria": {
+  "text": "Página seguinte",
+  "who": "child",
+  "where": "aria-label of the right arrow"
+ },
+ "child_album.hint": {
+  "text": "Os stickers que faltam vêm com as missões, e alguns também estão na Loja.",
+  "who": "child",
+  "where": "Grey text under the album"
+ },
+ "child_album.open_cover_aria": {
+  "text": "Abrir o álbum {album}, {owned} de {total}",
+  "who": "child",
+  "where": "aria-label of the closed album cover (the button that opens it)",
+  "vars": [
+   "album",
+   "owned",
+   "total"
+  ]
+ },
+ "child_album.cover_kicker": {
+  "text": "Álbum de stickers",
+  "who": "child",
+  "max": 20,
+  "where": "Album cover, small caption above the window"
+ },
+ "child_album.cover_hint": {
+  "text": "Tocar para abrir",
+  "who": "child",
+  "max": 24,
+  "where": "Album cover, caption with an arrow at the bottom"
+ }
+}
