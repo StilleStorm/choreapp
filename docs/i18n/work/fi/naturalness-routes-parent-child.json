@@ -1,0 +1,72 @@
+{
+  "parent_settings_theme.hint": {
+    "verdict": "change",
+    "proposed": "Valitsemasi teema näkyy vain sinulle – kaikissa puhelimissa, joilla kirjaudut sisään.",
+    "reason": "„Teeman näet vain sinä” brzmi jak kalka; naturalniej „näkyy vain sinulle”"
+  },
+  "parent_settings.err_quiet_hours_same": {
+    "verdict": "change",
+    "proposed": "Hiljaisen ajan alku ja loppu eivät voi olla samat.",
+    "reason": "„on oltava eri” – niegramatyczne/urwane (eri wymaga rzeczownika)"
+  },
+  "parent_settings.password_changed": {
+    "verdict": "change",
+    "proposed": "Salasana vaihdettu. Sinut kirjattiin ulos muilla puhelimilla.",
+    "reason": "to użytkownik jest wylogowany, nie „puhelimet”"
+  },
+  "parent_settings.new_password_hint": {
+    "verdict": "change",
+    "proposed": "Vähintään 8 merkkiä. Sinut kirjataan ulos muilla puhelimilla.",
+    "reason": "spójnie z password_changed; naturalniejsza konstrukcja"
+  },
+  "parent_settings.support_sub": {
+    "verdict": "change",
+    "proposed": "Sovellus on ilmainen eikä siinä ole mainoksia",
+    "reason": "przed „eikä” łączącym zdania bez przecinka"
+  },
+  "parent_settings.transfer_admin_warning": {
+    "verdict": "change",
+    "proposed": "{name} voi jatkossa muuttaa perheen asetuksia, hallita aikuisia ja poistaa jäseniä. Sinusta tulee tavallinen vanhempi etkä voi perua tätä itse.",
+    "reason": "przed „etkä” (= ja et) bez przecinka"
+  },
+  "parent_settings.delete_family_warning": {
+    "verdict": "change",
+    "proposed": "Poistat perheen ”{family_name}” ja kaiken sen sisällön: lasten profiilit, tehtävät, pisteet, tarrat, palkinnot, omat tarrapussit ja kuvat sekä kaikkien aikuisten tilit. <strong>Myös oma tilisi poistetaan</strong> etkä voi enää kirjautua tällä sähköpostiosoitteella. Kaikki puhelimet kirjataan ulos.",
+    "reason": "przed „etkä” bez przecinka"
+  },
+  "parent_rewards.section_recent": {
+    "verdict": "change",
+    "proposed": "Viimeisimmät",
+    "reason": "„Viimeksi” to przysłówek, nie nagłówek sekcji"
+  },
+  "parent_rewards.savers_warning_delete": {
+    "verdict": "change",
+    "proposed": "{savers_note} Jos poistat sen, säästöpossua ei voi rikkoa tätä palkintoa varten. Säästetyt pisteet eivät katoa: lapsi valitsee uuden tavoitteen tai ottaa pisteet pois.",
+    "reason": "„tämän palkinnon kohdalla” urzędowe; „tätä palkintoa varten” jaśniejsze"
+  },
+  "parent_rewards.savers_warning_hide": {
+    "verdict": "change",
+    "proposed": "{savers_note} Jos piilotat sen, säästöpossua ei voi rikkoa tätä palkintoa varten. Säästetyt pisteet eivät katoa: lapsi valitsee uuden tavoitteen tai ottaa pisteet pois.",
+    "reason": "jak wyżej"
+  },
+  "parent_kid.shield_explainer": {
+    "verdict": "change",
+    "proposed": "Lapsi saa kilven aina 7 onnistuneen päivän putken jälkeen (enintään 2). Kilpi suojaa vain putken: tehtävä jää myöhästyneeksi eikä sitä päivää lasketa mukaan tarrapussiin.",
+    "reason": "„jää myöhässä olevaksi” niezgrabne; bez przecinka przed „eikä”"
+  },
+  "child_today.toast_queued": {
+    "verdict": "change",
+    "proposed": "Tallennettu! Lähetetään, kun netti palaa.",
+    "reason": "aplikacja nie mówi w 1. osobie („Lähetän”); pasyw jak w karcie"
+  },
+  "child_shop.replace_goal": {
+    "verdict": "change",
+    "proposed": "Tämä korvaa säästöpossun nykyisen tavoitteen: {goal}.",
+    "reason": "brak podmiotu – zdanie brzmi jak rozkaz „Korvaa…”"
+  },
+  "child_album.hint": {
+    "verdict": "change",
+    "proposed": "Puuttuvia tarroja saat tehtävistä, ja osan voit ostaa Kaupasta.",
+    "reason": "mieszanie bezosobowego „saa” i „voit”; do dziecka spójnie sinä"
+  }
+}

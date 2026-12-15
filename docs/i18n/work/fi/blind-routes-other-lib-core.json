@@ -1,0 +1,2420 @@
+{
+ "app.name": {
+  "text": "Tehtävät",
+  "who": "both",
+  "max": 12,
+  "where": "App name: Android home screen icon, activity title, WebView title, large heading on the welcome screen and the About screen"
+ },
+ "welcome.tagline": {
+  "text": "perheen seikkailut",
+  "who": "both",
+  "where": "Welcome screen, subtitle under the app name (lowercase)"
+ },
+ "welcome.swapped_logged_out": {
+  "text": "Lapsen tili on kirjattu ulos tästä puhelimesta.",
+  "who": "both",
+  "where": "Welcome screen on a parent's phone lent to a child, when the child's session has ended; text above the return-to-parent button"
+ },
+ "welcome.kids_lead": {
+  "text": "<b>Lapsille.</b> Tee tehtäviä, kerää pisteitä ja tarroja.",
+  "who": "child",
+  "where": "Welcome screen, paragraph above the orange button for children; the beginning is bold"
+ },
+ "welcome.kid_button": {
+  "text": "Sain koodin aikuiselta",
+  "who": "child",
+  "max": 24,
+  "where": "Welcome screen, large orange button with a QR icon for the child"
+ },
+ "welcome.parents_lead": {
+  "text": "<b>Vanhemmille.</b> Päätät tehtävät ja palkinnot – sen jälkeen vain hyväksyt.",
+  "who": "parent",
+  "where": "Welcome screen, paragraph above the buttons for parents; the beginning is bold"
+ },
+ "welcome.parent_login_button": {
+  "text": "Kirjaudu vanhempana",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, white parent login button"
+ },
+ "welcome.second_parent_button": {
+  "text": "Toinen vanhempi? Syötä koodi",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, dashed-border button with a QR icon (joining as a second parent)"
+ },
+ "welcome.new_family_button": {
+  "text": "Luo uusi perhe",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, link-style button below"
+ },
+ "auth.email_label": {
+  "text": "Sähköposti",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the email field in the login, registration, parent join and password reset forms"
+ },
+ "auth.password_label": {
+  "text": "Salasana",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the password field (login, registration, parent join)"
+ },
+ "auth.password_hint": {
+  "text": "Vähintään 8 merkkiä.",
+  "who": "parent",
+  "where": "Hint under the new password field"
+ },
+ "auth.repeat_password_label": {
+  "text": "Toista salasana",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat-password field (registration, parent join)"
+ },
+ "auth.new_password_label": {
+  "text": "Uusi salasana",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the new password field (reset with an emailed code or a code from the admin)"
+ },
+ "auth.repeat_new_password_label": {
+  "text": "Toista uusi salasana",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat new password field"
+ },
+ "auth.your_name_label": {
+  "text": "Nimesi",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the parent's name field (registration, joining as a parent)"
+ },
+ "auth.password_too_short": {
+  "text": "Salasanassa on oltava vähintään 8 merkkiä.",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.passwords_differ": {
+  "text": "Salasanat eivät täsmää.",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.code_six_digits": {
+  "text": "Koodissa on 6 numeroa.",
+  "who": "both",
+  "where": "Red error message after entering a code of the wrong length"
+ },
+ "auth.code_input_aria": {
+  "text": "6-numeroinen koodi",
+  "who": "both",
+  "where": "aria-label of the large 6-digit code field (screen reader)"
+ },
+ "login.title": {
+  "text": "Vanhemman kirjautuminen",
+  "who": "parent",
+  "max": 28,
+  "where": "Login screen heading (bar with a back button)"
+ },
+ "login.submit": {
+  "text": "Kirjaudu",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the login form"
+ },
+ "login.forgot_button": {
+  "text": "Unohdin salasanan",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the login form"
+ },
+ "login.reset_hint": {
+  "text": "Salasanan vaihtokoodi tulee sähköpostiin. Voit myös pyytää perheen ylläpitäjää luomaan nollauskoodin Asetuksissa ja valita sitten ”Sain koodin aikuiselta”.",
+  "who": "parent",
+  "where": "Small grey text under the login buttons"
+ },
+ "register.title": {
+  "text": "Uusi perhe",
+  "who": "parent",
+  "max": 28,
+  "where": "Registration screen heading"
+ },
+ "register.intro": {
+  "text": "Luot perheen ensimmäisenä vanhempana. Toisen vanhemman ja lapset kutsut QR-koodilla.",
+  "who": "parent",
+  "where": "Grey paragraph above the registration form"
+ },
+ "register.family_name_label": {
+  "text": "Perheen nimi",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the family name field"
+ },
+ "register.family_name_placeholder": {
+  "text": "esim. Korhoset",
+  "who": "parent",
+  "where": "Placeholder of the family name field"
+ },
+ "register.parent_name_placeholder": {
+  "text": "esim. Äiti",
+  "who": "parent",
+  "where": "Placeholder of the parent's name field"
+ },
+ "register.submit": {
+  "text": "Luo perhe",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the registration form"
+ },
+ "register.privacy_consent": {
+  "text": "Luomalla perheen vahvistat, että olet lukenut <link>tietosuojaselosteen</link>.",
+  "who": "parent",
+  "where": "Small grey text under the registration button; a fragment is a link to the privacy policy"
+ },
+ "join.too_many_attempts": {
+  "text": "Liian monta yritystä. Odota 15 minuuttia ja yritä uudelleen.",
+  "who": "both",
+  "where": "Red error message after too many wrong codes"
+ },
+ "join.not_invite_code": {
+  "text": "Tämä ei ole kutsukoodi.",
+  "who": "both",
+  "where": "Error message after scanning a foreign QR code"
+ },
+ "join.scanner_installing": {
+  "text": "Puhelin lataa koodinlukijaa. Yritä hetken päästä uudelleen tai syötä 6 numeroa.",
+  "who": "both",
+  "where": "Error message when Google is still installing the scanner module"
+ },
+ "join.scanner_failed": {
+  "text": "Koodinlukija ei käynnistynyt. Syötä 6 numeroa aikuisen näytöltä.",
+  "who": "both",
+  "where": "Error message when the QR scanner failed to start"
+ },
+ "join.title_reset": {
+  "text": "Uusi salasana",
+  "who": "parent",
+  "max": 28,
+  "where": "Join screen heading after entering a password reset code"
+ },
+ "join.title_welcome": {
+  "text": "Tervetuloa!",
+  "who": "both",
+  "max": 28,
+  "where": "Join screen heading after entering a valid invitation code"
+ },
+ "join.title_add_home": {
+  "text": "Lisää uusi koti",
+  "who": "child",
+  "max": 28,
+  "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's)"
+ },
+ "join.title_as_parent": {
+  "text": "Liity vanhempana",
+  "who": "parent",
+  "max": 28,
+  "where": "Heading of the screen for joining as a second parent"
+ },
+ "join.title_default": {
+  "text": "Liity perheeseen",
+  "who": "child",
+  "max": 28,
+  "where": "Heading of the screen for a child joining"
+ },
+ "join.intro_add_home": {
+  "text": "Olet lisäämässä uutta kotia. Pyydä koodi sen kodin aikuiselta: Asetukset → Lisää lapsi. Nykyinen kotisi säilyy puhelimessa.",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child adding a home)"
+ },
+ "join.intro_as_parent": {
+  "text": "Pyydä koodi aikuiselta, joka on jo perheessä: Asetukset → Lisää vanhempi tai muu aikuinen. Hän näkee QR-koodin ja 6 numeroa. Kun olet syöttänyt koodin, luot oman tilin (sähköposti ja salasana).",
+  "who": "parent",
+  "where": "Grey paragraph above the code field (second parent)"
+ },
+ "join.intro_child": {
+  "text": "Aikuinen näkee QR-koodin ja 6 numeroa omassa sovelluksessaan: Asetukset → Lisää lapsi.",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child)"
+ },
+ "join.scan_button": {
+  "text": "Skannaa QR-koodi",
+  "who": "both",
+  "max": 24,
+  "where": "Large button with a QR icon (Android app only)"
+ },
+ "join.or_type_code": {
+  "text": "tai syötä koodi",
+  "who": "both",
+  "where": "Small centred text between the scan button and the code field"
+ },
+ "join.code_placeholder": {
+  "text": "000 000",
+  "who": "both",
+  "where": "Placeholder of the 6-digit code field"
+ },
+ "join.next_button": {
+  "text": "Jatka",
+  "who": "both",
+  "max": 16,
+  "where": "Button under the code field"
+ },
+ "join.family_label": {
+  "text": "Perhe",
+  "who": "both",
+  "max": 16,
+  "where": "Small grey caption above the family name on the card shown after entering a code"
+ },
+ "join.already_here_warning": {
+  "text": "Tämä puhelin on jo kodissa ”{family_name}”. Liittyminen luo sinne uuden, tyhjän profiilin. Jotta pisteesi säilyvät, pyydä aikuista luomaan koodi profiilistasi Asetuksissa: ”Lisää vielä yksi laite”.",
+  "who": "child",
+  "where": "Red warning box when this phone is already in that family",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "join.child_name_label": {
+  "text": "Miksi sinua kutsutaan?",
+  "who": "child",
+  "max": 28,
+  "where": "Label of the child's name field"
+ },
+ "join.child_name_hint": {
+  "text": "Lempinimikin käy. Älä kirjoita sukunimeä.",
+  "who": "child",
+  "where": "Small hint under the child's name field"
+ },
+ "join.avatar_later": {
+  "text": "Avatarin ja kehyksen voit valita myöhemmin Profiilissa.",
+  "who": "child",
+  "where": "Small grey text under the child's name field"
+ },
+ "join.parent_intro": {
+  "text": "Liityt vanhempana. Kirjaudut sähköpostilla ja salasanalla.",
+  "who": "parent",
+  "where": "Grey paragraph above the second parent's form"
+ },
+ "join.reconnect_intro": {
+  "text": "Hei, <b>{name}</b>! Tämä laite yhdistetään profiiliisi. Pisteet ja tarrat säilyvät.",
+  "who": "child",
+  "where": "Paragraph after entering a device reconnect code (name in bold)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.reconnect_add_device": {
+  "text": "Muut laitteesi pysyvät kirjautuneina.",
+  "who": "child",
+  "where": "Small grey text under the greeting (adding another device)"
+ },
+ "join.reconnect_replace_device": {
+  "text": "Muut laitteesi kirjataan ulos.",
+  "who": "child",
+  "where": "Small grey text under the greeting (moving to a new device)"
+ },
+ "join.reset_intro": {
+  "text": "Aseta uusi salasana. Tili: <b>{name}</b>.",
+  "who": "parent",
+  "where": "Paragraph above the new password fields (reset code from the admin)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.submit_reset": {
+  "text": "Tallenna salasana",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the form (password reset)"
+ },
+ "join.submit_reconnect": {
+  "text": "Yhdistä laite",
+  "who": "child",
+  "max": 24,
+  "where": "Main button of the form (reconnecting a device)"
+ },
+ "join.submit_join": {
+  "text": "Liity",
+  "who": "both",
+  "max": 24,
+  "where": "Main button of the form (joining a family)"
+ },
+ "forgot.title": {
+  "text": "Unohdin salasanan",
+  "who": "parent",
+  "max": 28,
+  "where": "Password reset screen heading"
+ },
+ "forgot.intro": {
+  "text": "Anna sähköpostiosoite, jolla kirjaudut sovellukseen. Lähetämme siihen koodin, jolla voit vaihtaa salasanan.",
+  "who": "parent",
+  "where": "Grey paragraph above the email field"
+ },
+ "forgot.send_code": {
+  "text": "Lähetä koodi",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button (step 1)"
+ },
+ "forgot.code_sent": {
+  "text": "Jos osoitteella <b>{email}</b> on tili, siihen tulee pian 6-numeroinen koodi. Koodi on voimassa 15 minuuttia.",
+  "who": "parent",
+  "where": "Paragraph at the top of step 2 (the address is bold)",
+  "vars": [
+   "email"
+  ]
+ },
+ "forgot.submit": {
+  "text": "Vaihda salasana ja kirjaudu",
+  "who": "parent",
+  "max": 28,
+  "where": "Main button (step 2)"
+ },
+ "forgot.resend": {
+  "text": "Lähetä koodi uudelleen",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the form (step 2)"
+ },
+ "forgot.sender_hint": {
+  "text": "Koodi tulee osoitteesta {sender_email}. Katso myös roskapostikansio.",
+  "who": "parent",
+  "where": "Small grey text at the bottom of the screen",
+  "vars": [
+   "sender_email"
+  ]
+ },
+ "about.title": {
+  "text": "Tietoja sovelluksesta",
+  "who": "both",
+  "max": 28,
+  "where": "About screen heading"
+ },
+ "about.version": {
+  "text": "Versio {version}",
+  "who": "both",
+  "where": "Small grey text under the app name",
+  "vars": [
+   "version"
+  ]
+ },
+ "about.made_by": {
+  "text": "Tekijä: {studio}",
+  "who": "both",
+  "where": "Line on the About card; for parents the studio name is a link to its website, for children plain text",
+  "vars": [
+   "studio"
+  ]
+ },
+ "about.contact": {
+  "text": "Yhteys: {email}",
+  "who": "parent",
+  "where": "Line with an email address (mailto link)",
+  "vars": [
+   "email"
+  ]
+ },
+ "about.support_prompt": {
+  "text": "Pidätkö sovelluksesta? {support_link}",
+  "who": "parent",
+  "where": "Line with a link to support the creator (parent only)",
+  "vars": [
+   "support_link"
+  ]
+ },
+ "about.privacy_note": {
+  "text": "Sovellus ei kerää lapsista muita tietoja kuin sovelluksessa valitun nimen.",
+  "who": "both",
+  "where": "Small grey text at the bottom of the card"
+ },
+ "about.licenses_row": {
+  "text": "Lisenssit ja kuvien tekijät",
+  "who": "both",
+  "max": 32,
+  "where": "List row leading to the licences screen"
+ },
+ "about.privacy_row": {
+  "text": "Tietosuojaseloste",
+  "who": "parent",
+  "max": 32,
+  "where": "List row with a link to the privacy policy (parent only)"
+ },
+ "licenses.title": {
+  "text": "Kuvien lisenssit",
+  "who": "both",
+  "max": 28,
+  "where": "Licences screen heading"
+ },
+ "licenses.intro": {
+  "text": "Kaikki sovelluksen kuvat ovat peräisin lähteistä, jotka sallivat niiden käytön, tai ne ovat omia kuviamme. Osa tarroista, avatareista ja kehyksistä on alkuperäisiä kuvituksia, jotka on luotu tekoälyn avulla Stille Storm Studiolle: ne eivät esitä olemassa olevien satujen, pelien tai elokuvien hahmoja eivätkä tunnuksia. Tässä niiden lähteet:",
+  "who": "both",
+  "where": "Small grey paragraph above the list of licences"
+ },
+ "licenses.license_line": {
+  "text": "Lisenssi: {license}",
+  "who": "both",
+  "where": "Small line in a graphics pack row",
+  "vars": [
+   "license"
+  ]
+ },
+ "licenses.private": {
+  "text": "yksityinen (omat kuvat)",
+  "who": "both",
+  "where": "Value of the licence placeholder when the artwork is the studio's own"
+ },
+ "update.title": {
+  "text": "Päivitys",
+  "who": "both",
+  "max": 28,
+  "where": "Update screen heading"
+ },
+ "update.installed_version": {
+  "text": "Asennettu versio: <b>{version}</b>",
+  "who": "both",
+  "where": "First line of the update card",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.play_only": {
+  "text": "Päivitykset tulevat Google Play -kaupasta.",
+  "who": "both",
+  "where": "Grey text in the Google Play version"
+ },
+ "update.latest_version": {
+  "text": "Uusin versio: <b>{version}</b>",
+  "who": "both",
+  "where": "Update card line (GitHub version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.retry": {
+  "text": "Yritä uudelleen",
+  "who": "both",
+  "max": 24,
+  "where": "Main button after a download error"
+ },
+ "update.download_install": {
+  "text": "Lataa ja asenna",
+  "who": "both",
+  "max": 24,
+  "where": "Main button for downloading the update"
+ },
+ "update.explain_with_size": {
+  "text": "Sovellus lataa uuden version ({size}) itse ja avaa asennusohjelman. Pisteesi ja tarrasi säilyvät.",
+  "who": "both",
+  "where": "Small grey text under the download button when the file size is known",
+  "vars": [
+   "size"
+  ]
+ },
+ "update.explain": {
+  "text": "Sovellus lataa uuden version itse ja avaa asennusohjelman. Pisteesi ja tarrasi säilyvät.",
+  "who": "both",
+  "where": "Same as above, when the size is unknown"
+ },
+ "update.downloading": {
+  "text": "Ladataan… {percent} %",
+  "who": "both",
+  "where": "Text above the progress bar",
+  "vars": [
+   "percent"
+  ]
+ },
+ "update.progress_of": {
+  "text": "{done}/{total}",
+  "who": "both",
+  "where": "Small grey text under the progress bar, showing downloaded and total size",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "update.permission_title": {
+  "text": "Vielä yksi lupa",
+  "who": "both",
+  "where": "Bold heading of the install-permission step"
+ },
+ "update.permission_body": {
+  "text": "Puhelin kysyy, saako tämä sovellus asentaa omia päivityksiään. Avaamme asetukset: ota käyttöön <b>”Salli tästä lähteestä”</b> ja palaa sitten tänne (takaisin-nuolella).",
+  "who": "both",
+  "where": "Paragraph with instructions for the install permission"
+ },
+ "update.ask_parent": {
+  "text": "Jos et tiedä, miten se tehdään, pyydä apua aikuiselta.",
+  "who": "child",
+  "where": "Small grey text (child only)"
+ },
+ "update.open_settings": {
+  "text": "Avaa asetukset",
+  "who": "both",
+  "max": 24,
+  "where": "Main button that opens the Android settings"
+ },
+ "update.already_enabled": {
+  "text": "Jo päällä, asenna",
+  "who": "both",
+  "max": 28,
+  "where": "Second (ghost) button in the permission step"
+ },
+ "update.ready": {
+  "text": "Ladattu ja tarkistettu.",
+  "who": "both",
+  "where": "Green text after the download"
+ },
+ "update.ready_hint": {
+  "text": "Valitse puhelimen ikkunassa ”Asenna” (tai ”Päivitä”).",
+  "who": "both",
+  "where": "Small grey text; refers to the buttons of the Android system installer"
+ },
+ "update.install": {
+  "text": "Asenna",
+  "who": "both",
+  "max": 24,
+  "where": "Main button to reopen the installer"
+ },
+ "update.up_to_date": {
+  "text": "Sinulla on uusin versio.",
+  "who": "both",
+  "where": "Green text when there is no update"
+ },
+ "update.no_info": {
+  "text": "Uudemmasta versiosta ei ole tietoa.",
+  "who": "both",
+  "where": "Grey text when the server returned no release"
+ },
+ "err.network": {
+  "text": "Ei verkkoyhteyttä. Yritä hetken päästä uudelleen.",
+  "who": "both",
+  "where": "API error message (code \"network\") in a red box or toast"
+ },
+ "err.server_error": {
+  "text": "Jokin meni vikaan meidän päässämme. Yritä uudelleen.",
+  "who": "both",
+  "where": "API error message (code \"server_error\") in a red box or toast"
+ },
+ "err.unauthorized": {
+  "text": "Istunto vanheni. Kirjaudu uudelleen.",
+  "who": "both",
+  "where": "API error message (code \"unauthorized\") in a red box or toast"
+ },
+ "err.forbidden": {
+  "text": "Sinulla ei ole tähän oikeutta.",
+  "who": "both",
+  "where": "API error message (code \"forbidden\") in a red box or toast"
+ },
+ "err.parent_only": {
+  "text": "Vain aikuinen voi tehdä tämän.",
+  "who": "parent",
+  "where": "API error message (code \"parent_only\") in a red box or toast"
+ },
+ "err.child_only": {
+  "text": "Vain lapsi voi tehdä tämän.",
+  "who": "parent",
+  "where": "API error message (code \"child_only\") in a red box or toast"
+ },
+ "err.not_found": {
+  "text": "Ei löytynyt.",
+  "who": "both",
+  "where": "API error message (code \"not_found\") in a red box or toast"
+ },
+ "err.invalid_input": {
+  "text": "Tarkista, että kaikki kentät on täytetty oikein.",
+  "who": "both",
+  "where": "API error message (code \"invalid_input\") in a red box or toast"
+ },
+ "err.invalid_json": {
+  "text": "Virheelliset tiedot.",
+  "who": "both",
+  "where": "API error message (code \"invalid_json\") in a red box or toast"
+ },
+ "err.too_many_attempts": {
+  "text": "Liian monta yritystä. Odota vartti ja yritä uudelleen.",
+  "who": "both",
+  "where": "API error message (code \"too_many_attempts\") in a red box or toast"
+ },
+ "err.invalid_credentials": {
+  "text": "Väärä sähköposti tai salasana.",
+  "who": "parent",
+  "where": "API error message (code \"invalid_credentials\") in a red box or toast"
+ },
+ "err.email_taken": {
+  "text": "Tämä sähköposti on jo käytössä.",
+  "who": "parent",
+  "where": "API error message (code \"email_taken\") in a red box or toast"
+ },
+ "err.wrong_password": {
+  "text": "Nykyinen salasana on väärä.",
+  "who": "parent",
+  "where": "API error message (code \"wrong_password\") in a red box or toast"
+ },
+ "err.reset_code_invalid": {
+  "text": "Koodi on väärä, vanhentunut tai jo käytetty. Pyydä uusi koodi.",
+  "who": "parent",
+  "where": "API error message (code \"reset_code_invalid\") in a red box or toast"
+ },
+ "err.invite_invalid": {
+  "text": "Koodi ei toimi – se on ehkä vanhentunut. Pyydä aikuiselta uusi koodi ja yritä uudelleen.",
+  "who": "both",
+  "where": "API error message (code \"invite_invalid\") in a red box or toast"
+ },
+ "err.invite_expired": {
+  "text": "Tämä koodi on vanhentunut tai jo käytetty – pyydä aikuiselta uusi koodi.",
+  "who": "both",
+  "where": "API error message (code \"invite_expired\") in a red box or toast"
+ },
+ "err.name_required": {
+  "text": "Kirjoita nimi.",
+  "who": "both",
+  "where": "API error message (code \"name_required\") in a red box or toast"
+ },
+ "err.email_password_required": {
+  "text": "Kirjoita sähköposti ja salasana.",
+  "who": "parent",
+  "where": "API error message (code \"email_password_required\") in a red box or toast"
+ },
+ "err.password_required": {
+  "text": "Kirjoita uusi salasana.",
+  "who": "parent",
+  "where": "API error message (code \"password_required\") in a red box or toast"
+ },
+ "err.token_or_code": {
+  "text": "Skannaa QR-koodi tai syötä 6 numeroa.",
+  "who": "both",
+  "where": "API error message (code \"token_or_code\") in a red box or toast"
+ },
+ "err.role_mismatch": {
+  "text": "Tällaista kutsua ei voi luoda.",
+  "who": "parent",
+  "where": "API error message (code \"role_mismatch\") in a red box or toast"
+ },
+ "err.member_not_found": {
+  "text": "Henkilöä ei löytynyt.",
+  "who": "parent",
+  "where": "API error message (code \"member_not_found\") in a red box or toast"
+ },
+ "err.last_parent": {
+  "text": "Perheessä on oltava vähintään yksi vanhempi.",
+  "who": "parent",
+  "where": "API error message (code \"last_parent\") in a red box or toast"
+ },
+ "err.admin_only": {
+  "text": "Vain perheen ylläpitäjä voi tehdä tämän.",
+  "who": "parent",
+  "where": "API error message (code \"admin_only\") in a red box or toast"
+ },
+ "err.admin_cannot_be_removed": {
+  "text": "Perheen ylläpitäjää ei voi poistaa.",
+  "who": "parent",
+  "where": "API error message (code \"admin_cannot_be_removed\") in a red box or toast"
+ },
+ "err.admin_must_delete_family": {
+  "text": "Ylläpitäjän on ensin siirrettävä rooli toiselle aikuiselle tai poistettava koko perhe.",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_delete_family\") in a red box or toast"
+ },
+ "err.admin_must_be_adult": {
+  "text": "Ylläpitäjäksi voi tulla vain perheen aikuinen.",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_be_adult\") in a red box or toast"
+ },
+ "err.already_admin": {
+  "text": "Tämä henkilö on jo ylläpitäjä.",
+  "who": "parent",
+  "where": "API error message (code \"already_admin\") in a red box or toast"
+ },
+ "err.child_photo_not_allowed": {
+  "text": "Lapset valitsevat kuvan sijaan avatarin.",
+  "who": "child",
+  "where": "API error message (code \"child_photo_not_allowed\") in a red box or toast"
+ },
+ "err.unsupported_image_type": {
+  "text": "Tätä kuvamuotoa ei tueta.",
+  "who": "both",
+  "where": "API error message (code \"unsupported_image_type\") in a red box or toast"
+ },
+ "err.empty_image": {
+  "text": "Kuva on tyhjä.",
+  "who": "both",
+  "where": "API error message (code \"empty_image\") in a red box or toast"
+ },
+ "err.image_too_large": {
+  "text": "Kuva on liian suuri.",
+  "who": "both",
+  "where": "API error message (code \"image_too_large\") in a red box or toast"
+ },
+ "err.item_not_owned": {
+  "text": "Tätä ei vielä ole kokoelmassasi.",
+  "who": "child",
+  "where": "API error message (code \"item_not_owned\") in a red box or toast"
+ },
+ "err.album_not_found": {
+  "text": "Tätä albumia ei enää ole.",
+  "who": "child",
+  "where": "API error message (code \"album_not_found\") in a red box or toast"
+ },
+ "err.bad_signature": {
+  "text": "Tiedoston linkki on vanhentunut.",
+  "who": "both",
+  "where": "API error message (code \"bad_signature\") in a red box or toast"
+ },
+ "err.invalid_recurrence": {
+  "text": "Tarkista toistoasetukset.",
+  "who": "parent",
+  "where": "API error message (code \"invalid_recurrence\") in a red box or toast"
+ },
+ "err.assignee_not_child": {
+  "text": "Tehtäviä voi antaa vain perheen lapsille.",
+  "who": "parent",
+  "where": "API error message (code \"assignee_not_child\") in a red box or toast"
+ },
+ "err.task_not_found": {
+  "text": "Tätä tehtävää ei enää ole.",
+  "who": "both",
+  "where": "API error message (code \"task_not_found\") in a red box or toast"
+ },
+ "err.task_has_history": {
+  "text": "Tämä tehtävä on jo tehty, joten sitä ei voi muuttaa. Voit antaa sen uudelleen toiselle päivälle.",
+  "who": "parent",
+  "where": "API error message (code \"task_has_history\") in a red box or toast"
+ },
+ "err.task_ended": {
+  "text": "Tämä tehtävä on jo päättynyt.",
+  "who": "parent",
+  "where": "API error message (code \"task_ended\") in a red box or toast"
+ },
+ "err.not_one_off": {
+  "text": "Uudelleen voi antaa vain kertatehtävän.",
+  "who": "parent",
+  "where": "API error message (code \"not_one_off\") in a red box or toast"
+ },
+ "err.occurrence_not_found": {
+  "text": "Tätä tehtävää ei enää ole.",
+  "who": "both",
+  "where": "API error message (code \"occurrence_not_found\") in a red box or toast"
+ },
+ "err.template_not_found": {
+  "text": "Tätä tehtävää ei enää ole Tehtävät-välilehdellä.",
+  "who": "parent",
+  "where": "API error message (code \"template_not_found\") in a red box or toast"
+ },
+ "err.not_recurring": {
+  "text": "Tämä ei ole toistuva tehtävä.",
+  "who": "parent",
+  "where": "API error message (code \"not_recurring\") in a red box or toast"
+ },
+ "err.past_day": {
+  "text": "Mennyttä päivää ei voi enää muuttaa. Valitse tämä päivä tai myöhempi.",
+  "who": "parent",
+  "where": "API error message (code \"past_day\") in a red box or toast"
+ },
+ "err.not_assigned": {
+  "text": "Tätä tehtävää ei ole annettu sinulle.",
+  "who": "child",
+  "where": "API error message (code \"not_assigned\") in a red box or toast"
+ },
+ "err.not_reportable": {
+  "text": "Tätä tehtävää ei voi nyt ilmoittaa tehdyksi.",
+  "who": "child",
+  "where": "API error message (code \"not_reportable\") in a red box or toast"
+ },
+ "err.future_task": {
+  "text": "Tämä tehtävä on toisena päivänä. Tehdyksi voi ilmoittaa vain tämän päivän ja myöhässä olevia tehtäviä.",
+  "who": "child",
+  "where": "API error message (code \"future_task\") in a red box or toast"
+ },
+ "err.already_reported": {
+  "text": "Olet jo ilmoittanut tämän tehtävän tehdyksi.",
+  "who": "child",
+  "where": "API error message (code \"already_reported\") in a red box or toast"
+ },
+ "err.move_to_today": {
+  "text": "Jos haluat kuitata myöhästyneen tehtävän, siirrä se tälle päivälle.",
+  "who": "child",
+  "where": "API error message (code \"move_to_today\") in a red box or toast"
+ },
+ "err.move_to_today_future": {
+  "text": "Jos haluat kuitata tämän tehtävän, siirrä se tälle päivälle.",
+  "who": "child",
+  "where": "API error message (code \"move_to_today_future\") in a red box or toast"
+ },
+ "err.date_in_past": {
+  "text": "Tehtävää ei voi lisätä menneelle päivälle. Lisää se tälle päivälle.",
+  "who": "parent",
+  "where": "API error message (code \"date_in_past\") in a red box or toast"
+ },
+ "err.points_too_high": {
+  "text": "Enintään tehtävän pistemäärä.",
+  "who": "parent",
+  "where": "API error message (code \"points_too_high\") in a red box or toast"
+ },
+ "err.already_done": {
+  "text": "Tämä tehtävä on jo tehty.",
+  "who": "both",
+  "where": "API error message (code \"already_done\") in a red box or toast"
+ },
+ "err.not_pending": {
+  "text": "Tämä tehtävä on jo tarkistettu.",
+  "who": "parent",
+  "where": "API error message (code \"not_pending\") in a red box or toast"
+ },
+ "err.insufficient_points": {
+  "text": "Pisteet eivät riitä.",
+  "who": "child",
+  "where": "API error message (code \"insufficient_points\") in a red box or toast"
+ },
+ "err.already_owned": {
+  "text": "Tämä on jo kokoelmassasi.",
+  "who": "child",
+  "where": "API error message (code \"already_owned\") in a red box or toast"
+ },
+ "err.not_for_sale": {
+  "text": "Tätä ei voi ostaa.",
+  "who": "child",
+  "where": "API error message (code \"not_for_sale\") in a red box or toast"
+ },
+ "err.reward_inactive": {
+  "text": "Tämä palkinto ei ole nyt saatavilla.",
+  "who": "child",
+  "where": "API error message (code \"reward_inactive\") in a red box or toast"
+ },
+ "err.goal_not_found": {
+  "text": "Tällaista palkintoa ei ole.",
+  "who": "child",
+  "where": "API error message (code \"goal_not_found\") in a red box or toast"
+ },
+ "err.goal_unavailable": {
+  "text": "Tätä palkintoa ei enää ole kaupassa. Valitse uusi tavoite tai ota pisteet pois säästöpossusta.",
+  "who": "child",
+  "where": "API error message (code \"goal_unavailable\") in a red box or toast"
+ },
+ "err.goal_too_small": {
+  "text": "Säästöpossun tavoitteen on maksettava vähintään 30 pistettä.",
+  "who": "child",
+  "where": "API error message (code \"goal_too_small\") in a red box or toast"
+ },
+ "err.no_goal": {
+  "text": "Valitse ensin säästöpossun tavoite.",
+  "who": "child",
+  "where": "API error message (code \"no_goal\") in a red box or toast"
+ },
+ "err.piggy_full": {
+  "text": "Noin paljon ei mahdu: säästöpossussa on jo melkein koko tavoite.",
+  "who": "child",
+  "where": "API error message (code \"piggy_full\") in a red box or toast"
+ },
+ "err.not_enough_saved": {
+  "text": "Säästöpossussa ei ole niin paljon pisteitä.",
+  "who": "child",
+  "where": "API error message (code \"not_enough_saved\") in a red box or toast"
+ },
+ "err.goal_not_reached": {
+  "text": "Ei vielä koossa. Lisää vähän pisteitä!",
+  "who": "child",
+  "where": "API error message (code \"goal_not_reached\") in a red box or toast"
+ },
+ "err.piggy_changed": {
+  "text": "Säästöpossu muuttui. Yritä uudelleen.",
+  "who": "child",
+  "where": "API error message (code \"piggy_changed\") in a red box or toast"
+ },
+ "err.pack_builtin": {
+  "text": "Valmista tarrapussia ei voi muokata, sen voi vain poistaa käytöstä.",
+  "who": "parent",
+  "where": "API error message (code \"pack_builtin\") in a red box or toast"
+ },
+ "err.feature_disabled": {
+  "text": "Tämä toiminto ei ole käytössä ilmaisversiossa.",
+  "who": "parent",
+  "where": "API error message (code \"feature_disabled\") in a red box or toast"
+ },
+ "err.conflict": {
+  "text": "Tämä on jo tallennettu.",
+  "who": "both",
+  "where": "API error message (code \"conflict\") in a red box or toast"
+ },
+ "err.generic": {
+  "text": "Tapahtui virhe.",
+  "who": "both",
+  "where": "API error message with an unknown code (when the server gave no text)"
+ },
+ "err.unexpected": {
+  "text": "Tapahtui odottamaton virhe.",
+  "who": "both",
+  "where": "Error message not related to the API"
+ },
+ "updater_err.network": {
+  "text": "Päivityksen lataus epäonnistui. Tarkista verkkoyhteys ja yritä uudelleen.",
+  "who": "both",
+  "where": "Update download/install error (native code \"network\"), red box on the update screen"
+ },
+ "updater_err.size_mismatch": {
+  "text": "Ladattu tiedosto on vajaa. Yritä uudelleen.",
+  "who": "both",
+  "where": "Update download/install error (native code \"size_mismatch\"), red box on the update screen"
+ },
+ "updater_err.checksum_mismatch": {
+  "text": "Ladattu tiedosto on vioittunut. Yritä uudelleen.",
+  "who": "both",
+  "where": "Update download/install error (native code \"checksum_mismatch\"), red box on the update screen"
+ },
+ "updater_err.wrong_package": {
+  "text": "Ladattu tiedosto ei ole tämän sovelluksen päivitys.",
+  "who": "both",
+  "where": "Update download/install error (native code \"wrong_package\"), red box on the update screen"
+ },
+ "updater_err.install_failed": {
+  "text": "Asennusohjelman avaaminen epäonnistui. Yritä uudelleen.",
+  "who": "both",
+  "where": "Update download/install error (native code \"install_failed\"), red box on the update screen"
+ },
+ "updater_err.no_file": {
+  "text": "Lataa päivitys ensin.",
+  "who": "both",
+  "where": "Update download/install error (native code \"no_file\"), red box on the update screen"
+ },
+ "updater_err.busy": {
+  "text": "Päivitystä ladataan jo.",
+  "who": "both",
+  "where": "Update download/install error (native code \"busy\"), red box on the update screen"
+ },
+ "updater_err.unknown": {
+  "text": "Päivityksessä meni jokin vikaan. Yritä uudelleen.",
+  "who": "both",
+  "where": "Update error with an unknown code"
+ },
+ "fmt.parent_acc_mama": {
+  "text": "äiti",
+  "who": "child",
+  "where": "Accusative form for the \"waiting for ...\" sentence (components), when the only parent is called by a mother-type name"
+ },
+ "fmt.parent_acc_tata": {
+  "text": "isä",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when the only parent is called by a father-type name"
+ },
+ "fmt.parent_acc_both": {
+  "text": "äiti tai isä",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when both a mother and a father exist"
+ },
+ "fmt.parent_acc_generic": {
+  "text": "aikuinen",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\" in all other cases"
+ },
+ "fmt.points": {
+  "plural": {
+   "one": "{count} piste",
+   "other": "{count} pistettä"
+  },
+  "who": "both",
+  "where": "Number of points, used in many places (points())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.devices": {
+  "plural": {
+   "one": "{count} laite",
+   "other": "{count} laitetta"
+  },
+  "who": "parent",
+  "where": "Status of a child's devices in parent's Settings (devices())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.no_device": {
+  "text": "Ei puhelinta",
+  "who": "parent",
+  "max": 20,
+  "where": "Status of a child without a device in parent's Settings (deviceStatus)"
+ },
+ "fmt.streak_hint": {
+  "plural": {
+   "one": "Tänään on vielä {count} tehtävä jäljellä. Tee se, niin putkesi kasvaa!",
+   "other": "Tänään on vielä {count} tehtävää jäljellä. Tee ne, niin putkesi kasvaa!"
+  },
+  "who": "child",
+  "where": "Text under the streak counter when missions remain today (streakHint)",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.days": {
+  "plural": {
+   "one": "{count} päivä",
+   "other": "{count} päivää"
+  },
+  "who": "both",
+  "where": "Number of days, e.g. streak length (days())",
+  "vars": [
+   "count"
+  ]
+ },
+ "templates.name_list": {
+  "text": "{names_but_last} ja {last_name}",
+  "who": "parent",
+  "where": "List of children's names joined with a conjunction (nameList), in the statuses of the missions menu and the piggy bank",
+  "vars": [
+   "names_but_last",
+   "last_name"
+  ]
+ },
+ "templates.badge_running": {
+  "text": "Käynnissä: {names}",
+  "who": "parent",
+  "where": "Short status under a missions menu item: the recurring mission is running for the children",
+  "vars": [
+   "names"
+  ]
+ },
+ "templates.badge_assigned_names": {
+  "text": "Annettu ({when}): {names}",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day to the children",
+  "vars": [
+   "when",
+   "names"
+  ]
+ },
+ "templates.badge_assigned": {
+  "text": "Annettu ({when})",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day (without names)",
+  "vars": [
+   "when"
+  ]
+ },
+ "templates.badge_not_assigned": {
+  "text": "Ei annettu",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a recurring menu item that is not running"
+ },
+ "templates.badge_never": {
+  "text": "Ei vielä annettu",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a menu item that was never assigned"
+ },
+ "push.channel_name": {
+  "text": "Tehtävät ja palkinnot",
+  "who": "both",
+  "max": 40,
+  "where": "Name of the notification channel in Android system settings"
+ },
+ "push.channel_description": {
+  "text": "Uudet tehtävät, hyväksynnät, muistutukset",
+  "who": "both",
+  "where": "Description of the notification channel in Android system settings"
+ },
+ "push.fallback_title": {
+  "text": "Ilmoitus",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner when a push notification has no title"
+ },
+ "update_notice.title": {
+  "text": "Uusi versio saatavilla",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner about an available update"
+ },
+ "update_notice.body": {
+  "text": "Versio {version} odottaa. Lataa napauttamalla.",
+  "who": "both",
+  "where": "Body of the update banner (tapping opens the update screen)",
+  "vars": [
+   "version"
+  ]
+ },
+ "pack_reason.first_task": {
+  "text": "Päivän ensimmäisestä tehtävästä!",
+  "who": "child",
+  "where": "Caption when opening a sticker pack: what it was earned for"
+ },
+ "pack_reason.bonus_task": {
+  "text": "Bonus tehtävästä!",
+  "who": "child",
+  "where": "Caption when opening a sticker pack"
+ },
+ "pack_reason.streak_days": {
+  "text": "Tarrapussi {days} päivän putkesta!",
+  "who": "child",
+  "where": "Caption when opening a pack earned for a streak",
+  "vars": [
+   "days"
+  ]
+ },
+ "pack_reason.streak": {
+  "text": "Tarrapussi putkesta!",
+  "who": "child",
+  "where": "Caption of a streak pack without the number of days"
+ },
+ "pack_reason.shop": {
+  "text": "Ostettu kaupasta",
+  "who": "child",
+  "where": "Caption of a pack bought in the shop"
+ },
+ "pack_reason.piggy": {
+  "text": "Säästöpossusta!",
+  "who": "child",
+  "where": "Caption of a pack from the piggy bank"
+ },
+ "piggy.saver_item": {
+  "text": "{name} ({saved}/{cost} p)",
+  "who": "parent",
+  "where": "Item in the list of children saving up for a reward (in piggy.savers_note)",
+  "vars": [
+   "name",
+   "saved",
+   "cost"
+  ]
+ },
+ "piggy.savers_note": {
+  "plural": {
+   "one": "{names} säästää tähän palkintoon säästöpossussa.",
+   "other": "{names} säästävät tähän palkintoon säästöpossuissaan."
+  },
+  "who": "parent",
+  "where": "Parent's warning when editing a reward that children are saving up for",
+  "vars": [
+   "count",
+   "names"
+  ]
+ },
+ "album.complete": {
+  "text": "Kaikki koossa!",
+  "who": "child",
+  "max": 20,
+  "where": "Text under the album progress bar when everything is collected"
+ },
+ "album.to_go": {
+  "text": "Vielä {count}, niin albumi on täynnä!",
+  "who": "child",
+  "where": "Text under the album progress bar",
+  "vars": [
+   "count"
+  ]
+ },
+ "rarity.common": {
+  "text": "Tavallinen",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "rarity.rare": {
+  "text": "Harvinainen",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "rarity.legendary": {
+  "text": "Legenda",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "item_kind.sticker": {
+  "text": "Tarra",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "item_kind.avatar": {
+  "text": "Avatar",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "item_kind.frame": {
+  "text": "Kehys",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "pending.busy_label": {
+  "text": "Odota hetki…",
+  "who": "both",
+  "where": "Hidden screen-reader text in a button while sending is in progress (a duck instead of the label)"
+ },
+ "support.label": {
+  "text": "Tarjoa tekijälle kahvit",
+  "who": "parent",
+  "where": "Text of the tip link for the creator (About, parent's Settings)"
+ },
+ "unlock.reason": {
+  "text": "Palaa vanhemman tilille",
+  "who": "parent",
+  "where": "System unlock dialog (fingerprint/face/PIN) when a parent returns from child mode: description"
+ },
+ "unlock.cancel": {
+  "text": "Peruuta",
+  "who": "parent",
+  "max": 16,
+  "where": "Cancel button in the system unlock dialog"
+ },
+ "unlock.android_title": {
+  "text": "Palaa vanhemman tilille",
+  "who": "parent",
+  "max": 32,
+  "where": "Title of the Android system biometric dialog"
+ },
+ "unlock.android_subtitle": {
+  "text": "Avaa samalla tavalla kuin puhelimen",
+  "who": "parent",
+  "max": 40,
+  "where": "Subtitle of the Android system biometric dialog"
+ },
+ "done_label.m": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 14,
+  "where": "Large \"done\" button on the child's mission card (masculine form, default)"
+ },
+ "done_label.f": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 14,
+  "where": "Large \"done\" button (feminine form)"
+ },
+ "task_icon.group_home": {
+  "text": "Koti",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_kitchen": {
+  "text": "Keittiö",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_hygiene": {
+  "text": "Hygienia",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_clothes": {
+  "text": "Vaatteet",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_school": {
+  "text": "Koulu",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_hobbies": {
+  "text": "Harrastukset",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_sport": {
+  "text": "Liikunta",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_pets": {
+  "text": "Lemmikit",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_nature": {
+  "text": "Luonto",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_other": {
+  "text": "Muut",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_rewards": {
+  "text": "Palkinnot",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.broom": {
+  "text": "Lakaisu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"broom\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.bucket": {
+  "text": "Lattioiden pesu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"bucket\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.sponge": {
+  "text": "Tiskit",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"sponge\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.plate": {
+  "text": "Pöydän kattaminen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"plate\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.bed": {
+  "text": "Sängyn petaus",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"bed\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.basket": {
+  "text": "Pyykit",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"basket\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.trash": {
+  "text": "Roskat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"trash\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.recycle": {
+  "text": "Kierrätys",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"recycle\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.window": {
+  "text": "Ikkunat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"window\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.couch": {
+  "text": "Olohuone",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"couch\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.toilet": {
+  "text": "Kylpyhuone",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"toilet\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.paper": {
+  "text": "Paperit",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"paper\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.toolbox": {
+  "text": "Nikkarointi",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.house": {
+  "text": "Koti",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.cart": {
+  "text": "Ostokset",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.package": {
+  "text": "Siivous",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.teddy": {
+  "text": "Lelut",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.puzzle": {
+  "text": "Palapeli",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.cooking": {
+  "text": "Ruoanlaitto",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.pot": {
+  "text": "Päivällinen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.bread": {
+  "text": "Aamupala",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.salad": {
+  "text": "Kasvikset",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.apple": {
+  "text": "Hedelmät",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.carrot": {
+  "text": "Porkkana",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.milk": {
+  "text": "Veden juominen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.tea": {
+  "text": "Tee",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.knife": {
+  "text": "Pilkkominen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.toothbrush": {
+  "text": "Hampaiden pesu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.tooth": {
+  "text": "Hampaat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.shower": {
+  "text": "Suihku",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.bath": {
+  "text": "Kylpy",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.soap": {
+  "text": "Käsienpesu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.lotion": {
+  "text": "Rasvaus",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.pill": {
+  "text": "Lääke",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.tshirt": {
+  "text": "Pukeutuminen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.socks": {
+  "text": "Sukat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.jeans": {
+  "text": "Housut",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.coat": {
+  "text": "Takki",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.sneaker": {
+  "text": "Kengät",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.cap": {
+  "text": "Pipo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.books": {
+  "text": "Kouluasiat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.book": {
+  "text": "Lukeminen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.pencil": {
+  "text": "Kirjoittaminen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.notebook": {
+  "text": "Vihko",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.backpack": {
+  "text": "Reppu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.abacus": {
+  "text": "Matematiikka",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.ruler": {
+  "text": "Viivain",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.globe": {
+  "text": "Maantieto",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.testtube": {
+  "text": "Kokeilu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.laptop": {
+  "text": "Tietokone",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.memo": {
+  "text": "Muistiinpanot",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.palette": {
+  "text": "Piirtäminen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.crayon": {
+  "text": "Värittäminen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.paintbrush": {
+  "text": "Maalaaminen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.scissors": {
+  "text": "Askartelu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.piano": {
+  "text": "Piano",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.guitar": {
+  "text": "Kitara",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.violin": {
+  "text": "Viulu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.drum": {
+  "text": "Rummut",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.microphone": {
+  "text": "Laulu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.chess": {
+  "text": "Shakki",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.yarn": {
+  "text": "Neulominen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.soccer": {
+  "text": "Jalkapallo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.basketball": {
+  "text": "Koripallo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.bicycle": {
+  "text": "Pyöräily",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.skate": {
+  "text": "Luistelu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.kite": {
+  "text": "Ulkoilu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.goggles": {
+  "text": "Uinti",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.hike": {
+  "text": "Kävely",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.dog": {
+  "text": "Koira",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.cat": {
+  "text": "Kissa",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.hamster": {
+  "text": "Hamsteri",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.rabbit": {
+  "text": "Kani",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.fish": {
+  "text": "Kalat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.bird": {
+  "text": "Lintu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.bone": {
+  "text": "Ruokinta",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.paws": {
+  "text": "Ulkoilutus",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.plant": {
+  "text": "Kukat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.seedling": {
+  "text": "Puutarha",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.leaves": {
+  "text": "Haravointi",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.snow": {
+  "text": "Lumenluonti",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.droplet": {
+  "text": "Kastelu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.tree": {
+  "text": "Metsä",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.alarm": {
+  "text": "Herätys",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.hourglass": {
+  "text": "Aika",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.bulb": {
+  "text": "Idea",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.gift": {
+  "text": "Lahja",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.hug": {
+  "text": "Auttaminen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.phone": {
+  "text": "Puhelin",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.star": {
+  "text": "Tähti",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.sparkles": {
+  "text": "Jotain kivaa",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.party": {
+  "text": "Juhlat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.rocket": {
+  "text": "Haaste",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.game": {
+  "text": "Pelaaminen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.icecream": {
+  "text": "Jäätelö",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.pizza": {
+  "text": "Pizza",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.movie": {
+  "text": "Elokuva",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.popcorn": {
+  "text": "Elokuvateatteri",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.ticket": {
+  "text": "Tapahtuma",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.money": {
+  "text": "Viikkoraha",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.coin": {
+  "text": "Kolikko",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.mobile": {
+  "text": "Puhelin",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.tv": {
+  "text": "Piirretyt",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.balloon": {
+  "text": "Elämys",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.donut": {
+  "text": "Herkku",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.candy": {
+  "text": "Karkki",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.rollercoaster": {
+  "text": "Huvipuisto",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.camping": {
+  "text": "Retkeily",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.toy": {
+  "text": "Lelu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.bookgift": {
+  "text": "Kirja",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.burger": {
+  "text": "Hampurilainen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.bubbletea": {
+  "text": "Bubble tea",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.crown": {
+  "text": "Saa valita ruoan",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.latenight": {
+  "text": "Valvoa pidempään",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.dogwalk": {
+  "text": "Koiralenkki",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.art": {
+  "text": "Kuvataide",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.ferris": {
+  "text": "Retki",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.music": {
+  "text": "Musiikki",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.match": {
+  "text": "Ottelu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "theme.kawaii.title": {
+  "text": "Pastelli-kawaii",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.kawaii.done_label": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.manga.title": {
+  "text": "Shōnen-manga",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.manga.done_label": {
+  "text": "Voitto!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.pixel.title": {
+  "text": "Pikseli-RPG",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.pixel.done_label": {
+  "text": "TASO LÄPI",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.neon.title": {
+  "text": "Neonmecha",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.neon.done_label": {
+  "text": "SUORITETTU",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.forest.title": {
+  "text": "Kodikas metsä",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.forest.done_label": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.magical.title": {
+  "text": "Taikatyttö (magical girl)",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.magical.done_label": {
+  "text": "Taikaa!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.shoujo.title": {
+  "text": "Shōjo-manga",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.shoujo.done_label": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.notebook.title": {
+  "text": "Ruutuvihko",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.notebook.done_label": {
+  "text": "Kymppi!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.guild.title": {
+  "text": "Isekai-kilta",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.guild.done_label": {
+  "text": "Tehtävä läpi",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ink.title": {
+  "text": "Ninjat ja tussi",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ink.done_label": {
+  "text": "Hiljaa tehty",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.retro90.title": {
+  "text": "90-luvun retroanime",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.retro90.done_label": {
+  "text": "Onnistui!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.space.title": {
+  "text": "Avaruusooppera",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.space.done_label": {
+  "text": "Suoritettu",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.sport.title": {
+  "text": "Urheiluanime",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.sport.done_label": {
+  "text": "Maali!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.monsters.title": {
+  "text": "Söpöt keräilyhirviöt",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.monsters.done_label": {
+  "text": "Ruoki!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ghosts.title": {
+  "text": "Pelottavan söpöt kummitukset",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ghosts.done_label": {
+  "text": "Hus pois!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.idols.title": {
+  "text": "Idolit lavalla",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.idols.done_label": {
+  "text": "Aplodit!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.lanterns.title": {
+  "text": "Lyhtyjuhla",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.lanterns.done_label": {
+  "text": "Sytytä!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.waves.title": {
+  "text": "Aallot ja puupiirros",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.waves.done_label": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.detective.title": {
+  "text": "Pieni etsivä",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.detective.done_label": {
+  "text": "RATKAISTU",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.bento.title": {
+  "text": "Kahvila ja bento",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.bento.done_label": {
+  "text": "Tarjoiltu!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ducks.title": {
+  "text": "Ankat ja hanhet",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ducks.done_label": {
+  "text": "Kvaak!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.capybara.title": {
+  "text": "Rento kapybara",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.capybara.done_label": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.axolotl.title": {
+  "text": "Aksolotli ja sammakot",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.axolotl.done_label": {
+  "text": "Molskis!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.comic.title": {
+  "text": "Pop-art-sarjakuva",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.comic.done_label": {
+  "text": "PAM!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.minimal.title": {
+  "text": "Minimal teineille",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.minimal.done_label": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.neutral.title": {
+  "text": "Oletus",
+  "who": "parent",
+  "max": 30,
+  "where": "Name of the default adults' theme in the theme list"
+ },
+ "theme.neutral.done_label": {
+  "text": "Hyväksy",
+  "who": "parent",
+  "max": 14,
+  "where": "Button text in the default adults' theme"
+ },
+ "core.recurrence_once": {
+  "text": "Kertatehtävä",
+  "who": "parent",
+  "max": 24,
+  "where": "Recurrence description in the parent's mission list (describeRecurrence)"
+ },
+ "core.recurrence_daily": {
+  "text": "Joka päivä",
+  "who": "parent",
+  "max": 24,
+  "where": "Recurrence description: every day (also weekly with all 7 days)"
+ },
+ "core.recurrence_weekly": {
+  "text": "Joka viikko: {days}",
+  "who": "parent",
+  "where": "Recurrence description: selected weekdays",
+  "vars": [
+   "days"
+  ]
+ },
+ "core.recurrence_every_n_weeks": {
+  "text": "{interval} viikon välein: {days}",
+  "who": "parent",
+  "where": "Recurrence description: every N weeks on selected weekdays",
+  "vars": [
+   "interval",
+   "days"
+  ]
+ },
+ "core.recurrence_monthly_late": {
+  "text": "Kuukausittain, {day}. päivä (tai kuun viimeinen)",
+  "who": "parent",
+  "where": "Monthly recurrence description for days 29-31",
+  "vars": [
+   "day"
+  ]
+ },
+ "core.recurrence_monthly": {
+  "text": "Kuukausittain, {day}. päivä",
+  "who": "parent",
+  "where": "Monthly recurrence description",
+  "vars": [
+   "day"
+  ]
+ }
+}

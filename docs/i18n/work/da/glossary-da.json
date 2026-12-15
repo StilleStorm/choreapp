@@ -1,0 +1,296 @@
+{
+ "terms": {
+  "task": {
+   "t": "udfordring",
+   "avoid": [
+    "opgave (som hovedbegreb)",
+    "pligt",
+    "tjans",
+    "mission",
+    "job"
+   ],
+   "note": "hovedbegreb som appnavnet; en udfordring, udfordringen, udfordringer; 'mission' lyder religiøst på dansk"
+  },
+  "mission": {
+   "t": "udfordring",
+   "avoid": [
+    "mission",
+    "opgave"
+   ],
+   "note": "identisk med task"
+  },
+  "done_button": {
+   "t": "Klaret!",
+   "avoid": [
+    "Udført!",
+    "Færdig!",
+    "Jeg har gjort det!",
+    "Gjort!"
+   ],
+   "note": "én form uden køn; stolt udråb; 'udført' lyder som pligter"
+  },
+  "approve": {
+   "t": "godkende",
+   "avoid": [
+    "acceptere",
+    "tillade",
+    "bekræfte"
+   ],
+   "note": "knap: Godkend; bevidst anderledes end pass_late"
+  },
+  "reject": {
+   "t": "sende tilbage",
+   "avoid": [
+    "afvise",
+    "afslå",
+    "underkende"
+   ],
+   "note": "blidt, uden straf; knap: Send tilbage; barnet ser fx 'Prøv igen'"
+  },
+  "points": {
+   "t": "point",
+   "avoid": [
+    "points",
+    "mønter",
+    "penge",
+    "pt."
+   ],
+   "note": "et point, flere point (uændret i flertal); forkortelse 'p' kun i chips med max 8; ingen rigtig valuta"
+  },
+  "sticker": {
+   "t": "klistermærke",
+   "avoid": [
+    "sticker (som hovedbegreb)",
+    "mærkat",
+    "klistermærkerne små"
+   ],
+   "note": "et klistermærke, klistermærker (intetkøn: 'et sjældent klistermærke'); som i WhatsApp DA"
+  },
+  "album": {
+   "t": "album",
+   "avoid": [
+    "hæfte",
+    "bog"
+   ],
+   "note": "klistermærkealbum (i ét ord); et album, flere albummer/album"
+  },
+  "pack": {
+   "t": "pakke",
+   "avoid": [
+    "booster",
+    "pose",
+    "pakket"
+   ],
+   "note": "klistermærkepakke, bonuspakke; 'åbn pakken'"
+  },
+  "piggy_bank": {
+   "t": "sparegris",
+   "avoid": [
+    "sparebøsse",
+    "sparekonto",
+    "opsparing"
+   ],
+   "note": "'læg i sparegrisen'; til sidst 'tøm sparegrisen' eller 'åbn sparegrisen', ikke 'knus'"
+  },
+  "reward": {
+   "t": "belønning",
+   "avoid": [
+    "præmie (som hovedbegreb)",
+    "gave",
+    "pris"
+   ],
+   "note": "aftalt i familien, købes for point; fanen (max 10) hedder dog 'Præmier'"
+  },
+  "shop": {
+   "t": "butik",
+   "avoid": [
+    "shop",
+    "forretning",
+    "købmand"
+   ],
+   "note": "veksle point til belønninger og klistermærker; aldrig rigtige penge; 'vælg', ikke 'køb' hvor muligt"
+  },
+  "streak": {
+   "t": "serie",
+   "avoid": [
+    "streak",
+    "stime",
+    "stribe",
+    "gentagelse"
+   ],
+   "note": "dage i træk: 'en serie på 7 dage', '7 dage i træk'; ALDRIG for schedule"
+  },
+  "bonus": {
+   "t": "bonus",
+   "avoid": [
+    "præmie"
+   ],
+   "note": "en bonus, bonusser; 'bonuspoint'"
+  },
+  "theme": {
+   "t": "tema",
+   "avoid": [
+    "motiv",
+    "design",
+    "skin"
+   ],
+   "note": "et tema; som Android DA ('Mørkt tema'); 25 temaer"
+  },
+  "avatar": {
+   "t": "avatar",
+   "avoid": [
+    "profilbillede (medmindre det er et foto)"
+   ],
+   "note": "en avatar, avatarer"
+  },
+  "frame": {
+   "t": "ramme",
+   "avoid": [
+    "kant",
+    "indfatning"
+   ],
+   "note": "en ramme om avataren; i kataloget præfiks 'Ramme: '"
+  },
+  "rarity_common": {
+   "t": "almindelig",
+   "avoid": [
+    "normal",
+    "simpel",
+    "vanlig"
+   ],
+   "note": "bøjes: 'almindeligt' ved intetkøn (klistermærke)"
+  },
+  "rarity_rare": {
+   "t": "sjælden",
+   "avoid": [
+    "rar"
+   ],
+   "note": "bøjes: 'sjældent' ved intetkøn; 'sjældne' i flertal"
+  },
+  "rarity_legendary": {
+   "t": "legendarisk",
+   "avoid": [
+    "episk"
+   ],
+   "note": "uændret i intetkøn; 'legendariske' i flertal"
+  },
+  "family": {
+   "t": "familie",
+   "avoid": [],
+   "note": "'familiens navn' – aldrig 'familienavn' (= efternavn)"
+  },
+  "home": {
+   "t": "hjem",
+   "avoid": [
+    "hus",
+    "bolig"
+   ],
+   "note": "barnet kan høre til flere hjem: 'hos mor og hos far'; i butikken neutralt 'to hjem'"
+  },
+  "parent": {
+   "t": "forælder / forældre",
+   "avoid": [
+    "mor/far i formelle tekster"
+   ],
+   "note": "i børnetekster hellere 'mor eller far'; 'forælder' i indstillinger og juridiske tekster"
+  },
+  "adult": {
+   "t": "voksen",
+   "avoid": [
+    "myndig person"
+   ],
+   "note": "samme ord for adult og grown-up; barn: 'en voksen', 'de voksne derhjemme'; forælder: 'voksne i familien'"
+  },
+  "child": {
+   "t": "barn",
+   "avoid": [
+    "unge",
+    "knægt",
+    "pige/dreng (generisk)"
+   ],
+   "note": "et barn, børn, 'dit barn' (ikke norsk 'barnet ditt')"
+  },
+  "today": {
+   "t": "I dag",
+   "avoid": [
+    "Idag",
+    "Dagen"
+   ],
+   "note": "to ord; fanen 'I dag'"
+  },
+  "invite_code": {
+   "t": "kode",
+   "avoid": [
+    "pinkode",
+    "adgangskode"
+   ],
+   "note": "6-cifret kode eller QR-kode; barnets knap: 'Kode fra mor eller far'"
+  },
+  "device": {
+   "t": "enhed",
+   "avoid": [
+    "apparat",
+    "telefon (generisk)"
+   ],
+   "note": "'telefon/mobil' kun når det reelt er en telefon"
+  },
+  "profile": {
+   "t": "profil",
+   "avoid": [],
+   "note": "en profil"
+  },
+  "collection": {
+   "t": "samling",
+   "avoid": [
+    "kollektion"
+   ],
+   "note": "'din samling'"
+  },
+  "pass_late": {
+   "t": "tælle med",
+   "avoid": [
+    "godkende",
+    "acceptere",
+    "bestå"
+   ],
+   "note": "for sent indsendt: knap 'Tæl med' ('Tæl med for {points} point'); BEVIDST anderledes end approve"
+  },
+  "template_list": {
+   "t": "Udfordringer (fane)",
+   "avoid": [
+    "menu",
+    "skabeloner",
+    "liste"
+   ],
+   "note": "forælderens fane med skabeloner; 12 tegn > max 10 – redaktør: hæv max til 12, ellers 'Opgaver' som eneste undtagelse"
+  },
+  "schedule": {
+   "t": "gentagelse",
+   "avoid": [
+    "serie",
+    "plan",
+    "skema"
+   ],
+   "note": "tilbagevendende udfordring ('gentages hver mandag', 'Stop gentagelsen'); IKKE streak"
+  },
+  "shield": {
+   "t": "skjold",
+   "avoid": [
+    "beskyttelse"
+   ],
+   "note": "et skjold; 'Skjoldet reddede din serie!'"
+  }
+ },
+ "forbidden": [
+  "\\bpligt(en|er|erne)?\\b",
+  "\\bhuslig(e)?\\s+(pligt|opgave|gøremål|arbejde)\\w*",
+  "\\bhusarbejde\\w*",
+  "\\bhusholdnings(opgave|arbejde|pligt)\\w*",
+  "\\btjans(e|en|er|erne)?\\b",
+  "\\blektie(r|rne)?\\b",
+  "\\brengøringsplan\\w*",
+  "\\bpoints\\b(?!\\})",
+  "\\bstreaks?\\b",
+  "\\bboosters?\\b"
+ ]
+}

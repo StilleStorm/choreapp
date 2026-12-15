@@ -1,0 +1,1460 @@
+{
+ "parent_layout.tab_today": {
+  "text": "I dag"
+ },
+ "parent_layout.tab_week": {
+  "text": "Vecka"
+ },
+ "parent_layout.tab_tasks": {
+  "text": "Uppdrag"
+ },
+ "parent_layout.tab_kids": {
+  "text": "Barn"
+ },
+ "parent_layout.tab_rewards": {
+  "text": "Belöningar"
+ },
+ "parent_layout.tab_settings": {
+  "text": "Alternativ"
+ },
+ "child_layout.tab_today": {
+  "text": "I dag"
+ },
+ "child_layout.tab_week": {
+  "text": "Vecka"
+ },
+ "child_layout.tab_points": {
+  "text": "Poäng"
+ },
+ "child_layout.tab_shop": {
+  "text": "Butik"
+ },
+ "child_layout.tab_profile": {
+  "text": "Profil"
+ },
+ "parent_kids.title": {
+  "text": "Barn"
+ },
+ "parent_kids.balance": {
+  "text": "{points} p"
+ },
+ "parent_kids.streak_days": {
+  "plural": {
+   "one": "{count} dag",
+   "other": "{count} dagar"
+  }
+ },
+ "parent_kids.streak_record": {
+  "text": "rekord: {count}"
+ },
+ "parent_kids.empty": {
+  "text": "Inga barn än."
+ },
+ "parent_kids.add_child_button": {
+  "text": "Lägg till barn"
+ },
+ "parent_tasks.title": {
+  "text": "Uppdrag"
+ },
+ "parent_tasks.new_button": {
+  "text": "Nytt"
+ },
+ "parent_tasks.empty": {
+  "text": "Inga uppdrag än."
+ },
+ "parent_tasks.add_first_button": {
+  "text": "Lägg till första uppdraget"
+ },
+ "parent_tasks.row_meta": {
+  "text": "{recurrence} · {badge}"
+ },
+ "parent_tasks.section_recurring": {
+  "text": "Återkommande"
+ },
+ "parent_tasks.section_one_off": {
+  "text": "Engångsuppdrag"
+ },
+ "parent_settings_theme.title": {
+  "text": "Appens utseende"
+ },
+ "parent_settings_theme.hint": {
+  "text": "Temat ser bara du, på alla telefoner där du loggar in."
+ },
+ "parent_settings_theme.apply_button": {
+  "text": "Använd"
+ },
+ "parent_tasks_new.title": {
+  "text": "Nytt uppdrag"
+ },
+ "parent_tasks_new.submit_button": {
+  "text": "Lägg till mall"
+ },
+ "parent_tasks_new.submit_hint": {
+  "text": "Sedan väljer du vem som ska göra det och när."
+ },
+ "parent_tasks_new.save_only_button": {
+  "text": "Spara bara under Uppdrag"
+ },
+ "parent_tasks_assign.title": {
+  "text": "Ge ett uppdrag"
+ },
+ "parent_tasks_assign.saved_info": {
+  "text": "Sparat under Uppdrag. Välj nu vem och när."
+ },
+ "parent_tasks_assign.submit_button": {
+  "text": "Ge uppdraget"
+ },
+ "child_themes.title": {
+  "text": "Appens utseende"
+ },
+ "child_themes.button_says_heading": {
+  "text": "Knappen säger"
+ },
+ "child_themes.done_masculine": {
+  "text": "Fixat!"
+ },
+ "child_themes.done_feminine": {
+  "text": "Fixat!"
+ },
+ "child_themes.pick_theme_heading": {
+  "text": "Välj tema"
+ },
+ "child_week.title": {
+  "text": "Vecka"
+ },
+ "child_week.subtitle": {
+  "text": "Det här händer de närmaste dagarna"
+ },
+ "child_week.day_title": {
+  "text": "{weekday} {date}"
+ },
+ "child_week.free_day": {
+  "text": "Ledigt!"
+ },
+ "child_week.due_time": {
+  "text": "senast {time}"
+ },
+ "child_week.points_badge": {
+  "text": "+{points}"
+ },
+ "parent_today.toast_approved": {
+  "text": "{name}: +{points} p{extras}"
+ },
+ "parent_today.toast_extras_joiner": {
+  "text": " och {list}"
+ },
+ "parent_today.toast_extra_stickers": {
+  "plural": {
+   "one": "1 klistermärke",
+   "other": "{count} klistermärken"
+  }
+ },
+ "parent_today.toast_extra_bonus": {
+  "text": "+{points} p i bonus"
+ },
+ "parent_today.toast_sent_back": {
+  "text": "Skickat tillbaka."
+ },
+ "parent_today.toast_task_not_found": {
+  "text": "Uppdraget hittades inte. Uppdatera skärmen."
+ },
+ "parent_today.title": {
+  "text": "I dag"
+ },
+ "parent_today.section_to_review": {
+  "text": "Att granska"
+ },
+ "parent_today.no_approvals": {
+  "text": "Inget väntar på granskning."
+ },
+ "parent_today.reported_at": {
+  "text": "inskickat {time}"
+ },
+ "parent_today.task_from_day": {
+  "text": " · uppdrag från {day}"
+ },
+ "parent_today.late_badge": {
+  "text": "för sent"
+ },
+ "parent_today.late_other_day_hint": {
+  "text": "Inskickat för sent för den dagen. Flytta uppdraget till i dag om du vill godta det."
+ },
+ "parent_today.reject_button": {
+  "text": "Godta inte"
+ },
+ "parent_today.move_to_today_button": {
+  "text": "Flytta till i dag"
+ },
+ "parent_today.late_same_day_hint": {
+  "text": "Sent, men samma dag. Om du godtar det bryts inte sviten."
+ },
+ "parent_today.less_button": {
+  "text": "Färre p"
+ },
+ "parent_today.pass_button": {
+  "text": "Godta"
+ },
+ "parent_today.redo_button": {
+  "text": "Skicka tillbaka"
+ },
+ "parent_today.approve_button": {
+  "text": "Godkänn"
+ },
+ "parent_today.child_done_count": {
+  "text": "{done} av {total} klara"
+ },
+ "parent_today.child_no_tasks": {
+  "text": "Inga uppdrag i dag."
+ },
+ "parent_today.no_children": {
+  "text": "Lägg till ett barn under Alternativ och sedan första uppdraget."
+ },
+ "parent_today.go_to_settings_button": {
+  "text": "Gå till Alternativ"
+ },
+ "parent_today.reject_sheet_title": {
+  "text": "Skicka tillbaka"
+ },
+ "parent_today.sheet_task_line": {
+  "text": "{name}: {task}"
+ },
+ "parent_today.reject_comment_label": {
+  "text": "Vad ska fixas? (valfritt)"
+ },
+ "parent_today.reject_comment_placeholder": {
+  "text": "t.ex. Det ligger fortfarande lego under sängen"
+ },
+ "parent_today.reject_submit_button": {
+  "text": "Skicka tillbaka"
+ },
+ "parent_today.less_sheet_title": {
+  "text": "Godta för färre poäng"
+ },
+ "parent_today.less_question": {
+  "text": "Hur många poäng? Uppdraget ger {points} p."
+ },
+ "parent_today.less_chip": {
+  "text": "{points} p"
+ },
+ "parent_today.less_submit_button": {
+  "text": "Godta för {points} p"
+ },
+ "parent_week.title": {
+  "text": "Vecka"
+ },
+ "parent_week.prev_week_aria": {
+  "text": "Föregående vecka"
+ },
+ "parent_week.next_week_aria": {
+  "text": "Nästa vecka"
+ },
+ "parent_week.no_children": {
+  "text": "Lägg till barn under Alternativ för att se veckan."
+ },
+ "parent_week.cell_aria": {
+  "text": "{name}, {date}: {done} av {total} klara"
+ },
+ "parent_week.legend_all_done": {
+  "text": "allt klart"
+ },
+ "parent_week.legend_waiting": {
+  "text": "väntar på granskning"
+ },
+ "parent_week.legend_overdue": {
+  "text": "försenat"
+ },
+ "parent_week.day_sheet_title": {
+  "text": "{name}: {date}"
+ },
+ "parent_week.day_sheet_empty": {
+  "text": "Inga uppdrag."
+ },
+ "parent_task.fallback_title": {
+  "text": "Uppdrag"
+ },
+ "parent_task.head_meta": {
+  "text": "{recurrence} · {points} p{due}"
+ },
+ "parent_task.due_suffix": {
+  "text": " · senast {time}"
+ },
+ "parent_task.assign_button": {
+  "text": "Ge uppdraget"
+ },
+ "parent_task.active_series_heading": {
+  "text": "Aktiva upprepningar"
+ },
+ "parent_task.series_meta": {
+  "text": "{recurrence}{due} · {points} p"
+ },
+ "parent_task.series_assignees": {
+  "text": "{names}"
+ },
+ "parent_task.stop_series_confirm": {
+  "text": "Avsluta upprepningen från i morgon? Dagens och tidigare uppdrag finns kvar."
+ },
+ "parent_task.cancel_button": {
+  "text": "Avbryt"
+ },
+ "parent_task.stop_button": {
+  "text": "Avsluta"
+ },
+ "parent_task.change_series_button": {
+  "text": "Ändra"
+ },
+ "parent_task.apply_to_series_question": {
+  "text": "Ändra även aktiva upprepningar från i morgon?"
+ },
+ "parent_task.apply_to_series_hint": {
+  "text": "Bara de fält du har ändrat påverkas. Dagens uppdrag förblir som de är."
+ },
+ "parent_task.apply_yes_button": {
+  "text": "Ja, från i morgon"
+ },
+ "parent_task.apply_template_only_button": {
+  "text": "Bara mallen"
+ },
+ "parent_task.edit_template": {
+  "text": "Redigera mallen"
+ },
+ "parent_task.save_template_button": {
+  "text": "Spara mallen"
+ },
+ "parent_task.end_series_too_question": {
+  "text": "Avsluta även upprepningarna från i morgon?"
+ },
+ "parent_task.end_series_too_hint": {
+  "text": "Uppdraget försvinner från listan. Dagens och klara uppdrag finns kvar."
+ },
+ "parent_task.end_series_yes_button": {
+  "text": "Ja, avsluta upprepningarna"
+ },
+ "parent_task.remove_only_button": {
+  "text": "Nej, ta bara bort mallen"
+ },
+ "parent_task.remove_confirm": {
+  "text": "Ta bort från listan? Uppdrag som barnen redan har fått finns kvar."
+ },
+ "parent_task.remove_button": {
+  "text": "Ta bort från listan"
+ },
+ "parent_task_edit.title_series": {
+  "text": "Ändra upprepning"
+ },
+ "parent_task_edit.title_task": {
+  "text": "Ändra uppdrag"
+ },
+ "parent_task_edit.done_locked_info": {
+  "text": "Uppdraget är redan klart och kan inte ändras. Du kan ge det igen från listan Uppdrag."
+ },
+ "parent_task_edit.assign_again_button": {
+  "text": "Ge uppdraget igen"
+ },
+ "parent_task_edit.save_button": {
+  "text": "Spara ändringar"
+ },
+ "parent_task_edit.series_date_hint": {
+  "text": "Ändringarna gäller från i morgon. Dagens uppdrag ändrar du under fliken I dag."
+ },
+ "parent_task_edit.end_series_confirm": {
+  "text": "Avsluta upprepningen från i morgon? Dagens och tidigare uppdrag finns kvar."
+ },
+ "parent_task_edit.cancel_button": {
+  "text": "Avbryt"
+ },
+ "parent_task_edit.end_series_button": {
+  "text": "Avsluta upprepning"
+ },
+ "parent_task_edit.template_link": {
+  "text": "Öppna mallen under Uppdrag"
+ },
+ "parent_settings.err_password_too_short": {
+  "text": "Lösenordet måste ha minst 8 tecken."
+ },
+ "parent_settings.err_passwords_differ": {
+  "text": "Lösenorden stämmer inte överens."
+ },
+ "parent_settings.email_changed": {
+  "text": "E-postadressen har ändrats."
+ },
+ "parent_settings.password_changed": {
+  "text": "Lösenordet har ändrats. Andra telefoner har loggats ut."
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "text": "Tysta timmar måste börja och sluta vid olika tider."
+ },
+ "parent_settings.title": {
+  "text": "Inställningar"
+ },
+ "parent_settings.family_subtitle": {
+  "text": "Familjen {family_name}"
+ },
+ "parent_settings.section_children": {
+  "text": "Barn"
+ },
+ "parent_settings.no_children": {
+  "text": "Inga barn än."
+ },
+ "parent_settings.add_child": {
+  "text": "Lägg till barn"
+ },
+ "parent_settings.section_adults": {
+  "text": "Föräldrar och andra vuxna"
+ },
+ "parent_settings.you_suffix": {
+  "text": "{name} (du)"
+ },
+ "parent_settings.admin_label": {
+  "text": "Administratör"
+ },
+ "parent_settings.add_adult_button": {
+  "text": "Lägg till en vuxen"
+ },
+ "parent_settings.transfer_admin": {
+  "text": "Lämna över administratörsrollen"
+ },
+ "parent_settings.section_family": {
+  "text": "Familj och aviseringar"
+ },
+ "parent_settings.family_name_label": {
+  "text": "Familjens namn"
+ },
+ "parent_settings.reminder_label": {
+  "text": "Daglig påminnelse om uppdrag"
+ },
+ "parent_settings.reminder_hint": {
+  "text": "Barn med uppdrag kvar att göra får en påminnelse per dag."
+ },
+ "parent_settings.quiet_hours_label": {
+  "text": "Tysta timmar"
+ },
+ "parent_settings.quiet_from_label": {
+  "text": "Från"
+ },
+ "parent_settings.quiet_to_label": {
+  "text": "Till"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "text": "Under de här timmarna får ingen aviseringar. De som väntar kommer på morgonen i en samlad avisering."
+ },
+ "parent_settings.saved_button": {
+  "text": "Sparat ✓"
+ },
+ "parent_settings.save_button": {
+  "text": "Spara"
+ },
+ "parent_settings.section_account": {
+  "text": "Konto"
+ },
+ "parent_settings.change_email": {
+  "text": "Ändra e-postadress"
+ },
+ "parent_settings.change_password": {
+  "text": "Ändra lösenord"
+ },
+ "parent_settings.switch_to_child": {
+  "text": "Byt till barnets konto"
+ },
+ "parent_settings.switch_to_child_sub": {
+  "text": "För barn utan egen telefon"
+ },
+ "parent_settings.app_look": {
+  "text": "Appens utseende"
+ },
+ "parent_settings.app_version": {
+  "text": "Appversion"
+ },
+ "parent_settings.support_sub": {
+  "text": "Appen är gratis och utan annonser"
+ },
+ "parent_settings.about": {
+  "text": "Om appen"
+ },
+ "parent_settings.logout": {
+  "text": "Logga ut"
+ },
+ "parent_settings.delete_family": {
+  "text": "Ta bort familjen"
+ },
+ "parent_settings.delete_account": {
+  "text": "Ta bort kontot"
+ },
+ "parent_settings.add_child_question": {
+  "text": "Har barnet en egen telefon eller surfplatta?"
+ },
+ "parent_settings.has_phone": {
+  "text": "Har egen telefon"
+ },
+ "parent_settings.has_phone_sub": {
+  "text": "Du kopplar den med en QR-kod eller 6 siffror"
+ },
+ "parent_settings.no_phone": {
+  "text": "Har ingen telefon"
+ },
+ "parent_settings.no_phone_sub": {
+  "text": "Barnet använder din telefon"
+ },
+ "parent_settings.child_name_label": {
+  "text": "Vad ska barnet kallas?"
+ },
+ "parent_settings.nickname_hint": {
+  "text": "Det får vara ett smeknamn. Skriv inte efternamnet."
+ },
+ "parent_settings.add_child_no_phone_info": {
+  "text": "Barnet använder appen på din telefon (”Byt till barnets konto”). Du kan lägga till en telefon senare i barnets profil."
+ },
+ "parent_settings.back_button": {
+  "text": "Tillbaka"
+ },
+ "parent_settings.add_button": {
+  "text": "Lägg till"
+ },
+ "parent_settings.child_added": {
+  "text": "{name} är med i familjen."
+ },
+ "parent_settings.child_added_hint": {
+  "text": "{device_status}. Byt telefonen till barnets konto så att barnet kan se sina uppdrag."
+ },
+ "parent_settings.switch_now_button": {
+  "text": "Byt nu"
+ },
+ "parent_settings.close_button": {
+  "text": "Stäng"
+ },
+ "parent_settings.choose_avatar_button": {
+  "text": "Eller välj en avatar"
+ },
+ "parent_settings.name_label_child": {
+  "text": "Namn"
+ },
+ "parent_settings.name_label_adult": {
+  "text": "Förnamn"
+ },
+ "parent_settings.others_edit_by_admin": {
+  "text": "Andra vuxnas profiler ändras av familjens administratör."
+ },
+ "parent_settings.add_device_button": {
+  "text": "Lägg till en enhet till"
+ },
+ "parent_settings.add_device_hint": {
+  "text": "Telefon eller surfplatta. Barnets andra enheter förblir inloggade."
+ },
+ "parent_settings.move_confirm": {
+  "text": "{name}: alla andra enheter loggas ut (nu: {devices}). Poäng, klistermärken och uppdrag finns kvar."
+ },
+ "parent_settings.cancel_button": {
+  "text": "Avbryt"
+ },
+ "parent_settings.move_button": {
+  "text": "Flytta"
+ },
+ "parent_settings.move_to_new_phone": {
+  "text": "Flytta till en ny telefon"
+ },
+ "parent_settings.move_hint": {
+  "text": "Barnet behåller poäng, klistermärken och historik. Alla andra enheter loggas ut."
+ },
+ "parent_settings.password_reset_code": {
+  "text": "Kod för nytt lösenord"
+ },
+ "parent_settings.remove_child_confirm": {
+  "text": "Profilen för {name} tas bort tillsammans med poäng, klistermärken, uppdragshistorik och bild. Alla enheter loggas ut. Det går inte att ångra."
+ },
+ "parent_settings.remove_adult_confirm": {
+  "text": "Kontot för {name} tas bort (e-postadress, lösenord, bild) och telefonen loggas ut. Uppdrag som den personen har skapat flyttas över till dig."
+ },
+ "parent_settings.remove_from_family": {
+  "text": "Ta bort från familjen"
+ },
+ "parent_settings.switch_info": {
+  "text": "Barnet använder appen på din telefon och ser bara sina egna skärmar. Ditt konto förblir inloggat. För att byta tillbaka väljer du ”Tillbaka till föräldern” i barnets profil och låser upp telefonen (fingeravtryck, ansikte, pinkod eller mönster) eller anger ditt lösenord."
+ },
+ "parent_settings.avatar_sheet_title": {
+  "text": "Avatar"
+ },
+ "parent_settings.no_avatar_button": {
+  "text": "Ingen avatar (bild eller initialer)"
+ },
+ "parent_settings.new_email_label": {
+  "text": "Ny e-postadress"
+ },
+ "parent_settings.new_password_label": {
+  "text": "Nytt lösenord"
+ },
+ "parent_settings.new_password_hint": {
+  "text": "Minst 8 tecken. Andra telefoner loggas ut."
+ },
+ "parent_settings.repeat_password_label": {
+  "text": "Upprepa det nya lösenordet"
+ },
+ "parent_settings.current_password_label": {
+  "text": "Nuvarande lösenord"
+ },
+ "parent_settings.new_admin_label": {
+  "text": "Ny administratör"
+ },
+ "parent_settings.admin_option": {
+  "text": "{name} ({email})"
+ },
+ "parent_settings.transfer_admin_warning": {
+  "text": "{name} kommer att sköta familjens inställningar, hantera vuxna och kunna ta bort medlemmar. Du blir en vanlig förälder och kan inte ångra det själv."
+ },
+ "parent_settings.this_person": {
+  "text": "Den här personen"
+ },
+ "parent_settings.your_password_label": {
+  "text": "Ditt lösenord"
+ },
+ "parent_settings.transfer_admin_button": {
+  "text": "Lämna över rollen"
+ },
+ "parent_settings.logout_sheet_title": {
+  "text": "Logga ut?"
+ },
+ "parent_settings.logout_info": {
+  "text": "För att komma tillbaka loggar du in igen med e-postadress och lösenord. Uppdrag, poäng och belöningar finns kvar som de är."
+ },
+ "parent_settings.delete_family_sheet_title": {
+  "text": "Ta bort hela familjen"
+ },
+ "parent_settings.delete_family_warning": {
+  "text": "Du tar bort familjen ”{family_name}” och allt som hör till den: barnens profiler, uppdrag, poäng, klistermärken, belöningar, egna paket och bilder, och alla vuxnas konton. <strong>Ditt konto tas också bort</strong> och du kan inte längre logga in med den här e-postadressen. Alla telefoner loggas ut."
+ },
+ "parent_settings.delete_account_warning": {
+  "text": "Du tar bort ditt konto: e-postadress, lösenord, namn och bild. Familjen och barnen finns kvar, och uppdrag som du har skapat flyttas över till administratören."
+ },
+ "parent_settings.cannot_undo": {
+  "text": "Det går inte att ångra."
+ },
+ "parent_settings.leave_only_hint": {
+  "text": "Vill du bara lämna familjen och låta den finnas kvar? Lämna först över administratörsrollen till en annan vuxen och ta sedan bort ditt konto."
+ },
+ "parent_settings.type_family_name_label": {
+  "text": "Skriv familjens namn: {family_name}"
+ },
+ "parent_settings.password_label": {
+  "text": "Lösenord"
+ },
+ "parent_rewards.toast_delivered": {
+  "text": "Markerad som utdelad."
+ },
+ "parent_rewards.toast_cancelled": {
+  "text": "Ångrat. {name} får tillbaka {points} p."
+ },
+ "parent_rewards.toast_restored_visible": {
+  "text": "{reward} finns i butiken igen."
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "text": "{reward} går att välja igen när du visar den i butiken."
+ },
+ "parent_rewards.toast_prices_saved": {
+  "text": "Priserna har sparats."
+ },
+ "parent_rewards.pack_source_own": {
+  "text": "eget"
+ },
+ "parent_rewards.title": {
+  "text": "Belöningar"
+ },
+ "parent_rewards.section_to_deliver": {
+  "text": "Att dela ut"
+ },
+ "parent_rewards.request_meta": {
+  "text": "{name} · {points} p · {date}"
+ },
+ "parent_rewards.cancel_refund_button": {
+  "text": "Ångra köpet"
+ },
+ "parent_rewards.delivered_button": {
+  "text": "Utdelad"
+ },
+ "parent_rewards.no_requests": {
+  "text": "Ingen väntar på en belöning."
+ },
+ "parent_rewards.section_your_rewards": {
+  "text": "Familjens belöningar"
+ },
+ "parent_rewards.add_button": {
+  "text": "Lägg till"
+ },
+ "parent_rewards.one_time_used": {
+  "text": "en gång · använd"
+ },
+ "parent_rewards.one_time": {
+  "text": "en gång"
+ },
+ "parent_rewards.savers": {
+  "text": "i spargrisen: {names}"
+ },
+ "parent_rewards.hidden_badge": {
+  "text": "dold"
+ },
+ "parent_rewards.cost_badge": {
+  "text": "{points} p"
+ },
+ "parent_rewards.restore_button": {
+  "text": "Återställ"
+ },
+ "parent_rewards.empty": {
+  "text": "Barnen ser inte belöningshyllan förrän du lägger till den första belöningen."
+ },
+ "parent_rewards.section_recent": {
+  "text": "Senaste"
+ },
+ "parent_rewards.recent_row": {
+  "text": "{name}: {reward}"
+ },
+ "parent_rewards.status_delivered": {
+  "text": "utdelad"
+ },
+ "parent_rewards.status_cancelled": {
+  "text": "ångrad"
+ },
+ "parent_rewards.section_prices": {
+  "text": "Priser i butiken (klistermärken, avatarer, ramar)"
+ },
+ "parent_rewards.price_common": {
+  "text": "Vanliga"
+ },
+ "parent_rewards.price_rare": {
+  "text": "Sällsynta"
+ },
+ "parent_rewards.price_legendary": {
+  "text": "Legendariska"
+ },
+ "parent_rewards.save_prices_button": {
+  "text": "Spara priser"
+ },
+ "parent_rewards.section_packs": {
+  "text": "Klistermärkespaket"
+ },
+ "parent_rewards.custom_pack": {
+  "text": "Eget paket"
+ },
+ "parent_rewards.pack_meta": {
+  "text": "{count} st · {license}{built_in}"
+ },
+ "parent_rewards.license_private": {
+  "text": "privat"
+ },
+ "parent_rewards.built_in_suffix": {
+  "text": " · inbyggt"
+ },
+ "parent_rewards.pack_enabled_aria": {
+  "text": "På"
+ },
+ "parent_rewards.licenses_link": {
+  "text": "Bildlicenser"
+ },
+ "parent_rewards.edit_reward_title": {
+  "text": "Redigera belöning"
+ },
+ "parent_rewards.new_reward_title": {
+  "text": "Ny belöning"
+ },
+ "parent_rewards.name_label": {
+  "text": "Namn"
+ },
+ "parent_rewards.reward_name_placeholder": {
+  "text": "t.ex. En timme tv-spel"
+ },
+ "parent_rewards.cost_label": {
+  "text": "Kostnad i poäng"
+ },
+ "parent_rewards.cost_hint": {
+  "text": "En dag med uppdrag ger oftast runt 30 poäng."
+ },
+ "parent_rewards.kind_label": {
+  "text": "Typ av belöning"
+ },
+ "parent_rewards.kind_permanent": {
+  "text": "Återkommande"
+ },
+ "parent_rewards.kind_one_time": {
+  "text": "En gång"
+ },
+ "parent_rewards.one_time_hint": {
+  "text": "Försvinner ur butiken när ett barn väljer den (t.ex. en biotur). Kommer tillbaka om du ångrar köpet och ger tillbaka poängen."
+ },
+ "parent_rewards.permanent_hint": {
+  "text": "Barnet kan köpa den flera gånger, t.ex. en halvtimme på surfplattan för 100 p."
+ },
+ "parent_rewards.visible_in_shop": {
+  "text": "Syns i butiken"
+ },
+ "parent_rewards.savers_warning_delete": {
+  "text": "{savers_note} Om du tar bort den går det inte att öppna spargrisen för den här belöningen. De sparade poängen försvinner inte: barnet väljer ett nytt mål eller tar ut dem."
+ },
+ "parent_rewards.savers_warning_hide": {
+  "text": "{savers_note} Om du döljer den går det inte att öppna spargrisen för den här belöningen. De sparade poängen försvinner inte: barnet väljer ett nytt mål eller tar ut dem."
+ },
+ "parent_rewards.save_button": {
+  "text": "Spara"
+ },
+ "parent_rewards.delete_anyway_button": {
+  "text": "Ta bort ändå"
+ },
+ "parent_rewards.delete_reward_button": {
+  "text": "Ta bort belöning"
+ },
+ "parent_rewards.pack_name_placeholder": {
+  "text": "t.ex. Ellas teckningar"
+ },
+ "parent_rewards.license_label": {
+  "text": "Licens"
+ },
+ "parent_rewards.license_opt_private": {
+  "text": "Privat (egna teckningar, foton)"
+ },
+ "parent_rewards.license_opt_cc0": {
+  "text": "CC0 (allmän egendom)"
+ },
+ "parent_rewards.license_opt_cc_by": {
+  "text": "CC BY 4.0 (kräver att upphovspersonen anges)"
+ },
+ "parent_rewards.license_opt_other": {
+  "text": "Annan"
+ },
+ "parent_rewards.source_label": {
+  "text": "Källa (länk)"
+ },
+ "parent_rewards.attribution_label": {
+  "text": "Upphovsperson"
+ },
+ "parent_rewards.create_pack_button": {
+  "text": "Skapa och lägg till bilder"
+ },
+ "parent_pack.err_pick_images": {
+  "text": "Välj bilder."
+ },
+ "parent_pack.err_album_name": {
+  "text": "Skriv albumets namn."
+ },
+ "parent_pack.upload_progress": {
+  "text": "Skickar {current} av {total}…"
+ },
+ "parent_pack.default_sticker_name": {
+  "text": "Klistermärke"
+ },
+ "parent_pack.upload_file_error": {
+  "text": "{file}: {error}"
+ },
+ "parent_pack.upload_done": {
+  "text": "{done} av {total} tillagda."
+ },
+ "parent_pack.fallback_title": {
+  "text": "Paket"
+ },
+ "parent_pack.info_line": {
+  "text": "Licens: {license} · källa: {source}{attribution}{built_in}"
+ },
+ "parent_pack.license_private": {
+  "text": "privat"
+ },
+ "parent_pack.built_in_suffix": {
+  "text": " · inbyggt paket (kan bara slås på eller av)"
+ },
+ "parent_pack.add_images_heading": {
+  "text": "Lägg till bilder"
+ },
+ "parent_pack.album_label": {
+  "text": "Album"
+ },
+ "parent_pack.album_placeholder": {
+  "text": "t.ex. Våra husdjur"
+ },
+ "parent_pack.kind_label": {
+  "text": "Typ"
+ },
+ "parent_pack.kind_stickers": {
+  "text": "Klistermärken"
+ },
+ "parent_pack.kind_avatars": {
+  "text": "Avatarer"
+ },
+ "parent_pack.kind_frames": {
+  "text": "Ramar"
+ },
+ "parent_pack.rarity_label": {
+  "text": "Sällsynthet"
+ },
+ "parent_pack.availability_label": {
+  "text": "Var man kan få dem"
+ },
+ "parent_pack.avail_drop": {
+  "text": "Bara slumpvis"
+ },
+ "parent_pack.avail_shop": {
+  "text": "Bara i butiken"
+ },
+ "parent_pack.avail_both": {
+  "text": "Slumpvis och i butiken"
+ },
+ "parent_pack.upload_hint": {
+  "text": "Bilder på högst 512 KB: PNG, WebP, JPG eller SVG. Filnamnet blir klistermärkets namn."
+ },
+ "parent_pack.send_button": {
+  "text": "Skicka"
+ },
+ "parent_pack.item_meta_drop": {
+  "text": "{kind} · slumpvis"
+ },
+ "parent_pack.item_meta_price": {
+  "text": "{kind} · {price} p"
+ },
+ "parent_pack.empty": {
+  "text": "Paketet är tomt."
+ },
+ "parent_pack.edit_sheet_title": {
+  "text": "Redigera"
+ },
+ "parent_pack.name_label": {
+  "text": "Namn"
+ },
+ "parent_pack.save_button": {
+  "text": "Spara"
+ },
+ "parent_pack.remove_button": {
+  "text": "Ta bort från paketet"
+ },
+ "parent_kid.err_bonus_amount": {
+  "text": "Skriv ett antal poäng från 1 till {max}."
+ },
+ "parent_kid.err_bonus_reason": {
+  "text": "Skriv vad poängen är för."
+ },
+ "parent_kid.toast_bonus": {
+  "text": "{name}: +{points} p"
+ },
+ "parent_kid.status_approved": {
+  "text": "Klart"
+ },
+ "parent_kid.status_reported": {
+  "text": "Att granska"
+ },
+ "parent_kid.status_rejected": {
+  "text": "Ska göras om"
+ },
+ "parent_kid.status_missed": {
+  "text": "Inte gjort"
+ },
+ "parent_kid.status_closed": {
+  "text": "Gjort av ett syskon"
+ },
+ "parent_kid.fallback_title": {
+  "text": "Barn"
+ },
+ "parent_kid.stat_balance": {
+  "text": "saldo"
+ },
+ "parent_kid.stat_earned_total": {
+  "text": "totalt intjänat"
+ },
+ "parent_kid.stat_streak": {
+  "text": "svit (dagar)"
+ },
+ "parent_kid.stat_longest": {
+  "text": "längsta"
+ },
+ "parent_kid.stat_on_time_value": {
+  "text": "{percent} %"
+ },
+ "parent_kid.stat_on_time": {
+  "text": "i tid (30 dagar)"
+ },
+ "parent_kid.stat_stickers": {
+  "text": "klistermärken"
+ },
+ "parent_kid.shield_saved_on": {
+  "text": "Skölden räddade sviten: {dates}."
+ },
+ "parent_kid.shield_not_used": {
+  "text": "Skölden har inte använts än."
+ },
+ "parent_kid.shield_explainer": {
+  "text": "Varje gång barnet klarar 7 dagar utan miss får det en sköld (högst 2). Den skyddar bara sviten: uppdraget räknas ändå som försenat, och dagen räknas inte mot klistermärkespaketet."
+ },
+ "parent_kid.give_points": {
+  "text": "Ge poäng"
+ },
+ "parent_kid.tab_tasks": {
+  "text": "Uppdrag (30 dagar)"
+ },
+ "parent_kid.tab_points": {
+  "text": "Poäng"
+ },
+ "parent_kid.shield_badge": {
+  "text": "Skölden räddade sviten"
+ },
+ "parent_kid.reported_late": {
+  "text": "inskickat för sent"
+ },
+ "parent_kid.history_empty": {
+  "text": "Ingen historik de senaste 30 dagarna."
+ },
+ "parent_kid.ledger_empty": {
+  "text": "Inga poster."
+ },
+ "parent_kid.bonus_amount_label": {
+  "text": "Hur många poäng?"
+ },
+ "parent_kid.bonus_amount_placeholder": {
+  "text": "eller skriv antal"
+ },
+ "parent_kid.bonus_amount_hint": {
+  "text": "Från 1 till {max}. Poäng kan bara läggas till."
+ },
+ "parent_kid.bonus_reason_label": {
+  "text": "För vad?"
+ },
+ "parent_kid.bonus_reason_placeholder": {
+  "text": "t.ex. hjälpte mormor"
+ },
+ "parent_kid.bonus_reason_hint": {
+  "text": "{name} ser det i poänghistoriken."
+ },
+ "parent_kid.next_button": {
+  "text": "Nästa"
+ },
+ "parent_kid.bonus_summary": {
+  "text": "{name} får +{points} p"
+ },
+ "parent_kid.bonus_summary_reason": {
+  "text": "för: {reason}"
+ },
+ "parent_kid.bonus_confirm_button": {
+  "text": "Ja, ge +{points} p"
+ },
+ "parent_kid.bonus_back_button": {
+  "text": "Tillbaka och ändra"
+ },
+ "child_points.title": {
+  "text": "Poäng"
+ },
+ "child_points.balance_you_have": {
+  "text": "Du har"
+ },
+ "child_points.balance_unit": {
+  "plural": {
+   "one": "poäng",
+   "other": "poäng"
+  }
+ },
+ "child_points.to_shop_button": {
+  "text": "Till butiken"
+ },
+ "child_points.streak_days_in_row": {
+  "plural": {
+   "one": "dag i rad",
+   "other": "dagar i rad"
+  }
+ },
+ "child_points.longest_streak": {
+  "text": "längsta svit"
+ },
+ "child_points.next_pack_title": {
+  "text": "Klistermärkespaket om {days}"
+ },
+ "child_points.next_pack_progress_legendary": {
+  "text": "Bara {days} till utan miss, så får du 3 klistermärken – och ett av dem är legendariskt!"
+ },
+ "child_points.next_pack_progress_rare": {
+  "text": "Bara {days} till utan miss, så får du 3 klistermärken – och ett av dem är sällsynt!"
+ },
+ "child_points.streak_rule": {
+  "text": "Sviten växer när du klarar alla dagens uppdrag i tid."
+ },
+ "child_points.shield_rule": {
+  "text": "Varje gång du klarar {days} utan miss får du en sköld (högst {max}). Om något går snett räddar skölden din svit, men den dagen tar dig inte närmare paketet."
+ },
+ "child_points.history_heading": {
+  "text": "Historik"
+ },
+ "child_points.history_empty": {
+  "text": "Här syns poängen du har fått."
+ },
+ "child_today.toast_queued": {
+  "text": "Sparat! Skickas när internet är tillbaka."
+ },
+ "child_today.toast_reported": {
+  "text": "Toppen! Nu ska en vuxen kolla."
+ },
+ "child_today.profile_aria": {
+  "text": "Min profil"
+ },
+ "child_today.greeting": {
+  "text": "Hej {name}!"
+ },
+ "child_today.offline_info": {
+  "text": "Inget internet. ”Fixat!” sparas på den här telefonen och skickas senare."
+ },
+ "child_today.progress_aria": {
+  "text": "{done} av {total} klara"
+ },
+ "child_today.progress_label": {
+  "text": "{done} av {total}"
+ },
+ "child_today.section_overdue": {
+  "text": "Försenade"
+ },
+ "child_today.section_catch_up": {
+  "text": "Från tidigare dagar"
+ },
+ "child_today.section_today": {
+  "text": "I dag"
+ },
+ "child_today.empty": {
+  "text": "Inga uppdrag i dag – njut av dagen!"
+ },
+ "child_shop.redeemed_one_parent": {
+  "text": "Valt! En vuxen har fått veta det."
+ },
+ "child_shop.redeemed_parents": {
+  "text": "Valt! De vuxna har fått veta det."
+ },
+ "child_shop.bought_item": {
+  "text": "Nu är den din! Välj den under Profil."
+ },
+ "child_shop.title": {
+  "text": "Butik"
+ },
+ "child_shop.section_pending": {
+  "text": "Väntar på att delas ut"
+ },
+ "child_shop.pending_badge": {
+  "text": "väntar"
+ },
+ "child_shop.section_rewards": {
+  "text": "Belöningar från de vuxna"
+ },
+ "child_shop.one_time_badge": {
+  "text": "bara en gång"
+ },
+ "child_shop.price": {
+  "text": "{points} p"
+ },
+ "child_shop.section_digital": {
+  "text": "Digitala saker"
+ },
+ "child_shop.tab_stickers": {
+  "text": "Stickers"
+ },
+ "child_shop.tab_avatars": {
+  "text": "Avatarer"
+ },
+ "child_shop.tab_frames": {
+  "text": "Ramar"
+ },
+ "child_shop.item_aria": {
+  "plural": {
+   "one": "{name}, {count} poäng",
+   "other": "{name}, {count} poäng"
+  }
+ },
+ "child_shop.owned": {
+  "text": "Du har ✓"
+ },
+ "child_shop.show_all": {
+  "text": "Visa alla ({count})"
+ },
+ "child_shop.empty": {
+  "text": "Här finns inget just nu."
+ },
+ "child_shop.sheet_reward_title": {
+  "text": "Belöning"
+ },
+ "child_shop.one_time_info": {
+  "text": "Bara en gång: när du har valt den försvinner den ur butiken."
+ },
+ "child_shop.super_button": {
+  "text": "Toppen!"
+ },
+ "child_shop.cost_line": {
+  "text": "Kostar: {cost} p · du har {balance}"
+ },
+ "child_shop.missing_points": {
+  "plural": {
+   "one": "Det fattas {count} poäng. Klara några uppdrag till!",
+   "other": "Det fattas {count} poäng. Klara några uppdrag till!"
+  }
+ },
+ "child_shop.choose_button": {
+  "text": "Jag väljer den!"
+ },
+ "child_shop.buy_button": {
+  "text": "Jag köper den!"
+ },
+ "child_shop.to_piggy_button": {
+  "text": "Till spargrisen"
+ },
+ "child_shop.save_in_piggy_button": {
+  "text": "Spara i spargrisen"
+ },
+ "child_shop.replace_goal": {
+  "text": "Det ersätter spargrisens nuvarande mål: {goal}."
+ },
+ "child_shop.replace_goal_overflow": {
+  "text": "Spargrisen blir full, och {points} p går tillbaka till dig."
+ },
+ "child_shop.replace_goal_keep": {
+  "text": "Poängen du har sparat finns kvar."
+ },
+ "child_piggy.title": {
+  "text": "Spargris"
+ },
+ "child_piggy.inside": {
+  "text": "I spargrisen: {points} p"
+ },
+ "child_piggy.intro_title": {
+  "text": "Vad sparar du till?"
+ },
+ "child_piggy.intro_text": {
+  "text": "Välj en belöning från de vuxna eller ett klistermärke, en avatar eller en ram i butiken och lägg poäng i spargrisen. När du har sparat ihop allt krossar du spargrisen, får det du sparar till och dessutom <strong>10 % i bonus</strong>!"
+ },
+ "child_piggy.min_goal": {
+  "text": "Målet måste kosta minst {points} p."
+ },
+ "child_piggy.choose_goal": {
+  "text": "Välj mål"
+ },
+ "child_piggy.goal_label": {
+  "text": "Mål"
+ },
+ "child_piggy.points_value": {
+  "text": "{points} p"
+ },
+ "child_piggy.goal_gone_warning": {
+  "text": "Den här belöningen finns inte längre i butiken. Dina {points} p är kvar: välj ett nytt mål eller ta ut poängen."
+ },
+ "child_piggy.choose_new_goal_button": {
+  "text": "Välj ett nytt mål"
+ },
+ "child_piggy.take_points_button": {
+  "text": "Ta ut poängen"
+ },
+ "child_piggy.progress_nums": {
+  "text": "{saved} / {cost} p"
+ },
+ "child_piggy.ready": {
+  "text": "Klart! Krossa spargrisen: målet blir ditt, och du får <strong>+{bonus} p i bonus</strong>."
+ },
+ "child_piggy.smash_button": {
+  "text": "🔨 Krossa spargrisen!"
+ },
+ "child_piggy.missing_explainer": {
+  "plural": {
+   "one": "Det fattas {count} poäng. För varje fjärdedel av målet tänds ett guldmynt. Bonusen på +{bonus} p väntar tills du krossar spargrisen – tar du ut poäng slocknar mynten.",
+   "other": "Det fattas {count} poäng. För varje fjärdedel av målet tänds ett guldmynt. Bonusen på +{bonus} p väntar tills du krossar spargrisen – tar du ut poäng slocknar mynten."
+  }
+ },
+ "child_piggy.put_in_button": {
+  "text": "Lägg i"
+ },
+ "child_piggy.take_out_button": {
+  "text": "Ta ut"
+ },
+ "child_piggy.no_balance_hint": {
+  "text": "Klara uppdrag så får du poäng att lägga i."
+ },
+ "child_piggy.take_out_points_button": {
+  "text": "Ta ut poängen"
+ },
+ "child_piggy.change_goal_button": {
+  "text": "Byt mål"
+ },
+ "child_piggy.goal_change_keeps_points": {
+  "text": "Poängen i spargrisen ({points}) finns kvar när du byter mål. Om det nya målet kostar mindre får du tillbaka resten."
+ },
+ "child_piggy.no_goals": {
+  "text": "Ingen vuxen har lagt till en belöning för minst {points} p än. Be om en belöning!"
+ },
+ "child_piggy.goal_current": {
+  "text": "nu"
+ },
+ "child_piggy.pick_sticker_button": {
+  "text": "Välj klistermärke, avatar eller ram"
+ },
+ "child_piggy.put_in_title": {
+  "text": "Lägg i spargrisen"
+ },
+ "child_piggy.take_out_title": {
+  "text": "Ta ut ur spargrisen"
+ },
+ "child_piggy.put_in_info": {
+  "text": "Du har {balance} p · det fattas {missing} p till målet"
+ },
+ "child_piggy.take_out_info": {
+  "text": "I spargrisen: {points} p. Poäng du tar ut går tillbaka till dig, och bonusen blir mindre."
+ },
+ "child_piggy.amount_all": {
+  "text": "Allt ({points})"
+ },
+ "child_piggy.put_in_submit": {
+  "text": "Lägg i {points} p"
+ },
+ "child_piggy.take_out_submit": {
+  "text": "Ta ut {points} p"
+ },
+ "child_piggy.take_all_title": {
+  "text": "Ta ut poängen?"
+ },
+ "child_piggy.take_all_info": {
+  "text": "Alla {points} p går tillbaka till dig, utan bonus. Sedan kan du välja ett nytt mål."
+ },
+ "child_piggy.take_all_button": {
+  "text": "Ta ut poängen"
+ },
+ "child_profile.change_look_aria": {
+  "text": "Ändra utseende"
+ },
+ "child_profile.favorite_album_label": {
+  "text": "Favoritalbum "
+ },
+ "child_profile.name_button": {
+  "text": "Namn"
+ },
+ "child_profile.avatar_frame": {
+  "text": "Avatar och ram"
+ },
+ "child_profile.app_look_button": {
+  "text": "Appens utseende"
+ },
+ "child_profile.my_collection": {
+  "text": "Min samling"
+ },
+ "child_profile.collection_count": {
+  "text": "{owned} av {total}"
+ },
+ "child_profile.homes_heading": {
+  "text": "Hem"
+ },
+ "child_profile.home_active": {
+  "text": "Här nu"
+ },
+ "child_profile.home_switching": {
+  "text": "Byter…"
+ },
+ "child_profile.home_tap_to_switch": {
+  "text": "Tryck för att byta"
+ },
+ "child_profile.remove_home": {
+  "text": "Ta bort hemmet från appen"
+ },
+ "child_profile.add_home_button": {
+  "text": "Lägg till ett hem till"
+ },
+ "child_profile.add_home_hint": {
+  "text": "T.ex. hos pappa eller hos mormor och morfar. Be en vuxen i det hemmet om en QR-kod eller 6 siffror."
+ },
+ "child_profile.about_link": {
+  "text": "Om appen"
+ },
+ "child_profile.your_name_label": {
+  "text": "Ditt namn"
+ },
+ "child_profile.nickname_hint": {
+  "text": "Det får vara ett smeknamn. Skriv inte ditt efternamn."
+ },
+ "child_profile.save_button": {
+  "text": "Spara"
+ },
+ "child_profile.leave_home_text": {
+  "text": "Den här telefonen slutar visa hemmet ”{home}”."
+ },
+ "child_profile.leave_home_info": {
+  "text": "Poäng och klistermärken i det hemmet finns kvar. För att komma tillbaka behöver du en ny kod från en vuxen i det hemmet."
+ },
+ "child_profile.cancel_button": {
+  "text": "Avbryt"
+ },
+ "child_profile.remove_button": {
+  "text": "Ta bort"
+ },
+ "child_profile.my_avatars": {
+  "text": "Mina avatarer"
+ },
+ "child_profile.default_avatar": {
+  "text": "Standard"
+ },
+ "child_profile.more_avatars_hint": {
+  "text": "Fler avatarer kan du köpa i butiken."
+ },
+ "child_profile.frame_heading": {
+  "text": "Ram"
+ },
+ "child_profile.no_frame": {
+  "text": "ingen ram"
+ },
+ "child_profile.frame_name_prefix": {
+  "text": "Ram: "
+ },
+ "child_profile.frames_hint": {
+  "text": "Ramar kan du köpa i butiken."
+ },
+ "child_album.new_badge": {
+  "text": "Nytt!"
+ },
+ "child_album.missing_slot_aria": {
+  "text": "Klistermärke {number}: har du inte än"
+ },
+ "child_album.unknown_name": {
+  "text": "???"
+ },
+ "child_album.all_owned": {
+  "text": "Du har alla klistermärken!"
+ },
+ "child_album.nothing_here": {
+  "text": "Här finns inget än."
+ },
+ "child_album.fallback_title": {
+  "text": "Album"
+ },
+ "child_album.favorite_on_aria": {
+  "text": "Mitt favoritalbum"
+ },
+ "child_album.favorite_off_aria": {
+  "text": "Gör till favoritalbum"
+ },
+ "child_album.progress": {
+  "text": "{owned} av {total}"
+ },
+ "child_album.filter_aria": {
+  "text": "Visa"
+ },
+ "child_album.filter_all": {
+  "text": "Alla"
+ },
+ "child_album.filter_owned": {
+  "text": "Mina"
+ },
+ "child_album.filter_missing": {
+  "text": "Saknas"
+ },
+ "child_album.page_aria": {
+  "text": "Sida {page}"
+ },
+ "child_album.pager_aria": {
+  "text": "Albumsidor"
+ },
+ "child_album.prev_page_aria": {
+  "text": "Föregående sida"
+ },
+ "child_album.page_of": {
+  "text": "Sida {page} av {total}"
+ },
+ "child_album.next_page_aria": {
+  "text": "Nästa sida"
+ },
+ "child_album.hint": {
+  "text": "Klistermärken som saknas får du för uppdrag, och en del kan du köpa i butiken."
+ },
+ "child_album.open_cover_aria": {
+  "text": "Öppna albumet {album}, {owned} av {total}"
+ },
+ "child_album.cover_kicker": {
+  "text": "Klistermärkesalbum"
+ },
+ "child_album.cover_hint": {
+  "text": "Tryck för att öppna"
+ }
+}

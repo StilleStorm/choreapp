@@ -1,0 +1,290 @@
+{
+ "terms": {
+  "task": {
+   "t": "úkol",
+   "avoid": [
+    "povinnost",
+    "domácí úkol",
+    "domácí práce",
+    "zadání",
+    "úloha",
+    "práce"
+   ],
+   "note": "główny termin jak nazwa aplikacji «Úkoly»; l.mn. úkoly, dop. úkolů; „splnit úkol”; nigdy z „domácí” (szkoła); w tekstach dziecka przeplatać z „mise”"
+  },
+  "mission": {
+   "t": "mise",
+   "avoid": [],
+   "note": "zabawowy synonim; ż., l.mn. „mise”, bier. „misi”, dop. l.mn. „misí”; „splnit misi”"
+  },
+  "done_button": {
+   "t": "Mám hotovo!",
+   "avoid": [
+    "Udělal jsem!",
+    "Udělala jsem!",
+    "Hotovo!",
+    "Splněno!",
+    "Zvládl jsem to!"
+   ],
+   "note": "jedna forma bez rodzaju (11 znaków, max 12); okrzyk dumy dziecka; przełącznik rodzaju zbędny"
+  },
+  "approve": {
+   "t": "schválit",
+   "avoid": [
+    "potvrdit",
+    "zatvrdit",
+    "odsouhlasit"
+   ],
+   "note": "przycisk „Schválit”, status „Schváleno”; CELOWO inne niż pass_late (uznat)"
+  },
+  "reject": {
+   "t": "vrátit",
+   "avoid": [
+    "zamítnout",
+    "odmítnout",
+    "zrušit"
+   ],
+   "note": "łagodnie: przycisk „Vrátit”, status „Vráceno”; dziecko widzi „Zkus to ještě jednou”"
+  },
+  "points": {
+   "t": "body",
+   "avoid": [
+    "punkty",
+    "pointy",
+    "skóre",
+    "bodíky"
+   ],
+   "note": "1 bod / 2 body / 1,5 bodu / 5 bodů; skrót „b.” tylko przy ciasnym max"
+  },
+  "sticker": {
+   "t": "samolepka",
+   "avoid": [
+    "nálepka",
+    "štítek",
+    "nálepečka"
+   ],
+   "note": "jak albumy Panini cs („album na samolepky”); ż.: 1 samolepka / 2 samolepky / 5 samolepek"
+  },
+  "album": {
+   "t": "album",
+   "avoid": [],
+   "note": "„album na samolepky”; nijakie: to album, v albu"
+  },
+  "pack": {
+   "t": "balíček",
+   "avoid": [
+    "packa",
+    "balík",
+    "booster",
+    "paczka"
+   ],
+   "note": "„balíček samolepek”; „packa” = łapa (fałszywy przyjaciel), „balík” = przesyłka"
+  },
+  "piggy_bank": {
+   "t": "pokladnička",
+   "avoid": [
+    "kasička",
+    "prasátko",
+    "skarbonka"
+   ],
+   "note": "ogólnoczeskie; „rozbít pokladničku”; „prasátko”/„kasička” potoczne/regionalne"
+  },
+  "reward": {
+   "t": "odměna",
+   "avoid": [
+    "náhrada",
+    "cena"
+   ],
+   "note": "zakładka „Odměny”; „náhrada” = odszkodowanie (fałszywy przyjaciel)"
+  },
+  "shop": {
+   "t": "obchod",
+   "avoid": [
+    "sklep",
+    "obchůdek",
+    "krámek"
+   ],
+   "note": "„sklep” = piwnica! zawsze „za body, nikdy za peníze”"
+  },
+  "streak": {
+   "t": "série",
+   "avoid": [
+    "řada (jako termin)",
+    "opakování"
+   ],
+   "note": "dni z rzędu: „7 dní v řadě”, „tvoje série”; NIGDY dla powtarzania (schedule)"
+  },
+  "bonus": {
+   "t": "bonus",
+   "avoid": [
+    "prémie"
+   ],
+   "note": "„bonusové body”, „bonus za sérii”"
+  },
+  "theme": {
+   "t": "motiv",
+   "avoid": [
+    "téma",
+    "vzhled (jako termin)"
+   ],
+   "note": "jak Android cs („Tmavý motiv”); „téma” = temat rozmowy"
+  },
+  "avatar": {
+   "t": "avatar",
+   "avoid": [
+    "profilovka"
+   ],
+   "note": "m., l.mn. avatary"
+  },
+  "frame": {
+   "t": "rámeček",
+   "avoid": [
+    "rám",
+    "okraj"
+   ],
+   "note": "m.; ozdobny rámeček kolem avataru"
+  },
+  "rarity_common": {
+   "t": "běžná",
+   "avoid": [
+    "zvyklá",
+    "obyčejná"
+   ],
+   "note": "zgoda rodzaju: samolepka běžná, avatar/rámeček běžný; „zvyklá” = przyzwyczajona"
+  },
+  "rarity_rare": {
+   "t": "vzácná",
+   "avoid": [
+    "řídká"
+   ],
+   "note": "zgoda rodzaju: vzácná/vzácný; „řídká” = rozwodniona (fałszywy przyjaciel)"
+  },
+  "rarity_legendary": {
+   "t": "legendární",
+   "avoid": [],
+   "note": "nieodmienne co do rodzaju (legendární samolepka/avatar)"
+  },
+  "family": {
+   "t": "rodina",
+   "avoid": [],
+   "note": "„název rodiny” (nie „rodinné jméno” = nazwisko)"
+  },
+  "home": {
+   "t": "domov",
+   "avoid": [
+    "dům",
+    "domácnost"
+   ],
+   "note": "dziecko może mieć kilka domovů: „u mámy”, „u táty”, „dva domovy”; „dům” = budynek, „domácnost” kojarzy się z pracami domowymi"
+  },
+  "parent": {
+   "t": "rodič / rodiče",
+   "avoid": [
+    "otec (jako ogólny rodič)",
+    "rodičovský"
+   ],
+   "note": "do dziecka „máma nebo táta”, „rodiče”; „rodič” l.poj. w tekstach rodzica i prawnych"
+  },
+  "adult": {
+   "t": "dospělý",
+   "avoid": [
+    "dorostenec",
+    "starší"
+   ],
+   "note": "do dziecka „někdo dospělý”, „dospělí v rodině”; cs nie ma rozróżnienia adult/grown-up"
+  },
+  "child": {
+   "t": "dítě / děti",
+   "avoid": [
+    "dítko",
+    "děcko",
+    "decko"
+   ],
+   "note": "nijakie; neutralnie, bez „chlapec/holka”, gdy rodzaj nieznany"
+  },
+  "today": {
+   "t": "Dnes",
+   "avoid": [
+    "Dneska",
+    "Dnešek"
+   ],
+   "note": "zakładka i nagłówek głównego ekranu"
+  },
+  "invite_code": {
+   "t": "kód",
+   "avoid": [
+    "kod",
+    "heslo"
+   ],
+   "note": "„6místný kód” (rodzic), „6 číslic” (dziecko); „QR kód”"
+  },
+  "device": {
+   "t": "zařízení",
+   "avoid": [
+    "přístroj",
+    "aparát"
+   ],
+   "note": "w tekstach rodzica; do dziecka „telefon” / „tablet”"
+  },
+  "profile": {
+   "t": "profil",
+   "avoid": [],
+   "note": ""
+  },
+  "collection": {
+   "t": "sbírka",
+   "avoid": [
+    "kolekce"
+   ],
+   "note": "„sbírka samolepek”; „kolekce” = kolekcja mody"
+  },
+  "pass_late": {
+   "t": "uznat",
+   "avoid": [
+    "započítat",
+    "zaplatit",
+    "přijmout",
+    "schválit"
+   ],
+   "note": "przyjęcie po terminie: „Uznat”, „Uznat za {points} b.”, „Uznáno!”; CELOWO inne niż approve (schválit)"
+  },
+  "template_list": {
+   "t": "Úkoly (zakładka)",
+   "avoid": [
+    "Menu",
+    "Šablony"
+   ],
+   "note": "zakładka rodzica z szablonami; to samo słowo co nazwa aplikacji"
+  },
+  "schedule": {
+   "t": "opakování",
+   "avoid": [
+    "série",
+    "rozvrh"
+   ],
+   "note": "cykliczne przypisanie: „Opakovat každý den”, „Zrušit opakování”; NIGDY „série”"
+  },
+  "shield": {
+   "t": "štít",
+   "avoid": [
+    "ochrana"
+   ],
+   "note": "„Štít zachránil tvoji sérii!”"
+  }
+ },
+ "forbidden": [
+  "(?<!právní )(?<!právních )(?<!zákonné )(?<!zákonných )(?<!zákonnou )(?<!právní )\\bpovinnost\\w*",
+  "\\bdomác\\w*\\s+(úkol|pr[aá]c|povinnost)\\w*",
+  "\\bpr[aá]c\\w*\\s+(v\\s+domácnosti|kolem\\s+domu|okolo\\s+domu)\\b",
+  "\\bpomoc\\w*\\s+v\\s+domácnosti\\b",
+  "\\búkolníč\\w*",
+  "\\bmak(at|ám|áš|á|áme|áte|ají)\\b",
+  "\\bdřin\\w*",
+  "\\bsklep\\w*",
+  "\\bpunkt\\w*",
+  "\\bkont(o|a|u|em|ech)\\b",
+  "\\bšuk\\w*",
+  "\\bnálep\\w*",
+  "\\bzadání\\b"
+ ]
+}

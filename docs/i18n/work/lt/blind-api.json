@@ -1,0 +1,945 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "{count} naujas pranešimas",
+   "few": "{count} nauji pranešimai",
+   "many": "{count} naujo pranešimo",
+   "other": "{count} naujų pranešimų"
+  },
+  "who": "both",
+  "where": "Push notification title: morning digest of notifications held back during quiet hours",
+  "vars": [
+   "count"
+  ]
+ },
+ "notify.digest_body_more": {
+  "text": "{titles} ir dar daugiau",
+  "who": "both",
+  "where": "Push notification body of the digest when more than 3 notifications were held back (with 3 or fewer the body is just the titles)",
+  "vars": [
+   "titles"
+  ]
+ },
+ "notify.task_new_title": {
+  "text": "Nauja užduotis",
+  "who": "child",
+  "where": "Push notification title: a parent added a mission for the child; body = mission title"
+ },
+ "notify.report_title": {
+  "text": "{name}: padaryta!",
+  "who": "parent",
+  "where": "Push notification title to parents: a child reported a mission as done",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.report_body": {
+  "text": "{title}. Patikrinkite ir patvirtinkite.",
+  "who": "parent",
+  "where": "Push notification body to parents: submission waiting for approval",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.approved_title": {
+  "text": "Patvirtinta! +{points} tšk.",
+  "who": "child",
+  "where": "Push notification title to the child: a parent approved the mission",
+  "vars": [
+   "points"
+  ]
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · turi naują lipduką!",
+  "who": "child",
+  "where": "Push notification body after approval when the child got a sticker; without a sticker the body is just the mission title",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_title": {
+  "text": "Pabandyk dar kartą: {title}",
+  "who": "child",
+  "where": "Push notification title to the child: a parent sent the submission back",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_body_default": {
+  "text": "Tėvai prašo tai pataisyti.",
+  "who": "child",
+  "where": "Push notification body on rejection when the parent wrote no comment (otherwise the body is the parent's comment)"
+ },
+ "notify.reward_title": {
+  "text": "{name} išsirinko prizą",
+  "who": "parent",
+  "where": "Push notification title to parents: a child chose a reward",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} tšk.). Pažymėkite, kai jį įteiksite.",
+  "who": "parent",
+  "where": "Push notification body to parents: reward waiting to be handed over",
+  "vars": [
+   "reward",
+   "cost"
+  ]
+ },
+ "notify.bonus_title": {
+  "text": "Priedas! +{amount} tšk.",
+  "who": "child",
+  "where": "Push notification title to the child: a parent gave bonus points",
+  "vars": [
+   "amount"
+  ]
+ },
+ "notify.bonus_body": {
+  "text": "Už: {reason}",
+  "who": "child",
+  "where": "Push notification body of the bonus",
+  "vars": [
+   "reason"
+  ]
+ },
+ "notify.reminder_title": {
+  "text": "Šiandienos užduotys",
+  "who": "child",
+  "where": "Push notification title: daily reminder about unfinished missions (at the family's reminder time)"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Liko {count} užduotis. Tau pavyks!",
+   "few": "Liko {count} užduotys. Tau pavyks!",
+   "many": "Liko {count} užduoties. Tau pavyks!",
+   "other": "Liko {count} užduočių. Tau pavyks!"
+  },
+  "who": "child",
+  "where": "Push notification body of the daily reminder",
+  "vars": [
+   "count"
+  ]
+ },
+ "api_err.date_in_past": {
+  "text": "Užduoties praėjusiai dienai pridėti negalima. Pridėkite ją šiandienai.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code date_in_past) when adding a mission with a past date"
+ },
+ "api_err.task_has_history": {
+  "text": "Ši užduotis jau atlikta, todėl jos pakeisti negalima. Atnaujinkite programėlę, kad galėtumėte ją paskirti dar kartą.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code task_has_history) when editing a mission that already has completions (relevant to older app versions)"
+ },
+ "api_err.invite_invalid": {
+  "text": "Kodas neveikia – galbūt jis nebegalioja. Paprašyk tėvų naujo kodo ir bandyk dar kartą.",
+  "who": "child",
+  "where": "Error message (HTTP 404, code invite_invalid) when checking/using an invitation code (QR or 6 digits)"
+ },
+ "api_err.invite_expired": {
+  "text": "Šis kodas nebegalioja arba jau panaudotas – paprašyk tėvų naujo kodo.",
+  "who": "child",
+  "where": "Error message (HTTP 410, code invite_expired): the invitation code expired or was already used"
+ },
+ "api_err.points_too_high": {
+  "text": "Ne daugiau nei užduoties taškų.",
+  "who": "parent",
+  "where": "Error message (HTTP 400, code points_too_high): accepting for fewer points with more points than the mission is worth"
+ },
+ "api_err.feature_disabled": {
+  "text": "Nemokamoje versijoje savi lipdukų pakeliai išjungti. Anksčiau pridėti pakeliai veikia toliau.",
+  "who": "parent",
+  "where": "Error message (HTTP 403, code feature_disabled) when trying to add a custom pack/sticker image while the feature is turned off"
+ },
+ "api_err.move_to_today": {
+  "text": "Kad įskaitytumėte pavėluotą užduotį, perkelkite ją į šiandieną.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today) when approving/accepting a mission from a past day"
+ },
+ "api_err.move_to_today_future": {
+  "text": "Kad įskaitytumėte šią užduotį, perkelkite ją į šiandieną.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today_future) when a parent marks done a mission scheduled for a future day"
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Slaptažodžio keitimo kodas",
+  "who": "parent",
+  "where": "Password reset email, subject line",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.intro": {
+  "text": "Kažkas paprašė pakeisti paskyros slaptažodį programėlėje „{app_name}“ (šeimos užduotys ir prizai).",
+  "who": "parent",
+  "where": "Password reset email, first paragraph (text and HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.code_line": {
+  "text": "Jūsų kodas: {code}",
+  "who": "parent",
+  "where": "Password reset email, line with the code (in HTML the code is bold and enlarged)",
+  "vars": [
+   "code"
+  ]
+ },
+ "email_reset.validity": {
+  "text": "Kodas galioja 15 minučių.",
+  "who": "parent",
+  "where": "Password reset email, paragraph about how long the code is valid"
+ },
+ "email_reset.not_you": {
+  "text": "Jei to prašėte ne jūs, šio laiško nepaisykite.",
+  "who": "parent",
+  "where": "Password reset email, security paragraph"
+ },
+ "email_reset.reply_footer": {
+  "text": "Atsakymai į šį laišką pasiekia programėlės „{app_name}“ autorių.",
+  "who": "parent",
+  "where": "Password reset email, footer (grey and smaller in HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "api_label.ledger_bonus": {
+  "text": "Tėvų skirti papildomi taškai: {note}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: bonus from a parent",
+  "vars": [
+   "note"
+  ]
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Užduotis",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points for a mission when it has no title (normally the mission title is shown)"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Priedas: visi lipdukai surinkti",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a sticker when the child already has them all"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Priedas už seriją",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a streak pack"
+ },
+ "api_label.ledger_shop": {
+  "text": "Parduotuvė: {item}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: purchase in the shop",
+  "vars": [
+   "item"
+  ]
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "daiktas",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: fallback item name in the shop purchase entry when the item has no name"
+ },
+ "api_label.ledger_reward": {
+  "text": "Prizas: {reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: chosen reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "Į taupyklę",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: deposit into the piggy bank"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "Iš taupyklės",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: withdrawal from the piggy bank"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Priedas už taupymą",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: piggy bank bonus"
+ },
+ "api_label.ledger_refund": {
+  "text": "Grąžinta: {reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: refund of points for a cancelled reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Užduočių ir prizų piktogramos (įtaisytos)",
+  "who": "parent",
+  "where": "Licences screen: name of the built-in icon pack (first item of the list from GET /licenses)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, MIT licencija",
+  "who": "parent",
+  "where": "Licences screen: attribution of the built-in pack"
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}",
+  "who": "public",
+  "where": "Privacy policy and account deletion pages: browser tab title (<title>)",
+  "vars": [
+   "title",
+   "app_name"
+  ]
+ },
+ "page_privacy.html_title": {
+  "text": "Privatumo politika",
+  "who": "public",
+  "where": "Privacy policy page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_privacy.title": {
+  "text": "Programėlės „{app_name}“ privatumo politika",
+  "who": "public",
+  "where": "Privacy policy page: H1 heading of the page"
+ },
+ "page_privacy.updated": {
+  "text": "Paskutinį kartą atnaujinta: {updated_date}",
+  "who": "public",
+  "where": "Privacy policy page: grey subtitle under the H1",
+  "vars": [
+   "updated_date"
+  ]
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>Trumpai:</strong> renkame tik tai, ko reikia, kad programėlė veiktų šeimoje. Vaikai nenurodo nei el. pašto adreso, nei slaptažodžio, nei tikrojo vardo. Nėra reklamos, analitikos ar sekimo. Duomenų neparduodame ir niekam jų neperduodame, išskyrus įmones, kurios techniškai aptarnauja programėlę.",
+  "who": "public",
+  "where": "Privacy policy page: summary paragraph in a highlighted box"
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Kas atsako už duomenis",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s1_p1": {
+  "text": "Duomenų valdytojas – {controller}. Visais su duomenimis susijusiais klausimais rašykite adresu <a href=\"mailto:{contact_email}\">{contact_email}</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email",
+   "controller"
+  ]
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. Kokius duomenis renkame ir kodėl",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Duomenys",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 1"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "Kieno",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 2"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Tikslas",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 3"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "El. pašto adresas ir slaptažodis (saugome tik slaptažodžio PBKDF2 maišos reikšmę, niekada paties slaptažodžio)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'data'"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "suaugusiųjų",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'whose'"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "prisijungimas, pamiršto slaptažodžio keitimas",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'purpose'"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Suaugusiojo vardas, šeimos pavadinimas",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'data'"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "suaugusiųjų",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'whose'"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "rodoma šeimos nariams programėlėje",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'purpose'"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Programėlėje pasirinktas vaiko vardas (gali būti slapyvardis; prašome neįrašyti pavardės)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'data'"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "vaikų",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'whose'"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "rodoma šeimos nariams programėlėje",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'purpose'"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Profilio nuotrauka (neprivaloma, telefone sumažinama iki 256 pikselių)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'data'"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "tik suaugusiųjų",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'whose'"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "šeimai matomas profilio paveikslėlis",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'purpose'"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Pasirinktas avataras ir rėmelis (paruošti programėlės paveikslėliai)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'data'"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "visų",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'whose'"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "šeimai matomas profilio paveikslėlis",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'purpose'"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Užduotys, pranešimai apie jų atlikimą, patvirtinimai, tėvų komentarai, taškai, lipdukai, prizai ir jų įteikimas",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'data'"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "šeimos",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'whose'"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "programėlės veikimas",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'purpose'"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Paveikslėliai, kuriuos tėvai įkelia į savus lipdukų pakelius",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'data'"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "suaugusiųjų",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'whose'"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "lipdukai ir prizai šeimoje",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'purpose'"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Nustatymai: laiko juosta, tylos valandos, priminimo laikas, programėlės išvaizda",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'data'"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "šeimos",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'whose'"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "programėlės veikimas",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'purpose'"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Pranešimų (push) žetonas (Firebase Cloud Messaging) ir programėlės versijos numeris",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'data'"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "visų",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'whose'"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "pranešimų apie užduotis ir prizus siuntimas",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'purpose'"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Sesijos identifikatorius (atsitiktinis, saugome tik jo maišos reikšmę)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'data'"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "visų",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'whose'"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "prisijungimo palaikymas",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'purpose'"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "IP adresas",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'data'"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "visų",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'whose'"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "apsauga nuo slaptažodžių ir kodų spėliojimo (bandymų skaitikliai išvalomi po 15–60 minučių) ir techniniai serverio žurnalai (kelias dienas)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'purpose'"
+ },
+ "page_privacy.s2_p1": {
+  "text": "Nerenkame buvimo vietos, kontaktų, telefono numerio, reklamos identifikatoriaus ar duomenų apie naudojimąsi kitomis programėlėmis. Programėlėje nėra reklamos ir analitikos įrankių.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s2_p2": {
+  "text": "Prisijungimo QR kodą nuskaito Google skaitytuvas (Google ML Kit / Google Play paslaugos) tiesiai telefone; programėlė negauna prieigos prie kameros ir jos nuotraukų.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Vaikai",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s3_item1": {
+  "text": "Vaiko profilį sukuria ir jį tvarko vienas iš tėvų arba globėjas. Vaikas prisijungia vienkartiniu QR kodu arba 6 skaitmenimis, gautais iš suaugusiojo; sutikimą duoda ir priežiūrą vykdo tėvai.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item2": {
+  "text": "Iš vaiko nerenkame el. pašto adreso, slaptažodžio, pavardės, gimimo datos ar buvimo vietos. Vaikas pasirenka tik vardą (gali būti slapyvardis) ir avatarą bei rėmelį iš paruoštų programėlės paveikslėlių. Vaikai negali įkelti nuotraukų.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item3": {
+  "text": "Vaiko duomenis programėlėje mato tik jo šeima. Jie nėra vieši ir niekam kitam neperduodami.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item4": {
+  "text": "Tėvai bet kada gali pakeisti vaiko vardą arba ištrinti jo profilį kartu su visais duomenimis (Nustatymai → vaikas → Pašalinti iš šeimos).",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Teisinis pagrindas (BDAR)",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Sutarties vykdymas, t. y. paslaugos, kuria naudojatės, teikimas (BDAR 6 straipsnio 1 dalies b punktas): paskyra, šeima, užduotys, pranešimai.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item2": {
+  "text": "Teisėtas interesas (BDAR 6 straipsnio 1 dalies f punktas): saugumas, apsauga nuo piktnaudžiavimo, techniniai žurnalai.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item3": {
+  "text": "Vaiko duomenis tvarkome vieno iš tėvų arba teisėto globėjo, sukūrusio vaiko profilį, prašymu ir jam prižiūrint.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Kur saugomi duomenys ir kas juos tvarko",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s5_p1": {
+  "text": "Duomenų neparduodame ir neperduodame kitoms įmonėms rinkodaros tikslais. Naudojamės tik paslaugų teikėjais, kurie mūsų pavedimu techniškai aptarnauja programėlę:",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: programėlės serveris, duomenų bazė ir failai (Cloudflare Workers, D1, R2). Duomenų bazė ir failai saugomi Europoje (Vakarų Europos regionas). Cloudflare taip pat siunčia el. laiškus su slaptažodžio keitimo kodu (Cloudflare Email Sending).",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: pranešimų (push) pristatymas į telefoną. Pranešime yra trumpas tekstas, pvz., užduoties pavadinimas ir asmens vardas.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit / Google Play paslaugos</strong>: telefone veikiantis QR kodų skaitytuvas.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_p2": {
+  "text": "Jei paslaugų teikėjas duomenis tvarko už Europos ekonominės erdvės ribų, tai daroma remiantis standartinėmis sutarčių sąlygomis arba Europos Komisijos sprendimu dėl tinkamo apsaugos lygio.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_p3": {
+  "text": "Ryšys su serveriu šifruojamas (HTTPS). Nuotraukos ir paveikslėliai pasiekiami tik pasirašytomis nuorodomis, galiojančiomis ne ilgiau kaip 48 valandas.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. Kiek laiko saugome duomenis",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Paskyros ir šeimos duomenys: kol paskyra egzistuoja. Ištrynus paskyrą ar šeimą, duomenys iš karto ištrinami, kartu ir nuotraukos.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item2": {
+  "text": "Pakvietimo ir slaptažodžio keitimo kodai: galioja 15 minučių, vėliau nebetinkami.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item3": {
+  "text": "Prisijungimo bandymų skaitikliai (su IP adresu arba el. pašto adresu): nuo 15 minučių iki 1 valandos.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item4": {
+  "text": "Techniniai serverio žurnalai Cloudflare sistemoje: kelias dienas.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item5": {
+  "text": "Pranešimų žetonai: iki atsijungimo, paskyros ištrynimo arba kol Google panaikins žetono galiojimą.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Paskyros ištrynimas",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s7_p1": {
+  "text": "Paskyrą galima ištrinti programėlėje: Nustatymai → Paskyra → Ištrinti paskyrą. Šeimos administratorius pirmiausia gali perduoti administravimą kitam suaugusiajam ir ištrinti tik savo paskyrą arba ištrinti visą šeimą su visais duomenimis. Taip pat galima parašyti adresu <a href=\"mailto:{contact_email}\">{contact_email}</a> iš paskyros el. pašto adreso. Išsamiau: <a href=\"/delete-account\">kaip ištrinti paskyrą</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Jūsų teisės",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s8_p1": {
+  "text": "Turite teisę susipažinti su savo duomenimis, reikalauti juos ištaisyti, ištrinti, apriboti jų tvarkymą, teisę į duomenų perkeliamumą ir teisę nesutikti, kad duomenys būtų tvarkomi. Vaiko vardu šias teises įgyvendina tėvai arba globėjas. Daugumą pakeitimų galite atlikti patys programėlėje; kitais klausimais rašykite adresu <a href=\"mailto:{contact_email}\">{contact_email}</a> – atsakysime per 30 dienų.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_p2": {
+  "text": "Taip pat turite teisę pateikti skundą Lenkijos priežiūros institucijai – Asmens duomenų apsaugos tarnybos pirmininkui (Prezes Urzędu Ochrony Danych Osobowych, UODO), ul. Stawki 2, 00-193 Warszawa, Lenkija, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Pakeitimai",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s9_p1": {
+  "text": "Apie svarbius šios politikos pakeitimus pranešime programėlėje. Paskutinio pakeitimo data nurodyta puslapio viršuje.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_delete.html_title": {
+  "text": "Paskyros ištrynimas",
+  "who": "public",
+  "where": "Account deletion page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_delete.title": {
+  "text": "Kaip ištrinti paskyrą programėlėje „{app_name}“",
+  "who": "public",
+  "where": "Account deletion page: H1 heading of the page"
+ },
+ "page_delete.subtitle": {
+  "text": "Programėlė „{app_name}“, {controller}",
+  "who": "public",
+  "where": "Account deletion page: grey subtitle under the H1",
+  "vars": [
+   "controller"
+  ]
+ },
+ "page_delete.in_app_heading": {
+  "text": "Programėlėje (iš karto)",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Prisijunkite kaip suaugęs šeimos narys.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item2": {
+  "text": "Atidarykite skiltį <strong>Nustatymai</strong> ir slinkite iki skilties <strong>Paskyra</strong>.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item3": {
+  "text": "Palieskite <strong>Ištrinti paskyrą</strong>.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item4": {
+  "text": "Įveskite savo slaptažodį ir patvirtinkite.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Šeimos administratorius</strong> (suaugusysis, kuris sukūrė šeimą, arba tas, kuriam perduotas administravimas): jei šeimoje yra kitų suaugusiųjų, pasirinkite <strong>Perduoti administravimą ir ištrinti tik mano paskyrą</strong> ir nurodykite naują administratorių; šeima išliks. Taip pat galite pasirinkti <strong>Ištrinti visą šeimą</strong>. Jei šeimoje nėra kitų suaugusiųjų, galite ištrinti tik visą šeimą. Administravimą galima perduoti ir neištrinant paskyros: <strong>Nustatymai → Tėvai ir globėjai → Perduoti administravimą</strong>.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.in_app_p2": {
+  "text": "Vaiko profilį ištrina šeimos administratorius: <strong>Nustatymai → palieskite vaiką → Pašalinti iš šeimos</strong>. Vaikai neturi savo paskyros su el. pašto adresu.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.by_email_heading": {
+  "text": "El. paštu (iki 30 dienų)",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "Jei negalite pasiekti programėlės, parašykite adresu <a href=\"mailto:{contact_email}?subject=Paskyros%20i%C5%A1trynimas\">{contact_email}</a> iš el. pašto adreso, kuriuo jungiatės, ir paprašykite ištrinti paskyrą (arba visą šeimą, jei esate jos administratorius). Duomenis ištrinsime per 30 dienų ir tai patvirtinsime el. paštu.",
+  "who": "public",
+  "where": "Account deletion page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "Kas ištrinama",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>Suaugusiojo paskyra:</strong> el. pašto adresas, slaptažodžio maišos reikšmė, vardas, profilio nuotrauka, sesijos, pranešimų žetonai, pakvietimo ir slaptažodžio keitimo kodai. Šio asmens sukurtos užduotys lieka šeimoje (priskiriamos administratoriui, taip pat naujam, jei paskyrą ištrinantis asmuo perdavė administravimą), bet be jo duomenų.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Visa šeima (administratorius):</strong> visi nariai ir jų duomenys, užduotys, pranešimai apie atlikimą, taškai, lipdukai, prizai, savi lipdukų pakeliai, visos nuotraukos ir paveikslėliai, šeimos nustatymai.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Vaiko profilis:</strong> vardas, avataras ir rėmeliai, taškai, lipdukai, užduočių ir prizų istorija, sesijos ir pranešimų žetonai.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "Ištrynimas programėlėje įvyksta iš karto ir yra negrįžtamas. Ištrintų duomenų kopijų nesaugome. Trumpalaikiai techniniai serverio žurnalai (IP adresas, užklausos laikas) savaime išnyksta po kelių dienų.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Privatumo politika</a>",
+  "who": "public",
+  "where": "Account deletion page: link to the privacy policy at the end of the page"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Paskyros ištrynimas",
+  "who": "public",
+  "where": "Account deletion page: default email subject in the mailto link (URL-encoded)"
+ },
+ "tester_email.subject": {
+  "text": "Nauja programėlės „{app_name}“ versija ({version}) jau laukia!",
+  "who": "public",
+  "where": "Email to testers (Google Play): subject line",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.header_tagline": {
+  "text": "šeimos misijos · versija {version}",
+  "who": "public",
+  "max": 40,
+  "where": "Email to testers (Google Play): HTML header, caption under the app name (small font)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.greeting": {
+  "text": "Sveiki!",
+  "who": "public",
+  "where": "Email to testers (Google Play): greeting (HTML and text)"
+ },
+ "tester_email.intro_html": {
+  "text": "Išleista nauja programėlės „{app_name}“ versija. Ačiū, kad testuojate ją kartu su mumis!",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (HTML)"
+ },
+ "tester_email.intro_text": {
+  "text": "Išleista nauja programėlės „{app_name}“ versija ({version}). Ačiū, kad testuojate ją kartu su mumis!",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (text version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.whats_new_heading": {
+  "text": "Kas naujo",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the box listing what is new (with a colon in the text version); list items are release notes from a file"
+ },
+ "tester_email.parents_heading": {
+  "text": "Tėvams",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for parents (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "Dar netestuojate?",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Prisijunkite ir įdiekite programėlę iš Google Play ta pačia Google paskyra, kuria gavote šį laišką.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who have not joined yet (HTML)"
+ },
+ "tester_email.parents_join_text": {
+  "text": "Dar netestuojate? Prisijunkite čia (ta pačia Google paskyra, kuria gavote šį laišką):",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the opt-in link (text version; the link is on the next line)"
+ },
+ "tester_email.join_button": {
+  "text": "Prisijungti prie testavimo",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): orange button, the Google Play opt-in link"
+ },
+ "tester_email.pending_review": {
+  "text": "Google dar tikrina šią versiją. Prie testavimo galite prisijungti jau dabar, o jei Google Play rodys, kad programėlė nepasiekiama, užsukite po kelių valandų.",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note under the button, only when the version is awaiting review (PENDING_REVIEW=1)"
+ },
+ "tester_email.parents_already_heading": {
+  "text": "Jau testuojate?",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Atnaujinkite programėlę Google Play parduotuvėje.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who already joined (HTML)"
+ },
+ "tester_email.parents_update_text": {
+  "text": "Jau testuojate? Atnaujinkite programėlę Google Play parduotuvėje:",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the store link (text version)"
+ },
+ "tester_email.store_button": {
+  "text": "Atidaryti Google Play",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the app's Google Play page"
+ },
+ "tester_email.kids_heading": {
+  "text": "Vaikams",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for children (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play neleidžia vaikams (nepilnamečių Google paskyroms) prisijungti prie testavimo. Testavimo metu vaikas gali naudotis programėle „{app_name}“ vienu iš dviejų būdų:",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph of the children's section (HTML and text)"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Vaikas neturi savo telefono",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Naudokite programėlę iš Google Play tėvų telefone: skiltyje „Nustatymai“ pasirinkite „Perjungti į vaiko paskyrą“ ir duokite telefoną vaikui. Grįžti į tėvų paskyrą galėsite atrakinę piršto atspaudu, PIN kodu ar atrakinimo piešiniu – taip pat, kaip atrakinate telefoną.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Vaikas neturi savo telefono: naudokite programėlę iš Google Play tėvų telefone. Skiltyje „Nustatymai“ pasirinkite „Perjungti į vaiko paskyrą“ ir duokite telefoną vaikui. Grįžti į tėvų paskyrą galėsite atrakinę piršto atspaudu, PIN kodu ar atrakinimo piešiniu – taip pat, kaip atrakinate telefoną.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph (text version)"
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Vaikas turi savo telefoną",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Įdiekite jame programėlę iš šios nuorodos. Android paprašys leidimo diegti ne iš parduotuvės, o vėlesnes versijas programėlė atsisiųs jau pati.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child with their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Vaikas turi savo telefoną: įdiekite jame programėlę iš šios nuorodos (Android paprašys leidimo diegti ne iš parduotuvės, vėlesnes versijas programėlė atsisiųs pati):",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the APK link (text version)"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Atsisiųsti į vaiko telefoną",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the APK file"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "Po oficialaus išleidimo programėlė „{app_name}“ Google Play parduotuvėje bus prieinama ir vaikų telefonuose.",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note at the end of the children's section (HTML and text)"
+ },
+ "tester_email.feedback_html": {
+  "text": "Kažkas neveikia ar turite idėją? Atsakykite į šį laišką – skaitome viską.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (HTML)"
+ },
+ "tester_email.feedback_text": {
+  "text": "Kažkas neveikia ar turite idėją? Tiesiog atsakykite į šį laišką.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (text version)"
+ },
+ "tester_email.signoff": {
+  "text": "Šilti linkėjimai visai šeimai!",
+  "who": "public",
+  "where": "Email to testers (Google Play): farewell line before the studio signature (HTML and text)"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "Esate programėlės „{app_name}“ testuotojų sąraše. Nebenorite testuoti? Atsakykite žodžiu „atsisakyti“.",
+  "who": "public",
+  "where": "Email to testers (Google Play): footer (small grey font, HTML only)"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "api_err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Pisteitä voi antaa enintään tehtävän pistemäärän verran.",
+  "reason": "Fragmentti; yhtenäinen err.points_too_high-tekstin kanssa."
+ },
+ "email_reset.intro": {
+  "verdict": "change",
+  "proposed": "Joku on pyytänyt salasanan vaihtoa {app_name}-sovelluksen tilillesi (perheen tehtävät ja palkinnot).",
+  "reason": "”tilille …-sovelluksessa” on kömpelö; luontevampi omistusrakenne, muuttuja edelleen nominatiivissa."
+ },
+ "page_privacy.s2_table_header_2": {
+  "verdict": "change",
+  "proposed": "Kenen tiedot",
+  "reason": "Pelkkä ”Kenen” sarakeotsikkona kuulostaa keskeneräiseltä; 12/20."
+ },
+ "page_privacy.s2_row11_purpose": {
+  "verdict": "change",
+  "proposed": "suojaus salasanojen ja koodien arvailulta (kirjautumisyritysten laskurit nollataan 15–60 minuutin kuluttua) sekä palvelimen tekniset lokit (muutama päivä)",
+  "reason": "”yrityslaskurit” luetaan helposti ’yritysten (firmojen) laskureiksi’; sama termi kuin s6_item3."
+ },
+ "page_privacy.s3_item1": {
+  "verdict": "change",
+  "proposed": "Lapsen profiilin luo ja sitä hallinnoi vanhempi tai huoltaja. Lapsi liittyy aikuiselta saadulla kertakäyttöisellä QR-koodilla tai 6-numeroisella koodilla; suostumus ja valvonta kuuluvat vanhemmalle.",
+  "reason": "”6 numerolla” on epätäsmällinen; kortin termi ”6-numeroinen koodi”."
+ },
+ "page_delete.what_deleted_item1": {
+  "verdict": "change",
+  "proposed": "<strong>Aikuisen tili:</strong> sähköpostiosoite, salasanan tiiviste, nimi, profiilikuva, istunnot, ilmoitustunnisteet, kutsukoodit ja salasanan vaihtokoodit. Tämän henkilön luomat tehtävät jäävät perheeseen ilman hänen tietojaan: ne siirtyvät ylläpitäjälle tai uudelle ylläpitäjälle, jos rooli siirrettiin ennen poistoa.",
+  "reason": "”poistaja” on kömpelö ja sulkeiden sisäinen rakenne raskas."
+ },
+ "tester_email.kids_no_phone_body": {
+  "verdict": "change",
+  "proposed": "Käyttäkää Google Playsta asennettua sovellusta vanhemman puhelimessa: valitkaa Asetuksista ”Vaihda lapsen tilille” ja antakaa puhelin lapselle. Vanhemman tilille palataan sormenjäljellä, PIN-koodilla tai kuviolla, samalla tavalla kuin puhelimen lukitus avataan.",
+  "reason": "”Paluu … avataan” ei ole luontevaa suomea."
+ },
+ "tester_email.kids_no_phone_text": {
+  "verdict": "change",
+  "proposed": "Lapsella ei ole omaa puhelinta: käyttäkää Google Playsta asennettua sovellusta vanhemman puhelimessa. Valitkaa Asetuksista ”Vaihda lapsen tilille” ja antakaa puhelin lapselle. Vanhemman tilille palataan sormenjäljellä, PIN-koodilla tai kuviolla, samalla tavalla kuin puhelimen lukitus avataan.",
+  "reason": "Sama kuin HTML-versiossa."
+ },
+ "tester_email.feedback_html": {
+  "verdict": "change",
+  "proposed": "Eikö jokin toimi tai onko teillä idea? Vastatkaa tähän viestiin – luemme kaiken.",
+  "reason": "Ei pilkkua ennen ”tai”-konjunktiota (suomen pilkkusääntö)."
+ },
+ "tester_email.feedback_text": {
+  "verdict": "change",
+  "proposed": "Eikö jokin toimi tai onko teillä idea? Vastatkaa vain tähän viestiin.",
+  "reason": "Sama pilkkuvirhe."
+ }
+}

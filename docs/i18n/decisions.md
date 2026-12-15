@@ -92,3 +92,53 @@ Najnowsze na dole. Wpisy arbitra według wzoru z ARBITER.md; decyzje redaktora (
 - Spory: 2 (parent_today.move_to_today_button, tester_email.signoff), oba rozstrzygnięte przez arbitra.
 - Poprawki redaktora: „Today” tab = „Jour” (max 10); frame-v2_sunflower_fence skrócony do „Cadre : Clôture tournesols” (limit 28).
 - Do kodu: ukryć przełącznik Masc./Fem. dla fr; słowo odpowiedzi przy wypisaniu „désabonner”; zakładka „Jour”.
+
+## 2026-12-15 · nb (lead)
+- Spory: 0 (arbiter niepotrzebny). Poprawki: use_nat 41 + fix 16 = 57 (merge).
+- Poprawki redaktora: 2 klucze w api (tester_email.kids_no_phone_*: „under «Oppsett»”).
+- Do kodu: ukryć przełącznik Masc./Fem.; słowo wypisu „avmeld”; etykieta „Merker” (max 12); sprawdzić przycisk „Overfør administratorrollen og slett bare kontoen min”.
+
+### 2026-12-15 · sv · child_shop.tab_stickers
+- Tłumacz: „Klistrisar”
+- Recenzent naturalności: brak uwag (recenzent znaczenia: „Klistermärken” – 13 > max 12)
+- Wybór: „Stickers” – trzecia wersja (tłumaczenie zwrotne: „Naklejki (stickers)”)
+- Powód: kryterium 1+2 – max 12 bez zmian wyklucza „Klistermärken” (13); „Klistrisar” potoczne, bez hasła w słownikach, niepewne w Finlandii (karta: bez slangu) i niespójne z UI; „Märken” dwuznaczne (odznaki/marki); „Stickers” (8) zrozumiałe w SE i FI, glosariusz zakazuje „sticker” tylko jako terminu głównego – wyjątek tylko dla tej zakładki, wszędzie indziej „klistermärke”
+- Źródło (teksty prawne): –
+
+## 2026-12-15 · sv (lead)
+- Spory: 1 (child_shop.tab_stickers) → arbiter: „Stickers” (max 12 nie podniesiony). Poprawki redaktora: 0 (check: 2 fałszywe alarmy – {done} av {total}, nazwa rzeki Wisła).
+- Do etapu kodu: słowo „avregistrera” w odpowiedzi na maila testerów; „varannan vecka”/liczebniki porządkowe; ukrycie przełącznika rodzaju; skrót „Tor”; etykieta „Lämna över rollen och ta bort bara mitt konto” bez odpowiednika w aplikacji.
+- Uwaga: nazwa aplikacji „Uppdrag” = słowo „misja”; ryzyko wyszukiwania w sklepie.
+
+## 2026-12-15 · fi (lead)
+- Spory: 0 (arbiter nie wywołany). Poprawki: 38 użyte propozycje naturalności + 7 fix recenzenta znaczenia (m.in. Sukkamustekala, Voisarvikilpikonna, Herra Mandariinisorsa, Pekinginankan poikanen, Intianjuoksuankka, Valmis!); redaktor 5 kluczy spójności (partia B -> etykiety z A).
+- Do kodu: słowo wypisu, partitiivi przy {days}, „{points} p”, prefiks „Kehys: ” w nazwach ramek, rarity „Legenda”.
+- Do oryginału PL: patrz karta fi (in_app_p1, second_parent_button).
+
+### 2026-12-15 · da · parent_kid.tab_tasks
+- Tłumacz: „Udfordringer”
+- Recenzent naturalności: brak uwag (recenzent znaczenia: „Opgaver (30 dage)” – „Udfordringer” gubi zakres 30 dni, „Udfordringer (30 dage)” 22 > max 18)
+- Wybór: „Opgaver (30 dage)” (tłumaczenie zwrotne: „Zadania (30 dni)”)
+- Powód: kryterium 1+3 – zakres 30 dni informuje rodzica, że historia nie jest pełna; max 18 bez zmian wyklucza „Udfordringer (30 dage)” (22); „Udfordr. (30 dage)” łamie zasadę karty (bez skrótów z kropką) i jest nienaturalne (kryterium 2); „Opgaver” to już etykieta zakładki rodzica w nawigacji (parent_layout.tab_tasks, decyzja leada) – spójnie; 17 ≤ 18. Drugi i ostatni wyjątek od „opgave nie jako termin”, tylko w etykietach zakładek rodzica; regex glosariusza `\bopgave` musi dopuścić ten klucz
+- Źródło (teksty prawne): –
+
+## 2026-12-15 · da (lead)
+- Spory: 1 (parent_kid.tab_tasks) → arbiter: „Opgaver (30 dage)”. Poprawki: 33+12+4+13+3 użyte propozycje naturalności, 16 fix recenzenta znaczenia; redaktor spójności 8 kluczy (partia B → etykiety z A); lead: max nie podniesiony (zakładki „Opgaver”, „Mærker”).
+- Do kodu: słowo „afmeld”, dni tygodnia skrótem, ukrycie przełącznika rodzaju, launcher 12 znaków.
+- Do oryginału PL: brak; uwaga: etykieta „…og slet kun min konto” bez odpowiednika w aplikacji.
+
+## 2026-12-15 · cs (lead)
+- Spory: 0 (arbiter nie wywołany). Poprawki: 53 użyte propozycje naturalności + 34 fix recenzenta znaczenia (m.in. Mandarinská kachnička, Chocholatá kachna/slepice, Vystřihovaný kohout, Praní, Načítá se…, Přeskoč); redaktor spójności 4 klucze (partia B → etykiety z A).
+- Do kodu: słowo wypisu „odhlásit“, wołacz imienia w „Ahoj, {name}!“, ukrycie przełącznika rodzaju, prefiks „Rámeček: “, pack_reason.streak_days, fmt.parent_acc_*, many = ułamki.
+- Do oryginału PL: etykieta „Předat roli správce a smazat jen můj účet“ bez klucza w aplikacji; „60 Kč na tablet za 100 b.“ do weryfikacji.
+
+## 2026-12-15 · lt (lead)
+- Spory: 0 (arbiter nie wywołany). Poprawki: 35 użytych propozycji naturalności + 20 fix recenzenta znaczenia (m.in. Mandarininė antis, Kuoduotoji višta, Vidut. · 10, Baisūs, bet mieli vaiduokliai, Taškai grąžinti); redaktor spójności 1 klucz (join.already_here_warning); lead: bez poprawek max.
+- Do kodu: wołacz imienia w powitaniu „Labas, {name}!”, days() w mianowniku, prefiks „Rėmelis: ”, słowo wypisu, fmt.parent_acc_* w mianowniku, many = ułamki.
+- Do oryginału PL: etykieta „…ir ištrinti tik mano paskyrą” bez klucza w aplikacji; prawo skargi do VDAI nieobecne w polskim tekście prywatności.
+
+
+## 2026-12-15 · sk (lead)
+- Spory: 0 (arbiter nie wywołany). Poprawki: 41 użytych propozycji naturalności + 14 fix recenzenta znaczenia (m.in. Neuznať, Šermiari duchov, Ponožkochobotnica, Drak z Visly, Niekam von, Axolotl a žaby); redaktor spójności 0 kluczy; lead: 1 (ramka Berty, max 28 → „Rámček: Bertin rybník”).
+- Do kodu: {parent} w bierniku, many = ułamki (5+ i 21–24 = other), prefiks „Rámček: ”, {date} jako data, słowo wypisu „odhlásiť”.
+- Do oryginału PL: etykieta „…i usuń tylko moje konto” bez klucza w aplikacji; pending.busy_label „loading” vs „wysyłanie”.

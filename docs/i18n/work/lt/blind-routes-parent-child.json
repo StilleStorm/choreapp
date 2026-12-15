@@ -1,0 +1,3027 @@
+{
+ "parent_layout.tab_today": {
+  "text": "Šiandien",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_week": {
+  "text": "Savaitė",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_tasks": {
+  "text": "Užduotys",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_kids": {
+  "text": "Vaikai",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_rewards": {
+  "text": "Prizai",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_settings": {
+  "text": "Nustatymai",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon (6 tabs, narrow space)"
+ },
+ "child_layout.tab_today": {
+  "text": "Šiandien",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_week": {
+  "text": "Savaitė",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_points": {
+  "text": "Taškai",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_shop": {
+  "text": "Parduotuvė",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_profile": {
+  "text": "Profilis",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "parent_kids.title": {
+  "text": "Vaikai",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Children screen, screen heading"
+ },
+ "parent_kids.balance": {
+  "text": "{points} tšk.",
+  "who": "parent",
+  "where": "Child card in the list, points balance (bold number)",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_kids.streak_days": {
+  "plural": {
+   "one": "{count} diena",
+   "few": "{count} dienos",
+   "many": "{count} dienos",
+   "other": "{count} dienų"
+  },
+  "who": "parent",
+  "where": "Child card, next to the flame icon: current streak of consecutive days",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_kids.streak_record": {
+  "text": "rekordas: {count}",
+  "who": "parent",
+  "where": "Child card, grey text: longest streak",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_kids.empty": {
+  "text": "Vaikų dar nėra.",
+  "who": "parent",
+  "where": "Children screen, empty state"
+ },
+ "parent_kids.add_child_button": {
+  "text": "Pridėti vaiką",
+  "who": "parent",
+  "max": 24,
+  "where": "Children screen, button in the empty state (leads to Settings)"
+ },
+ "parent_tasks.title": {
+  "text": "Užduotys",
+  "who": "parent",
+  "max": 24,
+  "where": "Missions screen (template menu), heading"
+ },
+ "parent_tasks.new_button": {
+  "text": "Nauja",
+  "who": "parent",
+  "max": 10,
+  "where": "Missions screen, small button with a plus in the header"
+ },
+ "parent_tasks.empty": {
+  "text": "Užduočių dar nėra.",
+  "who": "parent",
+  "where": "Missions screen, empty state"
+ },
+ "parent_tasks.add_first_button": {
+  "text": "Pridėti pirmą užduotį",
+  "who": "parent",
+  "max": 28,
+  "where": "Missions screen, button in the empty state"
+ },
+ "parent_tasks.row_meta": {
+  "text": "{recurrence} · {badge}",
+  "who": "parent",
+  "where": "Template row in the list, grey caption under the title (for one-time missions only the badge)",
+  "vars": [
+   "recurrence",
+   "badge"
+  ]
+ },
+ "parent_tasks.section_recurring": {
+  "text": "Pasikartojančios",
+  "who": "parent",
+  "max": 30,
+  "where": "Missions screen, list section title"
+ },
+ "parent_tasks.section_one_off": {
+  "text": "Vienkartinės",
+  "who": "parent",
+  "max": 30,
+  "where": "Missions screen, list section title"
+ },
+ "parent_settings_theme.title": {
+  "text": "Programėlės išvaizda",
+  "who": "parent",
+  "max": 28,
+  "where": "Parent's theme picker screen, heading with a back button"
+ },
+ "parent_settings_theme.hint": {
+  "text": "Temą matote tik jūs – kiekviename telefone, kuriame prisijungsite.",
+  "who": "parent",
+  "where": "Parent's theme picker screen, grey description under the heading"
+ },
+ "parent_settings_theme.apply_button": {
+  "text": "Pritaikyti",
+  "who": "parent",
+  "max": 16,
+  "where": "Button under each theme preview"
+ },
+ "parent_tasks_new.title": {
+  "text": "Nauja užduotis",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission template screen, heading"
+ },
+ "parent_tasks_new.submit_button": {
+  "text": "Pridėti šabloną",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission form, main button (then immediately the choice of whom to assign it to)"
+ },
+ "parent_tasks_new.submit_hint": {
+  "text": "Iškart po to pasirinksite, kam ir kada ją skirti.",
+  "who": "parent",
+  "where": "New mission form, hint next to the button"
+ },
+ "parent_tasks_new.save_only_button": {
+  "text": "Tik išsaugoti sąraše",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission form, second button (save without assigning)"
+ },
+ "parent_tasks_assign.title": {
+  "text": "Skirti užduotį",
+  "who": "parent",
+  "max": 28,
+  "where": "Screen for assigning a mission from a template, heading"
+ },
+ "parent_tasks_assign.saved_info": {
+  "text": "Išsaugota sąraše. Dabar pasirinkite, kam ir kada.",
+  "who": "parent",
+  "where": "Info box shown after a template is created"
+ },
+ "parent_tasks_assign.submit_button": {
+  "text": "Skirti",
+  "who": "parent",
+  "max": 16,
+  "where": "Assignment form, main button (assigns the mission)"
+ },
+ "child_themes.title": {
+  "text": "Programėlės išvaizda",
+  "who": "child",
+  "max": 28,
+  "where": "Child's theme screen, heading with a back button"
+ },
+ "child_themes.button_says_heading": {
+  "text": "Mygtuke parašyta",
+  "who": "child",
+  "max": 30,
+  "where": "Card for choosing the wording form of the \"done\" button label"
+ },
+ "child_themes.done_masculine": {
+  "text": "Padariau!",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control: masculine form of the mission-submit button label"
+ },
+ "child_themes.done_feminine": {
+  "text": "Padariau!",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control: feminine form of the mission-submit button label"
+ },
+ "child_themes.pick_theme_heading": {
+  "text": "Pasirink temą",
+  "who": "child",
+  "max": 30,
+  "where": "Child's theme screen, section title above the theme grid"
+ },
+ "child_week.title": {
+  "text": "Savaitė",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Week screen, heading"
+ },
+ "child_week.subtitle": {
+  "text": "Kas laukia kitomis dienomis",
+  "who": "child",
+  "where": "Child's Week screen, subtitle under the heading"
+ },
+ "child_week.day_title": {
+  "text": "{weekday} {date}",
+  "who": "child",
+  "where": "Day header: weekday name in capitals plus the date in grey",
+  "vars": [
+   "weekday",
+   "date"
+  ]
+ },
+ "child_week.free_day": {
+  "text": "Laisva diena!",
+  "who": "child",
+  "max": 16,
+  "where": "Empty day in the week (no missions)"
+ },
+ "child_week.due_time": {
+  "text": "iki {time}",
+  "who": "child",
+  "max": 12,
+  "where": "Mission row, grey text: time by which to do it",
+  "vars": [
+   "time"
+  ]
+ },
+ "child_week.points_badge": {
+  "text": "+{points}",
+  "who": "child",
+  "where": "Mission row, badge with the points value",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.toast_approved": {
+  "text": "{name}: +{points} tšk.{extras}",
+  "who": "parent",
+  "where": "Toast after a submission is approved",
+  "vars": [
+   "name",
+   "points",
+   "extras"
+  ]
+ },
+ "parent_today.toast_extras_joiner": {
+  "text": " ir {list}",
+  "who": "parent",
+  "where": "Toast after approval: connector word before the list of extras (stickers, bonus)",
+  "vars": [
+   "list"
+  ]
+ },
+ "parent_today.toast_extra_stickers": {
+  "plural": {
+   "one": "{count} lipdukas",
+   "few": "{count} lipdukai",
+   "many": "{count} lipduko",
+   "other": "{count} lipdukų"
+  },
+  "who": "parent",
+  "where": "Toast after approval, extra: how many stickers the child received",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_today.toast_extra_bonus": {
+  "text": "priedas +{points} tšk.",
+  "who": "parent",
+  "where": "Toast after approval, extra: bonus points instead of a sticker",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.toast_sent_back": {
+  "text": "Grąžinta pataisyti.",
+  "who": "parent",
+  "where": "Toast after a mission is sent back for correction"
+ },
+ "parent_today.toast_task_not_found": {
+  "text": "Šios užduoties rasti nepavyko. Atnaujinkite ekraną.",
+  "who": "parent",
+  "where": "Toast when the mission to be moved cannot be opened"
+ },
+ "parent_today.title": {
+  "text": "Šiandien",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Today screen, heading"
+ },
+ "parent_today.section_to_review": {
+  "text": "Laukia patikrinimo",
+  "who": "parent",
+  "max": 30,
+  "where": "Today screen, title of the submissions section; when there are some, the count is appended in parentheses",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_today.no_approvals": {
+  "text": "Nieko nereikia tikrinti.",
+  "who": "parent",
+  "where": "Today screen, empty state of the to-review section"
+ },
+ "parent_today.reported_at": {
+  "text": "pateikta {time}",
+  "who": "parent",
+  "where": "Submission card, grey text under the child's name",
+  "vars": [
+   "time"
+  ]
+ },
+ "parent_today.task_from_day": {
+  "text": " · skirta {day}",
+  "who": "parent",
+  "where": "Submission card, note shown when the mission is from another day",
+  "vars": [
+   "day"
+  ]
+ },
+ "parent_today.late_badge": {
+  "text": "pavėluota",
+  "who": "parent",
+  "max": 14,
+  "where": "Submission card, red badge"
+ },
+ "parent_today.late_other_day_hint": {
+  "text": "Pateikta per vėlai tai dienai. Kad galėtumėte įskaityti pavėluotą užduotį, perkelkite ją į šiandien.",
+  "who": "parent",
+  "where": "Late submission card (after 05:00 the next day), grey text"
+ },
+ "parent_today.reject_button": {
+  "text": "Grąžinti",
+  "who": "parent",
+  "max": 14,
+  "where": "Late submission card, red button with an X"
+ },
+ "parent_today.move_to_today_button": {
+  "text": "Perkelti į šiandien",
+  "who": "parent",
+  "max": 20,
+  "where": "Late submission card, main button"
+ },
+ "parent_today.late_same_day_hint": {
+  "text": "Pavėluota, bet tą pačią dieną. Jei įskaitysite, serija nenutrūks.",
+  "who": "parent",
+  "where": "Card of a submission late on the same day, grey text"
+ },
+ "parent_today.less_button": {
+  "text": "Už mažiau",
+  "who": "parent",
+  "max": 10,
+  "where": "Late submission card, middle of three buttons (accept for fewer points)"
+ },
+ "parent_today.pass_button": {
+  "text": "Įskaityti",
+  "who": "parent",
+  "max": 10,
+  "where": "Late submission card, green button with a checkmark (three buttons in a row)"
+ },
+ "parent_today.redo_button": {
+  "text": "Grąžinti",
+  "who": "parent",
+  "max": 16,
+  "where": "Submission card, red button with an X (send back for correction)"
+ },
+ "parent_today.approve_button": {
+  "text": "Patvirtinti",
+  "who": "parent",
+  "max": 16,
+  "where": "Submission card, green button with a checkmark"
+ },
+ "parent_today.child_done_count": {
+  "text": "atlikta {done} iš {total}",
+  "who": "parent",
+  "where": "Today screen, child section header, on the right",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "parent_today.child_no_tasks": {
+  "text": "Šiandien užduočių nėra.",
+  "who": "parent",
+  "where": "Today screen, child's empty mission list"
+ },
+ "parent_today.no_children": {
+  "text": "Pridėkite vaiką skiltyje „Nustatymai“, o tada – pirmą užduotį.",
+  "who": "parent",
+  "where": "Today screen, empty state when there are no children"
+ },
+ "parent_today.go_to_settings_button": {
+  "text": "Eiti į nustatymus",
+  "who": "parent",
+  "max": 24,
+  "where": "Today screen, button in the empty state"
+ },
+ "parent_today.reject_sheet_title": {
+  "text": "Grąžinti pataisyti",
+  "who": "parent",
+  "max": 24,
+  "where": "Slide-up panel for sending back for correction, title"
+ },
+ "parent_today.sheet_task_line": {
+  "text": "{name}: {task}",
+  "who": "parent",
+  "where": "\"Send back\" and \"accept for fewer points\" panels: child's name (bold) and mission title",
+  "vars": [
+   "name",
+   "task"
+  ]
+ },
+ "parent_today.reject_comment_label": {
+  "text": "Ką pataisyti? (nebūtina)",
+  "who": "parent",
+  "where": "Send-back panel, label of the text field"
+ },
+ "parent_today.reject_comment_placeholder": {
+  "text": "pvz., Po lova dar yra kaladėlių",
+  "who": "parent",
+  "where": "Send-back panel, placeholder of the comment field (max 300 characters of input)"
+ },
+ "parent_today.reject_submit_button": {
+  "text": "Grąžinti pataisyti",
+  "who": "parent",
+  "max": 28,
+  "where": "Send-back panel, full-width red button"
+ },
+ "parent_today.less_sheet_title": {
+  "text": "Įskaityti už mažiau",
+  "who": "parent",
+  "max": 24,
+  "where": "Slide-up panel for accepting for fewer points, title"
+ },
+ "parent_today.less_question": {
+  "text": "Kiek taškų? Užduotis verta {points} tšk.",
+  "who": "parent",
+  "where": "Accept-for-fewer-points panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.less_chip": {
+  "text": "{points} tšk.",
+  "who": "parent",
+  "max": 8,
+  "where": "Accept-for-fewer-points panel, chips for choosing the number of points",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.less_submit_button": {
+  "text": "Įskaityti už {points} tšk.",
+  "who": "parent",
+  "max": 24,
+  "where": "Accept-for-fewer-points panel, green button",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_week.title": {
+  "text": "Savaitė",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Week screen, heading"
+ },
+ "parent_week.prev_week_aria": {
+  "text": "Ankstesnė savaitė",
+  "who": "parent",
+  "where": "Week screen, aria-label of the left arrow button"
+ },
+ "parent_week.next_week_aria": {
+  "text": "Kita savaitė",
+  "who": "parent",
+  "where": "Week screen, aria-label of the right arrow button"
+ },
+ "parent_week.no_children": {
+  "text": "Pridėkite vaikų skiltyje „Nustatymai“, kad matytumėte savaitę.",
+  "who": "parent",
+  "where": "Week screen, empty state when there are no children"
+ },
+ "parent_week.cell_aria": {
+  "text": "{name}, {date}: atlikta {done} iš {total}",
+  "who": "parent",
+  "where": "Week grid, aria-label of a child's day cell (the visible text is done/total)",
+  "vars": [
+   "name",
+   "date",
+   "done",
+   "total"
+  ]
+ },
+ "parent_week.legend_all_done": {
+  "text": "viskas atlikta",
+  "who": "parent",
+  "where": "Legend under the week grid (coloured square plus text)"
+ },
+ "parent_week.legend_waiting": {
+  "text": "laukia patikrinimo",
+  "who": "parent",
+  "where": "Legend under the week grid"
+ },
+ "parent_week.legend_overdue": {
+  "text": "pavėluota",
+  "who": "parent",
+  "where": "Legend under the week grid"
+ },
+ "parent_week.day_sheet_title": {
+  "text": "{name}: {date}",
+  "who": "parent",
+  "where": "Slide-up panel for a child's day, title",
+  "vars": [
+   "name",
+   "date"
+  ]
+ },
+ "parent_week.day_sheet_empty": {
+  "text": "Užduočių nėra.",
+  "who": "parent",
+  "where": "Child's day panel, empty list"
+ },
+ "parent_task.fallback_title": {
+  "text": "Užduotis",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission template screen, heading before the title has loaded"
+ },
+ "parent_task.head_meta": {
+  "text": "{recurrence} · {points} tšk.{due}",
+  "who": "parent",
+  "where": "Template card, grey text under the title",
+  "vars": [
+   "recurrence",
+   "points",
+   "due"
+  ]
+ },
+ "parent_task.due_suffix": {
+  "text": " · iki {time}",
+  "who": "parent",
+  "where": "Time note in the template/series description",
+  "vars": [
+   "time"
+  ]
+ },
+ "parent_task.assign_button": {
+  "text": "Skirti",
+  "who": "parent",
+  "max": 16,
+  "where": "Template screen, main button with a plus"
+ },
+ "parent_task.active_series_heading": {
+  "text": "Aktyvūs kartojimai",
+  "who": "parent",
+  "max": 30,
+  "where": "Template screen, section title"
+ },
+ "parent_task.series_meta": {
+  "text": "{recurrence}{due} · {points} tšk.",
+  "who": "parent",
+  "where": "Series card, grey text under the children's names",
+  "vars": [
+   "recurrence",
+   "due",
+   "points"
+  ]
+ },
+ "parent_task.series_assignees": {
+  "text": "{names}",
+  "who": "parent",
+  "where": "Series card, names of the assigned children",
+  "vars": [
+   "names"
+  ]
+ },
+ "parent_task.stop_series_confirm": {
+  "text": "Sustabdyti šį kartojimą nuo rytojaus? Šiandienos ir ankstesnės užduotys liks.",
+  "who": "parent",
+  "where": "Series card, confirmation question"
+ },
+ "parent_task.cancel_button": {
+  "text": "Atšaukti",
+  "who": "parent",
+  "max": 14,
+  "where": "Template screen, cancel button (confirmations, editing)"
+ },
+ "parent_task.stop_button": {
+  "text": "Sustabdyti",
+  "who": "parent",
+  "max": 14,
+  "where": "Series card, stop button (and confirmation)"
+ },
+ "parent_task.change_series_button": {
+  "text": "Keisti",
+  "who": "parent",
+  "max": 12,
+  "where": "Series card, small button with a pencil"
+ },
+ "parent_task.apply_to_series_question": {
+  "text": "Pakeisti ir aktyvius kartojimus nuo rytojaus?",
+  "who": "parent",
+  "where": "Confirmation card after editing a template"
+ },
+ "parent_task.apply_to_series_hint": {
+  "text": "Pasikeis tik pataisyti laukai. Šiandienos užduotys liks tokios pačios.",
+  "who": "parent",
+  "where": "Confirmation card after editing a template, grey text"
+ },
+ "parent_task.apply_yes_button": {
+  "text": "Taip, nuo rytojaus",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit confirmation card, main button"
+ },
+ "parent_task.apply_template_only_button": {
+  "text": "Ne, tik šabloną",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit confirmation card, second button"
+ },
+ "parent_task.edit_template": {
+  "text": "Redaguoti šabloną",
+  "who": "parent",
+  "max": 28,
+  "where": "Template screen: button with a pencil and the title of the edit form section"
+ },
+ "parent_task.save_template_button": {
+  "text": "Išsaugoti šabloną",
+  "who": "parent",
+  "max": 28,
+  "where": "Template edit form, main button"
+ },
+ "parent_task.end_series_too_question": {
+  "text": "Baigti ir kartojimus nuo rytojaus?",
+  "who": "parent",
+  "where": "Delete confirmation from the menu when there are active series"
+ },
+ "parent_task.end_series_too_hint": {
+  "text": "Užduotis dings iš šablonų sąrašo. Šiandienos ir atliktos užduotys liks.",
+  "who": "parent",
+  "where": "Delete confirmation from the menu, grey text"
+ },
+ "parent_task.end_series_yes_button": {
+  "text": "Taip, baigti kartojimus",
+  "who": "parent",
+  "max": 28,
+  "where": "Delete confirmation, red button"
+ },
+ "parent_task.remove_only_button": {
+  "text": "Ne, tik pašalinti iš sąrašo",
+  "who": "parent",
+  "max": 28,
+  "where": "Delete confirmation, second button"
+ },
+ "parent_task.remove_confirm": {
+  "text": "Pašalinti iš sąrašo? Vaikams paskirtos užduotys liks.",
+  "who": "parent",
+  "where": "Delete confirmation when there are no active series"
+ },
+ "parent_task.remove_button": {
+  "text": "Pašalinti iš sąrašo",
+  "who": "parent",
+  "max": 24,
+  "where": "Template screen: button with a trash can and the red confirmation button"
+ },
+ "parent_task_edit.title_series": {
+  "text": "Keisti kartojimą",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit screen of an assigned mission (recurring), heading"
+ },
+ "parent_task_edit.title_task": {
+  "text": "Keisti užduotį",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit screen of an assigned mission (one-time), heading"
+ },
+ "parent_task_edit.done_locked_info": {
+  "text": "Ši užduotis jau atlikta, todėl jos pakeisti negalima. Galite ją skirti dar kartą iš skilties „Užduotys“.",
+  "who": "parent",
+  "where": "Info box shown when the mission has history"
+ },
+ "parent_task_edit.assign_again_button": {
+  "text": "Skirti dar kartą",
+  "who": "parent",
+  "max": 24,
+  "where": "Button under the info box"
+ },
+ "parent_task_edit.save_button": {
+  "text": "Išsaugoti pakeitimus",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission edit form, main button"
+ },
+ "parent_task_edit.series_date_hint": {
+  "text": "Pakeitimai galios nuo rytojaus. Šiandienos užduotį pakeisite skiltyje „Šiandien“.",
+  "who": "parent",
+  "where": "Series edit form, hint next to the date"
+ },
+ "parent_task_edit.end_series_confirm": {
+  "text": "Baigti kartojimą nuo rytojaus? Šiandienos ir ankstesnės užduotys liks.",
+  "who": "parent",
+  "where": "Confirmation card for ending a series"
+ },
+ "parent_task_edit.cancel_button": {
+  "text": "Atšaukti",
+  "who": "parent",
+  "max": 14,
+  "where": "Confirmation card, cancel button"
+ },
+ "parent_task_edit.end_series_button": {
+  "text": "Baigti kartojimą",
+  "who": "parent",
+  "max": 24,
+  "where": "Button with a trash can and the red confirmation button"
+ },
+ "parent_task_edit.template_link": {
+  "text": "Šablonas skiltyje „Užduotys“",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button at the bottom of the edit screen leading to the template"
+ },
+ "parent_settings.err_password_too_short": {
+  "text": "Slaptažodį turi sudaryti bent 8 simboliai.",
+  "who": "parent",
+  "where": "Change-password panel, error message (red frame)"
+ },
+ "parent_settings.err_passwords_differ": {
+  "text": "Slaptažodžiai nesutampa.",
+  "who": "parent",
+  "where": "Change-password panel, error message"
+ },
+ "parent_settings.email_changed": {
+  "text": "El. pašto adresas pakeistas.",
+  "who": "parent",
+  "where": "Change-email panel, message after success"
+ },
+ "parent_settings.password_changed": {
+  "text": "Slaptažodis pakeistas. Kituose telefonuose paskyra atjungta.",
+  "who": "parent",
+  "where": "Change-password panel, message after success"
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "text": "Tylos laiko pradžia ir pabaiga turi skirtis.",
+  "who": "parent",
+  "where": "Family settings form, validation error"
+ },
+ "parent_settings.title": {
+  "text": "Nustatymai",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Settings screen, heading"
+ },
+ "parent_settings.family_subtitle": {
+  "text": "Šeima: {family_name}",
+  "who": "parent",
+  "where": "Settings screen, subtitle under the heading",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.section_children": {
+  "text": "Vaikai",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, section title"
+ },
+ "parent_settings.no_children": {
+  "text": "Vaikų dar nėra.",
+  "who": "parent",
+  "where": "Settings screen, empty list of children"
+ },
+ "parent_settings.add_child": {
+  "text": "Pridėti vaiką",
+  "who": "parent",
+  "max": 28,
+  "where": "Settings screen: button with a plus; title of the add-child panel"
+ },
+ "parent_settings.section_adults": {
+  "text": "Tėvai ir globėjai",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, title of the adults section"
+ },
+ "parent_settings.you_suffix": {
+  "text": "{name} (jūs)",
+  "who": "parent",
+  "where": "Adults list, own name with a note",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.admin_label": {
+  "text": "Administratorius",
+  "who": "parent",
+  "max": 16,
+  "where": "Adults list, grey caption under the name (may include an email after a separator)"
+ },
+ "parent_settings.add_adult_button": {
+  "text": "Pridėti suaugusįjį",
+  "who": "parent",
+  "max": 32,
+  "where": "Settings screen, button with a plus under the list of adults"
+ },
+ "parent_settings.transfer_admin": {
+  "text": "Perduoti administravimą",
+  "who": "parent",
+  "max": 32,
+  "where": "Button with a key (Settings and the removal panel) and the title of the role-transfer panel"
+ },
+ "parent_settings.section_family": {
+  "text": "Šeima ir pranešimai",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen (admin only), title of the form section"
+ },
+ "parent_settings.family_name_label": {
+  "text": "Šeimos pavadinimas",
+  "who": "parent",
+  "where": "Family form, field label (max 40 characters of input)"
+ },
+ "parent_settings.reminder_label": {
+  "text": "Kasdienis priminimas apie užduotis",
+  "who": "parent",
+  "where": "Family form, label of the time field"
+ },
+ "parent_settings.reminder_hint": {
+  "text": "Vaikai, neatlikę užduočių, gaus vieną priminimą per dieną.",
+  "who": "parent",
+  "where": "Family form, hint under the time field"
+ },
+ "parent_settings.quiet_hours_label": {
+  "text": "Tylos laikas",
+  "who": "parent",
+  "where": "Family form, label of the checkbox"
+ },
+ "parent_settings.quiet_from_label": {
+  "text": "Nuo",
+  "who": "parent",
+  "max": 8,
+  "where": "Quiet hours, label of the start time field"
+ },
+ "parent_settings.quiet_to_label": {
+  "text": "Iki",
+  "who": "parent",
+  "max": 8,
+  "where": "Quiet hours, label of the end time field"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "text": "Šiuo metu niekas negauna pranešimų. Sulaikyti pranešimai ateis ryte – visi kartu viename.",
+  "who": "parent",
+  "where": "Quiet hours, grey hint"
+ },
+ "parent_settings.saved_button": {
+  "text": "Išsaugota ✓",
+  "who": "parent",
+  "max": 16,
+  "where": "Family form, button after a successful save"
+ },
+ "parent_settings.save_button": {
+  "text": "Išsaugoti",
+  "who": "parent",
+  "max": 16,
+  "where": "Save button (family form, member panel, login panel)"
+ },
+ "parent_settings.section_account": {
+  "text": "Paskyra",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, section title"
+ },
+ "parent_settings.change_email": {
+  "text": "Keisti el. paštą",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section and title of the change-email panel"
+ },
+ "parent_settings.change_password": {
+  "text": "Keisti slaptažodį",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section and title of the change-password panel"
+ },
+ "parent_settings.switch_to_child": {
+  "text": "Perjungti į vaiko paskyrą",
+  "who": "parent",
+  "max": 32,
+  "where": "Row in the Account section and title of the switching panel"
+ },
+ "parent_settings.switch_to_child_sub": {
+  "text": "Vaikui, kuris neturi savo telefono",
+  "who": "parent",
+  "where": "Row for switching to the child's account, grey caption"
+ },
+ "parent_settings.app_look": {
+  "text": "Programėlės išvaizda",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section (the name of the chosen theme appears under it)"
+ },
+ "parent_settings.app_version": {
+  "text": "Programėlės versija",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section (self-updating version only)"
+ },
+ "parent_settings.support_sub": {
+  "text": "Programėlė nemokama ir be reklamos",
+  "who": "parent",
+  "where": "Support row (label from lib/support), grey caption"
+ },
+ "parent_settings.about": {
+  "text": "Apie programėlę",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section"
+ },
+ "parent_settings.logout": {
+  "text": "Atsijungti",
+  "who": "parent",
+  "max": 20,
+  "where": "Separate row below the Account section and the red button in the confirmation panel"
+ },
+ "parent_settings.delete_family": {
+  "text": "Ištrinti šeimą",
+  "who": "parent",
+  "max": 24,
+  "where": "Red row at the bottom (admin) and the confirm button in the removal panel"
+ },
+ "parent_settings.delete_account": {
+  "text": "Ištrinti paskyrą",
+  "who": "parent",
+  "max": 24,
+  "where": "Red row at the bottom (non-admin), panel title and confirm button"
+ },
+ "parent_settings.add_child_question": {
+  "text": "Ar vaikas turi savo telefoną ar planšetę?",
+  "who": "parent",
+  "where": "Add-child panel, step 1, grey text"
+ },
+ "parent_settings.has_phone": {
+  "text": "Turi savo telefoną",
+  "who": "parent",
+  "max": 28,
+  "where": "Add-child panel, step 1, option"
+ },
+ "parent_settings.has_phone_sub": {
+  "text": "Prijungsite jį QR kodu arba 6 skaitmenimis",
+  "who": "parent",
+  "where": "Option for a child who has their own phone, grey caption"
+ },
+ "parent_settings.no_phone": {
+  "text": "Neturi telefono",
+  "who": "parent",
+  "max": 28,
+  "where": "Add-child panel, step 1, option"
+ },
+ "parent_settings.no_phone_sub": {
+  "text": "Naudosis jūsų telefonu",
+  "who": "parent",
+  "where": "Option for a child without a phone, grey caption"
+ },
+ "parent_settings.child_name_label": {
+  "text": "Kaip vadinti vaiką?",
+  "who": "parent",
+  "where": "Add-child panel, step 2, label of the name field (max 40 characters)"
+ },
+ "parent_settings.nickname_hint": {
+  "text": "Gali būti slapyvardis. Pavardės nerašykite.",
+  "who": "parent",
+  "where": "Hint under the child's name field (adding and editing)"
+ },
+ "parent_settings.add_child_no_phone_info": {
+  "text": "Vaikas naudosis programėle jūsų telefone („Perjungti į vaiko paskyrą“). Telefoną galėsite pridėti vėliau vaiko profilyje.",
+  "who": "parent",
+  "where": "Add-child panel, step 2, grey text"
+ },
+ "parent_settings.back_button": {
+  "text": "Atgal",
+  "who": "parent",
+  "max": 14,
+  "where": "Add-child panel, step 2, back button"
+ },
+ "parent_settings.add_button": {
+  "text": "Pridėti",
+  "who": "parent",
+  "max": 14,
+  "where": "Add-child panel, step 2, main button"
+ },
+ "parent_settings.child_added": {
+  "text": "{name} jau yra šeimoje.",
+  "who": "parent",
+  "where": "Add-child panel, step 3, name in bold",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.child_added_hint": {
+  "text": "{device_status}. Perjunkite telefoną į vaiko paskyrą, kad vaikas matytų savo užduotis.",
+  "who": "parent",
+  "where": "Add-child panel, step 3, grey text",
+  "vars": [
+   "device_status"
+  ]
+ },
+ "parent_settings.switch_now_button": {
+  "text": "Perjungti dabar",
+  "who": "parent",
+  "max": 24,
+  "where": "Add-child panel, step 3, main button"
+ },
+ "parent_settings.close_button": {
+  "text": "Uždaryti",
+  "who": "parent",
+  "max": 14,
+  "where": "Panel close button (add child, change login)"
+ },
+ "parent_settings.choose_avatar_button": {
+  "text": "Arba rinkitės avatarą",
+  "who": "parent",
+  "max": 24,
+  "where": "Adult's own profile panel, small button under the photo picker"
+ },
+ "parent_settings.name_label_child": {
+  "text": "Vardas",
+  "who": "parent",
+  "max": 16,
+  "where": "Member panel (child), label of the name/nickname field"
+ },
+ "parent_settings.name_label_adult": {
+  "text": "Vardas",
+  "who": "parent",
+  "max": 16,
+  "where": "Member panel (adult), label of the name field"
+ },
+ "parent_settings.others_edit_by_admin": {
+  "text": "Kitų suaugusiųjų profilius keičia šeimos administratorius.",
+  "who": "parent",
+  "where": "Panel of another adult (no permissions), grey text"
+ },
+ "parent_settings.add_device_button": {
+  "text": "Pridėti dar vieną įrenginį",
+  "who": "parent",
+  "max": 28,
+  "where": "Child panel, button with a plus"
+ },
+ "parent_settings.add_device_hint": {
+  "text": "Telefonas ar planšetė. Kiti vaiko įrenginiai liks prisijungę.",
+  "who": "parent",
+  "where": "Child panel, grey text under the button"
+ },
+ "parent_settings.move_confirm": {
+  "text": "{name}: visi kiti įrenginiai bus atjungti (dabar: {devices}). Taškai, lipdukai ir užduotys išliks.",
+  "who": "parent",
+  "where": "Child panel, red warning box before moving to a new phone",
+  "vars": [
+   "name",
+   "devices"
+  ]
+ },
+ "parent_settings.cancel_button": {
+  "text": "Atšaukti",
+  "who": "parent",
+  "max": 14,
+  "where": "Cancel button in Settings panels (transfer, removal, admin role, logout, account deletion)"
+ },
+ "parent_settings.move_button": {
+  "text": "Perkelti",
+  "who": "parent",
+  "max": 14,
+  "where": "Child panel, confirm button for the transfer"
+ },
+ "parent_settings.move_to_new_phone": {
+  "text": "Perkelti į naują telefoną",
+  "who": "parent",
+  "max": 28,
+  "where": "Child panel, button with a phone icon"
+ },
+ "parent_settings.move_hint": {
+  "text": "Vaikui liks taškai, lipdukai ir istorija. Visi kiti įrenginiai bus atjungti.",
+  "who": "parent",
+  "where": "Child panel, grey text under the transfer button"
+ },
+ "parent_settings.password_reset_code": {
+  "text": "Slaptažodžio keitimo kodas",
+  "who": "parent",
+  "max": 28,
+  "where": "Panel of another adult (seen by the admin), button with a key"
+ },
+ "parent_settings.remove_child_confirm": {
+  "text": "{name}: profilis bus ištrintas kartu su taškais, lipdukais, užduočių istorija ir nuotrauka. Visi įrenginiai bus atjungti. Šio veiksmo atšaukti negalima.",
+  "who": "parent",
+  "where": "Child panel, red box confirming removal",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.remove_adult_confirm": {
+  "text": "{name}: paskyra bus ištrinta (el. pašto adresas, slaptažodis, nuotrauka), o telefonas atjungtas. Šio asmens sukurtos užduotys atiteks jums.",
+  "who": "parent",
+  "where": "Adult panel, red box confirming removal",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.remove_from_family": {
+  "text": "Pašalinti iš šeimos",
+  "who": "parent",
+  "max": 24,
+  "where": "Member panel: button with a trash can and the red confirm button"
+ },
+ "parent_settings.switch_info": {
+  "text": "Vaikas naudojasi programėle jūsų telefone ir mato tik savo ekranus. Jūsų paskyra lieka prisijungusi. Norėdami grįžti, vaiko profilyje pasirinkite „Grįžti į tėvų paskyrą“ ir atrakinkite telefoną (piršto atspaudu, veidu, PIN kodu ar atrakinimo piešiniu) arba įveskite savo slaptažodį.",
+  "who": "parent",
+  "where": "Switch-to-child-account panel, grey description above the list of children"
+ },
+ "parent_settings.avatar_sheet_title": {
+  "text": "Avataras",
+  "who": "parent",
+  "max": 20,
+  "where": "Theme avatar picker panel, title"
+ },
+ "parent_settings.no_avatar_button": {
+  "text": "Be avataro (nuotrauka ar inicialai)",
+  "who": "parent",
+  "max": 36,
+  "where": "Avatar picker panel, button for the avatar photo"
+ },
+ "parent_settings.new_email_label": {
+  "text": "Naujas el. pašto adresas",
+  "who": "parent",
+  "where": "Change-email panel, field label"
+ },
+ "parent_settings.new_password_label": {
+  "text": "Naujas slaptažodis",
+  "who": "parent",
+  "where": "Change-password panel, field label"
+ },
+ "parent_settings.new_password_hint": {
+  "text": "Bent 8 simboliai. Kituose telefonuose paskyra bus atjungta.",
+  "who": "parent",
+  "where": "Change-password panel, hint under the field"
+ },
+ "parent_settings.repeat_password_label": {
+  "text": "Pakartokite naują slaptažodį",
+  "who": "parent",
+  "where": "Change-password panel, field label"
+ },
+ "parent_settings.current_password_label": {
+  "text": "Dabartinis slaptažodis",
+  "who": "parent",
+  "where": "Change-email/password panel, field label"
+ },
+ "parent_settings.new_admin_label": {
+  "text": "Naujas administratorius",
+  "who": "parent",
+  "where": "Role-transfer panel, label of the dropdown"
+ },
+ "parent_settings.admin_option": {
+  "text": "{name} ({email})",
+  "who": "parent",
+  "where": "Role-transfer panel, dropdown option (email in brackets only if present)",
+  "vars": [
+   "name",
+   "email"
+  ]
+ },
+ "parent_settings.transfer_admin_warning": {
+  "text": "{name} galės keisti šeimos nustatymus, tvarkyti suaugusiųjų sąrašą ir šalinti narius. Jūs neteksite administratoriaus teisių ir patys to atšaukti negalėsite.",
+  "who": "parent",
+  "where": "Role-transfer panel, red warning box",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.this_person": {
+  "text": "Šis asmuo",
+  "who": "parent",
+  "where": "Name placeholder in the role-transfer warning"
+ },
+ "parent_settings.your_password_label": {
+  "text": "Jūsų slaptažodis",
+  "who": "parent",
+  "where": "Role-transfer panel, label of the password field"
+ },
+ "parent_settings.transfer_admin_button": {
+  "text": "Perduoti teises",
+  "who": "parent",
+  "max": 20,
+  "where": "Role-transfer panel, main button"
+ },
+ "parent_settings.logout_sheet_title": {
+  "text": "Atsijungti?",
+  "who": "parent",
+  "max": 24,
+  "where": "Logout confirmation panel, title"
+ },
+ "parent_settings.logout_info": {
+  "text": "Norėdami grįžti, vėl prisijungsite el. pašto adresu ir slaptažodžiu. Užduotys, taškai ir prizai nepasikeis.",
+  "who": "parent",
+  "where": "Logout confirmation panel, grey text"
+ },
+ "parent_settings.delete_family_sheet_title": {
+  "text": "Ištrinti visą šeimą",
+  "who": "parent",
+  "max": 24,
+  "where": "Removal panel (admin), title"
+ },
+ "parent_settings.delete_family_warning": {
+  "text": "Ištrinsite šeimą „{family_name}“ ir viską, kas joje yra: vaikų profilius, užduotis, taškus, lipdukus, prizus, savo sukurtus pakelius ir nuotraukas, taip pat visų suaugusiųjų paskyras. <strong>Jūsų paskyra taip pat bus ištrinta</strong> ir šiuo el. pašto adresu nebegalėsite prisijungti. Visi telefonai bus atjungti.",
+  "who": "parent",
+  "where": "Family removal panel, red warning box (bold fragment)",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.delete_account_warning": {
+  "text": "Ištrinsite savo paskyrą: el. pašto adresą, slaptažodį, vardą ir nuotrauką. Šeima ir vaikai liks, o jūsų sukurtos užduotys atiteks administratoriui.",
+  "who": "parent",
+  "where": "Account removal panel (non-admin), red warning box"
+ },
+ "parent_settings.cannot_undo": {
+  "text": "Šio veiksmo atšaukti negalima.",
+  "who": "parent",
+  "where": "Removal panel, bold sentence at the end of the warning box"
+ },
+ "parent_settings.leave_only_hint": {
+  "text": "Norite tik išeiti, o šeimą palikti? Pirmiausia perduokite administravimą kitam suaugusiajam, tada ištrinkite savo paskyrą.",
+  "who": "parent",
+  "where": "Family removal panel (when other adults exist), grey text"
+ },
+ "parent_settings.type_family_name_label": {
+  "text": "Įveskite šeimos pavadinimą: {family_name}",
+  "who": "parent",
+  "where": "Family removal panel, label of the confirmation field",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.password_label": {
+  "text": "Slaptažodis",
+  "who": "parent",
+  "max": 16,
+  "where": "Removal panel, label of the password field"
+ },
+ "parent_rewards.toast_delivered": {
+  "text": "Pažymėta kaip įteikta.",
+  "who": "parent",
+  "where": "Toast after a reward is marked as handed over"
+ },
+ "parent_rewards.toast_cancelled": {
+  "text": "Atšaukta. {name} atgauna {points} tšk.",
+  "who": "parent",
+  "where": "Toast after a reward redemption is cancelled",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_rewards.toast_restored_visible": {
+  "text": "{reward} – vėl parduotuvėje.",
+  "who": "parent",
+  "where": "Toast after a used one-time reward is restored (visible)",
+  "vars": [
+   "reward"
+  ]
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "text": "{reward} – vėl galima gauti (kai parodysite parduotuvėje).",
+  "who": "parent",
+  "where": "Toast after a hidden one-time reward is restored",
+  "vars": [
+   "reward"
+  ]
+ },
+ "parent_rewards.toast_prices_saved": {
+  "text": "Kainos išsaugotos.",
+  "who": "parent",
+  "where": "Toast after shop prices are saved"
+ },
+ "parent_rewards.pack_source_own": {
+  "text": "nuosavas",
+  "who": "parent",
+  "where": "Default source of a private sticker pack (stored, visible e.g. in licences)"
+ },
+ "parent_rewards.title": {
+  "text": "Prizai",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Rewards screen, heading"
+ },
+ "parent_rewards.section_to_deliver": {
+  "text": "Reikia įteikti",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the reward requests section; when there are some, the count is appended in parentheses",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_rewards.request_meta": {
+  "text": "{name} · {points} tšk. · {date}",
+  "who": "parent",
+  "where": "Reward request card, grey text",
+  "vars": [
+   "name",
+   "points",
+   "date"
+  ]
+ },
+ "parent_rewards.cancel_refund_button": {
+  "text": "Grąžinti taškus",
+  "who": "parent",
+  "max": 16,
+  "where": "Request card, red button (cancels and refunds the points)"
+ },
+ "parent_rewards.delivered_button": {
+  "text": "Įteikta",
+  "who": "parent",
+  "max": 16,
+  "where": "Request card, green button with a checkmark"
+ },
+ "parent_rewards.no_requests": {
+  "text": "Niekas nelaukia prizo.",
+  "who": "parent",
+  "where": "Empty state of the section of rewards to hand over"
+ },
+ "parent_rewards.section_your_rewards": {
+  "text": "Jūsų prizai",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the parents' rewards section"
+ },
+ "parent_rewards.add_button": {
+  "text": "Pridėti",
+  "who": "parent",
+  "max": 10,
+  "where": "Small button with a plus next to the rewards section title"
+ },
+ "parent_rewards.one_time_used": {
+  "text": "vienkartinis · panaudotas",
+  "who": "parent",
+  "where": "Reward row, grey caption"
+ },
+ "parent_rewards.one_time": {
+  "text": "vienkartinis",
+  "who": "parent",
+  "where": "Reward row, grey caption"
+ },
+ "parent_rewards.savers": {
+  "text": "taupyklėje: {names}",
+  "who": "parent",
+  "where": "Reward row, grey caption: who is saving up for it",
+  "vars": [
+   "names"
+  ]
+ },
+ "parent_rewards.hidden_badge": {
+  "text": "paslėptas",
+  "who": "parent",
+  "max": 10,
+  "where": "Reward row, badge for a reward not visible in the shop"
+ },
+ "parent_rewards.cost_badge": {
+  "text": "{points} tšk.",
+  "who": "parent",
+  "where": "Reward row, badge with the cost",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_rewards.restore_button": {
+  "text": "Atkurti",
+  "who": "parent",
+  "max": 12,
+  "where": "Row of a used one-time reward, small button"
+ },
+ "parent_rewards.empty": {
+  "text": "Vaikai prizų lentynos nematys, kol nepridėsite pirmo prizo.",
+  "who": "parent",
+  "where": "Empty state of the rewards list"
+ },
+ "parent_rewards.section_recent": {
+  "text": "Neseniai",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the recent redemptions section"
+ },
+ "parent_rewards.recent_row": {
+  "text": "{name}: {reward}",
+  "who": "parent",
+  "where": "Recent redemption row",
+  "vars": [
+   "name",
+   "reward"
+  ]
+ },
+ "parent_rewards.status_delivered": {
+  "text": "įteiktas",
+  "who": "parent",
+  "max": 12,
+  "where": "Status badge of a recent redemption"
+ },
+ "parent_rewards.status_cancelled": {
+  "text": "atšauktas",
+  "who": "parent",
+  "max": 12,
+  "where": "Status badge of a recent redemption"
+ },
+ "parent_rewards.section_prices": {
+  "text": "Kainos parduotuvėje (lipdukai, avatarai, rėmeliai)",
+  "who": "parent",
+  "where": "Title of the item price form section"
+ },
+ "parent_rewards.price_common": {
+  "text": "Paprastas",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label (common rarity)"
+ },
+ "parent_rewards.price_rare": {
+  "text": "Retas",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label"
+ },
+ "parent_rewards.price_legendary": {
+  "text": "Legendinis",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label"
+ },
+ "parent_rewards.save_prices_button": {
+  "text": "Išsaugoti kainas",
+  "who": "parent",
+  "max": 16,
+  "where": "Price form, button"
+ },
+ "parent_rewards.section_packs": {
+  "text": "Lipdukų pakeliai",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the sticker packs section"
+ },
+ "parent_rewards.custom_pack": {
+  "text": "Savas pakelis",
+  "who": "parent",
+  "max": 20,
+  "where": "Small button with a plus (when custom packs are enabled) and the title of the pack-creation panel"
+ },
+ "parent_rewards.pack_meta": {
+  "text": "{count} vnt. · {license}{built_in}",
+  "who": "parent",
+  "where": "Pack row, grey caption",
+  "vars": [
+   "count",
+   "license",
+   "built_in"
+  ]
+ },
+ "parent_rewards.license_private": {
+  "text": "privati",
+  "who": "parent",
+  "where": "Pack row, licence of a private pack"
+ },
+ "parent_rewards.built_in_suffix": {
+  "text": " · įtaisytas",
+  "who": "parent",
+  "where": "Pack row, note for a built-in pack"
+ },
+ "parent_rewards.pack_enabled_aria": {
+  "text": "Įjungtas",
+  "who": "parent",
+  "where": "aria-label of the toggle that enables a pack"
+ },
+ "parent_rewards.licenses_link": {
+  "text": "Grafikos licencijos",
+  "who": "parent",
+  "max": 20,
+  "where": "Small link-style button under the pack list"
+ },
+ "parent_rewards.edit_reward_title": {
+  "text": "Redaguoti prizą",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward edit panel, title"
+ },
+ "parent_rewards.new_reward_title": {
+  "text": "Naujas prizas",
+  "who": "parent",
+  "max": 24,
+  "where": "New reward panel, title"
+ },
+ "parent_rewards.name_label": {
+  "text": "Pavadinimas",
+  "who": "parent",
+  "max": 16,
+  "where": "Name field label (reward panel and pack panel)"
+ },
+ "parent_rewards.reward_name_placeholder": {
+  "text": "pvz., Valanda prie konsolės",
+  "who": "parent",
+  "where": "Reward panel, placeholder of the name field"
+ },
+ "parent_rewards.cost_label": {
+  "text": "Kaina taškais",
+  "who": "parent",
+  "where": "Reward panel, field label"
+ },
+ "parent_rewards.cost_hint": {
+  "text": "Per dieną vaikas paprastai uždirba apie 30 taškų.",
+  "who": "parent",
+  "where": "Reward panel, hint under the cost field"
+ },
+ "parent_rewards.kind_label": {
+  "text": "Prizo tipas",
+  "who": "parent",
+  "where": "Reward panel, toggle label"
+ },
+ "parent_rewards.kind_permanent": {
+  "text": "Nuolatinis",
+  "who": "parent",
+  "max": 14,
+  "where": "Reward panel, segmented control option"
+ },
+ "parent_rewards.kind_one_time": {
+  "text": "Vienkartinis",
+  "who": "parent",
+  "max": 14,
+  "where": "Reward panel, segmented control option"
+ },
+ "parent_rewards.one_time_hint": {
+  "text": "Dingsta iš parduotuvės, kai kuris nors vaikas jį pasirenka (pvz., išvyka į kiną). Grįžta, jei atšauksite ir grąžinsite taškus.",
+  "who": "parent",
+  "where": "Reward panel, hint for a one-time reward"
+ },
+ "parent_rewards.permanent_hint": {
+  "text": "Vaikas gali jį pirkti daug kartų, pvz., 2 € planšetės žaidimams už 100 tšk.",
+  "who": "parent",
+  "where": "Reward panel, hint for a permanent reward"
+ },
+ "parent_rewards.visible_in_shop": {
+  "text": "Matomas parduotuvėje",
+  "who": "parent",
+  "where": "Reward panel, checkbox label"
+ },
+ "parent_rewards.savers_warning_delete": {
+  "text": "{savers_note} Jei jį ištrinsite, taupyklės šiam prizui sudaužyti nebus galima. Sutaupyti taškai nedings: vaikas pasirinks naują tikslą arba juos atsiims.",
+  "who": "parent",
+  "where": "Reward panel, yellow warning box before deleting a reward someone is saving up for",
+  "vars": [
+   "savers_note"
+  ]
+ },
+ "parent_rewards.savers_warning_hide": {
+  "text": "{savers_note} Jei jį paslėpsite, taupyklės šiam prizui sudaužyti nebus galima. Sutaupyti taškai nedings: vaikas pasirinks naują tikslą arba juos atsiims.",
+  "who": "parent",
+  "where": "Reward panel, yellow warning box when hiding a reward someone is saving up for",
+  "vars": [
+   "savers_note"
+  ]
+ },
+ "parent_rewards.save_button": {
+  "text": "Išsaugoti",
+  "who": "parent",
+  "max": 16,
+  "where": "Reward panel, main button"
+ },
+ "parent_rewards.delete_anyway_button": {
+  "text": "Vis tiek ištrinti",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward panel, delete button after the warning"
+ },
+ "parent_rewards.delete_reward_button": {
+  "text": "Ištrinti prizą",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward panel, red text button"
+ },
+ "parent_rewards.pack_name_placeholder": {
+  "text": "pvz., Gabijos piešiniai",
+  "who": "parent",
+  "where": "Custom pack panel, placeholder of the name field"
+ },
+ "parent_rewards.license_label": {
+  "text": "Licencija",
+  "who": "parent",
+  "where": "Custom pack panel, label of the dropdown"
+ },
+ "parent_rewards.license_opt_private": {
+  "text": "Privati (savi piešiniai, nuotraukos)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_cc0": {
+  "text": "CC0 (viešoji sritis)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_cc_by": {
+  "text": "CC BY 4.0 (būtina nurodyti autorių)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_other": {
+  "text": "Kita",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option (the other options are an untranslated licence name)"
+ },
+ "parent_rewards.source_label": {
+  "text": "Šaltinis (nuoroda)",
+  "who": "parent",
+  "where": "Custom pack panel, field label"
+ },
+ "parent_rewards.attribution_label": {
+  "text": "Autoriaus nurodymas",
+  "who": "parent",
+  "where": "Custom pack panel, field label"
+ },
+ "parent_rewards.create_pack_button": {
+  "text": "Sukurti ir įkelti vaizdus",
+  "who": "parent",
+  "max": 28,
+  "where": "Custom pack panel, main button"
+ },
+ "parent_pack.err_pick_images": {
+  "text": "Pasirinkite paveikslėlius.",
+  "who": "parent",
+  "where": "Image upload form, validation error"
+ },
+ "parent_pack.err_album_name": {
+  "text": "Įveskite albumo pavadinimą.",
+  "who": "parent",
+  "where": "Image upload form, validation error"
+ },
+ "parent_pack.upload_progress": {
+  "text": "Siunčiama {current} iš {total}…",
+  "who": "parent",
+  "where": "Image upload form, upload progress",
+  "vars": [
+   "current",
+   "total"
+  ]
+ },
+ "parent_pack.default_sticker_name": {
+  "text": "Lipdukas",
+  "who": "parent",
+  "max": 20,
+  "where": "Default sticker name when the file name is empty (stored and visible)"
+ },
+ "parent_pack.upload_file_error": {
+  "text": "{file}: {error}",
+  "who": "parent",
+  "where": "Image upload form, error for a specific file",
+  "vars": [
+   "file",
+   "error"
+  ]
+ },
+ "parent_pack.upload_done": {
+  "text": "Pridėta {done} iš {total}.",
+  "who": "parent",
+  "where": "Image upload form, summary after upload",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "parent_pack.fallback_title": {
+  "text": "Pakelis",
+  "who": "parent",
+  "max": 28,
+  "where": "Sticker pack screen, heading before the name has loaded"
+ },
+ "parent_pack.info_line": {
+  "text": "Licencija: {license} · šaltinis: {source}{attribution}{built_in}",
+  "who": "parent",
+  "where": "Pack screen, grey description under the heading",
+  "vars": [
+   "license",
+   "source",
+   "attribution",
+   "built_in"
+  ]
+ },
+ "parent_pack.license_private": {
+  "text": "privati",
+  "who": "parent",
+  "where": "Pack screen, name of the private licence"
+ },
+ "parent_pack.built_in_suffix": {
+  "text": " · įtaisytas pakelis (galima tik įjungti arba išjungti)",
+  "who": "parent",
+  "where": "Pack screen, note for a built-in pack"
+ },
+ "parent_pack.add_images_heading": {
+  "text": "Pridėti paveikslėlių",
+  "who": "parent",
+  "max": 28,
+  "where": "Pack screen, heading of the form card"
+ },
+ "parent_pack.album_label": {
+  "text": "Albumas",
+  "who": "parent",
+  "max": 16,
+  "where": "Album name field label (form and edit panel)"
+ },
+ "parent_pack.album_placeholder": {
+  "text": "pvz., Mūsų augintiniai",
+  "who": "parent",
+  "where": "Image upload form, placeholder of the album field"
+ },
+ "parent_pack.kind_label": {
+  "text": "Tipas",
+  "who": "parent",
+  "max": 16,
+  "where": "Image upload form, label of the dropdown"
+ },
+ "parent_pack.kind_stickers": {
+  "text": "Lipdukai",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.kind_avatars": {
+  "text": "Avatarai",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.kind_frames": {
+  "text": "Rėmeliai",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.rarity_label": {
+  "text": "Retumas",
+  "who": "parent",
+  "max": 16,
+  "where": "Image upload form, toggle label (options from lib/rarity RARITY_LABEL)"
+ },
+ "parent_pack.availability_label": {
+  "text": "Kur juos galima gauti",
+  "who": "parent",
+  "where": "Image upload form, dropdown label (stickers only)"
+ },
+ "parent_pack.avail_drop": {
+  "text": "Tik iš pakelių",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option (form and edit panel)"
+ },
+ "parent_pack.avail_shop": {
+  "text": "Tik parduotuvėje",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option"
+ },
+ "parent_pack.avail_both": {
+  "text": "Pakeliai ir parduotuvė",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option"
+ },
+ "parent_pack.upload_hint": {
+  "text": "Paveikslėliai iki 512 KB: PNG, WebP, JPG arba SVG. Failo pavadinimas taps lipduko pavadinimu.",
+  "who": "parent",
+  "where": "Image upload form, grey hint"
+ },
+ "parent_pack.send_button": {
+  "text": "Įkelti",
+  "who": "parent",
+  "max": 14,
+  "where": "Image upload form, button"
+ },
+ "parent_pack.item_meta_drop": {
+  "text": "{kind} · iš pakelių",
+  "who": "parent",
+  "where": "Item tile, grey caption (available only from the draw)",
+  "vars": [
+   "kind"
+  ]
+ },
+ "parent_pack.item_meta_price": {
+  "text": "{kind} · {price} tšk.",
+  "who": "parent",
+  "where": "Item tile, grey caption with the price",
+  "vars": [
+   "kind",
+   "price"
+  ]
+ },
+ "parent_pack.empty": {
+  "text": "Šis pakelis tuščias.",
+  "who": "parent",
+  "where": "Pack screen, empty state"
+ },
+ "parent_pack.edit_sheet_title": {
+  "text": "Redaguoti",
+  "who": "parent",
+  "max": 20,
+  "where": "Item edit panel, title"
+ },
+ "parent_pack.name_label": {
+  "text": "Pavadinimas",
+  "who": "parent",
+  "max": 16,
+  "where": "Item edit panel, field label"
+ },
+ "parent_pack.save_button": {
+  "text": "Išsaugoti",
+  "who": "parent",
+  "max": 16,
+  "where": "Item edit panel, main button"
+ },
+ "parent_pack.remove_button": {
+  "text": "Pašalinti iš pakelio",
+  "who": "parent",
+  "max": 24,
+  "where": "Item edit panel, red text button"
+ },
+ "parent_kid.err_bonus_amount": {
+  "text": "Įveskite taškų skaičių nuo 1 iki {max}.",
+  "who": "parent",
+  "where": "Give-points panel, validation error",
+  "vars": [
+   "max"
+  ]
+ },
+ "parent_kid.err_bonus_reason": {
+  "text": "Įrašykite, už ką skiriami taškai.",
+  "who": "parent",
+  "where": "Give-points panel, validation error"
+ },
+ "parent_kid.toast_bonus": {
+  "text": "{name}: +{points} tšk.",
+  "who": "parent",
+  "where": "Toast after bonus points are awarded",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_kid.status_approved": {
+  "text": "Atlikta",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, green status badge"
+ },
+ "parent_kid.status_reported": {
+  "text": "Nepatikrinta",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission history, yellow status badge"
+ },
+ "parent_kid.status_rejected": {
+  "text": "Grąžinta",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, red status badge"
+ },
+ "parent_kid.status_missed": {
+  "text": "Neatlikta",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, red status badge"
+ },
+ "parent_kid.status_closed": {
+  "text": "Atliko brolis ar sesuo",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission history, grey badge (a shared mission was done by a sibling)"
+ },
+ "parent_kid.fallback_title": {
+  "text": "Vaikas",
+  "who": "parent",
+  "max": 20,
+  "where": "Child details screen, heading before the name has loaded; also used instead of the name in the bonus hint"
+ },
+ "parent_kid.stat_balance": {
+  "text": "likutis",
+  "who": "parent",
+  "max": 14,
+  "where": "Child stats card, caption under a number"
+ },
+ "parent_kid.stat_earned_total": {
+  "text": "iš viso uždirbta",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_streak": {
+  "text": "serija (dienomis)",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_longest": {
+  "text": "ilgiausia",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number (longest streak)"
+ },
+ "parent_kid.stat_on_time_value": {
+  "text": "{percent} %",
+  "who": "parent",
+  "where": "Stats card, percentage of missions done on time (a dash when there is no data)",
+  "vars": [
+   "percent"
+  ]
+ },
+ "parent_kid.stat_on_time": {
+  "text": "laiku (30 dienų)",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_stickers": {
+  "text": "lipdukai",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under the owned/total figure"
+ },
+ "parent_kid.shield_saved_on": {
+  "text": "Skydas išgelbėjo seriją: {dates}.",
+  "who": "parent",
+  "where": "Stats card, info about shields (grey text)",
+  "vars": [
+   "dates"
+  ]
+ },
+ "parent_kid.shield_not_used": {
+  "text": "Skydas dar nebuvo panaudotas.",
+  "who": "parent",
+  "where": "Stats card, info about shields"
+ },
+ "parent_kid.shield_explainer": {
+  "text": "Už kas 7 dienas be praleidimų vaikas gauna skydą (daugiausia 2). Jis saugo tik seriją: užduotis lieka pavėluota, o ta diena neįskaičiuojama į lipdukų pakelį.",
+  "who": "parent",
+  "where": "Stats card, shield explanation (one of the two sentences above)"
+ },
+ "parent_kid.give_points": {
+  "text": "Skirti taškų",
+  "who": "parent",
+  "max": 20,
+  "where": "Button with a plus on the child screen and the panel title"
+ },
+ "parent_kid.tab_tasks": {
+  "text": "Užduotys (30 d.)",
+  "who": "parent",
+  "max": 18,
+  "where": "Segmented control (tabs) of the history"
+ },
+ "parent_kid.tab_points": {
+  "text": "Taškai",
+  "who": "parent",
+  "max": 18,
+  "where": "Segmented control (tabs) of the history"
+ },
+ "parent_kid.shield_badge": {
+  "text": "Skydas išgelbėjo seriją",
+  "who": "parent",
+  "max": 26,
+  "where": "Mission history, badge with a shield next to the date"
+ },
+ "parent_kid.reported_late": {
+  "text": "pateikta pavėluotai",
+  "who": "parent",
+  "where": "Mission history, grey caption under the title"
+ },
+ "parent_kid.history_empty": {
+  "text": "Per pastarąsias 30 dienų istorijos nėra.",
+  "who": "parent",
+  "where": "Missions tab, empty state"
+ },
+ "parent_kid.ledger_empty": {
+  "text": "Įrašų nėra.",
+  "who": "parent",
+  "where": "Points tab, empty state"
+ },
+ "parent_kid.bonus_amount_label": {
+  "text": "Kiek taškų?",
+  "who": "parent",
+  "where": "Give-points panel, field label (chips for quick amounts and a number field)"
+ },
+ "parent_kid.bonus_amount_placeholder": {
+  "text": "arba savo skaičius",
+  "who": "parent",
+  "max": 20,
+  "where": "Give-points panel, placeholder of the number field"
+ },
+ "parent_kid.bonus_amount_hint": {
+  "text": "Nuo 1 iki {max}. Taškus galima tik pridėti.",
+  "who": "parent",
+  "where": "Give-points panel, hint",
+  "vars": [
+   "max"
+  ]
+ },
+ "parent_kid.bonus_reason_label": {
+  "text": "Už ką?",
+  "who": "parent",
+  "where": "Give-points panel, label of the reason field"
+ },
+ "parent_kid.bonus_reason_placeholder": {
+  "text": "pvz., padėjo močiutei",
+  "who": "parent",
+  "where": "Give-points panel, placeholder of the reason field"
+ },
+ "parent_kid.bonus_reason_hint": {
+  "text": "{name} tai matys taškų istorijoje.",
+  "who": "parent",
+  "where": "Give-points panel, hint under the reason field",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_kid.next_button": {
+  "text": "Toliau",
+  "who": "parent",
+  "max": 14,
+  "where": "Give-points panel, button that moves to the confirmation step"
+ },
+ "parent_kid.bonus_summary": {
+  "text": "{name} gaus +{points} tšk.",
+  "who": "parent",
+  "where": "Give-points panel, summary (large text, name and points in bold)",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_kid.bonus_summary_reason": {
+  "text": "už: {reason}",
+  "who": "parent",
+  "where": "Give-points panel, summary: the reason",
+  "vars": [
+   "reason"
+  ]
+ },
+ "parent_kid.bonus_confirm_button": {
+  "text": "Taip, skirti +{points} tšk.",
+  "who": "parent",
+  "max": 24,
+  "where": "Give-points panel, green confirm button",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_kid.bonus_back_button": {
+  "text": "Grįžti ir pataisyti",
+  "who": "parent",
+  "max": 24,
+  "where": "Give-points panel, button back to the form"
+ },
+ "child_points.title": {
+  "text": "Taškai",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Points screen, heading"
+ },
+ "child_points.balance_you_have": {
+  "text": "Turi",
+  "who": "child",
+  "max": 12,
+  "where": "Balance card, small caption above the large number"
+ },
+ "child_points.balance_unit": {
+  "plural": {
+   "one": "tašką",
+   "few": "taškus",
+   "many": "taško",
+   "other": "taškų"
+  },
+  "who": "child",
+  "max": 20,
+  "where": "Balance card, caption under the large points number (the number itself is separate, in a larger font)",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_points.to_shop_button": {
+  "text": "Į parduotuvę",
+  "who": "child",
+  "max": 16,
+  "where": "Balance card, button with a shop icon"
+ },
+ "child_points.streak_days_in_row": {
+  "plural": {
+   "one": "diena iš eilės",
+   "few": "dienos iš eilės",
+   "many": "dienos iš eilės",
+   "other": "dienų iš eilės"
+  },
+  "who": "child",
+  "max": 18,
+  "where": "Streak tile, caption under the number of days (flame)",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_points.longest_streak": {
+  "text": "ilgiausia serija",
+  "who": "child",
+  "max": 18,
+  "where": "Trophy tile, caption under the number"
+ },
+ "child_points.next_pack_title": {
+  "text": "Lipdukų pakelis: {days} iš eilės",
+  "who": "child",
+  "where": "Next-pack card, bold heading",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.next_pack_progress_legendary": {
+  "text": "Dar {days} be praleidimų – ir gausi 3 lipdukus, iš jų vieną legendinį!",
+  "who": "child",
+  "where": "Next-pack card, grey text (pack with a legendary sticker)",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.next_pack_progress_rare": {
+  "text": "Dar {days} be praleidimų – ir gausi 3 lipdukus, iš jų vieną retą!",
+  "who": "child",
+  "where": "Next-pack card, grey text (pack with a rare sticker)",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.streak_rule": {
+  "text": "Serija auga, kai tą dieną laiku padarai visas užduotis.",
+  "who": "child",
+  "where": "Next-pack card, grey text"
+ },
+ "child_points.shield_rule": {
+  "text": "Skydą gauni kaskart, kai be praleidimų praeina {days} (vienu metu – ne daugiau kaip {max}). Jei kas nors nepavyks, skydas išgelbės seriją, bet ta diena pakelio nepriartins.",
+  "who": "child",
+  "where": "Next-pack card, grey text about shields",
+  "vars": [
+   "days",
+   "max"
+  ]
+ },
+ "child_points.history_heading": {
+  "text": "Istorija",
+  "who": "child",
+  "max": 30,
+  "where": "Points screen, title of the points history section"
+ },
+ "child_points.history_empty": {
+  "text": "Čia atsiras uždirbti taškai.",
+  "who": "child",
+  "where": "Points screen, empty history"
+ },
+ "child_today.toast_queued": {
+  "text": "Išsaugota! Išsiųsiu, kai grįš internetas.",
+  "who": "child",
+  "where": "Toast after a mission is submitted while offline"
+ },
+ "child_today.toast_reported": {
+  "text": "Šaunu! Laukia patikrinimo.",
+  "who": "child",
+  "where": "Toast after a mission is submitted"
+ },
+ "child_today.profile_aria": {
+  "text": "Mano profilis",
+  "who": "child",
+  "where": "aria-label of the avatar in the header (link to the profile)"
+ },
+ "child_today.greeting": {
+  "text": "Labas!",
+  "who": "child",
+  "where": "Child's Today screen, large greeting in the header",
+  "vars": [
+   "name"
+  ]
+ },
+ "child_today.offline_info": {
+  "text": "Nėra interneto. „Padariau!“ bus išsaugota šiame telefone ir išsiųsta vėliau.",
+  "who": "child",
+  "where": "Info box shown when offline"
+ },
+ "child_today.progress_aria": {
+  "text": "Padaryta {done} iš {total}",
+  "who": "child",
+  "where": "aria-label of the day progress bar",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "child_today.progress_label": {
+  "text": "{done} iš {total}",
+  "who": "child",
+  "max": 10,
+  "where": "Text next to the day progress bar",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "child_today.section_overdue": {
+  "text": "Pavėluotos",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, red section title"
+ },
+ "child_today.section_catch_up": {
+  "text": "Iš ankstesnių dienų",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, title of the section of missions added later for a past day"
+ },
+ "child_today.section_today": {
+  "text": "Šiandien",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, section title"
+ },
+ "child_today.empty": {
+  "text": "Šiandien užduočių nėra – smagios dienos!",
+  "who": "child",
+  "where": "Child's Today screen, empty state with a party icon"
+ },
+ "child_shop.redeemed_one_parent": {
+  "text": "Pasirinkta! Pranešimas jau išsiųstas.",
+  "who": "child",
+  "where": "Reward purchase panel, green message after choosing (one parent in the family)"
+ },
+ "child_shop.redeemed_parents": {
+  "text": "Pasirinkta! Tėvai gavo pranešimą.",
+  "who": "child",
+  "where": "Reward purchase panel, green message after choosing (several parents)"
+ },
+ "child_shop.bought_item": {
+  "text": "Jau tavo! Nustatysi skiltyje „Profilis“.",
+  "who": "child",
+  "where": "Avatar/frame purchase panel, green message after buying"
+ },
+ "child_shop.title": {
+  "text": "Parduotuvė",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Shop screen, heading (balance with a star next to it)"
+ },
+ "child_shop.section_pending": {
+  "text": "Laukia įteikimo",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, title of the section of chosen rewards waiting for a parent"
+ },
+ "child_shop.pending_badge": {
+  "text": "laukia",
+  "who": "child",
+  "max": 10,
+  "where": "Row of a waiting reward, yellow badge"
+ },
+ "child_shop.section_rewards": {
+  "text": "Tėvų prizai",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, section title"
+ },
+ "child_shop.one_time_badge": {
+  "text": "vienkartinis",
+  "who": "child",
+  "max": 14,
+  "where": "Reward tile, badge"
+ },
+ "child_shop.price": {
+  "text": "{points} tšk.",
+  "who": "child",
+  "max": 8,
+  "where": "Price on a reward/item tile",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_shop.section_digital": {
+  "text": "Skaitmeniniai daiktai",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, title of the section of stickers/avatars/frames"
+ },
+ "child_shop.tab_stickers": {
+  "text": "Lipdukai",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.tab_avatars": {
+  "text": "Avatarai",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.tab_frames": {
+  "text": "Rėmeliai",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.item_aria": {
+  "plural": {
+   "one": "{name}, {count} taškas",
+   "few": "{name}, {count} taškai",
+   "many": "{name}, {count} taško",
+   "other": "{name}, {count} taškų"
+  },
+  "who": "child",
+  "where": "aria-label of an item tile in the shop",
+  "vars": [
+   "name",
+   "count"
+  ]
+ },
+ "child_shop.owned": {
+  "text": "Turi ✓",
+  "who": "child",
+  "max": 10,
+  "where": "Tile of an owned item, shown instead of the price"
+ },
+ "child_shop.show_all": {
+  "text": "Rodyti visus ({count})",
+  "who": "child",
+  "max": 24,
+  "where": "Small button under the album, expands the list",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_shop.empty": {
+  "text": "Čia kol kas nieko nėra.",
+  "who": "child",
+  "where": "Empty state of a shop tab"
+ },
+ "child_shop.sheet_reward_title": {
+  "text": "Prizas",
+  "who": "child",
+  "max": 20,
+  "where": "Reward purchase confirmation panel, title (for items: the item kind from lib/rarity KIND_LABEL)"
+ },
+ "child_shop.one_time_info": {
+  "text": "Vienkartinis: pasirinkus dings iš parduotuvės.",
+  "who": "child",
+  "where": "One-time reward panel, grey text"
+ },
+ "child_shop.super_button": {
+  "text": "Šaunu!",
+  "who": "child",
+  "max": 14,
+  "where": "Purchase panel after success, close button"
+ },
+ "child_shop.cost_line": {
+  "text": "Kaina: {cost} tšk. · turi {balance}",
+  "who": "child",
+  "where": "Purchase panel, line with the cost (cost in bold) and the balance",
+  "vars": [
+   "cost",
+   "balance"
+  ]
+ },
+ "child_shop.missing_points": {
+  "plural": {
+   "one": "Tau trūksta {count} taško. Padaryk dar kelias užduotis!",
+   "few": "Tau trūksta {count} taškų. Padaryk dar kelias užduotis!",
+   "many": "Tau trūksta {count} taško. Padaryk dar kelias užduotis!",
+   "other": "Tau trūksta {count} taškų. Padaryk dar kelias užduotis!"
+  },
+  "who": "child",
+  "where": "Purchase panel, grey text when points are missing",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_shop.choose_button": {
+  "text": "Renkuosi!",
+  "who": "child",
+  "max": 16,
+  "where": "Purchase panel for a parents' reward, main button (also disabled when points are missing)"
+ },
+ "child_shop.buy_button": {
+  "text": "Perku!",
+  "who": "child",
+  "max": 16,
+  "where": "Purchase panel for a digital item, main button (also disabled when points are missing)"
+ },
+ "child_shop.to_piggy_button": {
+  "text": "Į taupyklę",
+  "who": "child",
+  "max": 20,
+  "where": "Purchase panel, button with a piggy bank icon, when it is already the piggy bank goal"
+ },
+ "child_shop.save_in_piggy_button": {
+  "text": "Kaupti taupyklėje",
+  "who": "child",
+  "max": 24,
+  "where": "Purchase panel, button with a piggy bank icon (sets the piggy bank goal)"
+ },
+ "child_shop.replace_goal": {
+  "text": "Pakeis dabartinį taupyklės tikslą: {goal}.",
+  "who": "child",
+  "where": "Purchase panel, grey text when the piggy bank has a different goal",
+  "vars": [
+   "goal"
+  ]
+ },
+ "child_shop.replace_goal_overflow": {
+  "text": "Taupyklė bus pilna, o {points} tšk. grįš tau.",
+  "who": "child",
+  "where": "Purchase panel, note when the saved points exceed the new goal",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_shop.replace_goal_keep": {
+  "text": "Sutaupyti taškai lieka.",
+  "who": "child",
+  "where": "Purchase panel, note when the saved points fit within the new goal"
+ },
+ "child_piggy.title": {
+  "text": "Taupyklė",
+  "who": "child",
+  "max": 24,
+  "where": "Piggy bank screen, heading with a back button (balance with a star next to it)"
+ },
+ "child_piggy.inside": {
+  "text": "Viduje: {points} tšk.",
+  "who": "child",
+  "where": "Under the piggy bank image, how many points are in it (bold number)",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.intro_title": {
+  "text": "Kam taupai?",
+  "who": "child",
+  "max": 30,
+  "where": "Introduction card (no goal), heading"
+ },
+ "child_piggy.intro_text": {
+  "text": "Pasirink prizą iš tėvų arba lipduką, avatarą ar rėmelį iš parduotuvės ir dėk taškus į taupyklę. Kai sutaupysi visus, sudaužysi taupyklę, gausi tai, ko norėjai, ir dar <strong>10 % priedą</strong>!",
+  "who": "child",
+  "where": "Introduction card, description of the rules"
+ },
+ "child_piggy.min_goal": {
+  "text": "Tikslas turi kainuoti bent {points} tšk.",
+  "who": "child",
+  "where": "Introduction card, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.choose_goal": {
+  "text": "Pasirink tikslą",
+  "who": "child",
+  "max": 20,
+  "where": "Button in the introduction card and the title of the goal picker panel"
+ },
+ "child_piggy.goal_label": {
+  "text": "Tikslas",
+  "who": "child",
+  "max": 10,
+  "where": "Goal card, small caption above the goal name"
+ },
+ "child_piggy.points_value": {
+  "text": "{points} tšk.",
+  "who": "child",
+  "max": 8,
+  "where": "Cost of the goal on the goal card and in the goal list",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.goal_gone_warning": {
+  "text": "Šio prizo parduotuvėje nebėra. Tavo {points} tšk. saugūs: pasirink naują tikslą arba atsiimk taškus.",
+  "who": "child",
+  "where": "Goal card, yellow box when the goal has disappeared from the shop",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.choose_new_goal_button": {
+  "text": "Pasirink naują tikslą",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card (goal gone), main button"
+ },
+ "child_piggy.take_points_button": {
+  "text": "Atsiimk taškus",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card (goal gone), button"
+ },
+ "child_piggy.progress_nums": {
+  "text": "{saved} / {cost} tšk.",
+  "who": "child",
+  "where": "Goal card, under the progress bar",
+  "vars": [
+   "saved",
+   "cost"
+  ]
+ },
+ "child_piggy.ready": {
+  "text": "Sutaupyta! Sudaužyk taupyklę: tikslas bus tavo, o dar gausi <strong>+{bonus} tšk. priedą</strong>.",
+  "who": "child",
+  "where": "Goal card after the full amount is saved",
+  "vars": [
+   "bonus"
+  ]
+ },
+ "child_piggy.smash_button": {
+  "text": "🔨 Sudaužyk taupyklę!",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card after saving is complete, large button with a hammer"
+ },
+ "child_piggy.missing_explainer": {
+  "plural": {
+   "one": "Trūksta {count} taško. Už kiekvieną tikslo ketvirtį užsidega auksinė moneta. Priedas +{bonus} tšk. laukia, kol sudaužysi taupyklę; jei išimsi taškų, monetos užges.",
+   "few": "Trūksta {count} taškų. Už kiekvieną tikslo ketvirtį užsidega auksinė moneta. Priedas +{bonus} tšk. laukia, kol sudaužysi taupyklę; jei išimsi taškų, monetos užges.",
+   "many": "Trūksta {count} taško. Už kiekvieną tikslo ketvirtį užsidega auksinė moneta. Priedas +{bonus} tšk. laukia, kol sudaužysi taupyklę; jei išimsi taškų, monetos užges.",
+   "other": "Trūksta {count} taškų. Už kiekvieną tikslo ketvirtį užsidega auksinė moneta. Priedas +{bonus} tšk. laukia, kol sudaužysi taupyklę; jei išimsi taškų, monetos užges."
+  },
+  "who": "child",
+  "where": "Goal card, grey text under the progress bar",
+  "vars": [
+   "count",
+   "bonus"
+  ]
+ },
+ "child_piggy.put_in_button": {
+  "text": "Įdėk",
+  "who": "child",
+  "max": 12,
+  "where": "Goal card, main button (half width)"
+ },
+ "child_piggy.take_out_button": {
+  "text": "Išimk",
+  "who": "child",
+  "max": 12,
+  "where": "Goal card, second button (half width)"
+ },
+ "child_piggy.no_balance_hint": {
+  "text": "Padaryk užduotis, kad turėtum taškų įdėti.",
+  "who": "child",
+  "where": "Goal card, grey text when the balance is zero"
+ },
+ "child_piggy.take_out_points_button": {
+  "text": "Išimk taškus",
+  "who": "child",
+  "max": 20,
+  "where": "Goal card after saving is complete, small button"
+ },
+ "child_piggy.change_goal_button": {
+  "text": "Pakeisk tikslą",
+  "who": "child",
+  "max": 20,
+  "where": "Goal card, small button"
+ },
+ "child_piggy.goal_change_keeps_points": {
+  "text": "Keičiant tikslą, taškai taupyklėje ({points}) lieka. Jei naujas tikslas pigesnis, likutis grįš tau.",
+  "who": "child",
+  "where": "Goal picker panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.no_goals": {
+  "text": "Tėvai dar nepridėjo prizo, kuris kainuotų bent {points} tšk. Paprašyk jų prizo!",
+  "who": "child",
+  "where": "Goal picker panel, empty state",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.goal_current": {
+  "text": "dabar",
+  "who": "child",
+  "max": 8,
+  "where": "Goal list, shown instead of the price for the current goal"
+ },
+ "child_piggy.pick_sticker_button": {
+  "text": "Arba pasirink lipduką, avatarą ar rėmelį",
+  "who": "child",
+  "max": 40,
+  "where": "Goal picker panel, button leading to the albums in the shop"
+ },
+ "child_piggy.put_in_title": {
+  "text": "Įdėk į taupyklę",
+  "who": "child",
+  "max": 24,
+  "where": "Add-points-to-piggy-bank panel, title"
+ },
+ "child_piggy.take_out_title": {
+  "text": "Išimk iš taupyklės",
+  "who": "child",
+  "max": 24,
+  "where": "Take-points-out panel, title"
+ },
+ "child_piggy.put_in_info": {
+  "text": "Turi {balance} tšk. · iki tikslo trūksta {missing} tšk.",
+  "who": "child",
+  "where": "Add panel, grey text",
+  "vars": [
+   "balance",
+   "missing"
+  ]
+ },
+ "child_piggy.take_out_info": {
+  "text": "Taupyklėje: {points} tšk. Išimti taškai grįš tau, o priedas sumažės.",
+  "who": "child",
+  "where": "Take-out panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.amount_all": {
+  "text": "Visus ({points})",
+  "who": "child",
+  "max": 16,
+  "where": "Amount chip: the maximum amount (the other chips are plain numbers)",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.put_in_submit": {
+  "text": "Dedu {points} tšk.",
+  "who": "child",
+  "max": 20,
+  "where": "Add panel, main button",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_out_submit": {
+  "text": "Išimu {points} tšk.",
+  "who": "child",
+  "max": 20,
+  "where": "Take-out panel, main button",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_all_title": {
+  "text": "Atsiimti taškus?",
+  "who": "child",
+  "max": 24,
+  "where": "Take-all-points panel, title"
+ },
+ "child_piggy.take_all_info": {
+  "text": "Visi {points} tšk. grįš tau, be priedo. Paskui galėsi pasirinkti naują tikslą.",
+  "who": "child",
+  "where": "Take-points panel, text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_all_button": {
+  "text": "Atsiimu taškus",
+  "who": "child",
+  "max": 24,
+  "where": "Take-points panel, main button"
+ },
+ "child_profile.change_look_aria": {
+  "text": "Keisti išvaizdą",
+  "who": "child",
+  "where": "aria-label of the large avatar in the profile (opens the avatar and frame picker)"
+ },
+ "child_profile.favorite_album_label": {
+  "text": "Mėgstamiausias albumas ",
+  "who": "child",
+  "where": "Label passed to the favourite-album cover next to the avatar (AlbumBook label)"
+ },
+ "child_profile.name_button": {
+  "text": "Vardas",
+  "who": "child",
+  "max": 12,
+  "where": "Small button with a pencil under the name; title of the rename panel"
+ },
+ "child_profile.avatar_frame": {
+  "text": "Avataras ir rėmelis",
+  "who": "child",
+  "max": 20,
+  "where": "Small button under the name and the title of the appearance panel"
+ },
+ "child_profile.app_look_button": {
+  "text": "Programėlės išvaizda",
+  "who": "child",
+  "max": 24,
+  "where": "Small button with a palette (leads to themes)"
+ },
+ "child_profile.my_collection": {
+  "text": "Mano kolekcija",
+  "who": "child",
+  "max": 30,
+  "where": "Title of the sticker collection section"
+ },
+ "child_profile.collection_count": {
+  "text": "{owned} iš {total}",
+  "who": "child",
+  "max": 12,
+  "where": "Badge next to the collection title",
+  "vars": [
+   "owned",
+   "total"
+  ]
+ },
+ "child_profile.homes_heading": {
+  "text": "Namai",
+  "who": "child",
+  "max": 30,
+  "where": "Title of the section of homes (families) on this phone"
+ },
+ "child_profile.home_active": {
+  "text": "Dabar čia",
+  "who": "child",
+  "where": "Home row, grey caption (active home), followed by a separator and the name"
+ },
+ "child_profile.home_switching": {
+  "text": "Perjungiama…",
+  "who": "child",
+  "where": "Home row, grey caption while switching"
+ },
+ "child_profile.home_tap_to_switch": {
+  "text": "Bakstelėk, kad perjungtum",
+  "who": "child",
+  "where": "Home row, grey caption (inactive home)"
+ },
+ "child_profile.remove_home": {
+  "text": "Pašalinti namus iš telefono",
+  "who": "child",
+  "max": 28,
+  "where": "aria-label of the trash icon in the home row and the title of the confirmation panel"
+ },
+ "child_profile.add_home_button": {
+  "text": "Pridėti kitus namus",
+  "who": "child",
+  "max": 28,
+  "where": "Button with a plus under the list of homes"
+ },
+ "child_profile.add_home_hint": {
+  "text": "Pvz., pas tėtį ar senelius. Paprašyk suaugusiojo iš tų namų QR kodo arba 6 skaitmenų.",
+  "who": "child",
+  "where": "Grey text under the add-home button"
+ },
+ "child_profile.about_link": {
+  "text": "Apie programėlę",
+  "who": "child",
+  "max": 20,
+  "where": "Small link-style button at the bottom of the profile"
+ },
+ "child_profile.your_name_label": {
+  "text": "Tavo vardas",
+  "who": "child",
+  "where": "Rename panel, field label (max 40 characters)"
+ },
+ "child_profile.nickname_hint": {
+  "text": "Gali būti slapyvardis. Pavardės nerašyk.",
+  "who": "child",
+  "where": "Rename panel, hint"
+ },
+ "child_profile.save_button": {
+  "text": "Išsaugoti",
+  "who": "child",
+  "max": 16,
+  "where": "Rename panel, button"
+ },
+ "child_profile.leave_home_text": {
+  "text": "Šiame telefone nebebus rodomi namai „{home}“.",
+  "who": "child",
+  "where": "Remove-home panel, text (name in bold)",
+  "vars": [
+   "home"
+  ]
+ },
+ "child_profile.leave_home_info": {
+  "text": "Taškai ir lipdukai tuose namuose lieka. Norint grįžti, reikės naujo kodo iš suaugusiojo tuose namuose.",
+  "who": "child",
+  "where": "Remove-home panel, grey text"
+ },
+ "child_profile.cancel_button": {
+  "text": "Atšaukti",
+  "who": "child",
+  "max": 14,
+  "where": "Remove-home panel, button"
+ },
+ "child_profile.remove_button": {
+  "text": "Pašalinti",
+  "who": "child",
+  "max": 14,
+  "where": "Remove-home panel, red button"
+ },
+ "child_profile.my_avatars": {
+  "text": "Mano avatarai",
+  "who": "child",
+  "max": 30,
+  "where": "Appearance panel, section title"
+ },
+ "child_profile.default_avatar": {
+  "text": "Numatytasis",
+  "who": "child",
+  "max": 12,
+  "where": "Appearance panel, caption under the default avatar (initials)"
+ },
+ "child_profile.more_avatars_hint": {
+  "text": "Daugiau avatarų nusipirksi skiltyje „Parduotuvė“.",
+  "who": "child",
+  "where": "Appearance panel, grey text when no avatars have been bought"
+ },
+ "child_profile.frame_heading": {
+  "text": "Rėmelis",
+  "who": "child",
+  "max": 30,
+  "where": "Appearance panel, section title"
+ },
+ "child_profile.no_frame": {
+  "text": "be rėmelio",
+  "who": "child",
+  "max": 10,
+  "where": "Appearance panel, the \"no frame\" tile"
+ },
+ "child_profile.frame_name_prefix": {
+  "text": "Rėmelis: ",
+  "who": "child",
+  "where": "Prefix of a frame name that is stripped on display (item names start with the word for frame and a colon)"
+ },
+ "child_profile.frames_hint": {
+  "text": "Rėmelių nusipirksi skiltyje „Parduotuvė“.",
+  "who": "child",
+  "where": "Appearance panel, grey text when no frames have been bought"
+ },
+ "child_album.new_badge": {
+  "text": "Naujas!",
+  "who": "child",
+  "max": 8,
+  "where": "Badge on a freshly obtained sticker in an album slot"
+ },
+ "child_album.missing_slot_aria": {
+  "text": "Lipdukas {number}: dar neturi",
+  "who": "child",
+  "where": "aria-label of an empty slot (silhouette of a missing sticker)",
+  "vars": [
+   "number"
+  ]
+ },
+ "child_album.unknown_name": {
+  "text": "???",
+  "who": "child",
+  "where": "Caption under a missing sticker instead of the name"
+ },
+ "child_album.all_owned": {
+  "text": "Jau turi visus lipdukus!",
+  "who": "child",
+  "where": "Album page with the missing-stickers filter, when nothing is missing"
+ },
+ "child_album.nothing_here": {
+  "text": "Čia dar nieko nėra.",
+  "who": "child",
+  "where": "Empty album page (e.g. the owned-stickers filter with no stickers)"
+ },
+ "child_album.fallback_title": {
+  "text": "Albumas",
+  "who": "child",
+  "max": 24,
+  "where": "Album screen heading before the name has loaded"
+ },
+ "child_album.favorite_on_aria": {
+  "text": "Mano mėgstamiausias albumas",
+  "who": "child",
+  "where": "aria-label of the star in the header (the album is a favourite)"
+ },
+ "child_album.favorite_off_aria": {
+  "text": "Pažymėti kaip mėgstamiausią albumą",
+  "who": "child",
+  "where": "aria-label of the star in the header (the album is not a favourite)"
+ },
+ "child_album.progress": {
+  "text": "{owned} iš {total}",
+  "who": "child",
+  "max": 12,
+  "where": "Above the album book, bold, next to the progress bar (followed by text from lib/album toGoText)",
+  "vars": [
+   "owned",
+   "total"
+  ]
+ },
+ "child_album.filter_aria": {
+  "text": "Rodyti",
+  "who": "child",
+  "where": "aria-label of the album filter group"
+ },
+ "child_album.filter_all": {
+  "text": "Visi",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter"
+ },
+ "child_album.filter_owned": {
+  "text": "Turiu",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter (owned stickers)"
+ },
+ "child_album.filter_missing": {
+  "text": "Trūksta",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter (missing stickers)"
+ },
+ "child_album.page_aria": {
+  "text": "Puslapis {page}",
+  "who": "child",
+  "where": "aria-label of the album page area and of the navigation dots",
+  "vars": [
+   "page"
+  ]
+ },
+ "child_album.pager_aria": {
+  "text": "Albumo puslapiai",
+  "who": "child",
+  "where": "aria-label of the page navigation under the album"
+ },
+ "child_album.prev_page_aria": {
+  "text": "Ankstesnis puslapis",
+  "who": "child",
+  "where": "aria-label of the left arrow"
+ },
+ "child_album.page_of": {
+  "text": "Puslapis {page} iš {total}",
+  "who": "child",
+  "max": 20,
+  "where": "Text between the page navigation arrows (aria-live)",
+  "vars": [
+   "page",
+   "total"
+  ]
+ },
+ "child_album.next_page_aria": {
+  "text": "Kitas puslapis",
+  "who": "child",
+  "where": "aria-label of the right arrow"
+ },
+ "child_album.hint": {
+  "text": "Trūkstamų lipdukų gausi už užduotis, o kai kuriuos galėsi nusipirkti skiltyje „Parduotuvė“.",
+  "who": "child",
+  "where": "Grey text under the album"
+ },
+ "child_album.open_cover_aria": {
+  "text": "Atidaryk albumą „{album}“, {owned} iš {total}",
+  "who": "child",
+  "where": "aria-label of the closed album cover (the button that opens it)",
+  "vars": [
+   "album",
+   "owned",
+   "total"
+  ]
+ },
+ "child_album.cover_kicker": {
+  "text": "Lipdukų albumas",
+  "who": "child",
+  "max": 20,
+  "where": "Album cover, small caption above the window"
+ },
+ "child_album.cover_hint": {
+  "text": "Bakstelėk ir atidaryk",
+  "who": "child",
+  "max": 24,
+  "where": "Album cover, caption with an arrow at the bottom"
+ }
+}

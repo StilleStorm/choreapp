@@ -1,0 +1,63 @@
+{
+ "register.privacy_consent": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany."
+ },
+ "join.already_here_warning": {
+  "decision": "fix",
+  "text": "Tento telefón už je v domove „{family_name}“. Ak sa pripojíš, vytvorí sa tam nový, prázdny profil. Ak si chceš nechať body, popros rodiča o kód zo svojho profilu v Nastaveniach: „Pridať ďalšie zariadenie“.",
+  "reason": "Propozycja naturalności OK (svojho), ale tłumacz zamienił pl „w domu” na „v rodine” – w sąsiednich kluczach (join.intro_add_home, child_profile.leave_home_*) dom = „domov”; ujednolicić."
+ },
+ "forgot.submit": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany, 27 ≤ 28."
+ },
+ "licenses.intro": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany."
+ },
+ "err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany."
+ },
+ "err.goal_not_reached": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany."
+ },
+ "pending.busy_label": {
+  "decision": "keep_translator",
+  "reason": "pl = „Trwa ładowanie…” (ładowanie), propozycja „Odosiela sa…” zmienia sens. Uwaga dla redaktora: kontekst w source mówi o wysyłaniu – ewentualna poprawka pl, nie tłumaczenia."
+ },
+ "core.recurrence_every_n_weeks": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany; {interval},{days} bez zmian."
+ },
+ "core.recurrence_monthly": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany."
+ },
+ "core.recurrence_monthly_late": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany (z ostatnim dniem)."
+ },
+ "err.move_to_today": {
+  "decision": "fix",
+  "text": "Aby sa ti úloha po termíne započítala, presuň ju na dnes.",
+  "reason": "Tłumacz zgubił cel („żeby zaliczyć”); „najprv” dodaje kolejność, której nie ma w pl."
+ },
+ "err.move_to_today_future": {
+  "decision": "fix",
+  "text": "Aby sa ti táto úloha započítala, presuň ju na dnes.",
+  "reason": "Zgubiony cel („żeby zaliczyć”)."
+ },
+ "task_icon.ticket": {
+  "decision": "fix",
+  "text": "Niekam von",
+  "reason": "pl „Wyjście” = wyjście/wypad (dokąd), nie bilet; „Vstupenka” zmienia sens (a „Výlet” jest już przy ferris)."
+ },
+ "theme.axolotl.title": {
+  "decision": "fix",
+  "text": "Axolotl a žaby",
+  "reason": "„žabky” po słowacku = klapki (japonki), nie żabki – fałszywy przyjaciel."
+ }
+}

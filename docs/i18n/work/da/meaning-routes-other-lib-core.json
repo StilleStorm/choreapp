@@ -1,0 +1,37 @@
+{
+ "err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "sens bevaret"
+ },
+ "err.future_task": {
+  "decision": "use_naturalness",
+  "reason": "dagens + forsinkede bevaret"
+ },
+ "err.piggy_full": {
+  "decision": "use_naturalness",
+  "reason": "sens bevaret"
+ },
+ "fmt.no_device": {
+  "decision": "keep_translator",
+  "reason": "pl 'Bez telefonu' siger telefon, ikke enhed; forslaget ændrer ordet (naturlighed ikke skadet)"
+ },
+ "pending.busy_label": {
+  "decision": "use_naturalness",
+  "reason": "indlæsning/ventetid bevaret"
+ },
+ "register.privacy_consent": {
+  "decision": "fix",
+  "text": "Når du opretter en familie, bekræfter du at du kender <link>privatlivspolitikken</link>.",
+  "reason": "pl 'znasz' (kender), ikke 'har læst' – ingen skærpet forpligtelse"
+ },
+ "unlock.android_title": {
+  "decision": "fix",
+  "text": "Tilbage til forælderen",
+  "reason": "pl 'Wróć do rodzica'; 'de voksne' ændrer rolle"
+ },
+ "task_icon.knife": {
+  "decision": "fix",
+  "text": "Skære mad",
+  "reason": "'skære ud' = cut out/carve; pl 'Krojenie' = skære mad"
+ }
+}

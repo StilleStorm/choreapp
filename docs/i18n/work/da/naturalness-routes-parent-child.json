@@ -1,0 +1,172 @@
+{
+ "parent_settings_theme.hint": {
+  "verdict": "change",
+  "proposed": "Det er kun dig der ser temaet – på alle enheder hvor du logger ind.",
+  "reason": "'enhed' for devices (card); a parent may use a tablet"
+ },
+ "child_week.subtitle": {
+  "verdict": "change",
+  "proposed": "Det sker i de næste dage",
+  "reason": "the time phrase needs 'i'"
+ },
+ "parent_today.reported_at": {
+  "verdict": "change",
+  "proposed": "sendt kl. {time}",
+  "reason": "'meldt klar' is stiff; the child sends the challenge in"
+ },
+ "parent_today.late_other_day_hint": {
+  "verdict": "change",
+  "proposed": "Sendt for sent til den dag. Hvis udfordringen skal tælle med efter fristen, så flyt den til i dag.",
+  "reason": "'meldt klar' is stiff; the child sends the challenge in"
+ },
+ "parent_today.less_sheet_title": {
+  "verdict": "change",
+  "proposed": "Tæl med for færre point",
+  "reason": "'for færre' on its own sounds unfinished; 23 characters"
+ },
+ "parent_today.reject_comment_placeholder": {
+  "verdict": "change",
+  "proposed": "fx »Der ligger stadig klodser under sengen«",
+  "reason": "same pattern as the other placeholders (fx »…«); capital after 'fx' looks wrong"
+ },
+ "parent_task.stop_series_confirm": {
+  "verdict": "change",
+  "proposed": "Stop gentagelsen fra i morgen? Udfordringer til og med i dag bliver stående.",
+  "reason": "bare 'bliver' at sentence end sounds cut off; 'bliver stående' is the natural phrasing"
+ },
+ "parent_task.edit_template": {
+  "verdict": "change",
+  "proposed": "Ret skabelon",
+  "reason": "consistent verb for editing: the app uses 'Ret' everywhere else"
+ },
+ "parent_task.end_series_too_hint": {
+  "verdict": "change",
+  "proposed": "Udfordringen forsvinder fra listen. Dagens udfordringer og dem der er klaret, bliver stående.",
+  "reason": "'Dagens og klarede udfordringer bliver' is clipped and stiff"
+ },
+ "parent_task.remove_confirm": {
+  "verdict": "change",
+  "proposed": "Fjern fra listen? Udfordringer som børnene allerede har fået, bliver stående.",
+  "reason": "bare 'bliver' at sentence end sounds cut off; 'bliver stående' is the natural phrasing"
+ },
+ "parent_task_edit.end_series_confirm": {
+  "verdict": "change",
+  "proposed": "Stop gentagelsen fra i morgen? Udfordringer til og med i dag bliver stående.",
+  "reason": "bare 'bliver' at sentence end sounds cut off; 'bliver stående' is the natural phrasing"
+ },
+ "parent_settings.password_changed": {
+  "verdict": "change",
+  "proposed": "Din adgangskode er ændret. Du er logget ud på andre enheder.",
+  "reason": "'enhed' for devices (card); a parent may use a tablet"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "verdict": "change",
+  "proposed": "I det tidsrum får ingen notifikationer. De ventende kommer samlet i én besked om morgenen.",
+  "reason": "'samlet i én' is missing its noun"
+ },
+ "parent_settings.has_phone_sub": {
+  "verdict": "change",
+  "proposed": "Du forbinder den med en QR-kode eller en 6-cifret kode",
+  "reason": "'6 cifre' on its own is clipped; card: '6-cifret kode'"
+ },
+ "parent_settings.no_phone": {
+  "verdict": "change",
+  "proposed": "Har ingen telefon",
+  "reason": "more natural, and matches 'Har egen telefon'"
+ },
+ "parent_settings.move_confirm": {
+  "verdict": "change",
+  "proposed": "{name}: alle andre enheder bliver logget ud (lige nu: {devices}). Point, klistermærker og udfordringer forsvinder ikke.",
+  "reason": "'bliver' at the end sounds cut off"
+ },
+ "parent_settings.new_password_hint": {
+  "verdict": "change",
+  "proposed": "Mindst 8 tegn. Du bliver logget ud på andre enheder.",
+  "reason": "'enhed' for devices (card); a parent may use a tablet"
+ },
+ "parent_settings.remove_adult_confirm": {
+  "verdict": "change",
+  "proposed": "Kontoen for {name} bliver slettet (e-mail, adgangskode, billede), og personen bliver logget ud på alle enheder. De udfordringer personen har oprettet, overgår til dig.",
+  "reason": "'enhed' for devices (card); a parent may use a tablet"
+ },
+ "parent_settings.transfer_admin_warning": {
+  "verdict": "change",
+  "proposed": "{name} kan derefter ændre familiens indstillinger, styre de voksne og fjerne medlemmer. Du bliver almindelig forælder og kan ikke selv lave det om.",
+  "reason": "'kommer til at ændre' can mean 'will accidentally change'"
+ },
+ "parent_settings.delete_family_warning": {
+  "verdict": "change",
+  "proposed": "Du sletter familien »{family_name}« og alt i den: børnenes profiler, udfordringer, point, klistermærker, belønninger, egne pakker og billeder samt alle voksnes konti. <strong>Din konto bliver også slettet</strong>, og du kan ikke længere logge ind med denne e-mail. Alle enheder bliver logget ud.",
+  "reason": "'enhed' for devices (card); a parent may use a tablet"
+ },
+ "parent_rewards.edit_reward_title": {
+  "verdict": "change",
+  "proposed": "Ret belønning",
+  "reason": "consistent verb for editing: the app uses 'Ret' everywhere else"
+ },
+ "parent_pack.avail_drop": {
+  "verdict": "change",
+  "proposed": "Kun i pakker",
+  "reason": "'lodtrækning' sounds like a raffle; a parent will understand 'pakker'"
+ },
+ "parent_pack.avail_both": {
+  "verdict": "change",
+  "proposed": "Pakker og butik",
+  "reason": "consistent with 'Kun i pakker'"
+ },
+ "parent_pack.item_meta_drop": {
+  "verdict": "change",
+  "proposed": "{kind} · kun i pakker",
+  "reason": "consistent with 'Kun i pakker'"
+ },
+ "parent_pack.edit_sheet_title": {
+  "verdict": "change",
+  "proposed": "Ret",
+  "reason": "consistent verb for editing: the app uses 'Ret' everywhere else"
+ },
+ "parent_kid.shield_explainer": {
+  "verdict": "change",
+  "proposed": "For hver 7 dage uden smuttere får barnet et skjold (højst 2). Det beskytter kun serien: udfordringen tæller stadig som ikke klaret, og dagen tæller ikke med til klistermærkepakken.",
+  "reason": "use 'ikke klaret', as in the status badge"
+ },
+ "parent_kid.reported_late": {
+  "verdict": "change",
+  "proposed": "sendt for sent",
+  "reason": "'meldt klar' is stiff; the child sends the challenge in"
+ },
+ "parent_kid.ledger_empty": {
+  "verdict": "change",
+  "proposed": "Ingen point endnu.",
+  "reason": "'posteringer' is bank jargon"
+ },
+ "child_points.shield_rule": {
+  "verdict": "change",
+  "proposed": "For hver {days} uden smuttere får du et skjold (højst {max}). Hvis du en dag ikke når det hele, redder skjoldet din serie, men den dag bringer dig ikke tættere på pakken.",
+  "reason": "'Hvis noget går galt' sounds like an error; say what actually happens"
+ },
+ "child_shop.section_pending": {
+  "verdict": "change",
+  "proposed": "Venter på de voksne",
+  "reason": "the passive 'Venter på at blive givet' is stiff for a child"
+ },
+ "child_piggy.goal_change_keeps_points": {
+  "verdict": "change",
+  "proposed": "Dine {points} point bliver i sparegrisen, når du skifter mål. Hvis det nye mål koster mindre, får du resten tilbage.",
+  "reason": "clearer word order for a child"
+ },
+ "child_profile.add_home_hint": {
+  "verdict": "change",
+  "proposed": "Fx hos far eller hos bedsteforældrene. Spørg en voksen i det hjem om en QR-kode eller en kode med 6 cifre.",
+  "reason": "'6 cifre' is clipped; 'derfra' is awkward here"
+ },
+ "child_profile.leave_home_info": {
+  "verdict": "change",
+  "proposed": "Dine point og klistermærker i det hjem forsvinder ikke. Hvis du vil tilbage, skal du have en ny kode fra en voksen i det hjem.",
+  "reason": "'bliver' at the end sounds cut off"
+ },
+ "child_album.filter_owned": {
+  "verdict": "change",
+  "proposed": "Mine",
+  "reason": "'Har' alone is not a natural filter label; 'Alle / Mine / Mangler'"
+ }
+}

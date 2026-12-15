@@ -1,0 +1,656 @@
+{
+ "album_book.aria_label": {
+  "text": "{label}{album}: {owned}/{total}"
+ },
+ "album_book.aria_new_suffix": {
+  "text": ", uusia tarroja"
+ },
+ "album_book.new_badge": {
+  "text": "Uutta!"
+ },
+ "avatar_picker.load_error": {
+  "text": "Kuvan lataaminen ei onnistunut."
+ },
+ "avatar_picker.choose_photo_aria": {
+  "text": "Valitse kuva"
+ },
+ "avatar_picker.change_photo": {
+  "text": "Vaihda kuva"
+ },
+ "avatar_picker.add_photo": {
+  "text": "Lisää kuva"
+ },
+ "back_header.back_aria": {
+  "text": "Takaisin"
+ },
+ "back_notice.press_again_to_exit": {
+  "text": "Poistu painamalla Takaisin uudelleen"
+ },
+ "busy_duck.loading_sr": {
+  "text": "Ladataan…"
+ },
+ "day_edit_form.err_title_required": {
+  "text": "Kirjoita tehtävän nimi."
+ },
+ "day_edit_form.err_choose_who": {
+  "text": "Valitse, kenen tehtävää muutetaan."
+ },
+ "day_edit_form.err_date_past": {
+  "text": "Valitse tämä päivä tai myöhempi päivä."
+ },
+ "day_edit_form.title_move_today": {
+  "text": "Siirrä tähän päivään"
+ },
+ "day_edit_form.title_this_day": {
+  "text": "Muuta vain tätä päivää"
+ },
+ "day_edit_form.for_whom_label": {
+  "text": "Kenelle"
+ },
+ "day_edit_form.name_label": {
+  "text": "Nimi"
+ },
+ "day_edit_form.day_label": {
+  "text": "Päivä"
+ },
+ "day_edit_form.due_time_checkbox": {
+  "text": "Tiettyyn kellonaikaan mennessä"
+ },
+ "day_edit_form.time_label": {
+  "text": "Kellonaika"
+ },
+ "day_edit_form.points_label": {
+  "text": "Pisteet"
+ },
+ "day_edit_form.points_small": {
+  "text": "Pieni · 5"
+ },
+ "day_edit_form.points_medium": {
+  "text": "Keski · 10"
+ },
+ "day_edit_form.points_large": {
+  "text": "Iso · 20"
+ },
+ "day_edit_form.cancel": {
+  "text": "Peruuta"
+ },
+ "day_edit_form.save": {
+  "text": "Tallenna"
+ },
+ "icon_picker.default_label": {
+  "text": "Kuvake"
+ },
+ "icon_picker.choose": {
+  "text": "Valitse"
+ },
+ "icon_picker.change": {
+  "text": "Vaihda"
+ },
+ "icon_picker.sheet_title": {
+  "text": "Valitse kuvake"
+ },
+ "invite_sheet.title_add_child": {
+  "text": "Lisää lapsi"
+ },
+ "invite_sheet.title_add_parent": {
+  "text": "Lisää vanhempi"
+ },
+ "invite_sheet.title_add_device": {
+  "text": "Uusi laite: {name}"
+ },
+ "invite_sheet.title_new_phone": {
+  "text": "Uusi puhelin: {name}"
+ },
+ "invite_sheet.title_password_reset": {
+  "text": "Salasanan vaihto: {name}"
+ },
+ "invite_sheet.done_title": {
+  "text": "Valmis!"
+ },
+ "invite_sheet.done_joined": {
+  "text": "Uusi jäsen liittyi perheeseen."
+ },
+ "invite_sheet.done_device": {
+  "text": "Laite on yhdistetty."
+ },
+ "invite_sheet.done_new_phone": {
+  "text": "Uusi puhelin on yhdistetty."
+ },
+ "invite_sheet.done_password": {
+  "text": "Salasana vaihdettu."
+ },
+ "invite_sheet.close": {
+  "text": "Sulje"
+ },
+ "invite_sheet.hint_join_child": {
+  "text": "Avaa sovellus lapsen puhelimessa, valitse ”Sain koodin aikuiselta” ja skannaa koodi tai kirjoita numerot."
+ },
+ "invite_sheet.hint_join_parent": {
+  "text": "Toinen vanhempi valitsee ”Sain koodin aikuiselta” ja asettaa sitten oman sähköpostiosoitteensa ja salasanansa."
+ },
+ "invite_sheet.hint_add_device": {
+  "text": "Valitse uudessa laitteessa ”Sain koodin aikuiselta”. Muut laitteet pysyvät kirjautuneina, ja pisteet säilyvät."
+ },
+ "invite_sheet.hint_new_phone": {
+  "text": "Valitse uudessa puhelimessa ”Sain koodin aikuiselta”. Muut laitteet kirjataan ulos, mutta pisteet säilyvät."
+ },
+ "invite_sheet.hint_reset": {
+  "text": "{name} valitsee omassa puhelimessaan ”Sain koodin aikuiselta” ja asettaa uuden salasanan."
+ },
+ "invite_sheet.code_aria": {
+  "text": "Koodi"
+ },
+ "invite_sheet.code_revoked": {
+  "text": "Tämä koodi on mitätöity."
+ },
+ "invite_sheet.code_expired": {
+  "text": "Koodi on vanhentunut."
+ },
+ "invite_sheet.new_code": {
+  "text": "Uusi koodi"
+ },
+ "invite_sheet.valid_for": {
+  "text": "Voimassa vielä {time} · kertakäyttöinen"
+ },
+ "invite_sheet.retry": {
+  "text": "Yritä uudelleen"
+ },
+ "item_image.locked_aria": {
+  "text": "Ei vielä sinulla"
+ },
+ "notice_banner.close_aria": {
+  "text": "Sulje ilmoitus"
+ },
+ "occurrence_sheet.extra_stickers": {
+  "plural": {
+   "one": "tarra",
+   "other": "{count} tarraa"
+  }
+ },
+ "occurrence_sheet.extra_bonus_points": {
+  "text": "+{count} p bonusta"
+ },
+ "occurrence_sheet.done_msg": {
+  "text": "{name}: tehty! +{points} p"
+ },
+ "occurrence_sheet.done_msg_extras": {
+  "text": "{name}: tehty! +{points} p ja {extras}"
+ },
+ "occurrence_sheet.date_due": {
+  "text": "{date}, klo {time} mennessä"
+ },
+ "occurrence_sheet.points": {
+  "text": "{points} p"
+ },
+ "occurrence_sheet.points_recurring": {
+  "text": "{points} p · toistuva"
+ },
+ "occurrence_sheet.approve": {
+  "text": "Hyväksy"
+ },
+ "occurrence_sheet.mark_done": {
+  "text": "Tehty"
+ },
+ "occurrence_sheet.confirm_done": {
+  "text": "Merkitäänkö tehdyksi? Tekijä: {name}. {name} saa {points} p."
+ },
+ "occurrence_sheet.cancel": {
+  "text": "Peruuta"
+ },
+ "occurrence_sheet.confirm_done_yes": {
+  "text": "Kyllä, tehty"
+ },
+ "occurrence_sheet.delete_day_choose": {
+  "text": "Poistetaanko tehtävä tältä päivältä? Valitse, keneltä."
+ },
+ "occurrence_sheet.delete_day_confirm": {
+  "text": "Poistetaanko tehtävä vain tältä päivältä?"
+ },
+ "occurrence_sheet.delete": {
+  "text": "Poista"
+ },
+ "occurrence_sheet.end_series_confirm": {
+  "text": "Lopetetaanko toisto huomisesta alkaen? Tämän päivän ja aiemmat tehtävät säilyvät."
+ },
+ "occurrence_sheet.end_series": {
+  "text": "Lopeta toisto"
+ },
+ "occurrence_sheet.move_hint_future": {
+  "text": "Jos haluat kuitata tämän tehtävän, siirrä se tähän päivään."
+ },
+ "occurrence_sheet.move_hint_late": {
+  "text": "Jos haluat kuitata tehtävän myöhässä, siirrä se tähän päivään."
+ },
+ "occurrence_sheet.move_today": {
+  "text": "Siirrä tähän päivään"
+ },
+ "occurrence_sheet.edit_this_day": {
+  "text": "Muuta vain tätä päivää"
+ },
+ "occurrence_sheet.edit_task": {
+  "text": "Muuta tehtävää"
+ },
+ "occurrence_sheet.edit_series": {
+  "text": "Muuta toistoa (huomisesta)"
+ },
+ "occurrence_sheet.delete_this_day": {
+  "text": "Poista vain tämä päivä"
+ },
+ "occurrence_sheet.delete_task": {
+  "text": "Poista tehtävä"
+ },
+ "occurrence_sheet.template_link": {
+  "text": "Tehtäväpohja"
+ },
+ "parent_return.button": {
+  "text": "Palaa aikuisen tilille"
+ },
+ "parent_return.no_screen_lock": {
+  "text": "Tässä puhelimessa ei ole näytön lukitusta, joten tarvitaan aikuisen tilin salasana."
+ },
+ "parent_return.password_label": {
+  "text": "Aikuisen salasana"
+ },
+ "parent_return.cancel": {
+  "text": "Peruuta"
+ },
+ "parent_return.submit": {
+  "text": "Palaa"
+ },
+ "piggy_break.title_sticker": {
+  "text": "Tarra on sinun!"
+ },
+ "piggy_break.title_avatar": {
+  "text": "Avatar on sinun!"
+ },
+ "piggy_break.title_frame": {
+  "text": "Kehys on sinun!"
+ },
+ "piggy_break.dialog_aria": {
+  "text": "Säästöpossun rikkominen"
+ },
+ "piggy_break.broken_alt": {
+  "text": "Rikottu säästöpossu"
+ },
+ "piggy_break.piggy_alt": {
+  "text": "Säästöpossu"
+ },
+ "piggy_break.final_hit": {
+  "text": "KRÄKS!"
+ },
+ "piggy_break.hit": {
+  "text": "Kop!"
+ },
+ "piggy_break.title_reward": {
+  "text": "Palkinto on sinun!"
+ },
+ "piggy_break.parent_notified": {
+  "text": "Aikuinen sai ilmoituksen."
+ },
+ "piggy_break.set_in_profile": {
+  "text": "Ota se käyttöön Profiilissa."
+ },
+ "piggy_break.bonus": {
+  "plural": {
+   "one": "+{count} piste bonusta säästämisestä!",
+   "other": "+{count} pistettä bonusta säästämisestä!"
+  }
+ },
+ "piggy_break.surplus": {
+  "text": "Ylimääräiset pisteet palaavat sinulle: {points} p."
+ },
+ "piggy_break.done": {
+  "text": "Mahtavaa!"
+ },
+ "piggy_coins.aria": {
+  "text": "Bonus: +{bonus} p"
+ },
+ "piggy_tile.title": {
+  "text": "Säästöpossu"
+ },
+ "piggy_tile.intro": {
+  "text": "Säästä pisteitä unelmapalkintoon ja saat bonusta!"
+ },
+ "piggy_tile.choose_goal": {
+  "text": "Valitse tavoite ›"
+ },
+ "piggy_tile.goal_gone": {
+  "text": "Tätä palkintoa ei ole enää kaupassa"
+ },
+ "piggy_tile.inside": {
+  "text": "Sisällä: {points} p"
+ },
+ "piggy_tile.choose_new_goal": {
+  "text": "Valitse uusi tavoite ›"
+ },
+ "piggy_tile.progress": {
+  "text": "{saved}/{cost} p"
+ },
+ "piggy_tile.break_cta": {
+  "text": "🔨 Riko!"
+ },
+ "qr_code.aria": {
+  "text": "QR-koodi"
+ },
+ "recurrence_fields.label": {
+  "text": "Toisto"
+ },
+ "recurrence_fields.once": {
+  "text": "Kerran"
+ },
+ "recurrence_fields.daily": {
+  "text": "Joka päivä"
+ },
+ "recurrence_fields.days": {
+  "text": "Valitut viikonpäivät"
+ },
+ "recurrence_fields.every_n": {
+  "text": "Muutaman viikon välein"
+ },
+ "recurrence_fields.monthly": {
+  "text": "Kerran kuussa"
+ },
+ "recurrence_fields.interval_label": {
+  "text": "Kuinka monen viikon välein"
+ },
+ "recurrence_fields.interval_option": {
+  "plural": {
+   "one": "{count} viikon välein",
+   "other": "{count} viikon välein"
+  }
+ },
+ "recurrence_fields.day_mon": {
+  "text": "ma"
+ },
+ "recurrence_fields.day_tue": {
+  "text": "ti"
+ },
+ "recurrence_fields.day_wed": {
+  "text": "ke"
+ },
+ "recurrence_fields.day_thu": {
+  "text": "to"
+ },
+ "recurrence_fields.day_fri": {
+  "text": "pe"
+ },
+ "recurrence_fields.day_sat": {
+  "text": "la"
+ },
+ "recurrence_fields.day_sun": {
+  "text": "su"
+ },
+ "recurrence_fields.days_aria": {
+  "text": "Viikonpäivät"
+ },
+ "recurrence_fields.month_day_label": {
+  "text": "Kuukauden päivä"
+ },
+ "recurrence_fields.month_day_option": {
+  "text": "{day}."
+ },
+ "recurrence_fields.month_day_hint": {
+  "text": "Lyhyempinä kuukausina tehtävä osuu kuun viimeiseen päivään."
+ },
+ "sheet.close_aria": {
+  "text": "Sulje"
+ },
+ "shield_meter.aria": {
+  "text": "Kilvet: {held}/{max}"
+ },
+ "shield_meter.full": {
+  "text": "kilvet täynnä"
+ },
+ "shield_meter.next": {
+  "text": "seuraavaan kilpeen: {progress}/{every} päivää"
+ },
+ "shield_saved_notice.title": {
+  "text": "Kilpi pelasti putkesi! 🛡️"
+ },
+ "shield_saved_notice.body": {
+  "text": "Jokin meni pieleen ({date}), mutta putkesi jatkuu silti!"
+ },
+ "shield_saved_notice.close_aria": {
+  "text": "Sulje"
+ },
+ "state_badge.upcoming": {
+  "text": "Myöhemmin"
+ },
+ "state_badge.todo": {
+  "text": "Tekemättä"
+ },
+ "state_badge.overdue": {
+  "text": "Myöhässä"
+ },
+ "state_badge.reported": {
+  "text": "Tarkistettavana"
+ },
+ "state_badge.approved": {
+  "text": "Tehty"
+ },
+ "state_badge.closed": {
+  "text": "Sisaruksen tekemä"
+ },
+ "tab_bar.nav_aria": {
+  "text": "Navigointi"
+ },
+ "task_card.parent_label_default": {
+  "text": "äiti tai isä"
+ },
+ "task_card.done_default": {
+  "text": "Tein sen!"
+ },
+ "task_card.overdue_flag": {
+  "text": "Myöhässä · {relative_day}"
+ },
+ "task_card.due_time": {
+  "text": "klo {time} mennessä"
+ },
+ "task_card.to_fix": {
+  "text": "↩ Yritä vielä kerran"
+ },
+ "task_card.to_fix_comment": {
+  "text": "↩ Yritä vielä kerran: {comment}"
+ },
+ "task_card.sending": {
+  "text": "Lähetetään…"
+ },
+ "task_card.waiting_for": {
+  "text": "Odottaa tarkistusta: {parent}"
+ },
+ "task_card.done": {
+  "text": "Tehty ✓"
+ },
+ "task_card.done_by_sibling": {
+  "text": "Sisaruksen tekemä"
+ },
+ "task_form.hint_series_edit": {
+  "text": "Muutokset koskevat vain tulevia päiviä. Tehdyt tehtävät pysyvät ennallaan."
+ },
+ "task_form.err_title_required": {
+  "text": "Kirjoita tehtävän nimi."
+ },
+ "task_form.err_no_assignee": {
+  "text": "Valitse, kuka tekee tehtävän."
+ },
+ "task_form.err_no_days": {
+  "text": "Valitse vähintään yksi viikonpäivä."
+ },
+ "task_form.err_date_before_tomorrow": {
+  "text": "Valitse huominen tai myöhempi päivä."
+ },
+ "task_form.err_past_day": {
+  "text": "Tehtävää ei voi lisätä menneelle päivälle. Lisää se tälle päivälle."
+ },
+ "task_form.name_label": {
+  "text": "Nimi"
+ },
+ "task_form.name_placeholder": {
+  "text": "esim. Siivoa huoneesi"
+ },
+ "task_form.description_label": {
+  "text": "Kuvaus (valinnainen)"
+ },
+ "task_form.description_placeholder": {
+  "text": "Lisätietoja, esim. ”myös kirjoituspöytä”"
+ },
+ "task_form.who_label": {
+  "text": "Kuka"
+ },
+ "task_form.no_children": {
+  "text": "Lisää ensin lapsi Asetuksissa."
+ },
+ "task_form.shared_label": {
+  "text": "Miten tehdään"
+ },
+ "task_form.shared_each": {
+  "text": "Kaikki erikseen"
+ },
+ "task_form.shared_any": {
+  "text": "Yksi riittää"
+ },
+ "task_form.shared_each_hint": {
+  "text": "Jokainen lapsi tekee tehtävän ja saa pisteet."
+ },
+ "task_form.shared_any_hint": {
+  "text": "Tehtävä poistuu, kun hyväksyt sen yhdeltä lapselta."
+ },
+ "task_form.date_label_once": {
+  "text": "Määräpäivä"
+ },
+ "task_form.date_label_from": {
+  "text": "Alkaen"
+ },
+ "task_form.due_time_checkbox": {
+  "text": "Tiettyyn kellonaikaan mennessä"
+ },
+ "task_form.time_label": {
+  "text": "Kellonaika"
+ },
+ "task_form.time_hint": {
+  "text": "Tämän kellonajan jälkeen tehtävä on myöhässä."
+ },
+ "task_form.points_label": {
+  "text": "Pisteet"
+ },
+ "task_form.points_small": {
+  "text": "Pieni · 5"
+ },
+ "task_form.points_medium": {
+  "text": "Keski · 10"
+ },
+ "task_form.points_large": {
+  "text": "Iso · 20"
+ },
+ "template_form.err_title_required": {
+  "text": "Kirjoita tehtävän nimi."
+ },
+ "template_form.err_no_days": {
+  "text": "Valitse vähintään yksi viikonpäivä."
+ },
+ "template_form.name_label": {
+  "text": "Nimi"
+ },
+ "template_form.name_placeholder": {
+  "text": "esim. Siivoa huoneesi"
+ },
+ "template_form.description_label": {
+  "text": "Kuvaus (valinnainen)"
+ },
+ "template_form.description_placeholder": {
+  "text": "Lisätietoja, esim. ”myös kirjoituspöytä”"
+ },
+ "template_form.defaults_title": {
+  "text": "Oletukset"
+ },
+ "template_form.defaults_note": {
+  "text": "Voit muuttaa näitä, kun annat tehtävän."
+ },
+ "template_form.due_time_checkbox": {
+  "text": "Tiettyyn kellonaikaan mennessä"
+ },
+ "template_form.time_label": {
+  "text": "Kellonaika"
+ },
+ "template_form.points_label": {
+  "text": "Pisteet"
+ },
+ "template_form.points_small": {
+  "text": "Pieni · 5"
+ },
+ "template_form.points_medium": {
+  "text": "Keski · 10"
+ },
+ "template_form.points_large": {
+  "text": "Iso · 20"
+ },
+ "theme_avatar_grid.item_aria": {
+  "text": "{album}: {name}"
+ },
+ "theme_avatar_grid.own_theme": {
+  "text": "Teemasi"
+ },
+ "theme_avatar_grid.other_themes": {
+  "text": "Muut teemat"
+ },
+ "theme_avatar_grid.theme_avatars": {
+  "text": "Teemojen avatarit"
+ },
+ "theme_picker.preview_title": {
+  "text": "Huone"
+ },
+ "theme_picker.selected": {
+  "text": "Valittu"
+ },
+ "pack_stage.next_pack": {
+  "text": "Avaa seuraava ({count})"
+ },
+ "pack_stage.super": {
+  "text": "Mahtavaa!"
+ },
+ "pack_stage.dialog_aria": {
+  "text": "Tarrapussi. {caption}"
+ },
+ "pack_stage.brand_title": {
+  "text": "{app_name}"
+ },
+ "pack_stage.brand_tagline": {
+  "text": "perheseikkailut"
+ },
+ "pack_stage.open_hint": {
+  "text": "Pyyhkäise sormella pussin yläreunaa pitkin"
+ },
+ "pack_stage.open_hint_tap": {
+  "text": "tai napauta sitä monta kertaa"
+ },
+ "pack_stage.open_sr": {
+  "text": "Avaa tarrapussi"
+ },
+ "pack_stage.sticker_n_of": {
+  "text": "Tarra {index}/{total}"
+ },
+ "pack_stage.new_sticker": {
+  "text": "Uusi tarra!"
+ },
+ "pack_stage.rarity_album": {
+  "text": "{rarity} · albumi {album}"
+ },
+ "pack_stage.to_album": {
+  "text": "Albumiin"
+ },
+ "pack_stage.done": {
+  "text": "Valmis!"
+ },
+ "pack_stage.next": {
+  "text": "Seuraava!"
+ },
+ "pack_stage.new_stickers": {
+  "text": "Uusia tarroja!"
+ },
+ "pack_stage.skip_aria": {
+  "text": "Ohita (pidä painettuna tai aktivoi ruudunlukijalla)"
+ },
+ "pack_stage.skip": {
+  "text": "Ohita"
+ }
+}

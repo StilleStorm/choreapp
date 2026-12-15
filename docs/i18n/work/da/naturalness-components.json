@@ -1,0 +1,67 @@
+{
+ "invite_sheet.hint_join_child": {
+  "verdict": "change",
+  "proposed": "Åbn appen på barnets telefon, vælg »Kode fra mor eller far« og scan koden eller skriv de 6 cifre.",
+  "reason": "no comma before 'og' (card's comma convention); 'de 6 cifre' is clearer"
+ },
+ "invite_sheet.hint_join_parent": {
+  "verdict": "change",
+  "proposed": "Den anden forælder vælger »Kode fra mor eller far« og skriver derefter sin e-mail og en adgangskode.",
+  "reason": "'indstiller sin e-mail' is unidiomatic"
+ },
+ "invite_sheet.hint_add_device": {
+  "verdict": "change",
+  "proposed": "Vælg »Kode fra mor eller far« på den nye enhed. De andre enheder forbliver logget ind, og ingen point går tabt.",
+  "reason": "'og pointene bliver' sounds unfinished"
+ },
+ "invite_sheet.hint_new_phone": {
+  "verdict": "change",
+  "proposed": "Vælg »Kode fra mor eller far« på den nye telefon. De andre enheder bliver logget ud, men ingen point går tabt.",
+  "reason": "'og pointene bliver' sounds unfinished; 'men' fits the contrast"
+ },
+ "invite_sheet.hint_reset": {
+  "verdict": "change",
+  "proposed": "{name} vælger »Kode fra mor eller far« på sin telefon og laver en ny adgangskode.",
+  "reason": "'indstiller en adgangskode' is unidiomatic"
+ },
+ "occurrence_sheet.delete_day_choose": {
+  "verdict": "change",
+  "proposed": "Slet udfordringen fra denne dag? Vælg hvem det gælder.",
+  "reason": "'Vælg hos hvem' is awkward"
+ },
+ "occurrence_sheet.end_series_confirm": {
+  "verdict": "change",
+  "proposed": "Stop gentagelsen fra i morgen? Udfordringer til og med i dag bliver stående.",
+  "reason": "bare 'bliver' at sentence end sounds cut off; 'bliver stående' is the natural phrasing"
+ },
+ "parent_return.no_screen_lock": {
+  "verdict": "change",
+  "proposed": "Telefonen har ingen skærmlås, så du skal bruge forælderens adgangskode til appen.",
+  "reason": "the passive 'der skal bruges' is stiff"
+ },
+ "piggy_break.final_hit": {
+  "verdict": "change",
+  "proposed": "KLIRR!",
+  "reason": "'kras' means 'harsh' in Danish; KLIRR! is the sound of china breaking"
+ },
+ "piggy_tile.intro": {
+  "verdict": "change",
+  "proposed": "Spar point op til din drømmebelønning og få en bonus!",
+  "reason": "no comma before 'og' between the imperatives (card's comma convention)"
+ },
+ "shield_saved_notice.body": {
+  "verdict": "change",
+  "proposed": "En dag glippede ({date}), men din serie fortsætter.",
+  "reason": "'Noget gik galt' reads like an app error"
+ },
+ "task_card.parent_label_default": {
+  "verdict": "change",
+  "proposed": "mor eller far",
+  "reason": "card: child texts say 'mor eller far', not a slash"
+ },
+ "template_form.defaults_note": {
+  "verdict": "change",
+  "proposed": "Det kan du ændre, når du giver udfordringen til et barn.",
+  "reason": "'giver udfordringen' on its own is unclear"
+ }
+}

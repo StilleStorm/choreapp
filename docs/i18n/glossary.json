@@ -50,7 +50,82 @@
    "travail",
    "boulot"
   ],
-  "note_fr": "terme principal, comme le nom du store « Mes missions » ; « réussir / terminer une mission »"
+  "note_fr": "terme principal, comme le nom du store « Mes missions » ; « réussir / terminer une mission »",
+  "sv": "uppdrag",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "uppgift (som huvudterm)",
+   "syssla",
+   "jobb",
+   "göromål",
+   "plikt"
+  ],
+  "note_sv": "huvudterm som appnamnet; ett uppdrag, uppdraget, uppdrag (pl. = sing.), uppdragen",
+  "da": "udfordring",
+  "da_status": "approved",
+  "da_avoid": [
+   "opgave (som hovedbegreb)",
+   "pligt",
+   "tjans",
+   "mission",
+   "job"
+  ],
+  "note_da": "hovedbegreb som appnavnet; en udfordring, udfordringen, udfordringer; 'mission' lyder religiøst på dansk",
+  "nb": "oppdrag",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "oppgave (som hovedterm)",
+   "gjøremål",
+   "plikt",
+   "jobb",
+   "lekse"
+  ],
+  "note_nb": "hovedterm, som appnavnet; et oppdrag, flere oppdrag, oppdraget; «fullføre/klare et oppdrag»",
+  "fi": "tehtävä",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "missio",
+   "kotityö",
+   "askare",
+   "velvollisuus",
+   "kotitehtävä",
+   "läksy",
+   "homma",
+   "duuni"
+  ],
+  "note_fi": "päätermi jak nazwa aplikacji „Tehtävät”; l.mn. tehtävät; „tehdä tehtävä”, „suorittaa” tylko u rodzica; nigdy „kotitehtävä” (= praca domowa ze szkoły albo obowiązki)",
+  "cs": "úkol",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "povinnost",
+   "domácí úkol",
+   "domácí práce",
+   "zadání",
+   "úloha",
+   "práce"
+  ],
+  "note_cs": "główny termin jak nazwa aplikacji «Úkoly»; l.mn. úkoly, dop. úkolů; „splnit úkol”; nigdy z „domácí” (szkoła); w tekstach dziecka przeplatać z „mise”",
+  "lt": "užduotis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "pareiga",
+   "darbas (jako główny termin)",
+   "namų darbai",
+   "namų ruošos darbai",
+   "prievolė"
+  ],
+  "note_lt": "główny termin, spójnie z nazwą «Užduotys»; ż.: užduotis, užduotys, užduočių; „atlikti užduotį”; w lt neutralne i growe (kasdienės užduotys), NIE obowiązek; nigdy „namų užduotis”",
+  "sk": "úloha",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "povinnosť",
+   "domáca úloha",
+   "zadanie (pl kalka; sk = zadanie/brief)",
+   "práca",
+   "robota",
+   "úkol (čeština)"
+  ],
+  "note_sk": "hlavný termín ako pl „zadanie“, zhodný s názvom aplikácie Úlohy; „úloha“ nikdy v spojení „domáca úloha“ (= školská); hravo, nie povinnosť"
  },
  "mission": {
   "pl": "misja",
@@ -68,7 +143,39 @@
   "note_es": "identycznie jak task; rodzaj żeński: „misión nueva”, „misión aprobada”",
   "fr": "mission",
   "fr_status": "approved",
-  "note_fr": "identique à task ; pluriel missions"
+  "note_fr": "identique à task ; pluriel missions",
+  "sv": "uppdrag",
+  "sv_status": "approved",
+  "note_sv": "identiskt med task",
+  "da": "udfordring",
+  "da_status": "approved",
+  "da_avoid": [
+   "mission",
+   "opgave"
+  ],
+  "note_da": "identisk med task",
+  "nb": "oppdrag",
+  "nb_status": "approved",
+  "note_nb": "samme som task; ingen egen form",
+  "fi": "tehtävä",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "missio"
+  ],
+  "note_fi": "identycznie jak task; „missio” brzmi religijnie/korporacyjnie; zabawowy ton daje kontekst („seikkailu” tylko w nazwie sklepu)",
+  "cs": "mise",
+  "cs_status": "approved",
+  "note_cs": "zabawowy synonim; ż., l.mn. „mise”, bier. „misi”, dop. l.mn. „misí”; „splnit misi”",
+  "lt": "misija",
+  "lt_status": "approved",
+  "note_lt": "synonim w tonie zabawy (nagłówki, sklep: „šeimos misijos”); misija, misijos, misijų; główny termin w UI to „užduotis”",
+  "sk": "misia",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "poslanie",
+   "mise (čeština)"
+  ],
+  "note_sk": "hravé synonymum úlohy (obchod: „Úlohy – rodinné misie“); mn. č. misie, gen. misií"
  },
  "done_button": {
   "pl": "Zrobiłem! / Zrobiłam!",
@@ -107,7 +214,70 @@
    "Terminé !",
    "J’ai fait !"
   ],
-  "note_fr": "une seule forme sans genre ; cri de fierté ; même texte que le nom de l’appli (comme en « I did it! ») ; U+202F avant « ! »"
+  "note_fr": "une seule forme sans genre ; cri de fierté ; même texte que le nom de l’appli (comme en « I did it! ») ; U+202F avant « ! »",
+  "sv": "Fixat!",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "Klart!",
+   "Gjort!",
+   "Färdig!",
+   "Jag har gjort!"
+  ],
+  "note_sv": "en form utan genus; stolthetsutrop; max 12 (”Jag klarade det!” 16 för långt); ”Klart!” låter som avbockad syssla",
+  "da": "Klaret!",
+  "da_status": "approved",
+  "da_avoid": [
+   "Udført!",
+   "Færdig!",
+   "Jeg har gjort det!",
+   "Gjort!"
+  ],
+  "note_da": "én form uden køn; stolt udråb; 'udført' lyder som pligter",
+  "nb": "Klarte det!",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "Jeg gjorde det!",
+   "Gjort!",
+   "Ferdig!",
+   "Jeg klarte det! (15 > max 12)"
+  ],
+  "note_nb": "én kjønnsnøytral form; stolthetsrop; max 12 (11 tegn)",
+  "fi": "Tein sen!",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "Tehty!",
+   "Valmis!",
+   "Suoritettu!",
+   "Hoidettu!",
+   "Minä tein sen!"
+  ],
+  "note_fi": "jedna forma bez rodzaju (fi nie ma rodzaju) – przełącznik Zrobiłem/Zrobiłam zbędny; okrzyk dumy; „Tehty/Valmis” brzmią jak odhaczanie listy",
+  "cs": "Mám hotovo!",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "Udělal jsem!",
+   "Udělala jsem!",
+   "Hotovo!",
+   "Splněno!",
+   "Zvládl jsem to!"
+  ],
+  "note_cs": "jedna forma bez rodzaju (11 znaków, max 12); okrzyk dumy dziecka; przełącznik rodzaju zbędny",
+  "lt": "Padariau!",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "Atlikta! (w przycisku dziecka – urzędowe)",
+   "Aš padariau/padariusi (forma z rodzajem)"
+  ],
+  "note_lt": "jedna forma – czas przeszły 1. os. nie ma rodzaju; przełącznik Zrobiłem/Zrobiłam zbędny",
+  "sk": "Mám hotovo!",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "Urobil som!",
+   "Spravil som!",
+   "Hotovo! (bez hrdosti)",
+   "Zrobil som (pl kalka)"
+  ],
+  "note_sk": "jedna forma bez rodu (11 zn., max 12); hrdý detský výkrik; prepínač rodu zbytočný; „Urobil som to!“ (14) sa nezmestí a je rodový"
  },
  "approve": {
   "pl": "zatwierdzić",
@@ -146,7 +316,64 @@
    "accepter (réservé à pass_late)",
    "confirmer"
   ],
-  "note_fr": "bouton « Valider », état « Validé » ; VOLONTAIREMENT différent de pass_late"
+  "note_fr": "bouton « Valider », état « Validé » ; VOLONTAIREMENT différent de pass_late",
+  "sv": "godkänna",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "bekräfta",
+   "acceptera",
+   "godta (= pass_late)"
+  ],
+  "note_sv": "knapp: Godkänn; status: Godkänt; medvetet annat än pass_late",
+  "da": "godkende",
+  "da_status": "approved",
+  "da_avoid": [
+   "acceptere",
+   "tillade",
+   "bekræfte"
+  ],
+  "note_da": "knap: Godkend; bevidst anderledes end pass_late",
+  "nb": "godkjenne",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "godta (reservert for pass_late)",
+   "bekrefte",
+   "akseptere"
+  ],
+  "note_nb": "knapp «Godkjenn», status «Godkjent»; BEVISST ulikt pass_late",
+  "fi": "hyväksyä",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "vahvistaa (jako przycisk)",
+   "kuitata (zarezerwowane dla pass_late)",
+   "sallia"
+  ],
+  "note_fi": "przycisk „Hyväksy”, stan „Hyväksytty”; CELOWO inne niż pass_late",
+  "cs": "schválit",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "potvrdit",
+   "zatvrdit",
+   "odsouhlasit"
+  ],
+  "note_cs": "przycisk „Schválit”, status „Schváleno”; CELOWO inne niż pass_late (uznat)",
+  "lt": "patvirtinti",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "užtvirtinti",
+   "aprobuoti",
+   "įskaityti (to pass_late)"
+  ],
+  "note_lt": "przycisk „Patvirtinti”, stan „Patvirtinta”; CELOWO inne niż pass_late",
+  "sk": "schváliť",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zatvrdiť (neexistuje, pl zatwierdzić)",
+   "akceptovať",
+   "odsúhlasiť",
+   "potvrdiť (pre tento význam)"
+  ],
+  "note_sk": "tlačidlo „Schváliť“, stav „Schválené“; ako Google Family Link sk; ZÁMERNE iné než pass_late"
  },
  "reject": {
   "pl": "odrzucić / do poprawki",
@@ -185,7 +412,66 @@
    "décliner",
    "échouer"
   ],
-  "note_fr": "doux, sans punition ; bouton « Renvoyer » ; l’enfant voit « À refaire », « Encore un petit effort ! »"
+  "note_fr": "doux, sans punition ; bouton « Renvoyer » ; l’enfant voit « À refaire », « Encore un petit effort ! »",
+  "sv": "skicka tillbaka",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "avvisa",
+   "neka",
+   "underkänna",
+   "avslå"
+  ],
+  "note_sv": "mjukt, utan straff; knapp: Skicka tillbaka; barnet ser t.ex. ”Försök igen”",
+  "da": "sende tilbage",
+  "da_status": "approved",
+  "da_avoid": [
+   "afvise",
+   "afslå",
+   "underkende"
+  ],
+  "note_da": "blidt, uden straf; knap: Send tilbage; barnet ser fx 'Prøv igen'",
+  "nb": "sende tilbake",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "avvise",
+   "nekte",
+   "underkjenne",
+   "stryke"
+  ],
+  "note_nb": "mildt, uten straff; knapp «Send tilbake», status «Sendt tilbake» (13 ≤ 14); barnet ser «Prøv igjen»",
+  "fi": "palauttaa",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "hylätä",
+   "torjua",
+   "evätä",
+   "hylätty"
+  ],
+  "note_fi": "łagodnie, bez karania: przycisk „Palauta”, stan „Palautettu”; dziecko widzi „Yritä vielä kerran”",
+  "cs": "vrátit",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "zamítnout",
+   "odmítnout",
+   "zrušit"
+  ],
+  "note_cs": "łagodnie: przycisk „Vrátit”, status „Vráceno”; dziecko widzi „Zkus to ještě jednou”",
+  "lt": "grąžinti",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "atmesti",
+   "atsisakyti",
+   "nubausti"
+  ],
+  "note_lt": "łagodnie: „Grąžinti”, dziecko: „Pabandyk dar kartą”; status „Grąžinta”",
+  "sk": "vrátiť",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zamietnuť",
+   "odmietnuť",
+   "odrzuciť (pl)"
+  ],
+  "note_sk": "jemne, bez trestu: tlačidlo „Vrátiť“, stav „Vrátené“; dieťa vidí „Skús to ešte raz“"
  },
  "points": {
   "pl": "punkty",
@@ -224,7 +510,69 @@
    "argent",
    "crédits"
   ],
-  "note_fr": "point/points ; abréviation « pts » sans point final, espace insécable (« 50 pts ») ; « gagner des points », pas « collecter » ; aucune vraie monnaie"
+  "note_fr": "point/points ; abréviation « pts » sans point final, espace insécable (« 50 pts ») ; « gagner des points », pas « collecter » ; aucune vraie monnaie",
+  "sv": "poäng",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "mynt",
+   "pengar",
+   "pts"
+  ],
+  "note_sv": "en poäng, flera poäng (samma form); förkortning ”p” (”50 p”); ingen riktig valuta",
+  "da": "point",
+  "da_status": "approved",
+  "da_avoid": [
+   "points",
+   "mønter",
+   "penge",
+   "pt."
+  ],
+  "note_da": "et point, flere point (uændret i flertal); forkortelse 'p' kun i chips med max 8; ingen rigtig valuta",
+  "nb": "poeng",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "mynter",
+   "penger",
+   "kreditter",
+   "pkt",
+   "pts"
+  ],
+  "note_nb": "samme form i entall og flertall (1 poeng, 50 poeng); helst fullt ord; «p» bare når max tvinger; «tjene/få poeng»; aldri ekte penger",
+  "fi": "pisteet",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kolikot",
+   "raha",
+   "pojot",
+   "pist."
+  ],
+  "note_fi": "piste / pisteet; po liczbie > 1 partitivus l.poj.: „20 pistettä”; skrót w ciasnym miejscu „p” („50 p”, bez kropki, twarda spacja); „ansaita / kerätä pisteitä”; to nie pieniądze",
+  "cs": "body",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "punkty",
+   "pointy",
+   "skóre",
+   "bodíky"
+  ],
+  "note_cs": "1 bod / 2 body / 1,5 bodu / 5 bodů; skrót „b.” tylko przy ciasnym max",
+  "lt": "taškai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "punktai",
+   "očkai",
+   "balai (= oceny szkolne)"
+  ],
+  "note_lt": "taškas/taškai/taško/taškų; „uždirbti taškų” (dopełniacz cząstkowy); skrót „tšk.”",
+  "sk": "body",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "pointy",
+   "mince",
+   "peniaze",
+   "punkty (pl)"
+  ],
+  "note_sk": "jedn. č. bod; skratka „b.“ („50 b.“); one 1 bod, few 2–4 body, other 0/5+ bodov, many (desatinné) bodu; nie skutočné peniaze; „získavať body“, nie „zbierať body“ všade"
  },
  "sticker": {
   "pl": "naklejka",
@@ -267,7 +615,70 @@
    "vignette",
    "image"
   ],
-  "note_fr": "l’autocollant (masc.) ; compris en FR, BE, CH et QC ; « sticker » = anglicisme, « collant » = québécois, « gommette » = maternelle"
+  "note_fr": "l’autocollant (masc.) ; compris en FR, BE, CH et QC ; « sticker » = anglicisme, « collant » = québécois, « gommette » = maternelle",
+  "sv": "klistermärke",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "sticker (som huvudterm)",
+   "dekal",
+   "etikett",
+   "bild"
+  ],
+  "note_sv": "ett klistermärke, klistermärken; sammansättningar med -es-: klistermärkesalbum, klistermärkespaket (aldrig särskrivning)",
+  "da": "klistermærke",
+  "da_status": "approved",
+  "da_avoid": [
+   "sticker (som hovedbegreb)",
+   "mærkat",
+   "klistermærkerne små"
+  ],
+  "note_da": "et klistermærke, klistermærker (intetkøn: 'et sjældent klistermærke'); som i WhatsApp DA",
+  "nb": "klistremerke",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "sticker",
+   "stickers",
+   "klistermerke",
+   "klistermærke (da)",
+   "klistermärke (sv)",
+   "bilde"
+  ],
+  "note_nb": "et klistremerke, flere klistremerker; sammensetninger: klistremerkealbum, klistremerkepakke; segmentknapp max 12 → «Merker» hvis max ikke økes",
+  "fi": "tarra",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "sticker",
+   "stikkeri",
+   "kiiltokuva",
+   "liimakuva",
+   "tarranen"
+  ],
+  "note_fi": "tarra, tarrat, tarroja; „kiiltokuva” to inny przedmiot (błyszczące obrazki), „stikkeri” = anglicyzm",
+  "cs": "samolepka",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "nálepka",
+   "štítek",
+   "nálepečka"
+  ],
+  "note_cs": "jak albumy Panini cs („album na samolepky”); ż.: 1 samolepka / 2 samolepky / 5 samolepek",
+  "lt": "lipdukas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "naklejka",
+   "stikeris",
+   "lipdukėlis"
+  ],
+  "note_lt": "m.: lipdukas, lipdukai, lipduko, lipdukų; „lipdukų albumas”; rzadkość w r. męskim",
+  "sk": "nálepka",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "samolepka (ako hlavný termín)",
+   "štiker",
+   "nalepovačka",
+   "naklejka (pl)"
+  ],
+  "note_sk": "ako albumy Panini v SR; mn. č. nálepky, gen. nálepiek; „nálepka“ je spisovná sk, nie bohemizmus"
  },
  "album": {
   "pl": "album",
@@ -298,7 +709,53 @@
    "livre",
    "classeur"
   ],
-  "note_fr": "album d’autocollants ; pluriel albums"
+  "note_fr": "album d’autocollants ; pluriel albums",
+  "sv": "album",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "bok",
+   "häfte"
+  ],
+  "note_sv": "klistermärkesalbum (ihopskrivet); ett album, flera album",
+  "da": "album",
+  "da_status": "approved",
+  "da_avoid": [
+   "hæfte",
+   "bog"
+  ],
+  "note_da": "klistermærkealbum (i ét ord); et album, flere albummer/album",
+  "nb": "album",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "bok",
+   "perm",
+   "hefte"
+  ],
+  "note_nb": "klistremerkealbum; et album, flere album, albumet",
+  "fi": "albumi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kirja",
+   "vihko",
+   "kansio"
+  ],
+  "note_fi": "tarra-albumi (z łącznikiem: a-a); l.mn. albumit",
+  "cs": "album",
+  "cs_status": "approved",
+  "note_cs": "„album na samolepky”; nijakie: to album, v albu",
+  "lt": "albumas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "albumas lipdukų (szyk pl)"
+  ],
+  "note_lt": "„lipdukų albumas” – dopełniacz przed rzeczownikiem",
+  "sk": "album",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zošit",
+   "kniha"
+  ],
+  "note_sk": "album na nálepky; mn. č. albumy; v albume"
  },
  "pack": {
   "pl": "paczka / booster",
@@ -341,7 +798,70 @@
    "sachet",
    "colis"
   ],
-  "note_fr": "comme les pochettes Panini ; « pochette d’autocollants », « Ouvre ta pochette ! » ; récompense de série, jamais achetée"
+  "note_fr": "comme les pochettes Panini ; « pochette d’autocollants », « Ouvre ta pochette ! » ; récompense de série, jamais achetée",
+  "sv": "paket",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "booster",
+   "påse",
+   "kuvert",
+   "låda"
+  ],
+  "note_sv": "ett paket, paketet; klistermärkespaket; fås för svit, köps aldrig för pengar",
+  "da": "pakke",
+  "da_status": "approved",
+  "da_avoid": [
+   "booster",
+   "pose",
+   "pakket"
+  ],
+  "note_da": "klistermærkepakke, bonuspakke; 'åbn pakken'",
+  "nb": "pakke",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "booster",
+   "pose",
+   "eske",
+   "pakk"
+  ],
+  "note_nb": "klistremerkepakke; «Åpne pakken din!»; belønning for rekke, aldri kjøpt",
+  "fi": "tarrapussi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "paketti",
+   "booster",
+   "pakkaus",
+   "pussukka",
+   "boosteri"
+  ],
+  "note_fi": "jak saszetki Panini („tarrapussi”); w kontekście tarr krótko „pussi”; „Avaa tarrapussi!”; nagroda za putki, nigdy kupowana",
+  "cs": "balíček",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "packa",
+   "balík",
+   "booster",
+   "paczka"
+  ],
+  "note_cs": "„balíček samolepek”; „packa” = łapa (fałszywy przyjaciel), „balík” = przesyłka",
+  "lt": "pakelis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "paketas",
+   "pakas",
+   "pačka",
+   "busteris"
+  ],
+  "note_lt": "„lipdukų pakelis” (jak Panini lt); „Atidaryk pakelį!”; pakeliai to nagroda za serię, nie zakup",
+  "sk": "balíček",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "balík (= poštová zásielka)",
+   "booster",
+   "pačka (neexistuje)",
+   "vrecko"
+  ],
+  "note_sk": "balíček nálepiek na otvorenie; „Otvor balíček!“; je to odmena za sériu, nie nákup"
  },
  "piggy_bank": {
   "pl": "skarbonka",
@@ -380,7 +900,63 @@
    "caisse",
    "compte épargne"
   ],
-  "note_fr": "« mettre dans la tirelire », à la fin « casser la tirelire » (expression naturelle) ou « ouvrir »"
+  "note_fr": "« mettre dans la tirelire », à la fin « casser la tirelire » (expression naturelle) ou « ouvrir »",
+  "sv": "spargris",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "sparbössa",
+   "kassaskrin"
+  ],
+  "note_sv": "spara poäng mot ett mål; ”öppna spargrisen”, ”ta ut” poäng; ”slå sönder” bara i lekfull ton",
+  "da": "sparegris",
+  "da_status": "approved",
+  "da_avoid": [
+   "sparebøsse",
+   "sparekonto",
+   "opsparing"
+  ],
+  "note_da": "'læg i sparegrisen'; til sidst 'tøm sparegrisen' eller 'åbn sparegrisen', ikke 'knus'",
+  "nb": "sparegris",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "sparebøsse",
+   "sparekonto",
+   "bank"
+  ],
+  "note_nb": "«legge i sparegrisen»; til slutt «tømme/åpne sparegrisen» («knuse» bare i lek)",
+  "fi": "säästöpossu",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "säästölipas",
+   "lipas",
+   "säästötili",
+   "possu (samo, poza tekstem dziecka)"
+  ],
+  "note_fi": "„laita säästöpossuun”, na końcu „rikkoa säästöpossu” (naturalny idiom) albo „avata”",
+  "cs": "pokladnička",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "kasička",
+   "prasátko",
+   "skarbonka"
+  ],
+  "note_cs": "ogólnoczeskie; „rozbít pokladničku”; „prasátko”/„kasička” potoczne/regionalne",
+  "lt": "taupyklė",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "kopilka",
+   "kiaulė (sama)"
+  ],
+  "note_lt": "„įdėti į taupyklę”, „sudaužyti taupyklę” / łagodniej „atidaryti taupyklę”",
+  "sk": "pokladnička",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "kasička (čeština)",
+   "prasiatko (ako termín)",
+   "šporkasa",
+   "skarbonka (pl)"
+  ],
+  "note_sk": "sporenie bodov na cieľ; na konci „rozbiť pokladničku“ (hravo) alebo „otvoriť pokladničku“"
  },
  "reward": {
   "pl": "nagroda",
@@ -419,7 +995,65 @@
    "lot",
    "gain"
   ],
-  "note_fr": "récompense choisie par la famille, payée en points ; « Récompenses » = 11 car. → onglet (max 10) « Cadeaux »"
+  "note_fr": "récompense choisie par la famille, payée en points ; « Récompenses » = 11 car. → onglet (max 10) « Cadeaux »",
+  "sv": "belöning",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "pris",
+   "premie",
+   "present"
+  ],
+  "note_sv": "belöningar som familjen bestämmer, köps för poäng; flik: Belöningar (10)",
+  "da": "belønning",
+  "da_status": "approved",
+  "da_avoid": [
+   "præmie (som hovedbegreb)",
+   "gave",
+   "pris"
+  ],
+  "note_da": "aftalt i familien, købes for point; fanen (max 10) hedder dog 'Præmier'",
+  "nb": "premie",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "belønning (som hovedterm)",
+   "gave",
+   "pris",
+   "bonus"
+  ],
+  "note_nb": "familiens egne premier, kjøpt for poeng; fane «Premier» (7)",
+  "fi": "palkinto",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "palkka",
+   "palkkio",
+   "lahja (jako termin)",
+   "voitto",
+   "palkinnokas"
+  ],
+  "note_fi": "palkka = pensja, palkkio = wynagrodzenie (pieniądze); zakładka „Palkinnot” (9 ≤ 10)",
+  "cs": "odměna",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "náhrada",
+   "cena"
+  ],
+  "note_cs": "zakładka „Odměny”; „náhrada” = odszkodowanie (fałszywy przyjaciel)",
+  "lt": "prizas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "atlygis",
+   "atlyginimas",
+   "premija"
+  ],
+  "note_lt": "zakładka i nagłówek „Prizai”; w dłuższych/prawnych tekstach dopuszczalne „apdovanojimas”; atlygis = wynagrodzenie (pieniądze)",
+  "sk": "odmena",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "náhrada (= odškodnenie, pl nagroda!)",
+   "cena (= výhra v súťaži)",
+   "prémia"
+  ],
+  "note_sk": "odmena dohodnutá v rodine, za body; záložka „Odmeny“ (6)"
  },
  "shop": {
   "pl": "sklep / sklepik",
@@ -463,7 +1097,68 @@
    "shop",
    "petite boutique"
   ],
-  "note_fr": "onglet « Boutique » (8) ; uniquement des points, jamais de vrai argent"
+  "note_fr": "onglet « Boutique » (8) ; uniquement des points, jamais de vrai argent",
+  "sv": "butik",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "affär",
+   "lilla butiken",
+   "kiosk"
+  ],
+  "note_sv": "byt poäng mot belöningar och klistermärken; aldrig riktiga pengar",
+  "da": "butik",
+  "da_status": "approved",
+  "da_avoid": [
+   "shop",
+   "forretning",
+   "købmand"
+  ],
+  "note_da": "veksle point til belønninger og klistermærker; aldrig rigtige penge; 'vælg', ikke 'køb' hvor muligt",
+  "nb": "butikk",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "sjappe",
+   "kiosk",
+   "handel",
+   "shop"
+  ],
+  "note_nb": "bytte poeng mot premier og klistremerker; aldri ekte penger; «velge», ikke «kjøpe» i butikktekster der mulig",
+  "fi": "kauppa",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "puoti",
+   "kauppanen",
+   "shoppi",
+   "myymälä",
+   "kioski"
+  ],
+  "note_fi": "zakładka „Kauppa” (6); tylko za punkty, nigdy za prawdziwe pieniądze",
+  "cs": "obchod",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "sklep",
+   "obchůdek",
+   "krámek"
+  ],
+  "note_cs": "„sklep” = piwnica! zawsze „za body, nikdy za peníze”",
+  "lt": "parduotuvė",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "magazinas",
+   "šopas",
+   "krautuvėlė",
+   "parduotuvėlė"
+  ],
+  "note_lt": "zakładka „Parduotuvė” (10 zn. = max); zawsze za taškai, nigdy za pieniądze („pirkti už taškus” OK u dziecka, w sklepie „iškeisti į taškus”)",
+  "sk": "obchod",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "sklep (sk = pivnica!)",
+   "obchodík",
+   "predajňa",
+   "e-shop"
+  ],
+  "note_sk": "výmena bodov za odmeny a nálepky; nikdy za skutočné peniaze; záložka „Obchod“; v obchode sa „vymieňa za body“, nie „kupuje“ (v detskom texte „kúpiť za body“ je OK)"
  },
  "streak": {
   "pl": "seria",
@@ -502,7 +1197,65 @@
    "répétition",
    "enchaînement"
   ],
-  "note_fr": "jours d’affilée, comme Duolingo FR (« série de 7 jours », « 7 jours d’affilée ») ; JAMAIS pour schedule"
+  "note_fr": "jours d’affilée, comme Duolingo FR (« série de 7 jours », « 7 jours d’affilée ») ; JAMAIS pour schedule",
+  "sv": "svit",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "serie",
+   "streak",
+   "rad (ensamt)"
+  ],
+  "note_sv": "dagar i rad med klarade uppdrag; i barntexter gärna med ”dagar i rad” (”Din svit: 7 dagar i rad!”); INTE schedule",
+  "da": "serie",
+  "da_status": "approved",
+  "da_avoid": [
+   "streak",
+   "stime",
+   "stribe",
+   "gentagelse"
+  ],
+  "note_da": "dage i træk: 'en serie på 7 dage', '7 dage i træk'; ALDRIG for schedule",
+  "nb": "rekke",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "serie",
+   "streak",
+   "strike",
+   "stripe"
+  ],
+  "note_nb": "dager på rad; «7 dager på rad», «rekken din»; IKKE schedule",
+  "fi": "putki",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "streak",
+   "sarja",
+   "jakso",
+   "peräkkäisyys"
+  ],
+  "note_fi": "dni z rzędu: „7 päivän putki”, „putki katkesi”, „päivää putkeen”; NIGDY dla schedule",
+  "cs": "série",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "řada (jako termin)",
+   "opakování"
+  ],
+  "note_cs": "dni z rzędu: „7 dní v řadě”, „tvoje série”; NIGDY dla powtarzania (schedule)",
+  "lt": "serija",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "streakas",
+   "ruožas",
+   "kartojimas (to schedule)"
+  ],
+  "note_lt": "„7 dienų serija”, „7 dienos iš eilės”; nigdy dla powtarzania zadania",
+  "sk": "séria",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "pruh",
+   "streak",
+   "reťaz"
+  ],
+  "note_sk": "dni za sebou so splnenými úlohami: „séria 7 dní za sebou“; NIKDY pre opakovanie úlohy"
  },
  "bonus": {
   "pl": "bonus / premia",
@@ -536,7 +1289,54 @@
    "extra",
    "supplément"
   ],
-  "note_fr": "invariable (« des bonus », « +5 pts de bonus ») ; prime = prime salariale"
+  "note_fr": "invariable (« des bonus », « +5 pts de bonus ») ; prime = prime salariale",
+  "sv": "bonus",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "premie"
+  ],
+  "note_sv": "en bonus, bonusen, bonusar",
+  "da": "bonus",
+  "da_status": "approved",
+  "da_avoid": [
+   "præmie"
+  ],
+  "note_da": "en bonus, bonusser; 'bonuspoint'",
+  "nb": "bonus",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "premie (= reward)",
+   "ekstra (som substantiv)"
+  ],
+  "note_nb": "bonusen, bonuser; «bonuspoeng»",
+  "fi": "bonus",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "palkkio",
+   "lisäpalkkio",
+   "ekstra"
+  ],
+  "note_fi": "bonus, bonukset; „+5 bonuspistettä”; złożenia razem: bonuspisteet",
+  "cs": "bonus",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "prémie"
+  ],
+  "note_cs": "„bonusové body”, „bonus za sérii”",
+  "lt": "papildomi taškai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "bonusas",
+   "premija (= premia pracownicza, pieniądze)"
+  ],
+  "note_lt": "jako rzeczownik bez „taškai”: „priedas”; „+5 papildomi taškai”",
+  "sk": "bonus",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "prémia (= mzdová)",
+   "premia (pl)"
+  ],
+  "note_sk": "mn. č. bonusy"
  },
  "theme": {
   "pl": "motyw",
@@ -574,7 +1374,63 @@
    "skin",
    "apparence (comme terme)"
   ],
-  "note_fr": "comme Android FR (« Thème sombre ») ; 25 thèmes"
+  "note_fr": "comme Android FR (« Thème sombre ») ; 25 thèmes",
+  "sv": "tema",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "motiv",
+   "skal",
+   "design"
+  ],
+  "note_sv": "appens utseende (25 att välja); ett tema, teman; ”Mörkt tema” som i Android",
+  "da": "tema",
+  "da_status": "approved",
+  "da_avoid": [
+   "motiv",
+   "design",
+   "skin"
+  ],
+  "note_da": "et tema; som Android DA ('Mørkt tema'); 25 temaer",
+  "nb": "tema",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "motiv",
+   "utseende",
+   "skin",
+   "drakt"
+  ],
+  "note_nb": "som Android nb («Mørkt tema»); et tema, flere temaer",
+  "fi": "teema",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "motiivi",
+   "skini",
+   "nahka",
+   "ulkoasu (jako termin)"
+  ],
+  "note_fi": "jak Android FI („Tumma teema”); 25 teemaa",
+  "cs": "motiv",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "téma",
+   "vzhled (jako termin)"
+  ],
+  "note_cs": "jak Android cs („Tmavý motiv”); „téma” = temat rozmowy",
+  "lt": "tema",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "motyvas",
+   "stilius"
+  ],
+  "note_lt": "jak Android lt („Tamsioji tema”); 25 temos → „25 temos” (few)",
+  "sk": "motív",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "téma (ako termín)",
+   "skin",
+   "vzhľad (ako termín)"
+  ],
+  "note_sk": "ako Android sk („Tmavý motív“); v sk to NIE JE kalka; 25 motívov; nadpis obrazovky môže byť „Vzhľad aplikácie“"
  },
  "avatar": {
   "pl": "awatar",
@@ -605,7 +1461,54 @@
    "photo de profil (sauf vraie photo)",
    "personnage"
   ],
-  "note_fr": "l’avatar (masc.) : avatar commun / rare / légendaire"
+  "note_fr": "l’avatar (masc.) : avatar commun / rare / légendaire",
+  "sv": "avatar",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "profilbild (om figuren)",
+   "gubbe"
+  ],
+  "note_sv": "en avatar, avatarer",
+  "da": "avatar",
+  "da_status": "approved",
+  "da_avoid": [
+   "profilbillede (medmindre det er et foto)"
+  ],
+  "note_da": "en avatar, avatarer",
+  "nb": "avatar",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "profilbilde (bare om bilde)",
+   "figur"
+  ],
+  "note_nb": "avataren, avatarer",
+  "fi": "avatar",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "profiilikuva (poza prawdziwym zdjęciem)",
+   "avataari"
+  ],
+  "note_fi": "avatar, avatarit, avataria; w tekście dziecka dopuszczalne „hahmo”, gdy zdanie tego wymaga",
+  "cs": "avatar",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "profilovka"
+  ],
+  "note_cs": "m., l.mn. avatary",
+  "lt": "avataras",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "avatarka"
+  ],
+  "note_lt": "r. męski: paprastas/retas avataras",
+  "sk": "avatar",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "avatár",
+   "awatar (pl)",
+   "obrázok profilu"
+  ],
+  "note_sk": "mn. č. avatary"
  },
  "frame": {
   "pl": "ramka",
@@ -639,7 +1542,59 @@
    "contour",
    "encadrement"
   ],
-  "note_fr": "cadre d’avatar (masc.)"
+  "note_fr": "cadre d’avatar (masc.)",
+  "sv": "ram",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "kant",
+   "bård"
+  ],
+  "note_sv": "dekorativ ram runt avataren; en ram, ramar; i katalogen prefix ”Ram: …”",
+  "da": "ramme",
+  "da_status": "approved",
+  "da_avoid": [
+   "kant",
+   "indfatning"
+  ],
+  "note_da": "en ramme om avataren; i kataloget præfiks 'Ramme: '",
+  "nb": "ramme",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "kant",
+   "border"
+  ],
+  "note_nb": "pyntet ramme rundt avataren; i katalog «Ramme: …»",
+  "fi": "kehys",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "reunus",
+   "raami",
+   "taulunkehys"
+  ],
+  "note_fi": "avatarin kehys; l.mn. kehykset, partitivus kehyksiä",
+  "cs": "rámeček",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "rám",
+   "okraj"
+  ],
+  "note_cs": "m.; ozdobny rámeček kolem avataru",
+  "lt": "rėmelis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "ramka",
+   "ramkė",
+   "rėmas (za duże – rama obrazu)"
+  ],
+  "note_lt": "„avataro rėmelis”; r. męski",
+  "sk": "rámček",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "rám",
+   "ramka (pl)",
+   "okraj"
+  ],
+  "note_sk": "ozdobný rámček okolo avatara; mn. č. rámčeky"
  },
  "rarity_common": {
   "pl": "zwykła",
@@ -676,7 +1631,59 @@
    "banal",
    "standard"
   ],
-  "note_fr": "comme dans les jeux : commun / rare / légendaire ; accord : autocollant commun, pochette commune ; adjectif APRÈS le nom"
+  "note_fr": "comme dans les jeux : commun / rare / légendaire ; accord : autocollant commun, pochette commune ; adjectif APRÈS le nom",
+  "sv": "vanlig",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "vardaglig",
+   "simpel"
+  ],
+  "note_sv": "kongruens: vanligt klistermärke, vanliga",
+  "da": "almindelig",
+  "da_status": "approved",
+  "da_avoid": [
+   "normal",
+   "simpel",
+   "vanlig"
+  ],
+  "note_da": "bøjes: 'almindeligt' ved intetkøn (klistermærke)",
+  "nb": "vanlig",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "alminnelig",
+   "vanlige (feil kjønn)"
+  ],
+  "note_nb": "vanlig/vanlig/vanlige – bøyes etter substantivet",
+  "fi": "tavallinen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "normaali",
+   "yleinen",
+   "perus"
+  ],
+  "note_fi": "jak w grach: tavallinen / harvinainen / legendaarinen; bez rodzaju, tylko przypadek i liczba („tavallisia tarroja”)",
+  "cs": "běžná",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "zvyklá",
+   "obyčejná"
+  ],
+  "note_cs": "zgoda rodzaju: samolepka běžná, avatar/rámeček běžný; „zvyklá” = przyzwyczajona",
+  "lt": "paprastas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "dažnas",
+   "eilinis"
+  ],
+  "note_lt": "zgodność rodzaju: paprastas lipdukas/avataras/rėmelis (m.), paprasta užduotis (ż.)",
+  "sk": "bežná",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "obyčajná",
+   "zwykła (pl)",
+   "normálna"
+  ],
+  "note_sk": "zhoda v rode: nálepka bežná (ž.), avatar bežný (m.), rámček bežný (m.)"
  },
  "rarity_rare": {
   "pl": "rzadka",
@@ -706,7 +1713,53 @@
   "fr_avoid": [
    "peu commun"
   ],
-  "note_fr": "autocollant rare (après le nom ; « un rare autocollant » = un des rares)"
+  "note_fr": "autocollant rare (après le nom ; « un rare autocollant » = un des rares)",
+  "sv": "sällsynt",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "ovanlig",
+   "rar"
+  ],
+  "note_sv": "sällsynt klistermärke, sällsynta",
+  "da": "sjælden",
+  "da_status": "approved",
+  "da_avoid": [
+   "rar"
+  ],
+  "note_da": "bøjes: 'sjældent' ved intetkøn; 'sjældne' i flertal",
+  "nb": "sjelden",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "rar (= merkelig!)",
+   "uvanlig"
+  ],
+  "note_nb": "sjelden/sjeldent/sjeldne",
+  "fi": "harvinainen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "harva",
+   "epätavallinen"
+  ],
+  "note_fi": "„harvinainen tarra”, „harvinaisia tarroja”",
+  "cs": "vzácná",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "řídká"
+  ],
+  "note_cs": "zgoda rodzaju: vzácná/vzácný; „řídká” = rozwodniona (fałszywy przyjaciel)",
+  "lt": "retas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "retenybė (jako przymiotnik)"
+  ],
+  "note_lt": "zgodność rodzaju: retas lipdukas, reta (ż.)",
+  "sk": "vzácna",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "riedka (sk riedky = redší, vodnatý! pl rzadka)",
+   "zriedkavá"
+  ],
+  "note_sk": "zhoda v rode: vzácna nálepka, vzácny avatar, vzácny rámček"
  },
  "rarity_legendary": {
   "pl": "legendarna",
@@ -735,7 +1788,49 @@
    "épique",
    "mythique"
   ],
-  "note_fr": "autocollant légendaire"
+  "note_fr": "autocollant légendaire",
+  "sv": "legendarisk",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "episk",
+   "mytisk"
+  ],
+  "note_sv": "legendariskt klistermärke, legendariska",
+  "da": "legendarisk",
+  "da_status": "approved",
+  "da_avoid": [
+   "episk"
+  ],
+  "note_da": "uændret i intetkøn; 'legendariske' i flertal",
+  "nb": "legendarisk",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "legendær"
+  ],
+  "note_nb": "legendarisk/legendarisk/legendariske",
+  "fi": "legendaarinen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "eeppinen",
+   "myyttinen",
+   "tarunomainen"
+  ],
+  "note_fi": "„legendaarinen tarra” (13 znaków – sprawdzać max w chipach)",
+  "cs": "legendární",
+  "cs_status": "approved",
+  "note_cs": "nieodmienne co do rodzaju (legendární samolepka/avatar)",
+  "lt": "legendinis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "legendarinis"
+  ],
+  "note_lt": "zgodność rodzaju: legendinis lipdukas, legendinė (ż.)",
+  "sk": "legendárna",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "legendová"
+  ],
+  "note_sk": "zhoda v rode: legendárna nálepka, legendárny avatar/rámček"
  },
  "family": {
   "pl": "rodzina",
@@ -764,7 +1859,49 @@
    "ménage",
    "nom de famille (= nazwisko)"
   ],
-  "note_fr": "« nom de la famille », « nom de votre famille » – jamais « nom de famille » (= nom patronymique) ; adjectif « familial » ou « en famille »"
+  "note_fr": "« nom de la famille », « nom de votre famille » – jamais « nom de famille » (= nom patronymique) ; adjectif « familial » ou « en famille »",
+  "sv": "familj",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "släkt",
+   "hushåll"
+  ],
+  "note_sv": "en familj, familjen",
+  "da": "familie",
+  "da_status": "approved",
+  "note_da": "'familiens navn' – aldrig 'familienavn' (= efternavn)",
+  "nb": "familie",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "hushold",
+   "husstand"
+  ],
+  "note_nb": "familien; «familiens navn» (ikke «familienavn» = etternavn)",
+  "fi": "perhe",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "suku",
+   "sukunimi (= nazwisko)",
+   "kotitalous"
+  ],
+  "note_fi": "„perheen nimi” = nazwa rodziny w aplikacji; sukunimi = nazwisko; przymiotnik „perheen …” albo złożenie „perhe-”",
+  "cs": "rodina",
+  "cs_status": "approved",
+  "note_cs": "„název rodiny” (nie „rodinné jméno” = nazwisko)",
+  "lt": "šeima",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "pavardė (= nazwisko)",
+   "giminė (= ród, krewni)"
+  ],
+  "note_lt": "„šeimos pavadinimas” = nazwa rodziny w aplikacji; przymiotnikowo dopełniacz: „šeimos misijos”",
+  "sk": "rodina",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "famílie",
+   "domácnosť"
+  ],
+  "note_sk": "„tvoja rodina“; názov rodiny = „názov rodiny“, nie „priezvisko“"
  },
  "home": {
   "pl": "dom",
@@ -804,7 +1941,60 @@
    "domicile (sauf textes juridiques)",
    "logement"
   ],
-  "note_fr": "l’enfant peut avoir plusieurs maisons : « chez maman », « chez papa », « deux maisons »"
+  "note_fr": "l’enfant peut avoir plusieurs maisons : « chez maman », « chez papa », « deux maisons »",
+  "sv": "hem",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "hushåll",
+   "bostad",
+   "hemma (som substantiv)"
+  ],
+  "note_sv": "barnet kan höra till flera hem: ”hos mamma och hos pappa”; i butiken neutralt ”två hem”",
+  "da": "hjem",
+  "da_status": "approved",
+  "da_avoid": [
+   "hus",
+   "bolig"
+  ],
+  "note_da": "barnet kan høre til flere hjem: 'hos mor og hos far'; i butikken neutralt 'to hjem'",
+  "nb": "hjem",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "heim (nynorsk-preg)",
+   "hus",
+   "husstand",
+   "hjemmet (for formelt)"
+  ],
+  "note_nb": "barnet kan høre til flere hjem; «hos mamma», «hos pappa»; butikk: «familier med to hjem»",
+  "fi": "koti",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "talous",
+   "kotitalous",
+   "talo",
+   "asunto"
+  ],
+  "note_fi": "dziecko może mieć kilka domów: „äidin luona”, „isän luona”, „kaksi kotia”; „talous/kotitalous” kojarzy się z pracami domowymi",
+  "cs": "domov",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "dům",
+   "domácnost"
+  ],
+  "note_cs": "dziecko może mieć kilka domovů: „u mámy”, „u táty”, „dva domovy”; „dům” = budynek, „domácnost” kojarzy się z pracami domowymi",
+  "lt": "namai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "namas (= budynek)"
+  ],
+  "note_lt": "pluralia tantum: namai, namų; „pas mamą”, „pas tėtį”; dziecko może mieć kilka domów – w sklepie „dviejuose namuose”",
+  "sk": "domov",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "dom (= budova)",
+   "domácnosť (zvádza k „práce v domácnosti“)"
+  ],
+  "note_sk": "dieťa môže mať viac domovov: „u mamy“, „u ocka/otca“, „dva domovy“; v obchode neutrálne „pre rodiny s dvoma domovmi“"
  },
  "parent": {
   "pl": "rodzic",
@@ -839,7 +2029,59 @@
    "tuteur (sauf textes juridiques)",
    "géniteur"
   ],
-  "note_fr": "masc. épicène ; dans les textes enfant : « papa ou maman », « tes parents » ; juridique : « titulaire de l’autorité parentale » si nécessaire"
+  "note_fr": "masc. épicène ; dans les textes enfant : « papa ou maman », « tes parents » ; juridique : « titulaire de l’autorité parentale » si nécessaire",
+  "sv": "förälder",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "målsman",
+   "vårdnadshavare (utom juridiska texter)"
+  ],
+  "note_sv": "en förälder, föräldrar; till barnet hellre ”mamma eller pappa”",
+  "da": "forælder / forældre",
+  "da_status": "approved",
+  "da_avoid": [
+   "mor/far i formelle tekster"
+  ],
+  "note_da": "i børnetekster hellere 'mor eller far'; 'forælder' i indstillinger og juridiske tekster",
+  "nb": "forelder",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "mor/far (i barnetekster)",
+   "foresatt (bare i juridiske tekster)"
+  ],
+  "note_nb": "en forelder, foreldre, foreldrene; til barnet heller «mamma eller pappa»",
+  "fi": "vanhempi / vanhemmat",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "huoltaja (poza tekstami prawnymi)",
+   "holhooja",
+   "faija",
+   "mutsi"
+  ],
+  "note_fi": "„vanhempi” = też „starszy” – w l.poj. gdy dwuznaczne, pisać „äiti tai isä” albo „aikuinen”; l.mn. „vanhemmat”, „vanhemmille”; prawnie „huoltaja”",
+  "cs": "rodič / rodiče",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "otec (jako ogólny rodič)",
+   "rodičovský"
+  ],
+  "note_cs": "do dziecka „máma nebo táta”, „rodiče”; „rodič” l.poj. w tekstach rodzica i prawnych",
+  "lt": "tėvai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "tėvas (= ojciec)",
+   "gimdytojas",
+   "papa"
+  ],
+  "note_lt": "lt nie ma neutralnej l.poj.; w l.poj. obejść: „suaugęs”, „mama ar tėtis”; prawnie „vienas iš tėvų”, „tėvai (globėjai)”; rola w UI: „Tėvai”",
+  "sk": "rodič",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "rodzic (pl)",
+   "starší",
+   "fotr"
+  ],
+  "note_sk": "mn. č. rodičia; pre dieťa radšej „mama alebo ocko“, „rodičia“; „rodič“ v nastaveniach a právnych textoch"
  },
  "adult": {
   "pl": "dorosły",
@@ -876,7 +2118,55 @@
    "grand",
    "majeur"
   ],
-  "note_fr": "épicène ; aussi dans les textes enfant (« Demande à un adulte ») – pas de distinction adult/grown-up en fr"
+  "note_fr": "épicène ; aussi dans les textes enfant (« Demande à un adulte ») – pas de distinction adult/grown-up en fr",
+  "sv": "vuxen",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "äldre",
+   "storfolk"
+  ],
+  "note_sv": "en vuxen, vuxna; naturligt även i barntexter (grown-up = samma ord på svenska)",
+  "da": "voksen",
+  "da_status": "approved",
+  "da_avoid": [
+   "myndig person"
+  ],
+  "note_da": "samme ord for adult og grown-up; barn: 'en voksen', 'de voksne derhjemme'; forælder: 'voksne i familien'",
+  "nb": "voksen",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "adult",
+   "myndig person"
+  ],
+  "note_nb": "«en voksen», «de voksne i familien»; naturlig også til barn – ingen egen grown-up-form",
+  "fi": "aikuinen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "täysi-ikäinen (poza prawnymi)",
+   "iso ihminen",
+   "isot"
+  ],
+  "note_fi": "też w tekstach do dziecka („Pyydä aikuista auttamaan”) – fi nie rozróżnia adult/grown-up",
+  "cs": "dospělý",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "dorostenec",
+   "starší"
+  ],
+  "note_cs": "do dziecka „někdo dospělý”, „dospělí v rodině”; cs nie ma rozróżnienia adult/grown-up",
+  "lt": "suaugęs",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "didelis žmogus"
+  ],
+  "note_lt": "do dziecka: „suaugusieji”, „kas nors iš suaugusiųjų”; brak rozróżnienia adult/grown-up; „šeimos suaugusieji” w ustawieniach",
+  "sk": "dospelý",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "starší (= senior)",
+   "veľký"
+  ],
+  "note_sk": "sk nerozlišuje adult/grown-up; v detských textoch „niekto dospelý“, „dospelí“, „mama alebo ocko“"
  },
  "child": {
   "pl": "dziecko",
@@ -921,7 +2211,65 @@
    "kid",
    "bambin"
   ],
-  "note_fr": "épicène (un/une enfant) ; pluriel enfants ; onglet « Enfants »"
+  "note_fr": "épicène (un/une enfant) ; pluriel enfants ; onglet « Enfants »",
+  "sv": "barn",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "unge",
+   "kid",
+   "ungdom"
+  ],
+  "note_sv": "ett barn, barnen",
+  "da": "barn",
+  "da_status": "approved",
+  "da_avoid": [
+   "unge",
+   "knægt",
+   "pige/dreng (generisk)"
+  ],
+  "note_da": "et barn, børn, 'dit barn' (ikke norsk 'barnet ditt')",
+  "nb": "barn",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "unge",
+   "kid",
+   "gutt/jente (generisk)"
+  ],
+  "note_nb": "et barn, flere barn, barnet; «barnets telefon»",
+  "fi": "lapsi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kersa",
+   "skidi",
+   "muksu",
+   "penska",
+   "kakara",
+   "lapsonen"
+  ],
+  "note_fi": "l.mn. lapset; zakładka „Lapset” (6)",
+  "cs": "dítě / děti",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "dítko",
+   "děcko",
+   "decko"
+  ],
+  "note_cs": "nijakie; neutralnie, bez „chlapec/holka”, gdy rodzaj nieznany",
+  "lt": "vaikas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "vaikelis (infantylne)",
+   "mažylis"
+  ],
+  "note_lt": "l.mn. vaikai; zakładka „Vaikai”",
+  "sk": "dieťa",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "decko",
+   "děcko (čeština)",
+   "dzieci (pl)"
+  ],
+  "note_sk": "mn. č. deti; prídavné meno „detský“ („detský účet“)"
  },
  "today": {
   "pl": "Dziś",
@@ -951,7 +2299,58 @@
    "Ce jour",
    "Tableau de bord"
   ],
-  "note_fr": "onglet et écran principal ; 11 car. > max 10 de l’onglet → à décider : relever max à 11, sinon « Jour » (paire avec « Semaine ») ; apostrophe U+2019"
+  "note_fr": "onglet et écran principal ; 11 car. > max 10 de l’onglet → à décider : relever max à 11, sinon « Jour » (paire avec « Semaine ») ; apostrophe U+2019",
+  "sv": "I dag",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "Idag (i flikar/rubriker)",
+   "Nu"
+  ],
+  "note_sv": "huvudskärmen; Språkrådet och finlandssvensk norm rekommenderar ”i dag”; mitt i mening: ”i dag”",
+  "da": "I dag",
+  "da_status": "approved",
+  "da_avoid": [
+   "Idag",
+   "Dagen"
+  ],
+  "note_da": "to ord; fanen 'I dag'",
+  "nb": "I dag",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "Idag",
+   "Dagens"
+  ],
+  "note_nb": "fane og skjerm; to ord, stor I bare først i etikett",
+  "fi": "Tänään",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "Tämä päivä",
+   "Päivän yhteenveto",
+   "Tänäinen"
+  ],
+  "note_fi": "zakładka i ekran główny (6)",
+  "cs": "Dnes",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "Dneska",
+   "Dnešek"
+  ],
+  "note_cs": "zakładka i nagłówek głównego ekranu",
+  "lt": "Šiandien",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "Šiandiena",
+   "Dabar"
+  ],
+  "note_lt": "zakładka i ekran główny (8 zn.)",
+  "sk": "Dnes",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "Dneska",
+   "Dnešok",
+   "Dziś (pl)"
+  ],
+  "note_sk": "záložka a hlavná obrazovka"
  },
  "invite_code": {
   "pl": "kod",
@@ -988,7 +2387,58 @@
    "mot de passe",
    "code d’invitation (sauf si clarté nécessaire)"
   ],
-  "note_fr": "« code à 6 chiffres » ou « code QR »"
+  "note_fr": "« code à 6 chiffres » ou « code QR »",
+  "sv": "kod",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "inbjudningskod (i korta etiketter)",
+   "pinkod",
+   "lösenord"
+  ],
+  "note_sv": "engångskod (6 siffror) eller QR-kod; ”6-siffrig kod” formellt, ”6 siffror” för barn",
+  "da": "kode",
+  "da_status": "approved",
+  "da_avoid": [
+   "pinkode",
+   "adgangskode"
+  ],
+  "note_da": "6-cifret kode eller QR-kode; barnets knap: 'Kode fra mor eller far'",
+  "nb": "kode",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "passord",
+   "pin (om invitasjonskode)"
+  ],
+  "note_nb": "«6-sifret kode», «QR-kode»; knapp «Kode fra en voksen»",
+  "fi": "koodi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "PIN",
+   "salasana",
+   "tunnus",
+   "kutsukoodi (poza potrzebą jasności)"
+  ],
+  "note_fi": "„6-numeroinen koodi” albo „QR-koodi” (z łącznikiem)",
+  "cs": "kód",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "kod",
+   "heslo"
+  ],
+  "note_cs": "„6místný kód” (rodzic), „6 číslic” (dziecko); „QR kód”",
+  "lt": "kodas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "kodas nuo … (kalka „od”)"
+  ],
+  "note_lt": "„6 skaitmenų kodas”, „QR kodas”; „Turiu kodą iš tėvų”",
+  "sk": "kód",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "kod (pl)",
+   "heslo"
+  ],
+  "note_sk": "jednorazový 6-ciferný kód alebo QR kód (bez spojovníka: „QR kód“)"
  },
  "device": {
   "pl": "urządzenie",
@@ -1026,7 +2476,61 @@
    "dispositif",
    "machine"
   ],
-  "note_fr": "dans les textes enfant : « téléphone », « tablette » (jamais portable/cellulaire/natel)"
+  "note_fr": "dans les textes enfant : « téléphone », « tablette » (jamais portable/cellulaire/natel)",
+  "sv": "enhet",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "apparat",
+   "manick"
+  ],
+  "note_sv": "i föräldertexter; till barnet ”telefon” eller ”surfplatta”",
+  "da": "enhed",
+  "da_status": "approved",
+  "da_avoid": [
+   "apparat",
+   "telefon (generisk)"
+  ],
+  "note_da": "'telefon/mobil' kun når det reelt er en telefon",
+  "nb": "enhet",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "apparat",
+   "dings",
+   "device"
+  ],
+  "note_nb": "i foreldretekster; til barnet «telefon» eller «nettbrett»",
+  "fi": "laite",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "vehje",
+   "masiina",
+   "device",
+   "kapine"
+  ],
+  "note_fi": "w tekstach do dziecka „puhelin”, „tabletti”; „kännykkä” tylko w tekstach dziecka, nie formalnie",
+  "cs": "zařízení",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "přístroj",
+   "aparát"
+  ],
+  "note_cs": "w tekstach rodzica; do dziecka „telefon” / „tablet”",
+  "lt": "įrenginys",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "prietaisas (= sprzęt AGD)",
+   "aparatas",
+   "devaisas"
+  ],
+  "note_lt": "w tekstach do dziecka „telefonas”",
+  "sk": "zariadenie",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "prístroj",
+   "aparát",
+   "urządzenie (pl)"
+  ],
+  "note_sk": "v textoch pre rodiča; dieťaťu „telefón“ alebo „tablet“"
  },
  "profile": {
   "pl": "profil",
@@ -1051,7 +2555,36 @@
   "fr_avoid": [
    "compte (autre notion)"
   ],
-  "note_fr": "le profil (masc.)"
+  "note_fr": "le profil (masc.)",
+  "sv": "profil",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "konto (om profilen)"
+  ],
+  "note_sv": "en profil, profilen",
+  "da": "profil",
+  "da_status": "approved",
+  "note_da": "en profil",
+  "nb": "profil",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "konto (annet begrep)"
+  ],
+  "note_nb": "profilen",
+  "fi": "profiili",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "tili (inny termin – konto)"
+  ],
+  "note_fi": "profiili, profiilit",
+  "cs": "profil",
+  "cs_status": "approved",
+  "lt": "profilis",
+  "lt_status": "approved",
+  "note_lt": "r. męski: „tavo profilis”",
+  "sk": "profil",
+  "sk_status": "approved",
+  "note_sk": "mn. č. profily"
  },
  "collection": {
   "pl": "kolekcja",
@@ -1076,7 +2609,48 @@
   "fr_avoid": [
    "recueil"
   ],
-  "note_fr": "« ma collection » ; verbe « collectionner »"
+  "note_fr": "« ma collection » ; verbe « collectionner »",
+  "sv": "samling",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "kollektion"
+  ],
+  "note_sv": "en samling, samlingen",
+  "da": "samling",
+  "da_status": "approved",
+  "da_avoid": [
+   "kollektion"
+  ],
+  "note_da": "'din samling'",
+  "nb": "samling",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "kolleksjon"
+  ],
+  "note_nb": "«samlingen din»",
+  "fi": "kokoelma",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kollektio",
+   "keräily (jako rzeczownik)"
+  ],
+  "note_fi": "„oma kokoelma”, „kokoelmasi”; czasownik „kerätä”",
+  "cs": "sbírka",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "kolekce"
+  ],
+  "note_cs": "„sbírka samolepek”; „kolekce” = kolekcja mody",
+  "lt": "kolekcija",
+  "lt_status": "approved",
+  "note_lt": "„mano kolekcija”",
+  "sk": "zbierka",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "kolekcia (pri nálepkách)",
+   "kolekcja (pl)"
+  ],
+  "note_sk": "„tvoja zbierka nálepiek“ – tak hovoria zberatelia v SR"
  },
  "pass_late": {
   "pl": "zaliczyć / Zalicz",
@@ -1116,7 +2690,67 @@
    "passer",
    "approuver"
   ],
-  "note_fr": "accepter une déclaration en retard – VOLONTAIREMENT différent de approve ; bouton « Accepter », « Accepter pour {points} pts »"
+  "note_fr": "accepter une déclaration en retard – VOLONTAIREMENT différent de approve ; bouton « Accepter », « Accepter pour {points} pts »",
+  "sv": "godta",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "godkänna (= approve)",
+   "acceptera",
+   "räkna"
+  ],
+  "note_sv": "godta en inlämning efter tidsfristen; knapp: ”Godta för {points} p”; MEDVETET annat ord än approve",
+  "da": "tælle med",
+  "da_status": "approved",
+  "da_avoid": [
+   "godkende",
+   "acceptere",
+   "bestå"
+  ],
+  "note_da": "for sent indsendt: knap 'Tæl med' ('Tæl med for {points} point'); BEVIDST anderledes end approve",
+  "nb": "godta",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "godkjenne (reservert for approve)",
+   "bestått",
+   "telle med",
+   "godskrive"
+  ],
+  "note_nb": "godta innsending etter fristen: «Godta for {points} poeng», «Godtatt!»; BEVISST annet ord enn approve",
+  "fi": "kuitata",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "hyväksyä (zarezerwowane dla approve)",
+   "laskea",
+   "päästää läpi",
+   "vahvistaa"
+  ],
+  "note_fi": "przyjęcie zgłoszenia po terminie: przycisk „Kuittaa” (7), „Kuittaa tehdyksi”, stan „Kuitattu!”; CELOWO inne niż approve",
+  "cs": "uznat",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "započítat",
+   "zaplatit",
+   "přijmout",
+   "schválit"
+  ],
+  "note_cs": "przyjęcie po terminie: „Uznat”, „Uznat za {points} b.”, „Uznáno!”; CELOWO inne niż approve (schválit)",
+  "lt": "įskaityti",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "užskaityti",
+   "patvirtinti (to approve)",
+   "zaliczyti"
+  ],
+  "note_lt": "przyjęcie zgłoszenia po terminie; „Įskaityti už 20 tšk.”, „Įskaityta!”; CELOWO inne niż approve",
+  "sk": "uznať",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zaliczyť (neexistuje)",
+   "započítať (ok inde, nie ako tlačidlo)",
+   "schváliť (to je approve)",
+   "akceptovať"
+  ],
+  "note_sk": "prijatie úlohy po termíne – ZÁMERNE iné slovo než schváliť: tlačidlo „Uznať za {points} b.“, stav „Uznané!“"
  },
  "template_list": {
   "pl": "menu (lista szablonów misji)",
@@ -1156,7 +2790,62 @@
    "Catalogue",
    "Liste"
   ],
-  "note_fr": "onglet parent avec les modèles de missions (8 car.)"
+  "note_fr": "onglet parent avec les modèles de missions (8 car.)",
+  "sv": "Uppdrag",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "Meny",
+   "Mallar",
+   "Lista"
+  ],
+  "note_sv": "förälderns flik med uppdragsmallar",
+  "da": "Udfordringer (fane)",
+  "da_status": "approved",
+  "da_avoid": [
+   "menu",
+   "skabeloner",
+   "liste"
+  ],
+  "note_da": "forælderens fane med skabeloner; 12 tegn > max 10 – redaktør: hæv max til 12, ellers 'Opgaver' som eneste undtagelse",
+  "nb": "Oppdrag",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "Meny",
+   "Maler",
+   "Liste"
+  ],
+  "note_nb": "foreldrefanen med oppdragsmaler; samme ord som appnavnet",
+  "fi": "Tehtävät (välilehti)",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "Valikko",
+   "Pohjat (jako nazwa zakładki)",
+   "Luettelo",
+   "Katalogi"
+  ],
+  "note_fi": "zakładka rodzica z szablonami tehtävien (8); szablon = „tehtäväpohja”, „pohja”",
+  "cs": "Úkoly (zakładka)",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "Menu",
+   "Šablony"
+  ],
+  "note_cs": "zakładka rodzica z szablonami; to samo słowo co nazwa aplikacji",
+  "lt": "Užduotys (zakładka)",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "Meniu",
+   "Šablonai (jako zakładka)"
+  ],
+  "note_lt": "zakładka rodzica z szablonami (8 zn.); „šablonas” dopuszczalne w opisach",
+  "sk": "Úlohy (záložka)",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "menu",
+   "ponuka",
+   "šablóny (ako názov záložky)"
+  ],
+  "note_sk": "záložka rodiča so šablónami úloh; „Uložiť len do zoznamu“ namiesto „do menu“"
  },
  "schedule": {
   "pl": "seria (powtarzanie zadania)",
@@ -1195,7 +2884,62 @@
    "périodicité",
    "programme"
   ],
-  "note_fr": "attribution récurrente ; « Arrêter la répétition », « répétitions en cours », « se répète chaque lundi » ; « récurrence » acceptable dans les réglages ; JAMAIS streak"
+  "note_fr": "attribution récurrente ; « Arrêter la répétition », « répétitions en cours », « se répète chaque lundi » ; « récurrence » acceptable dans les réglages ; JAMAIS streak",
+  "sv": "upprepning",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "serie",
+   "schema",
+   "svit"
+  ],
+  "note_sv": "återkommande uppdrag; ”Sluta upprepa”, ”Upprepas varje måndag”; INTE streak",
+  "da": "gentagelse",
+  "da_status": "approved",
+  "da_avoid": [
+   "serie",
+   "plan",
+   "skema"
+  ],
+  "note_da": "tilbagevendende udfordring ('gentages hver mandag', 'Stop gentagelsen'); IKKE streak",
+  "nb": "gjentakelse",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "serie",
+   "rekke (= streak)",
+   "plan"
+  ],
+  "note_nb": "oppdrag som gjentas; «Gjentas hver uke», «Stopp gjentakelsen»; IKKE streak",
+  "fi": "toisto",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "putki",
+   "sarja (jako termin)",
+   "aikataulu (jako główny termin)",
+   "jakso"
+  ],
+  "note_fi": "cykliczne przypisanie: „Lopeta toisto”, „toistuva tehtävä”, „toistuu maanantaisin”, „Muuta toistoa (huomisesta)”; NIGDY streak",
+  "cs": "opakování",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "série",
+   "rozvrh"
+  ],
+  "note_cs": "cykliczne przypisanie: „Opakovat každý den”, „Zrušit opakování”; NIGDY „série”",
+  "lt": "kartojimas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "serija",
+   "tvarkaraštis (= rozkład jazdy/lekcji)"
+  ],
+  "note_lt": "powtarzanie zadania; „Keisti kartojimą (nuo rytojaus)”, „Baigti kartojimą”; NIE streak",
+  "sk": "opakovanie",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "séria (to je streak)",
+   "rozvrh",
+   "harmonogram"
+  ],
+  "note_sk": "cyklické zadanie úlohy: „Zrušiť opakovanie“, „opakuje sa každý pondelok“"
  },
  "shield": {
   "pl": "tarcza",
@@ -1228,7 +2972,54 @@
    "écu",
    "gel de série"
   ],
-  "note_fr": "« Le bouclier a sauvé ta série ! » (masc.)"
+  "note_fr": "« Le bouclier a sauvé ta série ! » (masc.)",
+  "sv": "sköld",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "skydd",
+   "försvar"
+  ],
+  "note_sv": "räddar sviten en dag; ”Skölden räddade din svit!”",
+  "da": "skjold",
+  "da_status": "approved",
+  "da_avoid": [
+   "beskyttelse"
+  ],
+  "note_da": "et skjold; 'Skjoldet reddede din serie!'",
+  "nb": "skjold",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "vern",
+   "beskyttelse"
+  ],
+  "note_nb": "skjoldet; «Skjoldet reddet rekken din!»",
+  "fi": "kilpi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "suoja (jako termin)",
+   "suojus",
+   "suojakilpi (poza wolnym miejscem)"
+  ],
+  "note_fi": "„Kilpi pelasti putkesi!”; kilpi, kilven, kilpiä",
+  "cs": "štít",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "ochrana"
+  ],
+  "note_cs": "„Štít zachránil tvoji sérii!”",
+  "lt": "skydas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "skydelis (= panel, „valdymo skydelis”)"
+  ],
+  "note_lt": "„Skydas išgelbėjo tavo seriją!”",
+  "sk": "štít",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "ochrana",
+   "tarcza (pl)"
+  ],
+  "note_sk": "„Štít zachránil tvoju sériu!“"
  },
  "_forbidden": {
   "en": [
@@ -1290,6 +3081,124 @@
    "\\bstickers?\\b",
    "\\bstreaks?\\b",
    "\\bboosters?\\b"
+  ],
+  "sv": [
+   "syssl(a|an|or|orna)\\b",
+   "hush[åa]llsarbet",
+   "\\bhemarbet",
+   "hush[åa]llsuppgift",
+   "\\bhemuppgift",
+   "\\bplikt(en|er|erna)?\\b",
+   "l[äa]x(a|an|or|orna|hj[äa]lp)\\b",
+   "\\bg[öo]rom[åa]l",
+   "\\bm[åa]sten(a)?\\b",
+   "st[äa]dschema",
+   "st[äa]dlist"
+  ],
+  "da": [
+   "\\bpligt(en|er|erne)?\\b",
+   "\\bhuslig(e)?\\s+(pligt|opgave|gøremål|arbejde)\\w*",
+   "\\bhusarbejde\\w*",
+   "\\bhusholdnings(opgave|arbejde|pligt)\\w*",
+   "\\btjans(e|en|er|erne)?\\b",
+   "\\blektie(r|rne)?\\b",
+   "\\brengøringsplan\\w*",
+   "\\bpoints\\b(?!\\})",
+   "\\bstreaks?\\b",
+   "\\bboosters?\\b"
+  ],
+  "nb": [
+   "\\bgjøremål",
+   "\\bhusarbeid",
+   "\\bhusstell",
+   "\\bhus(holdnings)?oppgave",
+   "\\bhjemmeoppgave",
+   "\\barbeidsoppgave",
+   "\\bhusplikt",
+   "\\bplikt(er|ene|en)?\\b",
+   "\\blekse(r|ne|n)?\\b",
+   "\\bstreaks?\\b",
+   "\\bstickers?\\b",
+   "\\bboosters?\\b",
+   "\\bklisterm[æä]rk",
+   "\\bopgave",
+   "\\buppdrag",
+   "\\bindstilling",
+   "\\binställning",
+   "\\b(mig|dig|hvad|efter|och|inte|också)\\b",
+   "\\b(ikkje|kva|berre|eg)\\b"
+  ],
+  "fi": [
+   "\\bkotit(yö|ö)\\w*",
+   "\\btaloust(yö|ö)\\w*",
+   "askare\\w*",
+   "velvollisuu\\w*",
+   "velvollisuuk\\w*",
+   "kotitehtäv\\w*",
+   "\\bläksy\\w*",
+   "kotihomm\\w*",
+   "siivousvuor\\w*",
+   "\\bduun\\w*",
+   "\\bmissio\\w*",
+   "\\bsti(ck|kk)er\\w*",
+   "\\bstreak\\w*",
+   "\\bboosteri?\\w*"
+  ],
+  "cs": [
+   "(?<!právní )(?<!právních )(?<!zákonné )(?<!zákonných )(?<!zákonnou )(?<!právní )\\bpovinnost\\w*",
+   "\\bdomác\\w*\\s+(úkol|pr[aá]c|povinnost)\\w*",
+   "\\bpr[aá]c\\w*\\s+(v\\s+domácnosti|kolem\\s+domu|okolo\\s+domu)\\b",
+   "\\bpomoc\\w*\\s+v\\s+domácnosti\\b",
+   "\\búkolníč\\w*",
+   "\\bmak(at|ám|áš|á|áme|áte|ají)\\b",
+   "\\bdřin\\w*",
+   "\\bsklep\\w*",
+   "\\bpunkt\\w*",
+   "\\bkont(o|a|u|em|ech)\\b",
+   "\\bšuk\\w*",
+   "\\bnálep\\w*",
+   "\\bzadání\\b"
+  ],
+  "lt": [
+   "\\bpareig(a|os|ai|ą|oje|ų|oms|omis|ose)\\b",
+   "(?<!teisinė )(?<!teisinės )(?<!teisinę )(?<!teisine )(?<!teisinei )(?<!teisinėje )\\bprievol\\w*",
+   "\\bnamų\\s+(ruoš|darb|ūkio\\s+darb|užduot)\\w*",
+   "\\bbuities\\s+darb\\w*",
+   "\\bruošos\\s+darb\\w*",
+   "\\bnaklejk\\w*",
+   "\\bkopilk\\w*",
+   "\\bočk(ai|ų|us|ams)\\b",
+   "\\bmagazin\\w*",
+   "\\bužskait\\w*",
+   "\\bpilnai\\b",
+   "\\bsekant(is|i|į|ys|ieji|ą)\\b",
+   "\\bstiker\\w*",
+   "\\bbonus\\w*",
+   "\\bakaunt\\w*",
+   "\\baplikacij\\w*",
+   "\\bprisilogin\\w*|\\bužsilogin\\w*|\\batsilogin\\w*"
+  ],
+  "sk": [
+   "(?<!zákonnej )(?<!zákonná )(?<!zákonnú )(?<!zákonných )(?<!zmluvnej )\\bpovinnos\\w*",
+   "\\bdomác\\w*\\s+(práce|prác|úloh|povinnos|robot|činnos)\\w*",
+   "\\b(práce|prác\\w*|úloh\\w*|robot\\w*|povinnos\\w*)\\s+(v|okolo|po)\\s+(domácnost|dom)\\w*",
+   "\\bupratovacie\\s+úloh\\w*",
+   "\\bzadani[eaou]\\w*",
+   "\\btlačítk\\w*",
+   "\\bkasičk\\w*",
+   "\\bzdarma\\b",
+   "\\bnaviac\\b",
+   "\\bjedná\\s+sa\\b",
+   "\\bužívateľ\\w*",
+   "\\bdoporuč\\w*",
+   "\\bohľadne\\b",
+   "\\bkľud\\w*",
+   "\\bbehom\\b",
+   "\\bzrovna\\b",
+   "\\bsklep\\w*",
+   "\\bšuk\\w*",
+   "\\briedk\\w*\\s+(nálep|avatar|rámč)\\w*",
+   "\\bdane\\s+osobn\\w*"
   ]
  }
 }

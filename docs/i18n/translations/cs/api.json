@@ -1,0 +1,510 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "{count} nové oznámení",
+   "few": "{count} nová oznámení",
+   "many": "{count} nového oznámení",
+   "other": "{count} nových oznámení"
+  }
+ },
+ "notify.digest_body_more": {
+  "text": "{titles} a další"
+ },
+ "notify.task_new_title": {
+  "text": "Nový úkol"
+ },
+ "notify.report_title": {
+  "text": "{name}: hotovo!"
+ },
+ "notify.report_body": {
+  "text": "{title}. Zkontrolujte a schvalte."
+ },
+ "notify.approved_title": {
+  "text": "Schváleno! +{points} b."
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · máš novou samolepku!"
+ },
+ "notify.rejected_title": {
+  "text": "Vráceno k opravě: {title}"
+ },
+ "notify.rejected_body_default": {
+  "text": "Máma nebo táta prosí o opravu. Zkus to ještě jednou."
+ },
+ "notify.reward_title": {
+  "text": "{name} si vybírá odměnu"
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} b.). Označte, až ji předáte."
+ },
+ "notify.bonus_title": {
+  "text": "Bonus! +{amount} b."
+ },
+ "notify.bonus_body": {
+  "text": "Za co: {reason}"
+ },
+ "notify.reminder_title": {
+  "text": "Dnešní úkoly"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Zbývá ti jeden úkol. Zvládneš to!",
+   "few": "Zbývají ti {count} úkoly. Zvládneš to!",
+   "many": "Zbývá ti {count} úkolu. Zvládneš to!",
+   "other": "Zbývá ti {count} úkolů. Zvládneš to!"
+  }
+ },
+ "api_err.date_in_past": {
+  "text": "Úkol nelze přidat na uplynulý den. Přidejte ho na dnešek."
+ },
+ "api_err.task_has_history": {
+  "text": "Tento úkol už je splněný, takže ho nelze změnit. Aktualizujte aplikaci, abyste ho mohli zadat znovu."
+ },
+ "api_err.invite_invalid": {
+  "text": "Kód nefunguje – možná vypršel. Popros rodiče o nový kód a zkus to znovu."
+ },
+ "api_err.invite_expired": {
+  "text": "Tento kód vypršel nebo už byl použit – popros rodiče o nový."
+ },
+ "api_err.points_too_high": {
+  "text": "Můžete dát nejvýš tolik bodů, kolik má úkol."
+ },
+ "api_err.feature_disabled": {
+  "text": "Vlastní balíčky samolepek jsou v bezplatné verzi vypnuté. Dříve přidané balíčky fungují dál."
+ },
+ "api_err.move_to_today": {
+  "text": "Abyste mohli úkol uznat po termínu, přesuňte ho na dnešek."
+ },
+ "api_err.move_to_today_future": {
+  "text": "Abyste mohli tento úkol uznat, přesuňte ho na dnešek."
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Kód pro změnu hesla"
+ },
+ "email_reset.intro": {
+  "text": "Někdo požádal o změnu hesla k účtu v aplikaci {app_name} (rodinné úkoly a odměny)."
+ },
+ "email_reset.code_line": {
+  "text": "Váš kód: {code}"
+ },
+ "email_reset.validity": {
+  "text": "Kód platí 15 minut."
+ },
+ "email_reset.not_you": {
+  "text": "Pokud jste to nebyli vy, tuto zprávu ignorujte."
+ },
+ "email_reset.reply_footer": {
+  "text": "Odpovědi na tento e-mail dostane autor aplikace {app_name}."
+ },
+ "api_label.ledger_bonus": {
+  "text": "Bonus od rodiče: {note}"
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Úkol"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Bonus: všechny samolepky posbírány"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Bonus za sérii"
+ },
+ "api_label.ledger_shop": {
+  "text": "Obchod: {item}"
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "předmět"
+ },
+ "api_label.ledger_reward": {
+  "text": "Odměna: {reward}"
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "Do pokladničky"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "Z pokladničky"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Bonus za šetření"
+ },
+ "api_label.ledger_refund": {
+  "text": "Vráceno: {reward}"
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Ikony úkolů a odměn (vestavěné)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, licence MIT"
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}"
+ },
+ "page_privacy.html_title": {
+  "text": "Zásady ochrany osobních údajů"
+ },
+ "page_privacy.title": {
+  "text": "Zásady ochrany osobních údajů aplikace {app_name}"
+ },
+ "page_privacy.updated": {
+  "text": "Poslední změna: {updated_date}"
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>Ve zkratce:</strong> shromažďujeme jen to, co je potřeba, aby aplikace v rodině fungovala. Děti nezadávají e-mail, heslo ani skutečné jméno. Nejsou tu žádné reklamy, analytika ani sledování. Údaje neprodáváme a nikomu je nezpřístupňujeme, kromě firem, které aplikaci technicky provozují."
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Kdo za údaje odpovídá"
+ },
+ "page_privacy.s1_p1": {
+  "text": "Správcem osobních údajů je {controller}. Kontakt ve všech záležitostech týkajících se údajů: <a href=\"mailto:{contact_email}\">{contact_email}</a>."
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. Jaké údaje shromažďujeme a proč"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Údaje"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "Koho se týkají"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Proč"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "E-mailová adresa a heslo (ukládáme jen otisk hesla PBKDF2, nikdy heslo samotné)"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "dospělí"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "přihlášení, obnovení zapomenutého hesla"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Jméno dospělého, název rodiny"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "dospělí"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "zobrazení členům rodiny v aplikaci"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Jméno dítěte zvolené v aplikaci (může to být přezdívka; prosíme, nezadávejte příjmení)"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "děti"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "zobrazení členům rodiny v aplikaci"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Profilová fotka (nepovinná, v telefonu zmenšená na 256 pixelů)"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "jen dospělí"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "profilový obrázek viditelný pro rodinu"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Zvolený avatar a rámeček (hotové obrázky z aplikace)"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "všichni"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "profilový obrázek viditelný pro rodinu"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Úkoly, hlášení o jejich splnění, schválení, komentáře rodičů, body, samolepky, odměny a jejich předání"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "rodina"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "fungování aplikace"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Obrázky, které rodič přidal do vlastních balíčků samolepek"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "dospělí"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "samolepky a odměny v rodině"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Nastavení: časové pásmo, doba klidu, čas připomenutí, vzhled aplikace"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "rodina"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "fungování aplikace"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Token push oznámení (Firebase Cloud Messaging) a číslo verze aplikace"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "všichni"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "zasílání oznámení o úkolech a odměnách"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Identifikátor relace (náhodný, ukládáme jen jeho otisk)"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "všichni"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "udržení přihlášení"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "IP adresa"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "všichni"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "ochrana proti hádání hesel a kódů (počítadla pokusů se mažou po 15–60 minutách) a technické záznamy serveru (několik dní)"
+ },
+ "page_privacy.s2_p1": {
+  "text": "Neshromažďujeme polohu, kontakty, telefonní číslo, reklamní identifikátor ani údaje o používání jiných aplikací. Aplikace neobsahuje reklamy ani analytické nástroje."
+ },
+ "page_privacy.s2_p2": {
+  "text": "QR kód pro připojení naskenuje čtečka Google (Google ML Kit / služby Google Play) přímo v telefonu; aplikace nezíská přístup k fotoaparátu ani k jeho snímkům."
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Děti"
+ },
+ "page_privacy.s3_item1": {
+  "text": "Profil dítěte zakládá a spravuje rodič nebo opatrovník. Dítě se připojí jednorázovým QR kódem nebo 6 číslicemi od dospělého; souhlas a dohled jsou na rodiči."
+ },
+ "page_privacy.s3_item2": {
+  "text": "Od dítěte neshromažďujeme e-mail, heslo, příjmení, datum narození ani polohu. Dítě si volí jen jméno (může to být přezdívka) a avatar a rámeček z hotových obrázků v aplikaci. Děti nemohou přidávat fotky."
+ },
+ "page_privacy.s3_item3": {
+  "text": "Údaje dítěte vidí jen jeho rodina v aplikaci. Nejsou veřejné a nedostanou se k nikomu dalšímu."
+ },
+ "page_privacy.s3_item4": {
+  "text": "Rodič může kdykoli změnit jméno dítěte nebo smazat jeho profil se všemi údaji (Nastavení → dítě → Odebrat z rodiny)."
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Právní základ (GDPR)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Plnění smlouvy, tedy poskytování služby, kterou používáte (čl. 6 odst. 1 písm. b) GDPR): účet, rodina, úkoly, oznámení."
+ },
+ "page_privacy.s4_item2": {
+  "text": "Oprávněný zájem (čl. 6 odst. 1 písm. f) GDPR): bezpečnost, ochrana před zneužitím, technické záznamy."
+ },
+ "page_privacy.s4_item3": {
+  "text": "Údaje dítěte zpracováváme na žádost a pod dohledem rodiče nebo zákonného zástupce, který zakládá jeho profil."
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Kde jsou údaje uloženy a kdo je zpracovává"
+ },
+ "page_privacy.s5_p1": {
+  "text": "Údaje neprodáváme a nepředáváme je jiným firmám pro marketingové účely. Využíváme jen poskytovatele, kteří pro nás aplikaci technicky provozují:"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: server aplikace, databáze a soubory (Cloudflare Workers, D1, R2). Databáze a soubory jsou uloženy v Evropě (region západní Evropa). Cloudflare také odesílá e-maily s kódem pro změnu hesla (Cloudflare Email Sending)."
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: doručování push oznámení do telefonu. Oznámení obsahuje krátký text, např. název úkolu a jméno osoby."
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit / služby Google Play</strong>: čtečka QR kódů běžící v telefonu."
+ },
+ "page_privacy.s5_p2": {
+  "text": "Pokud poskytovatel zpracovává údaje mimo Evropský hospodářský prostor, děje se tak na základě standardních smluvních doložek nebo rozhodnutí Evropské komise o odpovídající úrovni ochrany."
+ },
+ "page_privacy.s5_p3": {
+  "text": "Spojení se serverem je šifrované (HTTPS). Fotky a obrázky jsou dostupné jen přes podepsané odkazy platné nejvýše 48 hodin."
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. Jak dlouho údaje uchováváme"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Údaje účtu a rodiny: dokud účet existuje. Po smazání účtu nebo rodiny se údaje okamžitě vymažou, včetně fotek."
+ },
+ "page_privacy.s6_item2": {
+  "text": "Kódy pozvánek a kódy pro změnu hesla: platí 15 minut, pak jsou nepoužitelné."
+ },
+ "page_privacy.s6_item3": {
+  "text": "Počítadla pokusů o přihlášení (s IP adresou nebo e-mailem): od 15 minut do 1 hodiny."
+ },
+ "page_privacy.s6_item4": {
+  "text": "Technické záznamy serveru u Cloudflare: několik dní."
+ },
+ "page_privacy.s6_item5": {
+  "text": "Tokeny oznámení: do odhlášení, smazání účtu nebo zneplatnění tokenu ze strany Googlu."
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Smazání účtu"
+ },
+ "page_privacy.s7_p1": {
+  "text": "Účet můžete smazat v aplikaci: Nastavení → Účet → Smazat účet. Správce rodiny může nejdřív předat roli správce jinému dospělému a smazat jen svůj účet, nebo smazat celou rodinu se všemi údaji. Můžete také napsat na <a href=\"mailto:{contact_email}\">{contact_email}</a> z e-mailové adresy účtu. Podrobnosti: <a href=\"/delete-account\">jak smazat účet</a>."
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Vaše práva"
+ },
+ "page_privacy.s8_p1": {
+  "text": "Máte právo na přístup ke svým údajům, jejich opravu, výmaz, omezení zpracování, přenositelnost a právo vznést námitku. Za dítě tato práva uplatňuje rodič nebo opatrovník. Většinu změn provedete sami v aplikaci; v ostatních záležitostech napište na <a href=\"mailto:{contact_email}\">{contact_email}</a>, odpovíme do 30 dnů."
+ },
+ "page_privacy.s8_p2": {
+  "text": "Máte také právo podat stížnost u dozorového úřadu: Prezes Urzędu Ochrony Danych Osobowych (UODO – předseda polského Úřadu pro ochranu osobních údajů), ul. Stawki 2, 00-193 Varšava, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>."
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Změny"
+ },
+ "page_privacy.s9_p1": {
+  "text": "O důležitých změnách těchto zásad vás budeme informovat v aplikaci. Datum poslední změny je uvedeno nahoře na stránce."
+ },
+ "page_delete.html_title": {
+  "text": "Smazání účtu"
+ },
+ "page_delete.title": {
+  "text": "Jak smazat účet v aplikaci {app_name}"
+ },
+ "page_delete.subtitle": {
+  "text": "Aplikace {app_name}, {controller}"
+ },
+ "page_delete.in_app_heading": {
+  "text": "V aplikaci (okamžitě)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Přihlaste se jako dospělý."
+ },
+ "page_delete.in_app_item2": {
+  "text": "Otevřete <strong>Nastavení</strong> a sjeďte do sekce <strong>Účet</strong>."
+ },
+ "page_delete.in_app_item3": {
+  "text": "Klepněte na <strong>Smazat účet</strong>."
+ },
+ "page_delete.in_app_item4": {
+  "text": "Zadejte své heslo a potvrďte."
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Správce rodiny</strong> (dospělý, který rodinu založil, nebo ten, komu byla tato role předána): pokud jsou v rodině další dospělí, zvolte <strong>Předat roli správce a smazat jen můj účet</strong> a vyberte nového správce; rodina zůstane. Můžete také zvolit <strong>Smazat celou rodinu</strong>. Pokud v rodině není jiný dospělý, můžete smazat jen celou rodinu. Roli lze předat i bez smazání účtu: <strong>Nastavení → Rodiče a další dospělí → Předat roli správce</strong>."
+ },
+ "page_delete.in_app_p2": {
+  "text": "Profil dítěte maže správce rodiny: <strong>Nastavení → klepněte na dítě → Odebrat z rodiny</strong>. Děti nemají vlastní účet s e-mailem."
+ },
+ "page_delete.by_email_heading": {
+  "text": "E-mailem (do 30 dnů)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "Pokud nemáte přístup k aplikaci, napište na <a href=\"mailto:{contact_email}?subject=Smaz%C3%A1n%C3%AD%20%C3%BA%C4%8Dtu\">{contact_email}</a> z e-mailové adresy, kterou používáte k přihlášení, a požádejte o smazání účtu (nebo celé rodiny, pokud jste její správce). Údaje smažeme do 30 dnů a potvrdíme vám to e-mailem."
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "Co se smaže"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>Účet dospělého:</strong> e-mail, otisk hesla, jméno, profilová fotka, relace, tokeny oznámení, kódy pozvánek a kódy pro změnu hesla. Úkoly, které tato osoba vytvořila, zůstanou v rodině (přejdou na správce rodiny – případně na nového, pokud mazající osoba roli předala), bez jejích údajů."
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Celá rodina (správce):</strong> všichni členové a jejich údaje, úkoly, hlášení o splnění, body, samolepky, odměny, vlastní balíčky samolepek, všechny fotky a obrázky, nastavení rodiny."
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Profil dítěte:</strong> jméno, avatar a rámečky, body, samolepky, historie úkolů a odměn, relace a tokeny oznámení."
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "Smazání v aplikaci je okamžité a nevratné. Kopie smazaných údajů neuchováváme. Krátkodobé technické záznamy serveru (IP adresa, čas požadavku) samy zmizí po několika dnech."
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Zásady ochrany osobních údajů</a>"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Smazání účtu"
+ },
+ "tester_email.subject": {
+  "text": "Nová verze aplikace {app_name} ({version}) je tu!"
+ },
+ "tester_email.header_tagline": {
+  "text": "rodinné mise · verze {version}"
+ },
+ "tester_email.greeting": {
+  "text": "Dobrý den!"
+ },
+ "tester_email.intro_html": {
+  "text": "Je tu nová verze aplikace {app_name}. Děkujeme, že ji testujete s námi!"
+ },
+ "tester_email.intro_text": {
+  "text": "Je tu nová verze aplikace {app_name} ({version}). Děkujeme, že ji testujete s námi!"
+ },
+ "tester_email.whats_new_heading": {
+  "text": "Co je nového"
+ },
+ "tester_email.parents_heading": {
+  "text": "Pro rodiče"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "Ještě netestujete?"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Připojte se a nainstalujte si aplikaci z Google Play – pod stejným účtem Google, na který vám přišel tento e-mail."
+ },
+ "tester_email.parents_join_text": {
+  "text": "Ještě netestujete? Připojte se tady (pod stejným účtem Google, na který vám přišel tento e-mail):"
+ },
+ "tester_email.join_button": {
+  "text": "Připojit se k testování"
+ },
+ "tester_email.pending_review": {
+  "text": "Google tuto verzi ještě kontroluje. K testování se můžete připojit už teď, a pokud Google Play ukáže, že aplikace není dostupná, zkuste to znovu za pár hodin."
+ },
+ "tester_email.parents_already_heading": {
+  "text": "Už testujete?"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Aktualizujte aplikaci v Google Play."
+ },
+ "tester_email.parents_update_text": {
+  "text": "Už testujete? Aktualizujte aplikaci v Google Play:"
+ },
+ "tester_email.store_button": {
+  "text": "Otevřít v Google Play"
+ },
+ "tester_email.kids_heading": {
+  "text": "Pro děti"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play nedovoluje dětem (účtům Google nezletilých) připojit se k testování. Po dobu testování může dítě používat aplikaci {app_name} jedním ze dvou způsobů:"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Dítě nemá vlastní telefon"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Použijte aplikaci z Google Play v telefonu rodiče: v Nastavení zvolte „Přepnout na účet dítěte“ a podejte telefon dítěti. Návrat do účtu rodiče odemknete otiskem prstu, PINem nebo gestem, stejně jako samotný telefon."
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Dítě nemá vlastní telefon: použijte aplikaci z Google Play v telefonu rodiče. V Nastavení zvolte „Přepnout na účet dítěte“ a podejte telefon dítěti. Návrat do účtu rodiče odemknete otiskem prstu, PINem nebo gestem, stejně jako samotný telefon."
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Dítě má vlastní telefon"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Nainstalujte do něj aplikaci z tohoto odkazu. Android se zeptá na povolení instalace mimo obchod a další verze už si aplikace stáhne sama."
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Dítě má vlastní telefon: nainstalujte do něj aplikaci z tohoto odkazu (Android se zeptá na povolení instalace mimo obchod, další verze si aplikace stáhne sama):"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Stáhnout do telefonu dítěte"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "Po oficiálním vydání bude aplikace {app_name} v Google Play dostupná i v telefonech dětí."
+ },
+ "tester_email.feedback_html": {
+  "text": "Něco nefunguje nebo máte nápad? Odpovězte na tento e-mail, čteme všechno."
+ },
+ "tester_email.feedback_text": {
+  "text": "Něco nefunguje nebo máte nápad? Stačí odpovědět na tento e-mail."
+ },
+ "tester_email.signoff": {
+  "text": "Srdečně zdravíme celou rodinu!"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "Jste na seznamu testerů aplikace {app_name}. Už nechcete testovat? Odpovězte „odhlásit“."
+ }
+}
