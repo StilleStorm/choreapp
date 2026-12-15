@@ -1,0 +1,81 @@
+{
+ "notify.digest_title": {
+  "verdict": "change",
+  "proposed": {
+   "one": "{count} notification en attente",
+   "many": "{count} de notifications en attente",
+   "other": "{count} notifications en attente"
+  },
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "notify.reward_title": {
+  "verdict": "change",
+  "proposed": "{name} a choisi une récompense",
+  "reason": "l’événement est passé ; le présent sonne comme un direct"
+ },
+ "notify.rejected_body_default": {
+  "verdict": "change",
+  "proposed": "Papa ou maman te demande de la refaire. Encore un petit effort !",
+  "reason": "« un parent » au singulier sonne administratif ; carte : « un adulte », « papa ou maman » ; ton encourageant de la carte"
+ },
+ "api_err.invite_invalid": {
+  "verdict": "change",
+  "proposed": "Le code ne marche pas – il a peut-être expiré. Demande un nouveau code à un adulte de la famille et réessaie.",
+  "reason": "« un parent » au singulier sonne administratif ; carte : « un adulte », « papa ou maman » ; cohérent avec err.invite_invalid"
+ },
+ "api_err.invite_expired": {
+  "verdict": "change",
+  "proposed": "Ce code a expiré ou a déjà servi – demande un nouveau code à un adulte de la famille.",
+  "reason": "« un parent » au singulier sonne administratif ; carte : « un adulte », « papa ou maman »"
+ },
+ "api_err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Pas plus de points que la mission n’en rapporte.",
+  "reason": "« Pas plus que les points de la mission » est bancal"
+ },
+ "api_err.date_in_past": {
+  "verdict": "change",
+  "proposed": "Impossible d’ajouter une mission à une date passée. Ajoutez-la pour aujourd’hui.",
+  "reason": "« sur un jour passé » = calque ; « à une date passée » est l’usage"
+ },
+ "api_err.move_to_today_future": {
+  "verdict": "change",
+  "proposed": "Pour marquer cette mission comme faite, déplacez-la à aujourd’hui.",
+  "reason": "mission future marquée faite par le parent : « accepter » est réservé aux missions en retard (glossaire pass_late)"
+ },
+ "email_reset.reply_footer": {
+  "verdict": "change",
+  "proposed": "Les réponses à cet e-mail sont envoyées directement à l’auteur de l’appli « {app_name} ».",
+  "reason": "« arrivent chez l’auteur » sonne familier/calqué"
+ },
+ "page_delete.html_title": {
+  "verdict": "change",
+  "proposed": "Supprimer votre compte",
+  "reason": "cohérence avec le titre H1 (« votre ») et le vouvoiement de la page"
+ },
+ "tester_email.signoff": {
+  "verdict": "change",
+  "proposed": "Belle journée à toute la famille !",
+  "reason": "« Bises » est trop familier envers des inconnus vouvoyés (surtout en FR)"
+ },
+ "tester_email.kids_no_phone_body": {
+  "verdict": "change",
+  "proposed": "Utilisez l’appli installée depuis Google Play sur le téléphone d’un parent : dans Paramètres, choisissez « Passer au compte d’un enfant » et donnez le téléphone à votre enfant. Pour revenir au compte parent, déverrouillez avec votre empreinte, votre code PIN ou votre schéma, comme pour le téléphone lui-même.",
+  "reason": "« l’appli de Google Play » fait penser à l’appli Play Store elle-même"
+ },
+ "tester_email.kids_no_phone_text": {
+  "verdict": "change",
+  "proposed": "Votre enfant n’a pas de téléphone : utilisez l’appli installée depuis Google Play sur le téléphone d’un parent. Dans Paramètres, choisissez « Passer au compte d’un enfant » et donnez le téléphone à votre enfant. Pour revenir au compte parent, déverrouillez avec votre empreinte, votre code PIN ou votre schéma, comme pour le téléphone lui-même.",
+  "reason": "idem, version texte"
+ },
+ "tester_email.kids_own_phone_body": {
+  "verdict": "change",
+  "proposed": "Installez-y l’appli à partir de ce lien. Android demandera l’autorisation d’installer une appli en dehors de Google Play, puis l’appli téléchargera elle-même les versions suivantes.",
+  "reason": "« store » = anglicisme ; carte/glossaire l’évitent"
+ },
+ "tester_email.kids_own_phone_text": {
+  "verdict": "change",
+  "proposed": "Votre enfant a son téléphone : installez-y l’appli à partir de ce lien (Android demandera l’autorisation d’installer une appli en dehors de Google Play, puis l’appli téléchargera elle-même les versions suivantes) :",
+  "reason": "« store » = anglicisme ; carte/glossaire l’évitent"
+ }
+}

@@ -1,0 +1,1272 @@
+{
+ "album_book.aria_label": {
+  "text": "{label}{album}: {owned} de {total}",
+  "who": "child",
+  "where": "Child's profile, album shelf and favourite album next to the avatar: aria-label of the album book (screen reader)",
+  "vars": [
+   "label",
+   "album",
+   "owned",
+   "total"
+  ]
+ },
+ "album_book.aria_new_suffix": {
+  "text": ", stickers nuevos",
+  "who": "child",
+  "where": "Addition to the album aria-label when there are new stickers"
+ },
+ "album_book.new_badge": {
+  "text": "¡Nuevo!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's profile, badge on the album cover with new stickers"
+ },
+ "avatar_picker.load_error": {
+  "text": "No se puede cargar esta foto.",
+  "who": "parent",
+  "where": "Parent's Settings, error message under the profile photo picker"
+ },
+ "avatar_picker.choose_photo_aria": {
+  "text": "Elegir foto",
+  "who": "parent",
+  "where": "Parent's Settings, aria-label of the avatar button (opens the photo picker)"
+ },
+ "avatar_picker.change_photo": {
+  "text": "Cambiar foto",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, small button under the avatar when a photo already exists"
+ },
+ "avatar_picker.add_photo": {
+  "text": "Añadir foto",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, small button under the avatar when there is no photo"
+ },
+ "back_header.back_aria": {
+  "text": "Atrás",
+  "who": "both",
+  "where": "Header with a back button (login, registration, mission editing, album, piggy bank, themes etc.), aria-label of the back arrow"
+ },
+ "back_notice.press_again_to_exit": {
+  "text": "Toca Atrás otra vez para salir",
+  "who": "both",
+  "where": "Bubble at the bottom of the home screen (Android) after the first press of the system Back button"
+ },
+ "busy_duck.loading_sr": {
+  "text": "Cargando…",
+  "who": "both",
+  "where": "Screen-reader-only text for the spinning duck (loading, many screens)"
+ },
+ "day_edit_form.err_title_required": {
+  "text": "Escribe el nombre de la misión.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, validation error"
+ },
+ "day_edit_form.err_choose_who": {
+  "text": "Elige para quién cambiarla.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, error: no child chosen"
+ },
+ "day_edit_form.err_date_past": {
+  "text": "Elige hoy o un día posterior.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, error: date in the past"
+ },
+ "day_edit_form.title_move_today": {
+  "text": "Pasar a hoy",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, form title in the mode of moving an overdue mission to today"
+ },
+ "day_edit_form.title_this_day": {
+  "text": "Cambiar solo este día",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, form title"
+ },
+ "day_edit_form.for_whom_label": {
+  "text": "Para quién",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label above the child chips"
+ },
+ "day_edit_form.name_label": {
+  "text": "Nombre",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the mission name field"
+ },
+ "day_edit_form.day_label": {
+  "text": "Día",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the date field"
+ },
+ "day_edit_form.due_time_checkbox": {
+  "text": "Hasta una hora concreta",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the checkbox"
+ },
+ "day_edit_form.time_label": {
+  "text": "Hora",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the time field"
+ },
+ "day_edit_form.points_label": {
+  "text": "Puntos",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the points toggle"
+ },
+ "day_edit_form.points_small": {
+  "text": "Pequeña · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.points_medium": {
+  "text": "Mediana · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.points_large": {
+  "text": "Grande · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.cancel": {
+  "text": "Cancelar",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, button"
+ },
+ "day_edit_form.save": {
+  "text": "Guardar",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, main button"
+ },
+ "icon_picker.default_label": {
+  "text": "Icono",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), default field label"
+ },
+ "icon_picker.choose": {
+  "text": "Elegir",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), button text when the icon has no name"
+ },
+ "icon_picker.change": {
+  "text": "Cambiar",
+  "who": "parent",
+  "max": 10,
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), small grey text on the right of the button"
+ },
+ "icon_picker.sheet_title": {
+  "text": "Elige un icono",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), title of the slide-up sheet with the icon grid"
+ },
+ "invite_sheet.title_add_child": {
+  "text": "Añadir niño o niña",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (new child)"
+ },
+ "invite_sheet.title_add_parent": {
+  "text": "Añadir otro adulto",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (second parent)"
+ },
+ "invite_sheet.title_add_device": {
+  "text": "Otro dispositivo: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (additional device for a child)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.title_new_phone": {
+  "text": "Teléfono nuevo: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (moving a child to a new phone)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.title_password_reset": {
+  "text": "Nueva contraseña: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (password reset for the second parent)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.done_title": {
+  "text": "¡Listo!",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, heading after the code was used"
+ },
+ "invite_sheet.done_joined": {
+  "text": "Ya hay alguien nuevo en la familia.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after joining"
+ },
+ "invite_sheet.done_device": {
+  "text": "El dispositivo está conectado.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after an additional device is connected"
+ },
+ "invite_sheet.done_new_phone": {
+  "text": "El teléfono nuevo está conectado.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after a new phone is connected"
+ },
+ "invite_sheet.done_password": {
+  "text": "Contraseña cambiada.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after a password reset"
+ },
+ "invite_sheet.close": {
+  "text": "Cerrar",
+  "who": "parent",
+  "max": 16,
+  "where": "Parent's Settings, invitation QR code sheet, button after success"
+ },
+ "invite_sheet.hint_join_child": {
+  "text": "En el teléfono del niño o niña, abre la app, elige “Código de mamá o papá” y escanea el código o escribe los números.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction above the QR code (new child)"
+ },
+ "invite_sheet.hint_join_parent": {
+  "text": "El otro adulto elige “Código de mamá o papá” y después crea su correo y contraseña.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction above the QR code (second parent)"
+ },
+ "invite_sheet.hint_add_device": {
+  "text": "En el otro dispositivo, elige “Código de mamá o papá”. Los demás dispositivos siguen conectados y los puntos se conservan.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (additional device for a child)"
+ },
+ "invite_sheet.hint_new_phone": {
+  "text": "En el teléfono nuevo, elige “Código de mamá o papá”. Se cerrará la sesión en los demás dispositivos y los puntos se conservan.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (child's new phone)"
+ },
+ "invite_sheet.hint_reset": {
+  "text": "En su teléfono, {name} elige “Código de mamá o papá” y crea una contraseña nueva.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (parent's password reset)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.code_aria": {
+  "text": "Código",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, aria-label of the digital code under the QR"
+ },
+ "invite_sheet.code_revoked": {
+  "text": "Este código ya no es válido.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message under a dimmed QR (code replaced elsewhere)"
+ },
+ "invite_sheet.code_expired": {
+  "text": "Código expirado.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message under a dimmed QR"
+ },
+ "invite_sheet.new_code": {
+  "text": "Nuevo código",
+  "who": "parent",
+  "max": 16,
+  "where": "Parent's Settings, invitation QR code sheet, button after expiry"
+ },
+ "invite_sheet.valid_for": {
+  "text": "Válido {time} más · de un solo uso",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, countdown under the code",
+  "vars": [
+   "time"
+  ]
+ },
+ "invite_sheet.retry": {
+  "text": "Intentar de nuevo",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, invitation QR code sheet, button under an error"
+ },
+ "item_image.locked_aria": {
+  "text": "Aún no lo tienes",
+  "who": "child",
+  "where": "Silhouette of a sticker/avatar not owned (shop, child's album/profile, pack preview for parents), aria-label"
+ },
+ "notice_banner.close_aria": {
+  "text": "Cerrar aviso",
+  "who": "both",
+  "where": "Notification banner at the top of the app, aria-label of the X button"
+ },
+ "occurrence_sheet.extra_stickers": {
+  "plural": {
+   "one": "un sticker",
+   "many": "{count} stickers",
+   "other": "{count} stickers"
+  },
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), fragment of the message after marking as done",
+  "vars": [
+   "count"
+  ]
+ },
+ "occurrence_sheet.extra_bonus_points": {
+  "text": "+{count} pts extra",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), message fragment (points instead of a duplicate sticker)",
+  "vars": [
+   "count"
+  ]
+ },
+ "occurrence_sheet.done_msg": {
+  "text": "{name}: ¡misión cumplida! +{points} pts",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), green message after marking as done",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "occurrence_sheet.done_msg_extras": {
+  "text": "{name}: ¡misión cumplida! +{points} pts y {extras}",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), message with extras",
+  "vars": [
+   "name",
+   "points",
+   "extras"
+  ]
+ },
+ "occurrence_sheet.date_due": {
+  "text": "{date}, hasta las {time}",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), date line under the title",
+  "vars": [
+   "date",
+   "time"
+  ]
+ },
+ "occurrence_sheet.points": {
+  "text": "{points} pts",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), grey line under the date",
+  "vars": [
+   "points"
+  ]
+ },
+ "occurrence_sheet.points_recurring": {
+  "text": "{points} pts · se repite",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), grey line under the date (recurring mission)",
+  "vars": [
+   "points"
+  ]
+ },
+ "occurrence_sheet.approve": {
+  "text": "Aprobar",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), small green button in the child's row (submitted)"
+ },
+ "occurrence_sheet.mark_done": {
+  "text": "Marcar hecha",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), small green button in the child's row"
+ },
+ "occurrence_sheet.confirm_done": {
+  "text": "¿Marcar como hecha por {name}? {name} recibirá {points} pts.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirmation card (name in bold)",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "occurrence_sheet.cancel": {
+  "text": "Cancelar",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button in the confirmation cards"
+ },
+ "occurrence_sheet.confirm_done_yes": {
+  "text": "Sí, está hecha",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirm button"
+ },
+ "occurrence_sheet.delete_day_choose": {
+  "text": "¿Eliminar la misión de este día? Elige para quién.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), delete confirmation card (several children, chips below)"
+ },
+ "occurrence_sheet.delete_day_confirm": {
+  "text": "¿Eliminar la misión solo de este día?",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), delete confirmation card"
+ },
+ "occurrence_sheet.delete": {
+  "text": "Eliminar",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red delete confirm button"
+ },
+ "occurrence_sheet.end_series_confirm": {
+  "text": "¿Dejar de repetir desde mañana? Las misiones de hoy y de días anteriores se quedan.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirmation card for ending a series"
+ },
+ "occurrence_sheet.end_series": {
+  "text": "Dejar de repetir",
+  "who": "parent",
+  "max": 20,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button (red in the confirmation, text style in the action list)"
+ },
+ "occurrence_sheet.move_hint_future": {
+  "text": "Para marcar esta misión como hecha, pásala a hoy.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), hint (mission from a future day)"
+ },
+ "occurrence_sheet.move_hint_late": {
+  "text": "Para aceptar una misión fuera de plazo, pásala a hoy.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), hint (overdue mission)"
+ },
+ "occurrence_sheet.move_today": {
+  "text": "Pasar a hoy",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button under the hint"
+ },
+ "occurrence_sheet.edit_this_day": {
+  "text": "Editar solo este día",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon (recurring mission)"
+ },
+ "occurrence_sheet.edit_task": {
+  "text": "Editar misión",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon (one-time mission)"
+ },
+ "occurrence_sheet.edit_series": {
+  "text": "Editar desde mañana",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon"
+ },
+ "occurrence_sheet.delete_this_day": {
+  "text": "Eliminar solo este día",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red button with a trash can (recurring)"
+ },
+ "occurrence_sheet.delete_task": {
+  "text": "Eliminar misión",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red button with a trash can (one-time)"
+ },
+ "occurrence_sheet.template_link": {
+  "text": "Plantilla en Misiones",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), link-style button to the template"
+ },
+ "parent_return.button": {
+  "text": "Volver con mamá o papá",
+  "who": "child",
+  "max": 24,
+  "where": "Button to return to the parent (welcome screen and child profile, when the child uses the parent's phone)"
+ },
+ "parent_return.no_screen_lock": {
+  "text": "Este teléfono no tiene bloqueo de pantalla, así que hace falta la contraseña de adulto de la app.",
+  "who": "parent",
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, explanation"
+ },
+ "parent_return.password_label": {
+  "text": "Contraseña de adulto",
+  "who": "parent",
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), label of the password field"
+ },
+ "parent_return.cancel": {
+  "text": "Cancelar",
+  "who": "parent",
+  "max": 14,
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, button"
+ },
+ "parent_return.submit": {
+  "text": "Volver",
+  "who": "parent",
+  "max": 14,
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, main button"
+ },
+ "piggy_break.title_sticker": {
+  "text": "¡El sticker es tuyo!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = sticker)"
+ },
+ "piggy_break.title_avatar": {
+  "text": "¡El avatar es tuyo!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = avatar)"
+ },
+ "piggy_break.title_frame": {
+  "text": "¡El marco es tuyo!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = frame)"
+ },
+ "piggy_break.dialog_aria": {
+  "text": "Rompiendo la alcancía",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, aria-label of the dialog"
+ },
+ "piggy_break.broken_alt": {
+  "text": "Alcancía rota",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, alt text of the image"
+ },
+ "piggy_break.piggy_alt": {
+  "text": "Alcancía",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, alt text of the image"
+ },
+ "piggy_break.final_hit": {
+  "text": "¡CRAC!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's piggy bank, smash animation, comic speech bubble at the third hammer hit"
+ },
+ "piggy_break.hit": {
+  "text": "¡Toc!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's piggy bank, smash animation, comic speech bubble at a hammer hit"
+ },
+ "piggy_break.title_reward": {
+  "text": "¡El premio es tuyo!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = reward from a parent)"
+ },
+ "piggy_break.parent_notified": {
+  "text": "Mamá o papá ya tiene el aviso.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text under the reward name"
+ },
+ "piggy_break.set_in_profile": {
+  "text": "Puedes ponértelo en Perfil.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text under the avatar/frame name"
+ },
+ "piggy_break.bonus": {
+  "plural": {
+   "one": "¡+{count} punto extra por ahorrar!",
+   "many": "¡+{count} puntos extra por ahorrar!",
+   "other": "¡+{count} puntos extra por ahorrar!"
+  },
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, line with the bonus",
+  "vars": [
+   "count"
+  ]
+ },
+ "piggy_break.surplus": {
+  "text": "Lo que sobra en la alcancía vuelve a ti: {points} pts.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text about the surplus",
+  "vars": [
+   "points"
+  ]
+ },
+ "piggy_break.done": {
+  "text": "¡Genial!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's piggy bank, smash animation, close button"
+ },
+ "piggy_coins.aria": {
+  "text": "Puntos extra: +{bonus} pts",
+  "who": "child",
+  "where": "Four bonus coins (piggy bank tile in the shop, piggy bank screen), aria-label",
+  "vars": [
+   "bonus"
+  ]
+ },
+ "piggy_tile.title": {
+  "text": "Alcancía",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, title (no goal)"
+ },
+ "piggy_tile.intro": {
+  "text": "¡Ahorra puntos para el premio de tus sueños y gana puntos extra!",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, description (no goal)"
+ },
+ "piggy_tile.choose_goal": {
+  "text": "Elige una meta ›",
+  "who": "child",
+  "max": 20,
+  "where": "Child's shop, piggy bank tile at the top, call to action"
+ },
+ "piggy_tile.goal_gone": {
+  "text": "Este premio ya no está en la tienda",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, warning (goal removed)"
+ },
+ "piggy_tile.inside": {
+  "text": "Dentro: {points} pts",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, saved points (goal removed)",
+  "vars": [
+   "points"
+  ]
+ },
+ "piggy_tile.choose_new_goal": {
+  "text": "Elige otra meta ›",
+  "who": "child",
+  "max": 24,
+  "where": "Child's shop, piggy bank tile at the top, call to action (goal removed)"
+ },
+ "piggy_tile.progress": {
+  "text": "{saved} / {cost} pts",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, saving progress",
+  "vars": [
+   "saved",
+   "cost"
+  ]
+ },
+ "piggy_tile.break_cta": {
+  "text": "🔨 ¡Rómpela!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's shop, piggy bank tile at the top, call to action (goal reached)"
+ },
+ "qr_code.aria": {
+  "text": "Código QR",
+  "who": "parent",
+  "where": "Invitation sheet in parent's Settings, aria-label of the QR image"
+ },
+ "recurrence_fields.label": {
+  "text": "Repetición",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the dropdown"
+ },
+ "recurrence_fields.once": {
+  "text": "Una sola vez",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.daily": {
+  "text": "Cada día",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.days": {
+  "text": "Algunos días de la semana",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.every_n": {
+  "text": "Cada varias semanas",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.monthly": {
+  "text": "Cada mes",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.interval_label": {
+  "text": "Cada cuántas semanas",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the interval dropdown"
+ },
+ "recurrence_fields.interval_option": {
+  "plural": {
+   "one": "cada {count} semana",
+   "many": "cada {count} semanas",
+   "other": "cada {count} semanas"
+  },
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, interval dropdown option (2, 3, 4, 5, 6, 8, 12)",
+  "vars": [
+   "count"
+  ]
+ },
+ "recurrence_fields.day_mon": {
+  "text": "Lu",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Monday)"
+ },
+ "recurrence_fields.day_tue": {
+  "text": "Ma",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Tuesday)"
+ },
+ "recurrence_fields.day_wed": {
+  "text": "Mi",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Wednesday)"
+ },
+ "recurrence_fields.day_thu": {
+  "text": "Ju",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Thursday)"
+ },
+ "recurrence_fields.day_fri": {
+  "text": "Vi",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Friday)"
+ },
+ "recurrence_fields.day_sat": {
+  "text": "Sá",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Saturday)"
+ },
+ "recurrence_fields.day_sun": {
+  "text": "Do",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Sunday)"
+ },
+ "recurrence_fields.days_aria": {
+  "text": "Días de la semana",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, aria-label of the weekday button group"
+ },
+ "recurrence_fields.month_day_label": {
+  "text": "Día del mes",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the dropdown"
+ },
+ "recurrence_fields.month_day_option": {
+  "text": "{day}",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, day-of-month dropdown option (1 to 31)",
+  "vars": [
+   "day"
+  ]
+ },
+ "recurrence_fields.month_day_hint": {
+  "text": "En los meses más cortos, la misión será el último día.",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, hint under the field (day above 28)"
+ },
+ "sheet.close_aria": {
+  "text": "Cerrar",
+  "who": "both",
+  "where": "Slide-up sheet (many screens), aria-label of the X button in the header"
+ },
+ "shield_meter.aria": {
+  "text": "Escudos: {held} de {max}",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), aria-label of the shield icons",
+  "vars": [
+   "held",
+   "max"
+  ]
+ },
+ "shield_meter.full": {
+  "text": "escudos completos",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), small text next to the icons"
+ },
+ "shield_meter.next": {
+  "text": "próximo escudo: {progress}/{every} días",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), small text next to the icons",
+  "vars": [
+   "progress",
+   "every"
+  ]
+ },
+ "shield_saved_notice.title": {
+  "text": "¡El escudo salvó tu racha! 🛡️",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, bold title"
+ },
+ "shield_saved_notice.body": {
+  "text": "El {date} algo no salió bien, pero ¡tu racha sigue en pie!",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, body",
+  "vars": [
+   "date"
+  ]
+ },
+ "shield_saved_notice.close_aria": {
+  "text": "Cerrar",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, aria-label of the X button"
+ },
+ "state_badge.upcoming": {
+  "text": "Más tarde",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.todo": {
+  "text": "Pendiente",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.overdue": {
+  "text": "Atrasada",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.reported": {
+  "text": "Por revisar",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.approved": {
+  "text": "Hecha",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.closed": {
+  "text": "Hecha por otro niño",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists) (\"only one needs to do it\" mode)"
+ },
+ "tab_bar.nav_aria": {
+  "text": "Navegación",
+  "who": "both",
+  "where": "Bottom tab bar (parent and child layouts), aria-label"
+ },
+ "task_card.parent_label_default": {
+  "text": "mamá o papá",
+  "who": "child",
+  "where": "Child's Today screen, mission card, default value of the parent placeholder in the waiting-for-parent text"
+ },
+ "task_card.done_default": {
+  "text": "¡Lo hice!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, default text of the submit button"
+ },
+ "task_card.overdue_flag": {
+  "text": "Atrasada · {relative_day}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, red flag in the meta line",
+  "vars": [
+   "relative_day"
+  ]
+ },
+ "task_card.due_time": {
+  "text": "hasta las {time}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, time in the meta line",
+  "vars": [
+   "time"
+  ]
+ },
+ "task_card.to_fix": {
+  "text": "↩ Inténtalo otra vez",
+  "who": "child",
+  "where": "Child's Today screen, mission card, rejected submission without a comment"
+ },
+ "task_card.to_fix_comment": {
+  "text": "↩ Inténtalo otra vez: {comment}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, rejected submission with the parent's comment",
+  "vars": [
+   "comment"
+  ]
+ },
+ "task_card.sending": {
+  "text": "Enviando…",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, status (offline submission queued)"
+ },
+ "task_card.waiting_for": {
+  "text": "Esperando a {parent}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, status after submission",
+  "vars": [
+   "parent"
+  ]
+ },
+ "task_card.done": {
+  "text": "Hecha ✓",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, status after approval"
+ },
+ "task_card.done_by_sibling": {
+  "text": "¡Ya la hizo tu hermano o hermana!",
+  "who": "child",
+  "where": "Child's Today screen, mission card, status (\"only one needs to do it\" mode)"
+ },
+ "task_form.hint_series_edit": {
+  "text": "Los cambios solo afectan al futuro. Las misiones ya hechas no cambian.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the date"
+ },
+ "task_form.err_title_required": {
+  "text": "Escribe el nombre de la misión.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_no_assignee": {
+  "text": "Elige quién hará la misión.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_no_days": {
+  "text": "Elige al menos un día de la semana.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_date_before_tomorrow": {
+  "text": "Elige mañana o un día posterior.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error (series edited from tomorrow)"
+ },
+ "task_form.err_past_day": {
+  "text": "No se pueden añadir misiones a un día pasado. Añádela para hoy.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.name_label": {
+  "text": "Nombre",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), field label"
+ },
+ "task_form.name_placeholder": {
+  "text": "p. ej., Ordena tu cuarto",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), placeholder of the name field"
+ },
+ "task_form.description_label": {
+  "text": "Descripción (opcional)",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), field label"
+ },
+ "task_form.description_placeholder": {
+  "text": "Detalles, p. ej., “también el escritorio”",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), placeholder of the description field"
+ },
+ "task_form.who_label": {
+  "text": "Quién",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label above the child chips"
+ },
+ "task_form.no_children": {
+  "text": "Primero añade un niño o niña en Ajustes.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint when there are no children"
+ },
+ "task_form.shared_label": {
+  "text": "Cómo la hacen",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), toggle label (several children)"
+ },
+ "task_form.shared_each": {
+  "text": "Cada uno",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission form (assigning from the menu, series editing), toggle segment"
+ },
+ "task_form.shared_any": {
+  "text": "Basta con uno",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission form (assigning from the menu, series editing), toggle segment"
+ },
+ "task_form.shared_each_hint": {
+  "text": "Cada niño o niña hace la misión y gana puntos.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the toggle"
+ },
+ "task_form.shared_any_hint": {
+  "text": "La misión desaparece cuando la apruebas para uno de ellos.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the toggle"
+ },
+ "task_form.date_label_once": {
+  "text": "Fecha",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the date field (one-time)"
+ },
+ "task_form.date_label_from": {
+  "text": "Desde",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the date field (recurring)"
+ },
+ "task_form.due_time_checkbox": {
+  "text": "Hasta una hora concreta",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the checkbox"
+ },
+ "task_form.time_label": {
+  "text": "Hora",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the time field"
+ },
+ "task_form.time_hint": {
+  "text": "Después de esta hora, la misión estará atrasada.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the time"
+ },
+ "task_form.points_label": {
+  "text": "Puntos",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), toggle label"
+ },
+ "task_form.points_small": {
+  "text": "Pequeña · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "task_form.points_medium": {
+  "text": "Mediana · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "task_form.points_large": {
+  "text": "Grande · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "template_form.err_title_required": {
+  "text": "Escribe el nombre de la misión.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), validation error"
+ },
+ "template_form.err_no_days": {
+  "text": "Elige al menos un día de la semana.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), validation error"
+ },
+ "template_form.name_label": {
+  "text": "Nombre",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), field label"
+ },
+ "template_form.name_placeholder": {
+  "text": "p. ej., Ordena tu cuarto",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), placeholder"
+ },
+ "template_form.description_label": {
+  "text": "Descripción (opcional)",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), field label"
+ },
+ "template_form.description_placeholder": {
+  "text": "Detalles, p. ej., “también el escritorio”",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), placeholder"
+ },
+ "template_form.defaults_title": {
+  "text": "Por defecto",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), section heading"
+ },
+ "template_form.defaults_note": {
+  "text": "Puedes cambiarlo al asignar la misión.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), grey text under the heading"
+ },
+ "template_form.due_time_checkbox": {
+  "text": "Hasta una hora concreta",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), label of the checkbox"
+ },
+ "template_form.time_label": {
+  "text": "Hora",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), label of the time field"
+ },
+ "template_form.points_label": {
+  "text": "Puntos",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), toggle label"
+ },
+ "template_form.points_small": {
+  "text": "Pequeña · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "template_form.points_medium": {
+  "text": "Mediana · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "template_form.points_large": {
+  "text": "Grande · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "theme_avatar_grid.item_aria": {
+  "text": "{album}: {name}",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), aria-label of an avatar tile",
+  "vars": [
+   "album",
+   "name"
+  ]
+ },
+ "theme_avatar_grid.own_theme": {
+  "text": "Tu tema",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading"
+ },
+ "theme_avatar_grid.other_themes": {
+  "text": "Otros temas",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading"
+ },
+ "theme_avatar_grid.theme_avatars": {
+  "text": "Avatares de los temas",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading (when there is no custom theme)"
+ },
+ "theme_picker.preview_title": {
+  "text": "Mi cuarto",
+  "who": "both",
+  "max": 10,
+  "where": "Theme picker (child's Themes, Settings parent theme), title of the card thumbnail in the theme preview"
+ },
+ "theme_picker.selected": {
+  "text": "Elegido",
+  "who": "both",
+  "max": 12,
+  "where": "Theme picker (child's Themes, Settings parent theme), marker of the current theme"
+ },
+ "pack_stage.next_pack": {
+  "text": "Siguiente sobre ({count})",
+  "who": "child",
+  "max": 24,
+  "where": "Opening a sticker pack (full-screen overlay for the child), main button when more packs are waiting",
+  "vars": [
+   "count"
+  ]
+ },
+ "pack_stage.super": {
+  "text": "¡Genial!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), main button (last pack)"
+ },
+ "pack_stage.dialog_aria": {
+  "text": "Sobre de stickers. {caption}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), aria-label of the dialog",
+  "vars": [
+   "caption"
+  ]
+ },
+ "pack_stage.brand_title": {
+  "text": "{app_name}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), large text on the pack artwork",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "pack_stage.brand_tagline": {
+  "text": "en familia",
+  "who": "child",
+  "max": 16,
+  "where": "Opening a sticker pack (full-screen overlay for the child), subtitle on the pack artwork"
+ },
+ "pack_stage.open_hint": {
+  "text": "Desliza el dedo por la parte de arriba del sobre",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), hint under the closed pack (first line)"
+ },
+ "pack_stage.open_hint_tap": {
+  "text": "o tócalo varias veces",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), hint (second line, smaller)"
+ },
+ "pack_stage.open_sr": {
+  "text": "Abrir el sobre",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), button for screen-reader/keyboard users only"
+ },
+ "pack_stage.sticker_n_of": {
+  "text": "Sticker {index} de {total}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), card heading (several stickers)",
+  "vars": [
+   "index",
+   "total"
+  ]
+ },
+ "pack_stage.new_sticker": {
+  "text": "¡Sticker nuevo!",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), card heading (single sticker / summary)"
+ },
+ "pack_stage.rarity_album": {
+  "text": "{rarity} · álbum {album}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), grey text under the sticker name",
+  "vars": [
+   "rarity",
+   "album"
+  ]
+ },
+ "pack_stage.to_album": {
+  "text": "Al álbum",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button"
+ },
+ "pack_stage.done": {
+  "text": "¡Listo!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button (last sticker in the pack)"
+ },
+ "pack_stage.next": {
+  "text": "¡Siguiente!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button (next sticker)"
+ },
+ "pack_stage.new_stickers": {
+  "text": "¡Stickers nuevos!",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), summary heading (several stickers)"
+ },
+ "pack_stage.skip_aria": {
+  "text": "Saltar (deja el dedo encima o actívalo con el lector de pantalla)",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), aria-label of the skip button"
+ },
+ "pack_stage.skip": {
+  "text": "Saltar",
+  "who": "child",
+  "max": 8,
+  "where": "Opening a sticker pack (full-screen overlay for the child), small round button (hold for about 1 second)"
+ }
+}

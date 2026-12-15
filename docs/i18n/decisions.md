@@ -50,3 +50,45 @@ Najnowsze na dole. Wpisy arbitra według wzoru z ARBITER.md; decyzje redaktora (
 - de: „Auf heute verschieben“ (21 > 20) → „Auf heute schieben“ we wszystkich 3 miejscach (redaktor, kryterium długości).
 - de: recenzent znaczenia przeczytał przycisk dziecka przed wyrównaniem – 5 poprawek cofniętych do „Code von Mama oder Papa“ (redaktor). Lekcja: recenzja znaczenia dopiero po redakcji spójności.
 - Do etapu kodu: słowa rezygnacji z maili testerów „abmelden“ (de), «відписатися» (uk); wołacz w uk; `{days}` w de; Suppi w support.label – serwis polski, dla innych języków do wyboru (BMC zachowany w kodzie).
+
+## 2026-12-15 · link wsparcia (Pjoter, przez Studio Manager)
+- Języki inne niż polski: Buy Me a Coffee; polski zostaje przy Suppi. Adres poda Pjoter później – w tekstach żadnego adresu (URL tylko w kodzie, support.ts – etap kodu, miejsce oznaczone w notatce support.label).
+- uk support.label poprawiony z „(Suppi)” na «Пригостити автора кавою».
+- Pjoter: zgoda na pozostałe języki (es, fr, fala 2, fala 3); dwa języki ≈ 1% tygodniowego limitu.
+
+### 2026-12-15 · es · item.fluent-goblin
+- Tłumacz: „Goblin”
+- Recenzent naturalności: „Duende”
+- Wybór: „Duende” (tłumaczenie zwrotne: „Goblin (skrzat)”)
+- Powód: kryterium 2 – „goblin” to anglicyzm spoza DLE; hiszpańskie wersje gier i książek oddają goblina jako „duende” (Clash Royale „Duendes”, Harry Potter ES), znane dzieciom w ES i LA; sens zachowany
+- Źródło (teksty prawne): –
+
+### 2026-12-15 · es · album.Straszne, ale słodkie duszki
+- Tłumacz: „Fantasmas de miedo y ternura”
+- Recenzent naturalności: „Fantasmas tiernos”
+- Wybór: „Fantasmitas que asustan” – trzecia wersja (tłumaczenie zwrotne: „Duszki, które straszą”)
+- Powód: kryterium 2+3 – wersja tłumacza sztywna, wersja recenzenta gubi „straszne”; zdrobnienie oddaje „słodkie”, „que asustan” – „straszne”; spójne z „Fantasmita” w katalogu; 23 ≤ max 28
+- Źródło (teksty prawne): –
+
+## 2026-12-15 · es (lead)
+- Spory: 2 (katalog: Goblin→Duende, album duszków→„Fantasmitas que asustan”). Poprawki redaktora: 7 kluczy spójności, 12 poprawek recenzenta znaczenia.
+- Do etapu kodu: słowo rezygnacji „baja”; `plural` dla album.to_go; fallback_title/task_from_day (gramatyka); zbędny przełącznik rodzaju done; poprawić opis przycisku w page_delete.in_app_p1 (pl).
+
+### 2026-12-15 · fr · parent_today.move_to_today_button
+- Tłumacz: „Pour aujourd’hui”
+- Recenzent naturalności: brak uwag (recenzent znaczenia: „Mettre à aujourd’hui”; „Déplacer à aujourd’hui” 22 > max 20)
+- Wybór: „Mettre à aujourd’hui” (tłumaczenie zwrotne: „Ustaw na dziś”)
+- Powód: kryterium 1 – przycisk musi nazywać akcję; max 20 bez zmian wyklucza „Déplacer/Reporter à aujourd’hui” (22) i „Décaler à aujourd’hui” (21); „Passer à aujourd’hui” myli z pominięciem; 20 ≤ 20, podpowiedź obok mówi „déplacez-la à aujourd’hui”
+- Źródło (teksty prawne): –
+
+### 2026-12-15 · fr · tester_email.signoff
+- Tłumacz: „Bises à toute la famille !”
+- Recenzent naturalności: „Belle journée à toute la famille !”
+- Wybór: „Nos amitiés à toute la famille !” – trzecia wersja (tłumaczenie zwrotne: „Serdeczne pozdrowienia dla całej rodziny!”)
+- Powód: kryterium 2 – „Bises” poufałe przy „vous” w mailu publicznym; „Amicalement à …” (propozycja recenzenta znaczenia) niegramatyczne; „Belle journée” gubi ciepło „Ściskamy”; „Nos amitiés” ciepłe, zgodne z „vous”, najbliższe pl (kryterium 3)
+- Źródło (teksty prawne): –
+
+## 2026-12-15 · fr (lead)
+- Spory: 2 (parent_today.move_to_today_button, tester_email.signoff), oba rozstrzygnięte przez arbitra.
+- Poprawki redaktora: „Today” tab = „Jour” (max 10); frame-v2_sunflower_fence skrócony do „Cadre : Clôture tournesols” (limit 28).
+- Do kodu: ukryć przełącznik Masc./Fem. dla fr; słowo odpowiedzi przy wypisaniu „désabonner”; zakładka „Jour”.

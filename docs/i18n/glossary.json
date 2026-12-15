@@ -27,7 +27,30 @@
    "обов’язок",
    "домашні справи"
   ],
-  "note_uk": "główny termin = місія, spójnie z nazwą «Місії»; „завдання” tylko technicznie w tekstach rodzica, gdy „місія” brzmi sztucznie; nigdy „домашнє завдання”"
+  "note_uk": "główny termin = місія, spójnie z nazwą «Місії»; „завдання” tylko technicznie w tekstach rodzica, gdy „місія” brzmi sztucznie; nigdy „домашнє завдання”",
+  "es": "misión",
+  "es_status": "approved",
+  "es_avoid": [
+   "tarea",
+   "tarea del hogar",
+   "quehacer",
+   "obligación",
+   "deber",
+   "labor",
+   "oficio"
+  ],
+  "note_es": "główny termin jak nazwa aplikacji «Misiones»; l.mn. misiones; „completar/cumplir una misión”; „tarea” = praca domowa (LA) i obowiązki – nigdy",
+  "fr": "mission",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "tâche (comme terme principal)",
+   "corvée",
+   "tâche ménagère",
+   "devoir",
+   "travail",
+   "boulot"
+  ],
+  "note_fr": "terme principal, comme le nom du store « Mes missions » ; « réussir / terminer une mission »"
  },
  "mission": {
   "pl": "misja",
@@ -39,7 +62,13 @@
   "note_de": "identisch mit task",
   "uk": "місія",
   "uk_status": "approved",
-  "note_uk": "місія, місії, місій; „виконати місію”"
+  "note_uk": "місія, місії, місій; „виконати місію”",
+  "es": "misión",
+  "es_status": "approved",
+  "note_es": "identycznie jak task; rodzaj żeński: „misión nueva”, „misión aprobada”",
+  "fr": "mission",
+  "fr_status": "approved",
+  "note_fr": "identique à task ; pluriel missions"
  },
  "done_button": {
   "pl": "Zrobiłem! / Zrobiłam!",
@@ -60,7 +89,25 @@
    "Зробив! (bez zaimka)",
    "Виконано!"
   ],
-  "note_uk": "dwie formy rodzaju jak w pl; bez znanego rodzaju: „Готово!”"
+  "note_uk": "dwie formy rodzaju jak w pl; bez znanego rodzaju: „Готово!”",
+  "es": "¡Lo hice!",
+  "es_status": "approved",
+  "es_avoid": [
+   "¡Hecho!",
+   "¡Terminé!",
+   "¡Listo!",
+   "¡Lo he hecho!"
+  ],
+  "note_es": "jedna forma bez rodzaju; okrzyk dumy; max 12; „¡Lo he hecho!” tylko ES i za długie",
+  "fr": "Ça y est !",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "J’ai fini !",
+   "C’est fait !",
+   "Terminé !",
+   "J’ai fait !"
+  ],
+  "note_fr": "une seule forme sans genre ; cri de fierté ; même texte que le nom de l’appli (comme en « I did it! ») ; U+202F avant « ! »"
  },
  "approve": {
   "pl": "zatwierdzić",
@@ -81,7 +128,25 @@
    "затвердити",
    "схвалити (jako przycisk)"
   ],
-  "note_uk": "przycisk „Підтвердити”; stan „Підтверджено”; CELOWO inne niż pass_late"
+  "note_uk": "przycisk „Підтвердити”; stan „Підтверджено”; CELOWO inne niż pass_late",
+  "es": "aprobar",
+  "es_status": "approved",
+  "es_avoid": [
+   "confirmar",
+   "validar",
+   "autorizar",
+   "aceptar"
+  ],
+  "note_es": "przycisk „Aprobar”, stan „Aprobada”; CELOWO inne niż pass_late",
+  "fr": "valider",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "approuver",
+   "autoriser",
+   "accepter (réservé à pass_late)",
+   "confirmer"
+  ],
+  "note_fr": "bouton « Valider », état « Validé » ; VOLONTAIREMENT différent de pass_late"
  },
  "reject": {
   "pl": "odrzucić / do poprawki",
@@ -103,7 +168,24 @@
    "відмовити",
    "забракувати"
   ],
-  "note_uk": "łagodnie: „Повернути”, „Спробуй ще раз”; bez karania"
+  "note_uk": "łagodnie: „Повернути”, „Спробуй ще раз”; bez karania",
+  "es": "devolver",
+  "es_status": "approved",
+  "es_avoid": [
+   "rechazar",
+   "denegar",
+   "suspender"
+  ],
+  "note_es": "łagodnie, bez karania: przycisk „Devolver”, stan „Devuelta”; dziecko widzi „Inténtalo otra vez”",
+  "fr": "renvoyer",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "refuser",
+   "rejeter",
+   "décliner",
+   "échouer"
+  ],
+  "note_fr": "doux, sans punition ; bouton « Renvoyer » ; l’enfant voit « À refaire », « Encore un petit effort ! »"
  },
  "points": {
   "pl": "punkty",
@@ -125,7 +207,24 @@
    "поінти",
    "пойнти"
   ],
-  "note_uk": "бал/бали/балів/бала; „заробити бали”; skrót przy ciasnym max: „бал.”"
+  "note_uk": "бал/бали/балів/бала; „заробити бали”; skrót przy ciasnym max: „бал.”",
+  "es": "puntos",
+  "es_status": "approved",
+  "es_avoid": [
+   "monedas",
+   "dinero",
+   "ptos."
+  ],
+  "note_es": "punto/puntos; skrót „pts” („50 pts”); „ganar puntos”; to nie pieniądze",
+  "fr": "points",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "pièces",
+   "jetons",
+   "argent",
+   "crédits"
+  ],
+  "note_fr": "point/points ; abréviation « pts » sans point final, espace insécable (« 50 pts ») ; « gagner des points », pas « collecter » ; aucune vraie monnaie"
  },
  "sticker": {
   "pl": "naklejka",
@@ -146,7 +245,29 @@
    "наклейка",
    "стікер"
   ],
-  "note_uk": "наліпка, наліпки, наліпок; rodzaj żeński (zgodność z rzadkością)"
+  "note_uk": "наліпка, наліпки, наліпок; rodzaj żeński (zgodność z rzadkością)",
+  "es": "sticker",
+  "es_status": "approved",
+  "es_avoid": [
+   "pegatina",
+   "calcomanía",
+   "estampa",
+   "cromo",
+   "figurita",
+   "lámina",
+   "estampita"
+  ],
+  "note_es": "rodzaj męski: el sticker, los stickers (jak WhatsApp ES/LA); jedyne słowo rozumiane w ES i LA – pozostałe są regionalne",
+  "fr": "autocollant",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "sticker",
+   "gommette",
+   "collant",
+   "vignette",
+   "image"
+  ],
+  "note_fr": "l’autocollant (masc.) ; compris en FR, BE, CH et QC ; « sticker » = anglicisme, « collant » = québécois, « gommette » = maternelle"
  },
  "album": {
   "pl": "album",
@@ -162,7 +283,22 @@
   "note_de": "Stickeralbum (zusammengeschrieben); Plural Alben",
   "uk": "альбом",
   "uk_status": "approved",
-  "note_uk": "альбом для наліпок"
+  "note_uk": "альбом для наліпок",
+  "es": "álbum",
+  "es_status": "approved",
+  "es_avoid": [
+   "cuaderno",
+   "libro"
+  ],
+  "note_es": "álbum de stickers; l.mn. álbumes; akcent także w ÁLBUM",
+  "fr": "album",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "cahier",
+   "livre",
+   "classeur"
+  ],
+  "note_fr": "album d’autocollants ; pluriel albums"
  },
  "pack": {
   "pl": "paczka / booster",
@@ -186,7 +322,26 @@
    "бустер",
    "пакет"
   ],
-  "note_uk": "пакунок наліпок; „Відкрий пакунок!”; pl „paczka” ≠ uk „пачка”"
+  "note_uk": "пакунок наліпок; „Відкрий пакунок!”; pl „paczka” ≠ uk „пачка”",
+  "es": "sobre",
+  "es_status": "approved",
+  "es_avoid": [
+   "paquete",
+   "pack",
+   "booster",
+   "sobrecito"
+  ],
+  "note_es": "sobre de stickers (jak sobres de cromos/figuritas – ES i LA); „¡Abre tu sobre!”",
+  "fr": "pochette",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "paquet",
+   "booster",
+   "pack",
+   "sachet",
+   "colis"
+  ],
+  "note_fr": "comme les pochettes Panini ; « pochette d’autocollants », « Ouvre ta pochette ! » ; récompense de série, jamais achetée"
  },
  "piggy_bank": {
   "pl": "skarbonka",
@@ -206,7 +361,26 @@
    "копилка",
    "копілка"
   ],
-  "note_uk": "„покласти у скарбничку”, „розбити скарбничку”"
+  "note_uk": "„покласти у скарбничку”, „розбити скарбничку”",
+  "es": "alcancía",
+  "es_status": "approved",
+  "es_avoid": [
+   "hucha",
+   "chanchito",
+   "cochinito",
+   "marranito",
+   "cerdito",
+   "cuenta de ahorro"
+  ],
+  "note_es": "neutralne (hucha = ES, reszta regionalne LA); „guardar en la alcancía”; na końcu „romper/abrir la alcancía”",
+  "fr": "tirelire",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "cochon",
+   "caisse",
+   "compte épargne"
+  ],
+  "note_fr": "« mettre dans la tirelire », à la fin « casser la tirelire » (expression naturelle) ou « ouvrir »"
  },
  "reward": {
   "pl": "nagroda",
@@ -227,7 +401,25 @@
    "винагорода",
    "приз (jako termin)"
   ],
-  "note_uk": "винагорода = wynagrodzenie (pieniądze)"
+  "note_uk": "винагорода = wynagrodzenie (pieniądze)",
+  "es": "premio",
+  "es_status": "approved",
+  "es_avoid": [
+   "recompensa (jako termin – za długie na zakładkę)",
+   "galardón",
+   "regalo (jako termin)",
+   "remuneración"
+  ],
+  "note_es": "zakładka „Premios” (7, max 10); premio ustalany przez rodzinę, kupowany za punkty",
+  "fr": "récompense",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "prix (ambigu : prix = cena)",
+   "cadeau (sauf onglet)",
+   "lot",
+   "gain"
+  ],
+  "note_fr": "récompense choisie par la famille, payée en points ; « Récompenses » = 11 car. → onglet (max 10) « Cadeaux »"
  },
  "shop": {
   "pl": "sklep / sklepik",
@@ -251,7 +443,27 @@
    "магазинчик",
    "шоп"
   ],
-  "note_uk": "zakładka „Крамниця” (9 zn.); bez prawdziwych pieniędzy"
+  "note_uk": "zakładka „Крамниця” (9 zn.); bez prawdziwych pieniędzy",
+  "es": "tienda",
+  "es_status": "approved",
+  "es_avoid": [
+   "tiendita",
+   "almacén",
+   "bodega",
+   "store",
+   "shop"
+  ],
+  "note_es": "zakładka „Tienda”; tylko za punkty, nigdy za prawdziwe pieniądze",
+  "fr": "boutique",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "magasin",
+   "commerce",
+   "store",
+   "shop",
+   "petite boutique"
+  ],
+  "note_fr": "onglet « Boutique » (8) ; uniquement des points, jamais de vrai argent"
  },
  "streak": {
   "pl": "seria",
@@ -273,7 +485,24 @@
    "стрик",
    "підряд"
   ],
-  "note_uk": "„серія 7 днів поспіль”; nigdy dla powtarzania zadania (schedule)"
+  "note_uk": "„серія 7 днів поспіль”; nigdy dla powtarzania zadania (schedule)",
+  "es": "racha",
+  "es_status": "approved",
+  "es_avoid": [
+   "serie",
+   "streak",
+   "seguidilla"
+  ],
+  "note_es": "dni z rzędu, jak Duolingo ES („racha de 7 días”); NIGDY dla schedule",
+  "fr": "série",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "streak",
+   "suite",
+   "répétition",
+   "enchaînement"
+  ],
+  "note_fr": "jours d’affilée, comme Duolingo FR (« série de 7 jours », « 7 jours d’affilée ») ; JAMAIS pour schedule"
  },
  "bonus": {
   "pl": "bonus / premia",
@@ -291,7 +520,23 @@
   "uk_avoid": [
    "премія"
   ],
-  "note_uk": "премія = premia pracownicza"
+  "note_uk": "премія = premia pracownicza",
+  "es": "puntos extra",
+  "es_status": "approved",
+  "es_avoid": [
+   "bono",
+   "prima",
+   "premio (= reward)"
+  ],
+  "note_es": "„+{points} pts extra”; „bonus” dopuszczalne w ciasnym chipie; bono = kupon, prima = premia pracownicza / kuzynka",
+  "fr": "bonus",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "prime",
+   "extra",
+   "supplément"
+  ],
+  "note_fr": "invariable (« des bonus », « +5 pts de bonus ») ; prime = prime salariale"
  },
  "theme": {
   "pl": "motyw",
@@ -313,7 +558,23 @@
    "мотив",
    "скін"
   ],
-  "note_uk": "тема оформлення; 25 тем"
+  "note_uk": "тема оформлення; 25 тем",
+  "es": "tema",
+  "es_status": "approved",
+  "es_avoid": [
+   "motivo",
+   "skin",
+   "aspecto (jako termin)"
+  ],
+  "note_es": "jak Android es („Tema oscuro”); 25 temas",
+  "fr": "thème",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "motif",
+   "skin",
+   "apparence (comme terme)"
+  ],
+  "note_fr": "comme Android FR (« Thème sombre ») ; 25 thèmes"
  },
  "avatar": {
   "pl": "awatar",
@@ -330,7 +591,21 @@
   "uk_avoid": [
    "аватарка (w tekstach formalnych)"
   ],
-  "note_uk": "rodzaj męski: звичайний/рідкісний аватар"
+  "note_uk": "rodzaj męski: звичайний/рідкісний аватар",
+  "es": "avatar",
+  "es_status": "approved",
+  "es_avoid": [
+   "foto de perfil (poza sensem zdjęcia)",
+   "ávatar"
+  ],
+  "note_es": "rodzaj męski: avatar común/raro",
+  "fr": "avatar",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "photo de profil (sauf vraie photo)",
+   "personnage"
+  ],
+  "note_fr": "l’avatar (masc.) : avatar commun / rare / légendaire"
  },
  "frame": {
   "pl": "ramka",
@@ -349,7 +624,22 @@
   "uk_avoid": [
    "обрамлення"
   ],
-  "note_uk": "рамка для аватара; rodzaj żeński"
+  "note_uk": "рамка для аватара; rodzaj żeński",
+  "es": "marco",
+  "es_status": "approved",
+  "es_avoid": [
+   "borde",
+   "orla"
+  ],
+  "note_es": "marco del avatar; rodzaj męski",
+  "fr": "cadre",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "bordure",
+   "contour",
+   "encadrement"
+  ],
+  "note_fr": "cadre d’avatar (masc.)"
  },
  "rarity_common": {
   "pl": "zwykła",
@@ -369,7 +659,24 @@
    "проста",
    "звичайненька"
   ],
-  "note_uk": "zgodność rodzaju z rzeczownikiem (звичайний аватар)"
+  "note_uk": "zgodność rodzaju z rzeczownikiem (звичайний аватар)",
+  "es": "común",
+  "es_status": "approved",
+  "es_avoid": [
+   "normal",
+   "básico",
+   "corriente"
+  ],
+  "note_es": "jak w grach: común / raro / legendario; sticker, avatar, marco są męskie: „sticker común”, l.mn. „comunes”",
+  "fr": "commun",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "ordinaire",
+   "normal",
+   "banal",
+   "standard"
+  ],
+  "note_fr": "comme dans les jeux : commun / rare / légendaire ; accord : autocollant commun, pochette commune ; adjectif APRÈS le nom"
  },
  "rarity_rare": {
   "pl": "rzadka",
@@ -386,7 +693,20 @@
   "uk_avoid": [
    "рідка"
   ],
-  "note_uk": "рідкий = płynny/rzadki w sensie gęstości; zgodność rodzaju"
+  "note_uk": "рідкий = płynny/rzadki w sensie gęstości; zgodność rodzaju",
+  "es": "raro",
+  "es_status": "approved",
+  "es_avoid": [
+   "escaso",
+   "poco común (jako etykieta)"
+  ],
+  "note_es": "„sticker raro”, „avatar raro”; zgodność rodzaju/liczby",
+  "fr": "rare",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "peu commun"
+  ],
+  "note_fr": "autocollant rare (après le nom ; « un rare autocollant » = un des rares)"
  },
  "rarity_legendary": {
   "pl": "legendarna",
@@ -401,7 +721,21 @@
   "note_de": "legendärer Sticker",
   "uk": "легендарна",
   "uk_status": "approved",
-  "note_uk": "zgodność rodzaju"
+  "note_uk": "zgodność rodzaju",
+  "es": "legendario",
+  "es_status": "approved",
+  "es_avoid": [
+   "épico",
+   "mítico"
+  ],
+  "note_es": "„sticker legendario”; zgodność rodzaju/liczby",
+  "fr": "légendaire",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "épique",
+   "mythique"
+  ],
+  "note_fr": "autocollant légendaire"
  },
  "family": {
   "pl": "rodzina",
@@ -415,7 +749,22 @@
   "uk_avoid": [
    "фамілія"
   ],
-  "note_uk": "przymiotnik: сімейний (jak w «Сімейні місії»); „сім’я” też poprawne; фамілія = nazwisko; „назва родини” = nazwa w aplikacji"
+  "note_uk": "przymiotnik: сімейний (jak w «Сімейні місії»); „сім’я” też poprawne; фамілія = nazwisko; „назва родини” = nazwa w aplikacji",
+  "es": "familia",
+  "es_status": "approved",
+  "es_avoid": [
+   "apellido",
+   "clan"
+  ],
+  "note_es": "„nombre de la familia” = nazwa w aplikacji; apellido = nazwisko",
+  "fr": "famille",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "foyer",
+   "ménage",
+   "nom de famille (= nazwisko)"
+  ],
+  "note_fr": "« nom de la famille », « nom de votre famille » – jamais « nom de famille » (= nom patronymique) ; adjectif « familial » ou « en famille »"
  },
  "home": {
   "pl": "dom",
@@ -437,7 +786,25 @@
    "хата",
    "квартира"
   ],
-  "note_uk": "„у мами”, „у тата”, „два доми”; dziecko może mieć kilka domów"
+  "note_uk": "„у мами”, „у тата”, „два доми”; dziecko może mieć kilka domów",
+  "es": "casa",
+  "es_status": "approved",
+  "es_avoid": [
+   "hogar (jako termin)",
+   "piso",
+   "departamento",
+   "vivienda"
+  ],
+  "note_es": "„en casa de mamá”, „en casa de papá”, „dos casas”; hogar kojarzy się z „tareas del hogar”",
+  "fr": "maison",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "foyer",
+   "ménage",
+   "domicile (sauf textes juridiques)",
+   "logement"
+  ],
+  "note_fr": "l’enfant peut avoir plusieurs maisons : « chez maman », « chez papa », « deux maisons »"
  },
  "parent": {
   "pl": "rodzic",
@@ -456,7 +823,23 @@
    "родитель",
    "предок"
   ],
-  "note_uk": "uk nie ma neutralnej l.poj.: батько = ojciec; w l.poj. obejść: „дорослий”, „мама чи тато”; prawnie „один із батьків”; „для батьків”, „батьківський”"
+  "note_uk": "uk nie ma neutralnej l.poj.: батько = ojciec; w l.poj. obejść: „дорослий”, „мама чи тато”; prawnie „один із батьків”; „для батьків”, „батьківський”",
+  "es": "padre o madre / padres",
+  "es_status": "approved",
+  "es_avoid": [
+   "progenitor",
+   "tutor (poza tekstami prawnymi)",
+   "papás (regionalne LA)"
+  ],
+  "note_es": "l.poj. bez neutralnej formy: do dziecka „mamá o papá”, w ustawieniach „madre o padre” lub „adulto”; l.mn. „padres”; prawnie „madre, padre o tutor legal”",
+  "fr": "parent",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "parent·e",
+   "tuteur (sauf textes juridiques)",
+   "géniteur"
+  ],
+  "note_fr": "masc. épicène ; dans les textes enfant : « papa ou maman », « tes parents » ; juridique : « titulaire de l’autorité parentale » si nécessaire"
  },
  "adult": {
   "pl": "dorosły",
@@ -477,7 +860,23 @@
    "взрослий",
    "старший (jako termin)"
   ],
-  "note_uk": "do dziecka: „дорослі”, „хтось із дорослих” (brak rozróżnienia adult/grown-up)"
+  "note_uk": "do dziecka: „дорослі”, „хтось із дорослих” (brak rozróżnienia adult/grown-up)",
+  "es": "adulto",
+  "es_status": "approved",
+  "es_avoid": [
+   "persona mayor",
+   "los grandes",
+   "mayor de edad (poza prawnymi)"
+  ],
+  "note_es": "do dziecka (grown-up): „un adulto”, „alguien mayor de tu familia”, „mamá, papá u otro adulto”; „persona mayor” = senior!",
+  "fr": "adulte",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "grande personne",
+   "grand",
+   "majeur"
+  ],
+  "note_fr": "épicène ; aussi dans les textes enfant (« Demande à un adulte ») – pas de distinction adult/grown-up en fr"
  },
  "child": {
   "pl": "dziecko",
@@ -498,7 +897,31 @@
    "ребьонок",
    "дитинка (poza tekstami ciepłymi)"
   ],
-  "note_uk": "l.mn. діти; zakładka „Діти”"
+  "note_uk": "l.mn. діти; zakładka „Діти”",
+  "es": "niño / niña",
+  "es_status": "approved",
+  "es_avoid": [
+   "crío",
+   "chaval",
+   "peque",
+   "chamaco",
+   "pibe",
+   "chico",
+   "niñ@",
+   "niñxs",
+   "niñes"
+  ],
+  "note_es": "l.mn. „niños” (męski generyczny OK); zakładka „Niños”; bez form inkluzywnych z @/x/e; „hijo/hija” gdy mowa o relacji",
+  "fr": "enfant",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "gamin",
+   "gosse",
+   "môme",
+   "kid",
+   "bambin"
+  ],
+  "note_fr": "épicène (un/une enfant) ; pluriel enfants ; onglet « Enfants »"
  },
  "today": {
   "pl": "Dziś",
@@ -513,7 +936,22 @@
   "note_de": "Tab/Hauptbildschirm",
   "uk": "Сьогодні",
   "uk_status": "approved",
-  "note_uk": "zakładka i ekran główny"
+  "note_uk": "zakładka i ekran główny",
+  "es": "Hoy",
+  "es_status": "approved",
+  "es_avoid": [
+   "Hoy día",
+   "Resumen del día"
+  ],
+  "note_es": "zakładka i ekran główny",
+  "fr": "Aujourd’hui",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "Auj.",
+   "Ce jour",
+   "Tableau de bord"
+  ],
+  "note_fr": "onglet et écran principal ; 11 car. > max 10 de l’onglet → à décider : relever max à 11, sinon « Jour » (paire avec « Semaine ») ; apostrophe U+2019"
  },
  "invite_code": {
   "pl": "kod",
@@ -534,7 +972,23 @@
    "пароль",
    "інвайт"
   ],
-  "note_uk": "6-cyfrowy kod albo QR-код"
+  "note_uk": "6-cyfrowy kod albo QR-код",
+  "es": "código",
+  "es_status": "approved",
+  "es_avoid": [
+   "PIN",
+   "contraseña",
+   "clave"
+  ],
+  "note_es": "código de 6 dígitos albo código QR; clave = hasło w części LA",
+  "fr": "code",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "PIN",
+   "mot de passe",
+   "code d’invitation (sauf si clarté nécessaire)"
+  ],
+  "note_fr": "« code à 6 chiffres » ou « code QR »"
  },
  "device": {
   "pl": "urządzenie",
@@ -553,7 +1007,26 @@
    "девайс",
    "устройство"
   ],
-  "note_uk": "телефон w tekstach do dziecka"
+  "note_uk": "телефон w tekstach do dziecka",
+  "es": "dispositivo",
+  "es_status": "approved",
+  "es_avoid": [
+   "móvil",
+   "celular",
+   "ordenador",
+   "computadora",
+   "aparato",
+   "device"
+  ],
+  "note_es": "do dziecka „teléfono” / „tableta”; móvil/celular/ordenador/computadora regionalne",
+  "fr": "appareil",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "device",
+   "dispositif",
+   "machine"
+  ],
+  "note_fr": "dans les textes enfant : « téléphone », « tablette » (jamais portable/cellulaire/natel)"
  },
  "profile": {
   "pl": "profil",
@@ -566,7 +1039,19 @@
   ],
   "uk": "профіль",
   "uk_status": "approved",
-  "note_uk": "rodzaj męski"
+  "note_uk": "rodzaj męski",
+  "es": "perfil",
+  "es_status": "approved",
+  "es_avoid": [
+   "cuenta (inny termin)"
+  ],
+  "note_es": "rodzaj męski",
+  "fr": "profil",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "compte (autre notion)"
+  ],
+  "note_fr": "le profil (masc.)"
  },
  "collection": {
   "pl": "kolekcja",
@@ -579,7 +1064,19 @@
   ],
   "uk": "колекція",
   "uk_status": "approved",
-  "note_uk": "„моя колекція”"
+  "note_uk": "„моя колекція”",
+  "es": "colección",
+  "es_status": "approved",
+  "es_avoid": [
+   "colecta"
+  ],
+  "note_es": "„mi colección”",
+  "fr": "collection",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "recueil"
+  ],
+  "note_fr": "« ma collection » ; verbe « collectionner »"
  },
  "pass_late": {
   "pl": "zaliczyć / Zalicz",
@@ -601,7 +1098,25 @@
    "підтвердити",
    "прийняти"
   ],
-  "note_uk": "przyjęcie zgłoszenia po terminie; „Зарахувати”, „Зараховано!”; CELOWO inne niż approve"
+  "note_uk": "przyjęcie zgłoszenia po terminie; „Зарахувати”, „Зараховано!”; CELOWO inne niż approve",
+  "es": "aceptar",
+  "es_status": "approved",
+  "es_avoid": [
+   "aprobar",
+   "validar",
+   "contar",
+   "pasar"
+  ],
+  "note_es": "zgłoszenie po terminie: „Aceptar”, „Aceptar por {points} pts”, „¡Aceptada!”; CELOWO inne niż approve",
+  "fr": "accepter",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "valider (réservé à approve)",
+   "compter",
+   "passer",
+   "approuver"
+  ],
+  "note_fr": "accepter une déclaration en retard – VOLONTAIREMENT différent de approve ; bouton « Accepter », « Accepter pour {points} pts »"
  },
  "template_list": {
   "pl": "menu (lista szablonów misji)",
@@ -624,7 +1139,24 @@
   "uk_avoid": [
    "меню"
   ],
-  "note_uk": "zakładka rodzica z szablonami misji"
+  "note_uk": "zakładka rodzica z szablonami misji",
+  "es": "Misiones (pestaña)",
+  "es_status": "approved",
+  "es_avoid": [
+   "menú",
+   "catálogo",
+   "plantillas (jako nazwa zakładki)"
+  ],
+  "note_es": "zakładka rodzica z szablonami misji",
+  "fr": "Missions",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "Menu",
+   "Modèles (comme nom d’onglet)",
+   "Catalogue",
+   "Liste"
+  ],
+  "note_fr": "onglet parent avec les modèles de missions (8 car.)"
  },
  "schedule": {
   "pl": "seria (powtarzanie zadania)",
@@ -645,7 +1177,25 @@
    "серія",
    "графік (do dziecka)"
   ],
-  "note_uk": "powtarzanie misji; „Змінити розклад (з завтра)”; NIE streak"
+  "note_uk": "powtarzanie misji; „Змінити розклад (з завтра)”; NIE streak",
+  "es": "repetición",
+  "es_status": "approved",
+  "es_avoid": [
+   "serie",
+   "racha",
+   "calendario (jako główny termin)",
+   "horario"
+  ],
+  "note_es": "cykliczne przypisanie: „Dejar de repetir”, „repeticiones activas”, „Cambiar la repetición (desde mañana)”; NIE streak",
+  "fr": "répétition",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "série",
+   "planning",
+   "périodicité",
+   "programme"
+  ],
+  "note_fr": "attribution récurrente ; « Arrêter la répétition », « répétitions en cours », « se répète chaque lundi » ; « récurrence » acceptable dans les réglages ; JAMAIS streak"
  },
  "shield": {
   "pl": "tarcza",
@@ -663,7 +1213,22 @@
   "uk_avoid": [
    "щиток"
   ],
-  "note_uk": "щиток = tablica elektryczna/ochraniacz; „Щит урятував твою серію!”"
+  "note_uk": "щиток = tablica elektryczna/ochraniacz; „Щит урятував твою серію!”",
+  "es": "escudo",
+  "es_status": "approved",
+  "es_avoid": [
+   "protector (jako termin)",
+   "protección"
+  ],
+  "note_es": "„¡El escudo salvó tu racha!”",
+  "fr": "bouclier",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "protection",
+   "écu",
+   "gel de série"
+  ],
+  "note_fr": "« Le bouclier a sauvé ta série ! » (masc.)"
  },
  "_forbidden": {
   "en": [
@@ -694,6 +1259,37 @@
    "\\bочк(и|ів|ами|ам|ах)\\b",
    "\\bподряд\\b",
    "\\bребьон\\w*"
+  ],
+  "es": [
+   "\\btareas?\\s+(del\\s+hogar|dom[eé]sticas?|de\\s+(la\\s+)?casa)\\b",
+   "\\bquehaceres?\\b",
+   "\\blabores?\\b",
+   "\\boficios?\\s+(de\\s+la\\s+casa|del\\s+hogar|dom[eé]sticos?)\\b",
+   "\\bhacer\\s+(los|tus|sus)\\s+oficios\\b",
+   "\\bfaenas?\\b",
+   "\\bobligaciones\\s+(dom[eé]sticas|del\\s+hogar|de\\s+(la\\s+)?casa)\\b",
+   "\\bdeberes\\b",
+   "\\btrabajos?\\s+dom[eé]sticos?\\b",
+   "\\bmandados?\\b",
+   "\\bvosotr[oa]s\\b",
+   "\\bpegatinas?\\b",
+   "\\bcalcoman[ií]as?\\b",
+   "\\bhuchas?\\b",
+   "\\bordenador(es)?\\b",
+   "\\bcog(er|e|es|en|é|í|iste|ió|imos|ido|ida)\\b",
+   "\\bniñ(@|x|e)s?(?!\\w)"
+  ],
+  "fr": [
+   "\\bcorvées?\\b",
+   "\\btâches?\\s+(ménagères?|domestiques?)\\b",
+   "\\btravaux\\s+(ménagers|domestiques)\\b",
+   "\\btravail\\s+(ménager|domestique)\\b",
+   "\\bfaire\\s+le\\s+ménage\\b",
+   "\\bdevoirs\\b",
+   "\\bobligations?\\b(?!\\s+l[ée]gales?)",
+   "\\bstickers?\\b",
+   "\\bstreaks?\\b",
+   "\\bboosters?\\b"
   ]
  }
 }

@@ -1,0 +1,51 @@
+{
+ "notify.rejected_title": {
+  "decision": "use_naturalness",
+  "reason": "devuelta = termino del glosario, sentido igual que 'do poprawki'"
+ },
+ "api_err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "mismo sentido (limite = puntos de la mision)"
+ },
+ "page_privacy.intro_summary": {
+  "decision": "use_naturalness",
+  "reason": "promesas intactas (sin anuncios, analitica, seguimiento, no venta, solo proveedores tecnicos)"
+ },
+ "page_privacy.s1_heading": {
+  "decision": "use_naturalness",
+  "reason": "administrator danych = responsable del tratamiento (RGPD)"
+ },
+ "page_privacy.s3_item1": {
+  "decision": "use_naturalness",
+  "reason": "solo anade 'codigo'; mismo sentido"
+ },
+ "page_privacy.s5_p1": {
+  "decision": "use_naturalness",
+  "reason": "no venta, sin marketing, proveedores por encargo: igual que pl"
+ },
+ "page_privacy.s5_p3": {
+  "decision": "use_naturalness",
+  "reason": "enlaces firmados, 48 h maximo: igual que pl"
+ },
+ "page_delete.what_deleted_item1": {
+  "decision": "use_naturalness",
+  "reason": "misiones se quedan sin datos y pasan al admin (nuevo si se cedio el rol): igual que pl"
+ },
+ "tester_email.pending_review": {
+  "decision": "use_naturalness",
+  "reason": "mismo sentido (reintentar mas tarde)"
+ },
+ "tester_email.kids_no_phone_body": {
+  "decision": "use_naturalness",
+  "reason": "etiqueta 'Cambiar a cuenta infantil' = parent_settings.switch_to_child"
+ },
+ "tester_email.kids_no_phone_text": {
+  "decision": "use_naturalness",
+  "reason": "igual que la version HTML"
+ },
+ "page_privacy.s2_p2": {
+  "decision": "fix",
+  "text": "El código QR para unirse lo lee el escáner de Google (Google ML Kit / servicios de Google Play) directamente en el teléfono; la app no tiene acceso a la cámara ni a las fotos que se hacen con ella.",
+  "reason": "pl: sin acceso a la camara ni a las fotos de ella; 'tus fotos' amplia/cambia el sentido (galeria del usuario)"
+ }
+}

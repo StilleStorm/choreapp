@@ -1,0 +1,157 @@
+{
+ "join.intro_child": {
+  "verdict": "change",
+  "proposed": "Papa ou maman affiche un code QR et 6 chiffres dans son appli : Paramètres → Ajouter un enfant.",
+  "reason": "« un parent » au singulier sonne administratif ; carte : « un adulte », « papa ou maman »"
+ },
+ "join.already_here_warning": {
+  "verdict": "change",
+  "proposed": "Ce téléphone est déjà dans la maison « {family_name} ». Si tu la rejoins, un nouveau profil vide sera créé. Pour garder tes points, demande à un adulte le code de ton profil dans Paramètres : « Ajouter un autre appareil ».",
+  "reason": "« un parent » au singulier sonne administratif ; carte : « un adulte », « papa ou maman » ; libellé cité inchangé"
+ },
+ "join.child_name_label": {
+  "verdict": "change",
+  "proposed": "Comment tu t’appelles ?",
+  "reason": "« Comment je t’appelle ? » est peu idiomatique ; formule naturelle pour un enfant"
+ },
+ "join.too_many_attempts": {
+  "verdict": "change",
+  "proposed": "Trop d’essais. Nouvel essai possible dans 15 minutes.",
+  "reason": "who: both ; même message que err.too_many_attempts, sans tu/vous"
+ },
+ "err.too_many_attempts": {
+  "verdict": "change",
+  "proposed": "Trop d’essais. Nouvel essai possible dans 15 minutes.",
+  "reason": "cohérence avec join.too_many_attempts ; sans « vous » pour l’enfant"
+ },
+ "err.invite_invalid": {
+  "verdict": "change",
+  "proposed": "Le code ne marche pas – il a peut-être expiré. Demande un nouveau code à un adulte de la famille et réessaie.",
+  "reason": "« un parent » au singulier sonne administratif ; carte : « un adulte », « papa ou maman » ; vaut aussi pour le 2e parent"
+ },
+ "err.invite_expired": {
+  "verdict": "change",
+  "proposed": "Ce code a expiré ou a déjà servi – demande un nouveau code à un adulte de la famille.",
+  "reason": "« un parent » au singulier sonne administratif ; carte : « un adulte », « papa ou maman »"
+ },
+ "err.network": {
+  "verdict": "change",
+  "proposed": "Pas de connexion Internet. Réessayer dans un instant.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "err.server_error": {
+  "verdict": "change",
+  "proposed": "Un problème est survenu de notre côté. Merci de réessayer.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "err.unauthorized": {
+  "verdict": "change",
+  "proposed": "Session expirée. Il faut se reconnecter.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "err.forbidden": {
+  "verdict": "change",
+  "proposed": "Cette action n’est pas autorisée.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "err.invalid_input": {
+  "verdict": "change",
+  "proposed": "Certains champs ne sont pas bien remplis.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "err.admin_must_delete_family": {
+  "verdict": "change",
+  "proposed": "L’administrateur doit d’abord céder son rôle à un autre adulte ou supprimer toute la famille.",
+  "reason": "« céder le rôle » partout ailleurs (Paramètres, pages légales)"
+ },
+ "err.template_not_found": {
+  "verdict": "change",
+  "proposed": "Cette mission n’est plus dans l’onglet Missions.",
+  "reason": "« la liste Missions » sonne traduit ; c’est l’onglet"
+ },
+ "err.past_day": {
+  "verdict": "change",
+  "proposed": "Un jour passé ne peut plus être modifié. Choisissez aujourd’hui ou un jour à venir.",
+  "reason": "« un jour suivant » est ambigu"
+ },
+ "err.date_in_past": {
+  "verdict": "change",
+  "proposed": "Impossible d’ajouter une mission à une date passée. Ajoutez-la pour aujourd’hui.",
+  "reason": "comme api_err.date_in_past"
+ },
+ "err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Pas plus de points que la mission n’en rapporte.",
+  "reason": "comme api_err.points_too_high"
+ },
+ "forgot.code_sent": {
+  "verdict": "change",
+  "proposed": "Si un compte existe pour <b>{email}</b>, vous allez y recevoir dans un instant un code à 6 chiffres. Il est valable 15 minutes.",
+  "reason": "« va y arriver » est maladroit"
+ },
+ "forgot.sender_hint": {
+  "verdict": "change",
+  "proposed": "Le code est envoyé depuis l’adresse {sender_email}. Pensez à vérifier vos spams.",
+  "reason": "plus naturel"
+ },
+ "update.explain_with_size": {
+  "verdict": "change",
+  "proposed": "L’appli télécharge elle-même la nouvelle version ({size}) et ouvre l’installation. Les points et les autocollants sont conservés.",
+  "reason": "who: both ; « tu » ici, « vous » ailleurs sur le même écran → impersonnel"
+ },
+ "update.explain": {
+  "verdict": "change",
+  "proposed": "L’appli télécharge elle-même la nouvelle version et ouvre l’installation. Les points et les autocollants sont conservés.",
+  "reason": "idem"
+ },
+ "update.permission_body": {
+  "verdict": "change",
+  "proposed": "Le téléphone demande si cette appli peut installer ses mises à jour. Dans les paramètres qui vont s’ouvrir, activer <b>« Autoriser cette source »</b>, puis revenir ici (flèche retour).",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif ; libellé cité inchangé"
+ },
+ "update.ready_hint": {
+  "verdict": "change",
+  "proposed": "Dans la fenêtre du téléphone, choisir « Installer » (ou « Mettre à jour »).",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif ; libellés cités inchangés"
+ },
+ "update.up_to_date": {
+  "verdict": "change",
+  "proposed": "C’est la dernière version.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "updater_err.network": {
+  "verdict": "change",
+  "proposed": "Impossible de télécharger la mise à jour. Vérifier la connexion Internet, puis réessayer.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "unlock.android_subtitle": {
+  "verdict": "change",
+  "proposed": "Déverrouillez comme d’habitude",
+  "reason": "« comme votre téléphone » est calqué"
+ },
+ "updater_err.size_mismatch": {
+  "verdict": "change",
+  "proposed": "Le fichier téléchargé est incomplet. Merci de réessayer.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "updater_err.checksum_mismatch": {
+  "verdict": "change",
+  "proposed": "Le fichier téléchargé est endommagé. Merci de réessayer.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "updater_err.install_failed": {
+  "verdict": "change",
+  "proposed": "Impossible d’ouvrir l’installation. Merci de réessayer.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "updater_err.no_file": {
+  "verdict": "change",
+  "proposed": "Il faut d’abord télécharger la mise à jour.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ },
+ "updater_err.unknown": {
+  "verdict": "change",
+  "proposed": "Un problème est survenu avec la mise à jour. Merci de réessayer.",
+  "reason": "who: both – pas de « vous » qu’un enfant lit aussi ; carte : tournure impersonnelle/infinitif"
+ }
+}

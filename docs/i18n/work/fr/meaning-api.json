@@ -1,0 +1,76 @@
+{
+ "notify.digest_title": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "notify.reward_title": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "notify.rejected_body_default": {
+  "decision": "fix",
+  "reason": "la proposition ajoute « Encore un petit effort ! » absent du pl; reste « papa ou maman » (parent)",
+  "text": "Papa ou maman te demande de la refaire."
+ },
+ "api_err.invite_invalid": {
+  "decision": "fix",
+  "reason": "« un adulte » élargit « rodzica »; garder le parent",
+  "text": "Le code ne marche pas – il a peut-être expiré. Demande un nouveau code à papa ou maman et réessaie."
+ },
+ "api_err.invite_expired": {
+  "decision": "fix",
+  "reason": "idem: parent, pas adulte quelconque",
+  "text": "Ce code a expiré ou a déjà servi – demande un nouveau code à papa ou maman."
+ },
+ "api_err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "api_err.date_in_past": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "api_err.move_to_today_future": {
+  "decision": "keep_translator",
+  "reason": "pl « zaliczyć » = Accepter (distinction voulue avec Valider); « marquer comme faite » la perd"
+ },
+ "email_reset.reply_footer": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "page_delete.html_title": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "tester_email.signoff": {
+  "decision": "dispute",
+  "reason": "pl « Ściskamy » = on vous serre dans nos bras (chaleur); « Belle journée » perd l’affection, « Bises » peut sembler familier pour un mail public. Compromis possible: « Amicalement à toute la famille ! »",
+  "text": "Amicalement à toute la famille !"
+ },
+ "tester_email.kids_no_phone_body": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "tester_email.kids_no_phone_text": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "tester_email.kids_own_phone_body": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "tester_email.kids_own_phone_text": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "tester_email.header_tagline": {
+  "decision": "fix",
+  "reason": "pl « rodzinne misje » = missions en famille; « mes missions » perd « famille » (cf. welcome.tagline)",
+  "text": "missions en famille · version {version}"
+ },
+ "tester_email.kids_apk_button": {
+  "decision": "fix",
+  "reason": "« telefon dziecka » perdu (max 28)",
+  "text": "Installer sur son téléphone"
+ }
+}
