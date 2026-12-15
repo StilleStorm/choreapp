@@ -127,7 +127,7 @@ const deleteAccount = page(
 <li>Dotknij <strong>Usuń konto</strong>.</li>
 <li>Wpisz swoje hasło i potwierdź.</li>
 </ol>
-<p><strong>Administrator rodziny</strong> (dorosły, który ją założył, albo ten, któremu przekazano tę rolę): jeśli w rodzinie są inni dorośli, wybierz <strong>Przekaż rolę administratora i usuń tylko moje konto</strong> i wskaż nowego administratora; rodzina zostaje. Możesz też wybrać <strong>Usuń całą rodzinę</strong>. Jeśli jesteś jedynym dorosłym, możesz usunąć tylko całą rodzinę. Rolę można też przekazać bez usuwania konta: <strong>Ustawienia → Rodzice i opiekunowie → Przekaż rolę administratora</strong>.</p>
+<p><strong>Administrator rodziny</strong> (dorosły, który ją założył, albo ten, któremu przekazano tę rolę): jeśli chcesz odejść, a rodzinę zostawić, najpierw przekaż rolę innemu dorosłemu: <strong>Ustawienia → Rodzice i opiekunowie → Przekaż rolę administratora</strong> (ten sam przycisk jest też w oknie <strong>Usuń rodzinę</strong>). Potem usuń swoje konto przyciskiem <strong>Usuń konto</strong> na dole Ustawień; rodzina zostaje, a Twoje zadania przechodzą na nowego administratora. Możesz też od razu usunąć całą rodzinę przyciskiem <strong>Usuń rodzinę</strong> na dole Ustawień. Jeśli jesteś jedynym dorosłym, możesz usunąć tylko całą rodzinę.</p>
 <p>Profil dziecka usuwa administrator rodziny: <strong>Ustawienia → dotknij dziecka → Usuń z rodziny</strong>. Dzieci nie mają własnego konta z e-mailem.</p>
 
 <h2>E-mailem (do 30 dni)</h2>
