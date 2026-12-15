@@ -90,7 +90,7 @@
   "text": "Om det inte var du kan du strunta i det här mejlet."
  },
  "email_reset.reply_footer": {
-  "text": "Svar på det här mejlet går till den som har skapat appen {app_name}."
+  "text": "Den som har skapat appen {app_name} får svaren på det här mejlet."
  },
  "api_label.ledger_bonus": {
   "text": "Bonus från en vuxen: {note}"
@@ -138,7 +138,7 @@
   "text": "Integritetspolicy"
  },
  "page_privacy.title": {
-  "text": "Integritetspolicy för {app_name}"
+  "text": "Integritetspolicy för appen {app_name}"
  },
  "page_privacy.updated": {
   "text": "Senast ändrad: {updated_date}"
@@ -360,7 +360,7 @@
   "text": "Ta bort konto"
  },
  "page_delete.title": {
-  "text": "Så tar du bort ditt konto i {app_name}"
+  "text": "Så tar du bort ditt konto i appen {app_name}"
  },
  "page_delete.subtitle": {
   "text": "Appen {app_name}, {controller}"
@@ -381,7 +381,7 @@
   "text": "Skriv ditt lösenord och bekräfta."
  },
  "page_delete.in_app_p1": {
-  "text": "<strong>Familjens administratör</strong> (den vuxna som skapade familjen eller som har fått rollen överlämnad): om det finns andra vuxna i familjen väljer du <strong>Lämna över rollen och ta bort bara mitt konto</strong> och anger en ny administratör; familjen finns kvar. Du kan också välja <strong>Ta bort hela familjen</strong>. Om du är den enda vuxna kan du bara ta bort hela familjen. Rollen kan också lämnas över utan att du tar bort ditt konto: <strong>Alternativ → Föräldrar och andra vuxna → Lämna över administratörsrollen</strong>."
+  "text": "<strong>Familjens administratör</strong> (den vuxna som skapade familjen eller som har fått rollen överlämnad): om du vill gå ur familjen men låta den finnas kvar, lämnar du först över rollen till en annan vuxen: <strong>Alternativ → Föräldrar och andra vuxna → Lämna över administratörsrollen</strong> (samma knapp finns också i fönstret <strong>Ta bort familjen</strong>). Ta sedan bort ditt konto med knappen <strong>Ta bort kontot</strong> längst ned i Alternativ; familjen finns kvar och uppdragen du har skapat går över till den nya administratören. Du kan också ta bort hela familjen direkt med knappen <strong>Ta bort familjen</strong> längst ned i Alternativ. Om du är den enda vuxna kan du bara ta bort hela familjen."
  },
  "page_delete.in_app_p2": {
   "text": "Ett barns profil tas bort av familjens administratör: <strong>Alternativ → tryck på barnet → Ta bort från familjen</strong>. Barn har inget eget konto med e-postadress."
@@ -414,16 +414,16 @@
   "text": "Ta bort konto"
  },
  "tester_email.subject": {
-  "text": "En ny version av {app_name} ({version}) väntar på er!"
+  "text": "En ny version av appen {app_name} ({version}) väntar på er!"
  },
  "tester_email.header_tagline": {
-  "text": "för hela familjen · version {version}"
+  "text": "familjeuppdrag · version {version}"
  },
  "tester_email.greeting": {
   "text": "Hej!"
  },
  "tester_email.intro_html": {
-  "text": "Det finns en ny version av appen {app_name}. Tack för att ni testar den tillsammans med oss!"
+  "text": "En ny version av appen {app_name} har kommit. Tack för att ni testar den tillsammans med oss!"
  },
  "tester_email.intro_text": {
   "text": "Det finns en ny version av appen {app_name} ({version}). Tack för att ni testar den tillsammans med oss!"
@@ -489,7 +489,7 @@
   "text": "Hämta till barnets telefon"
  },
  "tester_email.kids_after_launch": {
-  "text": "Efter lanseringen finns {app_name} i Google Play även för barnens telefoner."
+  "text": "Efter lanseringen finns appen {app_name} i Google Play även för barnens telefoner."
  },
  "tester_email.feedback_html": {
   "text": "Är det något som inte fungerar, eller har ni en idé? Svara på det här mejlet – vi läser allt."
@@ -501,6 +501,6 @@
   "text": "Varma hälsningar till hela familjen!"
  },
  "tester_email.footer_unsubscribe": {
-  "text": "Ni står på testarlistan för {app_name}. Vill ni inte testa längre? Svara ”avregistrera”."
+  "text": "Ni står på testarlistan för appen {app_name} och får därför det här mejlet. Vill ni inte testa längre? Svara ”avregistrera”."
  }
 }

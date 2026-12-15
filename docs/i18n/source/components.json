@@ -324,11 +324,12 @@
   "note": "„Mam kod od rodzica” musi być identyczne z przyciskiem na ekranie powitalnym."
  },
  "invite_sheet.hint_join_parent": {
-  "pl": "Drugi rodzic wybiera „Mam kod od rodzica”, a potem ustawia swój e-mail i hasło.",
+  "pl": "Drugi rodzic wybiera „Drugi rodzic? Mam kod”, a potem ustawia swój e-mail i hasło.",
   "who": "parent",
   "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, instrukcja nad kodem QR (drugi rodzic)",
   "where_en": "Parent's Settings, invitation QR code sheet, instruction above the QR code (second parent)",
-  "file": "apps/mobile/src/lib/components/InviteSheet.svelte:132"
+  "file": "apps/mobile/src/lib/components/InviteSheet.svelte:132",
+  "note": "Cytuje przycisk welcome.second_parent_button – w tłumaczeniu cytować DOKŁADNIE jego tekst w danym języku. (Poprawka pl 15.12.2026.)"
  },
  "invite_sheet.hint_add_device": {
   "pl": "Na kolejnym urządzeniu wybierz „Mam kod od rodzica”. Pozostałe urządzenia zostaną zalogowane, punkty zostają.",

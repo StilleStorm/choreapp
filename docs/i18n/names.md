@@ -13,8 +13,8 @@
 | czeski | 2 | Úkoly – rodinné mise | Úkoly |
 | słowacki | 2 | Úlohy – rodinné misie | Úlohy |
 | litewski | 2 | Užduotys – šeimos misijos | Užduotys |
-| norweski | 2 | Oppdrag – familiens eventyr | Oppdrag |
-| szwedzki | 2 | Uppdrag – för hela familjen | Uppdrag |
+| norweski | 2 | Klarte det! Oppdrag og merker | Klarte det! |
+| szwedzki | 2 | Fixat! Uppdrag & klistermärken | Fixat! |
 | duński | 2 | Udfordringer for familien | Udfordringer |
 | fiński | 2 | Tehtävät – perheen seikkailut | Tehtävät |
 | włoski | 3 | Fatto! Missioni e figurine | Fatto! |
@@ -24,3 +24,5 @@
 - `{app_name}` w tekstach = nazwa pod ikoną.
 - Francuski: przed „!” wąska twarda spacja U+202F.
 - Do sprawdzenia przy wdrożeniu: „Udfordringer” (12 znaków) pod ikoną; U+202F w launcherze; przed każdą falą kolizje w sklepie danego kraju i znaki towarowe.
+
+- 15.12.2026 (po południu): sv i nb – okrzyk dziecka zamiast „Uppdrag”/„Oppdrag” (to samo słowo co termin „misja”); decyzja Studio Managera z upoważnienia Pjotera, po sprawdzeniu przez dział (decisions.md). „Uppdrag”/„Oppdrag” wracają do roli terminu „misja”.

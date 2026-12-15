@@ -11,8 +11,9 @@ Status: **stable** (fala 2, 2026-12-15).
 - **Nie dopuszczać form duńskich i szwedzkich** (najczęstsza pułapka modeli): „mig/dig/sig” → meg/deg/seg; „hvad” → hva; „efter” → etter; „nu” → nå; „opgave” → oppgave; „klistermærke/klistermärke” → klistremerke; „indstillinger/inställningar” → innstillinger; „och/inte/också” (sv) → og/ikke/også; miękkie spółgłoski duńskie („gade”, „købe”) → norweskie („gate”, „kjøpe”). Regexy w `work/nb/glossary-nb.json` → `forbidden`.
 - Rodzice w tekstach dziecka: **mamma / pappa** (nie „mor/far”, nie „mamma/pappa” ze skośnikiem). Neutralnie: „en voksen”, „de voksne i familien”.
 - Daty, liczby, waluty wyłącznie przez Intl (nb: „1 000” ze spacją, „2,5”, „25 kr”).
-- Nazwa aplikacji: pod ikoną **„Oppdrag”** (`{app_name}`), w sklepie **„Oppdrag – familiens eventyr”** (names.md). Nie tłumaczyć, nie odmieniać (nie „Oppdraget”).
-- Uwaga: „Oppdrag” to też zwykły rzeczownik (et oppdrag, flere oppdrag) i główny termin aplikacji, więc zdanie „Oppdrag er gratis” czyta się jak „Zadania są darmowe”. Zawsze **„appen Oppdrag”** albo przebudować („I appen kan du …”, „Velkommen!”).
+- Nazwa aplikacji (od 15.12.2026): pod ikoną **„Klarte det!”** (`{app_name}`), w sklepie **„Klarte det! Oppdrag og merker”** (names.md). Nie tłumaczyć, nie odmieniać, „!” zawsze zostaje.
+- **Konwencja `{app_name}` w zdaniu:** „appen {app_name}” bez cudzysłowu („i appen Klarte det!”, „Appen Klarte det! er gratis.”); cudzysłów «…» zostaje tylko dla przycisku dziecka «Klarte det!» – nazwa i przycisk się nie mylą. {app_name} nigdy na końcu zdania przed kropką ani jako pierwsze słowo zdania; unikać też przecinka zaraz po nazwie („…appen Klarte det!, får …” – przebudować). Wyjątki bez „appen”: temat „[{app_name}] …”, tytuł karty „{title} – {app_name}”, napis na opakowaniu.
+- „oppdrag” jest znowu **tylko** zwykłym terminem glosariusza (misja), małą literą w zdaniu; wielką tylko na początku etykiety/zakładki („Oppdrag”). Obejścia typu „appen Oppdrag” – nieaktualne.
 
 ## Forma zwracania się
 - do dziecka: **du** (małą literą), krótko, ciepło, z radością; tryb rozkazujący w zachętach („Åpne pakken din!”, „Velg et tema”).
@@ -95,8 +96,8 @@ Nigdy w tekstach aplikacji i sklepu: **gjøremål** (standardowe tłumaczenie �
 - Do etapu kodu: słowo rezygnacji z maili testerów – propozycja **„avmeld”** (obsługa odpowiedzi musi je akceptować, także „meld av”); wykrywanie Mama/Tata → „mamma”/„pappa”; przełącznik Zrobiłem/Zrobiłam zbędny.
 
 ## Przykłady z aplikacji (dobre)
-- „Klarte det!” (duży przycisk dziecka)
-- „Morsomme familieoppdrag: barna tjener poeng, samler klistremerker og velger premier. Uten reklame.” (sklep)
+- „Klarte det!” (duży przycisk dziecka, a zarazem nazwa aplikacji)
+- „Barna trykker «Klarte det!», tjener poeng og velger premier. Helt uten reklame.” (sklep)
 - „Ingen internett. «Klarte det!» lagres på denne telefonen og sendes senere.”
 - „Ingen oppdrag i dag – kos deg!”
 - „Skjoldet reddet rekken din!”
@@ -120,4 +121,4 @@ Nigdy w tekstach aplikacji i sklepu: **gjøremål** (standardowe tłumaczenie �
 - Katalog: Mandarynka = Mandarin (owoc) / Mandarinand (kaczka); Czubatka = Toppand / Topphøne; „Eksamenshatt” do sprawdzenia kulturowo.
 - Do kodu: ukryć przełącznik Masc./Fem. dla nb („Klarte det!” jednakowe); etykiety punktów max 8 „{points} p”; słowo odpowiedzi przy wypisaniu „avmeld”.
 - Przycisk «Overfør administratorrollen og slett bare kontoen min» cytowany w page_delete nie ma klucza w źródle — sprawdzić w kodzie.
-- Nazwa aplikacji „Oppdrag” = też słowo pospolite (l.poj.=mn.): pisać „appen Oppdrag”.
+- (nieaktualne od 15.12.2026) Nazwa „Oppdrag” zmieniona na „Klarte det!” – patrz konwencja w „Wariant i rynek”.

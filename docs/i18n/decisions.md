@@ -212,3 +212,15 @@ Najnowsze na dole. Wpisy arbitra według wzoru z ARBITER.md; decyzje redaktora (
 ## 2026-12-15 · pt (lead)
 - Dyskusje: 6, rozstrzygnięte przez arbitra (5× tekst tłumacza, 1× „Gelato” dla task_icon.icecream). Poprawki redaktora (ręczne): 0; merge: 51 use_nat + 38 fix = 89 poprawek.
 - Do etapu kodu: Intl.PluralRules('pt') „one” dla 0; ukrycie przełącznika rodzaju Consegui!; słowo rezygnacji „cancelar”; plural dla album.to_go; sprawdzić flow kodu drugiego dorosłego (hint_join_parent).
+
+## 2026-12-15 · wszystkie · poprawki pl (hint_join_parent, page_delete.in_app_p1, busy_label)
+- `invite_sheet.hint_join_parent`: we wszystkich 15 językach cytuje teraz dokładny tekst `welcome.second_parent_button` (wcześniej błędnie cytował przycisk dziecka „Mam kod od rodzica”).
+- `page_delete.in_app_p1`: przepisane na dwa prawdziwe kroki (przekaż rolę → „Usuń konto”, albo „Usuń rodzinę”; zasada „jedyny dorosły”). Nazwy w `<strong>` = dokładne `parent_settings.section_adults/transfer_admin/delete_account/delete_family`; ścieżka zaczyna się od tej samej nazwy ustawień co w `in_app_p2` danego języka (zwykle zakładka, w it „Impostazioni”). Poprawione stare rozjazdy (np. nl „Ouders en verzorgers” → „Volwassenen”, en „Transfer admin role” → „Hand over admin role”). „Twoje zadania” = misje założone przez Ciebie (zgodnie z ekranem usuwania konta).
+- `pending.busy_label`: neutralne „chwileczkę” (wysyłanie i ładowanie); zmienione tylko tam, gdzie było „ładowanie/wykonywanie” (en, uk, es, cs, sk, lt, sv); de/fr/nb/da/fi/it/pt/nl już neutralne – bez zmian.
+
+## 2026-12-15 · sv, nb · nowa nazwa aplikacji (Fixat! / Klarte det!)
+- `app.name` = „Fixat!” / „Klarte det!”; `store.title` = „Fixat! Uppdrag & klistermärken” / „Klarte det! Oppdrag og merker” (names.md).
+- Konwencja `{app_name}` w zdaniu: „appen {app_name}” bez cudzysłowu; cudzysłów (”…” / «…») tylko dla przycisku dziecka – nazwa i przycisk się nie mylą. {app_name} nigdy na końcu zdania przed kropką ani na początku zdania (przebudowane: reply_footer, tester_email.intro_html, footer_unsubscribe). Wyjątki: temat „[{app_name}]”, tytuł karty, opakowanie.
+- „uppdrag”/„oppdrag” wraca do roli samego terminu „misja”; `welcome.tagline` i `tester_email.header_tagline` = „familjeuppdrag” / „familieoppdrag” (zamiast resztek starego tytułu sklepu).
+- Sklep: krótki opis łączy nazwę z przyciskiem („Barnet trycker på ”Fixat!”…” / „Barna trykker «Klarte det!»…”); pełny opis – tylko nazwa, wszystkie obietnice bez zmian.
+- Lista kluczy: work/rename-sv.json (13), work/rename-nb.json (9); karty lang/sv.md i lang/nb.md zaktualizowane.

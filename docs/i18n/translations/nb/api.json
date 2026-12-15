@@ -90,7 +90,7 @@
   "text": "Hvis det ikke var deg, kan du se bort fra denne e-posten."
  },
  "email_reset.reply_footer": {
-  "text": "Svar på denne e-posten går til den som har laget appen {app_name}."
+  "text": "Utvikleren av appen {app_name} får svarene på denne e-posten."
  },
  "api_label.ledger_bonus": {
   "text": "Bonus fra en voksen: {note}"
@@ -381,7 +381,7 @@
   "text": "Skriv inn passordet ditt og bekreft."
  },
  "page_delete.in_app_p1": {
-  "text": "<strong>Familiens administrator</strong> (den voksne som opprettet familien, eller den som har fått denne rollen): hvis det er andre voksne i familien, velger du <strong>Overfør administratorrollen og slett bare kontoen min</strong> og velger en ny administrator; familien blir værende. Du kan også velge <strong>Slett hele familien</strong>. Hvis du er den eneste voksne, kan du bare slette hele familien. Rollen kan også overføres uten å slette kontoen: <strong>Oppsett → Foreldre og andre voksne → Overfør administratorrollen</strong>."
+  "text": "<strong>Familiens administrator</strong> (den voksne som opprettet familien, eller den som har fått denne rollen): hvis du vil gå ut, men la familien bli værende, overfører du først rollen til en annen voksen: <strong>Oppsett → Foreldre og andre voksne → Overfør administratorrollen</strong> (den samme knappen finnes også i vinduet <strong>Slett familien</strong>). Deretter sletter du kontoen din med knappen <strong>Slett kontoen</strong> nederst i Oppsett; familien blir værende, og oppdragene du har opprettet, går over til den nye administratoren. Du kan også slette hele familien med en gang med knappen <strong>Slett familien</strong> nederst i Oppsett. Hvis du er den eneste voksne, kan du bare slette hele familien."
  },
  "page_delete.in_app_p2": {
   "text": "Barnets profil slettes av familiens administrator: <strong>Oppsett → trykk på barnet → Fjern fra familien</strong>. Barn har ikke egen konto med e-postadresse."
@@ -417,13 +417,13 @@
   "text": "En ny versjon av appen {app_name} ({version}) er klar!"
  },
  "tester_email.header_tagline": {
-  "text": "familiens eventyr · versjon {version}"
+  "text": "familieoppdrag · versjon {version}"
  },
  "tester_email.greeting": {
   "text": "Hei!"
  },
  "tester_email.intro_html": {
-  "text": "Det har kommet en ny versjon av appen {app_name}. Takk for at dere tester den sammen med oss!"
+  "text": "En ny versjon av appen {app_name} har kommet. Takk for at dere tester den sammen med oss!"
  },
  "tester_email.intro_text": {
   "text": "Det har kommet en ny versjon av appen {app_name} ({version}). Takk for at dere tester den sammen med oss!"
@@ -501,6 +501,6 @@
   "text": "Varme hilsener til hele familien!"
  },
  "tester_email.footer_unsubscribe": {
-  "text": "Dere står på testerlisten for appen {app_name}. Vil dere ikke teste lenger? Svar «avmeld»."
+  "text": "Dere står på testerlisten for appen {app_name} og får derfor denne e-posten. Vil dere ikke teste lenger? Svar «avmeld»."
  }
 }

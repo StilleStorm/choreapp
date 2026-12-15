@@ -12,8 +12,9 @@ Status: **stable** (fala 2, 2026-12-15).
   - slang szwedzki („typ”, „asså”, „najs”) i fińsko-szwedzki („kiva”, „ba”) – nigdy,
   - waluta: kronor (SE) i euro (FI) → w tekstach i sklepie **bez waluty** („riktiga pengar”, nie „25 kr”).
 - Daty, liczby, dni tygodnia i miesiące wyłącznie przez Intl (sv-SE: 1 000,5; 2026-12-15) – nigdy ręcznie. W FI Intl `sv-FI` daje 15.12.2026 – to dobrze, nie wpisywać dat.
-- Nazwa aplikacji: **„Uppdrag”** (pod ikoną, `{app_name}`), w sklepie **„Uppdrag – för hela familjen”** (names.md). Nie tłumaczyć, nie odmieniać.
-- Uwaga: „uppdrag” to też zwykły rzeczownik i termin glosariusza (misja), l.poj. = l.mn. („ett uppdrag”, „tre uppdrag”). „Uppdrag är gratis” brzmi dwuznacznie (= „zadania są darmowe”) → „appen Uppdrag är gratis”, „Med Uppdrag …”, „I appen …”. Nazwa własna wielką literą, termin małą („Lägg till uppdrag”).
+- Nazwa aplikacji (od 15.12.2026): pod ikoną **„Fixat!”** (`{app_name}`), w sklepie **„Fixat! Uppdrag & klistermärken”** (names.md). Nie tłumaczyć, nie odmieniać, „!” zawsze zostaje.
+- **Konwencja `{app_name}` w zdaniu:** „appen {app_name}” bez cudzysłowu („i appen Fixat!”, „Appen Fixat! är gratis.”); cudzysłów ”…” zostaje tylko dla przycisku dziecka ”Fixat!” – tak nazwa i przycisk się nie mylą. {app_name} nigdy na końcu zdania przed kropką („…appen Fixat!.”) ani jako pierwsze słowo zdania – przebudować szyk. Wyjątki bez „appen”: temat „[{app_name}] …”, tytuł karty „{title} – {app_name}”, napis na opakowaniu.
+- „uppdrag” jest znowu **tylko** zwykłym terminem glosariusza (misja), małą literą w zdaniu („Lägg till uppdrag”); wielką tylko na początku etykiety/zakładki („Uppdrag”). Obejścia typu „appen Uppdrag” – nieaktualne.
 
 ## Forma zwracania się
 - do dziecka: **du** (małą literą), krótko, ciepło, radośnie; tryb rozkazujący w instrukcjach jest naturalny („Tryck på ditt paket!”).
@@ -94,8 +95,8 @@ Nigdy w tekstach aplikacji i sklepu: **syssla/sysslor** (też złożenia: hushå
 - Do etapu kodu: słowo rezygnacji z maili testerów „avregistrera” (propozycja); `plural` tam, gdzie pl ma „{count} dni”; ukryć przełącznik rodzaju „Zrobiłem/Zrobiłam” dla sv.
 
 ## Przykłady z aplikacji (dobre)
-- „Fixat!” (duży przycisk dziecka)
-- „Roliga familjeuppdrag: barnen samlar poäng och klistermärken och väljer belöningar. Inga annonser.” (sklep)
+- „Fixat!” (duży przycisk dziecka, a zarazem nazwa aplikacji)
+- „Barnet trycker på ”Fixat!”, samlar poäng och väljer belöningar. Inga annonser.” (sklep)
 - Inget internet. ”Fixat!” sparas på den här telefonen och skickas senare. (cudzysłów ”…”; wewnątrz innego cytatu ’…’)
 - „Inga uppdrag i dag – njut av dagen!”
 - „Skölden räddade din svit!”
@@ -111,7 +112,7 @@ Nigdy w tekstach aplikacji i sklepu: **syssla/sysslor** (też złożenia: hushå
 - Przycisk powitalny dziecka: ”Kod från en vuxen”; zakładki: „Alternativ” (ustawienia, w ścieżkach też tak), „Belöningar”; ekran ustawień nadal nagłówkiem „Inställningar”.
 - Zakładka naklejek w sklepie: „Stickers” (arbiter; „Klistermärken” 13 > max 12, „Klistrisar” odrzucone).
 - Pułapki: „ge igen” = oddać (nie „ponów”), „ta igen” = nadrobić; „varje” + liczba pojedyncza; „engångs” nigdy samodzielnie; „Neka” zakazane (użyto „Godta inte”).
-- Nazwa aplikacji „Uppdrag” = to samo słowo co „uppdrag” (misja); pisać „appen Uppdrag” lub przeformułować.
+- (nieaktualne od 15.12.2026) Nazwa „Uppdrag” zmieniona na „Fixat!” – patrz konwencja w „Wariant i rynek”.
 - Spójność etykiet: strony WWW muszą cytować „Ta bort kontot” jak aplikacja; brak w aplikacji etykiety „Lämna över rollen och ta bort bara mitt konto” – sprawdzić z realnym flow.
 - Katalog: „Skoter” = skuter śnieżny (motorower = „Moped”); kaczki: „Mandarinand”, „Tofsand”, „Tofshöna”; ostrożnie z „Husanden/Skogsanden” (and = kaczka); „Tv-spel”.
 - Kod: słowo odpowiedzi do rezygnacji z listy testerów: „avregistrera”.
