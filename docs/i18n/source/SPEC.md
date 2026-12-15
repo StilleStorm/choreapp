@@ -14,6 +14,7 @@ Wpis:
   "vars": {"count": "liczba zadań", "name": "imię dziecka"},   // opis każdej zmiennej
   "who": "parent" | "child" | "both" | "public",  // kto czyta
   "where": "Ekran Dziś rodzica, przycisk pod listą zgłoszeń",  // gdzie się pojawia, jak wygląda (przycisk, nagłówek, toast, pusty stan, etykieta pola, placeholder, dymek, powiadomienie push…)
+  "where_en": "Parent's Today screen, button under the submitted list",  // to samo po angielsku, BEZ cytowania tekstu UI – dla recenzentów na ślepo w innych językach
   "max": 24,            // limit znaków jeśli UI go wymusza (przycisk, zakładka, chip, etykieta ikony); pomiń, gdy brak
   "file": "apps/mobile/src/routes/parent/+page.svelte:123",
   "note": "gra słów / ton / odmiana imienia — opcjonalnie"

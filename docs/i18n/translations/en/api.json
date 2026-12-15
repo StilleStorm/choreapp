@@ -1,0 +1,506 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "You have {count} notification",
+   "other": "You have {count} notifications"
+  }
+ },
+ "notify.digest_body_more": {
+  "text": "{titles}, and more"
+ },
+ "notify.task_new_title": {
+  "text": "New mission"
+ },
+ "notify.report_title": {
+  "text": "{name}: done!"
+ },
+ "notify.report_body": {
+  "text": "{title}. Check it and approve."
+ },
+ "notify.approved_title": {
+  "text": "Approved! +{points} pts"
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · you got a new sticker!"
+ },
+ "notify.rejected_title": {
+  "text": "Sent back: {title}"
+ },
+ "notify.rejected_body_default": {
+  "text": "Your parent asked you to give it another try."
+ },
+ "notify.reward_title": {
+  "text": "{name} picked a reward"
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} pts). Mark it once you’ve handed it over."
+ },
+ "notify.bonus_title": {
+  "text": "Bonus! +{amount} pts"
+ },
+ "notify.bonus_body": {
+  "text": "For: {reason}"
+ },
+ "notify.reminder_title": {
+  "text": "Today’s missions"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Just one mission left. You’ve got this!",
+   "other": "{count} missions left. You’ve got this!"
+  }
+ },
+ "api_err.date_in_past": {
+  "text": "You can’t add a mission for a past day. Add it for today instead."
+ },
+ "api_err.task_has_history": {
+  "text": "This mission is already done, so it can’t be changed. Update the app to assign it again."
+ },
+ "api_err.invite_invalid": {
+  "text": "That code didn’t work—it may have expired. Ask your parent for a new code and try again."
+ },
+ "api_err.invite_expired": {
+  "text": "This code has expired or was already used—ask your parent for a new one."
+ },
+ "api_err.points_too_high": {
+  "text": "Can’t be more than the mission’s points."
+ },
+ "api_err.feature_disabled": {
+  "text": "Custom sticker packs aren’t available in the free version. Packs you added earlier still work."
+ },
+ "api_err.move_to_today": {
+  "text": "To count an overdue mission, move it to today."
+ },
+ "api_err.move_to_today_future": {
+  "text": "To count this mission, move it to today."
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Your password reset code"
+ },
+ "email_reset.intro": {
+  "text": "Someone asked to reset the password for an account in {app_name} (family missions and rewards)."
+ },
+ "email_reset.code_line": {
+  "text": "Your code: {code}"
+ },
+ "email_reset.validity": {
+  "text": "The code is valid for 15 minutes."
+ },
+ "email_reset.not_you": {
+  "text": "If this wasn’t you, you can ignore this email."
+ },
+ "email_reset.reply_footer": {
+  "text": "Replies to this email go to the {app_name} developer."
+ },
+ "api_label.ledger_bonus": {
+  "text": "Bonus from a parent: {note}"
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Mission"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Bonus: all stickers collected"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Streak bonus"
+ },
+ "api_label.ledger_shop": {
+  "text": "Shop: {item}"
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "item"
+ },
+ "api_label.ledger_reward": {
+  "text": "Reward: {reward}"
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "Into piggy bank"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "From piggy bank"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Savings bonus"
+ },
+ "api_label.ledger_refund": {
+  "text": "Refund: {reward}"
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Mission and reward icons (built-in)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, MIT License"
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}"
+ },
+ "page_privacy.html_title": {
+  "text": "Privacy Policy"
+ },
+ "page_privacy.title": {
+  "text": "{app_name} Privacy Policy"
+ },
+ "page_privacy.updated": {
+  "text": "Last updated: {updated_date}"
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>In short:</strong> we collect only what’s needed for the app to work within your family. Kids don’t give us an email address, a password, or their real name. There are no ads, no analytics, and no tracking. We don’t sell data, and we don’t share it with anyone except the companies that technically run the app for us."
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Who is responsible for your data"
+ },
+ "page_privacy.s1_p1": {
+  "text": "The data controller is {controller}. For anything related to your data, contact us at <a href=\"mailto:{contact_email}\">{contact_email}</a>."
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. What data we collect and why"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Data"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "Whose"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Purpose"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "Email address and password (we store only a PBKDF2 hash of the password, never the password itself)"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "adults"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "signing in, resetting a forgotten password"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Adult’s first name, the family’s name"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "adults"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "showing it to family members in the app"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Child’s name chosen in the app (can be a nickname; we ask you not to enter a last name)"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "children"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "showing it to family members in the app"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Profile photo (optional; shrunk to 256 pixels on your phone)"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "adults only"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "profile picture visible to the family"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Chosen avatar and frame (ready-made pictures from the app)"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "everyone"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "profile picture visible to the family"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Missions, reports that they’re done, approvals, parent comments, points, stickers, rewards, and whether rewards were handed over"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "family"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "running the app"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Pictures a parent adds to custom sticker packs"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "adults"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "stickers and rewards within the family"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Settings: time zone, quiet hours, reminder time, app appearance"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "family"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "running the app"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Push notification token (Firebase Cloud Messaging) and app version number"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "everyone"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "sending notifications about missions and rewards"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Session identifier (random; we store only its hash)"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "everyone"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "keeping you signed in"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "IP address"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "everyone"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "protection against password and code guessing (attempt counters cleared after 15–60 minutes) and technical server logs (a few days)"
+ },
+ "page_privacy.s2_p1": {
+  "text": "We don’t collect location, contacts, phone numbers, advertising IDs, or data about your use of other apps. The app contains no ads or analytics tools."
+ },
+ "page_privacy.s2_p2": {
+  "text": "The QR code for joining is scanned by Google’s scanner (Google ML Kit / Google Play services) directly on the phone; the app doesn’t get access to the camera or the photos it takes."
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Children"
+ },
+ "page_privacy.s3_item1": {
+  "text": "A child’s profile is created and managed by a parent or guardian. The child joins with a one-time QR code or 6-digit code from an adult; consent and supervision are the parent’s responsibility."
+ },
+ "page_privacy.s3_item2": {
+  "text": "We don’t collect a child’s email address, password, last name, date of birth, or location. The child only chooses a name (which can be a nickname) and an avatar and frame from ready-made pictures in the app. Children can’t add photos."
+ },
+ "page_privacy.s3_item3": {
+  "text": "A child’s data is visible only to their family in the app. It isn’t public and isn’t shared with anyone else."
+ },
+ "page_privacy.s3_item4": {
+  "text": "A parent can change the child’s name or delete their profile along with all their data at any time (Settings → the child → Remove from family)."
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Legal basis (GDPR)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Performance of a contract, i.e. providing the service you use (Art. 6(1)(b) GDPR): account, family, missions, notifications."
+ },
+ "page_privacy.s4_item2": {
+  "text": "Legitimate interests (Art. 6(1)(f) GDPR): security, abuse prevention, technical logs."
+ },
+ "page_privacy.s4_item3": {
+  "text": "We process a child’s data at the request and under the supervision of the parent or legal guardian who creates the child’s profile."
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Where your data is stored and who processes it"
+ },
+ "page_privacy.s5_p1": {
+  "text": "We don’t sell data or share it with other companies for marketing purposes. We use only providers that technically run the app on our behalf:"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: app server, database, and files (Cloudflare Workers, D1, R2). The database and files are stored in Europe (Western Europe region). Cloudflare also sends the password reset code emails (Cloudflare Email Sending)."
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: delivering push notifications to the phone. A notification contains a short text, e.g. a mission title and a person’s name."
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit / Google Play services</strong>: QR code scanner that runs on the phone."
+ },
+ "page_privacy.s5_p2": {
+  "text": "If a provider processes data outside the European Economic Area, it does so on the basis of standard contractual clauses or a European Commission adequacy decision."
+ },
+ "page_privacy.s5_p3": {
+  "text": "The connection to the server is encrypted (HTTPS). Photos and pictures are available only through signed links valid for up to 48 hours."
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. How long we keep data"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Account and family data: for as long as the account exists. When an account or family is deleted, the data is erased immediately, including photos."
+ },
+ "page_privacy.s6_item2": {
+  "text": "Invite codes and password reset codes: valid for 15 minutes, after which they stop working."
+ },
+ "page_privacy.s6_item3": {
+  "text": "Sign-in attempt counters (with IP address or email): from 15 minutes to 1 hour."
+ },
+ "page_privacy.s6_item4": {
+  "text": "Technical server logs at Cloudflare: a few days."
+ },
+ "page_privacy.s6_item5": {
+  "text": "Notification tokens: until you sign out, delete your account, or Google invalidates the token."
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Deleting your account"
+ },
+ "page_privacy.s7_p1": {
+  "text": "You can delete your account in the app: Settings → Account → Delete account. The family admin can first transfer the admin role to another adult and delete only their own account, or delete the whole family with all its data. You can also email <a href=\"mailto:{contact_email}\">{contact_email}</a> from your account’s email address. Details: <a href=\"/delete-account\">how to delete your account</a>."
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Your rights"
+ },
+ "page_privacy.s8_p1": {
+  "text": "You have the right to access your data, to rectification, erasure, restriction of processing, and data portability, and the right to object. A parent or guardian exercises these rights on the child’s behalf. You can make most changes yourself in the app; for anything else, email <a href=\"mailto:{contact_email}\">{contact_email}</a> and we’ll reply within 30 days."
+ },
+ "page_privacy.s8_p2": {
+  "text": "You also have the right to lodge a complaint with the Polish supervisory authority, the President of the Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, UODO), ul. Stawki 2, 00-193 Warsaw, Poland, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>."
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Changes"
+ },
+ "page_privacy.s9_p1": {
+  "text": "We’ll let you know about important changes to this policy in the app. The date of the last update is at the top of this page."
+ },
+ "page_delete.html_title": {
+  "text": "Delete Your Account"
+ },
+ "page_delete.title": {
+  "text": "How to delete your {app_name} account"
+ },
+ "page_delete.subtitle": {
+  "text": "{app_name} app, {controller}"
+ },
+ "page_delete.in_app_heading": {
+  "text": "In the app (immediately)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Sign in as an adult."
+ },
+ "page_delete.in_app_item2": {
+  "text": "Open <strong>Settings</strong> and scroll down to the <strong>Account</strong> section."
+ },
+ "page_delete.in_app_item3": {
+  "text": "Tap <strong>Delete account</strong>."
+ },
+ "page_delete.in_app_item4": {
+  "text": "Enter your password and confirm."
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Family admin</strong> (the adult who created the family, or the one the role was transferred to): if there are other adults in the family, choose <strong>Transfer admin role and delete only my account</strong> and pick the new admin; the family stays. You can also choose <strong>Delete the whole family</strong>. If you’re the only adult, you can only delete the whole family. You can also transfer the role without deleting your account: <strong>Settings → Parents and caregivers → Transfer admin role</strong>."
+ },
+ "page_delete.in_app_p2": {
+  "text": "A child’s profile is deleted by the family admin: <strong>Settings → tap the child → Remove from family</strong>. Children don’t have their own account with an email address."
+ },
+ "page_delete.by_email_heading": {
+  "text": "By email (within 30 days)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "If you can’t access the app, email <a href=\"mailto:{contact_email}?subject=Account%20deletion\">{contact_email}</a> from the email address you use to sign in and ask us to delete your account (or the whole family, if you’re its admin). We’ll delete the data within 30 days and confirm by email."
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "What gets deleted"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>Adult account:</strong> email address, password hash, first name, profile photo, sessions, notification tokens, invite codes, and password reset codes. Missions this person created stay in the family (assigned to the admin, including a new admin if the person deleting their account transferred the role), without their data."
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Whole family (admin):</strong> all members and their data, missions, reports, points, stickers, rewards, custom sticker packs, all photos and pictures, and family settings."
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Child profile:</strong> name, avatar and frames, points, stickers, mission and reward history, sessions, and notification tokens."
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "Deleting in the app is immediate and permanent. We don’t keep copies of deleted data. Short-lived technical server logs (IP address, request time) disappear on their own after a few days."
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Privacy Policy</a>"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Account deletion"
+ },
+ "tester_email.subject": {
+  "text": "A new version of {app_name} ({version}) is ready!"
+ },
+ "tester_email.header_tagline": {
+  "text": "family missions · version {version}"
+ },
+ "tester_email.greeting": {
+  "text": "Hi there!"
+ },
+ "tester_email.intro_html": {
+  "text": "There’s a new version of {app_name}. Thanks for testing it with us!"
+ },
+ "tester_email.intro_text": {
+  "text": "There’s a new version of {app_name} ({version}). Thanks for testing it with us!"
+ },
+ "tester_email.whats_new_heading": {
+  "text": "What’s new"
+ },
+ "tester_email.parents_heading": {
+  "text": "For parents"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "Not testing yet?"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Join and install the app from Google Play using the same Google account this email was sent to."
+ },
+ "tester_email.parents_join_text": {
+  "text": "Not testing yet? Join here (using the same Google account this email was sent to):"
+ },
+ "tester_email.join_button": {
+  "text": "Join the test"
+ },
+ "tester_email.pending_review": {
+  "text": "Google is still reviewing this version. You can join the test now, and if Google Play says the app isn’t available, check back in a few hours."
+ },
+ "tester_email.parents_already_heading": {
+  "text": "Already testing?"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Update the app in Google Play."
+ },
+ "tester_email.parents_update_text": {
+  "text": "Already testing? Update the app in Google Play:"
+ },
+ "tester_email.store_button": {
+  "text": "Open in Google Play"
+ },
+ "tester_email.kids_heading": {
+  "text": "For kids"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play doesn’t let kids (Google accounts of minors) join tests. While testing is on, your child can use {app_name} in one of two ways:"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Your child doesn’t have a phone"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Use the app from Google Play on a parent’s phone: in Settings, choose “Switch to child account” and hand the phone to your child. To get back to the parent account, use your fingerprint, PIN, or pattern—the same way you unlock your phone."
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Your child doesn’t have a phone: use the app from Google Play on a parent’s phone. In Settings, choose “Switch to child account” and hand the phone to your child. To get back to the parent account, use your fingerprint, PIN, or pattern—the same way you unlock your phone."
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Your child has a phone"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Install the app on it from this link. Android will ask for permission to install from outside the store; after that, the app updates itself."
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Your child has a phone: install the app on it from this link (Android will ask for permission to install from outside the store; after that, the app updates itself):"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Get it on your kid’s phone"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "After launch, {app_name} will be available on Google Play for kids’ phones, too."
+ },
+ "tester_email.feedback_html": {
+  "text": "Something not working, or have an idea? Just reply to this email—we read everything."
+ },
+ "tester_email.feedback_text": {
+  "text": "Something not working, or have an idea? Just reply to this email."
+ },
+ "tester_email.signoff": {
+  "text": "Big hugs to the whole family!"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "You’re on the {app_name} tester list. Don’t want to test anymore? Just reply “unsubscribe.”"
+ }
+}

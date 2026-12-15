@@ -1,0 +1,105 @@
+{
+ "parent_today.pass_button": {
+  "decision": "keep_translator",
+  "reason": "PL deliberately uses 'zaliczyć/Zalicz' (count it, late flow) vs 'zatwierdzić/Zatwierdź' (normal approval); keep distinct verb 'accept'"
+ },
+ "parent_today.late_other_day_hint": {
+  "decision": "keep_translator",
+  "reason": "PL deliberately uses 'zaliczyć/Zalicz' (count it, late flow) vs 'zatwierdzić/Zatwierdź' (normal approval); keep distinct verb 'accept'"
+ },
+ "parent_today.late_same_day_hint": {
+  "decision": "keep_translator",
+  "reason": "PL deliberately uses 'zaliczyć/Zalicz' (count it, late flow) vs 'zatwierdzić/Zatwierdź' (normal approval); keep distinct verb 'accept'"
+ },
+ "parent_task.stop_series_confirm": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_task.stop_button": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_tasks_new.save_only_button": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_tasks_assign.saved_info": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_task.end_series_too_hint": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_task.remove_only_button": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_task.remove_confirm": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_task.remove_button": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_task_edit.done_locked_info": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_task_edit.template_link": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_rewards.delivered_button": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_rewards.kind_permanent": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_rewards.pack_source_own": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "child_today.toast_reported": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "child_shop.to_piggy_button": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "child_shop.save_in_piggy_button": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "child_piggy.goal_current": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "child_piggy.missing_explainer": {
+  "decision": "use_naturalness",
+  "reason": "sense preserved"
+ },
+ "parent_today.reported_at": {
+  "decision": "fix",
+  "text": "sent in at {time}",
+  "reason": "PL 'zgłosił(a)' = reported/submitted, not 'done'"
+ },
+ "parent_rewards.permanent_hint": {
+  "decision": "fix",
+  "text": "Your child can buy it again and again — e.g., $3 for the tablet for 100 pts.",
+  "reason": "PL: 10 zł per 100 pts (10 pts/unit); $2 breaks the ratio, $3 is closest"
+ },
+ "child_week.subtitle": {
+  "decision": "fix",
+  "text": "What’s coming up in the next few days",
+  "reason": "PL 'w kolejnych dniach'; 'this week' narrows it"
+ }
+}

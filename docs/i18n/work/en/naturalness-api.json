@@ -1,0 +1,57 @@
+{
+ "email_reset.reply_footer": {
+  "verdict": "change",
+  "proposed": "Replies to this email go to the {app_name} developer.",
+  "reason": "'the maker of' is unusual in transactional email"
+ },
+ "page_privacy.s2_row2_data": {
+  "verdict": "change",
+  "proposed": "Adult’s first name, name of the family in the app",
+  "reason": "'family name' in English means surname — ambiguous; if surname is meant, use 'last name' instead"
+ },
+ "page_privacy.s2_row4_data": {
+  "verdict": "change",
+  "proposed": "Profile photo (optional; shrunk to 256 pixels on your phone)",
+  "reason": "'scaled down on the phone to' is stiff word order"
+ },
+ "page_privacy.s2_row6_data": {
+  "verdict": "change",
+  "proposed": "Missions, reports that they’re done, approvals, parent comments, points, stickers, rewards, and whether rewards were handed over",
+  "reason": "'their handover' is a calque; also serial comma for consistency"
+ },
+ "page_privacy.s2_p2": {
+  "verdict": "change",
+  "proposed": "The QR code for joining is scanned by Google’s scanner (Google ML Kit / Google Play services) directly on the phone; the app doesn’t get access to the camera or the photos it takes.",
+  "reason": "'gets no access … to its photos' is stiff and 'its' is ambiguous"
+ },
+ "page_privacy.s6_item2": {
+  "verdict": "change",
+  "proposed": "Invite codes and password reset codes: valid for 15 minutes, after which they stop working.",
+  "reason": "'then useless' is too blunt/informal for a policy"
+ },
+ "tester_email.kids_apk_button": {
+  "verdict": "change",
+  "proposed": "Get it on your kid’s phone",
+  "reason": "'Download for kid’s phone' drops the article, reads like a label not a button (26 chars, max 28)"
+ },
+ "tester_email.kids_no_phone_body": {
+  "verdict": "change",
+  "proposed": "Use the app from Google Play on a parent’s phone: in Settings, choose “Switch to child account” and hand the phone to your child. To get back to the parent account, use your fingerprint, PIN, or pattern—the same way you unlock your phone.",
+  "reason": "'just like the phone itself' is unclear"
+ },
+ "tester_email.kids_no_phone_text": {
+  "verdict": "change",
+  "proposed": "Your child doesn’t have a phone: use the app from Google Play on a parent’s phone. In Settings, choose “Switch to child account” and hand the phone to your child. To get back to the parent account, use your fingerprint, PIN, or pattern—the same way you unlock your phone.",
+  "reason": "same as kids_no_phone_body"
+ },
+ "tester_email.kids_own_phone_body": {
+  "verdict": "change",
+  "proposed": "Install the app on it from this link. Android will ask for permission to install from outside the store; after that, the app updates itself.",
+  "reason": "'downloads new versions by itself' is wordy; 'updates itself' is idiomatic"
+ },
+ "tester_email.kids_own_phone_text": {
+  "verdict": "change",
+  "proposed": "Your child has a phone: install the app on it from this link (Android will ask for permission to install from outside the store; after that, the app updates itself):",
+  "reason": "same as kids_own_phone_body"
+ }
+}

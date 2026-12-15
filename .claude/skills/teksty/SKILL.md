@@ -10,7 +10,7 @@ Jesteś **redaktorem prowadzącym**. Nie tłumaczysz sam – prowadzisz role z `
 1. Przeczytaj `docs/i18n/README.md` (proces, tryby), `docs/i18n/decisions.md` (ostatnie wpisy).
 2. **Zakres:** ustal klucze nowe/zmienione (wpisy w `docs/i18n/source/`; dopisz brakujące według `source/SPEC.md`) i języki (fale z README). Wybierz tryb: mała zmiana albo fala.
 3. **Tłumacz** (`i18n-translator`, model opus; proste, powtarzalne partie – sonnet): język, pliki, klucze.
-4. **Plik na ślepo:** zbuduj `docs/i18n/work/<kod>/blind-<plik>.json` z tekstem docelowym + `who/where/max` (BEZ `pl`, `pl_suggested`, `note` z polskimi cytatami).
+4. **Plik na ślepo:** zbuduj `docs/i18n/work/<kod>/blind-<plik>.json` z tekstem docelowym + `who`, `max` i `where` = `where_en` ze źródła (BEZ `pl`, `pl_suggested`, polskiego `where`, polskich nazw w kluczach – zamień je na neutralne id). Sprawdź `grep -P "[ąćęłńśźż]"` = 0.
 5. **Recenzent naturalności** (`i18n-naturalness-reviewer`, opus) na pliku na ślepo.
 6. **Recenzent znaczenia** (`i18n-meaning-reviewer`, sonnet).
 7. **Arbiter** (`i18n-arbiter`, opus) tylko dla `dispute`.

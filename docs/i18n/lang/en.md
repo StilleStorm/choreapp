@@ -1,6 +1,6 @@
 # English (en) – karta języka
 
-Status: **pilot** (15.12.2026). Uzupełniana w trakcie pilotażu.
+Status: **stable** (pilotaż 15.12.2026 zakończony).
 
 ## Wariant i rynek
 - Pisownia **amerykańska** (color, favorite, center), bo en-US to domyślna karta sklepu. en-GB dostaje ten sam tekst; różnice tylko tam, gdzie razi (do ustalenia po pilotażu).
@@ -29,11 +29,27 @@ Status: **pilot** (15.12.2026). Uzupełniana w trakcie pilotażu.
 | polskie zdrobnienia („sklepik”, „naklejeczka”) | po prostu „shop”, „sticker” |
 | „Family” w każdym zdaniu jak pl „rodzina” | tylko tam, gdzie niesie sens |
 
+| „menu” (lista szablonów) | „Missions” (zakładka) |
+| „… by itself” / „itself” w szyku polskim | „updates itself”, przebudować zdanie |
+| rzeczowniki odczasownikowe („their handover”, „the maker of”) | czasownik („when you hand it over”) |
+| przycisk bez rodzajnika („Download for kid’s phone”) | „Download for your kid’s phone” |
+| „Private” (licencja) | „Proprietary” |
+| „family name” (= nazwisko!) | „the family’s name” / „last name” |
+
 ## Słowa zakazane
 chore(s), duty/duties, housework, homework (w znaczeniu zadań w aplikacji), task jako główny termin (glossary: mission).
 
+## Ustalenia
+- Nazwy w katalogu: albumy, paczki, ramki – Title Case; naklejki – sentence case (wyjątek: rasy/imiona własne). Słowa, których dziecko nie zna (Domovoi, Hamsa, Moai) – krótka glosa w nazwie.
+- „Zalicz” (po terminie) = Accept; „Zatwierdź” = Approve – rozróżnienie celowe.
+- „Zrobiłem/Zrobiłam” = „I did it!” – w en jedna forma.
+- Przycisk powitalny dziecka: „I have a parent’s code” – instrukcje cytują dokładnie ten tekst.
+- Przykład kwot: 10 zł ≈ $3.
+- Do dziecka „grown-up”, nie „adult”; skrót punktów „pts”; Sign in / Sign out.
+
 ## Przykłady z aplikacji (dobre)
-(uzupełnić po pilotażu)
+- „Fun family missions: kids earn points, collect stickers & pick rewards. No ads.” (sklep)
+- „No internet. “I did it!” will be saved on this phone and sent later.”
 
 ## Źródła prawne
 - GDPR (EUR-Lex, EN): https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679
