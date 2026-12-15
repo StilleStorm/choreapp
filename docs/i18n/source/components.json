@@ -1,0 +1,1512 @@
+{
+  "album_book.aria_label": {
+    "pl": "{label}{album}: {owned} z {total}",
+    "vars": {
+      "label": "opcjonalny przedrostek z ekranu, np. „Ulubiony album ” (z trasy child/profile)",
+      "album": "nazwa albumu",
+      "owned": "liczba zebranych naklejek",
+      "total": "liczba wszystkich naklejek w albumie"
+    },
+    "who": "child",
+    "where": "Profil dziecka, półka albumów i ulubiony album przy awatarze: aria-label książki-albumu (czytnik ekranu)",
+    "file": "apps/mobile/src/lib/components/AlbumBook.svelte:27",
+    "note": "Przedrostek {label} sklejany bez spacji; „Ulubiony album ” pochodzi z routes/child/profile/+page.svelte:141."
+  },
+  "album_book.aria_new_suffix": {
+    "pl": ", nowe naklejki",
+    "who": "child",
+    "where": "Dopisek do aria-label albumu, gdy są nowe naklejki",
+    "file": "apps/mobile/src/lib/components/AlbumBook.svelte:27",
+    "note": "Doklejany na końcu album_book.aria_label; przy przebudowie lepiej osobne pełne zdanie."
+  },
+  "album_book.new_badge": {
+    "pl": "Nowe!",
+    "who": "child",
+    "where": "Profil dziecka, plakietka na okładce albumu z nowymi naklejkami",
+    "max": 8,
+    "file": "apps/mobile/src/lib/components/AlbumBook.svelte:39"
+  },
+  "avatar_picker.load_error": {
+    "pl": "Nie udało się wczytać tego zdjęcia.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, komunikat błędu pod wyborem zdjęcia profilowego",
+    "file": "apps/mobile/src/lib/components/AvatarPicker.svelte:26"
+  },
+  "avatar_picker.choose_photo_aria": {
+    "pl": "Wybierz zdjęcie",
+    "who": "parent",
+    "where": "Ustawienia rodzica, aria-label przycisku-awatara (otwiera wybór zdjęcia)",
+    "file": "apps/mobile/src/lib/components/AvatarPicker.svelte:32"
+  },
+  "avatar_picker.change_photo": {
+    "pl": "Zmień zdjęcie",
+    "who": "parent",
+    "where": "Ustawienia rodzica, mały przycisk pod awatarem, gdy zdjęcie już jest",
+    "max": 20,
+    "file": "apps/mobile/src/lib/components/AvatarPicker.svelte:38"
+  },
+  "avatar_picker.add_photo": {
+    "pl": "Dodaj zdjęcie",
+    "who": "parent",
+    "where": "Ustawienia rodzica, mały przycisk pod awatarem, gdy brak zdjęcia",
+    "max": 20,
+    "file": "apps/mobile/src/lib/components/AvatarPicker.svelte:38"
+  },
+  "back_header.back_aria": {
+    "pl": "Wstecz",
+    "who": "both",
+    "where": "Nagłówek z przyciskiem powrotu (logowanie, rejestracja, edycja zadań, album, skarbonka, motywy itd.), aria-label strzałki wstecz",
+    "file": "apps/mobile/src/lib/components/BackHeader.svelte:10"
+  },
+  "back_notice.press_again_to_exit": {
+    "pl": "Naciśnij Wstecz jeszcze raz, aby wyjść",
+    "who": "both",
+    "where": "Dymek na dole ekranu głównego (Android) po pierwszym naciśnięciu systemowego Wstecz",
+    "file": "apps/mobile/src/lib/components/BackNotice.svelte:9",
+    "note": "„Wstecz” = nazwa systemowego przycisku Androida w danym języku."
+  },
+  "busy_duck.loading_sr": {
+    "pl": "Trwa ładowanie…",
+    "who": "both",
+    "where": "Tekst tylko dla czytnika ekranu przy kręcącej się kaczce (ładowanie, wiele ekranów)",
+    "file": "apps/mobile/src/lib/components/BusyDuck.svelte:18"
+  },
+  "day_edit_form.err_title_required": {
+    "pl": "Wpisz nazwę zadania.",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, błąd walidacji",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:48"
+  },
+  "day_edit_form.err_choose_who": {
+    "pl": "Wybierz, dla kogo zmienić.",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, błąd: nie wybrano dziecka",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:49"
+  },
+  "day_edit_form.err_date_past": {
+    "pl": "Wybierz dzisiejszy albo późniejszy dzień.",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, błąd: data w przeszłości",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:50"
+  },
+  "day_edit_form.title_move_today": {
+    "pl": "Przenieś na dziś",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, tytuł formularza w trybie przenoszenia zaległego zadania na dziś",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:64"
+  },
+  "day_edit_form.title_this_day": {
+    "pl": "Zmień tylko ten dzień",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, tytuł formularza",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:64"
+  },
+  "day_edit_form.for_whom_label": {
+    "pl": "Dla kogo",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, etykieta nad chipami z dziećmi",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:67"
+  },
+  "day_edit_form.name_label": {
+    "pl": "Nazwa",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, etykieta pola nazwy zadania",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:81"
+  },
+  "day_edit_form.day_label": {
+    "pl": "Dzień",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, etykieta pola daty",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:88"
+  },
+  "day_edit_form.due_time_checkbox": {
+    "pl": "Do konkretnej godziny",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, etykieta pola wyboru",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:94"
+  },
+  "day_edit_form.time_label": {
+    "pl": "Godzina",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, etykieta pola godziny",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:98"
+  },
+  "day_edit_form.points_label": {
+    "pl": "Punkty",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, etykieta przełącznika punktów",
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:104"
+  },
+  "day_edit_form.points_small": {
+    "pl": "Małe · 5",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, segment przełącznika punktów",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:106"
+  },
+  "day_edit_form.points_medium": {
+    "pl": "Średnie · 10",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, segment przełącznika punktów",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:107"
+  },
+  "day_edit_form.points_large": {
+    "pl": "Duże · 20",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, segment przełącznika punktów",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:108"
+  },
+  "day_edit_form.cancel": {
+    "pl": "Anuluj",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, przycisk",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:114"
+  },
+  "day_edit_form.save": {
+    "pl": "Zapisz",
+    "who": "parent",
+    "where": "Arkusz zadania (Dziś/Tydzień rodzica), formularz „Zmień tylko ten dzień”, przycisk główny",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/DayEditForm.svelte:115"
+  },
+  "icon_picker.default_label": {
+    "pl": "Ikonka",
+    "who": "parent",
+    "where": "Wybór ikonki w formularzach zadania/szablonu/dnia i nagrody (Zadania, Nagrody rodzica), domyślna etykieta pola",
+    "file": "apps/mobile/src/lib/components/IconPicker.svelte:7"
+  },
+  "icon_picker.choose": {
+    "pl": "Wybierz",
+    "who": "parent",
+    "where": "Wybór ikonki w formularzach zadania/szablonu/dnia i nagrody (Zadania, Nagrody rodzica), tekst przycisku, gdy ikonka nie ma nazwy",
+    "file": "apps/mobile/src/lib/components/IconPicker.svelte:18"
+  },
+  "icon_picker.change": {
+    "pl": "Zmień",
+    "who": "parent",
+    "where": "Wybór ikonki w formularzach zadania/szablonu/dnia i nagrody (Zadania, Nagrody rodzica), mały szary tekst po prawej stronie przycisku",
+    "max": 10,
+    "file": "apps/mobile/src/lib/components/IconPicker.svelte:19"
+  },
+  "icon_picker.sheet_title": {
+    "pl": "Wybierz ikonkę",
+    "who": "parent",
+    "where": "Wybór ikonki w formularzach zadania/szablonu/dnia i nagrody (Zadania, Nagrody rodzica), tytuł wysuwanego arkusza z siatką ikonek",
+    "file": "apps/mobile/src/lib/components/IconPicker.svelte:23",
+    "note": "Nazwy grup i ikonek pochodzą z lib/taskIcons.ts (poza tym obszarem)."
+  },
+  "invite_sheet.title_add_child": {
+    "pl": "Dodaj dziecko",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, tytuł (nowe dziecko)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:41"
+  },
+  "invite_sheet.title_add_parent": {
+    "pl": "Dodaj rodzica",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, tytuł (drugi rodzic)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:42"
+  },
+  "invite_sheet.title_add_device": {
+    "pl": "Kolejne urządzenie: {name}",
+    "vars": {
+      "name": "imię dziecka (mianownik)"
+    },
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, tytuł (dodatkowe urządzenie dziecka)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:45"
+  },
+  "invite_sheet.title_new_phone": {
+    "pl": "Nowy telefon: {name}",
+    "vars": {
+      "name": "imię dziecka (mianownik)"
+    },
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, tytuł (przeniesienie dziecka na nowy telefon)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:46"
+  },
+  "invite_sheet.title_password_reset": {
+    "pl": "Reset hasła: {name}",
+    "vars": {
+      "name": "imię rodzica (mianownik)"
+    },
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, tytuł (reset hasła drugiego rodzica)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:47"
+  },
+  "invite_sheet.done_title": {
+    "pl": "Gotowe!",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, nagłówek po użyciu kodu",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:117"
+  },
+  "invite_sheet.done_joined": {
+    "pl": "Nowa osoba dołączyła do rodziny.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, komunikat po dołączeniu",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:120"
+  },
+  "invite_sheet.done_device": {
+    "pl": "Urządzenie jest połączone.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, komunikat po połączeniu dodatkowego urządzenia",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:123"
+  },
+  "invite_sheet.done_new_phone": {
+    "pl": "Nowy telefon jest połączony.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, komunikat po połączeniu nowego telefonu",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:124"
+  },
+  "invite_sheet.done_password": {
+    "pl": "Hasło zostało zmienione.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, komunikat po resecie hasła",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:125"
+  },
+  "invite_sheet.close": {
+    "pl": "Zamknij",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, przycisk po sukcesie",
+    "max": 16,
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:127"
+  },
+  "invite_sheet.hint_join_child": {
+    "pl": "Na telefonie dziecka otwórz aplikację, wybierz „Mam kod od rodzica” i zeskanuj kod albo wpisz cyfry.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, instrukcja nad kodem QR (nowe dziecko)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:131",
+    "note": "„Mam kod od rodzica” musi być identyczne z przyciskiem na ekranie powitalnym."
+  },
+  "invite_sheet.hint_join_parent": {
+    "pl": "Drugi rodzic wybiera „Mam kod od rodzica”, a potem ustawia swój e-mail i hasło.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, instrukcja nad kodem QR (drugi rodzic)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:132"
+  },
+  "invite_sheet.hint_add_device": {
+    "pl": "Na kolejnym urządzeniu wybierz „Mam kod od rodzica”. Pozostałe urządzenia zostaną zalogowane, punkty zostają.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, instrukcja (dodatkowe urządzenie dziecka)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:133"
+  },
+  "invite_sheet.hint_new_phone": {
+    "pl": "Na nowym telefonie wybierz „Mam kod od rodzica”. Pozostałe urządzenia zostaną wylogowane, punkty zostają.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, instrukcja (nowy telefon dziecka)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:134"
+  },
+  "invite_sheet.hint_reset": {
+    "pl": "Na swoim telefonie {name} wybiera „Mam kod od rodzica” i ustawia nowe hasło.",
+    "vars": {
+      "name": "imię drugiego rodzica (mianownik)"
+    },
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, instrukcja (reset hasła rodzica)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:135"
+  },
+  "invite_sheet.code_aria": {
+    "pl": "Kod",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, aria-label cyfrowego kodu pod QR",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:140"
+  },
+  "invite_sheet.code_revoked": {
+    "pl": "Ten kod został unieważniony.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, komunikat pod wygaszonym QR (kod zastąpiony gdzie indziej)",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:142"
+  },
+  "invite_sheet.code_expired": {
+    "pl": "Kod wygasł.",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, komunikat pod wygaszonym QR",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:142"
+  },
+  "invite_sheet.new_code": {
+    "pl": "Nowy kod",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, przycisk po wygaśnięciu",
+    "max": 16,
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:143"
+  },
+  "invite_sheet.valid_for": {
+    "pl": "Ważny jeszcze {time} · jednorazowy",
+    "vars": {
+      "time": "pozostały czas m:ss, np. 4:59"
+    },
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, odliczanie pod kodem",
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:145"
+  },
+  "invite_sheet.retry": {
+    "pl": "Spróbuj ponownie",
+    "who": "parent",
+    "where": "Ustawienia rodzica, arkusz z kodem QR zaproszenia, przycisk pod błędem",
+    "max": 20,
+    "file": "apps/mobile/src/lib/components/InviteSheet.svelte:149"
+  },
+  "item_image.locked_aria": {
+    "pl": "Jeszcze nie masz",
+    "who": "child",
+    "where": "Sylwetka nieposiadanej naklejki/awatara (sklep, album/profil dziecka, podgląd paczki u rodzica), aria-label",
+    "file": "apps/mobile/src/lib/components/ItemImage.svelte:16"
+  },
+  "notice_banner.close_aria": {
+    "pl": "Zamknij powiadomienie",
+    "who": "both",
+    "where": "Baner powiadomienia u góry aplikacji, aria-label przycisku X",
+    "file": "apps/mobile/src/lib/components/NoticeBanner.svelte:38",
+    "note": "Tytuł i treść banera pochodzą z lib/notices (poza tym obszarem)."
+  },
+  "occurrence_sheet.extra_stickers": {
+    "plural": {
+      "one": "naklejka",
+      "few": "{count} naklejki",
+      "many": "{count} naklejek"
+    },
+    "vars": {
+      "count": "liczba naklejek z paczki"
+    },
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), fragment komunikatu po oznaczeniu „zrobione”",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:101",
+    "note": "PRZEBUDOWA: kod ma tylko 'naklejka' / '{n} naklejki' (błąd dla 5+). Fragment wstawiany do occurrence_sheet.done_msg_extras."
+  },
+  "occurrence_sheet.extra_bonus_points": {
+    "pl": "+{count} pkt bonusu",
+    "vars": {
+      "count": "punkty bonusu"
+    },
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), fragment komunikatu (punkty zamiast powtórzonej naklejki)",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:102"
+  },
+  "occurrence_sheet.done_msg": {
+    "pl": "{name}: zrobione! +{points} pkt",
+    "vars": {
+      "name": "imię dziecka (mianownik)",
+      "points": "przyznane punkty"
+    },
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), zielony komunikat po oznaczeniu jako zrobione",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:103"
+  },
+  "occurrence_sheet.done_msg_extras": {
+    "pl": "{name}: zrobione! +{points} pkt i {extras}",
+    "vars": {
+      "name": "imię dziecka (mianownik)",
+      "points": "przyznane punkty",
+      "extras": "lista z extra_stickers / extra_bonus_points połączona „, ”"
+    },
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), komunikat z dodatkami",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:103",
+    "note": "PRZEBUDOWA: lista łączona przecinkiem w kodzie; lepiej osobne zdania dla wariantów."
+  },
+  "occurrence_sheet.date_due": {
+    "pl": "{date}, do {time}",
+    "vars": {
+      "date": "długa data (longDate)",
+      "time": "godzina HH:MM"
+    },
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), linia daty pod tytułem",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:189"
+  },
+  "occurrence_sheet.points": {
+    "pl": "{points} pkt",
+    "vars": {
+      "points": "punkty za zadanie"
+    },
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), szara linia pod datą",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:190"
+  },
+  "occurrence_sheet.points_recurring": {
+    "pl": "{points} pkt · powtarzające się",
+    "vars": {
+      "points": "punkty za zadanie"
+    },
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), szara linia pod datą (zadanie cykliczne)",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:190"
+  },
+  "occurrence_sheet.approve": {
+    "pl": "Zatwierdź",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), mały zielony przycisk w wierszu dziecka (zgłoszone)",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:206"
+  },
+  "occurrence_sheet.mark_done": {
+    "pl": "Zrobione",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), mały zielony przycisk w wierszu dziecka",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:206"
+  },
+  "occurrence_sheet.confirm_done": {
+    "pl": "Oznaczyć jako zrobione przez: {name}? {name} dostanie {points} pkt.",
+    "vars": {
+      "name": "imię dziecka (mianownik)",
+      "points": "punkty"
+    },
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), karta potwierdzenia (imię pogrubione)",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:218"
+  },
+  "occurrence_sheet.cancel": {
+    "pl": "Anuluj",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), przycisk w kartach potwierdzenia",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:220; apps/mobile/src/lib/components/OccurrenceSheet.svelte:249; apps/mobile/src/lib/components/OccurrenceSheet.svelte:257"
+  },
+  "occurrence_sheet.confirm_done_yes": {
+    "pl": "Tak, zrobione",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), przycisk potwierdzenia",
+    "max": 16,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:221"
+  },
+  "occurrence_sheet.delete_day_choose": {
+    "pl": "Usunąć zadanie z tego dnia? Wybierz, u kogo.",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), karta potwierdzenia usunięcia (kilkoro dzieci, chipy pod spodem)",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:235"
+  },
+  "occurrence_sheet.delete_day_confirm": {
+    "pl": "Usunąć zadanie tylko z tego dnia?",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), karta potwierdzenia usunięcia",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:246"
+  },
+  "occurrence_sheet.delete": {
+    "pl": "Usuń",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), czerwony przycisk potwierdzenia usunięcia",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:250"
+  },
+  "occurrence_sheet.end_series_confirm": {
+    "pl": "Zakończyć serię od jutra? Dzisiejsze i wcześniejsze zadania zostają.",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), karta potwierdzenia zakończenia serii",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:255"
+  },
+  "occurrence_sheet.end_series": {
+    "pl": "Zakończ serię",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), przycisk (czerwony w potwierdzeniu, tekstowy na liście akcji)",
+    "max": 20,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:258; apps/mobile/src/lib/components/OccurrenceSheet.svelte:288"
+  },
+  "occurrence_sheet.move_hint_future": {
+    "pl": "Żeby zaliczyć to zadanie, przenieś je na dziś.",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), podpowiedź (zadanie z przyszłego dnia)",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:265"
+  },
+  "occurrence_sheet.move_hint_late": {
+    "pl": "Żeby zaliczyć zadanie po terminie, przenieś je na dziś.",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), podpowiedź (zadanie po terminie)",
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:265"
+  },
+  "occurrence_sheet.move_today": {
+    "pl": "Przenieś na dziś",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), przycisk pod podpowiedzią",
+    "max": 24,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:266"
+  },
+  "occurrence_sheet.edit_this_day": {
+    "pl": "Zmień tylko ten dzień",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), przycisk z ikoną ołówka (zadanie cykliczne)",
+    "max": 28,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:272"
+  },
+  "occurrence_sheet.edit_task": {
+    "pl": "Zmień zadanie",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), przycisk z ikoną ołówka (zadanie jednorazowe)",
+    "max": 28,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:272"
+  },
+  "occurrence_sheet.edit_series": {
+    "pl": "Zmień serię (od jutra)",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), przycisk z ikoną ołówka",
+    "max": 28,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:278"
+  },
+  "occurrence_sheet.delete_this_day": {
+    "pl": "Usuń tylko ten dzień",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), czerwony przycisk z koszem (cykliczne)",
+    "max": 28,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:284"
+  },
+  "occurrence_sheet.delete_task": {
+    "pl": "Usuń zadanie",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), czerwony przycisk z koszem (jednorazowe)",
+    "max": 28,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:284"
+  },
+  "occurrence_sheet.template_link": {
+    "pl": "Szablon w menu zadań",
+    "who": "parent",
+    "where": "Arkusz zadania po stuknięciu w zadanie (Dziś/Tydzień rodzica), przycisk-link do szablonu",
+    "max": 28,
+    "file": "apps/mobile/src/lib/components/OccurrenceSheet.svelte:291"
+  },
+  "parent_return.button": {
+    "pl": "Wróć do rodzica",
+    "who": "child",
+    "where": "Przycisk „Wróć do rodzica” (ekran powitalny i profil dziecka, gdy dziecko używa telefonu rodzica)",
+    "max": 24,
+    "file": "apps/mobile/src/lib/components/ParentReturn.svelte:60; apps/mobile/src/lib/components/ParentReturn.svelte:64",
+    "note": "Ten sam tekst jako przycisk i tytuł arkusza z hasłem."
+  },
+  "parent_return.no_screen_lock": {
+    "pl": "Ten telefon nie ma blokady ekranu, więc potrzebne jest hasło rodzica do aplikacji.",
+    "who": "parent",
+    "where": "Przycisk „Wróć do rodzica” (ekran powitalny i profil dziecka, gdy dziecko używa telefonu rodzica), arkusz z hasłem, wyjaśnienie",
+    "file": "apps/mobile/src/lib/components/ParentReturn.svelte:66"
+  },
+  "parent_return.password_label": {
+    "pl": "Hasło rodzica",
+    "who": "parent",
+    "where": "Przycisk „Wróć do rodzica” (ekran powitalny i profil dziecka, gdy dziecko używa telefonu rodzica), etykieta pola hasła",
+    "file": "apps/mobile/src/lib/components/ParentReturn.svelte:68"
+  },
+  "parent_return.cancel": {
+    "pl": "Anuluj",
+    "who": "parent",
+    "where": "Przycisk „Wróć do rodzica” (ekran powitalny i profil dziecka, gdy dziecko używa telefonu rodzica), arkusz z hasłem, przycisk",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/ParentReturn.svelte:73"
+  },
+  "parent_return.submit": {
+    "pl": "Wróć",
+    "who": "parent",
+    "where": "Przycisk „Wróć do rodzica” (ekran powitalny i profil dziecka, gdy dziecko używa telefonu rodzica), arkusz z hasłem, przycisk główny",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/ParentReturn.svelte:74"
+  },
+  "piggy_break.title_sticker": {
+    "pl": "Naklejka Twoja!",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, nagłówek po rozbiciu (cel = naklejka)",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:32"
+  },
+  "piggy_break.title_avatar": {
+    "pl": "Awatar Twój!",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, nagłówek po rozbiciu (cel = awatar)",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:32"
+  },
+  "piggy_break.title_frame": {
+    "pl": "Ramka Twoja!",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, nagłówek po rozbiciu (cel = ramka)",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:32"
+  },
+  "piggy_break.dialog_aria": {
+    "pl": "Rozbijanie skarbonki",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, aria-label okna",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:86"
+  },
+  "piggy_break.broken_alt": {
+    "pl": "Rozbita skarbonka",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, tekst alternatywny obrazka",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:89"
+  },
+  "piggy_break.piggy_alt": {
+    "pl": "Skarbonka",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, tekst alternatywny obrazka",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:97"
+  },
+  "piggy_break.final_hit": {
+    "pl": "TRACH!",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, komiksowy dymek przy trzecim uderzeniu młotka",
+    "max": 8,
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:99",
+    "note": "Onomatopeja; dobierz odpowiednik w języku docelowym."
+  },
+  "piggy_break.hit": {
+    "pl": "Puk!",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, komiksowy dymek przy uderzeniu młotka",
+    "max": 8,
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:99",
+    "note": "Onomatopeja."
+  },
+  "piggy_break.title_reward": {
+    "pl": "Nagroda Twoja!",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, nagłówek po rozbiciu (cel = nagroda od rodzica)",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:108"
+  },
+  "piggy_break.parent_notified": {
+    "pl": "Rodzic dostał powiadomienie.",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, mały tekst pod nazwą nagrody",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:110"
+  },
+  "piggy_break.set_in_profile": {
+    "pl": "Ustawisz w Profilu.",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, mały tekst pod nazwą awatara/ramki",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:110",
+    "note": "„Profil” = nazwa zakładki dziecka."
+  },
+  "piggy_break.bonus": {
+    "plural": {
+      "one": "+{count} punkt premii za oszczędzanie!",
+      "few": "+{count} punkty premii za oszczędzanie!",
+      "many": "+{count} punktów premii za oszczędzanie!"
+    },
+    "vars": {
+      "count": "punkty premii"
+    },
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, linia z premią",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:111"
+  },
+  "piggy_break.surplus": {
+    "pl": "Reszta ze skarbonki wraca do Ciebie: {points} pkt.",
+    "vars": {
+      "points": "zwracane punkty"
+    },
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, mały tekst o nadwyżce",
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:112"
+  },
+  "piggy_break.done": {
+    "pl": "Super!",
+    "who": "child",
+    "where": "Skarbonka dziecka, animacja rozbijania skarbonki, przycisk zamykający",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/PiggyBreak.svelte:113"
+  },
+  "piggy_coins.aria": {
+    "pl": "Premia: +{bonus} pkt",
+    "vars": {
+      "bonus": "obiecana premia w punktach"
+    },
+    "who": "child",
+    "where": "Cztery monety premii (kafelek Skarbonki w sklepie, ekran Skarbonki), aria-label",
+    "file": "apps/mobile/src/lib/components/PiggyCoins.svelte:6"
+  },
+  "piggy_tile.title": {
+    "pl": "Skarbonka",
+    "who": "child",
+    "where": "Sklep dziecka, kafelek Skarbonki na górze, tytuł (brak celu)",
+    "file": "apps/mobile/src/lib/components/PiggyTile.svelte:16"
+  },
+  "piggy_tile.intro": {
+    "pl": "Odkładaj punkty na wymarzoną nagrodę i dostań premię!",
+    "who": "child",
+    "where": "Sklep dziecka, kafelek Skarbonki na górze, opis (brak celu)",
+    "file": "apps/mobile/src/lib/components/PiggyTile.svelte:17"
+  },
+  "piggy_tile.choose_goal": {
+    "pl": "Wybierz cel ›",
+    "who": "child",
+    "where": "Sklep dziecka, kafelek Skarbonki na górze, wezwanie do działania",
+    "max": 20,
+    "file": "apps/mobile/src/lib/components/PiggyTile.svelte:18"
+  },
+  "piggy_tile.goal_gone": {
+    "pl": "Tej nagrody nie ma już w sklepie",
+    "who": "child",
+    "where": "Sklep dziecka, kafelek Skarbonki na górze, ostrzeżenie (cel usunięty)",
+    "file": "apps/mobile/src/lib/components/PiggyTile.svelte:22"
+  },
+  "piggy_tile.inside": {
+    "pl": "W środku: {points} pkt",
+    "vars": {
+      "points": "zaoszczędzone punkty"
+    },
+    "who": "child",
+    "where": "Sklep dziecka, kafelek Skarbonki na górze, zaoszczędzone punkty (cel usunięty)",
+    "file": "apps/mobile/src/lib/components/PiggyTile.svelte:23"
+  },
+  "piggy_tile.choose_new_goal": {
+    "pl": "Wybierz nowy cel ›",
+    "who": "child",
+    "where": "Sklep dziecka, kafelek Skarbonki na górze, wezwanie do działania (cel usunięty)",
+    "max": 24,
+    "file": "apps/mobile/src/lib/components/PiggyTile.svelte:24"
+  },
+  "piggy_tile.progress": {
+    "pl": "{saved} / {cost} pkt",
+    "vars": {
+      "saved": "zaoszczędzone punkty",
+      "cost": "cena celu"
+    },
+    "who": "child",
+    "where": "Sklep dziecka, kafelek Skarbonki na górze, postęp oszczędzania",
+    "file": "apps/mobile/src/lib/components/PiggyTile.svelte:32"
+  },
+  "piggy_tile.break_cta": {
+    "pl": "🔨 Rozbij!",
+    "who": "child",
+    "where": "Sklep dziecka, kafelek Skarbonki na górze, wezwanie (cel osiągnięty)",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/PiggyTile.svelte:35"
+  },
+  "qr_code.aria": {
+    "pl": "Kod QR",
+    "who": "parent",
+    "where": "Arkusz zaproszenia w Ustawieniach rodzica, aria-label obrazka QR",
+    "file": "apps/mobile/src/lib/components/QrCode.svelte:12"
+  },
+  "recurrence_fields.label": {
+    "pl": "Powtarzanie",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, etykieta listy",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:25"
+  },
+  "recurrence_fields.once": {
+    "pl": "Jednorazowo",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, opcja listy",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:27"
+  },
+  "recurrence_fields.daily": {
+    "pl": "Codziennie",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, opcja listy",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:28"
+  },
+  "recurrence_fields.days": {
+    "pl": "Wybrane dni tygodnia",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, opcja listy",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:29"
+  },
+  "recurrence_fields.every_n": {
+    "pl": "Co kilka tygodni",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, opcja listy",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:30"
+  },
+  "recurrence_fields.monthly": {
+    "pl": "Co miesiąc",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, opcja listy",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:31"
+  },
+  "recurrence_fields.interval_label": {
+    "pl": "Co ile tygodni",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, etykieta listy interwału",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:37"
+  },
+  "recurrence_fields.interval_option": {
+    "plural": {
+      "one": "co {count} tydzień",
+      "few": "co {count} tygodnie",
+      "many": "co {count} tygodni"
+    },
+    "vars": {
+      "count": "liczba tygodni"
+    },
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, opcja listy interwału (2, 3, 4, 5, 6, 8, 12)",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:39"
+  },
+  "recurrence_fields.day_mon": {
+    "pl": "Pn",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, okrągły przycisk dnia tygodnia (poniedziałek)",
+    "max": 3,
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:10"
+  },
+  "recurrence_fields.day_tue": {
+    "pl": "Wt",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, okrągły przycisk dnia tygodnia (wtorek)",
+    "max": 3,
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:11"
+  },
+  "recurrence_fields.day_wed": {
+    "pl": "Śr",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, okrągły przycisk dnia tygodnia (środa)",
+    "max": 3,
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:12"
+  },
+  "recurrence_fields.day_thu": {
+    "pl": "Cz",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, okrągły przycisk dnia tygodnia (czwartek)",
+    "max": 3,
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:13"
+  },
+  "recurrence_fields.day_fri": {
+    "pl": "Pt",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, okrągły przycisk dnia tygodnia (piątek)",
+    "max": 3,
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:14"
+  },
+  "recurrence_fields.day_sat": {
+    "pl": "So",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, okrągły przycisk dnia tygodnia (sobota)",
+    "max": 3,
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:15"
+  },
+  "recurrence_fields.day_sun": {
+    "pl": "Nd",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, okrągły przycisk dnia tygodnia (niedziela)",
+    "max": 3,
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:16"
+  },
+  "recurrence_fields.days_aria": {
+    "pl": "Dni tygodnia",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, aria-label grupy przycisków dni",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:44"
+  },
+  "recurrence_fields.month_day_label": {
+    "pl": "Dzień miesiąca",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, etykieta listy",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:52"
+  },
+  "recurrence_fields.month_day_option": {
+    "pl": "{day}.",
+    "vars": {
+      "day": "dzień miesiąca"
+    },
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, opcja listy dnia miesiąca (1.–31.)",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:54",
+    "note": "Liczebnik porządkowy z kropką (polski zapis)."
+  },
+  "recurrence_fields.month_day_hint": {
+    "pl": "W krótszych miesiącach zadanie wypadnie ostatniego dnia.",
+    "who": "parent",
+    "where": "Formularz zadania/szablonu (nowe zadanie, edycja, zlecanie), sekcja powtarzania, podpowiedź pod polem (dzień > 28)",
+    "file": "apps/mobile/src/lib/components/RecurrenceFields.svelte:56"
+  },
+  "sheet.close_aria": {
+    "pl": "Zamknij",
+    "who": "both",
+    "where": "Wysuwany arkusz (wiele ekranów), aria-label przycisku X w nagłówku",
+    "file": "apps/mobile/src/lib/components/Sheet.svelte:37"
+  },
+  "shield_meter.aria": {
+    "pl": "Tarcze: {held} z {max}",
+    "vars": {
+      "held": "posiadane tarcze",
+      "max": "maksymalna liczba tarcz"
+    },
+    "who": "both",
+    "where": "Pasek tarcz serii (Punkty dziecka, szczegóły dziecka u rodzica), aria-label ikon tarcz",
+    "file": "apps/mobile/src/lib/components/ShieldMeter.svelte:8"
+  },
+  "shield_meter.full": {
+    "pl": "tarcze pełne",
+    "who": "both",
+    "where": "Pasek tarcz serii (Punkty dziecka, szczegóły dziecka u rodzica), mały tekst obok ikon",
+    "file": "apps/mobile/src/lib/components/ShieldMeter.svelte:19"
+  },
+  "shield_meter.next": {
+    "pl": "do następnej tarczy: {progress}/{every} dni",
+    "vars": {
+      "progress": "dni zaliczone",
+      "every": "dni potrzebne na tarczę"
+    },
+    "who": "both",
+    "where": "Pasek tarcz serii (Punkty dziecka, szczegóły dziecka u rodzica), mały tekst obok ikon",
+    "file": "apps/mobile/src/lib/components/ShieldMeter.svelte:21",
+    "note": "„dni” nieodmieniane (every ≥ 2, zwykle 7); sprawdź, czy w innych językach nie trzeba liczby mnogiej."
+  },
+  "shield_saved_notice.title": {
+    "pl": "Tarcza uratowała Twoją serię! 🛡️",
+    "who": "child",
+    "where": "Jednorazowa ramka info (Dziś i Punkty dziecka) po uratowaniu serii przez tarczę, pogrubiony tytuł",
+    "file": "apps/mobile/src/lib/components/ShieldSavedNotice.svelte:28"
+  },
+  "shield_saved_notice.body": {
+    "pl": "{date} coś się nie udało, ale seria trwa dalej.",
+    "vars": {
+      "date": "dzień i miesiąc (dayMonth), np. „12 grudnia”"
+    },
+    "who": "child",
+    "where": "Jednorazowa ramka info (Dziś i Punkty dziecka) po uratowaniu serii przez tarczę, treść",
+    "file": "apps/mobile/src/lib/components/ShieldSavedNotice.svelte:29",
+    "note": "Data na początku zdania; w innych językach może wymagać przyimka („On {date}…”)."
+  },
+  "shield_saved_notice.close_aria": {
+    "pl": "Zamknij",
+    "who": "child",
+    "where": "Jednorazowa ramka info (Dziś i Punkty dziecka) po uratowaniu serii przez tarczę, aria-label przycisku X",
+    "file": "apps/mobile/src/lib/components/ShieldSavedNotice.svelte:31"
+  },
+  "state_badge.upcoming": {
+    "pl": "Później",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "max": 24,
+    "file": "apps/mobile/src/lib/components/StateBadge.svelte:5"
+  },
+  "state_badge.todo": {
+    "pl": "Do zrobienia",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "max": 24,
+    "file": "apps/mobile/src/lib/components/StateBadge.svelte:6"
+  },
+  "state_badge.overdue": {
+    "pl": "Zaległe",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "max": 24,
+    "file": "apps/mobile/src/lib/components/StateBadge.svelte:7"
+  },
+  "state_badge.reported": {
+    "pl": "Do sprawdzenia",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "max": 24,
+    "file": "apps/mobile/src/lib/components/StateBadge.svelte:8"
+  },
+  "state_badge.approved": {
+    "pl": "Zrobione",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "max": 24,
+    "file": "apps/mobile/src/lib/components/StateBadge.svelte:9"
+  },
+  "state_badge.closed": {
+    "pl": "Zrobione przez rodzeństwo",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica) (tryb „Wystarczy jedno”)",
+    "max": 28,
+    "file": "apps/mobile/src/lib/components/StateBadge.svelte:10"
+  },
+  "tab_bar.nav_aria": {
+    "pl": "Nawigacja",
+    "who": "both",
+    "where": "Dolny pasek zakładek (układ rodzica i dziecka), aria-label",
+    "file": "apps/mobile/src/lib/components/TabBar.svelte:22",
+    "note": "Etykiety zakładek pochodzą z layoutów tras parent/child."
+  },
+  "task_card.parent_label_default": {
+    "pl": "mamę/tatę",
+    "who": "child",
+    "where": "Ekran Dziś dziecka, karta zadania, domyślna wartość {parent} w „Czeka na {parent}”",
+    "file": "apps/mobile/src/lib/components/TaskCard.svelte:12",
+    "note": "Biernik; w praktyce nadpisywane przez routes/child/today (parentAccusative)."
+  },
+  "task_card.done_default": {
+    "pl": "Zrobiłem!",
+    "who": "child",
+    "where": "Ekran Dziś dziecka, karta zadania, domyślny tekst przycisku zgłoszenia",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/TaskCard.svelte:14",
+    "note": "Forma męska; w praktyce nadpisywany doneLabel zależnym od motywu (routes/child/today)."
+  },
+  "task_card.overdue_flag": {
+    "pl": "Zaległe · {relative_day}",
+    "vars": {
+      "relative_day": "względny dzień (relativeDay), np. „wczoraj”"
+    },
+    "who": "child",
+    "where": "Ekran Dziś dziecka, karta zadania, czerwona flaga w meta",
+    "file": "apps/mobile/src/lib/components/TaskCard.svelte:39"
+  },
+  "task_card.due_time": {
+    "pl": "do {time}",
+    "vars": {
+      "time": "godzina HH:MM"
+    },
+    "who": "child",
+    "where": "Ekran Dziś dziecka, karta zadania, godzina w meta",
+    "file": "apps/mobile/src/lib/components/TaskCard.svelte:43"
+  },
+  "task_card.to_fix": {
+    "pl": "↩ Do poprawki",
+    "who": "child",
+    "where": "Ekran Dziś dziecka, karta zadania, odrzucone zgłoszenie bez komentarza",
+    "file": "apps/mobile/src/lib/components/TaskCard.svelte:48"
+  },
+  "task_card.to_fix_comment": {
+    "pl": "↩ Do poprawki: {comment}",
+    "vars": {
+      "comment": "komentarz rodzica (treść użytkownika)"
+    },
+    "who": "child",
+    "where": "Ekran Dziś dziecka, karta zadania, odrzucone zgłoszenie z komentarzem rodzica",
+    "file": "apps/mobile/src/lib/components/TaskCard.svelte:48"
+  },
+  "task_card.sending": {
+    "pl": "Wysyłam…",
+    "who": "child",
+    "where": "Ekran Dziś dziecka, karta zadania, status (zgłoszenie offline w kolejce)",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/TaskCard.svelte:53"
+  },
+  "task_card.waiting_for": {
+    "pl": "Czeka na {parent}",
+    "pl_suggested": "Czeka na sprawdzenie: {parent}",
+    "vars": {
+      "parent": "imię/imiona rodziców w bierniku (parentAccusative) albo „mamę/tatę”"
+    },
+    "who": "child",
+    "where": "Ekran Dziś dziecka, karta zadania, status po zgłoszeniu",
+    "file": "apps/mobile/src/lib/components/TaskCard.svelte:53",
+    "note": "PRZEBUDOWA: odmiana imienia (biernik) i łączenie listy imion spójnikiem."
+  },
+  "task_card.done": {
+    "pl": "Zrobione ✓",
+    "who": "child",
+    "where": "Ekran Dziś dziecka, karta zadania, status po zatwierdzeniu",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/TaskCard.svelte:55"
+  },
+  "task_card.done_by_sibling": {
+    "pl": "Zrobione przez rodzeństwo",
+    "who": "child",
+    "where": "Ekran Dziś dziecka, karta zadania, status (tryb „Wystarczy jedno”)",
+    "file": "apps/mobile/src/lib/components/TaskCard.svelte:58"
+  },
+  "task_form.hint_series_edit": {
+    "pl": "Zmiany dotyczą tylko przyszłości. Zrobione zadania zostają bez zmian.",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), podpowiedź pod datą",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:54"
+  },
+  "task_form.err_title_required": {
+    "pl": "Wpisz nazwę zadania.",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), błąd walidacji",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:64"
+  },
+  "task_form.err_no_assignee": {
+    "pl": "Wybierz, kto ma zrobić zadanie.",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), błąd walidacji",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:65"
+  },
+  "task_form.err_no_days": {
+    "pl": "Wybierz co najmniej jeden dzień tygodnia.",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), błąd walidacji",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:66"
+  },
+  "task_form.err_date_before_tomorrow": {
+    "pl": "Wybierz jutrzejszy albo późniejszy dzień.",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), błąd walidacji (edycja serii od jutra)",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:67"
+  },
+  "task_form.err_past_day": {
+    "pl": "Nie można dodać zadania na miniony dzień. Dodaj je na dziś.",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), błąd walidacji",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:69"
+  },
+  "task_form.name_label": {
+    "pl": "Nazwa",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), etykieta pola",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:86"
+  },
+  "task_form.name_placeholder": {
+    "pl": "np. Posprzątaj pokój",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), placeholder pola nazwy",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:87"
+  },
+  "task_form.description_label": {
+    "pl": "Opis (opcjonalnie)",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), etykieta pola",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:93"
+  },
+  "task_form.description_placeholder": {
+    "pl": "Szczegóły, np. „razem z biurkiem”",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), placeholder pola opisu",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:94"
+  },
+  "task_form.who_label": {
+    "pl": "Kto",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), etykieta nad chipami dzieci",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:98"
+  },
+  "task_form.no_children": {
+    "pl": "Najpierw dodaj dziecko w Ustawieniach.",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), podpowiedź, gdy brak dzieci",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:100",
+    "note": "„Ustawienia” = nazwa zakładki."
+  },
+  "task_form.shared_label": {
+    "pl": "Jak robią",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), etykieta przełącznika (kilkoro dzieci)",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:114"
+  },
+  "task_form.shared_each": {
+    "pl": "Każde osobno",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), segment przełącznika",
+    "max": 16,
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:116"
+  },
+  "task_form.shared_any": {
+    "pl": "Wystarczy jedno",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), segment przełącznika",
+    "max": 16,
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:117"
+  },
+  "task_form.shared_each_hint": {
+    "pl": "Każde dziecko robi zadanie i dostaje punkty.",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), podpowiedź pod przełącznikiem",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:120"
+  },
+  "task_form.shared_any_hint": {
+    "pl": "Zadanie znika, gdy zatwierdzisz je u jednego dziecka.",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), podpowiedź pod przełącznikiem",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:120"
+  },
+  "task_form.date_label_once": {
+    "pl": "Termin",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), etykieta pola daty (jednorazowe)",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:128"
+  },
+  "task_form.date_label_from": {
+    "pl": "Od kiedy",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), etykieta pola daty (cykliczne)",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:128"
+  },
+  "task_form.due_time_checkbox": {
+    "pl": "Do konkretnej godziny",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), etykieta pola wyboru",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:135"
+  },
+  "task_form.time_label": {
+    "pl": "Godzina",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), etykieta pola godziny",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:139"
+  },
+  "task_form.time_hint": {
+    "pl": "Po tej godzinie zadanie będzie zaległe.",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), podpowiedź pod godziną",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:141"
+  },
+  "task_form.points_label": {
+    "pl": "Punkty",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), etykieta przełącznika",
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:146"
+  },
+  "task_form.points_small": {
+    "pl": "Małe · 5",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), segment",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:148"
+  },
+  "task_form.points_medium": {
+    "pl": "Średnie · 10",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), segment",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:149"
+  },
+  "task_form.points_large": {
+    "pl": "Duże · 20",
+    "who": "parent",
+    "where": "Formularz zadania (zlecanie z menu, edycja serii), segment",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/TaskForm.svelte:150"
+  },
+  "template_form.err_title_required": {
+    "pl": "Wpisz nazwę zadania.",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), błąd walidacji",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:46"
+  },
+  "template_form.err_no_days": {
+    "pl": "Wybierz co najmniej jeden dzień tygodnia.",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), błąd walidacji",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:47"
+  },
+  "template_form.name_label": {
+    "pl": "Nazwa",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), etykieta pola",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:71"
+  },
+  "template_form.name_placeholder": {
+    "pl": "np. Posprzątaj pokój",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), placeholder",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:72"
+  },
+  "template_form.description_label": {
+    "pl": "Opis (opcjonalnie)",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), etykieta pola",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:78"
+  },
+  "template_form.description_placeholder": {
+    "pl": "Szczegóły, np. „razem z biurkiem”",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), placeholder",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:79"
+  },
+  "template_form.defaults_title": {
+    "pl": "Domyślnie",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), nagłówek sekcji",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:84"
+  },
+  "template_form.defaults_note": {
+    "pl": "Przy zlecaniu możesz to zmienić.",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), szary tekst pod nagłówkiem",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:85"
+  },
+  "template_form.due_time_checkbox": {
+    "pl": "Do konkretnej godziny",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), etykieta pola wyboru",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:89"
+  },
+  "template_form.time_label": {
+    "pl": "Godzina",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), etykieta pola godziny",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:93"
+  },
+  "template_form.points_label": {
+    "pl": "Punkty",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), etykieta przełącznika",
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:99"
+  },
+  "template_form.points_small": {
+    "pl": "Małe · 5",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), segment",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:101"
+  },
+  "template_form.points_medium": {
+    "pl": "Średnie · 10",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), segment",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:102"
+  },
+  "template_form.points_large": {
+    "pl": "Duże · 20",
+    "who": "parent",
+    "where": "Formularz szablonu w menu zadań (nowe zadanie, edycja szablonu), segment",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/TemplateForm.svelte:103"
+  },
+  "theme_avatar_grid.item_aria": {
+    "pl": "{album}: {name}",
+    "vars": {
+      "album": "nazwa albumu/motywu",
+      "name": "nazwa awatara"
+    },
+    "who": "both",
+    "where": "Siatka awatarów motywów (Ustawienia rodzica, Profil dziecka), aria-label kafelka awatara",
+    "file": "apps/mobile/src/lib/components/ThemeAvatarGrid.svelte:31"
+  },
+  "theme_avatar_grid.own_theme": {
+    "pl": "Twój motyw",
+    "who": "both",
+    "where": "Siatka awatarów motywów (Ustawienia rodzica, Profil dziecka), nagłówek sekcji",
+    "file": "apps/mobile/src/lib/components/ThemeAvatarGrid.svelte:39"
+  },
+  "theme_avatar_grid.other_themes": {
+    "pl": "Inne motywy",
+    "who": "both",
+    "where": "Siatka awatarów motywów (Ustawienia rodzica, Profil dziecka), nagłówek sekcji",
+    "file": "apps/mobile/src/lib/components/ThemeAvatarGrid.svelte:44"
+  },
+  "theme_avatar_grid.theme_avatars": {
+    "pl": "Awatary motywów",
+    "who": "both",
+    "where": "Siatka awatarów motywów (Ustawienia rodzica, Profil dziecka), nagłówek sekcji (gdy brak własnego motywu)",
+    "file": "apps/mobile/src/lib/components/ThemeAvatarGrid.svelte:44"
+  },
+  "theme_picker.preview_title": {
+    "pl": "Pokój",
+    "who": "both",
+    "where": "Wybór motywu (Motywy dziecka, Ustawienia → Motyw rodzica), tytuł miniaturki karty w podglądzie motywu",
+    "max": 10,
+    "file": "apps/mobile/src/lib/components/ThemePicker.svelte:49",
+    "note": "Przykładowy tekst w podglądzie; tekst przycisku w miniaturce pochodzi z trasy (buttonLabel)."
+  },
+  "theme_picker.selected": {
+    "pl": "Wybrany",
+    "who": "both",
+    "where": "Wybór motywu (Motywy dziecka, Ustawienia → Motyw rodzica), znacznik aktualnego motywu",
+    "max": 12,
+    "file": "apps/mobile/src/lib/components/ThemePicker.svelte:53"
+  },
+  "pack_stage.next_pack": {
+    "pl": "Następna paczka ({count})",
+    "vars": {
+      "count": "liczba paczek w kolejce"
+    },
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), przycisk główny, gdy czekają kolejne paczki",
+    "max": 24,
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:34"
+  },
+  "pack_stage.super": {
+    "pl": "Super!",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), przycisk główny (ostatnia paczka)",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:34"
+  },
+  "pack_stage.dialog_aria": {
+    "pl": "Paczka z naklejkami. {caption}",
+    "vars": {
+      "caption": "powód paczki (REASON_CAPTION z lib/packGroups.ts)"
+    },
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), aria-label okna",
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:298"
+  },
+  "pack_stage.brand_title": {
+    "pl": "{app_name}",
+    "vars": {
+      "app_name": "nazwa aplikacji (app.name)"
+    },
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), napis na grafice paczki (duży)",
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:351",
+    "note": "W kodzie dosłownie „Zadania” na opakowaniu; mało miejsca."
+  },
+  "pack_stage.brand_tagline": {
+    "pl": "rodzinne misje",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), podtytuł na grafice paczki",
+    "max": 16,
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:352",
+    "note": "Mały napis pod nazwą na opakowaniu."
+  },
+  "pack_stage.open_hint": {
+    "pl": "Przesuń palcem po górnym pasku paczki",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), podpowiedź pod zamkniętą paczką (1. linia)",
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:372"
+  },
+  "pack_stage.open_hint_tap": {
+    "pl": "albo stuknij w nią kilka razy",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), podpowiedź (2. linia, mniejsza)",
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:372",
+    "note": "Kontynuacja open_hint; „nią” = paczka (r.ż.)."
+  },
+  "pack_stage.open_sr": {
+    "pl": "Otwórz paczkę",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), przycisk tylko dla czytnika ekranu/klawiatury",
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:374"
+  },
+  "pack_stage.sticker_n_of": {
+    "pl": "Naklejka {index} z {total}",
+    "vars": {
+      "index": "numer naklejki",
+      "total": "liczba naklejek w paczce"
+    },
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), nagłówek karty (kilka naklejek)",
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:377"
+  },
+  "pack_stage.new_sticker": {
+    "pl": "Nowa naklejka!",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), nagłówek karty (jedna naklejka / podsumowanie)",
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:377; apps/mobile/src/lib/components/PackStage.svelte:391"
+  },
+  "pack_stage.rarity_album": {
+    "pl": "{rarity} · album {album}",
+    "vars": {
+      "rarity": "rzadkość (RARITY_LABEL z lib/rarity.ts)",
+      "album": "nazwa albumu"
+    },
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), szary tekst pod nazwą naklejki",
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:379"
+  },
+  "pack_stage.to_album": {
+    "pl": "Do albumu",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), przycisk",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:383; apps/mobile/src/lib/components/PackStage.svelte:402"
+  },
+  "pack_stage.done": {
+    "pl": "Gotowe!",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), przycisk (ostatnia naklejka w paczce)",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:386"
+  },
+  "pack_stage.next": {
+    "pl": "Następna!",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), przycisk (kolejna naklejka)",
+    "max": 14,
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:386"
+  },
+  "pack_stage.new_stickers": {
+    "pl": "Nowe naklejki!",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), nagłówek podsumowania (kilka naklejek)",
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:391"
+  },
+  "pack_stage.skip_aria": {
+    "pl": "Pomiń (przytrzymaj albo aktywuj czytnikiem ekranu)",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), aria-label przycisku pomijania",
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:419"
+  },
+  "pack_stage.skip": {
+    "pl": "Pomiń",
+    "who": "child",
+    "where": "Otwieranie paczki z naklejkami (nakładka pełnoekranowa u dziecka), mały okrągły przycisk (przytrzymaj ~1 s)",
+    "max": 8,
+    "file": "apps/mobile/src/lib/components/PackStage.svelte:425"
+  }
+}

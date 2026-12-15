@@ -1,0 +1,3568 @@
+{
+  "parent_layout.tab_today": {
+    "pl": "Dziś",
+    "who": "parent",
+    "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/+layout.svelte:44"
+  },
+  "parent_layout.tab_week": {
+    "pl": "Tydzień",
+    "who": "parent",
+    "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/+layout.svelte:45"
+  },
+  "parent_layout.tab_tasks": {
+    "pl": "Zadania",
+    "who": "parent",
+    "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/+layout.svelte:46"
+  },
+  "parent_layout.tab_kids": {
+    "pl": "Dzieci",
+    "who": "parent",
+    "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/+layout.svelte:47"
+  },
+  "parent_layout.tab_rewards": {
+    "pl": "Nagrody",
+    "who": "parent",
+    "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/+layout.svelte:48"
+  },
+  "parent_layout.tab_settings": {
+    "pl": "Ustawienia",
+    "who": "parent",
+    "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną (6 zakładek, wąsko)",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/+layout.svelte:49"
+  },
+  "child_layout.tab_today": {
+    "pl": "Dziś",
+    "who": "child",
+    "where": "Dolny pasek zakładek dziecka, etykieta pod ikoną",
+    "max": 10,
+    "file": "apps/mobile/src/routes/child/+layout.svelte:42"
+  },
+  "child_layout.tab_week": {
+    "pl": "Tydzień",
+    "who": "child",
+    "where": "Dolny pasek zakładek dziecka, etykieta pod ikoną",
+    "max": 10,
+    "file": "apps/mobile/src/routes/child/+layout.svelte:43"
+  },
+  "child_layout.tab_points": {
+    "pl": "Punkty",
+    "who": "child",
+    "where": "Dolny pasek zakładek dziecka, etykieta pod ikoną",
+    "max": 10,
+    "file": "apps/mobile/src/routes/child/+layout.svelte:44"
+  },
+  "child_layout.tab_shop": {
+    "pl": "Sklep",
+    "who": "child",
+    "where": "Dolny pasek zakładek dziecka, etykieta pod ikoną",
+    "max": 10,
+    "file": "apps/mobile/src/routes/child/+layout.svelte:45"
+  },
+  "child_layout.tab_profile": {
+    "pl": "Profil",
+    "who": "child",
+    "where": "Dolny pasek zakładek dziecka, etykieta pod ikoną",
+    "max": 10,
+    "file": "apps/mobile/src/routes/child/+layout.svelte:46"
+  },
+  "parent_kids.title": {
+    "pl": "Dzieci",
+    "who": "parent",
+    "where": "Ekran Dzieci rodzica, nagłówek ekranu",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/kids/+page.svelte:23"
+  },
+  "parent_kids.balance": {
+    "pl": "{points} pkt",
+    "vars": {
+      "points": "saldo punktów"
+    },
+    "who": "parent",
+    "where": "Karta dziecka na liście, saldo punktów (liczba pogrubiona)",
+    "file": "apps/mobile/src/routes/parent/kids/+page.svelte:34",
+    "note": "„pkt” = skrót od „punkty”; w wielu językach skrót nie odmienia się"
+  },
+  "parent_kids.streak_days": {
+    "plural": {
+      "one": "{count} dzień",
+      "few": "{count} dni",
+      "many": "{count} dni"
+    },
+    "vars": {
+      "count": "długość obecnej serii w dniach"
+    },
+    "who": "parent",
+    "where": "Karta dziecka, obok ikony płomienia: obecna seria dni z rzędu",
+    "file": "apps/mobile/src/routes/parent/kids/+page.svelte:35",
+    "note": "W kodzie zawsze „dni” bez odmiany (np. „1 dni”); poprawny wariant liczby mnogiej"
+  },
+  "parent_kids.streak_record": {
+    "pl": "rekord {count}",
+    "vars": {
+      "count": "najdłuższa seria (dni)"
+    },
+    "who": "parent",
+    "where": "Karta dziecka, szary tekst: najdłuższa seria",
+    "file": "apps/mobile/src/routes/parent/kids/+page.svelte:36"
+  },
+  "parent_kids.empty": {
+    "pl": "Nie ma jeszcze dzieci.",
+    "who": "parent",
+    "where": "Ekran Dzieci, pusty stan",
+    "file": "apps/mobile/src/routes/parent/kids/+page.svelte:44"
+  },
+  "parent_kids.add_child_button": {
+    "pl": "Dodaj dziecko",
+    "who": "parent",
+    "where": "Ekran Dzieci, przycisk w pustym stanie (prowadzi do Ustawień)",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/kids/+page.svelte:45"
+  },
+  "parent_tasks.title": {
+    "pl": "Zadania",
+    "who": "parent",
+    "where": "Ekran Zadania (menu szablonów), nagłówek",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:30"
+  },
+  "parent_tasks.new_button": {
+    "pl": "Nowe",
+    "who": "parent",
+    "where": "Ekran Zadania, mały przycisk z plusem w nagłówku",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:31"
+  },
+  "parent_tasks.empty": {
+    "pl": "Nie ma jeszcze zadań.",
+    "who": "parent",
+    "where": "Ekran Zadania, pusty stan",
+    "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:40"
+  },
+  "parent_tasks.add_first_button": {
+    "pl": "Dodaj pierwsze zadanie",
+    "who": "parent",
+    "where": "Ekran Zadania, przycisk w pustym stanie",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:41"
+  },
+  "parent_tasks.row_meta": {
+    "pl": "{recurrence} · {badge}",
+    "vars": {
+      "recurrence": "opis powtarzania (np. „codziennie”), generowany poza tym plikiem",
+      "badge": "status szablonu (templateBadge z lib/templates)"
+    },
+    "who": "parent",
+    "where": "Wiersz szablonu na liście, szary podpis pod tytułem (dla jednorazowych tylko {badge})",
+    "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:50",
+    "note": "Tylko układ; teksty składowe pochodzą z lib"
+  },
+  "parent_tasks.section_recurring": {
+    "pl": "Powtarzające się",
+    "who": "parent",
+    "where": "Ekran Zadania, tytuł sekcji listy",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:64"
+  },
+  "parent_tasks.section_one_off": {
+    "pl": "Jednorazowe",
+    "who": "parent",
+    "where": "Ekran Zadania, tytuł sekcji listy",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:72"
+  },
+  "parent_settings_theme.title": {
+    "pl": "Wygląd aplikacji",
+    "who": "parent",
+    "where": "Ekran wyboru motywu rodzica, nagłówek z przyciskiem wstecz",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/theme/+page.svelte:8"
+  },
+  "parent_settings_theme.hint": {
+    "pl": "Motyw widzisz tylko Ty, na każdym telefonie, na którym się zalogujesz.",
+    "who": "parent",
+    "where": "Ekran wyboru motywu rodzica, szary opis pod nagłówkiem",
+    "file": "apps/mobile/src/routes/parent/settings/theme/+page.svelte:9"
+  },
+  "parent_settings_theme.apply_button": {
+    "pl": "Zatwierdź",
+    "who": "parent",
+    "where": "Przycisk pod podglądem każdego motywu",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/settings/theme/+page.svelte:10"
+  },
+  "parent_tasks_new.title": {
+    "pl": "Nowe zadanie",
+    "who": "parent",
+    "where": "Ekran nowego szablonu zadania, nagłówek",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/new/+page.svelte:27"
+  },
+  "parent_tasks_new.submit_button": {
+    "pl": "Dodaj szablon",
+    "who": "parent",
+    "where": "Formularz nowego zadania, główny przycisk (potem od razu wybór komu zlecić)",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/new/+page.svelte:30"
+  },
+  "parent_tasks_new.submit_hint": {
+    "pl": "Zaraz potem wybierzesz, komu i na kiedy je zlecić.",
+    "who": "parent",
+    "where": "Formularz nowego zadania, podpowiedź przy przycisku",
+    "file": "apps/mobile/src/routes/parent/tasks/new/+page.svelte:31",
+    "note": "„je” = zadanie (rodzaj nijaki)"
+  },
+  "parent_tasks_new.save_only_button": {
+    "pl": "Tylko zapisz w menu",
+    "who": "parent",
+    "where": "Formularz nowego zadania, drugi przycisk (zapis bez zlecania)",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/new/+page.svelte:32"
+  },
+  "parent_tasks_assign.title": {
+    "pl": "Zleć zadanie",
+    "who": "parent",
+    "where": "Ekran zlecania zadania z szablonu, nagłówek",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/assign/+page.svelte:43"
+  },
+  "parent_tasks_assign.saved_info": {
+    "pl": "Zapisane w menu. Teraz wybierz, kto i kiedy.",
+    "who": "parent",
+    "where": "Ramka informacyjna po utworzeniu szablonu",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/assign/+page.svelte:44"
+  },
+  "parent_tasks_assign.submit_button": {
+    "pl": "Zleć",
+    "who": "parent",
+    "where": "Formularz zlecania, główny przycisk („przydziel zadanie”)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/assign/+page.svelte:47"
+  },
+  "child_themes.title": {
+    "pl": "Wygląd aplikacji",
+    "who": "child",
+    "where": "Ekran motywów dziecka, nagłówek z przyciskiem wstecz",
+    "max": 28,
+    "file": "apps/mobile/src/routes/child/themes/+page.svelte:9"
+  },
+  "child_themes.button_says_heading": {
+    "pl": "Przycisk mówi",
+    "who": "child",
+    "where": "Karta wyboru formy napisu na przycisku „zrobione”",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/themes/+page.svelte:12"
+  },
+  "child_themes.done_masculine": {
+    "pl": "Zrobiłem!",
+    "who": "child",
+    "where": "Przełącznik segmentowy: forma męska napisu na przycisku zgłoszenia zadania",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/themes/+page.svelte:14",
+    "note": "Wybór rodzaju gramatycznego dziecka. W językach bez rodzaju w czasowniku oba warianty mogą być identyczne – wtedy przełącznik do rozważenia"
+  },
+  "child_themes.done_feminine": {
+    "pl": "Zrobiłam!",
+    "who": "child",
+    "where": "Przełącznik segmentowy: forma żeńska napisu na przycisku zgłoszenia zadania",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/themes/+page.svelte:15",
+    "note": "Jw.; para z done_masculine"
+  },
+  "child_themes.pick_theme_heading": {
+    "pl": "Wybierz motyw",
+    "who": "child",
+    "where": "Ekran motywów dziecka, tytuł sekcji nad siatką motywów",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/themes/+page.svelte:19"
+  },
+  "child_week.title": {
+    "pl": "Tydzień",
+    "who": "child",
+    "where": "Ekran Tydzień dziecka, nagłówek",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/week/+page.svelte:33"
+  },
+  "child_week.subtitle": {
+    "pl": "Co czeka w kolejnych dniach",
+    "who": "child",
+    "where": "Ekran Tydzień dziecka, podtytuł pod nagłówkiem",
+    "file": "apps/mobile/src/routes/child/week/+page.svelte:34"
+  },
+  "child_week.day_title": {
+    "pl": "{weekday} {date}",
+    "vars": {
+      "weekday": "pełna nazwa dnia tygodnia (z lib/format)",
+      "date": "dzień i miesiąc (z lib/format)"
+    },
+    "who": "child",
+    "where": "Nagłówek dnia: nazwa dnia tygodnia wielką literą + data szara",
+    "file": "apps/mobile/src/routes/child/week/+page.svelte:43"
+  },
+  "child_week.free_day": {
+    "pl": "Wolne!",
+    "who": "child",
+    "where": "Pusty dzień w tygodniu (brak zadań)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/child/week/+page.svelte:45"
+  },
+  "child_week.due_time": {
+    "pl": "do {time}",
+    "vars": {
+      "time": "godzina HH:MM"
+    },
+    "who": "child",
+    "where": "Wiersz zadania, szary: godzina, do której zrobić",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/week/+page.svelte:52"
+  },
+  "child_week.points_badge": {
+    "pl": "+{points}",
+    "vars": {
+      "points": "punkty za zadanie"
+    },
+    "who": "child",
+    "where": "Wiersz zadania, plakietka z liczbą punktów",
+    "file": "apps/mobile/src/routes/child/week/+page.svelte:53"
+  },
+  "parent_today.toast_approved": {
+    "pl": "{name}: +{points} pkt{extras}",
+    "vars": {
+      "name": "imię dziecka",
+      "points": "przyznane punkty",
+      "extras": "opcjonalnie „ i ” + lista dodatków (parent_today.toast_extras_*) połączona przecinkami, albo pusto"
+    },
+    "who": "parent",
+    "where": "Toast po zatwierdzeniu zgłoszenia",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:62",
+    "note": "Zdanie składane z kawałków; lepiej przebudować na pełne warianty zdań"
+  },
+  "parent_today.toast_extras_joiner": {
+    "pl": " i {list}",
+    "vars": {
+      "list": "dodatki rozdzielone „, ”"
+    },
+    "who": "parent",
+    "where": "Toast po zatwierdzeniu: łącznik przed listą dodatków (naklejki, bonus)",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:62",
+    "note": "PRZEBUDOWA: lista łączona spójnikiem i przecinkiem w kodzie"
+  },
+  "parent_today.toast_extra_stickers": {
+    "plural": {
+      "one": "naklejka",
+      "few": "{count} naklejki",
+      "many": "{count} naklejek"
+    },
+    "vars": {
+      "count": "liczba naklejek"
+    },
+    "who": "parent",
+    "where": "Toast po zatwierdzeniu, dodatek: ile naklejek dostało dziecko",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:60",
+    "note": "W kodzie: 1 → „naklejka”, inaczej zawsze „{n} naklejki” (błąd dla 5+); poprawiony wariant"
+  },
+  "parent_today.toast_extra_bonus": {
+    "pl": "+{points} pkt bonusu",
+    "vars": {
+      "points": "punkty bonusu"
+    },
+    "who": "parent",
+    "where": "Toast po zatwierdzeniu, dodatek: punkty bonusowe zamiast naklejki",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:61"
+  },
+  "parent_today.toast_sent_back": {
+    "pl": "Wróciło do poprawki.",
+    "who": "parent",
+    "where": "Toast po odesłaniu zadania do poprawki",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:100"
+  },
+  "parent_today.toast_task_not_found": {
+    "pl": "Nie znalazłem tego zadania. Odśwież ekran.",
+    "who": "parent",
+    "where": "Toast, gdy nie da się otworzyć zadania do przeniesienia",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:129",
+    "note": "Forma męska „znalazłem” – mówi aplikacja (1. os.)"
+  },
+  "parent_today.title": {
+    "pl": "Dziś",
+    "who": "parent",
+    "where": "Ekran Dziś rodzica, nagłówek",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:139"
+  },
+  "parent_today.section_to_review": {
+    "pl": "Do sprawdzenia",
+    "vars": {
+      "count": "liczba zgłoszeń (w nawiasie, tylko gdy > 0)"
+    },
+    "who": "parent",
+    "where": "Ekran Dziś, tytuł sekcji zgłoszeń; gdy są, dopisywane „ ({count})”",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:146"
+  },
+  "parent_today.no_approvals": {
+    "pl": "Nic nie czeka na sprawdzenie.",
+    "who": "parent",
+    "where": "Ekran Dziś, pusty stan sekcji Do sprawdzenia",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:150"
+  },
+  "parent_today.reported_at": {
+    "pl": "zgłosił(a) {time}",
+    "vars": {
+      "time": "godzina zgłoszenia"
+    },
+    "who": "parent",
+    "where": "Karta zgłoszenia, szary tekst pod imieniem dziecka",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:160",
+    "note": "„zgłosił(a)” – forma neutralna płciowo z nawiasem"
+  },
+  "parent_today.task_from_day": {
+    "pl": " · zadanie z {day}",
+    "vars": {
+      "day": "względny dzień (np. „wczoraj”, z lib/format relativeDay)"
+    },
+    "who": "parent",
+    "where": "Karta zgłoszenia, dopisek gdy zadanie z innego dnia",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:160",
+    "note": "„z wczoraj” – przyimek + wynik relativeDay; zależność gramatyczna od formatu dnia"
+  },
+  "parent_today.late_badge": {
+    "pl": "po terminie",
+    "who": "parent",
+    "where": "Karta zgłoszenia, czerwona plakietka",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:163"
+  },
+  "parent_today.late_other_day_hint": {
+    "pl": "Zgłoszone za późno na tamten dzień. Żeby zaliczyć zadanie po terminie, przenieś je na dziś.",
+    "who": "parent",
+    "where": "Karta spóźnionego zgłoszenia (po 05:00 następnego dnia), szary tekst",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:172"
+  },
+  "parent_today.reject_button": {
+    "pl": "Odrzuć",
+    "who": "parent",
+    "where": "Karta spóźnionego zgłoszenia, czerwony przycisk z X",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:175; apps/mobile/src/routes/parent/today/+page.svelte:184"
+  },
+  "parent_today.move_to_today_button": {
+    "pl": "Przenieś na dziś",
+    "who": "parent",
+    "where": "Karta spóźnionego zgłoszenia, główny przycisk",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:177"
+  },
+  "parent_today.late_same_day_hint": {
+    "pl": "Spóźnione, ale tego samego dnia. Zaliczone nie przerwie serii.",
+    "who": "parent",
+    "where": "Karta zgłoszenia spóźnionego tego samego dnia, szary tekst",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:180"
+  },
+  "parent_today.less_button": {
+    "pl": "Za mniej",
+    "who": "parent",
+    "where": "Karta spóźnionego zgłoszenia, środkowy z trzech przycisków (zalicz za mniej punktów)",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:186"
+  },
+  "parent_today.pass_button": {
+    "pl": "Zalicz",
+    "who": "parent",
+    "where": "Karta spóźnionego zgłoszenia, zielony przycisk z ptaszkiem (trzy przyciski w rzędzie)",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:188"
+  },
+  "parent_today.redo_button": {
+    "pl": "Do poprawki",
+    "who": "parent",
+    "where": "Karta zgłoszenia, czerwony przycisk z X (odesłanie do poprawki)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:194"
+  },
+  "parent_today.approve_button": {
+    "pl": "Zatwierdź",
+    "who": "parent",
+    "where": "Karta zgłoszenia, zielony przycisk z ptaszkiem",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:197"
+  },
+  "parent_today.child_done_count": {
+    "pl": "{done} z {total} zrobione",
+    "vars": {
+      "done": "liczba zrobionych dziś",
+      "total": "liczba zadań na dziś"
+    },
+    "who": "parent",
+    "where": "Ekran Dziś, nagłówek sekcji dziecka, po prawej",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:216"
+  },
+  "parent_today.child_no_tasks": {
+    "pl": "Brak zadań na dziś.",
+    "who": "parent",
+    "where": "Ekran Dziś, pusta lista zadań dziecka",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:236"
+  },
+  "parent_today.no_children": {
+    "pl": "Dodaj dziecko w Ustawieniach, a potem pierwsze zadanie.",
+    "who": "parent",
+    "where": "Ekran Dziś, pusty stan bez dzieci",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:243"
+  },
+  "parent_today.go_to_settings_button": {
+    "pl": "Przejdź do ustawień",
+    "who": "parent",
+    "where": "Ekran Dziś, przycisk w pustym stanie",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:244"
+  },
+  "parent_today.reject_sheet_title": {
+    "pl": "Do poprawki",
+    "who": "parent",
+    "where": "Wysuwany panel odsyłania do poprawki, tytuł",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:250"
+  },
+  "parent_today.sheet_task_line": {
+    "pl": "{name}: {task}",
+    "vars": {
+      "name": "imię dziecka",
+      "task": "tytuł zadania"
+    },
+    "who": "parent",
+    "where": "Panele „Do poprawki”/„Zalicz za mniej”: imię (pogrubione) i tytuł zadania",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:252; apps/mobile/src/routes/parent/today/+page.svelte:264"
+  },
+  "parent_today.reject_comment_label": {
+    "pl": "Co poprawić? (opcjonalnie)",
+    "who": "parent",
+    "where": "Panel „Do poprawki”, etykieta pola tekstowego",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:254"
+  },
+  "parent_today.reject_comment_placeholder": {
+    "pl": "np. Pod łóżkiem dalej są klocki",
+    "who": "parent",
+    "where": "Panel „Do poprawki”, placeholder pola komentarza (max 300 znaków wpisu)",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:255"
+  },
+  "parent_today.reject_submit_button": {
+    "pl": "Odeślij do poprawki",
+    "who": "parent",
+    "where": "Panel „Do poprawki”, czerwony przycisk na całą szerokość",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:257"
+  },
+  "parent_today.less_sheet_title": {
+    "pl": "Zalicz za mniej",
+    "who": "parent",
+    "where": "Wysuwany panel zaliczenia za mniej punktów, tytuł",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:261"
+  },
+  "parent_today.less_question": {
+    "pl": "Ile punktów? Zadanie jest za {points} pkt.",
+    "vars": {
+      "points": "pełna liczba punktów za zadanie"
+    },
+    "who": "parent",
+    "where": "Panel „Zalicz za mniej”, szary tekst",
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:265"
+  },
+  "parent_today.less_chip": {
+    "pl": "{points} pkt",
+    "vars": {
+      "points": "proponowana liczba punktów (może być 0)"
+    },
+    "who": "parent",
+    "where": "Panel „Zalicz za mniej”, chipy wyboru liczby punktów",
+    "max": 8,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:268"
+  },
+  "parent_today.less_submit_button": {
+    "pl": "Zalicz za {points} pkt",
+    "vars": {
+      "points": "wybrana liczba punktów"
+    },
+    "who": "parent",
+    "where": "Panel „Zalicz za mniej”, zielony przycisk",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/today/+page.svelte:272"
+  },
+  "parent_week.title": {
+    "pl": "Tydzień",
+    "who": "parent",
+    "where": "Ekran Tydzień rodzica, nagłówek",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/week/+page.svelte:64"
+  },
+  "parent_week.prev_week_aria": {
+    "pl": "Poprzedni tydzień",
+    "who": "parent",
+    "where": "Ekran Tydzień, aria-label przycisku strzałki w lewo",
+    "file": "apps/mobile/src/routes/parent/week/+page.svelte:66"
+  },
+  "parent_week.next_week_aria": {
+    "pl": "Następny tydzień",
+    "who": "parent",
+    "where": "Ekran Tydzień, aria-label przycisku strzałki w prawo",
+    "file": "apps/mobile/src/routes/parent/week/+page.svelte:68"
+  },
+  "parent_week.no_children": {
+    "pl": "Dodaj dzieci w Ustawieniach, żeby zobaczyć tydzień.",
+    "who": "parent",
+    "where": "Ekran Tydzień, pusty stan bez dzieci",
+    "file": "apps/mobile/src/routes/parent/week/+page.svelte:76"
+  },
+  "parent_week.cell_aria": {
+    "pl": "{name}, {date}: zrobione {done} z {total}",
+    "vars": {
+      "name": "imię dziecka",
+      "date": "pełna data (lib/format longDate)",
+      "done": "zrobione",
+      "total": "wszystkie"
+    },
+    "who": "parent",
+    "where": "Siatka tygodnia, aria-label komórki dnia dziecka (widoczne „{done}/{total}”)",
+    "file": "apps/mobile/src/routes/parent/week/+page.svelte:105"
+  },
+  "parent_week.legend_all_done": {
+    "pl": "wszystko zrobione",
+    "who": "parent",
+    "where": "Legenda pod siatką tygodnia (kolorowy kwadracik + tekst)",
+    "file": "apps/mobile/src/routes/parent/week/+page.svelte:120"
+  },
+  "parent_week.legend_waiting": {
+    "pl": "czeka na sprawdzenie",
+    "who": "parent",
+    "where": "Legenda pod siatką tygodnia",
+    "file": "apps/mobile/src/routes/parent/week/+page.svelte:121"
+  },
+  "parent_week.legend_overdue": {
+    "pl": "zaległe",
+    "who": "parent",
+    "where": "Legenda pod siatką tygodnia",
+    "file": "apps/mobile/src/routes/parent/week/+page.svelte:122"
+  },
+  "parent_week.day_sheet_title": {
+    "pl": "{name}: {date}",
+    "vars": {
+      "name": "imię dziecka",
+      "date": "pełna data"
+    },
+    "who": "parent",
+    "where": "Wysuwany panel dnia dziecka, tytuł",
+    "file": "apps/mobile/src/routes/parent/week/+page.svelte:130"
+  },
+  "parent_week.day_sheet_empty": {
+    "pl": "Brak zadań.",
+    "who": "parent",
+    "where": "Panel dnia dziecka, pusta lista",
+    "file": "apps/mobile/src/routes/parent/week/+page.svelte:147"
+  },
+  "parent_task.fallback_title": {
+    "pl": "Zadanie",
+    "who": "parent",
+    "where": "Ekran szablonu zadania, nagłówek zanim wczyta się tytuł",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:85"
+  },
+  "parent_task.head_meta": {
+    "pl": "{recurrence} · {points} pkt{due}",
+    "vars": {
+      "recurrence": "opis powtarzania (z API)",
+      "points": "punkty",
+      "due": "opcjonalnie parent_task.due_suffix albo pusto"
+    },
+    "who": "parent",
+    "where": "Karta szablonu, szary tekst pod tytułem",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:94"
+  },
+  "parent_task.due_suffix": {
+    "pl": " · do {time}",
+    "vars": {
+      "time": "godzina HH:MM"
+    },
+    "who": "parent",
+    "where": "Dopisek godziny w opisie szablonu/serii",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:94; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:118"
+  },
+  "parent_task.assign_button": {
+    "pl": "Zleć",
+    "who": "parent",
+    "where": "Ekran szablonu, główny przycisk z plusem",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:101"
+  },
+  "parent_task.active_series_heading": {
+    "pl": "Aktywne serie",
+    "who": "parent",
+    "where": "Ekran szablonu, tytuł sekcji",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:105"
+  },
+  "parent_task.series_meta": {
+    "pl": "{recurrence}{due} · {points} pkt",
+    "vars": {
+      "recurrence": "opis powtarzania",
+      "due": "opcjonalnie parent_task.due_suffix",
+      "points": "punkty"
+    },
+    "who": "parent",
+    "where": "Karta serii, szary tekst pod imionami dzieci",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:118"
+  },
+  "parent_task.series_assignees": {
+    "pl": "{names}",
+    "vars": {
+      "names": "lista imion złączona w lib/templates nameList"
+    },
+    "who": "parent",
+    "where": "Karta serii, imiona przypisanych dzieci",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:117",
+    "note": "PRZEBUDOWA: lista imion łączona spójnikiem (nameList w lib/templates.js)"
+  },
+  "parent_task.stop_series_confirm": {
+    "pl": "Zatrzymać tę serię od jutra? Dzisiejsze i wcześniejsze zadania zostają.",
+    "who": "parent",
+    "where": "Karta serii, pytanie potwierdzające",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:122"
+  },
+  "parent_task.cancel_button": {
+    "pl": "Anuluj",
+    "who": "parent",
+    "where": "Ekran szablonu, przycisk anulowania (potwierdzenia, edycja)",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:124; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:146; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:150; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:169"
+  },
+  "parent_task.stop_button": {
+    "pl": "Zatrzymaj",
+    "who": "parent",
+    "where": "Karta serii, przycisk zatrzymania (i potwierdzenie)",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:125; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:130"
+  },
+  "parent_task.change_series_button": {
+    "pl": "Zmień",
+    "who": "parent",
+    "where": "Karta serii, mały przycisk z ołówkiem",
+    "max": 12,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:129"
+  },
+  "parent_task.apply_to_series_question": {
+    "pl": "Zmienić też aktywne serie od jutra?",
+    "who": "parent",
+    "where": "Karta potwierdzenia po edycji szablonu",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:142"
+  },
+  "parent_task.apply_to_series_hint": {
+    "pl": "Zmienią się tylko poprawione pola. Dzisiejsze zadania zostają bez zmian.",
+    "who": "parent",
+    "where": "Karta potwierdzenia po edycji szablonu, szary tekst",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:143"
+  },
+  "parent_task.apply_yes_button": {
+    "pl": "Tak, od jutra",
+    "who": "parent",
+    "where": "Karta potwierdzenia edycji, główny przycisk",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:144"
+  },
+  "parent_task.apply_template_only_button": {
+    "pl": "Tylko szablon",
+    "who": "parent",
+    "where": "Karta potwierdzenia edycji, drugi przycisk",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:145"
+  },
+  "parent_task.edit_template": {
+    "pl": "Edytuj szablon",
+    "who": "parent",
+    "where": "Ekran szablonu: przycisk z ołówkiem i tytuł sekcji formularza edycji",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:149; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:152"
+  },
+  "parent_task.save_template_button": {
+    "pl": "Zapisz szablon",
+    "who": "parent",
+    "where": "Formularz edycji szablonu, główny przycisk",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:150"
+  },
+  "parent_task.end_series_too_question": {
+    "pl": "Zakończyć też serie od jutra?",
+    "who": "parent",
+    "where": "Potwierdzenie usunięcia z menu, gdy są aktywne serie",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:161"
+  },
+  "parent_task.end_series_too_hint": {
+    "pl": "Zadanie zniknie z menu. Dzisiejsze i zrobione zadania zostają.",
+    "who": "parent",
+    "where": "Potwierdzenie usunięcia z menu, szary tekst",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:162"
+  },
+  "parent_task.end_series_yes_button": {
+    "pl": "Tak, zakończ serie",
+    "who": "parent",
+    "where": "Potwierdzenie usunięcia, czerwony przycisk",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:163"
+  },
+  "parent_task.remove_only_button": {
+    "pl": "Nie, tylko usuń z menu",
+    "who": "parent",
+    "where": "Potwierdzenie usunięcia, drugi przycisk",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:164"
+  },
+  "parent_task.remove_confirm": {
+    "pl": "Usunąć z menu? Zlecone zadania zostaną u dzieci.",
+    "who": "parent",
+    "where": "Potwierdzenie usunięcia, gdy brak aktywnych serii",
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:166"
+  },
+  "parent_task.remove_button": {
+    "pl": "Usuń z menu",
+    "who": "parent",
+    "where": "Ekran szablonu: przycisk z koszem i czerwony przycisk potwierdzenia",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:167; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:173"
+  },
+  "parent_task_edit.title_series": {
+    "pl": "Zmień serię",
+    "who": "parent",
+    "where": "Ekran edycji zleconego zadania (powtarzającego), nagłówek",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:63"
+  },
+  "parent_task_edit.title_task": {
+    "pl": "Zmień zadanie",
+    "who": "parent",
+    "where": "Ekran edycji zleconego zadania (jednorazowego), nagłówek",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:63"
+  },
+  "parent_task_edit.done_locked_info": {
+    "pl": "To zadanie jest już zrobione, więc nie można go zmienić. Możesz zlecić je jeszcze raz z menu zadań.",
+    "who": "parent",
+    "where": "Ramka informacyjna, gdy zadanie ma historię",
+    "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:67"
+  },
+  "parent_task_edit.assign_again_button": {
+    "pl": "Zleć ponownie",
+    "who": "parent",
+    "where": "Przycisk pod ramką informacyjną",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:69"
+  },
+  "parent_task_edit.save_button": {
+    "pl": "Zapisz zmiany",
+    "who": "parent",
+    "where": "Formularz edycji zadania, główny przycisk",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:74"
+  },
+  "parent_task_edit.series_date_hint": {
+    "pl": "Zmiany od jutra. Dzisiejsze zadanie zmienisz w zakładce Dziś.",
+    "who": "parent",
+    "where": "Formularz edycji serii, podpowiedź przy dacie",
+    "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:76",
+    "note": "„Dziś” = nazwa zakładki (parent_layout.tab_today)"
+  },
+  "parent_task_edit.end_series_confirm": {
+    "pl": "Zakończyć serię od jutra? Dzisiejsze i wcześniejsze zadania zostają.",
+    "who": "parent",
+    "where": "Karta potwierdzenia zakończenia serii",
+    "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:86"
+  },
+  "parent_task_edit.cancel_button": {
+    "pl": "Anuluj",
+    "who": "parent",
+    "where": "Karta potwierdzenia, przycisk anulowania",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:88"
+  },
+  "parent_task_edit.end_series_button": {
+    "pl": "Zakończ serię",
+    "who": "parent",
+    "where": "Przycisk z koszem i czerwony przycisk potwierdzenia",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:89; apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:94"
+  },
+  "parent_task_edit.template_link": {
+    "pl": "Szablon w menu zadań",
+    "who": "parent",
+    "where": "Przycisk-link na dole ekranu edycji do szablonu",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:100"
+  },
+  "parent_settings.err_password_too_short": {
+    "pl": "Hasło musi mieć co najmniej 8 znaków.",
+    "who": "parent",
+    "where": "Panel zmiany hasła, komunikat błędu (czerwona ramka)",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:190"
+  },
+  "parent_settings.err_passwords_differ": {
+    "pl": "Hasła nie są takie same.",
+    "who": "parent",
+    "where": "Panel zmiany hasła, komunikat błędu",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:194"
+  },
+  "parent_settings.email_changed": {
+    "pl": "E-mail został zmieniony.",
+    "who": "parent",
+    "where": "Panel zmiany e-maila, komunikat po sukcesie",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:201"
+  },
+  "parent_settings.password_changed": {
+    "pl": "Hasło zostało zmienione. Inne telefony zostały wylogowane.",
+    "who": "parent",
+    "where": "Panel zmiany hasła, komunikat po sukcesie",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:204"
+  },
+  "parent_settings.err_quiet_hours_same": {
+    "pl": "Godziny ciszy muszą się zaczynać i kończyć o różnych godzinach.",
+    "who": "parent",
+    "where": "Formularz ustawień rodziny, błąd walidacji",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:325"
+  },
+  "parent_settings.title": {
+    "pl": "Ustawienia",
+    "who": "parent",
+    "where": "Ekran Ustawienia rodzica, nagłówek",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:346"
+  },
+  "parent_settings.family_subtitle": {
+    "pl": "Rodzina {family_name}",
+    "vars": {
+      "family_name": "nazwa rodziny wpisana przez rodzica (np. „Kowalscy”)"
+    },
+    "who": "parent",
+    "where": "Ekran Ustawienia, podtytuł pod nagłówkiem",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:347"
+  },
+  "parent_settings.section_children": {
+    "pl": "Dzieci",
+    "who": "parent",
+    "where": "Ekran Ustawienia, tytuł sekcji",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:352"
+  },
+  "parent_settings.no_children": {
+    "pl": "Nie ma jeszcze dzieci.",
+    "who": "parent",
+    "where": "Ekran Ustawienia, pusta lista dzieci",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:364"
+  },
+  "parent_settings.add_child": {
+    "pl": "Dodaj dziecko",
+    "who": "parent",
+    "where": "Ekran Ustawienia: przycisk z plusem; tytuł panelu dodawania dziecka",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:367; apps/mobile/src/routes/parent/settings/+page.svelte:505"
+  },
+  "parent_settings.section_adults": {
+    "pl": "Rodzice i opiekunowie",
+    "who": "parent",
+    "where": "Ekran Ustawienia, tytuł sekcji dorosłych",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:371"
+  },
+  "parent_settings.you_suffix": {
+    "pl": "{name} (Ty)",
+    "vars": {
+      "name": "imię dorosłego"
+    },
+    "who": "parent",
+    "where": "Lista dorosłych, własne imię z dopiskiem",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:377"
+  },
+  "parent_settings.admin_label": {
+    "pl": "Administrator",
+    "who": "parent",
+    "where": "Lista dorosłych, szary podpis pod imieniem (może być „ · e-mail”)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:378",
+    "note": "Rola niezależna od płci"
+  },
+  "parent_settings.add_adult_button": {
+    "pl": "Dodaj rodzica lub opiekuna",
+    "who": "parent",
+    "where": "Ekran Ustawienia, przycisk z plusem pod listą dorosłych",
+    "max": 32,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:384"
+  },
+  "parent_settings.transfer_admin": {
+    "pl": "Przekaż rolę administratora",
+    "who": "parent",
+    "where": "Przycisk z kluczem (Ustawienia i panel usuwania) oraz tytuł panelu przekazania roli",
+    "max": 32,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:386; apps/mobile/src/routes/parent/settings/+page.svelte:682; apps/mobile/src/routes/parent/settings/+page.svelte:741"
+  },
+  "parent_settings.section_family": {
+    "pl": "Rodzina i powiadomienia",
+    "who": "parent",
+    "where": "Ekran Ustawienia (tylko administrator), tytuł sekcji formularza",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:392"
+  },
+  "parent_settings.family_name_label": {
+    "pl": "Nazwa rodziny",
+    "who": "parent",
+    "where": "Formularz rodziny, etykieta pola (max 40 znaków wpisu)",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:395"
+  },
+  "parent_settings.reminder_label": {
+    "pl": "Codzienne przypomnienie o zadaniach",
+    "who": "parent",
+    "where": "Formularz rodziny, etykieta pola godziny",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:399"
+  },
+  "parent_settings.reminder_hint": {
+    "pl": "Dzieci z niezrobionymi zadaniami dostaną jedno przypomnienie dziennie.",
+    "who": "parent",
+    "where": "Formularz rodziny, podpowiedź pod polem godziny",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:401"
+  },
+  "parent_settings.quiet_hours_label": {
+    "pl": "Godziny ciszy",
+    "who": "parent",
+    "where": "Formularz rodziny, etykieta pola wyboru (checkbox)",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:405"
+  },
+  "parent_settings.quiet_from_label": {
+    "pl": "Od",
+    "who": "parent",
+    "where": "Godziny ciszy, etykieta pola godziny początku",
+    "max": 8,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:409"
+  },
+  "parent_settings.quiet_to_label": {
+    "pl": "Do",
+    "who": "parent",
+    "where": "Godziny ciszy, etykieta pola godziny końca",
+    "max": 8,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:410"
+  },
+  "parent_settings.quiet_hours_hint": {
+    "pl": "W tych godzinach nikt nie dostaje powiadomień. Wstrzymane przyjdą rano jako jedno zbiorcze.",
+    "who": "parent",
+    "where": "Godziny ciszy, szara podpowiedź",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:412",
+    "note": "„Wstrzymane” = wstrzymane powiadomienia"
+  },
+  "parent_settings.saved_button": {
+    "pl": "Zapisano ✓",
+    "who": "parent",
+    "where": "Formularz rodziny, przycisk po udanym zapisie",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:415"
+  },
+  "parent_settings.save_button": {
+    "pl": "Zapisz",
+    "who": "parent",
+    "where": "Przycisk zapisu (formularz rodziny, panel członka, panel loginu)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:415; apps/mobile/src/routes/parent/settings/+page.svelte:567; apps/mobile/src/routes/parent/settings/+page.svelte:677"
+  },
+  "parent_settings.section_account": {
+    "pl": "Konto",
+    "who": "parent",
+    "where": "Ekran Ustawienia, tytuł sekcji",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:421"
+  },
+  "parent_settings.change_email": {
+    "pl": "Zmień e-mail",
+    "who": "parent",
+    "where": "Wiersz w sekcji Konto oraz tytuł panelu zmiany e-maila",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:426; apps/mobile/src/routes/parent/settings/+page.svelte:650"
+  },
+  "parent_settings.change_password": {
+    "pl": "Zmień hasło",
+    "who": "parent",
+    "where": "Wiersz w sekcji Konto oraz tytuł panelu zmiany hasła",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:433; apps/mobile/src/routes/parent/settings/+page.svelte:650"
+  },
+  "parent_settings.switch_to_child": {
+    "pl": "Przełącz na konto dziecka",
+    "who": "parent",
+    "where": "Wiersz w sekcji Konto oraz tytuł panelu przełączania",
+    "max": 32,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:440; apps/mobile/src/routes/parent/settings/+page.svelte:621",
+    "note": "Nazwa przywołana też w parent_settings.add_child_no_phone_info (cytat w „ ”) – tłumaczyć spójnie"
+  },
+  "parent_settings.switch_to_child_sub": {
+    "pl": "Dla dziecka bez własnego telefonu",
+    "who": "parent",
+    "where": "Wiersz „Przełącz na konto dziecka”, szary podpis",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:441"
+  },
+  "parent_settings.app_look": {
+    "pl": "Wygląd aplikacji",
+    "who": "parent",
+    "where": "Wiersz w sekcji Konto (pod nim nazwa wybranego motywu)",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:449"
+  },
+  "parent_settings.app_version": {
+    "pl": "Wersja aplikacji",
+    "who": "parent",
+    "where": "Wiersz w sekcji Konto (tylko wersja z samoaktualizacją)",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:457"
+  },
+  "parent_settings.support_sub": {
+    "pl": "Aplikacja jest darmowa i bez reklam",
+    "who": "parent",
+    "where": "Wiersz wsparcia (etykieta z lib/support), szary podpis",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:464"
+  },
+  "parent_settings.about": {
+    "pl": "O aplikacji",
+    "who": "parent",
+    "where": "Wiersz w sekcji Konto",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:470"
+  },
+  "parent_settings.logout": {
+    "pl": "Wyloguj się",
+    "who": "parent",
+    "where": "Osobny wiersz pod sekcją Konto oraz czerwony przycisk w panelu potwierdzenia",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:481; apps/mobile/src/routes/parent/settings/+page.svelte:714"
+  },
+  "parent_settings.delete_family": {
+    "pl": "Usuń rodzinę",
+    "who": "parent",
+    "where": "Czerwony wiersz na dole (administrator) i przycisk potwierdzenia w panelu usuwania",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:491; apps/mobile/src/routes/parent/settings/+page.svelte:758"
+  },
+  "parent_settings.delete_account": {
+    "pl": "Usuń konto",
+    "who": "parent",
+    "where": "Czerwony wiersz na dole (nie-administrator), tytuł panelu i przycisk potwierdzenia",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:491; apps/mobile/src/routes/parent/settings/+page.svelte:720; apps/mobile/src/routes/parent/settings/+page.svelte:758"
+  },
+  "parent_settings.add_child_question": {
+    "pl": "Czy dziecko ma swój telefon albo tablet?",
+    "who": "parent",
+    "where": "Panel „Dodaj dziecko”, krok 1, szary tekst",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:507"
+  },
+  "parent_settings.has_phone": {
+    "pl": "Ma swój telefon",
+    "who": "parent",
+    "where": "Panel „Dodaj dziecko”, krok 1, opcja",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:512"
+  },
+  "parent_settings.has_phone_sub": {
+    "pl": "Połączysz go kodem QR albo 6 cyframi",
+    "who": "parent",
+    "where": "Opcja „Ma swój telefon”, szary podpis",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:513",
+    "note": "„go” = telefon"
+  },
+  "parent_settings.no_phone": {
+    "pl": "Nie ma telefonu",
+    "who": "parent",
+    "where": "Panel „Dodaj dziecko”, krok 1, opcja",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:520"
+  },
+  "parent_settings.no_phone_sub": {
+    "pl": "Będzie korzystać z Twojego telefonu",
+    "who": "parent",
+    "where": "Opcja „Nie ma telefonu”, szary podpis",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:521",
+    "note": "Bezokolicznik „korzystać” – unika rodzaju dziecka"
+  },
+  "parent_settings.child_name_label": {
+    "pl": "Jak nazywać dziecko?",
+    "who": "parent",
+    "where": "Panel „Dodaj dziecko”, krok 2, etykieta pola imienia (max 40 znaków)",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:529"
+  },
+  "parent_settings.nickname_hint": {
+    "pl": "Może być pseudonim. Nie wpisuj nazwiska.",
+    "who": "parent",
+    "where": "Podpowiedź pod polem imienia dziecka (dodawanie i edycja)",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:531; apps/mobile/src/routes/parent/settings/+page.svelte:565",
+    "note": "Prywatność dziecka (polityka Google Play Families)"
+  },
+  "parent_settings.add_child_no_phone_info": {
+    "pl": "Dziecko będzie korzystać z aplikacji na Twoim telefonie („Przełącz na konto dziecka”). Telefon możesz dodać później w jego profilu.",
+    "who": "parent",
+    "where": "Panel „Dodaj dziecko”, krok 2, szary tekst",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:533",
+    "note": "Cytuje nazwę przycisku parent_settings.switch_to_child"
+  },
+  "parent_settings.back_button": {
+    "pl": "Wstecz",
+    "who": "parent",
+    "where": "Panel „Dodaj dziecko”, krok 2, przycisk powrotu",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:536"
+  },
+  "parent_settings.add_button": {
+    "pl": "Dodaj",
+    "who": "parent",
+    "where": "Panel „Dodaj dziecko”, krok 2, główny przycisk",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:537"
+  },
+  "parent_settings.child_added": {
+    "pl": "{name} jest w rodzinie.",
+    "vars": {
+      "name": "imię dziecka"
+    },
+    "who": "parent",
+    "where": "Panel „Dodaj dziecko”, krok 3, imię pogrubione",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:543"
+  },
+  "parent_settings.child_added_hint": {
+    "pl": "{device_status}. Przełącz telefon na konto dziecka, żeby mogło zobaczyć swoje zadania.",
+    "vars": {
+      "device_status": "status urządzeń dla 0 urządzeń (lib/format deviceStatus(0), np. „Bez telefonu”)"
+    },
+    "who": "parent",
+    "where": "Panel „Dodaj dziecko”, krok 3, szary tekst",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:544",
+    "note": "„mogło” – rodzaj nijaki od „dziecko”"
+  },
+  "parent_settings.switch_now_button": {
+    "pl": "Przełącz teraz",
+    "who": "parent",
+    "where": "Panel „Dodaj dziecko”, krok 3, główny przycisk",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:548"
+  },
+  "parent_settings.close_button": {
+    "pl": "Zamknij",
+    "who": "parent",
+    "where": "Przycisk zamknięcia panelu (dodawanie dziecka, zmiana loginu)",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:550; apps/mobile/src/routes/parent/settings/+page.svelte:653"
+  },
+  "parent_settings.choose_avatar_button": {
+    "pl": "Albo wybierz awatar",
+    "who": "parent",
+    "where": "Panel własnego profilu dorosłego, mały przycisk pod wyborem zdjęcia",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:559"
+  },
+  "parent_settings.name_label_child": {
+    "pl": "Nazwa",
+    "who": "parent",
+    "where": "Panel członka (dziecko), etykieta pola imienia/pseudonimu",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:563"
+  },
+  "parent_settings.name_label_adult": {
+    "pl": "Imię",
+    "who": "parent",
+    "where": "Panel członka (dorosły), etykieta pola imienia",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:563"
+  },
+  "parent_settings.others_edit_by_admin": {
+    "pl": "Profile innych dorosłych zmienia administrator rodziny.",
+    "who": "parent",
+    "where": "Panel innego dorosłego (bez uprawnień), szary tekst",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:569"
+  },
+  "parent_settings.add_device_button": {
+    "pl": "Dodaj kolejne urządzenie",
+    "who": "parent",
+    "where": "Panel dziecka, przycisk z plusem",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:576"
+  },
+  "parent_settings.add_device_hint": {
+    "pl": "Telefon albo tablet. Pozostałe urządzenia dziecka zostaną zalogowane.",
+    "who": "parent",
+    "where": "Panel dziecka, szary tekst pod przyciskiem",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:578"
+  },
+  "parent_settings.move_confirm": {
+    "pl": "Wszystkie pozostałe urządzenia {name} zostaną wylogowane (teraz: {devices}). Punkty, naklejki i zadania zostają.",
+    "pl_suggested": "{name}: wszystkie pozostałe urządzenia zostaną wylogowane (teraz: {devices}). Punkty, naklejki i zadania zostają.",
+    "vars": {
+      "name": "imię dziecka",
+      "devices": "liczba urządzeń z rzeczownikiem (lib/format devices(), np. „2 urządzenia”)"
+    },
+    "who": "parent",
+    "where": "Panel dziecka, czerwona ramka ostrzeżenia przed przeniesieniem na nowy telefon",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:581",
+    "note": "PRZEBUDOWA: odmiana imienia – imię stoi w dopełniaczu („urządzenia Ani”), kod wstawia mianownik"
+  },
+  "parent_settings.cancel_button": {
+    "pl": "Anuluj",
+    "who": "parent",
+    "where": "Przycisk anulowania w panelach Ustawień (przeniesienie, usunięcie, rola admina, wylogowanie, usuwanie konta)",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:584; apps/mobile/src/routes/parent/settings/+page.svelte:609; apps/mobile/src/routes/parent/settings/+page.svelte:700; apps/mobile/src/routes/parent/settings/+page.svelte:712; apps/mobile/src/routes/parent/settings/+page.svelte:756"
+  },
+  "parent_settings.move_button": {
+    "pl": "Przenieś",
+    "who": "parent",
+    "where": "Panel dziecka, przycisk potwierdzenia przeniesienia",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:585"
+  },
+  "parent_settings.move_to_new_phone": {
+    "pl": "Przenieś na nowy telefon",
+    "who": "parent",
+    "where": "Panel dziecka, przycisk z ikoną telefonu",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:589"
+  },
+  "parent_settings.move_hint": {
+    "pl": "Dziecko zachowa punkty, naklejki i historię. Wszystkie inne urządzenia zostaną wylogowane.",
+    "who": "parent",
+    "where": "Panel dziecka, szary tekst pod przyciskiem przeniesienia",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:591"
+  },
+  "parent_settings.password_reset_code": {
+    "pl": "Kod do zmiany hasła",
+    "who": "parent",
+    "where": "Panel innego dorosłego (widzi administrator), przycisk z kluczem",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:595"
+  },
+  "parent_settings.remove_child_confirm": {
+    "pl": "Profil {name} zostanie usunięty razem z punktami, naklejkami, historią zadań i zdjęciem. Wszystkie urządzenia zostaną wylogowane. Tego nie da się cofnąć.",
+    "pl_suggested": "Profil dziecka {name} zostanie usunięty razem z punktami, naklejkami, historią zadań i zdjęciem. Wszystkie urządzenia zostaną wylogowane. Tego nie da się cofnąć.",
+    "vars": {
+      "name": "imię dziecka"
+    },
+    "who": "parent",
+    "where": "Panel dziecka, czerwona ramka potwierdzenia usunięcia",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:603",
+    "note": "PRZEBUDOWA: odmiana imienia – „Profil Ani” wymaga dopełniacza, kod wstawia mianownik"
+  },
+  "parent_settings.remove_adult_confirm": {
+    "pl": "Konto {name} zostanie usunięte (e-mail, hasło, zdjęcie), a telefon wylogowany. Założone przez tę osobę zadania przejdą na Ciebie.",
+    "pl_suggested": "Konto osoby {name} zostanie usunięte (e-mail, hasło, zdjęcie), a telefon wylogowany. Założone przez tę osobę zadania przejdą na Ciebie.",
+    "vars": {
+      "name": "imię dorosłego"
+    },
+    "who": "parent",
+    "where": "Panel dorosłego, czerwona ramka potwierdzenia usunięcia",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:605",
+    "note": "PRZEBUDOWA: odmiana imienia – „Konto Marka” wymaga dopełniacza, kod wstawia mianownik"
+  },
+  "parent_settings.remove_from_family": {
+    "pl": "Usuń z rodziny",
+    "who": "parent",
+    "where": "Panel członka: przycisk z koszem i czerwony przycisk potwierdzenia",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:610; apps/mobile/src/routes/parent/settings/+page.svelte:614"
+  },
+  "parent_settings.switch_info": {
+    "pl": "Dziecko korzysta z aplikacji na Twoim telefonie i widzi tylko swoje ekrany. Twoje konto pozostaje zalogowane. Aby wrócić, wybierz w profilu dziecka „Wróć do rodzica” i odblokuj telefon (odcisk palca, twarz, PIN albo wzór) lub podaj swoje hasło.",
+    "who": "parent",
+    "where": "Panel „Przełącz na konto dziecka”, szary opis nad listą dzieci",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:623",
+    "note": "„Wróć do rodzica” = nazwa przycisku w profilu dziecka (child_profile) – tłumaczyć spójnie"
+  },
+  "parent_settings.avatar_sheet_title": {
+    "pl": "Awatar",
+    "who": "parent",
+    "where": "Panel wyboru awatara motywu, tytuł",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:638"
+  },
+  "parent_settings.no_avatar_button": {
+    "pl": "Bez awatara (zdjęcie albo inicjały)",
+    "who": "parent",
+    "where": "Panel wyboru awatara, przycisk zdjęcia awatara",
+    "max": 36,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:643"
+  },
+  "parent_settings.new_email_label": {
+    "pl": "Nowy e-mail",
+    "who": "parent",
+    "where": "Panel zmiany e-maila, etykieta pola",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:658"
+  },
+  "parent_settings.new_password_label": {
+    "pl": "Nowe hasło",
+    "who": "parent",
+    "where": "Panel zmiany hasła, etykieta pola",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:663"
+  },
+  "parent_settings.new_password_hint": {
+    "pl": "Co najmniej 8 znaków. Inne telefony zostaną wylogowane.",
+    "who": "parent",
+    "where": "Panel zmiany hasła, podpowiedź pod polem",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:665"
+  },
+  "parent_settings.repeat_password_label": {
+    "pl": "Powtórz nowe hasło",
+    "who": "parent",
+    "where": "Panel zmiany hasła, etykieta pola",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:668"
+  },
+  "parent_settings.current_password_label": {
+    "pl": "Obecne hasło",
+    "who": "parent",
+    "where": "Panel zmiany e-maila/hasła, etykieta pola",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:673"
+  },
+  "parent_settings.new_admin_label": {
+    "pl": "Nowy administrator",
+    "who": "parent",
+    "where": "Panel przekazania roli, etykieta listy rozwijanej",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:685",
+    "note": "Rodzaj męski generyczny; osoba może być kobietą"
+  },
+  "parent_settings.admin_option": {
+    "pl": "{name} ({email})",
+    "vars": {
+      "name": "imię dorosłego",
+      "email": "e-mail"
+    },
+    "who": "parent",
+    "where": "Panel przekazania roli, opcja listy (e-mail w nawiasie tylko gdy jest)",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:687"
+  },
+  "parent_settings.transfer_admin_warning": {
+    "pl": "{name} będzie zmieniać ustawienia rodziny, zarządzać dorosłymi i usuwać członków. Ty zostaniesz zwykłym rodzicem i nie cofniesz tego sam.",
+    "vars": {
+      "name": "imię wybranego dorosłego, albo parent_settings.this_person gdy brak"
+    },
+    "who": "parent",
+    "where": "Panel przekazania roli, czerwona ramka ostrzeżenia",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:691",
+    "note": "„sam” – forma męska (do czytającego rodzica); w PL brak wariantu żeńskiego. Imię w mianowniku – OK"
+  },
+  "parent_settings.this_person": {
+    "pl": "Ta osoba",
+    "who": "parent",
+    "where": "Zastępstwo imienia w ostrzeżeniu o przekazaniu roli",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:691"
+  },
+  "parent_settings.your_password_label": {
+    "pl": "Twoje hasło",
+    "who": "parent",
+    "where": "Panel przekazania roli, etykieta pola hasła",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:695"
+  },
+  "parent_settings.transfer_admin_button": {
+    "pl": "Przekaż rolę",
+    "who": "parent",
+    "where": "Panel przekazania roli, główny przycisk",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:702"
+  },
+  "parent_settings.logout_sheet_title": {
+    "pl": "Wylogować się?",
+    "who": "parent",
+    "where": "Panel potwierdzenia wylogowania, tytuł",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:708"
+  },
+  "parent_settings.logout_info": {
+    "pl": "Żeby wrócić, zalogujesz się ponownie e-mailem i hasłem. Zadania, punkty i nagrody zostają bez zmian.",
+    "who": "parent",
+    "where": "Panel potwierdzenia wylogowania, szary tekst",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:710"
+  },
+  "parent_settings.delete_family_sheet_title": {
+    "pl": "Usuń całą rodzinę",
+    "who": "parent",
+    "where": "Panel usuwania (administrator), tytuł",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:720"
+  },
+  "parent_settings.delete_family_warning": {
+    "pl": "Usuniesz rodzinę {family_name} i wszystko, co w niej jest: profile dzieci, zadania, punkty, naklejki, nagrody, własne paczki i zdjęcia, a także konta wszystkich dorosłych. <strong>Twoje konto też zostanie usunięte</strong> i nie zalogujesz się już tym e-mailem. Wszystkie telefony zostaną wylogowane.",
+    "pl_suggested": "Usuniesz rodzinę „{family_name}” i wszystko, co w niej jest: …",
+    "vars": {
+      "family_name": "nazwa rodziny"
+    },
+    "who": "parent",
+    "where": "Panel usuwania rodziny, czerwona ramka ostrzeżenia (fragment pogrubiony)",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:724",
+    "note": "Zawiera <strong> – zachować znacznik. „rodzinę Kowalscy” – nazwa rodziny w bierniku, kod wstawia tekst wpisany przez rodzica bez odmiany"
+  },
+  "parent_settings.delete_account_warning": {
+    "pl": "Usuniesz swoje konto: e-mail, hasło, imię i zdjęcie. Rodzina i dzieci zostają, a założone przez Ciebie zadania przejdą na administratora.",
+    "who": "parent",
+    "where": "Panel usuwania konta (nie-administrator), czerwona ramka ostrzeżenia",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:728"
+  },
+  "parent_settings.cannot_undo": {
+    "pl": "Tego nie da się cofnąć.",
+    "who": "parent",
+    "where": "Panel usuwania, pogrubione zdanie na końcu ramki ostrzeżenia",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:731"
+  },
+  "parent_settings.leave_only_hint": {
+    "pl": "Chcesz tylko odejść, a rodzinę zostawić? Najpierw przekaż rolę administratora innemu dorosłemu, potem usuń swoje konto.",
+    "who": "parent",
+    "where": "Panel usuwania rodziny (gdy są inni dorośli), szary tekst",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:734"
+  },
+  "parent_settings.type_family_name_label": {
+    "pl": "Wpisz nazwę rodziny: {family_name}",
+    "vars": {
+      "family_name": "nazwa rodziny do przepisania"
+    },
+    "who": "parent",
+    "where": "Panel usuwania rodziny, etykieta pola potwierdzenia",
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:746"
+  },
+  "parent_settings.password_label": {
+    "pl": "Hasło",
+    "who": "parent",
+    "where": "Panel usuwania, etykieta pola hasła",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/settings/+page.svelte:751"
+  },
+  "parent_rewards.toast_delivered": {
+    "pl": "Oznaczone jako wydane.",
+    "who": "parent",
+    "where": "Toast po oznaczeniu nagrody jako wydanej",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:55"
+  },
+  "parent_rewards.toast_cancelled": {
+    "pl": "Anulowane, {name} dostaje {points} pkt z powrotem.",
+    "vars": {
+      "name": "imię dziecka",
+      "points": "zwrócone punkty"
+    },
+    "who": "parent",
+    "where": "Toast po anulowaniu wymiany nagrody",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:55"
+  },
+  "parent_rewards.toast_restored_visible": {
+    "pl": "{reward} znowu jest w sklepie.",
+    "vars": {
+      "reward": "nazwa nagrody wpisana przez rodzica"
+    },
+    "who": "parent",
+    "where": "Toast po przywróceniu wykorzystanej nagrody jednorazowej (widocznej)",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:106"
+  },
+  "parent_rewards.toast_restored_hidden": {
+    "pl": "{reward} znowu do wzięcia (gdy ją pokażesz w sklepie).",
+    "vars": {
+      "reward": "nazwa nagrody"
+    },
+    "who": "parent",
+    "where": "Toast po przywróceniu ukrytej nagrody jednorazowej",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:106",
+    "note": "„ją” = nagroda (rodzaj żeński)"
+  },
+  "parent_rewards.toast_prices_saved": {
+    "pl": "Ceny zapisane.",
+    "who": "parent",
+    "where": "Toast po zapisaniu cen w sklepie",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:142"
+  },
+  "parent_rewards.pack_source_own": {
+    "pl": "własne",
+    "who": "parent",
+    "where": "Domyślne źródło prywatnej paczki naklejek (zapisywane, widoczne np. w licencjach)",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:174",
+    "note": "Wartość zapisywana na serwerze; może się pokazać na ekranie licencji"
+  },
+  "parent_rewards.title": {
+    "pl": "Nagrody",
+    "who": "parent",
+    "where": "Ekran Nagrody rodzica, nagłówek",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:186"
+  },
+  "parent_rewards.section_to_deliver": {
+    "pl": "Do wydania",
+    "vars": {
+      "count": "liczba próśb (w nawiasie, tylko gdy > 0)"
+    },
+    "who": "parent",
+    "where": "Tytuł sekcji próśb o nagrody; gdy są, dopisywane „ ({count})”",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:190"
+  },
+  "parent_rewards.request_meta": {
+    "pl": "{name} · {points} pkt · {date}",
+    "vars": {
+      "name": "imię dziecka",
+      "points": "koszt",
+      "date": "data i godzina (lib/format dateTime)"
+    },
+    "who": "parent",
+    "where": "Karta prośby o nagrodę, szary tekst",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:197"
+  },
+  "parent_rewards.cancel_refund_button": {
+    "pl": "Anuluj i zwróć",
+    "who": "parent",
+    "where": "Karta prośby, czerwony przycisk (anuluje i zwraca punkty)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:201"
+  },
+  "parent_rewards.delivered_button": {
+    "pl": "Wydane",
+    "who": "parent",
+    "where": "Karta prośby, zielony przycisk z ptaszkiem",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:202"
+  },
+  "parent_rewards.no_requests": {
+    "pl": "Nikt nie czeka na nagrodę.",
+    "who": "parent",
+    "where": "Pusty stan sekcji Do wydania",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:206"
+  },
+  "parent_rewards.section_your_rewards": {
+    "pl": "Nagrody od Was",
+    "who": "parent",
+    "where": "Tytuł sekcji nagród rodziców",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:212",
+    "note": "„Was” wielką literą – grzecznościowo do rodziców"
+  },
+  "parent_rewards.add_button": {
+    "pl": "Dodaj",
+    "who": "parent",
+    "where": "Mały przycisk z plusem obok tytułu sekcji nagród",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:213"
+  },
+  "parent_rewards.one_time_used": {
+    "pl": "jednorazowa · wykorzystana",
+    "who": "parent",
+    "where": "Wiersz nagrody, szary podpis",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:222",
+    "note": "Rodzaj żeński – „nagroda”"
+  },
+  "parent_rewards.one_time": {
+    "pl": "jednorazowa",
+    "who": "parent",
+    "where": "Wiersz nagrody, szary podpis",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:222"
+  },
+  "parent_rewards.savers": {
+    "pl": "w skarbonce: {names}",
+    "vars": {
+      "names": "imiona dzieci rozdzielone „, ”"
+    },
+    "who": "parent",
+    "where": "Wiersz nagrody, szary podpis: kto na nią zbiera",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:223",
+    "note": "Lista imion łączona przecinkiem"
+  },
+  "parent_rewards.hidden_badge": {
+    "pl": "ukryta",
+    "who": "parent",
+    "where": "Wiersz nagrody, plakietka nagrody niewidocznej w sklepie",
+    "max": 10,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:225"
+  },
+  "parent_rewards.cost_badge": {
+    "pl": "{points} pkt",
+    "vars": {
+      "points": "koszt w punktach"
+    },
+    "who": "parent",
+    "where": "Wiersz nagrody, plakietka z kosztem",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:226"
+  },
+  "parent_rewards.restore_button": {
+    "pl": "Przywróć",
+    "who": "parent",
+    "where": "Wiersz wykorzystanej nagrody jednorazowej, mały przycisk",
+    "max": 12,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:229"
+  },
+  "parent_rewards.empty": {
+    "pl": "Półka z nagrodami jest u dzieci ukryta, dopóki nie dodasz pierwszej nagrody.",
+    "who": "parent",
+    "where": "Pusty stan listy nagród",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:233"
+  },
+  "parent_rewards.section_recent": {
+    "pl": "Ostatnio",
+    "who": "parent",
+    "where": "Tytuł sekcji ostatnich wymian",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:240"
+  },
+  "parent_rewards.recent_row": {
+    "pl": "{name}: {reward}",
+    "vars": {
+      "name": "imię dziecka",
+      "reward": "nazwa nagrody"
+    },
+    "who": "parent",
+    "where": "Wiersz ostatniej wymiany",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:245"
+  },
+  "parent_rewards.status_delivered": {
+    "pl": "wydana",
+    "who": "parent",
+    "where": "Plakietka statusu ostatniej wymiany",
+    "max": 12,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:246"
+  },
+  "parent_rewards.status_cancelled": {
+    "pl": "anulowana",
+    "who": "parent",
+    "where": "Plakietka statusu ostatniej wymiany",
+    "max": 12,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:246"
+  },
+  "parent_rewards.section_prices": {
+    "pl": "Ceny w sklepie (naklejki, awatary, ramki)",
+    "who": "parent",
+    "where": "Tytuł sekcji formularza cen przedmiotów",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:254"
+  },
+  "parent_rewards.price_common": {
+    "pl": "Zwykła",
+    "who": "parent",
+    "where": "Formularz cen, etykieta pola (rzadkość: zwykła)",
+    "max": 12,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:256",
+    "note": "Rzadkość przedmiotu, rodzaj żeński („naklejka”); spójnie z nazwami rzadkości w lib"
+  },
+  "parent_rewards.price_rare": {
+    "pl": "Rzadka",
+    "who": "parent",
+    "where": "Formularz cen, etykieta pola",
+    "max": 12,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:257"
+  },
+  "parent_rewards.price_legendary": {
+    "pl": "Legendarna",
+    "who": "parent",
+    "where": "Formularz cen, etykieta pola",
+    "max": 12,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:258"
+  },
+  "parent_rewards.save_prices_button": {
+    "pl": "Zapisz ceny",
+    "who": "parent",
+    "where": "Formularz cen, przycisk",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:259"
+  },
+  "parent_rewards.section_packs": {
+    "pl": "Paczki naklejek",
+    "who": "parent",
+    "where": "Tytuł sekcji paczek naklejek",
+    "max": 30,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:265"
+  },
+  "parent_rewards.custom_pack": {
+    "pl": "Własna paczka",
+    "who": "parent",
+    "where": "Mały przycisk z plusem (gdy włączone własne paczki) i tytuł panelu tworzenia paczki",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:267; apps/mobile/src/routes/parent/rewards/+page.svelte:328"
+  },
+  "parent_rewards.pack_meta": {
+    "pl": "{count} szt. · {license}{built_in}",
+    "vars": {
+      "count": "liczba naklejek",
+      "license": "parent_rewards.license_private albo kod licencji",
+      "built_in": "opcjonalnie parent_rewards.built_in_suffix"
+    },
+    "who": "parent",
+    "where": "Wiersz paczki, szary podpis",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:275",
+    "note": "„szt.” = sztuk, skrót bez odmiany"
+  },
+  "parent_rewards.license_private": {
+    "pl": "prywatna",
+    "who": "parent",
+    "where": "Wiersz paczki, licencja prywatnej paczki",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:275"
+  },
+  "parent_rewards.built_in_suffix": {
+    "pl": " · wbudowana",
+    "who": "parent",
+    "where": "Wiersz paczki, dopisek dla paczki wbudowanej",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:275"
+  },
+  "parent_rewards.pack_enabled_aria": {
+    "pl": "Włączona",
+    "who": "parent",
+    "where": "aria-label przełącznika włączenia paczki",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:277"
+  },
+  "parent_rewards.licenses_link": {
+    "pl": "Licencje grafik",
+    "who": "parent",
+    "where": "Mały przycisk-link pod listą paczek",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:284"
+  },
+  "parent_rewards.edit_reward_title": {
+    "pl": "Edytuj nagrodę",
+    "who": "parent",
+    "where": "Panel edycji nagrody, tytuł",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:288"
+  },
+  "parent_rewards.new_reward_title": {
+    "pl": "Nowa nagroda",
+    "who": "parent",
+    "where": "Panel nowej nagrody, tytuł",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:288"
+  },
+  "parent_rewards.name_label": {
+    "pl": "Nazwa",
+    "who": "parent",
+    "where": "Etykieta pola nazwy (panel nagrody i panel paczki)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:291; apps/mobile/src/routes/parent/rewards/+page.svelte:330"
+  },
+  "parent_rewards.reward_name_placeholder": {
+    "pl": "np. Godzina na konsoli",
+    "who": "parent",
+    "where": "Panel nagrody, placeholder pola nazwy",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:292"
+  },
+  "parent_rewards.cost_label": {
+    "pl": "Koszt w punktach",
+    "who": "parent",
+    "where": "Panel nagrody, etykieta pola",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:296"
+  },
+  "parent_rewards.cost_hint": {
+    "pl": "Dzień zadań to zwykle około 30 punktów.",
+    "who": "parent",
+    "where": "Panel nagrody, podpowiedź pod polem kosztu",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:298"
+  },
+  "parent_rewards.kind_label": {
+    "pl": "Rodzaj nagrody",
+    "who": "parent",
+    "where": "Panel nagrody, etykieta przełącznika",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:301"
+  },
+  "parent_rewards.kind_permanent": {
+    "pl": "Stała",
+    "who": "parent",
+    "where": "Panel nagrody, opcja przełącznika segmentowego",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:303"
+  },
+  "parent_rewards.kind_one_time": {
+    "pl": "Jednorazowa",
+    "who": "parent",
+    "where": "Panel nagrody, opcja przełącznika segmentowego",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:304"
+  },
+  "parent_rewards.one_time_hint": {
+    "pl": "Znika ze sklepu, gdy któreś dziecko ją wybierze (np. wyjście do kina). Wraca, jeśli anulujesz i zwrócisz punkty.",
+    "who": "parent",
+    "where": "Panel nagrody, podpowiedź dla nagrody jednorazowej",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:308"
+  },
+  "parent_rewards.permanent_hint": {
+    "pl": "Dziecko może ją kupować wielokrotnie, np. 10 zł na tablet za 100 pkt.",
+    "who": "parent",
+    "where": "Panel nagrody, podpowiedź dla nagrody stałej",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:310",
+    "note": "„10 zł” – lokalna waluta; tłumacz może podstawić lokalną kwotę"
+  },
+  "parent_rewards.visible_in_shop": {
+    "pl": "Widoczna w sklepie",
+    "who": "parent",
+    "where": "Panel nagrody, etykieta pola wyboru",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:314"
+  },
+  "parent_rewards.savers_warning_delete": {
+    "pl": "{savers_note} Jeśli ją usuniesz, nie będzie można rozbić skarbonki dla tej nagrody. Zebrane punkty nie przepadną: dziecko wybierze nowy cel albo je zabierze.",
+    "vars": {
+      "savers_note": "zdanie o zbierających (lib/piggy saversNote)"
+    },
+    "who": "parent",
+    "where": "Panel nagrody, żółta ramka ostrzeżenia przed usunięciem nagrody, na którą ktoś zbiera",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:317"
+  },
+  "parent_rewards.savers_warning_hide": {
+    "pl": "{savers_note} Jeśli ją ukryjesz, nie będzie można rozbić skarbonki dla tej nagrody. Zebrane punkty nie przepadną: dziecko wybierze nowy cel albo je zabierze.",
+    "vars": {
+      "savers_note": "zdanie o zbierających (lib/piggy saversNote)"
+    },
+    "who": "parent",
+    "where": "Panel nagrody, żółta ramka ostrzeżenia przy ukryciu nagrody, na którą ktoś zbiera",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:317",
+    "note": "W kodzie jedno zdanie z wstawionym czasownikiem „usuniesz”/„ukryjesz”; rozbite na dwa pełne warianty"
+  },
+  "parent_rewards.save_button": {
+    "pl": "Zapisz",
+    "who": "parent",
+    "where": "Panel nagrody, główny przycisk",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:323"
+  },
+  "parent_rewards.delete_anyway_button": {
+    "pl": "Usuń mimo to",
+    "who": "parent",
+    "where": "Panel nagrody, przycisk usunięcia po ostrzeżeniu",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:324"
+  },
+  "parent_rewards.delete_reward_button": {
+    "pl": "Usuń nagrodę",
+    "who": "parent",
+    "where": "Panel nagrody, czerwony tekstowy przycisk",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:324"
+  },
+  "parent_rewards.pack_name_placeholder": {
+    "pl": "np. Rysunki Oli",
+    "who": "parent",
+    "where": "Panel własnej paczki, placeholder pola nazwy",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:330",
+    "note": "„Oli” – dopełniacz imienia Ola; tłumacz może użyć lokalnego imienia"
+  },
+  "parent_rewards.license_label": {
+    "pl": "Licencja",
+    "who": "parent",
+    "where": "Panel własnej paczki, etykieta listy rozwijanej",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:332"
+  },
+  "parent_rewards.license_opt_private": {
+    "pl": "Prywatna (własne rysunki, zdjęcia)",
+    "who": "parent",
+    "where": "Panel własnej paczki, opcja listy licencji",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:334"
+  },
+  "parent_rewards.license_opt_cc0": {
+    "pl": "CC0 (domena publiczna)",
+    "who": "parent",
+    "where": "Panel własnej paczki, opcja listy licencji",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:335"
+  },
+  "parent_rewards.license_opt_cc_by": {
+    "pl": "CC BY 4.0 (wymaga podpisu autora)",
+    "who": "parent",
+    "where": "Panel własnej paczki, opcja listy licencji",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:336"
+  },
+  "parent_rewards.license_opt_other": {
+    "pl": "Inna",
+    "who": "parent",
+    "where": "Panel własnej paczki, opcja listy licencji (pozostałe: „MIT” bez tłumaczenia)",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:338"
+  },
+  "parent_rewards.source_label": {
+    "pl": "Źródło (link)",
+    "who": "parent",
+    "where": "Panel własnej paczki, etykieta pola",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:342"
+  },
+  "parent_rewards.attribution_label": {
+    "pl": "Podpis autora",
+    "who": "parent",
+    "where": "Panel własnej paczki, etykieta pola",
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:343"
+  },
+  "parent_rewards.create_pack_button": {
+    "pl": "Utwórz i dodaj obrazki",
+    "who": "parent",
+    "where": "Panel własnej paczki, główny przycisk",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:346"
+  },
+  "parent_pack.err_pick_images": {
+    "pl": "Wybierz obrazki.",
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, błąd walidacji",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:53"
+  },
+  "parent_pack.err_album_name": {
+    "pl": "Wpisz nazwę albumu.",
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, błąd walidacji",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:54"
+  },
+  "parent_pack.upload_progress": {
+    "pl": "Wysyłanie {current} z {total}…",
+    "vars": {
+      "current": "numer wysyłanego pliku",
+      "total": "liczba plików"
+    },
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, postęp wysyłania",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:59"
+  },
+  "parent_pack.default_sticker_name": {
+    "pl": "Naklejka",
+    "who": "parent",
+    "where": "Domyślna nazwa naklejki, gdy nazwa pliku jest pusta (zapisywana i widoczna)",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:60"
+  },
+  "parent_pack.upload_file_error": {
+    "pl": "{file}: {error}",
+    "vars": {
+      "file": "nazwa pliku",
+      "error": "komunikat błędu"
+    },
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, błąd dla konkretnego pliku",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:66"
+  },
+  "parent_pack.upload_done": {
+    "pl": "Dodano {done} z {total}.",
+    "vars": {
+      "done": "dodane pliki",
+      "total": "wszystkie pliki"
+    },
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, podsumowanie po wysłaniu",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:69"
+  },
+  "parent_pack.fallback_title": {
+    "pl": "Paczka",
+    "who": "parent",
+    "where": "Ekran paczki naklejek, nagłówek zanim wczyta się nazwa",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:120"
+  },
+  "parent_pack.info_line": {
+    "pl": "Licencja: {license} · źródło: {source}{attribution}{built_in}",
+    "vars": {
+      "license": "parent_pack.license_private albo kod licencji",
+      "source": "źródło (link albo „własne”)",
+      "attribution": "opcjonalnie „ · ” + podpis autora",
+      "built_in": "opcjonalnie parent_pack.built_in_suffix"
+    },
+    "who": "parent",
+    "where": "Ekran paczki, szary opis pod nagłówkiem",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:124"
+  },
+  "parent_pack.license_private": {
+    "pl": "prywatna",
+    "who": "parent",
+    "where": "Ekran paczki, nazwa licencji prywatnej",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:124"
+  },
+  "parent_pack.built_in_suffix": {
+    "pl": " · paczka wbudowana (można ją tylko włączyć lub wyłączyć)",
+    "who": "parent",
+    "where": "Ekran paczki, dopisek dla paczki wbudowanej",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:125"
+  },
+  "parent_pack.add_images_heading": {
+    "pl": "Dodaj obrazki",
+    "who": "parent",
+    "where": "Ekran paczki, nagłówek karty formularza",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:130"
+  },
+  "parent_pack.album_label": {
+    "pl": "Album",
+    "who": "parent",
+    "where": "Etykieta pola nazwy albumu (formularz i panel edycji)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:133; apps/mobile/src/routes/parent/packs/[id]/+page.svelte:195"
+  },
+  "parent_pack.album_placeholder": {
+    "pl": "np. Domowe zwierzaki",
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, placeholder pola albumu",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:134"
+  },
+  "parent_pack.kind_label": {
+    "pl": "Rodzaj",
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, etykieta listy rozwijanej",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:138"
+  },
+  "parent_pack.kind_stickers": {
+    "pl": "Naklejki",
+    "who": "parent",
+    "where": "Lista rodzaju, opcja",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:140"
+  },
+  "parent_pack.kind_avatars": {
+    "pl": "Awatary",
+    "who": "parent",
+    "where": "Lista rodzaju, opcja",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:141"
+  },
+  "parent_pack.kind_frames": {
+    "pl": "Ramki",
+    "who": "parent",
+    "where": "Lista rodzaju, opcja",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:142"
+  },
+  "parent_pack.rarity_label": {
+    "pl": "Rzadkość",
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, etykieta przełącznika (opcje z lib/rarity RARITY_LABEL)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:146"
+  },
+  "parent_pack.availability_label": {
+    "pl": "Skąd można je dostać",
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, etykieta listy rozwijanej (tylko naklejki)",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:155"
+  },
+  "parent_pack.avail_drop": {
+    "pl": "Tylko z losowania",
+    "who": "parent",
+    "where": "Lista dostępności, opcja (formularz i panel edycji)",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:157; apps/mobile/src/routes/parent/packs/[id]/+page.svelte:203"
+  },
+  "parent_pack.avail_shop": {
+    "pl": "Tylko ze sklepu",
+    "who": "parent",
+    "where": "Lista dostępności, opcja",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:158; apps/mobile/src/routes/parent/packs/[id]/+page.svelte:204"
+  },
+  "parent_pack.avail_both": {
+    "pl": "Losowanie i sklep",
+    "who": "parent",
+    "where": "Lista dostępności, opcja",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:159; apps/mobile/src/routes/parent/packs/[id]/+page.svelte:205"
+  },
+  "parent_pack.upload_hint": {
+    "pl": "Obrazki do 512 KB: PNG, WebP, JPG lub SVG. Nazwa pliku stanie się nazwą naklejki.",
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, szara podpowiedź",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:163"
+  },
+  "parent_pack.send_button": {
+    "pl": "Wyślij",
+    "who": "parent",
+    "where": "Formularz dodawania obrazków, przycisk",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:166"
+  },
+  "parent_pack.item_meta_drop": {
+    "pl": "{kind} · losowanie",
+    "vars": {
+      "kind": "rodzaj przedmiotu (lib/rarity KIND_LABEL)"
+    },
+    "who": "parent",
+    "where": "Kafelek przedmiotu, szary podpis (dostępny tylko z losowania)",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:178"
+  },
+  "parent_pack.item_meta_price": {
+    "pl": "{kind} · {price} pkt",
+    "vars": {
+      "kind": "rodzaj przedmiotu",
+      "price": "cena w punktach"
+    },
+    "who": "parent",
+    "where": "Kafelek przedmiotu, szary podpis z ceną",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:178"
+  },
+  "parent_pack.empty": {
+    "pl": "Ta paczka jest pusta.",
+    "who": "parent",
+    "where": "Ekran paczki, pusty stan",
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:184"
+  },
+  "parent_pack.edit_sheet_title": {
+    "pl": "Edytuj",
+    "who": "parent",
+    "where": "Panel edycji przedmiotu, tytuł",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:191"
+  },
+  "parent_pack.name_label": {
+    "pl": "Nazwa",
+    "who": "parent",
+    "where": "Panel edycji przedmiotu, etykieta pola",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:194"
+  },
+  "parent_pack.save_button": {
+    "pl": "Zapisz",
+    "who": "parent",
+    "where": "Panel edycji przedmiotu, główny przycisk",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:208"
+  },
+  "parent_pack.remove_button": {
+    "pl": "Usuń z paczki",
+    "who": "parent",
+    "where": "Panel edycji przedmiotu, czerwony tekstowy przycisk",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/packs/[id]/+page.svelte:209"
+  },
+  "parent_kid.err_bonus_amount": {
+    "pl": "Wpisz liczbę punktów od 1 do {max}.",
+    "vars": {
+      "max": "maksymalny bonus (BONUS_MAX)"
+    },
+    "who": "parent",
+    "where": "Panel „Daj punkty”, błąd walidacji",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:60"
+  },
+  "parent_kid.err_bonus_reason": {
+    "pl": "Wpisz, za co są punkty.",
+    "who": "parent",
+    "where": "Panel „Daj punkty”, błąd walidacji",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:61"
+  },
+  "parent_kid.toast_bonus": {
+    "pl": "{name}: +{points} pkt",
+    "vars": {
+      "name": "imię dziecka",
+      "points": "przyznane punkty"
+    },
+    "who": "parent",
+    "where": "Toast po przyznaniu punktów bonusowych",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:77"
+  },
+  "parent_kid.status_approved": {
+    "pl": "Zrobione",
+    "who": "parent",
+    "where": "Historia zadań, zielona plakietka statusu",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:89"
+  },
+  "parent_kid.status_reported": {
+    "pl": "Do sprawdzenia",
+    "who": "parent",
+    "where": "Historia zadań, żółta plakietka statusu",
+    "max": 16,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:90"
+  },
+  "parent_kid.status_rejected": {
+    "pl": "Odrzucone",
+    "who": "parent",
+    "where": "Historia zadań, czerwona plakietka statusu",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:91"
+  },
+  "parent_kid.status_missed": {
+    "pl": "Niezrobione",
+    "who": "parent",
+    "where": "Historia zadań, czerwona plakietka statusu",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:92"
+  },
+  "parent_kid.status_closed": {
+    "pl": "Zrobione przez rodzeństwo",
+    "who": "parent",
+    "where": "Historia zadań, szara plakietka (wspólne zadanie zrobił brat/siostra)",
+    "max": 28,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:93"
+  },
+  "parent_kid.fallback_title": {
+    "pl": "Dziecko",
+    "who": "parent",
+    "where": "Ekran szczegółów dziecka, nagłówek zanim wczyta się imię; też zamiast imienia w podpowiedzi bonusu",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:108; apps/mobile/src/routes/parent/kids/[id]/+page.svelte:211"
+  },
+  "parent_kid.stat_balance": {
+    "pl": "saldo",
+    "who": "parent",
+    "where": "Karta statystyk dziecka, podpis pod liczbą",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:115"
+  },
+  "parent_kid.stat_earned_total": {
+    "pl": "zdobyte łącznie",
+    "who": "parent",
+    "where": "Karta statystyk, podpis pod liczbą",
+    "max": 18,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:116"
+  },
+  "parent_kid.stat_streak": {
+    "pl": "seria (dni)",
+    "who": "parent",
+    "where": "Karta statystyk, podpis pod liczbą",
+    "max": 18,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:117"
+  },
+  "parent_kid.stat_longest": {
+    "pl": "najdłuższa",
+    "who": "parent",
+    "where": "Karta statystyk, podpis pod liczbą (najdłuższa seria)",
+    "max": 18,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:118"
+  },
+  "parent_kid.stat_on_time_value": {
+    "pl": "{percent}%",
+    "vars": {
+      "percent": "procent 0–100"
+    },
+    "who": "parent",
+    "where": "Karta statystyk, procent zadań w terminie („–” gdy brak danych)",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:120",
+    "note": "Format procentu zależy od języka (np. „50 %” po francusku)"
+  },
+  "parent_kid.stat_on_time": {
+    "pl": "w terminie (30 dni)",
+    "who": "parent",
+    "where": "Karta statystyk, podpis pod liczbą",
+    "max": 18,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:121"
+  },
+  "parent_kid.stat_stickers": {
+    "pl": "naklejki",
+    "who": "parent",
+    "where": "Karta statystyk, podpis pod „posiadane/wszystkie”",
+    "max": 18,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:123"
+  },
+  "parent_kid.shield_saved_on": {
+    "pl": "Tarcza uratowała serię: {dates}.",
+    "vars": {
+      "dates": "do 3 dat (dzień miesiąc) rozdzielonych „, ”"
+    },
+    "who": "parent",
+    "where": "Karta statystyk, informacja o tarczach (szary tekst)",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:131"
+  },
+  "parent_kid.shield_not_used": {
+    "pl": "Tarcza jeszcze nie była użyta.",
+    "who": "parent",
+    "where": "Karta statystyk, informacja o tarczach",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:133"
+  },
+  "parent_kid.shield_explainer": {
+    "pl": "Za każde 7 dni bez wpadki dziecko dostaje tarczę (najwyżej 2). Chroni tylko serię: zadanie zostaje zaległe, a ten dzień nie liczy się do paczki naklejek.",
+    "who": "parent",
+    "where": "Karta statystyk, objaśnienie tarcz (po jednym z dwóch zdań powyżej)",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:135"
+  },
+  "parent_kid.give_points": {
+    "pl": "Daj punkty",
+    "who": "parent",
+    "where": "Przycisk z plusem na ekranie dziecka oraz tytuł panelu",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:142; apps/mobile/src/routes/parent/kids/[id]/+page.svelte:195"
+  },
+  "parent_kid.tab_tasks": {
+    "pl": "Zadania (30 dni)",
+    "who": "parent",
+    "where": "Przełącznik segmentowy (zakładki) historii",
+    "max": 18,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:145"
+  },
+  "parent_kid.tab_points": {
+    "pl": "Punkty",
+    "who": "parent",
+    "where": "Przełącznik segmentowy (zakładki) historii",
+    "max": 18,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:146"
+  },
+  "parent_kid.shield_badge": {
+    "pl": "Tarcza uratowała serię",
+    "who": "parent",
+    "where": "Historia zadań, plakietka z tarczą obok daty",
+    "max": 26,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:155"
+  },
+  "parent_kid.reported_late": {
+    "pl": "zgłoszone po terminie",
+    "who": "parent",
+    "where": "Historia zadań, szary podpis pod tytułem",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:164"
+  },
+  "parent_kid.history_empty": {
+    "pl": "Brak historii z ostatnich 30 dni.",
+    "who": "parent",
+    "where": "Zakładka Zadania, pusty stan",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:173"
+  },
+  "parent_kid.ledger_empty": {
+    "pl": "Brak wpisów.",
+    "who": "parent",
+    "where": "Zakładka Punkty, pusty stan",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:186"
+  },
+  "parent_kid.bonus_amount_label": {
+    "pl": "Ile punktów?",
+    "who": "parent",
+    "where": "Panel „Daj punkty”, etykieta pola (chipy +5/+10/+20/+50 i pole liczby)",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:199"
+  },
+  "parent_kid.bonus_amount_placeholder": {
+    "pl": "albo wpisz liczbę",
+    "who": "parent",
+    "where": "Panel „Daj punkty”, placeholder pola liczby",
+    "max": 20,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:205"
+  },
+  "parent_kid.bonus_amount_hint": {
+    "pl": "Od 1 do {max}. Punkty można tylko dodać.",
+    "vars": {
+      "max": "maksymalny bonus"
+    },
+    "who": "parent",
+    "where": "Panel „Daj punkty”, podpowiedź",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:206"
+  },
+  "parent_kid.bonus_reason_label": {
+    "pl": "Za co?",
+    "who": "parent",
+    "where": "Panel „Daj punkty”, etykieta pola powodu",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:209"
+  },
+  "parent_kid.bonus_reason_placeholder": {
+    "pl": "np. pomoc babci",
+    "who": "parent",
+    "where": "Panel „Daj punkty”, placeholder pola powodu",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:210"
+  },
+  "parent_kid.bonus_reason_hint": {
+    "pl": "{name} zobaczy to w historii punktów.",
+    "vars": {
+      "name": "imię dziecka (albo parent_kid.fallback_title)"
+    },
+    "who": "parent",
+    "where": "Panel „Daj punkty”, podpowiedź pod polem powodu",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:211"
+  },
+  "parent_kid.next_button": {
+    "pl": "Dalej",
+    "who": "parent",
+    "where": "Panel „Daj punkty”, przycisk przejścia do potwierdzenia",
+    "max": 14,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:214"
+  },
+  "parent_kid.bonus_summary": {
+    "pl": "{name} dostanie +{points} pkt",
+    "vars": {
+      "name": "imię dziecka",
+      "points": "punkty"
+    },
+    "who": "parent",
+    "where": "Panel „Daj punkty”, podsumowanie (duży tekst, imię i punkty pogrubione)",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:219"
+  },
+  "parent_kid.bonus_summary_reason": {
+    "pl": "za: {reason}",
+    "vars": {
+      "reason": "powód wpisany przez rodzica"
+    },
+    "who": "parent",
+    "where": "Panel „Daj punkty”, podsumowanie – powód",
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:220"
+  },
+  "parent_kid.bonus_confirm_button": {
+    "pl": "Tak, daj +{points} pkt",
+    "vars": {
+      "points": "punkty"
+    },
+    "who": "parent",
+    "where": "Panel „Daj punkty”, zielony przycisk potwierdzenia",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:223"
+  },
+  "parent_kid.bonus_back_button": {
+    "pl": "Wróć i popraw",
+    "who": "parent",
+    "where": "Panel „Daj punkty”, przycisk powrotu do formularza",
+    "max": 24,
+    "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:224"
+  },
+  "child_points.title": {
+    "pl": "Punkty",
+    "who": "child",
+    "where": "Ekran Punkty dziecka, nagłówek",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:31"
+  },
+  "child_points.balance_you_have": {
+    "pl": "Masz",
+    "who": "child",
+    "where": "Karta salda, mały napis nad dużą liczbą",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:37"
+  },
+  "child_points.balance_unit": {
+    "plural": {
+      "one": "punkt",
+      "few": "punkty",
+      "many": "punktów"
+    },
+    "vars": {
+      "count": "saldo punktów (wyświetlane osobno nad napisem)"
+    },
+    "who": "child",
+    "where": "Karta salda, napis pod dużą liczbą punktów (sama liczba osobno, większą czcionką)",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:39",
+    "note": "Układ: „Masz” / {liczba} / „punktów” w trzech liniach; w innych językach szyk może wymagać jednego zdania"
+  },
+  "child_points.to_shop_button": {
+    "pl": "Do sklepu",
+    "who": "child",
+    "where": "Karta salda, przycisk z ikoną sklepu",
+    "max": 16,
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:40"
+  },
+  "child_points.streak_days_in_row": {
+    "plural": {
+      "one": "dzień z rzędu",
+      "few": "dni z rzędu",
+      "many": "dni z rzędu"
+    },
+    "vars": {
+      "count": "obecna seria w dniach (wyświetlana osobno nad napisem)"
+    },
+    "who": "child",
+    "where": "Kafelek serii, podpis pod liczbą dni (płomień)",
+    "max": 18,
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:47"
+  },
+  "child_points.longest_streak": {
+    "pl": "najdłuższa seria",
+    "who": "child",
+    "where": "Kafelek z pucharem, podpis pod liczbą",
+    "max": 18,
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:53"
+  },
+  "child_points.next_pack_title": {
+    "pl": "Paczka naklejek za {days}",
+    "vars": {
+      "days": "próg serii z rzeczownikiem (lib/format days(), np. „7 dni”)"
+    },
+    "who": "child",
+    "where": "Karta następnej paczki, pogrubiony nagłówek",
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:64",
+    "note": "{days} zawiera już odmienione „dzień/dni” z lib/format"
+  },
+  "child_points.next_pack_progress_legendary": {
+    "pl": "Jeszcze {days} bez wpadki, a dostaniesz 3 naklejki, w tym jedną legendarną!",
+    "vars": {
+      "days": "brakujące dni z rzeczownikiem (lib/format days())"
+    },
+    "who": "child",
+    "where": "Karta następnej paczki, szary tekst (paczka z naklejką legendarną)",
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:68",
+    "note": "W kodzie ternary wstawia „jedną legendarną”/„jedną rzadką”; rozbite na dwa pełne zdania. „3 naklejki” stałe"
+  },
+  "child_points.next_pack_progress_rare": {
+    "pl": "Jeszcze {days} bez wpadki, a dostaniesz 3 naklejki, w tym jedną rzadką!",
+    "vars": {
+      "days": "brakujące dni z rzeczownikiem (lib/format days())"
+    },
+    "who": "child",
+    "where": "Karta następnej paczki, szary tekst (paczka z naklejką rzadką)",
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:68"
+  },
+  "child_points.streak_rule": {
+    "pl": "Seria rośnie, gdy zrobisz wszystkie zadania danego dnia w terminie.",
+    "who": "child",
+    "where": "Karta następnej paczki, szary tekst",
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:71"
+  },
+  "child_points.shield_rule": {
+    "pl": "Za każde {days} bez wpadki dostajesz tarczę (najwyżej {max}). Gdy coś się nie uda, tarcza uratuje serię, ale ten dzień nie przybliża paczki.",
+    "vars": {
+      "days": "liczba dni z rzeczownikiem (lib/format days(), np. „7 dni”)",
+      "max": "maks. liczba tarcz"
+    },
+    "who": "child",
+    "where": "Karta następnej paczki, szary tekst o tarczach",
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:74"
+  },
+  "child_points.history_heading": {
+    "pl": "Historia",
+    "who": "child",
+    "where": "Ekran Punkty, tytuł sekcji historii punktów",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:81"
+  },
+  "child_points.history_empty": {
+    "pl": "Tu pojawią się zdobyte punkty.",
+    "who": "child",
+    "where": "Ekran Punkty, pusta historia",
+    "file": "apps/mobile/src/routes/child/points/+page.svelte:92"
+  },
+  "child_today.toast_queued": {
+    "pl": "Zapisane! Wyślę, gdy wróci internet.",
+    "who": "child",
+    "where": "Toast po zgłoszeniu zadania bez internetu",
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:80"
+  },
+  "child_today.toast_reported": {
+    "pl": "Super! Czeka na sprawdzenie.",
+    "who": "child",
+    "where": "Toast po zgłoszeniu zadania",
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:80"
+  },
+  "child_today.profile_aria": {
+    "pl": "Mój profil",
+    "who": "child",
+    "where": "aria-label awatara w nagłówku (link do profilu)",
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:94"
+  },
+  "child_today.greeting": {
+    "pl": "Cześć, {name}!",
+    "vars": {
+      "name": "imię dziecka"
+    },
+    "who": "child",
+    "where": "Ekran Dziś dziecka, duże powitanie w nagłówku",
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:98",
+    "note": "W PL kod używa mianownika (potocznie OK); w językach z wołaczem może wymagać formy neutralnej, np. „Cześć!” + imię osobno"
+  },
+  "child_today.offline_info": {
+    "pl": "Brak internetu. „Zrobiłem” zapisze się na telefonie i wyśle później.",
+    "who": "child",
+    "where": "Ramka informacyjna bez internetu",
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:104",
+    "note": "Cytuje napis przycisku w formie męskiej na sztywno, mimo wyboru „Zrobiłem!/Zrobiłam!” (doneLabel) – do rozważenia: {done_label}"
+  },
+  "child_today.progress_aria": {
+    "pl": "Zrobione {done} z {total}",
+    "vars": {
+      "done": "zrobione/zgłoszone",
+      "total": "wszystkie zadania dziś"
+    },
+    "who": "child",
+    "where": "aria-label paska postępu dnia",
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:111"
+  },
+  "child_today.progress_label": {
+    "pl": "{done} z {total}",
+    "vars": {
+      "done": "zrobione",
+      "total": "wszystkie"
+    },
+    "who": "child",
+    "where": "Napis obok paska postępu dnia",
+    "max": 10,
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:113"
+  },
+  "child_today.section_overdue": {
+    "pl": "Zaległe",
+    "who": "child",
+    "where": "Ekran Dziś dziecka, czerwony tytuł sekcji",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:119"
+  },
+  "child_today.section_catch_up": {
+    "pl": "Z poprzednich dni",
+    "who": "child",
+    "where": "Ekran Dziś dziecka, tytuł sekcji zadań dodanych później na miniony dzień",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:128"
+  },
+  "child_today.section_today": {
+    "pl": "Na dziś",
+    "who": "child",
+    "where": "Ekran Dziś dziecka, tytuł sekcji",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:136"
+  },
+  "child_today.empty": {
+    "pl": "Na dziś nie ma zadań. Wolne!",
+    "who": "child",
+    "where": "Ekran Dziś dziecka, pusty stan z ikoną imprezy",
+    "file": "apps/mobile/src/routes/child/today/+page.svelte:142"
+  },
+  "child_shop.redeemed_one_parent": {
+    "pl": "Wybrane! Rodzic dostał powiadomienie.",
+    "who": "child",
+    "where": "Panel zakupu nagrody, zielony komunikat po wybraniu (jeden rodzic w rodzinie)",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:95",
+    "note": "„dostał” – rodzaj męski generyczny dla „rodzic”"
+  },
+  "child_shop.redeemed_parents": {
+    "pl": "Wybrane! Rodzice dostali powiadomienie.",
+    "who": "child",
+    "where": "Panel zakupu nagrody, zielony komunikat po wybraniu (kilku rodziców)",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:95"
+  },
+  "child_shop.bought_item": {
+    "pl": "Masz to! Ustawisz w Profilu.",
+    "who": "child",
+    "where": "Panel zakupu awatara/ramki, zielony komunikat po kupnie",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:102",
+    "note": "„Profil” = nazwa zakładki (child_layout.tab_profile)"
+  },
+  "child_shop.title": {
+    "pl": "Sklep",
+    "who": "child",
+    "where": "Ekran Sklep dziecka, nagłówek (obok saldo z gwiazdką)",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:122"
+  },
+  "child_shop.section_pending": {
+    "pl": "Czekają na wydanie",
+    "who": "child",
+    "where": "Ekran Sklep, tytuł sekcji wybranych nagród czekających na rodzica",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:131"
+  },
+  "child_shop.pending_badge": {
+    "pl": "czeka",
+    "who": "child",
+    "where": "Wiersz nagrody czekającej, żółta plakietka",
+    "max": 10,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:137"
+  },
+  "child_shop.section_rewards": {
+    "pl": "Nagrody od rodziców",
+    "who": "child",
+    "where": "Ekran Sklep, tytuł sekcji",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:146"
+  },
+  "child_shop.one_time_badge": {
+    "pl": "jednorazowa",
+    "who": "child",
+    "where": "Kafelek nagrody, plakietka",
+    "max": 14,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:152",
+    "note": "Rodzaj żeński – „nagroda”"
+  },
+  "child_shop.price": {
+    "pl": "{points} pkt",
+    "vars": {
+      "points": "cena w punktach"
+    },
+    "who": "child",
+    "where": "Cena na kafelku nagrody/przedmiotu",
+    "max": 8,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:153; apps/mobile/src/routes/child/shop/+page.svelte:179"
+  },
+  "child_shop.section_digital": {
+    "pl": "Rzeczy cyfrowe",
+    "who": "child",
+    "where": "Ekran Sklep, tytuł sekcji naklejek/awatarów/ramek",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:161"
+  },
+  "child_shop.tab_stickers": {
+    "pl": "Naklejki",
+    "who": "child",
+    "where": "Przełącznik segmentowy w sklepie",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:163"
+  },
+  "child_shop.tab_avatars": {
+    "pl": "Awatary",
+    "who": "child",
+    "where": "Przełącznik segmentowy w sklepie",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:164"
+  },
+  "child_shop.tab_frames": {
+    "pl": "Ramki",
+    "who": "child",
+    "where": "Przełącznik segmentowy w sklepie",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:165"
+  },
+  "child_shop.item_aria": {
+    "plural": {
+      "one": "{name}, {count} punkt",
+      "few": "{name}, {count} punkty",
+      "many": "{name}, {count} punktów"
+    },
+    "vars": {
+      "name": "nazwa przedmiotu",
+      "count": "cena w punktach"
+    },
+    "who": "child",
+    "where": "aria-label kafelka przedmiotu w sklepie",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:173",
+    "note": "W kodzie zawsze „punktów” bez odmiany; poprawiony wariant"
+  },
+  "child_shop.owned": {
+    "pl": "Masz ✓",
+    "who": "child",
+    "where": "Kafelek posiadanego przedmiotu, zamiast ceny",
+    "max": 10,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:177"
+  },
+  "child_shop.show_all": {
+    "pl": "Pokaż wszystkie ({count})",
+    "vars": {
+      "count": "liczba przedmiotów w albumie"
+    },
+    "who": "child",
+    "where": "Mały przycisk pod albumem, rozwija listę",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:186"
+  },
+  "child_shop.empty": {
+    "pl": "Nic tu teraz nie ma.",
+    "who": "child",
+    "where": "Pusty stan zakładki w sklepie",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:190"
+  },
+  "child_shop.sheet_reward_title": {
+    "pl": "Nagroda",
+    "who": "child",
+    "where": "Panel potwierdzenia zakupu nagrody, tytuł (dla przedmiotów: rodzaj z lib/rarity KIND_LABEL)",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:198"
+  },
+  "child_shop.one_time_info": {
+    "pl": "Jednorazowa: po wybraniu zniknie ze sklepu.",
+    "who": "child",
+    "where": "Panel nagrody jednorazowej, szary tekst",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:203"
+  },
+  "child_shop.super_button": {
+    "pl": "Super!",
+    "who": "child",
+    "where": "Panel zakupu po sukcesie, przycisk zamknięcia",
+    "max": 14,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:211"
+  },
+  "child_shop.cost_line": {
+    "pl": "Koszt: {cost} pkt · masz {balance}",
+    "vars": {
+      "cost": "koszt",
+      "balance": "saldo dziecka"
+    },
+    "who": "child",
+    "where": "Panel zakupu, linia z kosztem (koszt pogrubiony) i saldem",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:213"
+  },
+  "child_shop.missing_points": {
+    "plural": {
+      "one": "Brakuje Ci {count} punktu. Zrób jeszcze kilka zadań!",
+      "few": "Brakuje Ci {count} punktów. Zrób jeszcze kilka zadań!",
+      "many": "Brakuje Ci {count} punktów. Zrób jeszcze kilka zadań!"
+    },
+    "vars": {
+      "count": "brakujące punkty"
+    },
+    "who": "child",
+    "where": "Panel zakupu, szary tekst gdy brakuje punktów",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:215",
+    "note": "Dopełniacz: „brakuje 1 punktu / 2 punktów / 5 punktów”"
+  },
+  "child_shop.choose_button": {
+    "pl": "Wybieram!",
+    "who": "child",
+    "where": "Panel zakupu nagrody od rodziców, główny przycisk (też nieaktywny gdy brak punktów)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:220; apps/mobile/src/routes/child/shop/+page.svelte:235"
+  },
+  "child_shop.buy_button": {
+    "pl": "Kupuję!",
+    "who": "child",
+    "where": "Panel zakupu przedmiotu cyfrowego, główny przycisk (też nieaktywny gdy brak punktów)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:220; apps/mobile/src/routes/child/shop/+page.svelte:235"
+  },
+  "child_shop.to_piggy_button": {
+    "pl": "Do skarbonki",
+    "who": "child",
+    "where": "Panel zakupu, przycisk z ikoną świnki, gdy to już cel skarbonki",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:226"
+  },
+  "child_shop.save_in_piggy_button": {
+    "pl": "Odkładaj w skarbonce",
+    "who": "child",
+    "where": "Panel zakupu, przycisk z ikoną świnki (ustawia cel skarbonki)",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:226"
+  },
+  "child_shop.replace_goal": {
+    "pl": "Zastąpi obecny cel skarbonki: {goal}.",
+    "vars": {
+      "goal": "nazwa obecnego celu"
+    },
+    "who": "child",
+    "where": "Panel zakupu, szary tekst gdy skarbonka ma inny cel",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:230"
+  },
+  "child_shop.replace_goal_overflow": {
+    "pl": "Skarbonka będzie pełna, a {points} pkt wróci do Ciebie.",
+    "vars": {
+      "points": "nadwyżka punktów"
+    },
+    "who": "child",
+    "where": "Panel zakupu, dopisek gdy zebrane punkty przekraczają nowy cel",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:231",
+    "note": "„wróci” – liczba pojedyncza przy skrócie „pkt”; w pełnej odmianie byłoby „wrócą”"
+  },
+  "child_shop.replace_goal_keep": {
+    "pl": "Zebrane punkty zostają.",
+    "who": "child",
+    "where": "Panel zakupu, dopisek gdy zebrane punkty mieszczą się w nowym celu",
+    "file": "apps/mobile/src/routes/child/shop/+page.svelte:231"
+  },
+  "child_piggy.title": {
+    "pl": "Skarbonka",
+    "who": "child",
+    "where": "Ekran Skarbonka, nagłówek z przyciskiem wstecz (obok saldo z gwiazdką)",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:132"
+  },
+  "child_piggy.inside": {
+    "pl": "W środku: {points} pkt",
+    "vars": {
+      "points": "zebrane punkty"
+    },
+    "who": "child",
+    "where": "Pod obrazkiem świnki, ile punktów w skarbonce (liczba pogrubiona)",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:150"
+  },
+  "child_piggy.intro_title": {
+    "pl": "Na co zbierasz?",
+    "who": "child",
+    "where": "Karta wprowadzenia (brak celu), nagłówek",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:155"
+  },
+  "child_piggy.intro_text": {
+    "pl": "Wybierz nagrodę od rodziców albo naklejkę, awatar lub ramkę ze sklepu i wrzucaj do skarbonki punkty. Gdy uzbierasz całość, rozbijesz skarbonkę, dostaniesz to, na co zbierasz, i jeszcze <strong>premię 10%</strong>!",
+    "who": "child",
+    "where": "Karta wprowadzenia, opis zasad",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:156",
+    "note": "Zawiera <strong> – zachować znacznik"
+  },
+  "child_piggy.min_goal": {
+    "pl": "Cel musi kosztować co najmniej {points} pkt.",
+    "vars": {
+      "points": "minimalny koszt celu"
+    },
+    "who": "child",
+    "where": "Karta wprowadzenia, szary tekst",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:157"
+  },
+  "child_piggy.choose_goal": {
+    "pl": "Wybierz cel",
+    "who": "child",
+    "where": "Przycisk w karcie wprowadzenia oraz tytuł panelu wyboru celu",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:158; apps/mobile/src/routes/child/piggy/+page.svelte:209"
+  },
+  "child_piggy.goal_label": {
+    "pl": "Cel",
+    "who": "child",
+    "where": "Karta celu, mały napis nad nazwą celu",
+    "max": 10,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:165"
+  },
+  "child_piggy.points_value": {
+    "pl": "{points} pkt",
+    "vars": {
+      "points": "koszt celu"
+    },
+    "who": "child",
+    "where": "Koszt celu w karcie celu i na liście celów",
+    "max": 8,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:168; apps/mobile/src/routes/child/piggy/+page.svelte:222"
+  },
+  "child_piggy.goal_gone_warning": {
+    "pl": "Tej nagrody nie ma już w sklepie. Twoje {points} pkt są bezpieczne: wybierz nowy cel albo zabierz punkty.",
+    "vars": {
+      "points": "zebrane punkty"
+    },
+    "who": "child",
+    "where": "Karta celu, żółta ramka gdy cel zniknął ze sklepu",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:172",
+    "note": "„są” – liczba mnoga przy „pkt”"
+  },
+  "child_piggy.choose_new_goal_button": {
+    "pl": "Wybierz nowy cel",
+    "who": "child",
+    "where": "Karta celu (cel zniknął), główny przycisk",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:173"
+  },
+  "child_piggy.take_points_button": {
+    "pl": "Zabierz punkty",
+    "who": "child",
+    "where": "Karta celu (cel zniknął), przycisk",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:174"
+  },
+  "child_piggy.progress_nums": {
+    "pl": "{saved} / {cost} pkt",
+    "vars": {
+      "saved": "zebrane",
+      "cost": "koszt celu"
+    },
+    "who": "child",
+    "where": "Karta celu, pod paskiem postępu",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:180"
+  },
+  "child_piggy.ready": {
+    "pl": "Uzbierane! Rozbij skarbonkę: cel będzie Twój, a do tego <strong>+{bonus} pkt premii</strong>.",
+    "vars": {
+      "bonus": "punkty premii"
+    },
+    "who": "child",
+    "where": "Karta celu po uzbieraniu całości",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:184",
+    "note": "Zawiera <strong>"
+  },
+  "child_piggy.smash_button": {
+    "pl": "🔨 Rozbij skarbonkę!",
+    "who": "child",
+    "where": "Karta celu po uzbieraniu, duży przycisk z młotkiem",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:185"
+  },
+  "child_piggy.missing_explainer": {
+    "plural": {
+      "one": "Brakuje {count} punktu. Co ćwierć celu zapala się złota moneta. Premia +{bonus} pkt czeka na rozbicie skarbonki; jeśli wyjmiesz punkty, monety zgasną.",
+      "few": "Brakuje {count} punktów. Co ćwierć celu zapala się złota moneta. Premia +{bonus} pkt czeka na rozbicie skarbonki; jeśli wyjmiesz punkty, monety zgasną.",
+      "many": "Brakuje {count} punktów. Co ćwierć celu zapala się złota moneta. Premia +{bonus} pkt czeka na rozbicie skarbonki; jeśli wyjmiesz punkty, monety zgasną."
+    },
+    "vars": {
+      "count": "brakujące punkty",
+      "bonus": "punkty premii"
+    },
+    "who": "child",
+    "where": "Karta celu, szary tekst pod paskiem postępu",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:188"
+  },
+  "child_piggy.put_in_button": {
+    "pl": "Wrzuć",
+    "who": "child",
+    "where": "Karta celu, główny przycisk (połowa szerokości)",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:192"
+  },
+  "child_piggy.take_out_button": {
+    "pl": "Wyjmij",
+    "who": "child",
+    "where": "Karta celu, drugi przycisk (połowa szerokości)",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:193"
+  },
+  "child_piggy.no_balance_hint": {
+    "pl": "Zrób zadania, żeby mieć punkty do wrzucenia.",
+    "who": "child",
+    "where": "Karta celu, szary tekst gdy saldo = 0",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:195"
+  },
+  "child_piggy.take_out_points_button": {
+    "pl": "Wyjmij punkty",
+    "who": "child",
+    "where": "Karta celu po uzbieraniu, mały przycisk",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:198"
+  },
+  "child_piggy.change_goal_button": {
+    "pl": "Zmień cel",
+    "who": "child",
+    "where": "Karta celu, mały przycisk",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:200"
+  },
+  "child_piggy.goal_change_keeps_points": {
+    "pl": "Punkty w skarbonce ({points}) zostają przy zmianie celu. Jeśli nowy cel kosztuje mniej, reszta wróci do Ciebie.",
+    "vars": {
+      "points": "zebrane punkty"
+    },
+    "who": "child",
+    "where": "Panel wyboru celu, szary tekst",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:211"
+  },
+  "child_piggy.no_goals": {
+    "pl": "Rodzic nie dodał jeszcze nagrody za co najmniej {points} pkt. Poproś go o nagrodę!",
+    "vars": {
+      "points": "minimalny koszt celu (domyślnie 30)"
+    },
+    "who": "child",
+    "where": "Panel wyboru celu, pusty stan",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:214",
+    "note": "„Rodzic … go” – rodzaj męski generyczny"
+  },
+  "child_piggy.goal_current": {
+    "pl": "teraz",
+    "who": "child",
+    "where": "Lista celów, zamiast ceny przy obecnym celu",
+    "max": 8,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:222"
+  },
+  "child_piggy.pick_sticker_button": {
+    "pl": "Lub wybierz naklejkę, awatar albo ramkę",
+    "who": "child",
+    "where": "Panel wyboru celu, przycisk prowadzący do albumów w sklepie",
+    "max": 40,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:227"
+  },
+  "child_piggy.put_in_title": {
+    "pl": "Wrzuć do skarbonki",
+    "who": "child",
+    "where": "Panel wrzucania punktów, tytuł",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:231"
+  },
+  "child_piggy.take_out_title": {
+    "pl": "Wyjmij ze skarbonki",
+    "who": "child",
+    "where": "Panel wyjmowania punktów, tytuł",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:231"
+  },
+  "child_piggy.put_in_info": {
+    "pl": "Masz {balance} pkt · do celu brakuje {missing} pkt",
+    "vars": {
+      "balance": "saldo",
+      "missing": "brakujące punkty"
+    },
+    "who": "child",
+    "where": "Panel wrzucania, szary tekst",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:234"
+  },
+  "child_piggy.take_out_info": {
+    "pl": "W skarbonce: {points} pkt. Wyjęte punkty wracają do Ciebie, a premia zmaleje.",
+    "vars": {
+      "points": "zebrane punkty"
+    },
+    "who": "child",
+    "where": "Panel wyjmowania, szary tekst",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:236"
+  },
+  "child_piggy.amount_all": {
+    "pl": "Wszystko ({points})",
+    "vars": {
+      "points": "maksymalna kwota"
+    },
+    "who": "child",
+    "where": "Chip wyboru kwoty: maksymalna kwota (pozostałe chipy to same liczby)",
+    "max": 16,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:240"
+  },
+  "child_piggy.put_in_submit": {
+    "pl": "Wrzucam {points} pkt",
+    "vars": {
+      "points": "wybrana kwota"
+    },
+    "who": "child",
+    "where": "Panel wrzucania, główny przycisk",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:245"
+  },
+  "child_piggy.take_out_submit": {
+    "pl": "Wyjmuję {points} pkt",
+    "vars": {
+      "points": "wybrana kwota"
+    },
+    "who": "child",
+    "where": "Panel wyjmowania, główny przycisk",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:245"
+  },
+  "child_piggy.take_all_title": {
+    "pl": "Zabrać punkty?",
+    "who": "child",
+    "where": "Panel zabrania wszystkich punktów, tytuł",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:251"
+  },
+  "child_piggy.take_all_info": {
+    "pl": "Wszystkie {points} pkt wrócą do Ciebie, bez premii. Potem możesz wybrać nowy cel.",
+    "vars": {
+      "points": "zebrane punkty"
+    },
+    "who": "child",
+    "where": "Panel zabrania punktów, tekst",
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:253"
+  },
+  "child_piggy.take_all_button": {
+    "pl": "Zabieram punkty",
+    "who": "child",
+    "where": "Panel zabrania punktów, główny przycisk",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/piggy/+page.svelte:254"
+  },
+  "child_profile.change_look_aria": {
+    "pl": "Zmień wygląd",
+    "who": "child",
+    "where": "aria-label dużego awatara w profilu (otwiera wybór awatara i ramki)",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:136"
+  },
+  "child_profile.favorite_album_label": {
+    "pl": "Ulubiony album ",
+    "who": "child",
+    "where": "Etykieta przekazywana do okładki ulubionego albumu obok awatara (AlbumBook label)",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:141",
+    "note": "Ze spacją na końcu – sklejane w komponencie z nazwą albumu; sprawdzić w lib/components/AlbumBook.svelte"
+  },
+  "child_profile.name_button": {
+    "pl": "Nazwa",
+    "who": "child",
+    "where": "Mały przycisk z ołówkiem pod imieniem; tytuł panelu zmiany nazwy",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:146; apps/mobile/src/routes/child/profile/+page.svelte:196"
+  },
+  "child_profile.avatar_frame": {
+    "pl": "Awatar i ramka",
+    "who": "child",
+    "where": "Mały przycisk pod imieniem oraz tytuł panelu wyglądu",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:147; apps/mobile/src/routes/child/profile/+page.svelte:217"
+  },
+  "child_profile.app_look_button": {
+    "pl": "Wygląd aplikacji",
+    "who": "child",
+    "where": "Mały przycisk z paletą (prowadzi do motywów)",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:149"
+  },
+  "child_profile.my_collection": {
+    "pl": "Moja kolekcja",
+    "who": "child",
+    "where": "Tytuł sekcji kolekcji naklejek",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:156"
+  },
+  "child_profile.collection_count": {
+    "pl": "{owned} z {total}",
+    "vars": {
+      "owned": "posiadane naklejki",
+      "total": "wszystkie naklejki"
+    },
+    "who": "child",
+    "where": "Plakietka obok tytułu kolekcji",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:157"
+  },
+  "child_profile.homes_heading": {
+    "pl": "Domy",
+    "who": "child",
+    "where": "Tytuł sekcji domów (rodzin) na tym telefonie",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:168",
+    "note": "„Dom” = osobna rodzina w aplikacji (np. dom mamy, dom taty)"
+  },
+  "child_profile.home_active": {
+    "pl": "Teraz tutaj",
+    "who": "child",
+    "where": "Wiersz domu, szary podpis (aktywny dom), potem „ · imię”",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:178",
+    "note": "Po podpisie dopisywane „ · {imię dziecka w tym domu}”"
+  },
+  "child_profile.home_switching": {
+    "pl": "Przełączanie…",
+    "who": "child",
+    "where": "Wiersz domu, szary podpis w trakcie przełączania",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:178"
+  },
+  "child_profile.home_tap_to_switch": {
+    "pl": "Dotknij, aby przełączyć",
+    "who": "child",
+    "where": "Wiersz domu, szary podpis (nieaktywny dom)",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:178"
+  },
+  "child_profile.remove_home": {
+    "pl": "Usuń ten dom z telefonu",
+    "who": "child",
+    "where": "aria-label ikony kosza w wierszu domu oraz tytuł panelu potwierdzenia",
+    "max": 28,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:183; apps/mobile/src/routes/child/profile/+page.svelte:206"
+  },
+  "child_profile.add_home_button": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Przycisk z plusem pod listą domów",
+    "max": 28,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:188"
+  },
+  "child_profile.add_home_hint": {
+    "pl": "Np. dom taty albo dziadków. Poproś dorosłego z tamtego domu o kod QR albo 6 cyfr.",
+    "who": "child",
+    "where": "Szary tekst pod przyciskiem dodawania domu",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:189"
+  },
+  "child_profile.about_link": {
+    "pl": "O aplikacji",
+    "who": "child",
+    "where": "Mały przycisk-link na dole profilu",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:193"
+  },
+  "child_profile.your_name_label": {
+    "pl": "Twoja nazwa",
+    "who": "child",
+    "where": "Panel zmiany nazwy, etykieta pola (max 40 znaków)",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:198"
+  },
+  "child_profile.nickname_hint": {
+    "pl": "Może być pseudonim. Nie wpisuj nazwiska.",
+    "who": "child",
+    "where": "Panel zmiany nazwy, podpowiedź",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:200"
+  },
+  "child_profile.save_button": {
+    "pl": "Zapisz",
+    "who": "child",
+    "where": "Panel zmiany nazwy, przycisk",
+    "max": 16,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:203"
+  },
+  "child_profile.leave_home_text": {
+    "pl": "Ten telefon przestanie pokazywać dom {home}.",
+    "vars": {
+      "home": "nazwa rodziny/domu (np. „Kowalscy”)"
+    },
+    "who": "child",
+    "where": "Panel usuwania domu, tekst (nazwa pogrubiona)",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:208",
+    "note": "Nazwa rodziny bez odmiany po „dom”; w innych językach można ująć w cudzysłów"
+  },
+  "child_profile.leave_home_info": {
+    "pl": "Punkty i naklejki w tym domu zostają. Aby wrócić, potrzebny będzie nowy kod od dorosłego z tego domu.",
+    "who": "child",
+    "where": "Panel usuwania domu, szary tekst",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:209"
+  },
+  "child_profile.cancel_button": {
+    "pl": "Anuluj",
+    "who": "child",
+    "where": "Panel usuwania domu, przycisk",
+    "max": 14,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:211"
+  },
+  "child_profile.remove_button": {
+    "pl": "Usuń",
+    "who": "child",
+    "where": "Panel usuwania domu, czerwony przycisk",
+    "max": 14,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:212"
+  },
+  "child_profile.my_avatars": {
+    "pl": "Moje awatary",
+    "who": "child",
+    "where": "Panel wyglądu, tytuł sekcji",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:219"
+  },
+  "child_profile.default_avatar": {
+    "pl": "Domyślny",
+    "who": "child",
+    "where": "Panel wyglądu, podpis pod domyślnym awatarem (inicjały)",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:223",
+    "note": "Rodzaj męski – „awatar”"
+  },
+  "child_profile.more_avatars_hint": {
+    "pl": "Więcej awatarów kupisz w Sklepie.",
+    "who": "child",
+    "where": "Panel wyglądu, szary tekst gdy brak kupionych awatarów",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:232",
+    "note": "„Sklep” = nazwa zakładki"
+  },
+  "child_profile.frame_heading": {
+    "pl": "Ramka",
+    "who": "child",
+    "where": "Panel wyglądu, tytuł sekcji",
+    "max": 30,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:234"
+  },
+  "child_profile.no_frame": {
+    "pl": "bez ramki",
+    "who": "child",
+    "where": "Panel wyglądu, kafelek „bez ramki”",
+    "max": 10,
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:237"
+  },
+  "child_profile.frame_name_prefix": {
+    "pl": "Ramka: ",
+    "who": "child",
+    "where": "Prefiks nazwy ramki usuwany przy wyświetlaniu (nazwy przedmiotów zaczynają się od „Ramka: ”)",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:242",
+    "note": "Nie jest wyświetlany – kod szuka go w nazwie przedmiotu, by go uciąć. Przy tłumaczeniu nazw przedmiotów trzeba zmienić tę logikę"
+  },
+  "child_profile.frames_hint": {
+    "pl": "Ramki kupisz w Sklepie.",
+    "who": "child",
+    "where": "Panel wyglądu, szary tekst gdy brak kupionych ramek",
+    "file": "apps/mobile/src/routes/child/profile/+page.svelte:246"
+  },
+  "child_album.new_badge": {
+    "pl": "Nowa!",
+    "who": "child",
+    "where": "Plakietka na świeżo zdobytej naklejce w slocie albumu",
+    "max": 8,
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:254",
+    "note": "Rodzaj żeński – „naklejka”"
+  },
+  "child_album.missing_slot_aria": {
+    "pl": "Naklejka {number}: jeszcze nie masz",
+    "vars": {
+      "number": "numer naklejki w albumie"
+    },
+    "who": "child",
+    "where": "aria-label pustego slotu (sylwetka brakującej naklejki)",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:258"
+  },
+  "child_album.unknown_name": {
+    "pl": "???",
+    "who": "child",
+    "where": "Podpis pod brakującą naklejką zamiast nazwy",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:263",
+    "note": "Zwykle bez tłumaczenia"
+  },
+  "child_album.all_owned": {
+    "pl": "Masz już wszystkie naklejki!",
+    "who": "child",
+    "where": "Strona albumu z filtrem „Brakuje”, gdy nic nie brakuje",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:278"
+  },
+  "child_album.nothing_here": {
+    "pl": "Tu jeszcze nic nie ma.",
+    "who": "child",
+    "where": "Pusta strona albumu (np. filtr „Mam” bez naklejek)",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:278"
+  },
+  "child_album.fallback_title": {
+    "pl": "Album",
+    "who": "child",
+    "where": "Nagłówek ekranu albumu, zanim wczyta się nazwa",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:286"
+  },
+  "child_album.favorite_on_aria": {
+    "pl": "Mój ulubiony album",
+    "who": "child",
+    "where": "aria-label gwiazdki w nagłówku (album jest ulubiony)",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:292"
+  },
+  "child_album.favorite_off_aria": {
+    "pl": "Ustaw jako ulubiony album",
+    "who": "child",
+    "where": "aria-label gwiazdki w nagłówku (album nie jest ulubiony)",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:292"
+  },
+  "child_album.progress": {
+    "pl": "{owned} z {total}",
+    "vars": {
+      "owned": "posiadane",
+      "total": "wszystkie"
+    },
+    "who": "child",
+    "where": "Nad książką albumu, pogrubione, obok paska postępu (dalej tekst z lib/album toGoText)",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:306"
+  },
+  "child_album.filter_aria": {
+    "pl": "Pokaż",
+    "who": "child",
+    "where": "aria-label grupy filtrów albumu",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:310"
+  },
+  "child_album.filter_all": {
+    "pl": "Wszystkie",
+    "who": "child",
+    "where": "Przełącznik segmentowy filtra albumu",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:311"
+  },
+  "child_album.filter_owned": {
+    "pl": "Mam",
+    "who": "child",
+    "where": "Przełącznik segmentowy filtra albumu (posiadane naklejki)",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:312"
+  },
+  "child_album.filter_missing": {
+    "pl": "Brakuje",
+    "who": "child",
+    "where": "Przełącznik segmentowy filtra albumu (brakujące naklejki)",
+    "max": 12,
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:313"
+  },
+  "child_album.page_aria": {
+    "pl": "Strona {page}",
+    "vars": {
+      "page": "numer strony"
+    },
+    "who": "child",
+    "where": "aria-label obszaru strony albumu oraz kropek nawigacji",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:318; apps/mobile/src/routes/child/album/[name]/+page.svelte:350"
+  },
+  "child_album.pager_aria": {
+    "pl": "Strony albumu",
+    "who": "child",
+    "where": "aria-label nawigacji stron pod albumem",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:341"
+  },
+  "child_album.prev_page_aria": {
+    "pl": "Poprzednia strona",
+    "who": "child",
+    "where": "aria-label strzałki w lewo",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:342"
+  },
+  "child_album.page_of": {
+    "pl": "Strona {page} z {total}",
+    "vars": {
+      "page": "numer strony",
+      "total": "liczba stron"
+    },
+    "who": "child",
+    "where": "Napis między strzałkami nawigacji stron (aria-live)",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:346"
+  },
+  "child_album.next_page_aria": {
+    "pl": "Następna strona",
+    "who": "child",
+    "where": "aria-label strzałki w prawo",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:355"
+  },
+  "child_album.hint": {
+    "pl": "Brakujące naklejki wypadają za zadania, a część z nich kupisz w Sklepie.",
+    "who": "child",
+    "where": "Szary tekst pod albumem",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:359",
+    "note": "„Sklep” = nazwa zakładki"
+  },
+  "child_album.open_cover_aria": {
+    "pl": "Otwórz album {album}, {owned} z {total}",
+    "vars": {
+      "album": "nazwa albumu",
+      "owned": "posiadane",
+      "total": "wszystkie"
+    },
+    "who": "child",
+    "where": "aria-label zamkniętej okładki albumu (przycisk otwierający)",
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:362"
+  },
+  "child_album.cover_kicker": {
+    "pl": "Album naklejek",
+    "who": "child",
+    "where": "Okładka albumu, mały napis nad okienkiem",
+    "max": 20,
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:364"
+  },
+  "child_album.cover_hint": {
+    "pl": "Dotknij, aby otworzyć",
+    "who": "child",
+    "where": "Okładka albumu, napis ze strzałką na dole",
+    "max": 24,
+    "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:375"
+  }
+}
