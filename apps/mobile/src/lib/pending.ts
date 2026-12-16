@@ -7,7 +7,7 @@
  */
 export type PendingParam = boolean | { busy: boolean; disabled?: boolean };
 
-const LABEL = 'Trwa ładowanie…';
+const LABEL = 'Chwileczkę…';
 
 function read(p: PendingParam): { busy: boolean; disabled: boolean | undefined } {
   return typeof p === 'boolean' ? { busy: p, disabled: undefined } : { busy: p.busy, disabled: p.disabled ?? false };

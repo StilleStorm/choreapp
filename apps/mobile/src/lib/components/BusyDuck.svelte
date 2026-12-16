@@ -3,7 +3,7 @@
    * The spinning duck for something still loading. As a block (default) it
    * is centred in the room of the old "Wczytywanie…" line and appears only
    * after `delay` ms, so fast loads don't flash; `inline` is a small duck
-   * inside a row. Screen readers get "Trwa ładowanie…" straight away.
+   * inside a row. Screen readers get "Chwileczkę…" straight away.
    */
   let { delay = 300, size = 64, inline = false }: { delay?: number; size?: number; inline?: boolean } = $props();
 
@@ -15,7 +15,7 @@
 </script>
 
 <span class={inline ? 'busy-inline' : 'busy-wait'} role="status" aria-busy="true">
-  <span class="sr-only">Trwa ładowanie…</span>
+  <span class="sr-only">Chwileczkę…</span>
   {#if shown}
     <img
       class="busy-duck"

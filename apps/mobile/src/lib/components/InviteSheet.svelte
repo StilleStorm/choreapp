@@ -129,7 +129,7 @@
   {:else if invite}
     <p class="muted small center">
       {#if kind === 'join' && role === 'child'}Na telefonie dziecka otwórz aplikację, wybierz „Mam kod od rodzica” i zeskanuj kod albo wpisz cyfry.{/if}
-      {#if kind === 'join' && role === 'parent'}Drugi rodzic wybiera „Mam kod od rodzica”, a potem ustawia swój e-mail i hasło.{/if}
+      {#if kind === 'join' && role === 'parent'}Drugi rodzic wybiera „Drugi rodzic? Mam kod”, a potem ustawia swój e-mail i hasło.{/if}
       {#if kind === 'reconnect' && addDevice}Na kolejnym urządzeniu wybierz „Mam kod od rodzica”. Pozostałe urządzenia zostaną zalogowane, punkty zostają.{/if}
       {#if kind === 'reconnect' && !addDevice}Na nowym telefonie wybierz „Mam kod od rodzica”. Pozostałe urządzenia zostaną wylogowane, punkty zostają.{/if}
       {#if kind === 'reset'}Na swoim telefonie {memberName} wybiera „Mam kod od rodzica” i ustawia nowe hasło.{/if}
