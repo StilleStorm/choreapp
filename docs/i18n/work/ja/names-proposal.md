@@ -1,6 +1,6 @@
 # Nazwa aplikacji po japońsku – propozycja (fala 4)
 
-Status: **propozycja działu redakcyjnego, 2026-12-18 – czeka na zatwierdzenie przez Pjotera.** Do zatwierdzenia nie wpisywać do `names.md`.
+Status: **kandydatura 1 zatwierdzona przez Pjotera 18.12.2026** (wpisana do `names.md`).
 
 Ograniczenia: tytuł Google Play ≤ 30 znaków (Play liczy znaki, nie szerokość – japońskie tytuły mają zapas); nazwa pod ikoną: launcher mieści ok. 6 znaków pełnej szerokości. Wzorce: en „I Did It! Missions & Stickers” / „I Did It!”, it „Fatto! Missioni e figurine” / „Fatto!”, de „Missionen für die Familie” / „Missionen”.
 

@@ -261,3 +261,4 @@ Po scaleniu 10 równoległych partii: cytaty elementów UI, nazwy motywów i ter
 - Do etapu kodu (pełna lista w lang/ja.md): czcionka CJK, wybór trybu pisma w profilu dziecka + generowanie furigany, separatory list 「、」/「・」, ukrycie przełącznika Zrobiłem/Zrobiłam, strona awaryjna WebView w zapisie `text`, skrócone nazwy albumów w 6 ramkach (max 28 → rozważyć 30).
 - Otwarte: スマートフォン w polityce prywatności vs スマホ w aplikacji (zostawione: rejestr prawny); wiek zgody dziecka wg PPC i nowelizacja APPI – sprawdzić przed publikacją tekstów prawnych w Japonii; link wsparcia 「開発者にコーヒーをおごる」 (BMC).
 - Czcionka ja (Pjoter, 18.12.2026): Zen Maru Gothic 500 + 700, pełne pokrycie, w paczce (+ok. 2,9 MB), bez przycinania i bez pobierania na żądanie; zapas: czcionka systemowa. Badanie: work/ja/fonts-proposal.md.
+- Nazwa ja (Pjoter, 18.12.2026): 「できた！」 / 「できた！ミッションとシール」 ZATWIERDZONA (names.md). Zostaje do zrobienia przed publikacją: ręczne sprawdzenie Google Play JP i J-PlatPat.

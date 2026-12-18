@@ -131,8 +131,8 @@ Szyk: „シールを3枚もらった” / „3枚のシール” – oba natura
 Przykłady: zakładka (max 10 → W ≤ 5): 「ミッション」 5,0 ✓, 「プロフィール」 6,0 ✗ → 「マイページ」 5,0; cena (max 8 → W ≤ 4): 「{points}pt」 = 1,5 + 1,0 = 2,5 ✓, 「{points}ポイント」 = 5,5 ✗; przycisk dziecka (max 12 → W ≤ 6): 「できた！」 4,0 ✓; dzień tygodnia (max 3 → W ≤ 1,5): 「月」 ✓.
 Uzasadnienie: proste, jednoznaczne, zgodne z rzeczywistą szerokością renderowania (glif CJK ≈ 1 em, średni glif łaciński ≈ 0,5–0,6 em); proponowana reguła max/2 nie wymagała zmiany – dookreśliłem tylko zmienne i spacje. Przekroczenie = przeformułuj (krótsze słowo, 体言止め, pt), nie skracaj sztucznie.
 
-## Nazwa aplikacji w zdaniu (`{app_name}`) – nazwa: propozycja, czeka na zatwierdzenie
-Dla rekomendowanej nazwy **「できた！」** (to także tekst dużego przycisku dziecka):
+## Nazwa aplikacji w zdaniu (`{app_name}`) – nazwa zatwierdzona 18.12.2026
+Dla nazwy **「できた！」** (to także tekst dużego przycisku dziecka):
 - W zdaniu **zawsze z rzeczownikiem アプリ i w 「」**: 「{app_name}」アプリ – „「できた！」アプリへようこそ”, „「{app_name}」アプリは無料です”. Bez アプリ nazwa czyta się jak okrzyk/czasownik („できた” = „udało się”).
 - Przycisk w instrukcjach: 「{app_name}」 tylko gdy chodzi o aplikację; przycisk cytujemy dosłownie 「できた！」ボタン / 「できた！」をおしてね. Słowo アプリ vs ボタン rozstrzyga, o co chodzi.
 - Nie stawiaj 。 ani drugiego ！ bezpośrednio po nazwie (nazwa ma już ！) – po 」 zdanie biegnie dalej normalnie.
