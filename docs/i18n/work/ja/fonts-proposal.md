@@ -2,6 +2,19 @@
 
 Stan: 2026-12-18. Dokument badawczy, bez zmian w kodzie. Rozmiary zmierzone lokalnie (fontTools `pyftsubset`, woff2, bez hintingu) na plikach z repozytorium `google/fonts`; wartości „≈” to szacunki.
 
+## Decyzje 18.12.2026 (właściciel)
+
+1. **Wszystko w paczce** – bez pobierania na żądanie (wariant d odrzucony; opis w sekcji 4 zostaje jako tło).
+2. **Czcionka podstawowa: Zen Maru Gothic 500 + 700**, cała czcionka, bez przycinania poniżej JIS 1+2.
+3. **Czcionki ozdobne motywów i uzupełnienie rzadkich znaków – od razu**, nie „później”.
+
+Gotowy zestaw do wpięcia w etapie kodu leży poza gitem: **`local-assets/i18n/fonts-ja/`** (`README.md` – mapowanie, rozmiary, raport pokrycia, kroki wpięcia; `woff2/`, `fonts-ja.css`, `themes-ja.css`, `LICENSES/`, `preview.html` + `preview.png`). Stan zestawu:
+
+- podstawowa 3,17 MB + uzupełnienie (Noto Sans JP 500/700, 1432 znaki: 4 nowe formy 常用, 87 dawnych form 人名用, JIS X 0213 płaszczyzna 1, warianty nazwisk CP932, 𠮷) 0,44 MB + 7 krojów ozdobnych 7,37 MB = **10,98 MB**, przyrost APK ok. +11 MB (wariant okrojony: 9,9 lub 8,97 MB);
+- ozdobne: Mochiy Pop One (kawaii, ducks, monsters, ghosts), Dela Gothic One (manga, sport, comic), RocknRoll One (retro90, idols), Kaisei Decol (shoujo, guild, waves, detective), Reggae One (ink, lanterns), Yusei Magic (notebook), DotGothic16 (pixel – także tekst; neon – nagłówki); pozostałe motywy i rodzic – Zen Maru Gothic;
+- cyfry i łacina – z czcionki łacińskiej motywu (zakresy `unicode-range` w README);
+- mapowanie z sekcji 6 i rekomendacje z sekcji 7 poniżej są **nieaktualne** tam, gdzie różnią się od zestawu (m.in. systemowa `serif`, Klee One, pobieranie).
+
 ## 1. Wnioski w skrócie
 
 1. **Czcionka musi wyświetlić dowolny tekst użytkownika** (tytuły misji, nagrody, imiona, notatki), więc przycinanie do znaków z tłumaczeń odpada. Nasze tłumaczenia używają tylko 810 różnych znaków (553 kanji: 501 z 教育漢字, 52 pozostałe z 常用), ale to nie jest miara potrzeb.
