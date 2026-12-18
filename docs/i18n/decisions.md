@@ -224,3 +224,39 @@ Najnowsze na dole. Wpisy arbitra według wzoru z ARBITER.md; decyzje redaktora (
 - „uppdrag”/„oppdrag” wraca do roli samego terminu „misja”; `welcome.tagline` i `tester_email.header_tagline` = „familjeuppdrag” / „familieoppdrag” (zamiast resztek starego tytułu sklepu).
 - Sklep: krótki opis łączy nazwę z przyciskiem („Barnet trycker på ”Fixat!”…” / „Barna trykker «Klarte det!»…”); pełny opis – tylko nazwa, wszystkie obietnice bez zmian.
 - Lista kluczy: work/rename-sv.json (13), work/rename-nb.json (9); karty lang/sv.md i lang/nb.md zaktualizowane.
+
+## 2026-12-18 · ja · ujednolicenie końcowe
+Po scaleniu 10 równoległych partii: cytaty elementów UI, nazwy motywów i terminy powtarzalne sprowadzone do jednej formy. 44 wpisy (api 15, routes-other-lib-core 18, routes-parent-child 7, components 3, static 1). `check ja`: 0 problemów. Typografia (D) bez zmian – po merge brak ASCII , . ! ? ( ), spacji przy →, あなた.
+
+**A. Cytaty przycisków**
+- Powrót do rodzica: nazwa = `parent_return.button` 「おうちの人にかわる」 (czyta dziecko; jak przy telefonie 「ママにかわるね」). `parent_settings.switch_info` 「おうちの人にもどる」 → 「おうちの人にかわる」; `unlock.android_title` 「保護者の画面に戻る」 → 「おうちの人にかわる」 (pl ten sam tekst „Wróć do rodzica” – okno ma powtarzać naciśnięty przycisk).
+- Przekazanie roli: przycisk `parent_settings.transfer_admin` = `transfer_admin_button` = 「管理者の役割を渡す」; opisy tym samym czasownikiem: `err.admin_must_delete_family` 管理者を引き継ぐ → 管理者の役割を渡す; `page_privacy.s7_p1` 譲って → 渡して; `page_delete.in_app_p1` 譲られた／役割を…譲って → 渡された／管理者の役割を…渡して; `page_delete.what_deleted_item1` 役割を譲っていた → 管理者の役割を渡していた. (引き継がれる dla misji przechodzących na administratora zostaje – inne znaczenie.)
+- Zakładki cytowane w 「」: `parent_today.no_children`, `parent_week.no_children` 設定で → 「設定」で; `child_shop.bought_item` マイページで → 「マイページ」で; `child_profile.more_avatars_hint`, `child_profile.frames_hint`, `child_album.hint` ショップで → 「ショップ」で (pl „w Sklepie/Profilu” = zakładka).
+- `update.ready_hint` (text) 「こうしん」 → 「更新」 (systemowy przycisk Androida; kana bez zmian 「こうしん」).
+- `welcome.kid_button`, `second_parent_button`, `switch_to_child`, `add_*`, `delete_*`, `section_adults`, zakładki, `assign_again_button`, `support.label`, 「できた！」 – wszystkie cytaty już zgodne, bez zmian.
+
+**B. Nazwy motywów = nazwy albumów** (wiążący album/paczka; ramki już zgodne lub skrócone, bo kana > max)
+- `theme.*.title`: magical まほうしょうじょ → まほう少女; comic ポップなアメコミ → ポップアートまんが; detective 小さなたんてい → 少女たんてい; manga 少年マンガ → 少年まんが; shoujo 少女マンガ → 少女まんが; minimal ティーン向けシンプル → シンプルで大人っぽい; neon ネオン・メカ → ネオンメカ; ink にんじゃと書道 → にんじゃとすみえ (tusz = 墨絵); kawaii パステルかわいい → ゆめかわパステル; monsters モンスター集め → モンスターずかん; forest 森でまったり → ほっこりの森; ghosts こわくてかわいいおばけ → こわかわおばけ.
+- waves 波と木版画 → 波と版画 (album zostaje: 「フレーム：なみと もくはんが」 przekracza max 28).
+- Ramki `item.frame-*`: brak cytatów starych nazw 「アヒルとカモずかん」/「ちょっと大人のシンプル」; `frame-minimal` 「フレーム：シンプル」 = skrót (pełna nazwa > max).
+
+**C. Terminy**
+- Status: `state_badge.reported` 確認待ち → 承認待ち; `state_badge.approved` 完了 → 承認済み (jak `parent_kid.status_*`); `err.not_pending` すでに確認済み → すでに承認済みか、やり直しになっています.
+- Zlecić = 出す: `api_err.task_has_history` もう一度割り当てる → もう一度出す.
+- Wydanie nagrody: `notify.reward_body` 渡したら完了にしてください → 渡したら「渡し済みにする」をタップしてください.
+- Godziny ciszy: `page_privacy.s2_row8_data` 通知をオフにする時間帯 → 通知オフの時間.
+- Cel skarbonki: `piggy_tile.goal_gone` ゴール → 目標／もくひょう; ゴール zostaje tylko w `piggy_tile.choose_goal` (max 20) i `piggy_tile.choose_new_goal` (max 24) – wersja z もくひょう ma 23/28 jednostek.
+- Błędy dziecka: `api_err.invite_invalid`, `api_err.invite_expired` = dokładnie `err.invite_*` (もらって…ためしてね → 出してもらって…やってみてね); `err.unexpected` 思わぬエラーが起きたよ → なぜか、うまくいかなかったよ (karta: エラー w tekście dziecka = kalka).
+- Przycisk ponowienia: `webview.retry` もう一回 → もう一回ためす (= `update.retry`, mieści się: 20/20).
+- Telefon: maile testerów (`tester_email.kids_*`, 7 kluczy) スマートフォン → スマホ; polityka prywatności zostaje przy スマートフォン (rejestr prawny).
+- Bez zmian (już spójne): 盾/たて, ゴミ, ロード中…/ロードちゅう…, こうかん w tekstach dziecka, お渡し待ち/渡し済み, やり直し.
+
+## 2026-12-18 · ja (fala 4, redaktor)
+- Decyzja Pjotera 18.12: japoński obsługuje wszystkie grupy wiekowe – trzy tryby pisma w profilu dziecka (かな / 漢字＋ふりがな / 漢字), rodzic zwykła ortografia. Tłumaczenia mają dwa zapisy (`text` + `kana`) dla who child/both i `task_icon.*`; furigana powstanie w kodzie z pary. Reguły: lang/ja.md.
+- Nazwa: 「できた！」 / 「できた！ミッションとシール」 – PROPOZYCJA (names.md, work/ja/names-proposal.md), czeka na zatwierdzenie; przed publikacją sprawdzić ręcznie Google Play JP i J-PlatPat.
+- Przebieg: 2268 tekstów w 11 partiach; 34 agentów (1 fundament, 10 tłumaczy, 10 recenzentów naturalności, 10 recenzentów znaczenia, 2 przejścia ujednolicające, 1 poprawka task_icon w ramach tłumacza), ok. 2,7 mln tokenów. Po przeglądzie: 59 użytych propozycji naturalności + 19 fix recenzentów znaczenia + 2 keep_translator; spory: 0 (arbiter nie był potrzebny); ujednolicenie: 50 wpisów katalogu + 44 wpisy między plikami.
+- Narzędzia: scripts/i18n_tools.py (split/blind/merge/check). UWAGA: `merge ja` odtwarza translations/ja z plików roboczych i NADPISUJE ujednolicenie końcowe – po 18.12 zmiany w ja tylko bezpośrednio w translations/ja + `check ja`.
+- Wyjątki w skrypcie: `task_icon.*` traktowane jak child; 更 w `update.ready_hint` (cytat systemowego przycisku 「更新」); 日/分/人 po liczbie zostają kanji w zapisie kana.
+- Do oryginału PL: `parent_settings.add_device_hint` „zostaną zalogowane” → chyba „pozostaną zalogowane”; awatar `avatar-kaczki-kalosze` ma nazwę „w kapturze” (sprawdzić obrazek); dwuznaczne etykiety ikon `task_icon.puzzle` („Układanie”), `task_icon.paper` („Papier”); w `src` brak `app_name` w `vars` 9 kluczy api.
+- Do etapu kodu (pełna lista w lang/ja.md): czcionka CJK, wybór trybu pisma w profilu dziecka + generowanie furigany, separatory list 「、」/「・」, ukrycie przełącznika Zrobiłem/Zrobiłam, strona awaryjna WebView w zapisie `text`, skrócone nazwy albumów w 6 ramkach (max 28 → rozważyć 30).
+- Otwarte: スマートフォン w polityce prywatności vs スマホ w aplikacji (zostawione: rejestr prawny); wiek zgody dziecka wg PPC i nowelizacja APPI – sprawdzić przed publikacją tekstów prawnych w Japonii; link wsparcia 「開発者にコーヒーをおごる」 (BMC).

@@ -1,0 +1,1330 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "Masz {count} powiadomienie",
+   "few": "Masz {count} powiadomienia",
+   "many": "Masz {count} powiadomień"
+  },
+  "vars": {
+   "count": "liczba zaległych powiadomień zebranych w godzinach ciszy"
+  },
+  "who": "both",
+  "where": "Powiadomienie push (tytuł) – poranne podsumowanie powiadomień wstrzymanych w godzinach ciszy",
+  "where_en": "Push notification title: morning digest of notifications held back during quiet hours",
+  "file": "apps/api/src/services/notify.ts:81",
+  "note": "Własna funkcja plural() w notify.ts (one/few/many, reguły polskie)."
+ },
+ "notify.digest_body_more": {
+  "pl": "{titles} i więcej",
+  "vars": {
+   "titles": "do 3 tytułów wstrzymanych powiadomień połączonych „ · ”"
+  },
+  "who": "both",
+  "where": "Powiadomienie push (treść) podsumowania, gdy zaległych powiadomień jest więcej niż 3; przy ≤3 treść to same tytuły",
+  "where_en": "Push notification body of the digest when more than 3 notifications were held back (with 3 or fewer the body is just the titles)",
+  "file": "apps/api/src/services/notify.ts:82",
+  "note": "Separator „ · ” między tytułami jest w kodzie (join), nie do tłumaczenia."
+ },
+ "notify.task_new_title": {
+  "pl": "Nowe zadanie",
+  "who": "child",
+  "where": "Powiadomienie push (tytuł) – rodzic dodał dziecku zadanie; treść = tytuł zadania",
+  "where_en": "Push notification title: a parent added a mission for the child; body = mission title",
+  "file": "apps/api/src/services/notify.ts:153"
+ },
+ "notify.report_title": {
+  "pl": "{name}: zrobione!",
+  "vars": {
+   "name": "imię dziecka (mianownik)"
+  },
+  "who": "parent",
+  "where": "Powiadomienie push (tytuł) do rodziców – dziecko zgłosiło wykonanie zadania",
+  "where_en": "Push notification title to parents: a child reported a mission as done",
+  "file": "apps/api/src/services/notify.ts:162"
+ },
+ "notify.report_body": {
+  "pl": "{title}. Sprawdź i zatwierdź.",
+  "vars": {
+   "title": "tytuł zadania"
+  },
+  "who": "parent",
+  "where": "Powiadomienie push (treść) do rodziców – zgłoszenie wykonania do zatwierdzenia",
+  "where_en": "Push notification body to parents: submission waiting for approval",
+  "file": "apps/api/src/services/notify.ts:162"
+ },
+ "notify.approved_title": {
+  "pl": "Zatwierdzone! +{points} pkt",
+  "vars": {
+   "points": "przyznane punkty"
+  },
+  "who": "child",
+  "where": "Powiadomienie push (tytuł) do dziecka – rodzic zatwierdził zadanie",
+  "where_en": "Push notification title to the child: a parent approved the mission",
+  "file": "apps/api/src/services/notify.ts:179",
+  "note": "„pkt” to skrót, nie odmienia się."
+ },
+ "notify.approved_body_new_sticker": {
+  "pl": "{title} · masz nową naklejkę!",
+  "vars": {
+   "title": "tytuł zadania"
+  },
+  "who": "child",
+  "where": "Powiadomienie push (treść) po zatwierdzeniu, gdy dziecko dostało naklejkę; bez naklejki treść = sam tytuł zadania",
+  "where_en": "Push notification body after approval when the child got a sticker; without a sticker the body is just the mission title",
+  "file": "apps/api/src/services/notify.ts:180"
+ },
+ "notify.rejected_title": {
+  "pl": "Do poprawki: {title}",
+  "vars": {
+   "title": "tytuł zadania"
+  },
+  "who": "child",
+  "where": "Powiadomienie push (tytuł) do dziecka – rodzic odrzucił zgłoszenie",
+  "where_en": "Push notification title to the child: a parent sent the submission back",
+  "file": "apps/api/src/services/notify.ts:183"
+ },
+ "notify.rejected_body_default": {
+  "pl": "Rodzic prosi, żeby to poprawić.",
+  "who": "child",
+  "where": "Powiadomienie push (treść) przy odrzuceniu, gdy rodzic nie wpisał komentarza (inaczej treść = komentarz rodzica)",
+  "where_en": "Push notification body on rejection when the parent wrote no comment (otherwise the body is the parent's comment)",
+  "file": "apps/api/src/services/notify.ts:183"
+ },
+ "notify.reward_title": {
+  "pl": "{name} wybiera nagrodę",
+  "vars": {
+   "name": "imię dziecka (mianownik)"
+  },
+  "who": "parent",
+  "where": "Powiadomienie push (tytuł) do rodziców – dziecko wybrało nagrodę",
+  "where_en": "Push notification title to parents: a child chose a reward",
+  "file": "apps/api/src/services/notify.ts:193"
+ },
+ "notify.reward_body": {
+  "pl": "{reward} ({cost} pkt). Oznacz, gdy ją wydasz.",
+  "vars": {
+   "reward": "nazwa nagrody",
+   "cost": "koszt w punktach"
+  },
+  "who": "parent",
+  "where": "Powiadomienie push (treść) do rodziców – nagroda do wydania",
+  "where_en": "Push notification body to parents: reward waiting to be handed over",
+  "file": "apps/api/src/services/notify.ts:193",
+  "note": "„ją” zakłada rodzaj żeński słowa „nagroda”, nie nazwy nagrody."
+ },
+ "notify.bonus_title": {
+  "pl": "Bonus! +{amount} pkt",
+  "vars": {
+   "amount": "liczba punktów bonusu"
+  },
+  "who": "child",
+  "where": "Powiadomienie push (tytuł) do dziecka – rodzic dał bonus punktowy",
+  "where_en": "Push notification title to the child: a parent gave bonus points",
+  "file": "apps/api/src/services/notify.ts:199"
+ },
+ "notify.bonus_body": {
+  "pl": "Za: {reason}",
+  "vars": {
+   "reason": "powód bonusu wpisany przez rodzica"
+  },
+  "who": "child",
+  "where": "Powiadomienie push (treść) bonusu",
+  "where_en": "Push notification body of the bonus",
+  "file": "apps/api/src/services/notify.ts:199"
+ },
+ "notify.reminder_title": {
+  "pl": "Zadania na dziś",
+  "who": "child",
+  "where": "Powiadomienie push (tytuł) – codzienne przypomnienie o niezrobionych zadaniach (o godzinie przypomnienia rodziny)",
+  "where_en": "Push notification title: daily reminder about unfinished missions (at the family's reminder time)",
+  "file": "apps/api/src/services/notify.ts:209",
+  "note": "To nie nazwa aplikacji, tylko zwykłe słowo „zadania”."
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Zostało Ci jedno zadanie. Dasz radę!",
+   "few": "Zostały Ci {count} zadania. Dasz radę!",
+   "many": "Zostały Ci {count} zadań. Dasz radę!"
+  },
+  "pl_suggested": "many: Zostało Ci {count} zadań. Dasz radę!",
+  "vars": {
+   "count": "liczba niezrobionych zadań na dziś"
+  },
+  "who": "child",
+  "where": "Powiadomienie push (treść) codziennego przypomnienia",
+  "where_en": "Push notification body of the daily reminder",
+  "file": "apps/api/src/services/notify.ts:210",
+  "note": "Złożone z ternary (1 → „jedno zadanie”) + plural(). Forma many w kodzie („Zostały Ci 5 zadań”) jest niegramatyczna; poprawnie „Zostało Ci {count} zadań”."
+ },
+ "api_err.date_in_past": {
+  "pl": "Nie można dodać zadania na miniony dzień. Dodaj je na dziś.",
+  "who": "parent",
+  "where": "Komunikat błędu (HTTP 409, kod date_in_past) przy dodawaniu zadania z datą w przeszłości",
+  "where_en": "Error message (HTTP 409, code date_in_past) when adding a mission with a past date",
+  "file": "apps/api/src/routes/tasks.ts:109",
+  "note": "Aplikacja mobilna ma własną mapę kodów (apps/mobile/src/lib/messages.ts); ten tekst API pokazują starsze wersje."
+ },
+ "api_err.task_has_history": {
+  "pl": "To zadanie jest już zrobione, więc nie można go zmienić. Zaktualizuj aplikację, żeby zlecić je ponownie.",
+  "who": "parent",
+  "where": "Komunikat błędu (HTTP 409, kod task_has_history) przy edycji zadania, które ma już wykonania (dotyczy starszych wersji aplikacji)",
+  "where_en": "Error message (HTTP 409, code task_has_history) when editing a mission that already has completions (relevant to older app versions)",
+  "file": "apps/api/src/routes/tasks.ts:185"
+ },
+ "api_err.invite_invalid": {
+  "pl": "Kod nie działa — mógł wygasnąć. Poproś rodzica o nowy kod i spróbuj jeszcze raz.",
+  "who": "child",
+  "where": "Komunikat błędu (HTTP 404, kod invite_invalid) przy sprawdzaniu/użyciu kodu zaproszenia (QR lub 6 cyfr)",
+  "where_en": "Error message (HTTP 404, code invite_invalid) when checking/using an invitation code (QR or 6 digits)",
+  "file": "apps/api/src/routes/invites.ts:45; apps/api/src/routes/invites.ts:93; apps/api/src/routes/invites.ts:132",
+  "note": "Ten sam endpoint obsługuje zaproszenia dorosłych, a tekst mówi „Poproś rodzica” – kierowany do dziecka."
+ },
+ "api_err.invite_expired": {
+  "pl": "Ten kod wygasł albo został już użyty — poproś rodzica o nowy kod.",
+  "who": "child",
+  "where": "Komunikat błędu (HTTP 410, kod invite_expired) – kod zaproszenia wygasł lub został użyty",
+  "where_en": "Error message (HTTP 410, code invite_expired): the invitation code expired or was already used",
+  "file": "apps/api/src/routes/invites.ts:46; apps/api/src/routes/invites.ts:92; apps/api/src/routes/invites.ts:141",
+  "note": "Jak invite_invalid: także dorośli mogą to zobaczyć."
+ },
+ "api_err.points_too_high": {
+  "pl": "Nie więcej niż punkty zadania.",
+  "who": "parent",
+  "where": "Komunikat błędu (HTTP 400, kod points_too_high) – „Zalicz za mniej” z liczbą punktów większą niż punkty zadania",
+  "where_en": "Error message (HTTP 400, code points_too_high): accepting for fewer points with more points than the mission is worth",
+  "file": "apps/api/src/routes/reviews.ts:256"
+ },
+ "api_err.feature_disabled": {
+  "pl": "Własne paczki naklejek są wyłączone w darmowej wersji. Paczki dodane wcześniej działają dalej.",
+  "who": "parent",
+  "where": "Komunikat błędu (HTTP 403, kod feature_disabled) przy próbie dodania własnej paczki/obrazka naklejki, gdy funkcja jest wyłączona",
+  "where_en": "Error message (HTTP 403, code feature_disabled) when trying to add a custom pack/sticker image while the feature is turned off",
+  "file": "apps/api/src/lib/features.ts:14",
+  "note": "Kod feature_disabled jest ogólny (featureDisabled(message)); obecnie jedyny tekst dotyczy własnych paczek. Starsze aplikacje pokazują tekst wprost."
+ },
+ "api_err.move_to_today": {
+  "pl": "Żeby zaliczyć zadanie po terminie, przenieś je na dziś.",
+  "who": "parent",
+  "where": "Komunikat błędu (HTTP 409, kod move_to_today) przy zatwierdzaniu/zaliczaniu zadania z minionego dnia",
+  "where_en": "Error message (HTTP 409, code move_to_today) when approving/accepting a mission from a past day",
+  "file": "apps/api/src/services/approval.ts:16; apps/api/src/routes/reviews.ts:151; apps/api/src/services/approval.ts:60"
+ },
+ "api_err.move_to_today_future": {
+  "pl": "Żeby zaliczyć to zadanie, przenieś je na dziś.",
+  "who": "parent",
+  "where": "Komunikat błędu (HTTP 409, kod move_to_today_future) przy zaliczaniu przez rodzica zadania zaplanowanego na przyszły dzień",
+  "where_en": "Error message (HTTP 409, code move_to_today_future) when a parent marks done a mission scheduled for a future day",
+  "file": "apps/api/src/services/approval.ts:17; apps/api/src/routes/reviews.ts:141"
+ },
+ "email_reset.subject": {
+  "pl": "[{app_name}] Kod do zmiany hasła",
+  "vars": {
+   "app_name": "nazwa aplikacji"
+  },
+  "who": "parent",
+  "where": "E-mail resetu hasła – temat wiadomości",
+  "where_en": "Password reset email, subject line",
+  "file": "apps/api/src/lib/email.ts:31"
+ },
+ "email_reset.intro": {
+  "pl": "Ktoś poprosił o zmianę hasła do konta w aplikacji {app_name} (rodzinne zadania i nagrody).",
+  "vars": {
+   "app_name": "nazwa aplikacji"
+  },
+  "who": "parent",
+  "where": "E-mail resetu hasła – pierwszy akapit (tekst i HTML)",
+  "where_en": "Password reset email, first paragraph (text and HTML)",
+  "file": "apps/api/src/lib/email.ts:14; apps/api/src/lib/email.ts:21"
+ },
+ "email_reset.code_line": {
+  "pl": "Twój kod: {code}",
+  "vars": {
+   "code": "6-cyfrowy kod w formacie „123 456”"
+  },
+  "who": "parent",
+  "where": "E-mail resetu hasła – linia z kodem (w HTML kod pogrubiony i powiększony)",
+  "where_en": "Password reset email, line with the code (in HTML the code is bold and enlarged)",
+  "file": "apps/api/src/lib/email.ts:15; apps/api/src/lib/email.ts:22"
+ },
+ "email_reset.validity": {
+  "pl": "Kod jest ważny 15 minut.",
+  "who": "parent",
+  "where": "E-mail resetu hasła – akapit o ważności kodu",
+  "where_en": "Password reset email, paragraph about how long the code is valid",
+  "file": "apps/api/src/lib/email.ts:16"
+ },
+ "email_reset.not_you": {
+  "pl": "Jeśli to nie Ty, zignoruj tę wiadomość.",
+  "who": "parent",
+  "where": "E-mail resetu hasła – akapit bezpieczeństwa",
+  "where_en": "Password reset email, security paragraph",
+  "file": "apps/api/src/lib/email.ts:17"
+ },
+ "email_reset.reply_footer": {
+  "pl": "Odpowiedzi na tego maila trafiają do autora aplikacji {app_name}.",
+  "vars": {
+   "app_name": "nazwa aplikacji"
+  },
+  "who": "parent",
+  "where": "E-mail resetu hasła – stopka (w HTML szara, mniejsza)",
+  "where_en": "Password reset email, footer (grey and smaller in HTML)",
+  "file": "apps/api/src/lib/email.ts:18"
+ },
+ "api_label.ledger_bonus": {
+  "pl": "Bonus od rodzica: {note}",
+  "vars": {
+   "note": "powód bonusu wpisany przez rodzica"
+  },
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – bonus od rodzica",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: bonus from a parent",
+  "file": "apps/api/src/services/stats.ts:196"
+ },
+ "api_label.ledger_task_fallback": {
+  "pl": "Zadanie",
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – punkty za zadanie, gdy brak tytułu (zwykle wyświetla się tytuł zadania)",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points for a mission when it has no title (normally the mission title is shown)",
+  "file": "apps/api/src/services/stats.ts:198"
+ },
+ "api_label.ledger_drop_fallback": {
+  "pl": "Bonus: wszystkie naklejki zebrane",
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – punkty zamiast naklejki, gdy dziecko ma już wszystkie",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a sticker when the child already has them all",
+  "file": "apps/api/src/services/stats.ts:200"
+ },
+ "api_label.ledger_streak_fallback": {
+  "pl": "Bonus za serię",
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – punkty zamiast paczki za serię",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a streak pack",
+  "file": "apps/api/src/services/stats.ts:202"
+ },
+ "api_label.ledger_shop": {
+  "pl": "Sklep: {item}",
+  "vars": {
+   "item": "nazwa kupionego przedmiotu (lub api_label.ledger_shop_item_fallback)"
+  },
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – zakup w sklepie",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: purchase in the shop",
+  "file": "apps/api/src/services/stats.ts:204"
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "pl": "przedmiot",
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – zastępcza nazwa przedmiotu w „Sklep: …”, gdy przedmiot nie ma nazwy",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: fallback item name in the shop purchase entry when the item has no name",
+  "file": "apps/api/src/services/stats.ts:204"
+ },
+ "api_label.ledger_reward": {
+  "pl": "Nagroda: {reward}",
+  "vars": {
+   "reward": "nazwa nagrody"
+  },
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – wybrana nagroda",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: chosen reward",
+  "file": "apps/api/src/services/stats.ts:206"
+ },
+ "api_label.ledger_piggy_in": {
+  "pl": "Do skarbonki",
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – wpłata do skarbonki",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: deposit into the piggy bank",
+  "file": "apps/api/src/services/stats.ts:208"
+ },
+ "api_label.ledger_piggy_out": {
+  "pl": "Ze skarbonki",
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – wypłata ze skarbonki",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: withdrawal from the piggy bank",
+  "file": "apps/api/src/services/stats.ts:210"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "pl": "Premia za oszczędzanie",
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – premia skarbonki",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: piggy bank bonus",
+  "file": "apps/api/src/services/stats.ts:212"
+ },
+ "api_label.ledger_refund": {
+  "pl": "Zwrot: {reward}",
+  "vars": {
+   "reward": "nazwa nagrody"
+  },
+  "who": "both",
+  "where": "Etykieta wpisu w historii punktów (pole label w LedgerEntryDto), lista operacji punktowych dziecka – zwrot punktów za anulowaną nagrodę",
+  "where_en": "Points history entry label (label field in LedgerEntryDto), child's points operations list: refund of points for a cancelled reward",
+  "file": "apps/api/src/services/stats.ts:213"
+ },
+ "api_label.licenses_builtin_pack": {
+  "pl": "Ikonki zadań i nagród (wbudowane)",
+  "who": "parent",
+  "where": "Ekran licencji – nazwa wbudowanej paczki ikon (pierwsza pozycja listy z GET /licenses)",
+  "where_en": "Licences screen: name of the built-in icon pack (first item of the list from GET /licenses)",
+  "file": "apps/api/src/routes/shop.ts:709"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "pl": "Fluent Emoji © Microsoft Corporation, licencja MIT",
+  "who": "parent",
+  "where": "Ekran licencji – atrybucja wbudowanej paczki",
+  "where_en": "Licences screen: attribution of the built-in pack",
+  "file": "apps/api/src/routes/shop.ts:712",
+  "note": "Nazwy własne i nota prawna; tłumaczyć tylko słowo „licencja”."
+ },
+ "page_common.html_title": {
+  "pl": "{title} – {app_name}",
+  "vars": {
+   "title": "tytuł strony (page_privacy.html_title / page_delete.html_title)",
+   "app_name": "nazwa aplikacji"
+  },
+  "who": "public",
+  "where": "Strony /privacy i /delete-account – tytuł karty przeglądarki (<title>)",
+  "where_en": "Privacy policy and account deletion pages: browser tab title (<title>)",
+  "file": "apps/api/src/pages.ts:18"
+ },
+ "page_privacy.html_title": {
+  "pl": "Polityka prywatności",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – tytuł karty przeglądarki (wstawiany do page_common.html_title)",
+  "where_en": "Privacy policy page: browser tab title (inserted into page_common.html_title)",
+  "file": "apps/api/src/pages.ts:44"
+ },
+ "page_privacy.title": {
+  "pl": "Polityka prywatności aplikacji Zadania",
+  "pl_suggested": "Polityka prywatności aplikacji {app_name}",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – nagłówek H1 strony",
+  "where_en": "Privacy policy page: H1 heading of the page",
+  "file": "apps/api/src/pages.ts:45",
+  "note": "„Zadania” = nazwa aplikacji ({app_name})."
+ },
+ "page_privacy.updated": {
+  "pl": "Ostatnia zmiana: {updated_date}",
+  "vars": {
+   "updated_date": "data ostatniej zmiany, np. „25 listopada 2026”"
+  },
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – szary podtytuł pod H1",
+  "where_en": "Privacy policy page: grey subtitle under the H1",
+  "file": "apps/api/src/pages.ts:46"
+ },
+ "page_privacy.intro_summary": {
+  "pl": "<strong>W skrócie:</strong> zbieramy tylko to, co potrzebne, żeby aplikacja działała w rodzinie. Dzieci nie podają e-maila, hasła ani prawdziwego imienia. Nie ma reklam, analityki ani śledzenia. Nie sprzedajemy danych i nikomu ich nie udostępniamy poza firmami, które technicznie obsługują aplikację.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit „W skrócie” w wyróżnionej ramce",
+  "where_en": "Privacy policy page: summary paragraph in a highlighted box",
+  "file": "apps/api/src/pages.ts:49",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_privacy.s1_heading": {
+  "pl": "1. Kto odpowiada za dane",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – nagłówek sekcji (H2)",
+  "where_en": "Privacy policy page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:52"
+ },
+ "page_privacy.s1_p1": {
+  "pl": "Administratorem danych jest {controller}. Kontakt we wszystkich sprawach dotyczących danych: <a href=\"mailto:{contact_email}\">{contact_email}</a>.",
+  "vars": {
+   "contact_email": "adres kontaktowy (hello@stillestormstudio.com)",
+   "controller": "nazwa administratora danych (Stille Storm Studio)"
+  },
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit",
+  "where_en": "Privacy policy page: paragraph",
+  "file": "apps/api/src/pages.ts:53",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_privacy.s2_heading": {
+  "pl": "2. Jakie dane zbieramy i po co",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – nagłówek sekcji (H2)",
+  "where_en": "Privacy policy page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:55"
+ },
+ "page_privacy.s2_table_header_1": {
+  "pl": "Dane",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela danych – nagłówek kolumny 1",
+  "where_en": "Privacy policy page, data table: header of column 1",
+  "max": 20,
+  "file": "apps/api/src/pages.ts:57"
+ },
+ "page_privacy.s2_table_header_2": {
+  "pl": "Czyje",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela danych – nagłówek kolumny 2",
+  "where_en": "Privacy policy page, data table: header of column 2",
+  "max": 20,
+  "file": "apps/api/src/pages.ts:57"
+ },
+ "page_privacy.s2_table_header_3": {
+  "pl": "Po co",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela danych – nagłówek kolumny 3",
+  "where_en": "Privacy policy page, data table: header of column 3",
+  "max": 20,
+  "file": "apps/api/src/pages.ts:57"
+ },
+ "page_privacy.s2_row1_data": {
+  "pl": "Adres e-mail i hasło (przechowujemy tylko skrót hasła PBKDF2, nigdy samo hasło)",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 1, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 1, column 'data'",
+  "file": "apps/api/src/pages.ts:58"
+ },
+ "page_privacy.s2_row1_whose": {
+  "pl": "dorośli",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 1, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 1, column 'whose'",
+  "file": "apps/api/src/pages.ts:58"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "pl": "logowanie, zmiana zapomnianego hasła",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 1, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 1, column 'purpose'",
+  "file": "apps/api/src/pages.ts:58"
+ },
+ "page_privacy.s2_row2_data": {
+  "pl": "Imię dorosłego, nazwa rodziny",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 2, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 2, column 'data'",
+  "file": "apps/api/src/pages.ts:59"
+ },
+ "page_privacy.s2_row2_whose": {
+  "pl": "dorośli",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 2, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 2, column 'whose'",
+  "file": "apps/api/src/pages.ts:59"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "pl": "pokazanie w aplikacji członkom rodziny",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 2, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 2, column 'purpose'",
+  "file": "apps/api/src/pages.ts:59"
+ },
+ "page_privacy.s2_row3_data": {
+  "pl": "Nazwa dziecka wybrana w aplikacji (może być pseudonim; prosimy, żeby nie wpisywać nazwiska)",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 3, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 3, column 'data'",
+  "file": "apps/api/src/pages.ts:60"
+ },
+ "page_privacy.s2_row3_whose": {
+  "pl": "dzieci",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 3, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 3, column 'whose'",
+  "file": "apps/api/src/pages.ts:60"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "pl": "pokazanie w aplikacji członkom rodziny",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 3, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 3, column 'purpose'",
+  "file": "apps/api/src/pages.ts:60"
+ },
+ "page_privacy.s2_row4_data": {
+  "pl": "Zdjęcie profilowe (opcjonalne, zmniejszane na telefonie do 256 pikseli)",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 4, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 4, column 'data'",
+  "file": "apps/api/src/pages.ts:61"
+ },
+ "page_privacy.s2_row4_whose": {
+  "pl": "tylko dorośli",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 4, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 4, column 'whose'",
+  "file": "apps/api/src/pages.ts:61"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "pl": "obrazek profilu widoczny dla rodziny",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 4, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 4, column 'purpose'",
+  "file": "apps/api/src/pages.ts:61"
+ },
+ "page_privacy.s2_row5_data": {
+  "pl": "Wybrany awatar i ramka (gotowe obrazki z aplikacji)",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 5, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 5, column 'data'",
+  "file": "apps/api/src/pages.ts:62"
+ },
+ "page_privacy.s2_row5_whose": {
+  "pl": "wszyscy",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 5, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 5, column 'whose'",
+  "file": "apps/api/src/pages.ts:62"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "pl": "obrazek profilu widoczny dla rodziny",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 5, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 5, column 'purpose'",
+  "file": "apps/api/src/pages.ts:62"
+ },
+ "page_privacy.s2_row6_data": {
+  "pl": "Zadania, zgłoszenia ich wykonania, akceptacje, komentarze rodzica, punkty, naklejki, nagrody i ich odbiór",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 6, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 6, column 'data'",
+  "file": "apps/api/src/pages.ts:63"
+ },
+ "page_privacy.s2_row6_whose": {
+  "pl": "rodzina",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 6, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 6, column 'whose'",
+  "file": "apps/api/src/pages.ts:63"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "pl": "działanie aplikacji",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 6, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 6, column 'purpose'",
+  "file": "apps/api/src/pages.ts:63"
+ },
+ "page_privacy.s2_row7_data": {
+  "pl": "Obrazki dodane przez rodzica do własnych paczek naklejek",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 7, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 7, column 'data'",
+  "file": "apps/api/src/pages.ts:64"
+ },
+ "page_privacy.s2_row7_whose": {
+  "pl": "dorośli",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 7, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 7, column 'whose'",
+  "file": "apps/api/src/pages.ts:64"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "pl": "naklejki i nagrody w rodzinie",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 7, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 7, column 'purpose'",
+  "file": "apps/api/src/pages.ts:64"
+ },
+ "page_privacy.s2_row8_data": {
+  "pl": "Ustawienia: strefa czasowa, godziny ciszy, godzina przypomnienia, wygląd aplikacji",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 8, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 8, column 'data'",
+  "file": "apps/api/src/pages.ts:65"
+ },
+ "page_privacy.s2_row8_whose": {
+  "pl": "rodzina",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 8, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 8, column 'whose'",
+  "file": "apps/api/src/pages.ts:65"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "pl": "działanie aplikacji",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 8, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 8, column 'purpose'",
+  "file": "apps/api/src/pages.ts:65"
+ },
+ "page_privacy.s2_row9_data": {
+  "pl": "Token powiadomień push (Firebase Cloud Messaging) i numer wersji aplikacji",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 9, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 9, column 'data'",
+  "file": "apps/api/src/pages.ts:66"
+ },
+ "page_privacy.s2_row9_whose": {
+  "pl": "wszyscy",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 9, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 9, column 'whose'",
+  "file": "apps/api/src/pages.ts:66"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "pl": "wysyłanie powiadomień o zadaniach i nagrodach",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 9, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 9, column 'purpose'",
+  "file": "apps/api/src/pages.ts:66"
+ },
+ "page_privacy.s2_row10_data": {
+  "pl": "Identyfikator sesji (losowy, przechowujemy tylko jego skrót)",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 10, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 10, column 'data'",
+  "file": "apps/api/src/pages.ts:67"
+ },
+ "page_privacy.s2_row10_whose": {
+  "pl": "wszyscy",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 10, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 10, column 'whose'",
+  "file": "apps/api/src/pages.ts:67"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "pl": "utrzymanie zalogowania",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 10, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 10, column 'purpose'",
+  "file": "apps/api/src/pages.ts:67"
+ },
+ "page_privacy.s2_row11_data": {
+  "pl": "Adres IP",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 11, kolumna data",
+  "where_en": "Privacy policy page, table of collected data: row 11, column 'data'",
+  "file": "apps/api/src/pages.ts:68"
+ },
+ "page_privacy.s2_row11_whose": {
+  "pl": "wszyscy",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 11, kolumna whose",
+  "where_en": "Privacy policy page, table of collected data: row 11, column 'whose'",
+  "file": "apps/api/src/pages.ts:68"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "pl": "ochrona przed zgadywaniem haseł i kodów (liczniki prób kasowane po 15–60 minutach) oraz techniczne logi serwera (kilka dni)",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), tabela „Jakie dane zbieramy” – wiersz 11, kolumna purpose",
+  "where_en": "Privacy policy page, table of collected data: row 11, column 'purpose'",
+  "file": "apps/api/src/pages.ts:68"
+ },
+ "page_privacy.s2_p1": {
+  "pl": "Nie zbieramy lokalizacji, kontaktów, numeru telefonu, identyfikatora reklamowego ani danych o korzystaniu z innych aplikacji. Aplikacja nie zawiera reklam ani narzędzi analitycznych.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit",
+  "where_en": "Privacy policy page: paragraph",
+  "file": "apps/api/src/pages.ts:70"
+ },
+ "page_privacy.s2_p2": {
+  "pl": "Kod QR do dołączenia skanuje skaner Google (Google ML Kit / usługi Google Play) bezpośrednio na telefonie; aplikacja nie dostaje dostępu do aparatu ani zdjęć z niego.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit",
+  "where_en": "Privacy policy page: paragraph",
+  "file": "apps/api/src/pages.ts:71"
+ },
+ "page_privacy.s3_heading": {
+  "pl": "3. Dzieci",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – nagłówek sekcji (H2)",
+  "where_en": "Privacy policy page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:73"
+ },
+ "page_privacy.s3_item1": {
+  "pl": "Profil dziecka zakłada i nim zarządza rodzic lub opiekun. Dziecko dołącza jednorazowym kodem QR albo 6 cyframi od dorosłego; zgoda i nadzór należą do rodzica.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:75"
+ },
+ "page_privacy.s3_item2": {
+  "pl": "Od dziecka nie zbieramy e-maila, hasła, nazwiska, daty urodzenia ani lokalizacji. Dziecko wybiera tylko nazwę (może być pseudonim) oraz awatar i ramkę spośród gotowych obrazków w aplikacji. Dzieci nie mogą dodawać zdjęć.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:76"
+ },
+ "page_privacy.s3_item3": {
+  "pl": "Dane dziecka widzi tylko jego rodzina w aplikacji. Nie są publiczne i nie trafiają do nikogo innego.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:77"
+ },
+ "page_privacy.s3_item4": {
+  "pl": "Rodzic może w każdej chwili zmienić nazwę dziecka albo usunąć jego profil razem ze wszystkimi danymi (Ustawienia → dziecko → Usuń z rodziny).",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:78",
+  "note": "Ścieżka w aplikacji (Ustawienia → …) – użyć przetłumaczonych nazw ekranów."
+ },
+ "page_privacy.s4_heading": {
+  "pl": "4. Podstawa prawna (RODO)",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – nagłówek sekcji (H2)",
+  "where_en": "Privacy policy page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:81",
+  "note": "RODO = GDPR; podstawa prawna, przy tłumaczeniu dostosować odwołania prawne."
+ },
+ "page_privacy.s4_item1": {
+  "pl": "Wykonanie umowy, czyli świadczenie usługi, z której korzystasz (art. 6 ust. 1 lit. b RODO): konto, rodzina, zadania, powiadomienia.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:83",
+  "note": "RODO = GDPR; podstawa prawna, przy tłumaczeniu dostosować odwołania prawne."
+ },
+ "page_privacy.s4_item2": {
+  "pl": "Prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO): bezpieczeństwo, ochrona przed nadużyciami, logi techniczne.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:84",
+  "note": "RODO = GDPR; podstawa prawna, przy tłumaczeniu dostosować odwołania prawne."
+ },
+ "page_privacy.s4_item3": {
+  "pl": "Dane dziecka przetwarzamy na prośbę i pod nadzorem rodzica lub opiekuna prawnego, który zakłada jego profil.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:85"
+ },
+ "page_privacy.s5_heading": {
+  "pl": "5. Gdzie są dane i kto je przetwarza",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – nagłówek sekcji (H2)",
+  "where_en": "Privacy policy page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:88"
+ },
+ "page_privacy.s5_p1": {
+  "pl": "Nie sprzedajemy danych i nie udostępniamy ich innym firmom w celach marketingowych. Korzystamy tylko z dostawców, którzy technicznie obsługują aplikację na nasze zlecenie:",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit",
+  "where_en": "Privacy policy page: paragraph",
+  "file": "apps/api/src/pages.ts:89"
+ },
+ "page_privacy.s5_item1": {
+  "pl": "<strong>Cloudflare, Inc.</strong>: serwer aplikacji, baza danych i pliki (Cloudflare Workers, D1, R2). Baza i pliki są przechowywane w Europie (region Europa Zachodnia). Cloudflare wysyła też e-maile z kodem do zmiany hasła (Cloudflare Email Sending).",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:91",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_privacy.s5_item2": {
+  "pl": "<strong>Google (Firebase Cloud Messaging)</strong>: dostarczanie powiadomień push na telefon. Powiadomienie zawiera krótki tekst, np. tytuł zadania i nazwę osoby.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:92",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_privacy.s5_item3": {
+  "pl": "<strong>Google ML Kit / usługi Google Play</strong>: skaner kodu QR działający na telefonie.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:93",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_privacy.s5_p2": {
+  "pl": "Jeśli dostawca przetwarza dane poza Europejskim Obszarem Gospodarczym, odbywa się to na podstawie standardowych klauzul umownych lub decyzji Komisji Europejskiej o odpowiednim poziomie ochrony.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit",
+  "where_en": "Privacy policy page: paragraph",
+  "file": "apps/api/src/pages.ts:95"
+ },
+ "page_privacy.s5_p3": {
+  "pl": "Połączenie z serwerem jest szyfrowane (HTTPS). Zdjęcia i obrazki są dostępne tylko przez podpisane adresy ważne najwyżej 48 godzin.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit",
+  "where_en": "Privacy policy page: paragraph",
+  "file": "apps/api/src/pages.ts:96"
+ },
+ "page_privacy.s6_heading": {
+  "pl": "6. Jak długo przechowujemy dane",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – nagłówek sekcji (H2)",
+  "where_en": "Privacy policy page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:98"
+ },
+ "page_privacy.s6_item1": {
+  "pl": "Dane konta i rodziny: dopóki konto istnieje. Po usunięciu konta lub rodziny dane są kasowane od razu, łącznie ze zdjęciami.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:100"
+ },
+ "page_privacy.s6_item2": {
+  "pl": "Kody zaproszeń i kody zmiany hasła: ważne 15 minut, potem bezużyteczne.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:101"
+ },
+ "page_privacy.s6_item3": {
+  "pl": "Liczniki prób logowania (z adresem IP lub e-mailem): od 15 minut do 1 godziny.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:102"
+ },
+ "page_privacy.s6_item4": {
+  "pl": "Logi techniczne serwera u Cloudflare: kilka dni.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:103"
+ },
+ "page_privacy.s6_item5": {
+  "pl": "Tokeny powiadomień: do wylogowania, usunięcia konta albo unieważnienia tokenu przez Google.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – punkt listy",
+  "where_en": "Privacy policy page: list item",
+  "file": "apps/api/src/pages.ts:104"
+ },
+ "page_privacy.s7_heading": {
+  "pl": "7. Usunięcie konta",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – nagłówek sekcji (H2)",
+  "where_en": "Privacy policy page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:107"
+ },
+ "page_privacy.s7_p1": {
+  "pl": "Konto można usunąć w aplikacji: Ustawienia → Konto → Usuń konto. Administrator rodziny może najpierw przekazać rolę administratora innemu dorosłemu i usunąć tylko swoje konto albo usunąć całą rodzinę ze wszystkimi danymi. Można też napisać na <a href=\"mailto:{contact_email}\">{contact_email}</a> z adresu e-mail konta. Szczegóły: <a href=\"/delete-account\">jak usunąć konto</a>.",
+  "vars": {
+   "contact_email": "adres kontaktowy (hello@stillestormstudio.com)"
+  },
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit",
+  "where_en": "Privacy policy page: paragraph",
+  "file": "apps/api/src/pages.ts:108",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem. Ścieżka w aplikacji (Ustawienia → …) – użyć przetłumaczonych nazw ekranów."
+ },
+ "page_privacy.s8_heading": {
+  "pl": "8. Twoje prawa",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – nagłówek sekcji (H2)",
+  "where_en": "Privacy policy page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:110"
+ },
+ "page_privacy.s8_p1": {
+  "pl": "Masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przeniesienia oraz sprzeciwu. Rodzic lub opiekun wykonuje te prawa w imieniu dziecka. Większość zmian zrobisz sam w aplikacji; w innych sprawach napisz na <a href=\"mailto:{contact_email}\">{contact_email}</a>, odpowiemy w ciągu 30 dni.",
+  "vars": {
+   "contact_email": "adres kontaktowy (hello@stillestormstudio.com)"
+  },
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit",
+  "where_en": "Privacy policy page: paragraph",
+  "file": "apps/api/src/pages.ts:111",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_privacy.s8_p2": {
+  "pl": "Masz też prawo wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>).",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit",
+  "where_en": "Privacy policy page: paragraph",
+  "file": "apps/api/src/pages.ts:112",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem. Organ nadzorczy specyficzny dla Polski – w innych krajach właściwy lokalny organ (decyzja prawna, nie tylko tłumaczenie)."
+ },
+ "page_privacy.s9_heading": {
+  "pl": "9. Zmiany",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – nagłówek sekcji (H2)",
+  "where_en": "Privacy policy page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:114"
+ },
+ "page_privacy.s9_p1": {
+  "pl": "O ważnych zmianach tej polityki poinformujemy w aplikacji. Data ostatniej zmiany jest na górze strony.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności) – akapit",
+  "where_en": "Privacy policy page: paragraph",
+  "file": "apps/api/src/pages.ts:115"
+ },
+ "page_delete.html_title": {
+  "pl": "Usuwanie konta",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – tytuł karty przeglądarki (wstawiany do page_common.html_title)",
+  "where_en": "Account deletion page: browser tab title (inserted into page_common.html_title)",
+  "file": "apps/api/src/pages.ts:119"
+ },
+ "page_delete.title": {
+  "pl": "Jak usunąć konto w aplikacji Zadania",
+  "pl_suggested": "Jak usunąć konto w aplikacji {app_name}",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – nagłówek H1 strony",
+  "where_en": "Account deletion page: H1 heading of the page",
+  "file": "apps/api/src/pages.ts:120",
+  "note": "„Zadania” = nazwa aplikacji ({app_name})."
+ },
+ "page_delete.subtitle": {
+  "pl": "Aplikacja Zadania, {controller}",
+  "pl_suggested": "Aplikacja {app_name}, {controller}",
+  "vars": {
+   "controller": "nazwa administratora danych (Stille Storm Studio)"
+  },
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – szary podtytuł pod H1",
+  "where_en": "Account deletion page: grey subtitle under the H1",
+  "file": "apps/api/src/pages.ts:121",
+  "note": "„Zadania” = nazwa aplikacji."
+ },
+ "page_delete.in_app_heading": {
+  "pl": "W aplikacji (od razu)",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – nagłówek sekcji (H2)",
+  "where_en": "Account deletion page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:123"
+ },
+ "page_delete.in_app_item1": {
+  "pl": "Zaloguj się jako dorosły.",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – punkt listy",
+  "where_en": "Account deletion page: list item",
+  "file": "apps/api/src/pages.ts:125"
+ },
+ "page_delete.in_app_item2": {
+  "pl": "Otwórz <strong>Ustawienia</strong> i przewiń do sekcji <strong>Konto</strong>.",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – punkt listy",
+  "where_en": "Account deletion page: list item",
+  "file": "apps/api/src/pages.ts:126",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_delete.in_app_item3": {
+  "pl": "Dotknij <strong>Usuń konto</strong>.",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – punkt listy",
+  "where_en": "Account deletion page: list item",
+  "file": "apps/api/src/pages.ts:127",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_delete.in_app_item4": {
+  "pl": "Wpisz swoje hasło i potwierdź.",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – punkt listy",
+  "where_en": "Account deletion page: list item",
+  "file": "apps/api/src/pages.ts:128"
+ },
+ "page_delete.in_app_p1": {
+  "pl": "<strong>Administrator rodziny</strong> (dorosły, który ją założył, albo ten, któremu przekazano tę rolę): jeśli chcesz odejść, a rodzinę zostawić, najpierw przekaż rolę innemu dorosłemu: <strong>Ustawienia → Rodzice i opiekunowie → Przekaż rolę administratora</strong> (ten sam przycisk jest też w oknie <strong>Usuń rodzinę</strong>). Potem usuń swoje konto przyciskiem <strong>Usuń konto</strong> na dole Ustawień; rodzina zostaje, a Twoje zadania przechodzą na nowego administratora. Możesz też od razu usunąć całą rodzinę przyciskiem <strong>Usuń rodzinę</strong> na dole Ustawień. Jeśli jesteś jedynym dorosłym, możesz usunąć tylko całą rodzinę.",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – akapit",
+  "where_en": "Account deletion page: paragraph",
+  "file": "apps/api/src/pages.ts:130",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem. Ścieżka w aplikacji (Ustawienia → …) – użyć przetłumaczonych nazw ekranów. Poprawka pl 15.12.2026: dwa prawdziwe kroki (Przekaż rolę administratora → Usuń konto); nazwy przycisków cytować tak jak w tłumaczeniu ekranów."
+ },
+ "page_delete.in_app_p2": {
+  "pl": "Profil dziecka usuwa administrator rodziny: <strong>Ustawienia → dotknij dziecka → Usuń z rodziny</strong>. Dzieci nie mają własnego konta z e-mailem.",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – akapit",
+  "where_en": "Account deletion page: paragraph",
+  "file": "apps/api/src/pages.ts:131",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem. Ścieżka w aplikacji (Ustawienia → …) – użyć przetłumaczonych nazw ekranów."
+ },
+ "page_delete.by_email_heading": {
+  "pl": "E-mailem (do 30 dni)",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – nagłówek sekcji (H2)",
+  "where_en": "Account deletion page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:133"
+ },
+ "page_delete.by_email_p1": {
+  "pl": "Jeśli nie masz dostępu do aplikacji, napisz na <a href=\"mailto:{contact_email}?subject=Usuni%C4%99cie%20konta\">{contact_email}</a> z adresu e-mail, którego używasz do logowania, z prośbą o usunięcie konta (albo całej rodziny, jeśli jesteś jej administratorem). Usuniemy dane w ciągu 30 dni i potwierdzimy to e-mailem.",
+  "vars": {
+   "contact_email": "adres kontaktowy (hello@stillestormstudio.com)"
+  },
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – akapit",
+  "where_en": "Account deletion page: paragraph",
+  "file": "apps/api/src/pages.ts:134",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem. Link mailto ma temat page_delete.mailto_subject (URL-encoded)."
+ },
+ "page_delete.what_deleted_heading": {
+  "pl": "Co zostaje usunięte",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – nagłówek sekcji (H2)",
+  "where_en": "Account deletion page: section heading (H2)",
+  "file": "apps/api/src/pages.ts:136"
+ },
+ "page_delete.what_deleted_item1": {
+  "pl": "<strong>Konto dorosłego:</strong> e-mail, skrót hasła, imię, zdjęcie profilowe, sesje, tokeny powiadomień, kody zaproszeń i zmiany hasła. Zadania, które ta osoba założyła, zostają w rodzinie (przypisane administratorowi, także nowemu, jeśli usuwający przekazał rolę), bez jej danych.",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – punkt listy",
+  "where_en": "Account deletion page: list item",
+  "file": "apps/api/src/pages.ts:138",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_delete.what_deleted_item2": {
+  "pl": "<strong>Cała rodzina (administrator):</strong> wszyscy członkowie i ich dane, zadania, zgłoszenia, punkty, naklejki, nagrody, własne paczki naklejek, wszystkie zdjęcia i obrazki, ustawienia rodziny.",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – punkt listy",
+  "where_en": "Account deletion page: list item",
+  "file": "apps/api/src/pages.ts:139",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_delete.what_deleted_item3": {
+  "pl": "<strong>Profil dziecka:</strong> nazwa, awatar i ramki, punkty, naklejki, historia zadań i nagród, sesje i tokeny powiadomień.",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – punkt listy",
+  "where_en": "Account deletion page: list item",
+  "file": "apps/api/src/pages.ts:140",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_delete.what_deleted_p1": {
+  "pl": "Usunięcie w aplikacji jest natychmiastowe i nieodwracalne. Nie przechowujemy kopii usuniętych danych. Krótkotrwałe logi techniczne serwera (adres IP, czas zapytania) znikają same po kilku dniach.",
+  "who": "public",
+  "where": "Strona /delete-account (Usuwanie konta) – akapit",
+  "where_en": "Account deletion page: paragraph",
+  "file": "apps/api/src/pages.ts:142"
+ },
+ "page_delete.what_deleted_p2": {
+  "pl": "<a href=\"/privacy\">Polityka prywatności</a>",
+  "who": "public",
+  "where": "Strona /delete-account – link do polityki prywatności na końcu strony",
+  "where_en": "Account deletion page: link to the privacy policy at the end of the page",
+  "file": "apps/api/src/pages.ts:143",
+  "note": "Zawiera znaczniki HTML (<strong>/<a>) – zachować; teksty w <strong> to nazwy przycisków/ekranów aplikacji i muszą zgadzać się z ich tłumaczeniem."
+ },
+ "page_delete.mailto_subject": {
+  "pl": "Usunięcie konta",
+  "who": "public",
+  "where": "Strona /delete-account – domyślny temat e-maila w linku mailto (URL-encoded: Usuni%C4%99cie%20konta)",
+  "where_en": "Account deletion page: default email subject in the mailto link (URL-encoded)",
+  "file": "apps/api/src/pages.ts:134",
+  "note": "W kodzie zakodowany w URL; po tłumaczeniu trzeba zakodować ponownie."
+ },
+ "tester_email.subject": {
+  "pl": "Nowa wersja Zadań ({version}) już czeka!",
+  "pl_suggested": "Nowa wersja aplikacji {app_name} ({version}) już czeka!",
+  "vars": {
+   "version": "numer wersji, np. 1.0.26"
+  },
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – temat wiadomości",
+  "where_en": "Email to testers (Google Play): subject line",
+  "file": "scripts/tester-email.py:108",
+  "note": "PRZEBUDOWA: odmiana nazwy aplikacji („Zadań” – dopełniacz); zaproponowano zdanie z {app_name} w mianowniku."
+ },
+ "tester_email.header_tagline": {
+  "pl": "rodzinne misje · wersja {version}",
+  "vars": {
+   "version": "numer wersji"
+  },
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – nagłówek HTML, podpis pod nazwą aplikacji (mała czcionka)",
+  "where_en": "Email to testers (Google Play): HTML header, caption under the app name (small font)",
+  "max": 40,
+  "file": "scripts/tester-email.py:48",
+  "note": "Nazwa „Zadania” w nagłówku obok (linia 47) = {app_name}; w HTML „·” jako &middot;."
+ },
+ "tester_email.greeting": {
+  "pl": "Cześć!",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – powitanie (HTML i tekst)",
+  "where_en": "Email to testers (Google Play): greeting (HTML and text)",
+  "file": "scripts/tester-email.py:52; scripts/tester-email.py:87"
+ },
+ "tester_email.intro_html": {
+  "pl": "Jest nowa wersja Zadań. Dzięki, że testujecie ją razem z nami!",
+  "pl_suggested": "Jest nowa wersja aplikacji {app_name}. Dzięki, że testujecie ją razem z nami!",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit wstępu (HTML)",
+  "where_en": "Email to testers (Google Play): introduction paragraph (HTML)",
+  "file": "scripts/tester-email.py:53",
+  "note": "PRZEBUDOWA: odmiana nazwy aplikacji („Zadań” – dopełniacz); zaproponowano zdanie z {app_name} w mianowniku."
+ },
+ "tester_email.intro_text": {
+  "pl": "Jest nowa wersja Zadań ({version}). Dzięki, że testujecie ją razem z nami!",
+  "pl_suggested": "Jest nowa wersja aplikacji {app_name} ({version}). Dzięki, że testujecie ją razem z nami!",
+  "vars": {
+   "version": "numer wersji"
+  },
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit wstępu (wersja tekstowa)",
+  "where_en": "Email to testers (Google Play): introduction paragraph (text version)",
+  "file": "scripts/tester-email.py:88",
+  "note": "PRZEBUDOWA: odmiana nazwy aplikacji („Zadań” – dopełniacz); zaproponowano zdanie z {app_name} w mianowniku."
+ },
+ "tester_email.whats_new_heading": {
+  "pl": "Co nowego",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – nagłówek ramki z listą nowości (w tekście z dwukropkiem); pozycje listy to notatki wydania z pliku",
+  "where_en": "Email to testers (Google Play): heading of the box listing what is new (with a colon in the text version); list items are release notes from a file",
+  "max": 30,
+  "file": "scripts/tester-email.py:55; scripts/tester-email.py:89"
+ },
+ "tester_email.parents_heading": {
+  "pl": "Dla rodziców",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – nagłówek sekcji dla rodziców (HTML z emoji; w tekście WIELKIMI LITERAMI)",
+  "where_en": "Email to testers (Google Play): heading of the section for parents (HTML with an emoji; in the text version in capitals)",
+  "max": 30,
+  "file": "scripts/tester-email.py:59; scripts/tester-email.py:90"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "pl": "Jeszcze Was nie ma w testach?",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – pogrubiony podnagłówek w sekcji rodziców",
+  "where_en": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet",
+  "file": "scripts/tester-email.py:60"
+ },
+ "tester_email.parents_join_html": {
+  "pl": "Dołączcie i zainstalujcie aplikację z Google Play, tym samym kontem Google, na które przyszedł ten mail.",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit pod „Jeszcze Was nie ma w testach?” (HTML)",
+  "where_en": "Email to testers (Google Play): paragraph under the subheading for testers who have not joined yet (HTML)",
+  "file": "scripts/tester-email.py:61"
+ },
+ "tester_email.parents_join_text": {
+  "pl": "Jeszcze Was nie ma w testach? Dołączcie tutaj (tym samym kontem Google, na które przyszedł ten mail):",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit z linkiem opt-in (wersja tekstowa; link w następnej linii)",
+  "where_en": "Email to testers (Google Play): paragraph with the opt-in link (text version; the link is on the next line)",
+  "file": "scripts/tester-email.py:91"
+ },
+ "tester_email.join_button": {
+  "pl": "Dołącz do testów",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – przycisk (pomarańczowy) – link opt-in Google Play",
+  "where_en": "Email to testers (Google Play): orange button, the Google Play opt-in link",
+  "max": 28,
+  "file": "scripts/tester-email.py:62"
+ },
+ "tester_email.pending_review": {
+  "pl": "Google jeszcze sprawdza tę wersję. Do testów możecie dołączyć już teraz, a jeśli Google Play pokaże, że aplikacja jest niedostępna, zajrzyjcie za kilka godzin.",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – mała szara uwaga pod przyciskiem, tylko gdy wersja czeka na weryfikację (PENDING_REVIEW=1)",
+  "where_en": "Email to testers (Google Play): small grey note under the button, only when the version is awaiting review (PENDING_REVIEW=1)",
+  "file": "scripts/tester-email.py:37; scripts/tester-email.py:92"
+ },
+ "tester_email.parents_already_heading": {
+  "pl": "Już testujecie?",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – pogrubiony podnagłówek w sekcji rodziców",
+  "where_en": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet",
+  "file": "scripts/tester-email.py:64"
+ },
+ "tester_email.parents_update_html": {
+  "pl": "Zaktualizujcie aplikację w Google Play.",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit pod „Już testujecie?” (HTML)",
+  "where_en": "Email to testers (Google Play): paragraph under the subheading for testers who already joined (HTML)",
+  "file": "scripts/tester-email.py:65"
+ },
+ "tester_email.parents_update_text": {
+  "pl": "Już testujecie? Zaktualizujcie aplikację w Google Play:",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit z linkiem do sklepu (wersja tekstowa)",
+  "where_en": "Email to testers (Google Play): paragraph with the store link (text version)",
+  "file": "scripts/tester-email.py:93"
+ },
+ "tester_email.store_button": {
+  "pl": "Otwórz w Google Play",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – przycisk (biały) – link do strony aplikacji w Google Play",
+  "where_en": "Email to testers (Google Play): white button, link to the app's Google Play page",
+  "max": 28,
+  "file": "scripts/tester-email.py:66"
+ },
+ "tester_email.kids_heading": {
+  "pl": "Dla dzieci",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – nagłówek sekcji dla dzieci (HTML z emoji; w tekście WIELKIMI LITERAMI)",
+  "where_en": "Email to testers (Google Play): heading of the section for children (HTML with an emoji; in the text version in capitals)",
+  "max": 30,
+  "file": "scripts/tester-email.py:69; scripts/tester-email.py:94"
+ },
+ "tester_email.kids_intro": {
+  "pl": "Google Play nie pozwala dzieciom (kontom Google osób niepełnoletnich) dołączać do testów. Na czas testów dziecko może korzystać z Zadań na jeden z dwóch sposobów:",
+  "pl_suggested": "Google Play nie pozwala dzieciom (kontom Google osób niepełnoletnich) dołączać do testów. Na czas testów dziecko może korzystać z aplikacji {app_name} na jeden z dwóch sposobów:",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit wstępu sekcji dla dzieci (HTML i tekst)",
+  "where_en": "Email to testers (Google Play): introduction paragraph of the children's section (HTML and text)",
+  "file": "scripts/tester-email.py:70; scripts/tester-email.py:95",
+  "note": "PRZEBUDOWA: odmiana nazwy aplikacji („Zadań” – dopełniacz); zaproponowano zdanie z {app_name} w mianowniku."
+ },
+ "tester_email.kids_no_phone_heading": {
+  "pl": "Dziecko nie ma swojego telefonu",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – pogrubiony podnagłówek w sekcji dla dzieci (HTML)",
+  "where_en": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)",
+  "file": "scripts/tester-email.py:71"
+ },
+ "tester_email.kids_no_phone_body": {
+  "pl": "Użyjcie aplikacji z Google Play na telefonie rodzica: w Ustawieniach wybierzcie „Przełącz na konto dziecka” i podajcie telefon dziecku. Powrót do konta rodzica odblokujecie odciskiem palca, PIN-em lub wzorem, tak jak sam telefon.",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit pod „Dziecko nie ma swojego telefonu” (HTML)",
+  "where_en": "Email to testers (Google Play): paragraph under the subheading for a child without their own phone (HTML)",
+  "file": "scripts/tester-email.py:72",
+  "note": "„Przełącz na konto dziecka” = nazwa przycisku w Ustawieniach aplikacji – użyć jego tłumaczenia."
+ },
+ "tester_email.kids_no_phone_text": {
+  "pl": "Dziecko nie ma swojego telefonu: użyjcie aplikacji z Google Play na telefonie rodzica. W Ustawieniach wybierzcie „Przełącz na konto dziecka” i podajcie telefon dziecku. Powrót do konta rodzica odblokujecie odciskiem palca, PIN-em lub wzorem, tak jak sam telefon.",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit (wersja tekstowa)",
+  "where_en": "Email to testers (Google Play): paragraph (text version)",
+  "file": "scripts/tester-email.py:96",
+  "note": "„Przełącz na konto dziecka” = nazwa przycisku w aplikacji."
+ },
+ "tester_email.kids_own_phone_heading": {
+  "pl": "Dziecko ma swój telefon",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – pogrubiony podnagłówek w sekcji dla dzieci (HTML)",
+  "where_en": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)",
+  "file": "scripts/tester-email.py:73"
+ },
+ "tester_email.kids_own_phone_body": {
+  "pl": "Zainstalujcie na nim aplikację z tego linku. Android zapyta o zgodę na instalację spoza sklepu, a dalsze wersje aplikacja pobierze już sama.",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit pod „Dziecko ma swój telefon” (HTML)",
+  "where_en": "Email to testers (Google Play): paragraph under the subheading for a child with their own phone (HTML)",
+  "file": "scripts/tester-email.py:74"
+ },
+ "tester_email.kids_own_phone_text": {
+  "pl": "Dziecko ma swój telefon: zainstalujcie na nim aplikację z tego linku (Android zapyta o zgodę na instalację spoza sklepu, dalsze wersje aplikacja pobierze sama):",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit z linkiem do APK (wersja tekstowa)",
+  "where_en": "Email to testers (Google Play): paragraph with the APK link (text version)",
+  "file": "scripts/tester-email.py:97"
+ },
+ "tester_email.kids_apk_button": {
+  "pl": "Pobierz na telefon dziecka",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – przycisk (biały) – link do pliku APK",
+  "where_en": "Email to testers (Google Play): white button, link to the APK file",
+  "max": 28,
+  "file": "scripts/tester-email.py:75"
+ },
+ "tester_email.kids_after_launch": {
+  "pl": "Po premierze Zadania będą w Google Play dostępne także na telefonach dzieci.",
+  "pl_suggested": "Po premierze {app_name} będzie w Google Play dostępna także na telefonach dzieci.",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – mała szara uwaga na końcu sekcji dla dzieci (HTML i tekst)",
+  "where_en": "Email to testers (Google Play): small grey note at the end of the children's section (HTML and text)",
+  "file": "scripts/tester-email.py:76; scripts/tester-email.py:98",
+  "note": "„Zadania” = nazwa aplikacji."
+ },
+ "tester_email.feedback_html": {
+  "pl": "Coś nie działa albo macie pomysł? Odpiszcie na tego maila, czytamy wszystko.",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit zachęty do opinii (HTML)",
+  "where_en": "Email to testers (Google Play): paragraph encouraging feedback (HTML)",
+  "file": "scripts/tester-email.py:78"
+ },
+ "tester_email.feedback_text": {
+  "pl": "Coś nie działa albo macie pomysł? Po prostu odpiszcie na tego maila.",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – akapit zachęty do opinii (wersja tekstowa)",
+  "where_en": "Email to testers (Google Play): paragraph encouraging feedback (text version)",
+  "file": "scripts/tester-email.py:99"
+ },
+ "tester_email.signoff": {
+  "pl": "Ściskamy całą rodzinkę!",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – pożegnanie przed podpisem „Stille Storm Studio” (HTML i tekst)",
+  "where_en": "Email to testers (Google Play): farewell line before the studio signature (HTML and text)",
+  "file": "scripts/tester-email.py:79; scripts/tester-email.py:100"
+ },
+ "tester_email.footer_unsubscribe": {
+  "pl": "Jesteście na liście testerów Zadań. Nie chcecie już testować? Odpiszcie „rezygnuję”.",
+  "pl_suggested": "Jesteście na liście testerów aplikacji {app_name}. Nie chcecie już testować? Odpiszcie „rezygnuję”.",
+  "who": "public",
+  "where": "E-mail do testerów (Google Play) – stopka (mała szara czcionka, tylko HTML)",
+  "where_en": "Email to testers (Google Play): footer (small grey font, HTML only)",
+  "file": "scripts/tester-email.py:82",
+  "note": "PRZEBUDOWA: odmiana nazwy aplikacji („Zadań” – dopełniacz); zaproponowano zdanie z {app_name} w mianowniku. Słowo „rezygnuję” to oczekiwana odpowiedź – przetłumaczyć konsekwentnie."
+ }
+}

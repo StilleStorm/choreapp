@@ -1,0 +1,32 @@
+{
+ "theme.kawaii.done_label": {
+  "decision": "use_naturalness",
+  "reason": "できたよっ！ = 'Zrobiłam!' bez zmiany sensu; unika skojarzenia z できちゃった; W 6,0 ≤ 7"
+ },
+ "task_icon.paper": {
+  "decision": "use_naturalness",
+  "reason": "紙ゴミ/かみゴミ – sens ten sam co 紙ごみ, zapis ゴミ jak w trash/recycle"
+ },
+ "task_icon.ferris": {
+  "decision": "fix",
+  "text": "旅行",
+  "kana": "りょこう",
+  "reason": "pl 'Wycieczka'; 日帰り dodaje obietnicę jednodniowości"
+ },
+ "task_icon.backpack": {
+  "decision": "fix",
+  "text": "リュック",
+  "reason": "pl 'Plecak' = zwykły plecak; ランドセル zawęża do tornistra uczniów szkoły podstawowej (nastolatek go nie ma)"
+ },
+ "task_icon.chess": {
+  "decision": "fix",
+  "text": "チェス",
+  "reason": "pl 'Szachy'; しょうぎ dodaje inną grę (ikona = szachy)"
+ },
+ "task_icon.paintbrush": {
+  "decision": "fix",
+  "text": "絵の具で絵をかく",
+  "kana": "えのぐで えを かく",
+  "reason": "pl 'Malowanie' = czynność; 絵の具 to sam materiał (farba), a お絵かき jest już w task_icon.palette"
+ }
+}

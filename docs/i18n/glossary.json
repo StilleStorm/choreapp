@@ -1,5 +1,5 @@
 {
- "_info": "Terminy obowiązkowe. Klucz = id terminu. 'pl' = źródło, '<kod>' = termin w języku, '<kod>_avoid' = słowa zakazane, 'note' = kontekst. Języki dopisuje redaktor po każdej fali (status: 'pilot' = wstępny, do potwierdzenia przeglądem).",
+ "_info": "Terminy obowiązkowe. Klucz = id terminu. 'pl' = źródło, '<kod>' = termin w języku, '<kod>_avoid' = słowa zakazane, 'note' = kontekst. Języki dopisuje redaktor po każdej fali (status: 'pilot' = wstępny, do potwierdzenia przeglądem). Japoński: 'ja' = zapis 漢字, 'ja_kana' = zapis かな (gdy inny), 'ja_child' = słowo używane w tekstach dziecka (gdy inne).",
  "task": {
   "pl": "zadanie",
   "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
@@ -167,7 +167,24 @@
    "lição de casa",
    "serviço de casa"
   ],
-  "note_pt": "termo principal, como o nome «Missões»; pl. missões; „completar/cumprir uma missão”; „tarefa” = trabalho de casa da escola (BR) e obrigações – nunca"
+  "note_pt": "termo principal, como o nome «Missões»; pl. missões; „completar/cumprir uma missão”; „tarefa” = trabalho de casa da escola (BR) e obrigações – nunca",
+  "ja": "ミッション",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "タスク",
+   "家事",
+   "お手伝い（jako termin）",
+   "おてつだい（jako termin）",
+   "仕事",
+   "宿題",
+   "課題",
+   "任務",
+   "用事",
+   "当番",
+   "やること（jako termin）",
+   "クエスト"
+  ],
+  "note_ja": "główny termin, identyczny we wszystkich trybach (katakana, brak kanji); wykonanie: 「クリア」 (dziecko: 「ミッション クリア！」), rodzic w statusach także 「完了」; licznik: {count}個 / kana {count}こ (rodzic może 「{count}件」); おてつだい tylko opisowo w sklepie – patrz karta"
  },
  "mission": {
   "pl": "misja",
@@ -230,7 +247,15 @@
   "note_it": "identico a task; femminile: «nuova missione», «missione approvata»; tono di gioco dato dal contesto (sfida, impresa solo come variante nei testi bambino)",
   "pt": "missão",
   "pt_status": "approved",
-  "note_pt": "idêntico a task; feminino: „missão nova”, „missão aprovada”"
+  "note_pt": "idêntico a task; feminino: „missão nova”, „missão aprovada”",
+  "ja": "ミッション",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "任務",
+   "課題",
+   "クエスト（jako termin）"
+  ],
+  "note_ja": "identyczne z task (jak it); ton zabawy daje kontekst: 「ミッション クリア！」, 「新しいミッション」/ kana 「あたらしい ミッション」"
  },
  "done_button": {
   "pl": "Zrobiłem! / Zrobiłam!",
@@ -363,7 +388,21 @@
    "Fiz!",
    "Já está!"
   ],
-  "note_pt": "uma só forma sem género, igual em PT e BR (9 car., max 12); grito de orgulho; seletor Zrobiłem/Zrobiłam desnecessário"
+  "note_pt": "uma só forma sem género, igual em PT e BR (9 car., max 12); grito de orgulho; seletor Zrobiłem/Zrobiłam desnecessário",
+  "ja": "できた！",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "完了",
+   "完了しました",
+   "できました！",
+   "終わった！",
+   "おわった！",
+   "やった！（na przycisku）",
+   "クリア",
+   "ぼく できた",
+   "わたし できた"
+  ],
+  "note_ja": "okrzyk dziecka na dużym przycisku: „udało się, zrobiłem/am to sam/a”; bez płci, bez kanji (pole kana zbędne); W=4,0 (max 12 → ≤6); w motywach z max 14 dopuszczalne 「できたよ！」; cytowane jako 「できた！」をおしてね; zgodne z rekomendowaną nazwą aplikacji (propozycja)"
  },
  "approve": {
   "pl": "zatwierdzić",
@@ -486,7 +525,18 @@
    "autorizar",
    "aceitar (= pass_late)"
   ],
-  "note_pt": "botão „Aprovar”, estado „Aprovada”; PROPOSITADAMENTE diferente de pass_late"
+  "note_pt": "botão „Aprovar”, estado „Aprovada”; PROPOSITADAMENTE diferente de pass_late",
+  "ja": "承認する",
+  "ja_status": "pilot",
+  "ja_child": "OK",
+  "ja_avoid": [
+   "確認する",
+   "OKする（u rodzica）",
+   "許可する",
+   "受け付ける（= pass_late）",
+   "認証"
+  ],
+  "note_ja": "tylko rodzic (承/認 = 6. klasa, brzmi urzędowo dla dziecka): przycisk 「承認する」/「承認」, stan 「承認済み」, toast 「承認しました」; dziecko widzi 「OK！」/「OKが出たよ！」 (kana 「OKが でたよ！」); CELOWO inne niż pass_late"
  },
  "reject": {
   "pl": "odrzucić / do poprawki",
@@ -613,7 +663,20 @@
    "reprovar",
    "chumbar"
   ],
-  "note_pt": "suave, sem castigo: botão „Devolver”, estado „Devolvida”; a criança vê „Vamos tentar outra vez?”"
+  "note_pt": "suave, sem castigo: botão „Devolver”, estado „Devolvida”; a criança vê „Vamos tentar outra vez?”",
+  "ja": "やり直し",
+  "ja_status": "pilot",
+  "ja_kana": "やりなおし",
+  "ja_avoid": [
+   "却下",
+   "拒否",
+   "不合格",
+   "ダメ",
+   "差し戻し",
+   "やり直させる",
+   "やりなおしさせる"
+  ],
+  "note_ja": "łagodnie, bez karania: przycisk rodzica 「やり直し」, stan 「やり直し」, wysyłka 「やり直しにする」; dziecko: text 「もう一回やってみよう！」 / kana 「もう いっかい やって みよう！」"
  },
  "points": {
   "pl": "punkty",
@@ -742,7 +805,18 @@
    "dinheiro",
    "ptos."
   ],
-  "note_pt": "ponto/pontos; abreviatura „pts” („50 pts”); „ganhar pontos”; não é dinheiro"
+  "note_pt": "ponto/pontos; abreviatura „pts” („50 pts”); „ganhar pontos”; não é dinheiro",
+  "ja": "ポイント",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "点（= oceny szkolne）",
+   "コイン",
+   "お金",
+   "ポイ",
+   "pts",
+   "P（samo）"
+  ],
+  "note_ja": "licznik wbudowany: {count}ポイント; ciasne chipy/ceny: 「{points}pt」 (półszerokie, bez kropki i spacji, jak 楽天ポイント); czasownik 「ためる」 (nie 集める), 「ゲット」 w tekstach dziecka; to nie są prawdziwe pieniądze"
  },
  "sticker": {
   "pl": "naklejka",
@@ -879,7 +953,16 @@
    "selo",
    "estampa"
   ],
-  "note_pt": "masculino: o sticker, os stickers; único termo entendido igual em PT e BR (figurinha/adesivo = BR, cromo/autocolante = PT)"
+  "note_pt": "masculino: o sticker, os stickers; único termo entendido igual em PT e BR (figurinha/adesivo = BR, cromo/autocolante = PT)",
+  "ja": "シール",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "ステッカー",
+   "スタンプ",
+   "ワッペン",
+   "カード"
+  ],
+  "note_ja": "jak japońska シール帳 kultura dzieci; licznik: {count}枚 / kana {count}まい (枚 = 6. klasa – OK w wariancie 漢字); 「シールを集める」 OK; NIE myl z シールド (dlatego shield = たて)"
  },
  "album": {
   "pl": "album",
@@ -980,7 +1063,17 @@
    "livro",
    "caderno"
   ],
-  "note_pt": "álbum de stickers; pl. álbuns"
+  "note_pt": "álbum de stickers; pl. álbuns",
+  "ja": "シール帳",
+  "ja_status": "pilot",
+  "ja_kana": "シールちょう",
+  "ja_avoid": [
+   "アルバム（jako termin）",
+   "ブック",
+   "台紙",
+   "コレクションブック"
+  ],
+  "note_ja": "książka na naklejki (シール帳 – popularne słowo dzieci); 帳 = 3. klasa; nazwy albumów z katalogu: 『…』 w zdaniu, sama nazwa bez cudzysłowu; licznik 冊 rzadko potrzebny (lepiej przebudować)"
  },
  "pack": {
   "pl": "paczka / booster",
@@ -1116,7 +1209,18 @@
    "booster",
    "pack"
   ],
-  "note_pt": "pacote de stickers; „Vamos abrir o pacote!”; pacotes ganham-se com a sequência, não se compram"
+  "note_pt": "pacote de stickers; „Vamos abrir o pacote!”; pacotes ganham-se com a sequência, não se compram",
+  "ja": "パック",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "ガチャ",
+   "ガチャガチャ",
+   "くじ",
+   "ブースター",
+   "福袋",
+   "袋"
+  ],
+  "note_ja": "paczka losowych naklejek jak パック kart kolekcjonerskich; pełniej 「シールパック」; 「パックを あける！」 (text: 「パックをあける！」 / 「パックを開ける」 rodzic); nagroda za serię, nigdy za pieniądze; licznik {count}個 / {count}こ; NIGDY ガチャ (skojarzenie z płatnym losowaniem)"
  },
  "piggy_bank": {
   "pl": "skarbonka",
@@ -1238,7 +1342,18 @@
    "poupança (como termo)",
    "conta poupança"
   ],
-  "note_pt": "neutro (mealheiro = só PT); „guardar no cofrinho”; no fim „abrir o cofrinho” (também „quebrar” em tom de brincadeira)"
+  "note_pt": "neutro (mealheiro = só PT); „guardar no cofrinho”; no fim „abrir o cofrinho” (também „quebrar” em tom de brincadeira)",
+  "ja": "貯金箱",
+  "ja_status": "pilot",
+  "ja_kana": "ちょきんばこ",
+  "ja_avoid": [
+   "ブタの貯金箱",
+   "豚",
+   "ちょ金箱（交ぜ書き）",
+   "金庫",
+   "バンク"
+  ],
+  "note_ja": "oszczędzanie punktów na cel (wszystkie kanji z 教育漢字: 貯5, 金1, 箱3); rozbicie na końcu: 「貯金箱をわる」 / kana 「ちょきんばこを わる」 (割る = 6. klasa, ale czasownik prościej kaną: 「わる」 w obu wariantach); 「ポイントを入れる」/「出す」"
  },
  "reward": {
   "pl": "nagroda",
@@ -1365,7 +1480,18 @@
    "prenda",
    "galardão"
   ],
-  "note_pt": "termo e títulos „Recompensas”; separador (max 10) = „Mimos” (Recompensas 11 car.; prémio/prêmio com acento diferente); comprada com pontos"
+  "note_pt": "termo e títulos „Recompensas”; separador (max 10) = „Mimos” (Recompensas 11 car.; prémio/prêmio com acento diferente); comprada com pontos",
+  "ja": "ごほうび",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "ご褒美",
+   "報酬",
+   "賞品",
+   "リワード",
+   "景品",
+   "プレゼント（jako termin）"
+  ],
+  "note_ja": "zawsze kaną – także u rodzica (褒 poza 教育漢字 i sztywne w kanji); nagroda ustalona przez rodzinę, „kupowana” za punkty: 「ごほうびと交換」/ kana 「ごほうびと こうかん」; licznik {count}個 / {count}こ"
  },
  "shop": {
   "pl": "sklep / sklepik",
@@ -1499,7 +1625,17 @@
    "shop",
    "mercado"
   ],
-  "note_pt": "separador „Loja”; só com pontos, nunca com dinheiro de verdade"
+  "note_pt": "separador „Loja”; só com pontos, nunca com dinheiro de verdade",
+  "ja": "ショップ",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "ストア（= sklep z aplikacjami）",
+   "売店",
+   "お店（jako zakładka）",
+   "マーケット",
+   "購入（w tekstach dziecka）"
+  ],
+  "note_ja": "wymiana punktów na nagrody i naklejki, bez prawdziwych pieniędzy; zakładka 「ショップ」 (W=4); czasownik dla dziecka 「交換する」/「こうかんする」 albo 「ゲット」, nie 「買う」 tam, gdzie mogłoby sugerować pieniądze (w sklepie Google: „ポイントで交換、お金は使いません”)"
  },
  "streak": {
   "pl": "seria",
@@ -1622,7 +1758,17 @@
    "ofensiva",
    "combo"
   ],
-  "note_pt": "dias seguidos („sequência de 7 dias”, „7 dias seguidos”); NUNCA para schedule"
+  "note_pt": "dias seguidos („sequência de 7 dias”, „7 dias seguidos”); NUNCA para schedule",
+  "ja": "連続記録",
+  "ja_status": "pilot",
+  "ja_kana": "れんぞく きろく",
+  "ja_avoid": [
+   "ストリーク",
+   "コンボ",
+   "繰り返し（= schedule）",
+   "シリーズ"
+  ],
+  "note_ja": "dni z rzędu, jak Duolingo JP: pełnie 「連続記録」, krótko 「{count}日連続」 (kana 「{count}日 れんぞく」 – 日 zostaje kanji po liczbie); 連4, 続4, 記2, 録4; NIGDY dla schedule"
  },
  "bonus": {
   "pl": "bonus / premia",
@@ -1729,7 +1875,15 @@
    "prémio (= reward)",
    "gratificação"
   ],
-  "note_pt": "substantivo: „um extra de {points} pts”, chip „+{points} pts extra”; bónus/bônus com acento diferente em PT e BR"
+  "note_pt": "substantivo: „um extra de {points} pts”, chip „+{points} pts extra”; bónus/bônus com acento diferente em PT e BR",
+  "ja": "ボーナス",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "特典",
+   "おまけ（jako termin）",
+   "プレミアム"
+  ],
+  "note_ja": "「ボーナス +{points}ポイント」; rodzic: 「ボーナスを あげる」 → text 「ボーナスをあげる」"
  },
  "theme": {
   "pl": "motyw",
@@ -1849,7 +2003,16 @@
    "skin",
    "visual (como termo)"
   ],
-  "note_pt": "como Android („Tema escuro”); 25 temas"
+  "note_pt": "como Android („Tema escuro”); 25 temas",
+  "ja": "テーマ",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "着せかえ",
+   "スキン",
+   "デザイン（jako termin）",
+   "モチーフ"
+  ],
+  "note_ja": "wygląd aplikacji, jak Android JP 「テーマ」; 「25種類のテーマ」 (rodzic) / dziecko 「テーマを えらぼう」"
  },
  "avatar": {
   "pl": "awatar",
@@ -1948,7 +2111,15 @@
   "pt_avoid": [
    "foto de perfil (fora do sentido de foto)"
   ],
-  "note_pt": "masculino: avatar comum/raro"
+  "note_pt": "masculino: avatar comum/raro",
+  "ja": "アバター",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "キャラ（jako termin）",
+   "アイコン（= ikona zadania）",
+   "プロフィール画像"
+  ],
+  "note_ja": "licznik {count}個 / {count}こ; 「アバターを かえる」"
  },
  "frame": {
   "pl": "ramka",
@@ -2059,7 +2230,16 @@
    "contorno",
    "quadro"
   ],
-  "note_pt": "moldura do avatar; FEMININO: „moldura rara”, „moldura lendária”"
+  "note_pt": "moldura do avatar; FEMININO: „moldura rara”, „moldura lendária”",
+  "ja": "フレーム",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "枠",
+   "わく",
+   "額縁",
+   "ふち"
+  ],
+  "note_ja": "ozdobna ramka wokół awatara (枠 poza 教育漢字 → フレーム); nazwy w katalogu z prefiksem 「フレーム：…」 (dwukropek pełnej szerokości)"
  },
  "rarity_common": {
   "pl": "zwykła",
@@ -2173,7 +2353,16 @@
    "básico",
    "vulgar"
   ],
-  "note_pt": "como nos jogos: comum / raro / lendário; concorda: „sticker comum”, pl. „comuns”"
+  "note_pt": "como nos jogos: comum / raro / lendário; concorda: „sticker comum”, pl. „comuns”",
+  "ja": "ノーマル",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "ふつう",
+   "普通",
+   "コモン",
+   "N（samo）"
+  ],
+  "note_ja": "konwencja japońskich gier: ノーマル／レア／レジェンド; bez kanji (普 poza 教育漢字), bez rodzaju; chip i cena tak samo"
  },
  "rarity_rare": {
   "pl": "rzadka",
@@ -2271,7 +2460,16 @@
    "escasso",
    "pouco comum (como etiqueta)"
   ],
-  "note_pt": "„sticker raro”, „moldura rara”; concordância de género/número"
+  "note_pt": "„sticker raro”, „moldura rara”; concordância de género/número",
+  "ja": "レア",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "めずらしい（jako chip）",
+   "珍しい",
+   "R（samo）",
+   "スーパーレア（chyba że osobna kategoria）"
+  ],
+  "note_ja": "「レア」 W=2; 「レアシール」 bez spacji"
  },
  "rarity_legendary": {
   "pl": "legendarna",
@@ -2364,7 +2562,17 @@
    "épico",
    "mítico"
   ],
-  "note_pt": "„sticker lendário”, „moldura lendária”"
+  "note_pt": "„sticker lendário”, „moldura lendária”",
+  "ja": "レジェンド",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "伝説",
+   "でんせつ",
+   "レジェンダリー",
+   "LR",
+   "SSR"
+  ],
+  "note_ja": "「レジェンド」 W=5 – sprawdzić max chipów (max 12 → ≤6 ✓); bez 伝説 (説 OK w 教育漢字, ale gry używają レジェンド)"
  },
  "family": {
   "pl": "rodzina",
@@ -2459,7 +2667,16 @@
    "sobrenome",
    "clã"
   ],
-  "note_pt": "„nome da família” = nome na app; „apelido” = sobrenome (PT) / alcunha (BR) – nunca"
+  "note_pt": "„nome da família” = nome na app; „apelido” = sobrenome (PT) / alcunha (BR) – nunca",
+  "ja": "家族",
+  "ja_status": "pilot",
+  "ja_kana": "かぞく",
+  "ja_avoid": [
+   "ファミリー（jako termin）",
+   "一家",
+   "世帯（poza tekstami prawnymi）"
+  ],
+  "note_ja": "家2, 族3; 「家族の名前」 (nazwa rodziny), 「家族：{family_name}」 – nie doklejać 家 do zmiennej; w sklepie 「家族で」"
  },
  "home": {
   "pl": "dom",
@@ -2577,7 +2794,16 @@
    "andar",
    "moradia"
   ],
-  "note_pt": "„na casa da mãe”, „na casa do pai”, „duas casas”; „lar” lembra tarefas domésticas"
+  "note_pt": "„na casa da mãe”, „na casa do pai”, „duas casas”; „lar” lembra tarefas domésticas",
+  "ja": "おうち",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "家庭",
+   "ハウス",
+   "世帯",
+   "住所"
+  ],
+  "note_ja": "dziecko może należeć do kilku domów: 「ママのおうち／パパのおうち」 (kana 「ママの おうち」); ciepłe 「おうち」 we wszystkich trybach dziecka i w etykietach rodzica związanych z domami; w zdaniach rodzica dopuszczalne 「家」 (いえ): 「2つの家で暮らす家族」"
  },
  "parent": {
   "pl": "rodzic",
@@ -2688,7 +2914,19 @@
    "encarregado de educação",
    "tutor (fora de textos legais)"
   ],
-  "note_pt": "sing. sem forma neutra: à criança „a mãe ou o pai”, nas definições „pai ou mãe” ou „adulto”; pl. „pais”; legal: „titular das responsabilidades parentais”"
+  "note_pt": "sing. sem forma neutra: à criança „a mãe ou o pai”, nas definições „pai ou mãe” ou „adulto”; pl. „pais”; legal: „titular das responsabilidades parentais”",
+  "ja": "保護者",
+  "ja_status": "pilot",
+  "ja_kana": "おうちの ひと",
+  "ja_child": "おうちの人",
+  "ja_avoid": [
+   "親（w tekstach dziecka）",
+   "両親（gdy chodzi o jednego）",
+   "ペアレント",
+   "父母",
+   "お母さん（jako ogólny termin）"
+  ],
+  "note_ja": "rodzic/prawo: 保護者 (prawnie 法定代理人 – tylko w polityce); DO DZIECKA: 「おうちの人」 (kana 「おうちの ひと」) albo 「ママかパパ」 – standard japońskich materiałów szkolnych, bez płci i roli; przycisk dziecka „Mam kod od rodzica”: 「おうちの人のコード」 (propozycja)"
  },
  "adult": {
   "pl": "dorosły",
@@ -2796,7 +3034,16 @@
    "os grandes",
    "maior de idade (fora de textos legais)"
   ],
-  "note_pt": "à criança (grown-up): „um adulto da família”, „a mãe, o pai ou outro adulto”"
+  "note_pt": "à criança (grown-up): „um adulto da família”, „a mãe, o pai ou outro adulto”",
+  "ja": "大人",
+  "ja_status": "pilot",
+  "ja_kana": "おとな",
+  "ja_avoid": [
+   "成人",
+   "アダルト",
+   "おとなの方"
+  ],
+  "note_ja": "dorosły członek rodziny (nie tylko rodzic); dziecko: text 「大人」 (大1, 人1; czytanie おとな – jednoznaczne) / kana 「おとな」, często lepiej 「おうちの人」; rodzic: 「保護者やほかの大人」"
  },
  "child": {
   "pl": "dziecko",
@@ -2929,7 +3176,18 @@
    "menin@",
    "criançx"
   ],
-  "note_pt": "pl. „crianças” (feminino para ambos os sexos – sem problema de género); separador „Crianças”; „filho/filha” só na relação"
+  "note_pt": "pl. „crianças” (feminino para ambos os sexos – sem problema de género); separador „Crianças”; „filho/filha” só na relação",
+  "ja": "子ども",
+  "ja_status": "pilot",
+  "ja_kana": "こども",
+  "ja_avoid": [
+   "子供（mieszamy nie – jedna pisownia）",
+   "キッズ（w UI）",
+   "ガキ",
+   "お子さま（tylko public/mail: dopuszczalne grzecznie）",
+   "児童"
+  ],
+  "note_ja": "pisownia 子ども (jak こども家庭庁, materiały szkolne); w polityce prywatności i mailach do rodzica grzecznie 「お子さま」; licznik {count}人 (kanji zostaje też w kana)"
  },
  "today": {
   "pl": "Dziś",
@@ -3032,7 +3290,16 @@
    "Hoje em dia",
    "Resumo do dia"
   ],
-  "note_pt": "separador e ecrã principal"
+  "note_pt": "separador e ecrã principal",
+  "ja": "今日",
+  "ja_status": "pilot",
+  "ja_kana": "きょう",
+  "ja_avoid": [
+   "本日（w UI）",
+   "こんにち",
+   "トゥデイ"
+  ],
+  "note_ja": "zakładka/ekran 「今日」 (W=2), kana 「きょう」 (W=3); 今2, 日1; czytanie zawsze きょう"
  },
  "invite_code": {
   "pl": "kod",
@@ -3145,7 +3412,17 @@
    "senha",
    "palavra-passe"
   ],
-  "note_pt": "código de 6 dígitos ou código QR"
+  "note_pt": "código de 6 dígitos ou código QR",
+  "ja": "コード",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "パスワード",
+   "PIN",
+   "暗証番号",
+   "招待状",
+   "キー"
+  ],
+  "note_ja": "jednorazowy kod: 「6けたのコード」 (dziecko; 桁 poza 教育漢字), 「6桁のコード」 (rodzic), 「QRコード」; przycisk dziecka 「おうちの人のコード」"
  },
  "device": {
   "pl": "urządzenie",
@@ -3266,7 +3543,16 @@
    "aparelho",
    "device"
   ],
-  "note_pt": "à criança „telefone” / „tablet”; telemóvel (PT) e celular (BR) regionais"
+  "note_pt": "à criança „telefone” / „tablet”; telemóvel (PT) e celular (BR) regionais",
+  "ja": "デバイス",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "装置",
+   "機器",
+   "端末（jako termin; dopuszczalne w tekstach prawnych）",
+   "ガジェット"
+  ],
+  "note_ja": "jak Google JP 「デバイス」; dziecko: konkretnie 「スマホ」/「タブレット」 (np. 「このスマホ」); licznik {count}台 (rodzic)"
  },
  "profile": {
   "pl": "profil",
@@ -3339,7 +3625,14 @@
   "pt_avoid": [
    "conta (outro termo)"
   ],
-  "note_pt": "masculino"
+  "note_pt": "masculino",
+  "ja": "プロフィール",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "プロファイル",
+   "個人ページ"
+  ],
+  "note_ja": "「プロフィール」 W=6 – w zakładkach dziecka (max 10 → ≤5) użyć 「マイページ」; w nagłówkach i tekstach 「プロフィール」"
  },
  "collection": {
   "pl": "kolekcja",
@@ -3426,7 +3719,15 @@
    "colecta",
    "coleta"
   ],
-  "note_pt": "„a coleção” (AO90, igual em PT e BR)"
+  "note_pt": "„a coleção” (AO90, igual em PT e BR)",
+  "ja": "コレクション",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "収集",
+   "しゅうしゅう",
+   "アーカイブ"
+  ],
+  "note_ja": "「シールの コレクション」 (kana) / 「シールのコレクション」; postęp 「{owned}／{total}」"
  },
  "pass_late": {
   "pl": "zaliczyć / Zalicz",
@@ -3553,7 +3854,17 @@
    "contar (como botão)",
    "passar"
   ],
-  "note_pt": "pedido fora de prazo: „Aceitar”, „Aceitar por {points} pts”; PROPOSITADAMENTE diferente de approve; particípio difere (PT aceite / BR aceita) – nos estados evitar o particípio"
+  "note_pt": "pedido fora de prazo: „Aceitar”, „Aceitar por {points} pts”; PROPOSITADAMENTE diferente de approve; particípio difere (PT aceite / BR aceita) – nos estados evitar o particípio",
+  "ja": "受け付ける",
+  "ja_status": "pilot",
+  "ja_kana": "うけつける",
+  "ja_avoid": [
+   "承認する（= approve）",
+   "OKにする",
+   "合格",
+   "許す"
+  ],
+  "note_ja": "przyjęcie zgłoszenia po terminie – CELOWO inne niż approve: przycisk 「受け付ける」 (W=5, max 10 ✓), 「{points}ptで受け付ける」, stan 「受付済み」; tylko rodzic; dziecko widzi 「OK！」 / 「おくれても OK！」"
  },
  "template_list": {
   "pl": "menu (lista szablonów misji)",
@@ -3674,7 +3985,16 @@
    "catálogo",
    "modelos (como nome do separador)"
   ],
-  "note_pt": "separador dos pais com modelos de missões"
+  "note_pt": "separador dos pais com modelos de missões",
+  "ja": "ミッション",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "メニュー",
+   "テンプレート一覧（jako zakładka）",
+   "カタログ",
+   "リスト"
+  ],
+  "note_ja": "zakładka rodzica z szablonami (W=5); pojedynczy szablon 「テンプレート」; 「テンプレートから追加」"
  },
  "schedule": {
   "pl": "seria (powtarzanie zadania)",
@@ -3796,7 +4116,18 @@
    "calendário (como termo principal)",
    "horário"
   ],
-  "note_pt": "atribuição cíclica: „Parar de repetir”, „repetições ativas”, „Mudar a repetição (a partir de amanhã)”; NÃO streak"
+  "note_pt": "atribuição cíclica: „Parar de repetir”, „repetições ativas”, „Mudar a repetição (a partir de amanhã)”; NÃO streak",
+  "ja": "繰り返し",
+  "ja_status": "pilot",
+  "ja_kana": "くりかえし",
+  "ja_child": "くり返し",
+  "ja_avoid": [
+   "連続（= streak）",
+   "スケジュール（jako termin）",
+   "シリーズ",
+   "定期便"
+  ],
+  "note_ja": "cykliczne przypisanie misji; rodzic: 「繰り返し」 (常用), 「毎週月曜に繰り返す」, 「繰り返しをやめる」; dziecko wariant 漢字: 「くり返し」 (繰 poza 教育漢字 – utrwalony zapis mieszany), kana 「くりかえし」; NIGDY streak"
  },
  "shield": {
   "pl": "tarcza",
@@ -3898,7 +4229,17 @@
    "proteção (como termo)",
    "protetor"
   ],
-  "note_pt": "„O escudo salvou a sequência!”"
+  "note_pt": "„O escudo salvou a sequência!”",
+  "ja": "たて",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "シールド（myli się z シール）",
+   "盾（w tekstach dziecka）",
+   "バリア",
+   "ガード",
+   "まもり"
+  ],
+  "note_ja": "chroni serię: 「たてが連続記録を守ったよ！」 / kana 「たてが れんぞく きろくを まもったよ！」; dziecko zawsze kaną (盾 poza 教育漢字); rodzic: 「盾」 dopuszczalne, ale spójniej też 「たて」"
  },
  "_forbidden": {
   "en": [
@@ -4145,6 +4486,36 @@
    "\\brapariga\\b",
    "\\bputos?\\b",
    "\\bbichas?\\b"
+  ],
+  "ja": [
+   "家事",
+   "雑用",
+   "(?<!法的)(?<!法令上の)義務",
+   "ぎむ",
+   "仕事",
+   "しごと",
+   "宿題",
+   "しゅくだい",
+   "ざつよう",
+   "用事",
+   "ようじ",
+   "当番",
+   "とうばん",
+   "ノルマ",
+   "任務",
+   "課題",
+   "タスク",
+   "手伝わせ",
+   "てつだわせ",
+   "しなさい",
+   "ステッカー",
+   "ストリーク",
+   "ブースター",
+   "リワード",
+   "ガチャ",
+   "あなた",
+   "貴方",
+   "シールド"
   ]
  }
 }

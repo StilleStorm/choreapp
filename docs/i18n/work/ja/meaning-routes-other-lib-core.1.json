@@ -1,0 +1,11 @@
+{
+ "login.reset_hint": {"decision": "fix", "text": "パスワードを忘れた場合は、変更用のコードがメールで届きます。または、家族の管理者に「設定」で再設定コードを出してもらい、「おうちの人のコード」から入力することもできます。", "reason": "Propozycja zamienia obietnicę „kod przyjdzie” na „możesz otrzymać” (受け取れます); zachowano 届きます, resztę (kontekst „jeśli zapomniałeś”, または, cytaty 「設定」/「おうちの人のコード」) przejęto."},
+ "register.privacy_consent": {"decision": "use_naturalness", "reason": "Zakres bez zmian: potwierdzenie zapoznania się z polityką (nie zgoda na przetwarzanie); みなされます oddaje „potwierdzasz”. Brak 同意."},
+ "forgot.code_sent": {"decision": "use_naturalness", "reason": "Sens ten sam („jeśli {email} ma konto”), <b>{email}</b> zachowane."},
+ "update.permission_body": {"decision": "use_naturalness", "reason": "Tylko szyk; proposed_kana zgodne z proposed, nazwa przełącznika bez zmian."},
+ "err.too_many_attempts": {"decision": "use_naturalness", "reason": "Dopowiada „prób” – zgodne z pl „Za dużo prób”; kana zgodne."},
+ "err.admin_must_delete_family": {"decision": "use_naturalness", "reason": "引き継ぐ = przekazać rolę; sens ten sam (uwaga: przyciski UI mają 「管理者の役割を渡す」/「管理者を渡す」 – różnica słownictwa, nie sensu)."},
+ "err.future_task": {"decision": "use_naturalness", "reason": "Sens ten sam (dzisiejsze i zaległe); kana zgodne."},
+ "updater_err.network": {"decision": "use_naturalness", "reason": "たしかめて = „sprawdź”; sens ten sam; kana zgodne."},
+ "updater_err.unknown": {"decision": "use_naturalness", "reason": "Sens ten sam („coś nie poszło z aktualizacją”); kana zgodne."}
+}

@@ -1,0 +1,8 @@
+{
+ "busy_duck.loading_sr": {"decision": "keep_translator", "reason": "propozycja 読み込み中… zawiera 込 spoza 教育漢字 (who both); 読みこみ中 to zakazany zapis mieszany; ロード中… oddaje sens „Trwa ładowanie”"},
+ "piggy_tile.intro": {"decision": "use_naturalness", "reason": "sens zachowany: odkładaj punkty na to, co chcesz, i dostaniesz bonus; tylko kana i znane kanji, para text/kana zgodna"},
+ "task_form.who_label": {"decision": "use_naturalness", "reason": "対象の子ども = dziecko, którego dotyczy misja; sens „Kto” zachowany, spójne z for_whom_label"},
+ "invite_sheet.hint_join_parent": {"decision": "fix", "text": "もう1人の保護者は「2人目の保護者：コードで参加」を選び、メールアドレスとパスワードを設定します。", "reason": "cytowany przycisk musi być identyczny z welcome.second_parent_button (tr-routes-other-lib-core.1: 「2人目の保護者：コードで参加」), a nie 「…として参加」"},
+ "occurrence_sheet.template_link": {"decision": "fix", "text": "ミッションのテンプレート", "reason": "pl „Szablon w menu zadań” – zgubiona lokalizacja „w menu zadań”; wersja mieści się w max 28 (W=12)"},
+ "recurrence_fields.interval_label": {"decision": "fix", "text": "何週間ごと", "reason": "pl „Co ile tygodni” – w 繰り返す間隔 zgubione „tygodni”; spójne z opcjami {count}週間ごと"}
+}

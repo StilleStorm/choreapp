@@ -1,0 +1,52 @@
+{
+ "parent_today.less_question": {
+  "verdict": "change",
+  "proposed": "このミッションは{points}ポイントです。何ポイントにしますか？",
+  "reason": "情報→質問の順が自然（質問を先に置くのは翻訳調）"
+ },
+ "parent_task.active_series_heading": {
+  "verdict": "change",
+  "proposed": "進行中の繰り返し",
+  "reason": "「実行中」はプログラム処理の語感。予定の繰り返しには「進行中」"
+ },
+ "parent_task.apply_to_series_question": {
+  "verdict": "change",
+  "proposed": "進行中の繰り返しも明日から変更しますか？",
+  "reason": "見出しと統一（実行中→進行中）"
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "verdict": "change",
+  "proposed": "通知オフの開始時刻と終了時刻は、別の時刻にしてください。",
+  "reason": "「時刻を別にする」は不自然"
+ },
+ "parent_settings.transfer_admin_button": {
+  "verdict": "change",
+  "proposed": "管理者の役割を渡す",
+  "reason": "「管理者を渡す」は人を渡すように読める; W=9 ≤10"
+ },
+ "parent_settings.support_sub": {
+  "verdict": "change",
+  "proposed": "無料・広告なし",
+  "reason": "補足キャプションは体言止めが自然; 「無料で、」は文として中途半端"
+ },
+ "parent_settings.others_edit_by_admin": {
+  "verdict": "change",
+  "proposed": "ほかの大人のプロフィールは、家族の管理者だけが変更できます。",
+  "reason": "権限の説明なので「〜だけが変更できます」が自然"
+ },
+ "parent_settings.transfer_admin_warning": {
+  "verdict": "change",
+  "proposed": "今後は{name}が、家族の設定の変更・大人の管理・メンバーの削除を行います。自分は一般の保護者になり、自分では元に戻せません。",
+  "reason": "「〜を行うようになります」が硬く翻訳調; 列挙は・で"
+ },
+ "parent_settings.type_family_name_label": {
+  "verdict": "change",
+  "proposed": "確認のため、家族の名前「{family_name}」を入力してください",
+  "reason": "「入力してください：名前」は直訳的; 入力内容は「」で示すのが日本語の慣例"
+ },
+ "parent_rewards.delivered_button": {
+  "verdict": "change",
+  "proposed": "渡し済みにする",
+  "reason": "保護者のボタンは辞書形/名詞形（カード規則）; 状態「渡し済み」・トーストと統一; W=7 ≤8"
+ }
+}

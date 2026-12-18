@@ -26,3 +26,11 @@
 - Do sprawdzenia przy wdrożeniu: „Udfordringer” (12 znaków) pod ikoną; U+202F w launcherze; przed każdą falą kolizje w sklepie danego kraju i znaki towarowe.
 
 - 15.12.2026 (po południu): sv i nb – okrzyk dziecka zamiast „Uppdrag”/„Oppdrag” (to samo słowo co termin „misja”); decyzja Studio Managera z upoważnienia Pjotera, po sprawdzeniu przez dział (decisions.md). „Uppdrag”/„Oppdrag” wracają do roli terminu „misja”.
+
+## Japoński (fala 4) – PROPOZYCJA, czeka na zatwierdzenie Pjotera (18.12.2026)
+| Język | Fala | Tytuł w sklepie | Nazwa pod ikoną |
+|---|---|---|---|
+| japoński | 4 | できた！ミッションとシール | できた！ |
+
+- Kandydatury, uzasadnienie i sprawdzenie kolizji: `work/ja/names-proposal.md` (zapas: 「やったね！」). Do sprawdzenia ręcznie przed publikacją: Google Play JP i baza znaków towarowych J-PlatPat.
+- Tłumaczenia używają `{app_name}`, więc zmiana nazwy dotyka tylko `app.name`, `store.title` i tekstów sklepu.

@@ -15,9 +15,11 @@ Wejście do procesu: skill `/teksty` (`.claude/skills/teksty/SKILL.md`). Role: `
 | `decisions.md` | dziennik rozstrzygnięć arbitra i ważnych decyzji redakcyjnych |
 | `source/*.json` | polskie teksty źródłowe z kontekstem (format: `source/SPEC.md`) |
 | `translations/<kod>/*.json` | gotowe tłumaczenia, ten sam podział na pliki i te same klucze co `source/` |
+| `lang/ja-kanji.json` | listy kanji według klas (教育漢字, 常用漢字) do kontroli skryptem |
+| `../../scripts/i18n_tools.py` | narzędzia redaktora: `split` (partie), `blind` (plik na ślepo), `merge` (scalenie przeglądów), `check` (kontrola) |
 | `work/<kod>/` | robocze wyniki przeglądów (można usuwać po zamknięciu fali) |
 
-Języki i fale (decyzja Pjotera 15.12.2026): pl (źródło); fala 1: en, de, uk, es, fr; fala 2: cs, sk, lt, nb, sv, da, fi; fala 3: it, pt, nl. Białoruski i rosyjski: nie.
+Języki i fale (decyzja Pjotera 15.12.2026): pl (źródło); fala 1: en, de, uk, es, fr; fala 2: cs, sk, lt, nb, sv, da, fi; fala 3: it, pt, nl; fala 4 (18.12.2026): ja. Białoruski i rosyjski: nie.
 
 ## Proces (każdy nowy lub zmieniony tekst)
 1. **Źródło (redaktor):** tekst polski ma wpis w `source/` z `who`, `where`, `max`, `vars`, `plural` (format SPEC.md). Zmiana pl = zmiana wpisu; klucze się nie zmieniają, tylko dodają.
@@ -33,6 +35,9 @@ Tryby:
 - **fala / duża zmiana:** tłumacz, recenzent naturalności i recenzent znaczenia osobno dla każdego języka (duże pliki dzielone na partie).
 
 Nazwy naklejek, awatarów, ramek, albumów i paczek (`source/catalog.json`) przechodzą tę samą ścieżkę; to krótkie nazwy, często z grą słów – tłumacz może zastąpić grę słów inną, naturalną w danym języku.
+
+## Japoński – dwa zapisy
+Wpisy `who: child` / `both` (oraz `task_icon.*`) mają w `translations/ja/` dwa pola: `text` (zapis 漢字, tylko kanji szkoły podstawowej) i `kana` (zapis かな ze spacjami między frazami) – to samo zdanie, słowo w słowo. Aplikacja da dziecku trzy tryby pisma: かな, 漢字＋ふりがな (furigana generowana w kodzie z pary), 漢字; rodzic zawsze widzi `text`. Szczegóły i reguła długości: `lang/ja.md`. Recenzent zmieniający taki wpis podaje oba zapisy (`proposed` + `proposed_kana`; `text` + `kana`). Polecenia dla ról w tej fali: `work/ja/BRIEF-*.md`.
 
 ## Zasady nadrzędne
 - Polski jest źródłem prawdy co do **treści i obietnic**; język docelowy decyduje o **formie**.

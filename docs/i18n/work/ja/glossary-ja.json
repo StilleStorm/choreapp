@@ -1,0 +1,409 @@
+{
+ "terms": {
+  "task": {
+   "t": "ミッション",
+   "avoid": [
+    "タスク",
+    "家事",
+    "お手伝い（jako termin）",
+    "おてつだい（jako termin）",
+    "仕事",
+    "宿題",
+    "課題",
+    "任務",
+    "用事",
+    "当番",
+    "やること（jako termin）",
+    "クエスト"
+   ],
+   "note": "główny termin, identyczny we wszystkich trybach (katakana, brak kanji); wykonanie: 「クリア」 (dziecko: 「ミッション クリア！」), rodzic w statusach także 「完了」; licznik: {count}個 / kana {count}こ (rodzic może 「{count}件」); おてつだい tylko opisowo w sklepie – patrz karta"
+  },
+  "mission": {
+   "t": "ミッション",
+   "avoid": [
+    "任務",
+    "課題",
+    "クエスト（jako termin）"
+   ],
+   "note": "identyczne z task (jak it); ton zabawy daje kontekst: 「ミッション クリア！」, 「新しいミッション」/ kana 「あたらしい ミッション」"
+  },
+  "done_button": {
+   "t": "できた！",
+   "avoid": [
+    "完了",
+    "完了しました",
+    "できました！",
+    "終わった！",
+    "おわった！",
+    "やった！（na przycisku）",
+    "クリア",
+    "ぼく できた",
+    "わたし できた"
+   ],
+   "note": "okrzyk dziecka na dużym przycisku: „udało się, zrobiłem/am to sam/a”; bez płci, bez kanji (pole kana zbędne); W=4,0 (max 12 → ≤6); w motywach z max 14 dopuszczalne 「できたよ！」; cytowane jako 「できた！」をおしてね; zgodne z rekomendowaną nazwą aplikacji (propozycja)"
+  },
+  "approve": {
+   "t": "承認する",
+   "child": "OK",
+   "avoid": [
+    "確認する",
+    "OKする（u rodzica）",
+    "許可する",
+    "受け付ける（= pass_late）",
+    "認証"
+   ],
+   "note": "tylko rodzic (承/認 = 6. klasa, brzmi urzędowo dla dziecka): przycisk 「承認する」/「承認」, stan 「承認済み」, toast 「承認しました」; dziecko widzi 「OK！」/「OKが出たよ！」 (kana 「OKが でたよ！」); CELOWO inne niż pass_late"
+  },
+  "reject": {
+   "t": "やり直し",
+   "kana": "やりなおし",
+   "avoid": [
+    "却下",
+    "拒否",
+    "不合格",
+    "ダメ",
+    "差し戻し",
+    "やり直させる",
+    "やりなおしさせる"
+   ],
+   "note": "łagodnie, bez karania: przycisk rodzica 「やり直し」, stan 「やり直し」, wysyłka 「やり直しにする」; dziecko: text 「もう一回やってみよう！」 / kana 「もう いっかい やって みよう！」"
+  },
+  "points": {
+   "t": "ポイント",
+   "avoid": [
+    "点（= oceny szkolne）",
+    "コイン",
+    "お金",
+    "ポイ",
+    "pts",
+    "P（samo）"
+   ],
+   "note": "licznik wbudowany: {count}ポイント; ciasne chipy/ceny: 「{points}pt」 (półszerokie, bez kropki i spacji, jak 楽天ポイント); czasownik 「ためる」 (nie 集める), 「ゲット」 w tekstach dziecka; to nie są prawdziwe pieniądze"
+  },
+  "sticker": {
+   "t": "シール",
+   "avoid": [
+    "ステッカー",
+    "スタンプ",
+    "ワッペン",
+    "カード"
+   ],
+   "note": "jak japońska シール帳 kultura dzieci; licznik: {count}枚 / kana {count}まい (枚 = 6. klasa – OK w wariancie 漢字); 「シールを集める」 OK; NIE myl z シールド (dlatego shield = たて)"
+  },
+  "album": {
+   "t": "シール帳",
+   "kana": "シールちょう",
+   "avoid": [
+    "アルバム（jako termin）",
+    "ブック",
+    "台紙",
+    "コレクションブック"
+   ],
+   "note": "książka na naklejki (シール帳 – popularne słowo dzieci); 帳 = 3. klasa; nazwy albumów z katalogu: 『…』 w zdaniu, sama nazwa bez cudzysłowu; licznik 冊 rzadko potrzebny (lepiej przebudować)"
+  },
+  "pack": {
+   "t": "パック",
+   "avoid": [
+    "ガチャ",
+    "ガチャガチャ",
+    "くじ",
+    "ブースター",
+    "福袋",
+    "袋"
+   ],
+   "note": "paczka losowych naklejek jak パック kart kolekcjonerskich; pełniej 「シールパック」; 「パックを あける！」 (text: 「パックをあける！」 / 「パックを開ける」 rodzic); nagroda za serię, nigdy za pieniądze; licznik {count}個 / {count}こ; NIGDY ガチャ (skojarzenie z płatnym losowaniem)"
+  },
+  "piggy_bank": {
+   "t": "貯金箱",
+   "kana": "ちょきんばこ",
+   "avoid": [
+    "ブタの貯金箱",
+    "豚",
+    "ちょ金箱（交ぜ書き）",
+    "金庫",
+    "バンク"
+   ],
+   "note": "oszczędzanie punktów na cel (wszystkie kanji z 教育漢字: 貯5, 金1, 箱3); rozbicie na końcu: 「貯金箱をわる」 / kana 「ちょきんばこを わる」 (割る = 6. klasa, ale czasownik prościej kaną: 「わる」 w obu wariantach); 「ポイントを入れる」/「出す」"
+  },
+  "reward": {
+   "t": "ごほうび",
+   "avoid": [
+    "ご褒美",
+    "報酬",
+    "賞品",
+    "リワード",
+    "景品",
+    "プレゼント（jako termin）"
+   ],
+   "note": "zawsze kaną – także u rodzica (褒 poza 教育漢字 i sztywne w kanji); nagroda ustalona przez rodzinę, „kupowana” za punkty: 「ごほうびと交換」/ kana 「ごほうびと こうかん」; licznik {count}個 / {count}こ"
+  },
+  "shop": {
+   "t": "ショップ",
+   "avoid": [
+    "ストア（= sklep z aplikacjami）",
+    "売店",
+    "お店（jako zakładka）",
+    "マーケット",
+    "購入（w tekstach dziecka）"
+   ],
+   "note": "wymiana punktów na nagrody i naklejki, bez prawdziwych pieniędzy; zakładka 「ショップ」 (W=4); czasownik dla dziecka 「交換する」/「こうかんする」 albo 「ゲット」, nie 「買う」 tam, gdzie mogłoby sugerować pieniądze (w sklepie Google: „ポイントで交換、お金は使いません”)"
+  },
+  "streak": {
+   "t": "連続記録",
+   "kana": "れんぞく きろく",
+   "avoid": [
+    "ストリーク",
+    "コンボ",
+    "繰り返し（= schedule）",
+    "シリーズ"
+   ],
+   "note": "dni z rzędu, jak Duolingo JP: pełnie 「連続記録」, krótko 「{count}日連続」 (kana 「{count}日 れんぞく」 – 日 zostaje kanji po liczbie); 連4, 続4, 記2, 録4; NIGDY dla schedule"
+  },
+  "bonus": {
+   "t": "ボーナス",
+   "avoid": [
+    "特典",
+    "おまけ（jako termin）",
+    "プレミアム"
+   ],
+   "note": "「ボーナス +{points}ポイント」; rodzic: 「ボーナスを あげる」 → text 「ボーナスをあげる」"
+  },
+  "theme": {
+   "t": "テーマ",
+   "avoid": [
+    "着せかえ",
+    "スキン",
+    "デザイン（jako termin）",
+    "モチーフ"
+   ],
+   "note": "wygląd aplikacji, jak Android JP 「テーマ」; 「25種類のテーマ」 (rodzic) / dziecko 「テーマを えらぼう」"
+  },
+  "avatar": {
+   "t": "アバター",
+   "avoid": [
+    "キャラ（jako termin）",
+    "アイコン（= ikona zadania）",
+    "プロフィール画像"
+   ],
+   "note": "licznik {count}個 / {count}こ; 「アバターを かえる」"
+  },
+  "frame": {
+   "t": "フレーム",
+   "avoid": [
+    "枠",
+    "わく",
+    "額縁",
+    "ふち"
+   ],
+   "note": "ozdobna ramka wokół awatara (枠 poza 教育漢字 → フレーム); nazwy w katalogu z prefiksem 「フレーム：…」 (dwukropek pełnej szerokości)"
+  },
+  "rarity_common": {
+   "t": "ノーマル",
+   "avoid": [
+    "ふつう",
+    "普通",
+    "コモン",
+    "N（samo）"
+   ],
+   "note": "konwencja japońskich gier: ノーマル／レア／レジェンド; bez kanji (普 poza 教育漢字), bez rodzaju; chip i cena tak samo"
+  },
+  "rarity_rare": {
+   "t": "レア",
+   "avoid": [
+    "めずらしい（jako chip）",
+    "珍しい",
+    "R（samo）",
+    "スーパーレア（chyba że osobna kategoria）"
+   ],
+   "note": "「レア」 W=2; 「レアシール」 bez spacji"
+  },
+  "rarity_legendary": {
+   "t": "レジェンド",
+   "avoid": [
+    "伝説",
+    "でんせつ",
+    "レジェンダリー",
+    "LR",
+    "SSR"
+   ],
+   "note": "「レジェンド」 W=5 – sprawdzić max chipów (max 12 → ≤6 ✓); bez 伝説 (説 OK w 教育漢字, ale gry używają レジェンド)"
+  },
+  "family": {
+   "t": "家族",
+   "kana": "かぞく",
+   "avoid": [
+    "ファミリー（jako termin）",
+    "一家",
+    "世帯（poza tekstami prawnymi）"
+   ],
+   "note": "家2, 族3; 「家族の名前」 (nazwa rodziny), 「家族：{family_name}」 – nie doklejać 家 do zmiennej; w sklepie 「家族で」"
+  },
+  "home": {
+   "t": "おうち",
+   "avoid": [
+    "家庭",
+    "ハウス",
+    "世帯",
+    "住所"
+   ],
+   "note": "dziecko może należeć do kilku domów: 「ママのおうち／パパのおうち」 (kana 「ママの おうち」); ciepłe 「おうち」 we wszystkich trybach dziecka i w etykietach rodzica związanych z domami; w zdaniach rodzica dopuszczalne 「家」 (いえ): 「2つの家で暮らす家族」"
+  },
+  "parent": {
+   "t": "保護者",
+   "kana": "おうちの ひと",
+   "child": "おうちの人",
+   "avoid": [
+    "親（w tekstach dziecka）",
+    "両親（gdy chodzi o jednego）",
+    "ペアレント",
+    "父母",
+    "お母さん（jako ogólny termin）"
+   ],
+   "note": "rodzic/prawo: 保護者 (prawnie 法定代理人 – tylko w polityce); DO DZIECKA: 「おうちの人」 (kana 「おうちの ひと」) albo 「ママかパパ」 – standard japońskich materiałów szkolnych, bez płci i roli; przycisk dziecka „Mam kod od rodzica”: 「おうちの人のコード」 (propozycja)"
+  },
+  "adult": {
+   "t": "大人",
+   "kana": "おとな",
+   "avoid": [
+    "成人",
+    "アダルト",
+    "おとなの方"
+   ],
+   "note": "dorosły członek rodziny (nie tylko rodzic); dziecko: text 「大人」 (大1, 人1; czytanie おとな – jednoznaczne) / kana 「おとな」, często lepiej 「おうちの人」; rodzic: 「保護者やほかの大人」"
+  },
+  "child": {
+   "t": "子ども",
+   "kana": "こども",
+   "avoid": [
+    "子供（mieszamy nie – jedna pisownia）",
+    "キッズ（w UI）",
+    "ガキ",
+    "お子さま（tylko public/mail: dopuszczalne grzecznie）",
+    "児童"
+   ],
+   "note": "pisownia 子ども (jak こども家庭庁, materiały szkolne); w polityce prywatności i mailach do rodzica grzecznie 「お子さま」; licznik {count}人 (kanji zostaje też w kana)"
+  },
+  "today": {
+   "t": "今日",
+   "kana": "きょう",
+   "avoid": [
+    "本日（w UI）",
+    "こんにち",
+    "トゥデイ"
+   ],
+   "note": "zakładka/ekran 「今日」 (W=2), kana 「きょう」 (W=3); 今2, 日1; czytanie zawsze きょう"
+  },
+  "invite_code": {
+   "t": "コード",
+   "avoid": [
+    "パスワード",
+    "PIN",
+    "暗証番号",
+    "招待状",
+    "キー"
+   ],
+   "note": "jednorazowy kod: 「6けたのコード」 (dziecko; 桁 poza 教育漢字), 「6桁のコード」 (rodzic), 「QRコード」; przycisk dziecka 「おうちの人のコード」"
+  },
+  "device": {
+   "t": "デバイス",
+   "avoid": [
+    "装置",
+    "機器",
+    "端末（jako termin; dopuszczalne w tekstach prawnych）",
+    "ガジェット"
+   ],
+   "note": "jak Google JP 「デバイス」; dziecko: konkretnie 「スマホ」/「タブレット」 (np. 「このスマホ」); licznik {count}台 (rodzic)"
+  },
+  "profile": {
+   "t": "プロフィール",
+   "avoid": [
+    "プロファイル",
+    "個人ページ"
+   ],
+   "note": "「プロフィール」 W=6 – w zakładkach dziecka (max 10 → ≤5) użyć 「マイページ」; w nagłówkach i tekstach 「プロフィール」"
+  },
+  "collection": {
+   "t": "コレクション",
+   "avoid": [
+    "収集",
+    "しゅうしゅう",
+    "アーカイブ"
+   ],
+   "note": "「シールの コレクション」 (kana) / 「シールのコレクション」; postęp 「{owned}／{total}」"
+  },
+  "pass_late": {
+   "t": "受け付ける",
+   "kana": "うけつける",
+   "avoid": [
+    "承認する（= approve）",
+    "OKにする",
+    "合格",
+    "許す"
+   ],
+   "note": "przyjęcie zgłoszenia po terminie – CELOWO inne niż approve: przycisk 「受け付ける」 (W=5, max 10 ✓), 「{points}ptで受け付ける」, stan 「受付済み」; tylko rodzic; dziecko widzi 「OK！」 / 「おくれても OK！」"
+  },
+  "template_list": {
+   "t": "ミッション",
+   "avoid": [
+    "メニュー",
+    "テンプレート一覧（jako zakładka）",
+    "カタログ",
+    "リスト"
+   ],
+   "note": "zakładka rodzica z szablonami (W=5); pojedynczy szablon 「テンプレート」; 「テンプレートから追加」"
+  },
+  "schedule": {
+   "t": "繰り返し",
+   "kana": "くりかえし",
+   "child": "くり返し",
+   "avoid": [
+    "連続（= streak）",
+    "スケジュール（jako termin）",
+    "シリーズ",
+    "定期便"
+   ],
+   "note": "cykliczne przypisanie misji; rodzic: 「繰り返し」 (常用), 「毎週月曜に繰り返す」, 「繰り返しをやめる」; dziecko wariant 漢字: 「くり返し」 (繰 poza 教育漢字 – utrwalony zapis mieszany), kana 「くりかえし」; NIGDY streak"
+  },
+  "shield": {
+   "t": "たて",
+   "avoid": [
+    "シールド（myli się z シール）",
+    "盾（w tekstach dziecka）",
+    "バリア",
+    "ガード",
+    "まもり"
+   ],
+   "note": "chroni serię: 「たてが連続記録を守ったよ！」 / kana 「たてが れんぞく きろくを まもったよ！」; dziecko zawsze kaną (盾 poza 教育漢字); rodzic: 「盾」 dopuszczalne, ale spójniej też 「たて」"
+  }
+ },
+ "forbidden": [
+  "家事",
+  "雑用",
+  "(?<!法的)(?<!法令上の)義務",
+  "ぎむ",
+  "仕事",
+  "しごと",
+  "宿題",
+  "しゅくだい",
+  "ざつよう",
+  "用事",
+  "ようじ",
+  "当番",
+  "とうばん",
+  "ノルマ",
+  "任務",
+  "課題",
+  "タスク",
+  "手伝わせ",
+  "てつだわせ",
+  "しなさい",
+  "ステッカー",
+  "ストリーク",
+  "ブースター",
+  "リワード",
+  "ガチャ",
+  "あなた",
+  "貴方",
+  "シールド"
+ ]
+}
