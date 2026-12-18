@@ -8,7 +8,7 @@ Japoński różni się od 15 dotychczasowych języków w trzech miejscach, któr
 - **Jeden tekst dla Japonii** (karta sklepu ja-JP). Standardowy japoński (共通語), bez dialektu (関西弁 itp.) i bez slangu internetowego.
 - Waluta jen – kwot unikać; w przykładach 10 zł ≈ **300円** (w tekście „300円”, kwota z Intl). Daty, liczby, dni tygodnia wyłącznie przez Intl (`ja-JP`).
 - Mama/tata: do dziecka **ママ / パパ** (najczęstsze w rodzinach z dziećmi 5–12; お母さん/お父さん też naturalne, ale dłuższe). W tekstach o „rodzicu” ogólnie: patrz glosariusz `parent` (dziecko: **おうちの人**, rodzic/prawo: **保護者**).
-- **Nazwa aplikacji: propozycja, czeka na zatwierdzenie** (`work/ja/names-proposal.md`). Rekomendacja: pod ikoną **「できた！」**, w sklepie **「できた！ミッションとシール」**. Konwencja `{app_name}` – sekcja „Nazwa aplikacji w zdaniu”.
+- **Nazwa aplikacji (zatwierdzona 18.12.2026):** pod ikoną **「できた！」**, w sklepie **「できた！ミッションとシール」** (`names.md`; kandydatury: `work/ja/names-proposal.md`). Konwencja `{app_name}` – sekcja „Nazwa aplikacji w zdaniu”.
 
 ## Forma zwracania się (rejestr)
 | who | Rejestr | Przykład |
