@@ -1,0 +1,46 @@
+{
+ "sk": {
+  "verdict": "change",
+  "text": "Čaká na kontrolu: {parent}",
+  "alternatives": ["Skontroluje: {parent}"],
+  "example": "Čaká na kontrolu: Mama a Ocko",
+  "gloss_pl": "Czeka na kontrolę: Mama i Tatuś",
+  "reason": "Po „Čaká na” imię musi być w bierniku (Mamu a Ocka); po dwukropku stoi mianownik. Brzmienie takie samo jak w statusie rodzica („Čaká na kontrolu”). 29 znaków."
+ },
+ "da": {
+  "verdict": "change",
+  "text": "Skal tjekkes af {parent}",
+  "alternatives": ["Venter på {parent}"],
+  "example": "Skal tjekkes af Mor og Far",
+  "gloss_pl": "Ma zostać sprawdzone przez Mamę i Tatę",
+  "reason": "40 znaków się zawijało. Duński nie odmienia imion, więc „af” + imię jest poprawne. Brzmienie takie samo jak w statusie „Skal tjekkes” w innych miejscach. 26 znaków."
+ },
+ "nl": {
+  "verdict": "change",
+  "text": "Wacht op {parent}",
+  "alternatives": ["Wacht op goedkeuring van {parent}"],
+  "example": "Wacht op Mama en Papa",
+  "gloss_pl": "Czeka na Mamę i Tatę",
+  "reason": "34 znaki szerokimi literami się zawijały. Niderlandzki nie odmienia imion. 21 znaków, to samo ujęcie co de/nb/sv. Alternatywa ma 38 znaków, za długa."
+ },
+ "lt": {
+  "verdict": "change",
+  "text": "Patikrins {parent}",
+  "alternatives": ["Laukia patikrinimo: {parent}"],
+  "example": "Patikrins Mama ir Tėtis",
+  "gloss_pl": "Sprawdzi/sprawdzą Mama i Tata",
+  "reason": "36 znaków, ponad budżet. Imiona są podmiotem, czyli w mianowniku, a „patikrins” ma tę samą formę dla jednej i dwóch osób. 23 znaki. Alternatywa (34) zgadza się z „Laukia patikrinimo” u rodzica, ale może się zawinąć."
+ },
+ "en": {"verdict": "ok", "reason": "Angielski nie odmienia imion; 32 znaki mieszczą się na emulatorze."},
+ "de": {"verdict": "ok", "reason": "„Wartet auf Mama und Papa” jest poprawne (imion się nie odmienia), 24 znaki."},
+ "uk": {"verdict": "ok", "reason": "Po dwukropku mianownik, 31 znaków, na granicy budżetu (cyrylica ma podobną szerokość)."},
+ "es": {"verdict": "ok", "reason": "„Esperando a Mamá y Papá” jest poprawne, 23 znaki."},
+ "fr": {"verdict": "ok", "reason": "„En attente de Maman et Papa” jest poprawne, 27 znaków."},
+ "cs": {"verdict": "ok", "reason": "Po dwukropku mianownik, 29 znaków."},
+ "nb": {"verdict": "ok", "reason": "„Venter på Mamma og Pappa” jest poprawne (imion się nie odmienia), 24 znaki."},
+ "sv": {"verdict": "ok", "reason": "„Väntar på Mamma och Pappa” jest poprawne, 25 znaków."},
+ "fi": {"verdict": "ok", "reason": "Po dwukropku mianownik (unika partitiwu imion), 32 znaki, tyle co en, które się mieści. Do sprawdzenia na emulatorze."},
+ "it": {"verdict": "ok", "reason": "„In attesa di Mamma e Papà” jest poprawne, 25 znaków."},
+ "pt": {"verdict": "ok", "reason": "„Aguarda Mãe e Pai” jest gramatyczne i krótkie (17); brak rodzajników przy imionach to kwestia stylu, nie błąd."},
+ "ja": {"verdict": "ok", "reason": "„ママ、パパのOK待ち”: partykuła の po imieniu jest poprawna, imion się nie odmienia, tekst bardzo krótki."}
+}

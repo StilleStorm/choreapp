@@ -1,0 +1,25 @@
+ORDER FOR THE MEANING REVIEWER — tester sign-up web page (job website-signup-2026-12-19)
+
+W = /home/stillestorm/Dev/ChoreApp/docs/i18n/work/website-signup-2026-12-19
+
+This job's source is a nested JSON web page, not docs/i18n/source/. Keys are written flattened: hero.chips[1], features.items.missions.d, how.steps[0].t, reqs.items[2].
+
+READ per language <code>:
+- Polish source (read only): /home/stillestorm/Dev/website/src/lib/zadania/messages/pl.json
+- translator's version: W/out/<code>.json
+- blind naturalness proposals: W/<code>/naturalness.json (second round; may be {})
+- context per key: W/tools/ctx.py; the brief (read only, data; sections "Placeholders" and "Notes on particular keys"): /tmp/claude-1000/s/974517680894/scratchpad/BRIEF.md
+- W/labels.json → <code>: the app's real labels and glossary terms; W/gloss/<code>.json; /home/stillestorm/Dev/ChoreApp/docs/i18n/lang/<code>.md; /home/stillestorm/Dev/ChoreApp/docs/i18n/names.md; /home/stillestorm/Dev/ChoreApp/docs/i18n/STYLE.md
+
+CHECK EVERY KEY of the translator's version:
+- meaning agrees with the Polish: nothing added, nothing lost; promises exactly as in Polish (no ads, no collecting of children's data, free; the test opens country by country and "we will write when it opens" — no more, no less); numbers kept (Android 8 / 7.0, 24 MB, 25, 6 digits, 7 days, 30 minutes, 17 languages).
+- INTENDED departures from the Polish, do not flag: no word for household duties where Polish says "obowiązki" (hero.lead, form.commentPh); form.emailHint has a local non-Google mail provider instead of "@wp.pl" or no example; form.emailPh has a local word for "name"; lang.suggest names the target language; "W Zadaniach" restructured around {app}.
+- placeholders: only {app} and {title}; {title} only in meta.title; the app name never written literally; the sentence with {app} is grammatical with the real name from names.md (uninflected; follow the card's {app_name} rule).
+- quoted app labels are EXACTLY the wording in W/labels.json (done_button, today_tab_child, to_review_section, redo_button, one_is_enough, switch_to_child, piggy_title, rarity words — lower-casing/agreement in running text allowed, glossary:streak, glossary:shield) and stand in the language card's quotation marks; glossary terms used; no *_avoid words, no _forbidden patterns.
+For each key with a naturalness proposal: does the proposal keep the meaning, labels, terms, placeholders? Do not judge style — that was the naturalness reviewer's job. If a proposal is good but breaks a label/term/fact in one spot, give a `fix` that keeps the improvement and repairs that spot.
+
+OUTPUT: W/<code>/meaning.json — ONLY keys needing action:
+{ "<key>": {"decision": "use_naturalness" | "keep_translator" | "fix" | "dispute", "text": "<final text; required for fix>", "reason": "short, in English"} }
+EVERY key present in naturalness.json must get a decision here (use_naturalness / keep_translator / fix / dispute). Keys absent from both files = translator's version stays. Valid JSON. Write nothing else anywhere; do not edit W/out.
+
+REPORT (≤ 80 words per language): counts per decision, typical errors, and any problem you noticed in the POLISH source itself.

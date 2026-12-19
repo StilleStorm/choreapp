@@ -1,0 +1,371 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "cs": "úkol",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "povinnost",
+   "domácí úkol",
+   "domácí práce",
+   "zadání",
+   "úloha",
+   "práce"
+  ],
+  "note_cs": "główny termin jak nazwa aplikacji «Úkoly»; l.mn. úkoly, dop. úkolů; „splnit úkol”; nigdy z „domácí” (szkoła); w tekstach dziecka przeplatać z „mise”"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "cs": "mise",
+  "cs_status": "approved",
+  "note_cs": "zabawowy synonim; ż., l.mn. „mise”, bier. „misi”, dop. l.mn. „misí”; „splnit misi”"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "cs": "Mám hotovo!",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "Udělal jsem!",
+   "Udělala jsem!",
+   "Hotovo!",
+   "Splněno!",
+   "Zvládl jsem to!"
+  ],
+  "note_cs": "jedna forma bez rodzaju (11 znaków, max 12); okrzyk dumy dziecka; przełącznik rodzaju zbędny"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "cs": "schválit",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "potvrdit",
+   "zatvrdit",
+   "odsouhlasit"
+  ],
+  "note_cs": "przycisk „Schválit”, status „Schváleno”; CELOWO inne niż pass_late (uznat)"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "cs": "vrátit",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "zamítnout",
+   "odmítnout",
+   "zrušit"
+  ],
+  "note_cs": "łagodnie: przycisk „Vrátit”, status „Vráceno”; dziecko widzi „Zkus to ještě jednou”"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "cs": "body",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "punkty",
+   "pointy",
+   "skóre",
+   "bodíky"
+  ],
+  "note_cs": "1 bod / 2 body / 1,5 bodu / 5 bodů; skrót „b.” tylko przy ciasnym max"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "cs": "samolepka",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "nálepka",
+   "štítek",
+   "nálepečka"
+  ],
+  "note_cs": "jak albumy Panini cs („album na samolepky”); ż.: 1 samolepka / 2 samolepky / 5 samolepek"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "cs": "album",
+  "cs_status": "approved",
+  "note_cs": "„album na samolepky”; nijakie: to album, v albu"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "cs": "balíček",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "packa",
+   "balík",
+   "booster",
+   "paczka"
+  ],
+  "note_cs": "„balíček samolepek”; „packa” = łapa (fałszywy przyjaciel), „balík” = przesyłka"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "cs": "pokladnička",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "kasička",
+   "prasátko",
+   "skarbonka"
+  ],
+  "note_cs": "ogólnoczeskie; „rozbít pokladničku”; „prasátko”/„kasička” potoczne/regionalne"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "cs": "odměna",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "náhrada",
+   "cena"
+  ],
+  "note_cs": "zakładka „Odměny”; „náhrada” = odszkodowanie (fałszywy przyjaciel)"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "cs": "obchod",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "sklep",
+   "obchůdek",
+   "krámek"
+  ],
+  "note_cs": "„sklep” = piwnica! zawsze „za body, nikdy za peníze”"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "cs": "série",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "řada (jako termin)",
+   "opakování"
+  ],
+  "note_cs": "dni z rzędu: „7 dní v řadě”, „tvoje série”; NIGDY dla powtarzania (schedule)"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "cs": "bonus",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "prémie"
+  ],
+  "note_cs": "„bonusové body”, „bonus za sérii”"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "cs": "motiv",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "téma",
+   "vzhled (jako termin)"
+  ],
+  "note_cs": "jak Android cs („Tmavý motiv”); „téma” = temat rozmowy"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "cs": "avatar",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "profilovka"
+  ],
+  "note_cs": "m., l.mn. avatary"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "cs": "rámeček",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "rám",
+   "okraj"
+  ],
+  "note_cs": "m.; ozdobny rámeček kolem avataru"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "cs": "běžná",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "zvyklá",
+   "obyčejná"
+  ],
+  "note_cs": "zgoda rodzaju: samolepka běžná, avatar/rámeček běžný; „zvyklá” = przyzwyczajona"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "cs": "vzácná",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "řídká"
+  ],
+  "note_cs": "zgoda rodzaju: vzácná/vzácný; „řídká” = rozwodniona (fałszywy przyjaciel)"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "cs": "legendární",
+  "cs_status": "approved",
+  "note_cs": "nieodmienne co do rodzaju (legendární samolepka/avatar)"
+ },
+ "family": {
+  "pl": "rodzina",
+  "cs": "rodina",
+  "cs_status": "approved",
+  "note_cs": "„název rodiny” (nie „rodinné jméno” = nazwisko)"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "cs": "domov",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "dům",
+   "domácnost"
+  ],
+  "note_cs": "dziecko może mieć kilka domovů: „u mámy”, „u táty”, „dva domovy”; „dům” = budynek, „domácnost” kojarzy się z pracami domowymi"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "cs": "rodič / rodiče",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "otec (jako ogólny rodič)",
+   "rodičovský"
+  ],
+  "note_cs": "do dziecka „máma nebo táta”, „rodiče”; „rodič” l.poj. w tekstach rodzica i prawnych"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "cs": "dospělý",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "dorostenec",
+   "starší"
+  ],
+  "note_cs": "do dziecka „někdo dospělý”, „dospělí v rodině”; cs nie ma rozróżnienia adult/grown-up"
+ },
+ "child": {
+  "pl": "dziecko",
+  "cs": "dítě / děti",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "dítko",
+   "děcko",
+   "decko"
+  ],
+  "note_cs": "nijakie; neutralnie, bez „chlapec/holka”, gdy rodzaj nieznany"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "cs": "Dnes",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "Dneska",
+   "Dnešek"
+  ],
+  "note_cs": "zakładka i nagłówek głównego ekranu"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "cs": "kód",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "kod",
+   "heslo"
+  ],
+  "note_cs": "„6místný kód” (rodzic), „6 číslic” (dziecko); „QR kód”"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "cs": "zařízení",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "přístroj",
+   "aparát"
+  ],
+  "note_cs": "w tekstach rodzica; do dziecka „telefon” / „tablet”"
+ },
+ "profile": {
+  "pl": "profil",
+  "cs": "profil",
+  "cs_status": "approved"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "cs": "sbírka",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "kolekce"
+  ],
+  "note_cs": "„sbírka samolepek”; „kolekce” = kolekcja mody"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "cs": "uznat",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "započítat",
+   "zaplatit",
+   "přijmout",
+   "schválit"
+  ],
+  "note_cs": "przyjęcie po terminie: „Uznat”, „Uznat za {points} b.”, „Uznáno!”; CELOWO inne niż approve (schválit)"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "cs": "Úkoly (zakładka)",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "Menu",
+   "Šablony"
+  ],
+  "note_cs": "zakładka rodzica z szablonami; to samo słowo co nazwa aplikacji"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "cs": "opakování",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "série",
+   "rozvrh"
+  ],
+  "note_cs": "cykliczne przypisanie: „Opakovat každý den”, „Zrušit opakování”; NIGDY „série”"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "cs": "štít",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "ochrana"
+  ],
+  "note_cs": "„Štít zachránil tvoji sérii!”"
+ },
+ "_forbidden": [
+  "(?<!právní )(?<!právních )(?<!zákonné )(?<!zákonných )(?<!zákonnou )(?<!právní )\\bpovinnost\\w*",
+  "\\bdomác\\w*\\s+(úkol|pr[aá]c|povinnost)\\w*",
+  "\\bpr[aá]c\\w*\\s+(v\\s+domácnosti|kolem\\s+domu|okolo\\s+domu)\\b",
+  "\\bpomoc\\w*\\s+v\\s+domácnosti\\b",
+  "\\búkolníč\\w*",
+  "\\bmak(at|ám|áš|á|áme|áte|ají)\\b",
+  "\\bdřin\\w*",
+  "\\bsklep\\w*",
+  "\\bpunkt\\w*",
+  "\\bkont(o|a|u|em|ech)\\b",
+  "\\bšuk\\w*",
+  "\\bnálep\\w*",
+  "\\bzadání\\b"
+ ]
+}

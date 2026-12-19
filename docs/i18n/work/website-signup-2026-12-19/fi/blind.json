@@ -1,0 +1,486 @@
+{
+ "_page": "Public web page for parents: a small indie studio looks for parents to test its free Android family app in a closed Google Play test. Tone: a friendly indie developer talking to another parent; informal, concrete, a little humour, no marketing-speak.",
+ "_reader": "who: public (a parent)",
+ "_placeholders": {
+  "{app}": "app name under the icon, inserted by the page: \"Tehtävät\" (fixed, cannot be inflected or changed)",
+  "{title}": "store title, inserted by the page: \"Tehtävät – perheen seikkailut\""
+ },
+ "_fixed_app_labels": {
+  "done_button": "Tein sen!",
+  "done_button_f": "Tein sen!",
+  "today_tab_child": "Tänään",
+  "to_review_section": "Tarkistettavat",
+  "redo_button": "Palauta",
+  "one_is_enough": "Yksi riittää",
+  "switch_to_child": "Vaihda lapsen tilille",
+  "piggy_title": "Säästöpossu",
+  "rarity_common": "Tavallinen",
+  "rarity_rare": "Harvinainen",
+  "rarity_legendary": "Legenda",
+  "term_streak": "putki",
+  "term_shield": "kilpi"
+ },
+ "_note": "Fixed app labels and glossary terms are the app's real wording: do not propose other words for them; you may comment on how the sentence around them is built. Lower-casing / agreement of rarity words in running text is allowed.",
+ "keys": {
+  "meta.title": {
+   "text": "{title} · etsimme testaajia",
+   "who": "public",
+   "where": "Browser tab / search result title. {title} = the app's store title; after it a short 'we are looking for testers'"
+  },
+  "meta.description": {
+   "text": "Perheen sovellus Androidille: tehtäviä lapsille, pisteitä, palkintoja ja tarroja. Ilmoittaudu suljettuun testiin Google Playssa.",
+   "who": "public",
+   "where": "Search-engine description of the page: what the app is, and an invitation to sign up for the closed test on Google Play"
+  },
+  "back": {
+   "text": "Stille Storm Studio",
+   "who": "public",
+   "where": "Top-left link back to the studio's site; studio name, never translated"
+  },
+  "lang.label": {
+   "text": "Kieli",
+   "who": "public",
+   "where": "Label of the language picker"
+  },
+  "lang.suggest": {
+   "text": "Lue suomeksi",
+   "who": "public",
+   "where": "Short link shown to a visitor whose browser is set to this language while the page is in another one: 'Read in <this language>'"
+  },
+  "lang.dismiss": {
+   "text": "Sulje",
+   "who": "public",
+   "where": "Button closing that language suggestion"
+  },
+  "hero.badge": {
+   "text": "Etsimme testaajia",
+   "who": "public",
+   "where": "Small badge above the app name at the top of the page"
+  },
+  "hero.chips[0]": {
+   "text": "Android",
+   "who": "public",
+   "where": "Chip under the headline (platform name)"
+  },
+  "hero.chips[1]": {
+   "text": "Suljettu testi Google Playssa",
+   "who": "public",
+   "where": "Chip under the headline: the kind of test (closed test on Google Play)"
+  },
+  "hero.chips[2]": {
+   "text": "17 kieltä",
+   "who": "public",
+   "where": "Chip under the headline: the app comes in 17 languages"
+  },
+  "hero.lead": {
+   "text": "Lapsilla on kotona omat juttunsa hoidettavana, mutta silti juuri sinä joudut muistamaan, kenen piti tehdä mitäkin? {app}-sovelluksessa annat lapselle tehtävän, hän napauttaa ”Tein sen!” ja sinä hyväksyt sen, kun olet nähnyt siivotun huoneen omin silmin. Pisteillä lapsi ostaa palkintoja, jotka sinä valitset, ja kerää tarroja albumiin.",
+   "who": "public",
+   "where": "Lead paragraph at the top. Opens with the parent's everyday problem (you hand out things for the kids to do and still end up keeping track of who was supposed to do what), then what the app does: you give the child a mission, the child taps the done button (quoted app label), you approve once you have actually seen the tidy room; the child spends points on rewards you choose and collects stickers into an album. {app} = app name"
+  },
+  "hero.promise": {
+   "text": "Ei mainoksia eikä lasten tietojen keräämistä.",
+   "who": "public",
+   "where": "One short line under the lead: no ads, no collecting of children's data"
+  },
+  "hero.cta": {
+   "text": "Ryhdy testaajaksi",
+   "who": "public",
+   "where": "Main button: scrolls to the sign-up form (become a tester)"
+  },
+  "hero.github": {
+   "text": "Koodi GitHubissa",
+   "who": "public",
+   "where": "Secondary link to the source code on GitHub"
+  },
+  "shots.title": {
+   "text": "Tältä se näyttää",
+   "who": "public",
+   "where": "Heading of the screenshot gallery"
+  },
+  "shots.welcome": {
+   "text": "Aloitus: perusta perhe tai liity koodilla",
+   "who": "public",
+   "where": "Screenshot caption: start screen, you create a family or join with a code"
+  },
+  "shots.today": {
+   "text": "Lapsen ”Tänään”-näkymä: päivän tehtävät ja edistymispalkki",
+   "who": "public",
+   "where": "Screenshot caption: the child's Today screen (quoted tab label) with today's missions and a progress bar"
+  },
+  "shots.frames": {
+   "text": "Avatarin kehykset ja teemat – jokainen lapsi valitsee omansa",
+   "who": "public",
+   "where": "Screenshot caption: avatar frames and themes, each child picks their own"
+  },
+  "shots.approvals": {
+   "text": "”Tarkistettavat”: hyväksy tai palauta korjattavaksi",
+   "who": "public",
+   "where": "Screenshot caption: the parent's section of reported missions (quoted app section heading); you approve or send back to be redone"
+  },
+  "shots.shop": {
+   "text": "Kauppa: sinun päättämäsi palkinnot pisteillä",
+   "who": "public",
+   "where": "Screenshot caption: shop, rewards for points, chosen by the parent"
+  },
+  "shots.album": {
+   "text": "Tarra-albumi",
+   "who": "public",
+   "where": "Screenshot caption: sticker album"
+  },
+  "shots.pack": {
+   "text": "Tarrapussin avaus: tavallinen, harvinainen, legenda",
+   "who": "public",
+   "where": "Screenshot caption: opening a sticker pack; the three rarities (app's rarity words)"
+  },
+  "shots.switch": {
+   "text": "Lapsi ilman omaa puhelinta käyttää puhelintasi",
+   "who": "public",
+   "where": "Screenshot caption: a child without a phone uses the parent's phone"
+  },
+  "shots.prev": {
+   "text": "Edellinen kuvakaappaus",
+   "who": "public",
+   "where": "Accessible label of the gallery's 'previous screenshot' arrow"
+  },
+  "shots.next": {
+   "text": "Seuraava kuvakaappaus",
+   "who": "public",
+   "where": "Accessible label of the gallery's 'next screenshot' arrow"
+  },
+  "features.title": {
+   "text": "Mitä se osaa",
+   "who": "public",
+   "where": "Heading of the feature list (what the app can do)"
+  },
+  "features.items.missions.t": {
+   "text": "Tehtäviä lapsille",
+   "who": "public",
+   "where": "Feature card title: missions for children"
+  },
+  "features.items.missions.d": {
+   "text": "Kertaluonteisia tai toistuvia (joka päivä tai valittuina päivinä), pisteillä ja tarvittaessa määräajalla. Jokaiselle lapselle erikseen tai valinnalla ”Yksi riittää”.",
+   "who": "public",
+   "where": "Feature card text: one-off or repeating (daily / on chosen days), with points and an optional deadline; for every child, or the app option where one child doing it is enough (quoted app label)"
+  },
+  "features.items.approve.t": {
+   "text": "Tarkistat omin silmin",
+   "who": "public",
+   "where": "Feature card title: the parent checks in real life (colloquial, slightly humorous)"
+  },
+  "features.items.approve.d": {
+   "text": "Kun lapsi ilmoittaa tehneensä, sinä hyväksyt, valitset ”Palauta” tai annat myöhästymisestä vähemmän pisteitä. Voit myös merkitä tehtävän tehdyksi lapsen puolesta.",
+   "who": "public",
+   "where": "Feature card text: the child reports, you approve, send it back (quoted app button label) or give fewer points for being late; you can also tick it off for the child"
+  },
+  "features.items.shop.t": {
+   "text": "Pisteet ja palkintokauppa",
+   "who": "public",
+   "where": "Feature card title: points and a reward shop"
+  },
+  "features.items.shop.d": {
+   "text": "Palkinnot keksit sinä, esimerkiksi 30 minuuttia pelaamista. Lapsi ostaa ne keräämillään pisteillä.",
+   "who": "public",
+   "where": "Feature card text: you invent the rewards (example: 30 minutes of gaming); the child buys them with collected points"
+  },
+  "features.items.streak.t": {
+   "text": "Putki ja kilpi",
+   "who": "public",
+   "where": "Feature card title: the two app terms 'streak' and 'shield'"
+  },
+  "features.items.streak.d": {
+   "text": "Hyvien päivien putki. Lapsi saa 7 päivän välein kilven, joka pelastaa putken huonompana päivänä.",
+   "who": "public",
+   "where": "Feature card text: a streak of good days; every 7 days the child gets a shield that saves the streak on a worse day"
+  },
+  "features.items.stickers.t": {
+   "text": "Tarrat ja albumit",
+   "who": "public",
+   "where": "Feature card title: stickers and album"
+  },
+  "features.items.stickers.d": {
+   "text": "Tarrapussit avautuvat animaation kera. Tarroja on kolmea lajia: tavallinen, harvinainen ja legenda. Kaikki päätyy albumihyllyyn.",
+   "who": "public",
+   "where": "Feature card text: packs with an opening animation and rarities (app's three rarity words); everything lands on a shelf of albums"
+  },
+  "features.items.piggy.t": {
+   "text": "Säästöpossu",
+   "who": "public",
+   "where": "Feature card title: the app's piggy bank feature"
+  },
+  "features.items.piggy.d": {
+   "text": "Lapsi säästää pisteitä valitsemaansa tavoitteeseen. Kun säästöpossu on täynnä, sen saa rikkoa vasaralla.",
+   "who": "public",
+   "where": "Feature card text: the child saves points towards a chosen goal and, when the piggy bank is full, smashes it with a hammer"
+  },
+  "features.items.styles.t": {
+   "text": "25 teemaa valittavana",
+   "who": "public",
+   "where": "Feature card title: 25 visual styles to choose from"
+  },
+  "features.items.styles.d": {
+   "text": "Jokaisella lapsella on oma tyylinsä: kawaii, pikseli-RPG, manga, avaruus, ankat, kapybara… Lisäksi avatarit ja kehykset.",
+   "who": "public",
+   "where": "Feature card text: each child has their own look; examples of style names (kawaii, pixel RPG, manga, space, ducks, capybara…); plus avatars and frames"
+  },
+  "features.items.nomail.t": {
+   "text": "Lapsi ei tarvitse sähköpostia",
+   "who": "public",
+   "where": "Feature card title: the child needs no e-mail address"
+  },
+  "features.items.nomail.d": {
+   "text": "Lapsi liittyy QR-koodilla tai sinulta saadulla 6-numeroisella koodilla. Ei sähköpostia eikä oikeaa nimeä. Ei omaa puhelinta? Sovellus toimii myös sinun puhelimessasi.",
+   "who": "public",
+   "where": "Feature card text: the child joins with a QR code or 6 digits from the parent; no e-mail, no real name; no phone? it also works on the parent's phone"
+  },
+  "features.extras": {
+   "text": "Lisäksi: muistutukset hiljaisine tunteineen, viikkonäkymä, tehtäväpohjat ja ”Tein sen!”, joka toimii myös ilman verkkoyhteyttä.",
+   "who": "public",
+   "where": "One line under the cards: also reminders with quiet hours, a week view, mission templates, and the done button (quoted app label) working offline"
+  },
+  "how.title": {
+   "text": "Näin testi etenee",
+   "who": "public",
+   "where": "Heading: how the test works"
+  },
+  "how.steps[0].t": {
+   "text": "Ilmoittaudut",
+   "who": "public",
+   "where": "Step 1 title: you sign up"
+  },
+  "how.steps[0].d": {
+   "text": "Alla oleva lomake vie minuutin. Tarvitsemme Google-tilisi sähköpostiosoitteen, koska testi kulkee Google Playn kautta.",
+   "who": "public",
+   "where": "Step 1 text: the form below takes a minute; the e-mail of your Google account is needed because the test runs through Google Play"
+  },
+  "how.steps[1].t": {
+   "text": "Lisäämme sinut testiin",
+   "who": "public",
+   "where": "Step 2 title: we add you to the test"
+  },
+  "how.steps[1].d": {
+   "text": "Saat meiltä sähköpostin, jossa on linkki: liityt testiin ja asennat sovelluksen Play Kaupasta.",
+   "who": "public",
+   "where": "Step 2 text: you get an e-mail from us with a link; you join the test and install the app from the Play Store"
+  },
+  "how.steps[2].t": {
+   "text": "Käytätte ja kerrotte, mikä mättää",
+   "who": "public",
+   "where": "Step 3 title: you (the family, plural) use it and tell us what is not working"
+  },
+  "how.steps[2].d": {
+   "text": "Ihan tavallisesti, lasten kanssa, arjessa. Kaikki palaute kelpaa, nurinakin – oikeastaan varsinkin se.",
+   "who": "public",
+   "where": "Step 3 text: normally, with the kids, day to day; every remark helps, especially the grumpy one (light humour)"
+  },
+  "how.kids": {
+   "text": "Lapset, joilla on oma puhelin, saavat erilliset ohjeet samassa sähköpostissa. Lapsi ilman puhelinta käyttää äidin tai isän puhelinta (”Vaihda lapsen tilille”).",
+   "who": "public",
+   "where": "Note under the steps: children with their own phone get separate instructions in the same e-mail; a child without a phone uses the parent's phone (quoted app label of the switch-to-child-account row)"
+  },
+  "reqs.title": {
+   "text": "Mitä tarvitset",
+   "who": "public",
+   "where": "Heading: what you need"
+  },
+  "reqs.items[0]": {
+   "text": "Android 8 tai uudempi (toimii 7.0:sta alkaen, kun Android System WebView on ajan tasalla)",
+   "who": "public",
+   "where": "Requirement: Android 8 or newer (works from 7.0 with an up-to-date Android System WebView)"
+  },
+  "reqs.items[1]": {
+   "text": "Google-tili (Gmail tai Workspace)",
+   "who": "public",
+   "where": "Requirement: a Google account (Gmail or Workspace)"
+  },
+  "reqs.items[2]": {
+   "text": "Maa, jossa testi on jo käynnissä. Avaamme testin maa kerrallaan. Jos testi ei ole vielä auki maassasi, ilmoittaudu silti, niin kirjoitamme, kun se aukeaa",
+   "who": "public",
+   "where": "Requirement: a country where the test already runs; we open country by country; if yours is not open yet, sign up and we will write when it opens"
+  },
+  "reqs.items[3]": {
+   "text": "Noin 24 Mt tilaa",
+   "who": "public",
+   "where": "Requirement: about 24 MB of space"
+  },
+  "reqs.items[4]": {
+   "text": "Käyttöoikeudet: internet ja halutessasi ilmoitukset. Ei kameraa, sijaintia eikä yhteystietoja",
+   "who": "public",
+   "where": "Requirement/permissions: internet and optionally notifications; no camera, location or contacts"
+  },
+  "reqs.items[5]": {
+   "text": "Sovellus toimii 17 kielellä, on ilmainen eikä siinä ole mainoksia",
+   "who": "public",
+   "where": "Fact line: the app works in 17 languages, is free and has no ads"
+  },
+  "form.title": {
+   "text": "Ilmoittaudu testiin",
+   "who": "public",
+   "where": "Form heading: sign up for the test"
+  },
+  "form.lead": {
+   "text": "Täytä lomake, niin se on siinä. Lähetämme sinulle sähköpostilla linkin testiin.",
+   "who": "public",
+   "where": "Text under the form heading: fill it in and you are done; we will e-mail you a link to the test"
+  },
+  "form.name": {
+   "text": "Etunimi tai nimimerkki",
+   "who": "public",
+   "where": "Field label: first name or nickname"
+  },
+  "form.email": {
+   "text": "Google-tilin sähköpostiosoite",
+   "who": "public",
+   "where": "Field label: e-mail of your Google account"
+  },
+  "form.emailPh": {
+   "text": "nimi@gmail.com",
+   "who": "public",
+   "where": "Placeholder: example gmail.com address with a neutral local word for 'name' (ASCII only before @)"
+  },
+  "form.emailHint": {
+   "text": "Gmail tai Google Workspace. Google Play ei hyväksy muita osoitteita (esim. @hotmail.com).",
+   "who": "public",
+   "where": "Hint under the e-mail field: Gmail or Google Workspace; Google Play rejects other addresses (may give one local non-Google provider as an example)"
+  },
+  "form.country": {
+   "text": "Maa",
+   "who": "public",
+   "where": "Field label: country"
+  },
+  "form.countryPh": {
+   "text": "Valitse maa",
+   "who": "public",
+   "where": "Select placeholder: choose a country"
+  },
+  "form.countryOther": {
+   "text": "Muu maa",
+   "who": "public",
+   "where": "Select option: another country"
+  },
+  "form.countryHint": {
+   "text": "Play Kauppa -tilisi maa. Testi avataan maa kerrallaan. Jos testi ei ole vielä auki maassasi, kirjoitamme, kun se aukeaa.",
+   "who": "public",
+   "where": "Hint under the country field: the country of your Play Store account; the test opens country by country; if yours is not open yet, we will write when it opens"
+  },
+  "form.consent": {
+   "text": "Minulle saa lähettää sähköpostia testistä (linkki, ohjeet, palautepyynnöt)",
+   "who": "public",
+   "where": "Checkbox: I agree to receive e-mails about the test (link, instructions, requests for feedback)"
+  },
+  "form.optional": {
+   "text": "Vapaaehtoisia, mutta niistä on apua",
+   "who": "public",
+   "where": "Sub-heading of the optional fields: optional, but it helps"
+  },
+  "form.kidsAges": {
+   "text": "Lasten iät",
+   "who": "public",
+   "where": "Field label: children's ages"
+  },
+  "form.kidsAgesHint": {
+   "text": "Esim. 7, 10. Pelkät iät, ei nimiä.",
+   "who": "public",
+   "where": "Hint: e.g. 7, 10; ages only, no names"
+  },
+  "form.kidsPhones": {
+   "text": "Onko lapsilla omat puhelimet?",
+   "who": "public",
+   "where": "Question: do the children have their own phones?"
+  },
+  "form.yes": {
+   "text": "Kyllä",
+   "who": "public",
+   "where": "Radio option: yes"
+  },
+  "form.no": {
+   "text": "Ei",
+   "who": "public",
+   "where": "Radio option: no"
+  },
+  "form.android": {
+   "text": "Android-versio",
+   "who": "public",
+   "where": "Field label: Android version"
+  },
+  "form.device": {
+   "text": "Puhelimen malli",
+   "who": "public",
+   "where": "Field label: phone model"
+  },
+  "form.comment": {
+   "text": "Jotain muuta?",
+   "who": "public",
+   "where": "Field label: anything else?"
+  },
+  "form.commentPh": {
+   "text": "Esim. mikä teitä eniten uuvuttaa siinä, kuka kotona tekee mitäkin",
+   "who": "public",
+   "where": "Placeholder: e.g. what wears you (the family) out most about keeping track of who does what at home"
+  },
+  "form.privacy": {
+   "text": "Emme kysy lasten nimiä, sähköpostiosoitteita tai kuvia emmekä halua saada niitä.",
+   "who": "public",
+   "where": "Privacy line: we do not ask for children's names, e-mail addresses or photos and do not want to receive them"
+  },
+  "form.privacyLink": {
+   "text": "Tietosuojaseloste",
+   "who": "public",
+   "where": "Link: privacy policy"
+  },
+  "form.submit": {
+   "text": "Ilmoittaudun",
+   "who": "public",
+   "where": "Submit button, first person: 'I'm signing up' / sign me up"
+  },
+  "form.sending": {
+   "text": "Lähetetään…",
+   "who": "public",
+   "where": "Submit button while sending"
+  },
+  "form.success": {
+   "text": "Olet listalla!",
+   "who": "public",
+   "where": "Success heading: you are on the list!"
+  },
+  "form.successText": {
+   "text": "Kiitos! Lähetämme sähköpostilla linkin testiin, yleensä päivän tai kahden kuluessa. Jos testi ei ole vielä alkanut maassasi, otamme yhteyttä, kun se alkaa.",
+   "who": "public",
+   "where": "Success text: thanks; we will e-mail the test link, usually within a day or two; if the test has not opened in your country yet, we will get in touch when it does"
+  },
+  "form.error": {
+   "text": "Jokin meni vikaan. Yritä hetken päästä uudelleen.",
+   "who": "public",
+   "where": "Error message: something went wrong, try again in a moment"
+  },
+  "form.rateLimited": {
+   "text": "Liian monta yritystä kerralla. Yritä muutaman minuutin päästä.",
+   "who": "public",
+   "where": "Error message: too many attempts at once, try again in a few minutes"
+  },
+  "form.invalid": {
+   "text": "Tarkista merkityt kentät.",
+   "who": "public",
+   "where": "Error message: check the highlighted fields"
+  },
+  "footer.made": {
+   "text": "Tämän tekee Stille Storm Studio.",
+   "who": "public",
+   "where": "Footer: made by Stille Storm Studio (studio name untranslated)"
+  },
+  "footer.repo": {
+   "text": "Lähdekoodi GitHubissa",
+   "who": "public",
+   "where": "Footer link: source code on GitHub"
+  },
+  "footer.privacy": {
+   "text": "Tietosuojaseloste",
+   "who": "public",
+   "where": "Footer link: privacy policy"
+  },
+  "footer.studio": {
+   "text": "Takaisin Stille Storm Studion sivuille",
+   "who": "public",
+   "where": "Footer link: back to Stille Storm Studio"
+  }
+ }
+}

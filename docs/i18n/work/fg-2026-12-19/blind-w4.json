@@ -1,0 +1,21 @@
+{
+ "ja": {
+  "store.feature_graphic_line": {
+   "text": "おうちのおてつだいがゲームに\nポイント・シール・ごほうび",
+   "alternatives": [
+    "おてつだいがゲームになる\nシールにポイント、ごほうびも",
+    "おうちのおてつだいがゲームに\nポイントでごほうび、シールも"
+   ],
+   "who": "parent",
+   "where": "Google Play feature graphic (1024×500 image): app icon on the left; on the right the app name in large type, the tagline under it, and under the tagline this sentence set in TWO lines (about 26 characters each, bold sans-serif at about 30 px), with three avatars below. The text must split naturally into two lines; the line break is marked by exactly one newline character inside the text.",
+   "max": 56,
+   "length_rule": "each of the two lines at most 14 full-width characters; exactly one newline; hard limit",
+   "shown_together": {
+    "line 1, very large: app name": "がんばりシール",
+    "line 2, tagline": "家族のミッション",
+    "lines 3-4": "this text"
+   },
+   "task_for_reviewer": "Marketing copy for a parent browsing the store. Judge the text as it reads under the name and tagline: natural? line break in a natural place? does any word repeat awkwardly across the three texts? If one of the alternatives is better, propose it (keep exactly one newline and the line limits)."
+  }
+ }
+}

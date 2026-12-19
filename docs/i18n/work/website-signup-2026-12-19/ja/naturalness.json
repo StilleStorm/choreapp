@@ -1,0 +1,10 @@
+{
+ "features.items.styles.d": {"verdict": "change", "proposed": "ゆめかわ、ドット絵RPG、まんが、宇宙、アヒル、カピバラなど、子どもごとに好きな見た目を選べます。アバターとフレームもあります。", "reason": "A full-width colon after a finished ます sentence followed by a list is unnatural in Japanese; put the examples before the verb"},
+ "features.extras": {"verdict": "change", "proposed": "ほかにも：通知オフの時間を決められるリマインダー、週間表示、ミッションのテンプレート、オフラインでも使える「できた！」ボタン。", "reason": "週の表示 sounds translated; 週間表示 is the usual UI term"},
+ "reqs.items[2]": {"verdict": "change", "proposed": "テストを実施中の国。国ごとに順番に開始しています。まだの国でも、申し込んでおけば開始時にお知らせします", "reason": "始まる/始める used four times in one short item reads clumsy; same facts, no final period (list item rule)"},
+ "reqs.items[3]": {"verdict": "change", "proposed": "空き容量：約24MB", "reason": "No spaces between Japanese phrases (card); label colon instead"},
+ "form.countryHint": {"verdict": "change", "proposed": "Play ストアのアカウントに設定されている国を選んでください。テストは国ごとに順番に始まります。まだ始まっていない場合は、始まったときにお知らせします。", "reason": "「アカウントの国です」 is a literal rendering; say which country to pick"},
+ "form.optional": {"verdict": "change", "proposed": "任意（書いていただけると助かります）", "reason": "「でも助かります」 in brackets reads as a literal 'but it helps'"},
+ "form.commentPh": {"verdict": "change", "proposed": "例：だれが何をするか、家で把握するのにいちばん苦労していること", "reason": "「把握するうえで、いちばん困っていること」 is stiff, business-like phrasing"},
+ "form.invalid": {"verdict": "change", "proposed": "強調表示された項目を確認してください。", "reason": "「マークされた」 is a calque; 強調表示 is the standard web-form wording"}
+}

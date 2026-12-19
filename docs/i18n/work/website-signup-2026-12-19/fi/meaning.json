@@ -1,0 +1,31 @@
+{
+  "meta.description": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms, placeholders preserved"
+  },
+  "shots.shop": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms, placeholders preserved"
+  },
+  "features.items.missions.d": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms, placeholders preserved"
+  },
+  "features.items.approve.d": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms, placeholders preserved"
+  },
+  "features.extras": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms, placeholders preserved"
+  },
+  "form.submit": {
+    "decision": "fix",
+    "text": "Ilmoittaudu",
+    "reason": "Both 'Haluan mukaan' (I want in: different act, first person) and 'Ilmoittaudun' break the fi card's button rule (imperative 2nd person singular); 'Ilmoittaudu' keeps the sign-up meaning"
+  },
+  "footer.made": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms, placeholders preserved"
+  }
+}

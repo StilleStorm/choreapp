@@ -1,0 +1,47 @@
+{
+  "hero.lead": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms and placeholders preserved"
+  },
+  "shots.today": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms and placeholders preserved"
+  },
+  "features.items.approve.d": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms and placeholders preserved"
+  },
+  "features.items.shop.d": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms and placeholders preserved"
+  },
+  "how.steps[0].t": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms and placeholders preserved"
+  },
+  "how.steps[1].d": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms and placeholders preserved"
+  },
+  "how.steps[2].d": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms and placeholders preserved"
+  },
+  "reqs.items[2]": {
+    "decision": "fix",
+    "text": "Um país onde o teste já esteja aberto. Abrimos país a país. Se no seu ainda não abriu, inscreva-se e avisamos quando abrir",
+    "reason": "keep 'avisamos' but drop the final period added by the proposal (items carry none)"
+  },
+  "reqs.items[4]": {
+    "decision": "keep_translator",
+    "reason": "proposal swaps camera->photos and contacts->phone book, changing the listed permissions; no spelling common to PT and BR exists for câmara/câmera and contactos/contatos, so the translator's AO90-valid forms stay (understood in both countries); also no final period"
+  },
+  "form.countryHint": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms and placeholders preserved"
+  },
+  "form.commentPh": {
+    "decision": "use_naturalness",
+    "reason": "meaning, labels, terms and placeholders preserved"
+  }
+}

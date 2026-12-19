@@ -1224,13 +1224,14 @@
   "pl": "Czeka na {parent}",
   "pl_suggested": "Czeka na sprawdzenie: {parent}",
   "vars": {
-   "parent": "imię/imiona rodziców w bierniku (parentAccusative) albo „mamę/tatę”"
+   "parent": "imię albo imiona rodziców połączone spójnikiem języka (Intl.ListFormat), ZAWSZE w mianowniku, tak jak wpisała rodzina (np. „Mama i Tata”); bez imion: fmt.parent_acc_both"
   },
   "who": "child",
   "where": "Ekran Dziś dziecka, karta zadania, status po zgłoszeniu",
   "where_en": "Child's Today screen, mission card, status after submission",
-  "file": "apps/mobile/src/lib/components/TaskCard.svelte:53",
-  "note": "PRZEBUDOWA: odmiana imienia (biernik) i łączenie listy imion spójnikiem."
+  "max": 25,
+  "file": "apps/mobile/src/lib/format.ts:107",
+  "note": "Imiona nie są odmieniane: tekst ma je stawiać po dwukropku albo jako podmiot, nigdy po przyimku wymagającym innego przypadka. Jednoliniowa etykieta ok. 280 px: cała linia z dwojgiem rodziców do ok. 30 znaków (max liczy {parent} jako 2)."
  },
  "task_card.done": {
   "pl": "Zrobione ✓",

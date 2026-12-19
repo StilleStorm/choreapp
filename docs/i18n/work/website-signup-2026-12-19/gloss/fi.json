@@ -1,0 +1,436 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "fi": "tehtävä",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "missio",
+   "kotityö",
+   "askare",
+   "velvollisuus",
+   "kotitehtävä",
+   "läksy",
+   "homma",
+   "duuni"
+  ],
+  "note_fi": "päätermi jak nazwa aplikacji „Tehtävät”; l.mn. tehtävät; „tehdä tehtävä”, „suorittaa” tylko u rodzica; nigdy „kotitehtävä” (= praca domowa ze szkoły albo obowiązki)"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "fi": "tehtävä",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "missio"
+  ],
+  "note_fi": "identycznie jak task; „missio” brzmi religijnie/korporacyjnie; zabawowy ton daje kontekst („seikkailu” tylko w nazwie sklepu)"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "fi": "Tein sen!",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "Tehty!",
+   "Valmis!",
+   "Suoritettu!",
+   "Hoidettu!",
+   "Minä tein sen!"
+  ],
+  "note_fi": "jedna forma bez rodzaju (fi nie ma rodzaju) – przełącznik Zrobiłem/Zrobiłam zbędny; okrzyk dumy; „Tehty/Valmis” brzmią jak odhaczanie listy"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "fi": "hyväksyä",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "vahvistaa (jako przycisk)",
+   "kuitata (zarezerwowane dla pass_late)",
+   "sallia"
+  ],
+  "note_fi": "przycisk „Hyväksy”, stan „Hyväksytty”; CELOWO inne niż pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "fi": "palauttaa",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "hylätä",
+   "torjua",
+   "evätä",
+   "hylätty"
+  ],
+  "note_fi": "łagodnie, bez karania: przycisk „Palauta”, stan „Palautettu”; dziecko widzi „Yritä vielä kerran”"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "fi": "pisteet",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kolikot",
+   "raha",
+   "pojot",
+   "pist."
+  ],
+  "note_fi": "piste / pisteet; po liczbie > 1 partitivus l.poj.: „20 pistettä”; skrót w ciasnym miejscu „p” („50 p”, bez kropki, twarda spacja); „ansaita / kerätä pisteitä”; to nie pieniądze"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "fi": "tarra",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "sticker",
+   "stikkeri",
+   "kiiltokuva",
+   "liimakuva",
+   "tarranen"
+  ],
+  "note_fi": "tarra, tarrat, tarroja; „kiiltokuva” to inny przedmiot (błyszczące obrazki), „stikkeri” = anglicyzm"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "fi": "albumi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kirja",
+   "vihko",
+   "kansio"
+  ],
+  "note_fi": "tarra-albumi (z łącznikiem: a-a); l.mn. albumit"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "fi": "tarrapussi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "paketti",
+   "booster",
+   "pakkaus",
+   "pussukka",
+   "boosteri"
+  ],
+  "note_fi": "jak saszetki Panini („tarrapussi”); w kontekście tarr krótko „pussi”; „Avaa tarrapussi!”; nagroda za putki, nigdy kupowana"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "fi": "säästöpossu",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "säästölipas",
+   "lipas",
+   "säästötili",
+   "possu (samo, poza tekstem dziecka)"
+  ],
+  "note_fi": "„laita säästöpossuun”, na końcu „rikkoa säästöpossu” (naturalny idiom) albo „avata”"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "fi": "palkinto",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "palkka",
+   "palkkio",
+   "lahja (jako termin)",
+   "voitto",
+   "palkinnokas"
+  ],
+  "note_fi": "palkka = pensja, palkkio = wynagrodzenie (pieniądze); zakładka „Palkinnot” (9 ≤ 10)"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "fi": "kauppa",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "puoti",
+   "kauppanen",
+   "shoppi",
+   "myymälä",
+   "kioski"
+  ],
+  "note_fi": "zakładka „Kauppa” (6); tylko za punkty, nigdy za prawdziwe pieniądze"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "fi": "putki",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "streak",
+   "sarja",
+   "jakso",
+   "peräkkäisyys"
+  ],
+  "note_fi": "dni z rzędu: „7 päivän putki”, „putki katkesi”, „päivää putkeen”; NIGDY dla schedule"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "fi": "bonus",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "palkkio",
+   "lisäpalkkio",
+   "ekstra"
+  ],
+  "note_fi": "bonus, bonukset; „+5 bonuspistettä”; złożenia razem: bonuspisteet"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "fi": "teema",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "motiivi",
+   "skini",
+   "nahka",
+   "ulkoasu (jako termin)"
+  ],
+  "note_fi": "jak Android FI („Tumma teema”); 25 teemaa"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "fi": "avatar",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "profiilikuva (poza prawdziwym zdjęciem)",
+   "avataari"
+  ],
+  "note_fi": "avatar, avatarit, avataria; w tekście dziecka dopuszczalne „hahmo”, gdy zdanie tego wymaga"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "fi": "kehys",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "reunus",
+   "raami",
+   "taulunkehys"
+  ],
+  "note_fi": "avatarin kehys; l.mn. kehykset, partitivus kehyksiä"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "fi": "tavallinen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "normaali",
+   "yleinen",
+   "perus"
+  ],
+  "note_fi": "jak w grach: tavallinen / harvinainen / legendaarinen; bez rodzaju, tylko przypadek i liczba („tavallisia tarroja”)"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "fi": "harvinainen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "harva",
+   "epätavallinen"
+  ],
+  "note_fi": "„harvinainen tarra”, „harvinaisia tarroja”"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "fi": "legendaarinen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "eeppinen",
+   "myyttinen",
+   "tarunomainen"
+  ],
+  "note_fi": "„legendaarinen tarra” (13 znaków – sprawdzać max w chipach)"
+ },
+ "family": {
+  "pl": "rodzina",
+  "fi": "perhe",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "suku",
+   "sukunimi (= nazwisko)",
+   "kotitalous"
+  ],
+  "note_fi": "„perheen nimi” = nazwa rodziny w aplikacji; sukunimi = nazwisko; przymiotnik „perheen …” albo złożenie „perhe-”"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "fi": "koti",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "talous",
+   "kotitalous",
+   "talo",
+   "asunto"
+  ],
+  "note_fi": "dziecko może mieć kilka domów: „äidin luona”, „isän luona”, „kaksi kotia”; „talous/kotitalous” kojarzy się z pracami domowymi"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "fi": "vanhempi / vanhemmat",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "huoltaja (poza tekstami prawnymi)",
+   "holhooja",
+   "faija",
+   "mutsi"
+  ],
+  "note_fi": "„vanhempi” = też „starszy” – w l.poj. gdy dwuznaczne, pisać „äiti tai isä” albo „aikuinen”; l.mn. „vanhemmat”, „vanhemmille”; prawnie „huoltaja”"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "fi": "aikuinen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "täysi-ikäinen (poza prawnymi)",
+   "iso ihminen",
+   "isot"
+  ],
+  "note_fi": "też w tekstach do dziecka („Pyydä aikuista auttamaan”) – fi nie rozróżnia adult/grown-up"
+ },
+ "child": {
+  "pl": "dziecko",
+  "fi": "lapsi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kersa",
+   "skidi",
+   "muksu",
+   "penska",
+   "kakara",
+   "lapsonen"
+  ],
+  "note_fi": "l.mn. lapset; zakładka „Lapset” (6)"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "fi": "Tänään",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "Tämä päivä",
+   "Päivän yhteenveto",
+   "Tänäinen"
+  ],
+  "note_fi": "zakładka i ekran główny (6)"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "fi": "koodi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "PIN",
+   "salasana",
+   "tunnus",
+   "kutsukoodi (poza potrzebą jasności)"
+  ],
+  "note_fi": "„6-numeroinen koodi” albo „QR-koodi” (z łącznikiem)"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "fi": "laite",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "vehje",
+   "masiina",
+   "device",
+   "kapine"
+  ],
+  "note_fi": "w tekstach do dziecka „puhelin”, „tabletti”; „kännykkä” tylko w tekstach dziecka, nie formalnie"
+ },
+ "profile": {
+  "pl": "profil",
+  "fi": "profiili",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "tili (inny termin – konto)"
+  ],
+  "note_fi": "profiili, profiilit"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "fi": "kokoelma",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kollektio",
+   "keräily (jako rzeczownik)"
+  ],
+  "note_fi": "„oma kokoelma”, „kokoelmasi”; czasownik „kerätä”"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "fi": "kuitata",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "hyväksyä (zarezerwowane dla approve)",
+   "laskea",
+   "päästää läpi",
+   "vahvistaa"
+  ],
+  "note_fi": "przyjęcie zgłoszenia po terminie: przycisk „Kuittaa” (7), „Kuittaa tehdyksi”, stan „Kuitattu!”; CELOWO inne niż approve"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "fi": "Tehtävät (välilehti)",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "Valikko",
+   "Pohjat (jako nazwa zakładki)",
+   "Luettelo",
+   "Katalogi"
+  ],
+  "note_fi": "zakładka rodzica z szablonami tehtävien (8); szablon = „tehtäväpohja”, „pohja”"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "fi": "toisto",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "putki",
+   "sarja (jako termin)",
+   "aikataulu (jako główny termin)",
+   "jakso"
+  ],
+  "note_fi": "cykliczne przypisanie: „Lopeta toisto”, „toistuva tehtävä”, „toistuu maanantaisin”, „Muuta toistoa (huomisesta)”; NIGDY streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "fi": "kilpi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "suoja (jako termin)",
+   "suojus",
+   "suojakilpi (poza wolnym miejscem)"
+  ],
+  "note_fi": "„Kilpi pelasti putkesi!”; kilpi, kilven, kilpiä"
+ },
+ "_forbidden": [
+  "\\bkotit(yö|ö)\\w*",
+  "\\btaloust(yö|ö)\\w*",
+  "askare\\w*",
+  "velvollisuu\\w*",
+  "velvollisuuk\\w*",
+  "kotitehtäv\\w*",
+  "\\bläksy\\w*",
+  "kotihomm\\w*",
+  "siivousvuor\\w*",
+  "\\bduun\\w*",
+  "\\bmissio\\w*",
+  "\\bsti(ck|kk)er\\w*",
+  "\\bstreak\\w*",
+  "\\bboosteri?\\w*"
+ ]
+}

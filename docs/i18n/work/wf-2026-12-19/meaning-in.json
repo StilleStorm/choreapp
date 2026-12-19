@@ -1,0 +1,45 @@
+{
+ "_source": {
+  "pl": "Czeka na sprawdzenie: {parent}",
+  "who": "child",
+  "where": "Ekran Dziś dziecka, karta zadania, status po zgłoszeniu",
+  "mechanics": "{parent} = imię wyświetlane jednego rodzica albo kilku połączone spójnikiem „i” języka, zawsze w mianowniku, nieodmieniane. Jednoliniowy chip ok. 280 px; cała linia z dwojgiem rodziców do ok. 30 znaków."
+ },
+ "sk": {
+  "previous": "Čaká na {parent}",
+  "translator": "Čaká na kontrolu: {parent}",
+  "translator_alternatives": [
+   "Skontroluje: {parent}"
+  ],
+  "example": "Čaká na kontrolu: Mama a Ocko",
+  "naturalness": {
+   "verdict": "ok",
+   "reason": "Natural chip wording, clear for a child; names after the colon stay nominative and it works with one or two names. Two-parent line is 29 chars, which fits. Reject the alternative 'Skontroluje: {parent}': with two names the singular verb is wrong (it would need 'Skontrolujú'), so it cannot work with both counts."
+  }
+ },
+ "da": {
+  "previous": "Venter på at blive tjekket af {parent}",
+  "translator": "Skal tjekkes af {parent}",
+  "translator_alternatives": [
+   "Venter på {parent}"
+  ],
+  "example": "Skal tjekkes af Mor og Far",
+  "naturalness": {
+   "verdict": "ok",
+   "reason": "Idiomatic Danish ('skal tjekkes af'), and 'tjekke' is everyday kid vocabulary. Name after 'af' is uninflected, fine with one or two names. Two-parent line is 26 chars. The alternative 'Venter på {parent}' (20 chars, same as nb/sv) is also correct and a bit warmer, but this is only taste, so no change needed."
+  }
+ },
+ "nl": {
+  "previous": "Wacht op goedkeuring: {parent}",
+  "translator": "Wacht op {parent}",
+  "translator_alternatives": [
+   "Wacht op goedkeuring van {parent}"
+  ],
+  "example": "Wacht op Mama en Papa",
+  "naturalness": {
+   "verdict": "ok",
+   "proposed": "Wacht op {parent}",
+   "reason": "Natuurlijk in NL en BE; kind begrijpt 'mama en papa moeten nog kijken' uit de context van de kaart. Grammaticaal met 1 en 2 namen, zonder verbuiging. 21 tekens met 'Mama en Papa'. Alternatief 'Wacht op goedkeuring van Mama en Papa' = 37 tekens, past niet en is stijver."
+  }
+ }
+}

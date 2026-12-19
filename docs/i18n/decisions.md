@@ -384,3 +384,36 @@ Pliki robocze: `work/ja-around-name-2026-12-19/` (`candidates.json`, `blind.json
 
 **Kontrola:** `i18n_tools.py check ja` – wynik w raporcie redaktora (0 problemów po zmianach). Karta `lang/ja.md`: nowa sekcja „Ustalenia 19.12.2026 – teksty wokół nazwy”. Do etapu kodu: build i18n (słowniki serwera i aplikacji), karta sklepu ja-JP – nowy krótki opis.
 **Pomiar:** 4 uruchomienia ról (tłumacz, naturalność, znaczenie, arbiter), ok. 0,16 mln tokenów; 3 zmienione wpisy (2 × `api.json`, 1 × `store.json`), 2 miejsca bez zmian.
+
+## 2026-12-19 · grafika sklepu: zdanie pod nazwą
+Nowy klucz `store.feature_graphic_line` (`source/store.json`): dwie linie ciemnego tekstu na grafice głównej Google Play, pod nazwą (`app.name`) i hasłem (`welcome.tagline`). Pliki robocze: `work/fg-2026-12-19/` (`tr-a/b.json`, `blind-w1…w5.json`, `naturalness-w1…w5.json`, `meaning-in.json`, `meaning.json`, `arbiter.json`, `final.json`).
+
+- **Zapis:** podział na linie = dokładnie jeden znak nowej linii w tekście (także w pl); każda linia najwyżej 28 znaków (ja: 14 pełnej szerokości). `max` = 57, nie 56: narzędzie liczy znak nowej linii jako 1 (2 × 28 + 1) – przy 56 odpadały da i nl (28/28).
+- **„Obowiązki domowe” tylko w pl.** W pozostałych językach słowa typu chores są zakazane (reguła Pjotera, glosariusz `_forbidden`), więc zdanie mówi „pomaganie (w domu) to gra/zabawa: punkty, naklejki i nagrody”. Recenzent znaczenia: samo „pomaganie” wystarcza tam, gdzie „w domu” nie mieści się w 28 znakach (de, fr, fi, pt, da, nb, sv) – dom wynika z hasła nad zdaniem.
+- **Powtórzenia z nazwą i hasłem:** żadne zdanie nie używa słowa „misja” (uk, es, pt, nl miały je już dwa razy) ani nazwy/hasła; ja: シール raz, w środku listy 「ポイント・シール・ごほうび」, dwie linie pod nazwą 「がんばりシール」 – recenzent na ślepo: czyta się jak marka + lista funkcji, nie powtórzenie; bez ミッション.
+- **Lista dzielona po pierwszym elemencie** (fr, nb, sv, da, pt): trzy terminy nie mieszczą się w jednej linii (29–35 znaków); recenzenci na ślepo: na banerze dopuszczalne. pt: „com” zamiast dwukropka, żeby zdanie czytało się ciągiem.
+- **uk:** półpauza → pauza „—” (karta języka).
+
+### 2026-12-19 · nb, sv · store.feature_graphic_line
+- Tłumacz: „Hjelpsomhet blir lek: …” / „Hjälpsamhet blir lek: …” („pomocność staje się zabawą”).
+- Recenzent naturalności: sztywny rzeczownik abstrakcyjny → „Hverdagen blir lek” / „Vardagen blir en lek” („codzienność staje się zabawą”).
+- Recenzent znaczenia: „codzienność” gubi pomaganie/dom → spór. Arbiter: kryterium 1 – baner przestaje mówić, czego dotyczy aplikacja; sv „en lek” znaczy też „łatwizna” (obietnica ponad pl); jego wersje „Hjelp hjemme er lek” / „Hjälp hemma blir lek”.
+- Drugi czytelnik na ślepo (wersje arbitra): goły rzeczownik czyta się jak rozkaz albo usługa opieki domowej → wersje czasownikowe.
+- Wybór: nb „Å hjelpe til er lek: poeng, / klistremerker og premier” (27/24), sv „Hjälpa till blir lek: poäng, / klistermärken och belöningar” (28/28) – tłumaczenie zwrotne: „Pomaganie to zabawa / Pomaganie staje się zabawą: punkty, naklejki i nagrody”. Ten sam wzór co duńskie „At hjælpe til er leg”, które przeszło oba przeglądy.
+- Powód: kryterium 2 przy zachowanym sensie (pomaganie + zabawa + trzy terminy). Do kart nb/sv przy okazji: „en lek” = „łatwizna” – w hasłach tylko gołe „lek”.
+
+**Kontrola:** jeden znak nowej linii, linie ≤ 28 (ja ≤ 14), terminy z glosariusza, zero słów zakazanych – 16/16. `i18n_tools.py check`: nowy klucz bez uwag we wszystkich językach; zastane, niezwiązane: nb/sv/da po 1 („Wisła” w `catalog` – „polskie znaki”), lt 313 (reguła „polskie znaki” łapie litewskie ą/ę; do tego `child_today.greeting` bez `{name}` i „bonus” w zmiennej `{bonus}`) – do narzędzia/następnej małej zmiany.
+**Pomiar:** 9 uruchomień ról (2 tłumaczy, 4 recenzentów naturalności, 1 znaczenia, 1 arbiter), ok. 0,31 mln tokenów; 16 nowych wpisów; po przeglądach zmienione 4 (uk, pt, nb, sv).
+
+## 2026-12-19 · etykieta „Czeka na…”
+Klucz `task_card.waiting_for` (etykieta na karcie misji dziecka po zgłoszeniu). Powód: zrzuty do sklepu z dwojgiem rodziców. W kodzie `{parent}` to imiona w mianowniku, nieodmieniane, połączone spójnikiem języka (`format.ts` `waitingFor`); nota w źródle o bierniku była nieaktualna – poprawiona, dodane `max` 25 (narzędzie liczy `{parent}` jako 2). Pliki robocze: `work/wf-2026-12-19/`.
+
+- **sk:** „Čaká na {parent}” → „Čaká na kontrolu: {parent}” („Czeka na kontrolę: Mama a Ocko”). Po „na” imiona musiałyby stać w bierniku; po dwukropku zostają w mianowniku. To samo słowo co status u rodzica i wzór czeski.
+- **da:** „Venter på at blive tjekket af {parent}” (40 znaków z „Mor og Far”, dwie linie) → „Skal tjekkes af {parent}” („Ma być sprawdzone przez…”, 26). Zgodne z „Skal tjekkes” w innych miejscach.
+- **nl:** „Wacht op goedkeuring: {parent}” (34, dwie linie) → „Wacht op {parent}” („Czeka na…”, 21). Bez słowa „sprawdzenie”, jak zatwierdzone de/nb/sv; recenzent znaczenia: dopuszczalne, sens wynika z karty po zgłoszeniu; wersja z „goedkeuring van” ma 37 znaków.
+- **lt bez zmian:** „Laukia, kol patikrins: {parent}” (36 znaków z „Mama ir Tėtis”). Tłumacz („Patikrins {parent}”) i recenzent naturalności („Laukia patikros: {parent}”, 30) proponowali skrót z powodu samej liczby znaków; na emulatorze (qa31, 360 px) tekst mieści się w jednej linii (wąskie litery), a forma imion jest poprawna – reguła „zmieniamy tylko to, co faktycznie błędne”. Jeśli kiedyś się zawinie: gotowa wersja „Laukia patikros: {parent}”.
+- **Pozostałe 12 języków bez zmian** (tłumacz + recenzenci na ślepo fal 2 i 3): forma imion poprawna, jedna linia; najdłuższe fi (32) i uk (31) mieszczą się na emulatorze.
+- **Do kart sk, cs, uk, lt, fi:** `{parent}` zawsze w mianowniku → imiona po dwukropku albo jako podmiot, nigdy po przyimku.
+- **Otwarte (poza zakresem):** zapasowy tekst bez imion `fmt.parent_acc_both` jest w sk, cs i uk w bierniku („mamu alebo ocka”, „mámu nebo tátu”, „маму чи тата”) i po dwukropku nie pasuje („Čaká na kontrolu: mamu alebo ocka”); w cs i uk było tak już wcześniej. Do następnej małej zmiany.
+
+**Pomiar:** 4 uruchomienia ról (tłumacz, 2 × naturalność, znaczenie), ok. 0,09 mln tokenów; 3 zmienione wpisy, 0 sporów.

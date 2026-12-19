@@ -1,0 +1,418 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "fr": "mission",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "tâche (comme terme principal)",
+   "corvée",
+   "tâche ménagère",
+   "devoir",
+   "travail",
+   "boulot"
+  ],
+  "note_fr": "terme principal, comme le nom du store « Mes missions » ; « réussir / terminer une mission »"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "fr": "mission",
+  "fr_status": "approved",
+  "note_fr": "identique à task ; pluriel missions"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "fr": "Ça y est !",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "J’ai fini !",
+   "C’est fait !",
+   "Terminé !",
+   "J’ai fait !"
+  ],
+  "note_fr": "une seule forme sans genre ; cri de fierté ; même texte que le nom de l’appli ; U+202F avant « ! »"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "fr": "valider",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "approuver",
+   "autoriser",
+   "accepter (réservé à pass_late)",
+   "confirmer"
+  ],
+  "note_fr": "bouton « Valider », état « Validé » ; VOLONTAIREMENT différent de pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "fr": "renvoyer",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "refuser",
+   "rejeter",
+   "décliner",
+   "échouer"
+  ],
+  "note_fr": "doux, sans punition ; bouton « Renvoyer » ; l’enfant voit « À refaire », « Encore un petit effort ! »"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "fr": "points",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "pièces",
+   "jetons",
+   "argent",
+   "crédits"
+  ],
+  "note_fr": "point/points ; abréviation « pts » sans point final, espace insécable (« 50 pts ») ; « gagner des points », pas « collecter » ; aucune vraie monnaie"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "fr": "autocollant",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "sticker",
+   "gommette",
+   "collant",
+   "vignette",
+   "image"
+  ],
+  "note_fr": "l’autocollant (masc.) ; compris en FR, BE, CH et QC ; « sticker » = anglicisme, « collant » = québécois, « gommette » = maternelle"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "fr": "album",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "cahier",
+   "livre",
+   "classeur"
+  ],
+  "note_fr": "album d’autocollants ; pluriel albums"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "fr": "pochette",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "paquet",
+   "booster",
+   "pack",
+   "sachet",
+   "colis"
+  ],
+  "note_fr": "comme les pochettes Panini ; « pochette d’autocollants », « Ouvre ta pochette ! » ; récompense de série, jamais achetée"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "fr": "tirelire",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "cochon",
+   "caisse",
+   "compte épargne"
+  ],
+  "note_fr": "« mettre dans la tirelire », à la fin « casser la tirelire » (expression naturelle) ou « ouvrir »"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "fr": "récompense",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "prix (ambigu : prix = cena)",
+   "cadeau (sauf onglet)",
+   "lot",
+   "gain"
+  ],
+  "note_fr": "récompense choisie par la famille, payée en points ; « Récompenses » = 11 car. → onglet (max 10) « Cadeaux »"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "fr": "boutique",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "magasin",
+   "commerce",
+   "store",
+   "shop",
+   "petite boutique"
+  ],
+  "note_fr": "onglet « Boutique » (8) ; uniquement des points, jamais de vrai argent"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "fr": "série",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "streak",
+   "suite",
+   "répétition",
+   "enchaînement"
+  ],
+  "note_fr": "jours d’affilée, comme Duolingo FR (« série de 7 jours », « 7 jours d’affilée ») ; JAMAIS pour schedule"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "fr": "bonus",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "prime",
+   "extra",
+   "supplément"
+  ],
+  "note_fr": "invariable (« des bonus », « +5 pts de bonus ») ; prime = prime salariale"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "fr": "thème",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "motif",
+   "skin",
+   "apparence (comme terme)"
+  ],
+  "note_fr": "comme Android FR (« Thème sombre ») ; 25 thèmes"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "fr": "avatar",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "photo de profil (sauf vraie photo)",
+   "personnage"
+  ],
+  "note_fr": "l’avatar (masc.) : avatar commun / rare / légendaire"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "fr": "cadre",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "bordure",
+   "contour",
+   "encadrement"
+  ],
+  "note_fr": "cadre d’avatar (masc.)"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "fr": "commun",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "ordinaire",
+   "normal",
+   "banal",
+   "standard"
+  ],
+  "note_fr": "comme dans les jeux : commun / rare / légendaire ; accord : autocollant commun, pochette commune ; adjectif APRÈS le nom"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "fr": "rare",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "peu commun"
+  ],
+  "note_fr": "autocollant rare (après le nom ; « un rare autocollant » = un des rares)"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "fr": "légendaire",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "épique",
+   "mythique"
+  ],
+  "note_fr": "autocollant légendaire"
+ },
+ "family": {
+  "pl": "rodzina",
+  "fr": "famille",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "foyer",
+   "ménage",
+   "nom de famille (= nazwisko)"
+  ],
+  "note_fr": "« nom de la famille », « nom de votre famille » – jamais « nom de famille » (= nom patronymique) ; adjectif « familial » ou « en famille »"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "fr": "maison",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "foyer",
+   "ménage",
+   "domicile (sauf textes juridiques)",
+   "logement"
+  ],
+  "note_fr": "l’enfant peut avoir plusieurs maisons : « chez maman », « chez papa », « deux maisons »"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "fr": "parent",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "parent·e",
+   "tuteur (sauf textes juridiques)",
+   "géniteur"
+  ],
+  "note_fr": "masc. épicène ; dans les textes enfant : « papa ou maman », « tes parents » ; juridique : « titulaire de l’autorité parentale » si nécessaire"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "fr": "adulte",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "grande personne",
+   "grand",
+   "majeur"
+  ],
+  "note_fr": "épicène ; aussi dans les textes enfant (« Demande à un adulte ») – pas de distinction adult/grown-up en fr"
+ },
+ "child": {
+  "pl": "dziecko",
+  "fr": "enfant",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "gamin",
+   "gosse",
+   "môme",
+   "kid",
+   "bambin"
+  ],
+  "note_fr": "épicène (un/une enfant) ; pluriel enfants ; onglet « Enfants »"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "fr": "Aujourd’hui",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "Auj.",
+   "Ce jour",
+   "Tableau de bord"
+  ],
+  "note_fr": "onglet et écran principal ; 11 car. > max 10 de l’onglet → à décider : relever max à 11, sinon « Jour » (paire avec « Semaine ») ; apostrophe U+2019"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "fr": "code",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "PIN",
+   "mot de passe",
+   "code d’invitation (sauf si clarté nécessaire)"
+  ],
+  "note_fr": "« code à 6 chiffres » ou « code QR »"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "fr": "appareil",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "device",
+   "dispositif",
+   "machine"
+  ],
+  "note_fr": "dans les textes enfant : « téléphone », « tablette » (jamais portable/cellulaire/natel)"
+ },
+ "profile": {
+  "pl": "profil",
+  "fr": "profil",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "compte (autre notion)"
+  ],
+  "note_fr": "le profil (masc.)"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "fr": "collection",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "recueil"
+  ],
+  "note_fr": "« ma collection » ; verbe « collectionner »"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "fr": "accepter",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "valider (réservé à approve)",
+   "compter",
+   "passer",
+   "approuver"
+  ],
+  "note_fr": "accepter une déclaration en retard – VOLONTAIREMENT différent de approve ; bouton « Accepter », « Accepter pour {points} pts »"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "fr": "Missions",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "Menu",
+   "Modèles (comme nom d’onglet)",
+   "Catalogue",
+   "Liste"
+  ],
+  "note_fr": "onglet parent avec les modèles de missions (8 car.)"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "fr": "répétition",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "série",
+   "planning",
+   "périodicité",
+   "programme"
+  ],
+  "note_fr": "attribution récurrente ; « Arrêter la répétition », « répétitions en cours », « se répète chaque lundi » ; « récurrence » acceptable dans les réglages ; JAMAIS streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "fr": "bouclier",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "protection",
+   "écu",
+   "gel de série"
+  ],
+  "note_fr": "« Le bouclier a sauvé ta série ! » (masc.)"
+ },
+ "_forbidden": [
+  "\\bcorvées?\\b",
+  "\\btâches?\\s+(ménagères?|domestiques?)\\b",
+  "\\btravaux\\s+(ménagers|domestiques)\\b",
+  "\\btravail\\s+(ménager|domestique)\\b",
+  "\\bfaire\\s+le\\s+ménage\\b",
+  "\\bdevoirs\\b",
+  "\\bobligations?\\b(?!\\s+l[ée]gales?)",
+  "\\bstickers?\\b",
+  "\\bstreaks?\\b",
+  "\\bboosters?\\b"
+ ]
+}

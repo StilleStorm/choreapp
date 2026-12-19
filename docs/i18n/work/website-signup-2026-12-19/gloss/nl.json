@@ -1,0 +1,407 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "nl": "missie",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "taak (als hoofdterm)",
+   "klusje",
+   "klus",
+   "karwei",
+   "corvee",
+   "plicht",
+   "opdracht (als hoofdterm)"
+  ],
+  "note_nl": "hoofdterm zoals de appnaam Missies; de missie, missies; ‘een missie doen/afmaken’; ‘taak’ klinkt naar school en plicht"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "nl": "missie",
+  "nl_status": "approved",
+  "note_nl": "identiek aan task"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "nl": "Gelukt!",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "Klaar!",
+   "Gedaan!",
+   "Ik heb het gedaan!",
+   "Afgevinkt"
+  ],
+  "note_nl": "één vorm zonder geslacht; trotse uitroep (7 tekens); ‘Klaar!’ klinkt als afgevinkte klus, ‘Gedaan!’ in BE ook ‘afgelopen’"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "nl": "goedkeuren",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "bevestigen",
+   "accepteren (= pass_late)",
+   "valideren"
+  ],
+  "note_nl": "knop: Goedkeuren; status: Goedgekeurd; bewust anders dan pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "nl": "terugsturen",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "afwijzen",
+   "weigeren",
+   "afkeuren",
+   "verwerpen"
+  ],
+  "note_nl": "mild, zonder straf; knop: Terugsturen; status: Teruggestuurd; kind ziet bv. ‘Probeer het nog eens’"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "nl": "punten",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "muntjes",
+   "geld",
+   "credits",
+   "pnt"
+  ],
+  "note_nl": "1 punt, 2 punten; afkorting ‘pt’ zonder punt (‘50 pt’); geen echte munt"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "nl": "sticker",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "plaatje (NL)",
+   "prentje (BE)",
+   "plakker",
+   "klever",
+   "etiket"
+  ],
+  "note_nl": "de sticker, stickers; gedeeld NL/BE; samenstellingen aaneen: stickeralbum, stickerpakje"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "nl": "album",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "boek",
+   "schrift",
+   "plakboek"
+  ],
+  "note_nl": "stickeralbum (aaneen); het album, albums"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "nl": "pakje",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "booster",
+   "zakje",
+   "pakket",
+   "doos"
+  ],
+  "note_nl": "het pakje, pakjes (zoals Panini in NL en BE); stickerpakje; krijg je voor een reeks, nooit te koop voor geld"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "nl": "spaarvarken",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "spaarpot (als hoofdterm)",
+   "spaarrekening",
+   "kluis"
+  ],
+  "note_nl": "punten sparen voor een doel; ‘sparen voor …’, punten ‘opnemen’; ‘spaarvarken openen’, ‘kapotslaan’ alleen speels"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "nl": "beloning",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "prijs",
+   "premie",
+   "cadeau",
+   "traktatie"
+  ],
+  "note_nl": "beloningen die het gezin zelf kiest, te koop voor punten; tab: Beloningen (10)"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "nl": "winkel",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "winkeltje",
+   "shop",
+   "markt",
+   "kiosk"
+  ],
+  "note_nl": "punten inruilen voor beloningen en stickers; nooit echt geld"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "nl": "reeks",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "serie",
+   "streak",
+   "herhaling (= schedule)"
+  ],
+  "note_nl": "dagen op rij (zoals Duolingo nl ‘je reeks’); bij kinderen met ‘dagen op rij’: ‘Je reeks: 7 dagen op rij!’"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "nl": "bonus",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "premie",
+   "extraatje"
+  ],
+  "note_nl": "de bonus, bonussen; ‘+{points} pt bonus’"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "nl": "thema",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "motief",
+   "skin",
+   "stijl"
+  ],
+  "note_nl": "uiterlijk van de app (25 keuzes); het thema, thema’s; ‘Donker thema’ zoals Android"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "nl": "avatar",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "profielfoto",
+   "poppetje"
+  ],
+  "note_nl": "de avatar, avatars"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "nl": "rand",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "lijst (NL)",
+   "kader (BE)",
+   "frame"
+  ],
+  "note_nl": "versierde rand om de avatar; ‘lijst’ en ‘kader’ verschillen NL/BE, ‘rand’ is gedeeld; in de catalogus ‘Rand: …’"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "nl": "gewoon",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "normaal",
+   "standaard",
+   "algemeen"
+  ],
+  "note_nl": "chip: Gewoon; verbogen: een gewone sticker, een gewoon pakje"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "nl": "zeldzaam",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "raar (= vreemd!)",
+   "bijzonder"
+  ],
+  "note_nl": "chip: Zeldzaam; verbogen: een zeldzame sticker; let op valse vriend ‘raar’"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "nl": "legendarisch",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "episch",
+   "mythisch"
+  ],
+  "note_nl": "chip: Legendarisch; verbogen: een legendarische sticker"
+ },
+ "family": {
+  "pl": "rodzina",
+  "nl": "gezin",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "familie",
+   "huishouden"
+  ],
+  "note_nl": "het gezin = ouders en kinderen; ‘familie’ is de bredere familie (valse vriend); ‘naam van het gezin’, nooit ‘familienaam’ (= achternaam)"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "nl": "thuis",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "huishouden",
+   "woning"
+  ],
+  "note_nl": "een kind kan meerdere thuizen hebben (bij mama en bij papa); in de winkeltekst ‘gezinnen met twee thuizen’"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "nl": "ouder",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "vader/moeder als algemene term",
+   "verzorger"
+  ],
+  "note_nl": "in instellingen en juridische teksten; in kindteksten liever ‘mama of papa’"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "nl": "volwassene",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "ouder (als je alle volwassenen bedoelt)"
+  ],
+  "note_nl": "in kindteksten warmer: ‘mama of papa’, ‘een volwassene’, ‘grote mensen’ (NL en BE)"
+ },
+ "child": {
+  "pl": "dziecko",
+  "nl": "kind",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "jongere",
+   "minderjarige (behalve juridisch)",
+   "kleuter"
+  ],
+  "note_nl": "het kind, kinderen; tegen ouders ook ‘je kind’"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "nl": "Vandaag",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "Heden",
+   "Nu"
+  ],
+  "note_nl": "hoofdscherm en tab; ‘Vandaag’ (7)"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "nl": "code",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "pincode",
+   "wachtwoord",
+   "sleutel"
+  ],
+  "note_nl": "eenmalige code (6 cijfers) of QR-code; ‘6-cijferige code’ formeel, ‘6 cijfers’ voor kinderen"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "nl": "apparaat",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "toestel (BE)",
+   "device",
+   "gsm (BE)",
+   "mobieltje (NL)"
+  ],
+  "note_nl": "voor ouders; tegen kinderen ‘telefoon’ of ‘tablet’"
+ },
+ "profile": {
+  "pl": "profil",
+  "nl": "profiel",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "account (= ander begrip)"
+  ],
+  "note_nl": "het profiel, profielen"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "nl": "verzameling",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "collectie"
+  ],
+  "note_nl": "de verzameling stickers; ‘collectie’ klinkt naar mode/museum"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "nl": "accepteren",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "goedkeuren (= approve)",
+   "goedrekenen",
+   "meetellen"
+  ],
+  "note_nl": "te laat ingediende missie toch aannemen; BEWUST ander woord dan goedkeuren; knop ‘Accepteren voor {points} pt’, status ‘Geaccepteerd’"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "nl": "Missies",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "Menu",
+   "Sjablonen",
+   "Lijst"
+  ],
+  "note_nl": "tab van de ouder met missiesjablonen; zelfde woord als appnaam – in tekst ‘de tab Missies’"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "nl": "herhaling",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "reeks (= streak)",
+   "serie",
+   "rooster",
+   "schema"
+  ],
+  "note_nl": "terugkerende missie; ‘Herhaling stoppen’, ‘elke week herhalen’; NOOIT ‘reeks’"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "nl": "schild",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "bescherming",
+   "joker"
+  ],
+  "note_nl": "het schild; ‘Het schild heeft je reeks gered!’"
+ },
+ "_forbidden": [
+  "\\bklus(je|jes|sen)?\\b",
+  "klusjes",
+  "\\bkarwei",
+  "\\bcorvee",
+  "huishoudelijk(e)? (werk|taken|klus)",
+  "huishoud(taak|taken|klus)",
+  "\\bplicht(en)?\\b",
+  "\\bverplichting",
+  "\\bhuiswerk",
+  "\\bta(ak|ken|akje|akjes)\\b",
+  "poetsschema",
+  "schoonmaakrooster",
+  "taakverdeling",
+  "\\bfamilienaam"
+ ]
+}

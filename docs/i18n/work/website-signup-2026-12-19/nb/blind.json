@@ -1,0 +1,486 @@
+{
+ "_page": "Public web page for parents: a small indie studio looks for parents to test its free Android family app in a closed Google Play test. Tone: a friendly indie developer talking to another parent; informal, concrete, a little humour, no marketing-speak.",
+ "_reader": "who: public (a parent)",
+ "_placeholders": {
+  "{app}": "app name under the icon, inserted by the page: \"Klarte det!\" (fixed, cannot be inflected or changed)",
+  "{title}": "store title, inserted by the page: \"Klarte det! Oppdrag og merker\""
+ },
+ "_fixed_app_labels": {
+  "done_button": "Klarte det!",
+  "done_button_f": "Klarte det!",
+  "today_tab_child": "I dag",
+  "to_review_section": "Til godkjenning",
+  "redo_button": "Send tilbake",
+  "one_is_enough": "Én er nok",
+  "switch_to_child": "Bytt til barnets konto",
+  "piggy_title": "Sparegris",
+  "rarity_common": "Vanlig",
+  "rarity_rare": "Sjelden",
+  "rarity_legendary": "Legendarisk",
+  "term_streak": "rekke",
+  "term_shield": "skjold"
+ },
+ "_note": "Fixed app labels and glossary terms are the app's real wording: do not propose other words for them; you may comment on how the sentence around them is built. Lower-casing / agreement of rarity words in running text is allowed.",
+ "keys": {
+  "meta.title": {
+   "text": "{title} · vi søker testere",
+   "who": "public",
+   "where": "Browser tab / search result title. {title} = the app's store title; after it a short 'we are looking for testers'"
+  },
+  "meta.description": {
+   "text": "Familieapp for Android: oppdrag for barn, poeng, premier og klistremerker. Meld deg på den lukkede testen i Google Play.",
+   "who": "public",
+   "where": "Search-engine description of the page: what the app is, and an invitation to sign up for the closed test on Google Play"
+  },
+  "back": {
+   "text": "Stille Storm Studio",
+   "who": "public",
+   "where": "Top-left link back to the studio's site; studio name, never translated"
+  },
+  "lang.label": {
+   "text": "Språk",
+   "who": "public",
+   "where": "Label of the language picker"
+  },
+  "lang.suggest": {
+   "text": "Les på norsk",
+   "who": "public",
+   "where": "Short link shown to a visitor whose browser is set to this language while the page is in another one: 'Read in <this language>'"
+  },
+  "lang.dismiss": {
+   "text": "Lukk",
+   "who": "public",
+   "where": "Button closing that language suggestion"
+  },
+  "hero.badge": {
+   "text": "Vi søker testere",
+   "who": "public",
+   "where": "Small badge above the app name at the top of the page"
+  },
+  "hero.chips[0]": {
+   "text": "Android",
+   "who": "public",
+   "where": "Chip under the headline (platform name)"
+  },
+  "hero.chips[1]": {
+   "text": "Lukket test i Google Play",
+   "who": "public",
+   "where": "Chip under the headline: the kind of test (closed test on Google Play)"
+  },
+  "hero.chips[2]": {
+   "text": "17 språk",
+   "who": "public",
+   "where": "Chip under the headline: the app comes in 17 languages"
+  },
+  "hero.lead": {
+   "text": "Du fordeler hvem som skal gjøre hva hjemme, men det er likevel du som må holde styr på om det faktisk ble gjort? Med appen gir du barnet et oppdrag, barnet trykker «Klarte det!», og du godkjenner når du har sett det ryddige rommet med egne øyne. Poengene bytter barnet mot premier som du bestemmer, og i tillegg samler det klistremerker i albumet.",
+   "who": "public",
+   "where": "Lead paragraph at the top. Opens with the parent's everyday problem (you hand out things for the kids to do and still end up keeping track of who was supposed to do what), then what the app does: you give the child a mission, the child taps the done button (quoted app label), you approve once you have actually seen the tidy room; the child spends points on rewards you choose and collects stickers into an album. {app} = app name"
+  },
+  "hero.promise": {
+   "text": "Ingen reklame, ingen innsamling av data om barn.",
+   "who": "public",
+   "where": "One short line under the lead: no ads, no collecting of children's data"
+  },
+  "hero.cta": {
+   "text": "Bli tester",
+   "who": "public",
+   "where": "Main button: scrolls to the sign-up form (become a tester)"
+  },
+  "hero.github": {
+   "text": "Koden på GitHub",
+   "who": "public",
+   "where": "Secondary link to the source code on GitHub"
+  },
+  "shots.title": {
+   "text": "Slik ser det ut",
+   "who": "public",
+   "where": "Heading of the screenshot gallery"
+  },
+  "shots.welcome": {
+   "text": "Start: lag en familie eller bli med via kode",
+   "who": "public",
+   "where": "Screenshot caption: start screen, you create a family or join with a code"
+  },
+  "shots.today": {
+   "text": "«I dag» hos barnet: dagens oppdrag og en fremdriftslinje",
+   "who": "public",
+   "where": "Screenshot caption: the child's Today screen (quoted tab label) with today's missions and a progress bar"
+  },
+  "shots.frames": {
+   "text": "Avatarrammer og temaer – hvert barn velger sine egne",
+   "who": "public",
+   "where": "Screenshot caption: avatar frames and themes, each child picks their own"
+  },
+  "shots.approvals": {
+   "text": "«Til godkjenning»: du godkjenner eller sender tilbake",
+   "who": "public",
+   "where": "Screenshot caption: the parent's section of reported missions (quoted app section heading); you approve or send back to be redone"
+  },
+  "shots.shop": {
+   "text": "Butikken: premier for poeng – du bestemmer hvilke",
+   "who": "public",
+   "where": "Screenshot caption: shop, rewards for points, chosen by the parent"
+  },
+  "shots.album": {
+   "text": "Klistremerkealbum",
+   "who": "public",
+   "where": "Screenshot caption: sticker album"
+  },
+  "shots.pack": {
+   "text": "Pakkeåpning: vanlig, sjelden, legendarisk",
+   "who": "public",
+   "where": "Screenshot caption: opening a sticker pack; the three rarities (app's rarity words)"
+  },
+  "shots.switch": {
+   "text": "Uten egen telefon? Barnet bruker din",
+   "who": "public",
+   "where": "Screenshot caption: a child without a phone uses the parent's phone"
+  },
+  "shots.prev": {
+   "text": "Forrige skjermbilde",
+   "who": "public",
+   "where": "Accessible label of the gallery's 'previous screenshot' arrow"
+  },
+  "shots.next": {
+   "text": "Neste skjermbilde",
+   "who": "public",
+   "where": "Accessible label of the gallery's 'next screenshot' arrow"
+  },
+  "features.title": {
+   "text": "Dette kan appen",
+   "who": "public",
+   "where": "Heading of the feature list (what the app can do)"
+  },
+  "features.items.missions.t": {
+   "text": "Oppdrag for barna",
+   "who": "public",
+   "where": "Feature card title: missions for children"
+  },
+  "features.items.missions.d": {
+   "text": "Engangsoppdrag eller oppdrag som gjentas (hver dag eller på valgte dager), med poeng og frist hvis du vil. For hvert enkelt barn, eller med «Én er nok» når det holder at ett barn gjør det.",
+   "who": "public",
+   "where": "Feature card text: one-off or repeating (daily / on chosen days), with points and an optional deadline; for every child, or the app option where one child doing it is enough (quoted app label)"
+  },
+  "features.items.approve.t": {
+   "text": "Foreldre sjekker med egne øyne",
+   "who": "public",
+   "where": "Feature card title: the parent checks in real life (colloquial, slightly humorous)"
+  },
+  "features.items.approve.d": {
+   "text": "Barnet sender inn oppdraget, og du godkjenner, trykker «Send tilbake» eller gir færre poeng hvis det ble for sent. Du kan også merke oppdraget som ferdig for barnet.",
+   "who": "public",
+   "where": "Feature card text: the child reports, you approve, send it back (quoted app button label) or give fewer points for being late; you can also tick it off for the child"
+  },
+  "features.items.shop.t": {
+   "text": "Poeng og premiebutikk",
+   "who": "public",
+   "where": "Feature card title: points and a reward shop"
+  },
+  "features.items.shop.d": {
+   "text": "Premiene finner du på selv, for eksempel 30 minutter med spill. Barnet betaler med poengene det har samlet.",
+   "who": "public",
+   "where": "Feature card text: you invent the rewards (example: 30 minutes of gaming); the child buys them with collected points"
+  },
+  "features.items.streak.t": {
+   "text": "Rekke og skjold",
+   "who": "public",
+   "where": "Feature card title: the two app terms 'streak' and 'shield'"
+  },
+  "features.items.streak.d": {
+   "text": "En rekke med gode dager. Hver 7. dag får barnet et skjold som redder rekken en dag det går dårligere.",
+   "who": "public",
+   "where": "Feature card text: a streak of good days; every 7 days the child gets a shield that saves the streak on a worse day"
+  },
+  "features.items.stickers.t": {
+   "text": "Klistremerker og album",
+   "who": "public",
+   "where": "Feature card title: stickers and album"
+  },
+  "features.items.stickers.d": {
+   "text": "Pakker med åpningsanimasjon og tre sjeldenhetsgrader: vanlig, sjelden, legendarisk. Alt havner i hyllen med albumene.",
+   "who": "public",
+   "where": "Feature card text: packs with an opening animation and rarities (app's three rarity words); everything lands on a shelf of albums"
+  },
+  "features.items.piggy.t": {
+   "text": "Sparegris",
+   "who": "public",
+   "where": "Feature card title: the app's piggy bank feature"
+  },
+  "features.items.piggy.d": {
+   "text": "Barnet sparer poeng til et mål det har valgt selv, og når sparegrisen er full, knuser det den med en hammer.",
+   "who": "public",
+   "where": "Feature card text: the child saves points towards a chosen goal and, when the piggy bank is full, smashes it with a hammer"
+  },
+  "features.items.styles.t": {
+   "text": "25 temaer å velge mellom",
+   "who": "public",
+   "where": "Feature card title: 25 visual styles to choose from"
+  },
+  "features.items.styles.d": {
+   "text": "Hvert barn velger sitt eget tema: kawaii, pixel-RPG, manga, verdensrommet, ender, kapybara… I tillegg avatarer og rammer.",
+   "who": "public",
+   "where": "Feature card text: each child has their own look; examples of style names (kawaii, pixel RPG, manga, space, ducks, capybara…); plus avatars and frames"
+  },
+  "features.items.nomail.t": {
+   "text": "Barnet trenger ingen e-post",
+   "who": "public",
+   "where": "Feature card title: the child needs no e-mail address"
+  },
+  "features.items.nomail.d": {
+   "text": "Barnet blir med via QR-kode eller en 6-sifret kode fra deg. Ingen e-post og ikke noe ekte navn. Ingen telefon? Appen fungerer også på telefonen din.",
+   "who": "public",
+   "where": "Feature card text: the child joins with a QR code or 6 digits from the parent; no e-mail, no real name; no phone? it also works on the parent's phone"
+  },
+  "features.extras": {
+   "text": "I tillegg: påminnelser med stilletid, ukevisning, oppdragsmaler og «Klarte det!» som virker uten nett.",
+   "who": "public",
+   "where": "One line under the cards: also reminders with quiet hours, a week view, mission templates, and the done button (quoted app label) working offline"
+  },
+  "how.title": {
+   "text": "Slik foregår testen",
+   "who": "public",
+   "where": "Heading: how the test works"
+  },
+  "how.steps[0].t": {
+   "text": "Du melder deg på",
+   "who": "public",
+   "where": "Step 1 title: you sign up"
+  },
+  "how.steps[0].d": {
+   "text": "Skjemaet nedenfor tar et minutt. Vi trenger e-postadressen til Google-kontoen din, fordi testen går via Google Play.",
+   "who": "public",
+   "where": "Step 1 text: the form below takes a minute; the e-mail of your Google account is needed because the test runs through Google Play"
+  },
+  "how.steps[1].t": {
+   "text": "Vi legger deg til i testen",
+   "who": "public",
+   "where": "Step 2 title: we add you to the test"
+  },
+  "how.steps[1].d": {
+   "text": "Du får en e-post med en lenke fra oss. Der blir du med i testen og installerer appen fra Play Butikk.",
+   "who": "public",
+   "where": "Step 2 text: you get an e-mail from us with a link; you join the test and install the app from the Play Store"
+  },
+  "how.steps[2].t": {
+   "text": "Dere bruker appen og sier fra om det som skurrer",
+   "who": "public",
+   "where": "Step 3 title: you (the family, plural) use it and tell us what is not working"
+  },
+  "how.steps[2].d": {
+   "text": "Helt vanlig, med barna, i hverdagen. Alle tilbakemeldinger hjelper, særlig de gretne.",
+   "who": "public",
+   "where": "Step 3 text: normally, with the kids, day to day; every remark helps, especially the grumpy one (light humour)"
+  },
+  "how.kids": {
+   "text": "Barn med egen telefon får sin egen veiledning i samme e-post. Barn uten telefon bruker telefonen til en forelder («Bytt til barnets konto»).",
+   "who": "public",
+   "where": "Note under the steps: children with their own phone get separate instructions in the same e-mail; a child without a phone uses the parent's phone (quoted app label of the switch-to-child-account row)"
+  },
+  "reqs.title": {
+   "text": "Dette trenger du",
+   "who": "public",
+   "where": "Heading: what you need"
+  },
+  "reqs.items[0]": {
+   "text": "Android 8 eller nyere (fungerer fra 7.0 med oppdatert Android System WebView)",
+   "who": "public",
+   "where": "Requirement: Android 8 or newer (works from 7.0 with an up-to-date Android System WebView)"
+  },
+  "reqs.items[1]": {
+   "text": "En Google-konto (Gmail eller Workspace)",
+   "who": "public",
+   "where": "Requirement: a Google account (Gmail or Workspace)"
+  },
+  "reqs.items[2]": {
+   "text": "Et land der testen allerede er i gang. Vi åpner land for land. Er den ikke i gang hos deg ennå, meld deg på likevel, så skriver vi når den starter",
+   "who": "public",
+   "where": "Requirement: a country where the test already runs; we open country by country; if yours is not open yet, sign up and we will write when it opens"
+  },
+  "reqs.items[3]": {
+   "text": "Ca. 24 MB ledig plass",
+   "who": "public",
+   "where": "Requirement: about 24 MB of space"
+  },
+  "reqs.items[4]": {
+   "text": "Tillatelser: internett og eventuelt varsler. Ingen tilgang til kamera, posisjon eller kontakter",
+   "who": "public",
+   "where": "Requirement/permissions: internet and optionally notifications; no camera, location or contacts"
+  },
+  "reqs.items[5]": {
+   "text": "Appen finnes på 17 språk, er gratis og uten reklame",
+   "who": "public",
+   "where": "Fact line: the app works in 17 languages, is free and has no ads"
+  },
+  "form.title": {
+   "text": "Meld deg på testen",
+   "who": "public",
+   "where": "Form heading: sign up for the test"
+  },
+  "form.lead": {
+   "text": "Fyll ut skjemaet, så er det gjort. Vi sender deg en e-post med lenke til testen.",
+   "who": "public",
+   "where": "Text under the form heading: fill it in and you are done; we will e-mail you a link to the test"
+  },
+  "form.name": {
+   "text": "Fornavn eller kallenavn",
+   "who": "public",
+   "where": "Field label: first name or nickname"
+  },
+  "form.email": {
+   "text": "E-post til Google-kontoen",
+   "who": "public",
+   "where": "Field label: e-mail of your Google account"
+  },
+  "form.emailPh": {
+   "text": "navn@gmail.com",
+   "who": "public",
+   "where": "Placeholder: example gmail.com address with a neutral local word for 'name' (ASCII only before @)"
+  },
+  "form.emailHint": {
+   "text": "Gmail eller Google Workspace. Google Play tar ikke imot andre adresser (f.eks. @hotmail.no).",
+   "who": "public",
+   "where": "Hint under the e-mail field: Gmail or Google Workspace; Google Play rejects other addresses (may give one local non-Google provider as an example)"
+  },
+  "form.country": {
+   "text": "Land",
+   "who": "public",
+   "where": "Field label: country"
+  },
+  "form.countryPh": {
+   "text": "Velg land",
+   "who": "public",
+   "where": "Select placeholder: choose a country"
+  },
+  "form.countryOther": {
+   "text": "Annet land",
+   "who": "public",
+   "where": "Select option: another country"
+  },
+  "form.countryHint": {
+   "text": "Landet til Play Butikk-kontoen din. Testen åpner land for land. Er den ikke i gang hos deg ennå, skriver vi når den starter.",
+   "who": "public",
+   "where": "Hint under the country field: the country of your Play Store account; the test opens country by country; if yours is not open yet, we will write when it opens"
+  },
+  "form.consent": {
+   "text": "Jeg samtykker til e-post om testen (lenke, veiledning, spørsmål om tilbakemelding)",
+   "who": "public",
+   "where": "Checkbox: I agree to receive e-mails about the test (link, instructions, requests for feedback)"
+  },
+  "form.optional": {
+   "text": "Valgfritt, men nyttig",
+   "who": "public",
+   "where": "Sub-heading of the optional fields: optional, but it helps"
+  },
+  "form.kidsAges": {
+   "text": "Barnas alder",
+   "who": "public",
+   "where": "Field label: children's ages"
+  },
+  "form.kidsAgesHint": {
+   "text": "F.eks. 7, 10. Bare alder, ingen navn.",
+   "who": "public",
+   "where": "Hint: e.g. 7, 10; ages only, no names"
+  },
+  "form.kidsPhones": {
+   "text": "Har barna egne telefoner?",
+   "who": "public",
+   "where": "Question: do the children have their own phones?"
+  },
+  "form.yes": {
+   "text": "Ja",
+   "who": "public",
+   "where": "Radio option: yes"
+  },
+  "form.no": {
+   "text": "Nei",
+   "who": "public",
+   "where": "Radio option: no"
+  },
+  "form.android": {
+   "text": "Android-versjon",
+   "who": "public",
+   "where": "Field label: Android version"
+  },
+  "form.device": {
+   "text": "Telefonmodell",
+   "who": "public",
+   "where": "Field label: phone model"
+  },
+  "form.comment": {
+   "text": "Noe mer?",
+   "who": "public",
+   "where": "Field label: anything else?"
+  },
+  "form.commentPh": {
+   "text": "F.eks. hva som er mest slitsomt med å holde styr på hvem som gjør hva hjemme",
+   "who": "public",
+   "where": "Placeholder: e.g. what wears you (the family) out most about keeping track of who does what at home"
+  },
+  "form.privacy": {
+   "text": "Vi spør ikke om navn, e-postadresser eller bilder av barna, og vi vil ikke ha dem.",
+   "who": "public",
+   "where": "Privacy line: we do not ask for children's names, e-mail addresses or photos and do not want to receive them"
+  },
+  "form.privacyLink": {
+   "text": "Personvernerklæring",
+   "who": "public",
+   "where": "Link: privacy policy"
+  },
+  "form.submit": {
+   "text": "Meld meg på",
+   "who": "public",
+   "where": "Submit button, first person: 'I'm signing up' / sign me up"
+  },
+  "form.sending": {
+   "text": "Sender…",
+   "who": "public",
+   "where": "Submit button while sending"
+  },
+  "form.success": {
+   "text": "Du står på listen!",
+   "who": "public",
+   "where": "Success heading: you are on the list!"
+  },
+  "form.successText": {
+   "text": "Takk! Vi sender deg en e-post med lenke til testen, vanligvis innen en dag eller to. Har testen ikke startet i landet ditt ennå, sier vi fra når den gjør det.",
+   "who": "public",
+   "where": "Success text: thanks; we will e-mail the test link, usually within a day or two; if the test has not opened in your country yet, we will get in touch when it does"
+  },
+  "form.error": {
+   "text": "Noe gikk galt. Prøv igjen om litt.",
+   "who": "public",
+   "where": "Error message: something went wrong, try again in a moment"
+  },
+  "form.rateLimited": {
+   "text": "For mange forsøk på en gang. Prøv igjen om noen minutter.",
+   "who": "public",
+   "where": "Error message: too many attempts at once, try again in a few minutes"
+  },
+  "form.invalid": {
+   "text": "Sjekk feltene som er merket.",
+   "who": "public",
+   "where": "Error message: check the highlighted fields"
+  },
+  "footer.made": {
+   "text": "Laget av Stille Storm Studio.",
+   "who": "public",
+   "where": "Footer: made by Stille Storm Studio (studio name untranslated)"
+  },
+  "footer.repo": {
+   "text": "Kildekode på GitHub",
+   "who": "public",
+   "where": "Footer link: source code on GitHub"
+  },
+  "footer.privacy": {
+   "text": "Personvernerklæring",
+   "who": "public",
+   "where": "Footer link: privacy policy"
+  },
+  "footer.studio": {
+   "text": "Tilbake til Stille Storm Studio",
+   "who": "public",
+   "where": "Footer link: back to Stille Storm Studio"
+  }
+ }
+}

@@ -1,0 +1,452 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "pt": "missão",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "tarefa",
+   "tarefa doméstica",
+   "afazer",
+   "obrigação",
+   "dever",
+   "trabalho de casa",
+   "lição de casa",
+   "serviço de casa"
+  ],
+  "note_pt": "termo principal, como o nome «Missões»; pl. missões; „completar/cumprir uma missão”; „tarefa” = trabalho de casa da escola (BR) e obrigações – nunca"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "pt": "missão",
+  "pt_status": "approved",
+  "note_pt": "idêntico a task; feminino: „missão nova”, „missão aprovada”"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "pt": "Consegui!",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "Feito!",
+   "Pronto!",
+   "Concluído!",
+   "Terminei!",
+   "Fiz!",
+   "Já está!"
+  ],
+  "note_pt": "uma só forma sem género, igual em PT e BR (9 car., max 12); grito de orgulho; seletor Zrobiłem/Zrobiłam desnecessário"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "pt": "aprovar",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "confirmar",
+   "validar",
+   "autorizar",
+   "aceitar (= pass_late)"
+  ],
+  "note_pt": "botão „Aprovar”, estado „Aprovada”; PROPOSITADAMENTE diferente de pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "pt": "devolver",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "rejeitar",
+   "recusar",
+   "reprovar",
+   "chumbar"
+  ],
+  "note_pt": "suave, sem castigo: botão „Devolver”, estado „Devolvida”; a criança vê „Vamos tentar outra vez?”"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "pt": "pontos",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "moedas",
+   "dinheiro",
+   "ptos."
+  ],
+  "note_pt": "ponto/pontos; abreviatura „pts” („50 pts”); „ganhar pontos”; não é dinheiro"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "pt": "sticker",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "figurinha",
+   "cromo",
+   "autocolante",
+   "adesivo",
+   "selo",
+   "estampa"
+  ],
+  "note_pt": "masculino: o sticker, os stickers; único termo entendido igual em PT e BR (figurinha/adesivo = BR, cromo/autocolante = PT)"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "pt": "álbum",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "caderneta",
+   "livro",
+   "caderno"
+  ],
+  "note_pt": "álbum de stickers; pl. álbuns"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "pt": "pacote",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "saqueta",
+   "pacotinho",
+   "embalagem",
+   "booster",
+   "pack"
+  ],
+  "note_pt": "pacote de stickers; „Vamos abrir o pacote!”; pacotes ganham-se com a sequência, não se compram"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "pt": "cofrinho",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "mealheiro",
+   "porquinho",
+   "poupança (como termo)",
+   "conta poupança"
+  ],
+  "note_pt": "neutro (mealheiro = só PT); „guardar no cofrinho”; no fim „abrir o cofrinho” (também „quebrar” em tom de brincadeira)"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "pt": "recompensa",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "prémio",
+   "prêmio",
+   "presente (como termo)",
+   "prenda",
+   "galardão"
+  ],
+  "note_pt": "termo e títulos „Recompensas”; separador (max 10) = „Mimos” (Recompensas 11 car.; prémio/prêmio com acento diferente); comprada com pontos"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "pt": "loja",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "lojinha",
+   "store",
+   "shop",
+   "mercado"
+  ],
+  "note_pt": "separador „Loja”; só com pontos, nunca com dinheiro de verdade"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "pt": "sequência",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "série",
+   "streak",
+   "ofensiva",
+   "combo"
+  ],
+  "note_pt": "dias seguidos („sequência de 7 dias”, „7 dias seguidos”); NUNCA para schedule"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "pt": "extra",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "bónus",
+   "bônus",
+   "bonificação",
+   "prémio (= reward)",
+   "gratificação"
+  ],
+  "note_pt": "substantivo: „um extra de {points} pts”, chip „+{points} pts extra”; bónus/bônus com acento diferente em PT e BR"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "pt": "tema",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "motivo",
+   "skin",
+   "visual (como termo)"
+  ],
+  "note_pt": "como Android („Tema escuro”); 25 temas"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "pt": "avatar",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "foto de perfil (fora do sentido de foto)"
+  ],
+  "note_pt": "masculino: avatar comum/raro"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "pt": "moldura",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "borda",
+   "contorno",
+   "quadro"
+  ],
+  "note_pt": "moldura do avatar; FEMININO: „moldura rara”, „moldura lendária”"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "pt": "comum",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "normal",
+   "básico",
+   "vulgar"
+  ],
+  "note_pt": "como nos jogos: comum / raro / lendário; concorda: „sticker comum”, pl. „comuns”"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "pt": "raro",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "escasso",
+   "pouco comum (como etiqueta)"
+  ],
+  "note_pt": "„sticker raro”, „moldura rara”; concordância de género/número"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "pt": "lendário",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "épico",
+   "mítico"
+  ],
+  "note_pt": "„sticker lendário”, „moldura lendária”"
+ },
+ "family": {
+  "pl": "rodzina",
+  "pt": "família",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "apelido",
+   "sobrenome",
+   "clã"
+  ],
+  "note_pt": "„nome da família” = nome na app; „apelido” = sobrenome (PT) / alcunha (BR) – nunca"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "pt": "casa",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "lar (como termo)",
+   "apartamento",
+   "andar",
+   "moradia"
+  ],
+  "note_pt": "„na casa da mãe”, „na casa do pai”, „duas casas”; „lar” lembra tarefas domésticas"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "pt": "pai ou mãe / pais",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "progenitor",
+   "responsável",
+   "encarregado de educação",
+   "tutor (fora de textos legais)"
+  ],
+  "note_pt": "sing. sem forma neutra: à criança „a mãe ou o pai”, nas definições „pai ou mãe” ou „adulto”; pl. „pais”; legal: „titular das responsabilidades parentais”"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "pt": "adulto",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "pessoa adulta",
+   "os mais velhos",
+   "os grandes",
+   "maior de idade (fora de textos legais)"
+  ],
+  "note_pt": "à criança (grown-up): „um adulto da família”, „a mãe, o pai ou outro adulto”"
+ },
+ "child": {
+  "pl": "dziecko",
+  "pt": "criança",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "miúdo",
+   "garoto",
+   "guri",
+   "moleque",
+   "puto",
+   "menin@",
+   "criançx"
+  ],
+  "note_pt": "pl. „crianças” (feminino para ambos os sexos – sem problema de género); separador „Crianças”; „filho/filha” só na relação"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "pt": "Hoje",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "Hoje em dia",
+   "Resumo do dia"
+  ],
+  "note_pt": "separador e ecrã principal"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "pt": "código",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "PIN",
+   "senha",
+   "palavra-passe"
+  ],
+  "note_pt": "código de 6 dígitos ou código QR"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "pt": "dispositivo",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "telemóvel",
+   "celular",
+   "aparelho",
+   "device"
+  ],
+  "note_pt": "à criança „telefone” / „tablet”; telemóvel (PT) e celular (BR) regionais"
+ },
+ "profile": {
+  "pl": "profil",
+  "pt": "perfil",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "conta (outro termo)"
+  ],
+  "note_pt": "masculino"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "pt": "coleção",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "colecção",
+   "colecta",
+   "coleta"
+  ],
+  "note_pt": "„a coleção” (AO90, igual em PT e BR)"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "pt": "aceitar",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "aprovar",
+   "validar",
+   "contar (como botão)",
+   "passar"
+  ],
+  "note_pt": "pedido fora de prazo: „Aceitar”, „Aceitar por {points} pts”; PROPOSITADAMENTE diferente de approve; particípio difere (PT aceite / BR aceita) – nos estados evitar o particípio"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "pt": "Missões (separador)",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "menu",
+   "catálogo",
+   "modelos (como nome do separador)"
+  ],
+  "note_pt": "separador dos pais com modelos de missões"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "pt": "repetição",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "série",
+   "sequência",
+   "calendário (como termo principal)",
+   "horário"
+  ],
+  "note_pt": "atribuição cíclica: „Parar de repetir”, „repetições ativas”, „Mudar a repetição (a partir de amanhã)”; NÃO streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "pt": "escudo",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "proteção (como termo)",
+   "protetor"
+  ],
+  "note_pt": "„O escudo salvou a sequência!”"
+ },
+ "_forbidden": [
+  "\\btarefas?\\b",
+  "\\bafazeres?\\b",
+  "\\blidas?\\s+(da|de)\\s+casa\\b",
+  "\\btrabalhos?\\s+de\\s+casa\\b",
+  "\\bTPCs?\\b",
+  "\\bli[çc](ão|ões)\\s+de\\s+casa\\b",
+  "\\bdeveres?\\s+de\\s+casa\\b",
+  "\\bobriga[çc](ão|ões)\\s+(dom[ée]sticas?|de\\s+casa)\\b",
+  "\\bservi[çc]os?\\s+(de\\s+casa|dom[ée]sticos?)\\b",
+  "\\bfaxinas?\\b",
+  "\\btelem[óo]ve(l|is)\\b",
+  "\\bcelular(es)?\\b",
+  "\\bmealheiros?\\b",
+  "\\bfigurinhas?\\b",
+  "\\bcromos?\\b",
+  "\\bautocolantes?\\b",
+  "\\bmam[ãa]e\\b",
+  "\\bpapai\\b",
+  "\\bmamã\\b",
+  "\\bpapá\\b",
+  "\\bapelidos?\\b",
+  "\\butilizador(es|as?)?\\b",
+  "\\busu[áa]ri[oa]s?\\b",
+  "\\baplicativos?\\b",
+  "\\bpr[éê]mios?\\b",
+  "\\bb[óô]nus\\b",
+  "\\bvoc[êe]\\b",
+  "\\b(o|a)\\s+senhora?\\b",
+  "\\b(teu|tua|teus|tuas)\\b",
+  "\\b(colec|ac|direc|selec|protec|correc)ção\\b",
+  "\\bóptim[oa]s?\\b",
+  "\\brapariga\\b",
+  "\\bputos?\\b",
+  "\\bbichas?\\b"
+ ]
+}

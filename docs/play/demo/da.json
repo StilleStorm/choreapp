@@ -3,6 +3,7 @@
     "_about": "Demo family for the Google Play store screenshots. One file per language, same structure and same ids. TEXT fields are localized (not translated); every other field is identical in all 17 files.",
     "lang": "language code of this file",
     "family.name": "TEXT. Family name as typed at registration (shown in parent Settings). Max 24 characters.",
+    "family.name_short": "TEXT. The same name without the word for 'family': this is what the screenshot family is registered under, because parent Settings prints '<Family word> {name}' and the long form would show the word twice. Max 24 characters.",
     "parents[]": "Two adults. id (mother, father), name = TEXT: what a child calls this parent, it is the display name and appears in 'Waiting for {name}' on the child's screen (max 10 characters), email (example.com only, same everywhere), role (admin = registered the family).",
     "children[]": "Two children. id (girl, boy), name = TEXT: first name or everyday short form as the parent types it (max 10 characters), gender (for choosing the avatar; not app data), age (for the writer's orientation; not app data).",
     "tasks[]": "8 missions. id; title = TEXT (max 28 characters, 14 full-width); note = TEXT or null: the optional description a parent adds (max 40 characters, 20 full-width); icon = key from the app's task icon set; points; time = due time HH:MM or null; recurrence = as in packages/core Recurrence (weekdays ISO 1 = Monday .. 7 = Sunday); assignees = ids of children.",
@@ -15,7 +16,8 @@
   },
   "lang": "da",
   "family": {
-    "name": "Familien Nielsen"
+    "name": "Familien Nielsen",
+    "name_short": "Nielsen"
   },
   "parents": [
     {

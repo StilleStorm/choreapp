@@ -14,30 +14,31 @@ The files are data only. Nothing reads them yet: the seeding script (`scripts/de
 - **Balanced missions:** both children have a kitchen mission and a tidying mission (girl: helps with dinner, takes out the rubbish; boy: sets the table, tidies his room).
 - **Length:** mission title ≤ 28 characters, mission note ≤ 40, reward ≤ 24, bonus reason ≤ 40, redo note ≤ 60, names ≤ 10, family name ≤ 24. Japanese: half of each, counted in full-width characters.
 - **Japanese:** every text has a `_kana` twin (same wording in kana with spaces between phrases) for the child's kana and furigana modes. The children's names are written in hiragana.
+- **`family.name_short`:** the family name without the word for "family" (Smith, Nielsen, Kazlauskai, Virtanen, 田中). The screenshot family is registered under it, because parent Settings prints "<Family word> {name}" ("Family: Smith", "Perhe: Virtanen", "家族：田中") and the long form would show the word twice. `family.name` stays as the full form for reference.
 - **No family note:** the app has no such field (`family_note` is null everywhere).
 - **Mission t3 is "read for 20 minutes" everywhere,** not homework: the homework words collide with the app's name or forbidden words in several languages (cs "Úkoly", sk "Úlohy", lt, en, de…).
 
 ## Names
 
-| Language | Children (girl, boy) | Parents | Family name |
-|---|---|---|---|
-| pl | Zosia, Kuba | Mama, Tata | Rodzina Nowakowie |
-| en | Emma, Oliver | Mom, Dad | The Smith Family |
-| de | Mia, Felix | Mama, Papa | Familie Müller |
-| uk | Соломійка, Матвійко | Мама, Тато | Родина Коваленків |
-| es | Sofía, Mateo | Mamá, Papá | Familia García |
-| fr | Léa, Lucas | Maman, Papa | Famille Martin |
-| cs | Eliška, Vojta | Máma, Táta | Novákovi |
-| sk | Emka, Samko | Mama, Ocko | Horváthovci |
-| lt | Gabija, Matas | Mama, Tėtis | Kazlauskų šeima |
-| nb | Nora, Emil | Mamma, Pappa | Familien Hansen |
-| sv | Maja, Hugo | Mamma, Pappa | Familjen Andersson |
-| da | Alma, Malthe | Mor, Far | Familien Nielsen |
-| fi | Helmi, Onni | Äiti, Isä | Virtasen perhe |
-| it | Sofia, Tommaso | Mamma, Papà | Famiglia Rossi |
-| pt | Alice, Miguel | Mãe, Pai | Família Silva |
-| nl | Emma, Lucas | Mama, Papa | Ons gezin |
-| ja | ひまり, はると (Himari, Haruto) | ママ, パパ | 田中家 (Tanaka-ke) |
+| Language | Children (girl, boy) | Parents | Family name | Registered as (`name_short`) |
+|---|---|---|---|---|
+| pl | Zosia, Kuba | Mama, Tata | Rodzina Nowakowie | Nowakowie |
+| en | Emma, Oliver | Mom, Dad | The Smith Family | Smith |
+| de | Mia, Felix | Mama, Papa | Familie Müller | Müller |
+| uk | Соломійка, Матвійко | Мама, Тато | Родина Коваленків | Коваленків |
+| es | Sofía, Mateo | Mamá, Papá | Familia García | García |
+| fr | Léa, Lucas | Maman, Papa | Famille Martin | Martin |
+| cs | Eliška, Vojta | Máma, Táta | Novákovi | Novákovi |
+| sk | Emka, Samko | Mama, Ocko | Horváthovci | Horváthovci |
+| lt | Gabija, Matas | Mama, Tėtis | Kazlauskų šeima | Kazlauskai |
+| nb | Nora, Emil | Mamma, Pappa | Familien Hansen | Hansen |
+| sv | Maja, Hugo | Mamma, Pappa | Familjen Andersson | Andersson |
+| da | Alma, Malthe | Mor, Far | Familien Nielsen | Nielsen |
+| fi | Helmi, Onni | Äiti, Isä | Virtasen perhe | Virtanen |
+| it | Sofia, Tommaso | Mamma, Papà | Famiglia Rossi | Rossi |
+| pt | Alice, Miguel | Mãe, Pai | Família Silva | Silva |
+| nl | Emma, Lucas | Mama, Papa | Familie De Vries | De Vries |
+| ja | ひまり, はると (Himari, Haruto) | ママ, パパ | 田中家 (Tanaka-ke) | 田中 (Tanaka) |
 
 ## How the files were made
 
@@ -47,5 +48,5 @@ Polish master by the lead editor; each language by the desk's translator role wo
 
 - **English "Mom":** kept as the mother's display name (en-US is the default listing); British readers would write "Mum". The reward tile avoids the word ("Family movie night").
 - **Names that inflect:** in uk, cs, sk and lt the app's greeting and "Waiting for {name}" may need another case of the name (Соломійко, mámu, ocka, mamos). That is a matter of the app texts, to be checked on the real screenshots.
-- **Family names** are the most common surname of each language, chosen so that they point to no one. Dutch uses "Ons gezin" (no surname is common to both the Netherlands and Flanders).
+- **Family names** are the most common surname of each language, chosen so that they point to no one. Dutch uses "De Vries" (since 19.12.2026, instead of "Ons gezin", which read "Gezin: Ons gezin" in Settings; no surname is equally common in the Netherlands and Flanders, De Vries is read as Dutch in both).
 - **Screenshot day:** the weekday patterns put most missions on a Saturday (t3, the reading mission, is Monday to Friday). Choose the day when seeding.

@@ -1,0 +1,428 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "es": "misión",
+  "es_status": "approved",
+  "es_avoid": [
+   "tarea",
+   "tarea del hogar",
+   "quehacer",
+   "obligación",
+   "deber",
+   "labor",
+   "oficio"
+  ],
+  "note_es": "główny termin jak nazwa aplikacji «Misiones»; l.mn. misiones; „completar/cumplir una misión”; „tarea” = praca domowa (LA) i obowiązki – nigdy"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "es": "misión",
+  "es_status": "approved",
+  "note_es": "identycznie jak task; rodzaj żeński: „misión nueva”, „misión aprobada”"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "es": "¡Lo hice!",
+  "es_status": "approved",
+  "es_avoid": [
+   "¡Hecho!",
+   "¡Terminé!",
+   "¡Listo!",
+   "¡Lo he hecho!"
+  ],
+  "note_es": "jedna forma bez rodzaju; okrzyk dumy; max 12; „¡Lo he hecho!” tylko ES i za długie"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "es": "aprobar",
+  "es_status": "approved",
+  "es_avoid": [
+   "confirmar",
+   "validar",
+   "autorizar",
+   "aceptar"
+  ],
+  "note_es": "przycisk „Aprobar”, stan „Aprobada”; CELOWO inne niż pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "es": "devolver",
+  "es_status": "approved",
+  "es_avoid": [
+   "rechazar",
+   "denegar",
+   "suspender"
+  ],
+  "note_es": "łagodnie, bez karania: przycisk „Devolver”, stan „Devuelta”; dziecko widzi „Inténtalo otra vez”"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "es": "puntos",
+  "es_status": "approved",
+  "es_avoid": [
+   "monedas",
+   "dinero",
+   "ptos."
+  ],
+  "note_es": "punto/puntos; skrót „pts” („50 pts”); „ganar puntos”; to nie pieniądze"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "es": "sticker",
+  "es_status": "approved",
+  "es_avoid": [
+   "pegatina",
+   "calcomanía",
+   "estampa",
+   "cromo",
+   "figurita",
+   "lámina",
+   "estampita"
+  ],
+  "note_es": "rodzaj męski: el sticker, los stickers (jak WhatsApp ES/LA); jedyne słowo rozumiane w ES i LA – pozostałe są regionalne"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "es": "álbum",
+  "es_status": "approved",
+  "es_avoid": [
+   "cuaderno",
+   "libro"
+  ],
+  "note_es": "álbum de stickers; l.mn. álbumes; akcent także w ÁLBUM"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "es": "sobre",
+  "es_status": "approved",
+  "es_avoid": [
+   "paquete",
+   "pack",
+   "booster",
+   "sobrecito"
+  ],
+  "note_es": "sobre de stickers (jak sobres de cromos/figuritas – ES i LA); „¡Abre tu sobre!”"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "es": "alcancía",
+  "es_status": "approved",
+  "es_avoid": [
+   "hucha",
+   "chanchito",
+   "cochinito",
+   "marranito",
+   "cerdito",
+   "cuenta de ahorro"
+  ],
+  "note_es": "neutralne (hucha = ES, reszta regionalne LA); „guardar en la alcancía”; na końcu „romper/abrir la alcancía”"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "es": "premio",
+  "es_status": "approved",
+  "es_avoid": [
+   "recompensa (jako termin – za długie na zakładkę)",
+   "galardón",
+   "regalo (jako termin)",
+   "remuneración"
+  ],
+  "note_es": "zakładka „Premios” (7, max 10); premio ustalany przez rodzinę, kupowany za punkty"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "es": "tienda",
+  "es_status": "approved",
+  "es_avoid": [
+   "tiendita",
+   "almacén",
+   "bodega",
+   "store",
+   "shop"
+  ],
+  "note_es": "zakładka „Tienda”; tylko za punkty, nigdy za prawdziwe pieniądze"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "es": "racha",
+  "es_status": "approved",
+  "es_avoid": [
+   "serie",
+   "streak",
+   "seguidilla"
+  ],
+  "note_es": "dni z rzędu, jak Duolingo ES („racha de 7 días”); NIGDY dla schedule"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "es": "puntos extra",
+  "es_status": "approved",
+  "es_avoid": [
+   "bono",
+   "prima",
+   "premio (= reward)"
+  ],
+  "note_es": "„+{points} pts extra”; „bonus” dopuszczalne w ciasnym chipie; bono = kupon, prima = premia pracownicza / kuzynka"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "es": "tema",
+  "es_status": "approved",
+  "es_avoid": [
+   "motivo",
+   "skin",
+   "aspecto (jako termin)"
+  ],
+  "note_es": "jak Android es („Tema oscuro”); 25 temas"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "es": "avatar",
+  "es_status": "approved",
+  "es_avoid": [
+   "foto de perfil (poza sensem zdjęcia)",
+   "ávatar"
+  ],
+  "note_es": "rodzaj męski: avatar común/raro"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "es": "marco",
+  "es_status": "approved",
+  "es_avoid": [
+   "borde",
+   "orla"
+  ],
+  "note_es": "marco del avatar; rodzaj męski"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "es": "común",
+  "es_status": "approved",
+  "es_avoid": [
+   "normal",
+   "básico",
+   "corriente"
+  ],
+  "note_es": "jak w grach: común / raro / legendario; sticker, avatar, marco są męskie: „sticker común”, l.mn. „comunes”"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "es": "raro",
+  "es_status": "approved",
+  "es_avoid": [
+   "escaso",
+   "poco común (jako etykieta)"
+  ],
+  "note_es": "„sticker raro”, „avatar raro”; zgodność rodzaju/liczby"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "es": "legendario",
+  "es_status": "approved",
+  "es_avoid": [
+   "épico",
+   "mítico"
+  ],
+  "note_es": "„sticker legendario”; zgodność rodzaju/liczby"
+ },
+ "family": {
+  "pl": "rodzina",
+  "es": "familia",
+  "es_status": "approved",
+  "es_avoid": [
+   "apellido",
+   "clan"
+  ],
+  "note_es": "„nombre de la familia” = nazwa w aplikacji; apellido = nazwisko"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "es": "casa",
+  "es_status": "approved",
+  "es_avoid": [
+   "hogar (jako termin)",
+   "piso",
+   "departamento",
+   "vivienda"
+  ],
+  "note_es": "„en casa de mamá”, „en casa de papá”, „dos casas”; hogar kojarzy się z „tareas del hogar”"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "es": "padre o madre / padres",
+  "es_status": "approved",
+  "es_avoid": [
+   "progenitor",
+   "tutor (poza tekstami prawnymi)",
+   "papás (regionalne LA)"
+  ],
+  "note_es": "l.poj. bez neutralnej formy: do dziecka „mamá o papá”, w ustawieniach „madre o padre” lub „adulto”; l.mn. „padres”; prawnie „madre, padre o tutor legal”"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "es": "adulto",
+  "es_status": "approved",
+  "es_avoid": [
+   "persona mayor",
+   "los grandes",
+   "mayor de edad (poza prawnymi)"
+  ],
+  "note_es": "do dziecka (grown-up): „un adulto”, „alguien mayor de tu familia”, „mamá, papá u otro adulto”; „persona mayor” = senior!"
+ },
+ "child": {
+  "pl": "dziecko",
+  "es": "niño / niña",
+  "es_status": "approved",
+  "es_avoid": [
+   "crío",
+   "chaval",
+   "peque",
+   "chamaco",
+   "pibe",
+   "chico",
+   "niñ@",
+   "niñxs",
+   "niñes"
+  ],
+  "note_es": "l.mn. „niños” (męski generyczny OK); zakładka „Niños”; bez form inkluzywnych z @/x/e; „hijo/hija” gdy mowa o relacji"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "es": "Hoy",
+  "es_status": "approved",
+  "es_avoid": [
+   "Hoy día",
+   "Resumen del día"
+  ],
+  "note_es": "zakładka i ekran główny"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "es": "código",
+  "es_status": "approved",
+  "es_avoid": [
+   "PIN",
+   "contraseña",
+   "clave"
+  ],
+  "note_es": "código de 6 dígitos albo código QR; clave = hasło w części LA"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "es": "dispositivo",
+  "es_status": "approved",
+  "es_avoid": [
+   "móvil",
+   "celular",
+   "ordenador",
+   "computadora",
+   "aparato",
+   "device"
+  ],
+  "note_es": "do dziecka „teléfono” / „tableta”; móvil/celular/ordenador/computadora regionalne"
+ },
+ "profile": {
+  "pl": "profil",
+  "es": "perfil",
+  "es_status": "approved",
+  "es_avoid": [
+   "cuenta (inny termin)"
+  ],
+  "note_es": "rodzaj męski"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "es": "colección",
+  "es_status": "approved",
+  "es_avoid": [
+   "colecta"
+  ],
+  "note_es": "„mi colección”"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "es": "aceptar",
+  "es_status": "approved",
+  "es_avoid": [
+   "aprobar",
+   "validar",
+   "contar",
+   "pasar"
+  ],
+  "note_es": "zgłoszenie po terminie: „Aceptar”, „Aceptar por {points} pts”, „¡Aceptada!”; CELOWO inne niż approve"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "es": "Misiones (pestaña)",
+  "es_status": "approved",
+  "es_avoid": [
+   "menú",
+   "catálogo",
+   "plantillas (jako nazwa zakładki)"
+  ],
+  "note_es": "zakładka rodzica z szablonami misji"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "es": "repetición",
+  "es_status": "approved",
+  "es_avoid": [
+   "serie",
+   "racha",
+   "calendario (jako główny termin)",
+   "horario"
+  ],
+  "note_es": "cykliczne przypisanie: „Dejar de repetir”, „repeticiones activas”, „Cambiar la repetición (desde mañana)”; NIE streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "es": "escudo",
+  "es_status": "approved",
+  "es_avoid": [
+   "protector (jako termin)",
+   "protección"
+  ],
+  "note_es": "„¡El escudo salvó tu racha!”"
+ },
+ "_forbidden": [
+  "\\btareas?\\s+(del\\s+hogar|dom[eé]sticas?|de\\s+(la\\s+)?casa)\\b",
+  "\\bquehaceres?\\b",
+  "\\blabores?\\b",
+  "\\boficios?\\s+(de\\s+la\\s+casa|del\\s+hogar|dom[eé]sticos?)\\b",
+  "\\bhacer\\s+(los|tus|sus)\\s+oficios\\b",
+  "\\bfaenas?\\b",
+  "\\bobligaciones\\s+(dom[eé]sticas|del\\s+hogar|de\\s+(la\\s+)?casa)\\b",
+  "\\bdeberes\\b",
+  "\\btrabajos?\\s+dom[eé]sticos?\\b",
+  "\\bmandados?\\b",
+  "\\bvosotr[oa]s\\b",
+  "\\bpegatinas?\\b",
+  "\\bcalcoman[ií]as?\\b",
+  "\\bhuchas?\\b",
+  "\\bordenador(es)?\\b",
+  "\\bcog(er|e|es|en|é|í|iste|ió|imos|ido|ida)\\b",
+  "\\bniñ(@|x|e)s?(?!\\w)"
+ ]
+}

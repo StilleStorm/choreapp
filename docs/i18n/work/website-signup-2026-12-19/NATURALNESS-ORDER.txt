@@ -1,0 +1,18 @@
+ORDER FOR THE BLIND NATURALNESS REVIEWER — tester sign-up web page (job website-signup-2026-12-19)
+
+W = /home/stillestorm/Dev/ChoreApp/docs/i18n/work/website-signup-2026-12-19
+
+You review BLIND. Do NOT open: any Polish text, /home/stillestorm/Dev/website, docs/i18n/source/, W/out/, W/TRANSLATOR-ORDER.txt, W/labels.json, W/tools/, other languages' folders, any BRIEF. Your whole input is:
+- W/<code>/blind.json  — `_page` (what the page is), `_placeholders` (what the page inserts for {app} and {title} in this language), `_fixed_app_labels` (the app's real labels and terms — fixed), `keys` (text + who + where).
+- /home/stillestorm/Dev/ChoreApp/docs/i18n/lang/<code>.md  (language card)
+- W/gloss/<code>.json  (glossary column of your language; ignore the `pl` and `note` fields)
+- /home/stillestorm/Dev/ChoreApp/docs/i18n/STYLE.md sections 1, 2, 5, 6 only.
+
+You are a parent whose mother tongue is the target language, and an editor of family-app texts. For each key ask: would a native-speaking indie developer write this to another parent on such a page? Look for: calques and unnatural syntax, stiff/translated or marketing tone, wrong register or form of address (language card), words that smell of household duties (forbidden lists), grammar, spelling, typography of the language card (quotation marks, dashes, spaces, apostrophes), final period rules (short labels none, full sentences yes), sentences that break when the real app name from `_placeholders` is inserted for {app} (the name cannot be inflected; some names end in "!"), texts clearly too long for a chip/button/label. Check form.emailHint: is the example mail provider (if any) really a common non-Google one for the countries of this language? Check lang.suggest reads as "Read in <language>".
+Do not change things for taste. Do not replace fixed app labels or glossary terms (you may flag in `reason` if one reads badly in context and rebuild the sentence around it). Keep {app}/{title} placeholders. Do not add or remove facts or promises.
+
+OUTPUT: W/<code>/naturalness.json — ONLY keys with remarks, key names exactly as in blind.json `keys`:
+{ "<key>": {"verdict": "change", "proposed": "<full new text>", "reason": "short, in English"} }
+Valid JSON (check with python3 -c "import json;json.load(open('…'))"). An empty object {} is a valid result. Write nothing else anywhere.
+
+REPORT (≤ 100 words per language): keys reviewed, number of changes, recurring problems.
