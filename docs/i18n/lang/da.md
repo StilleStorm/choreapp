@@ -9,8 +9,8 @@ Status: **stable** (fala 2, 2026-12-15)
 - Rodzice: „mor” i „far” (nie „mamma/pappa” – brzmi norwesko/szwedzko lub dziecinnie w tekście); w tekstach dla dziecka kolejność „mor eller far”.
 - Waluta: korony duńskie („kr.”), ale tylko tam, gdzie polski mówi o prawdziwych pieniądzach (przykład kieszonkowego). Punkty nigdy nie są pieniędzmi.
 - Daty, liczby, dni tygodnia i miesiące wyłącznie przez Intl (da-DK: 1.000,5; 15.12.2026; nazwy dni i miesięcy małą literą).
-- Nazwa aplikacji: **„Udfordringer”** (pod ikoną, `{app_name}`, 12 znaków – używać dokładnie tak), w sklepie **„Udfordringer for familien”** (names.md). Nie tłumaczyć, nie odmieniać (bez „Udfordringerne”, bez dopełniacza „Udfordringers”).
-- Uwaga: nazwa = zwykły rzeczownik w liczbie mnogiej i jednocześnie główny termin aplikacji („udfordring”). Zdanie „Udfordringer er gratis” czyta się jak „wyzwania są darmowe”. Zawsze **„appen Udfordringer”** albo przebudować zdanie („Velkommen!”, „I appen kan du …”). W dłuższych tekstach nazwę można ująć w »…«.
+- Nazwa aplikacji (od 19.12.2026): **„Klaret!”** (pod ikoną, `{app_name}`, 7 znaków – zawsze z wykrzyknikiem; „klaret” bez „!” to także stare słowo na wino), w sklepie nadal **„Udfordringer for familien”** (names.md). Nie tłumaczyć, nie odmieniać. Poprzednia nazwa „Udfordringer” (12 znaków) była ucinana w launcherze.
+- Konwencja `{app_name}` w zdaniu (jak sv/nb): zawsze **„appen {app_name}”** (albo „familieappen {app_name}”) bez cudzysłowu; cudzysłów »…« tylko dla przycisku dziecka »Klaret!« – nazwa i przycisk się nie mylą. `{app_name}` nigdy na początku zdania ani na końcu zdania przed kropką; bez nawiasu i przecinka tuż po „!”; unikać echa „Klaret! … er klar”. Wyjątki: temat „[{app_name}]”, tytuły stron, sam tytuł marki. „udfordring(er)” jest teraz wyłącznie terminem („misja”).
 
 ## Forma zwracania się
 - do dziecka: **du** (małą literą), krótko, ciepło, z radością; tryb rozkazujący w instrukcjach jest naturalny („Tryk på din pakke!”).
@@ -78,7 +78,7 @@ Nigdy w tekstach aplikacji i sklepu: **pligt/pligter**, **huslige pligter/opgave
 - **Przycisk powitalny dziecka** („Mam kod od rodzica”, max 24): **„Kode fra mor eller far”** (22). Instrukcje i podpowiedzi cytują dokładnie to brzmienie.
 - **Zakładka ustawień** (max 10): **„Opsætning”** (9); nagłówek ekranu: „Indstillinger”.
 - **Zakładka nagród** (max 10): **„Præmier”** (7); nagłówek ekranu i termin: „Belønninger”.
-- **Zakładka szablonów** (parent_layout.tab_tasks, max 10): naturalne „Udfordringer” ma 12 znaków. Propozycja dla redaktora: podnieść `max` tej zakładki do 12 (launcher i tak musi zmieścić 12 znaków); jeśli niemożliwe – „Opgaver” (7) jako jedyny wyjątek od zasady „opgave nie jako termin”. Do decyzji przed tłumaczeniem.
+- **Zakładka szablonów** (parent_layout.tab_tasks, max 10): naturalne „Udfordringer” ma 12 znaków. Propozycja dla redaktora: podnieść `max` tej zakładki do 12 (uwaga 19.12.2026: nazwa pod ikoną to już „Klaret!”); jeśli niemożliwe – „Opgaver” (7) jako jedyny wyjątek od zasady „opgave nie jako termin”. Do decyzji przed tłumaczeniem.
 - **Zakładka naklejek w sklepie** (child_shop.tab_stickers, max 12): „Klistermærker” ma 13 znaków → podnieść `max` do 13 albo „Mærker” (6) – do decyzji redaktora.
 - **Link wsparcia** (support.label): **„Giv skaberen en kop kaffe”** – bez nazwy serwisu, bez adresu (URL tylko w kodzie).
 - **Przykład kwot:** 10 zł ≈ 17 kr. (w przykładach okrągło „20 kr.”).
@@ -110,5 +110,5 @@ Nigdy w tekstach aplikacji i sklepu: **pligt/pligter**, **huslige pligter/opgave
 - Katalog: gołe bezokoliczniki jako nazwy naklejek brzmią jak polecenie; wykrzyknienia/emoji kopiowane z angielskiego („Ruller af grin”); „Bæ” = kupa (zostaje), nie język.
 - Katalog: latawiec = „papirdrage” (drage = smok); Goblin zostaje (nisse = elf świąteczny); Mandarynka = „Mandarin”/„Mandarinand”, Czubatka = „Toppet and”/„Tophøne”; duchy słowiańskie z krótkim objaśnieniem („Domovoj, husånden”, „Leszy, skovånden”).
 - Fałszywe alarmy check: „{done} af {total}” (max) i „Dragen fra Wisła” (nazwa rzeki).
-- Do etapu kodu: słowo odpowiedzi „afmeld” na mail testerów; krótkie dni tygodnia man/tir/ons/tor/fre/lør/søn; przełącznik rodzaju „Klaret!” zbędny (jedna forma); „Ingen telefon” w fmt.no_device zostaje (PL: telefon); launcher „Udfordringer” 12 znaków.
+- Do etapu kodu: słowo odpowiedzi „afmeld” na mail testerów; krótkie dni tygodnia man/tir/ons/tor/fre/lør/søn; przełącznik rodzaju „Klaret!” zbędny (jedna forma); „Ingen telefon” w fmt.no_device zostaje (PL: telefon); launcher: od 19.12.2026 „Klaret!” (7 znaków; „Udfordringer” było ucinane).
 - Etykieta „Giv administratorrollen videre, og slet kun min konto” (page_delete.in_app_p1) nie ma odpowiednika w aplikacji (jak w innych językach).

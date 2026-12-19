@@ -59,6 +59,16 @@ export function albumReading(a: Album): string | undefined {
   return furigana() ? a.titleKana : undefined;
 }
 
+/**
+ * A text the server wrote, with its kana spelling when it sent one (points history labels,
+ * pack names on the licences screen): kana for a child who reads kana, readings above the kanji
+ * in furigana mode.
+ */
+export function serverText(text: string, textKana: string | undefined): string {
+  if (furigana()) registerReading(text, textKana);
+  return (kana() && textKana) || text;
+}
+
 /** The names of a pack's albums, in the order of `pack.albums`. */
 export function packAlbumTitles(p: { albums: string[]; albumTitles?: string[] }): string[] {
   return p.albums.map((id, i) => p.albumTitles?.[i] || id);

@@ -1,0 +1,29 @@
+{
+  "k1": {
+    "best": "Zum Beenden noch mal zurück",
+    "verdicts": [
+      {
+        "text": "Zum Beenden noch einmal „Zurück“ drücken",
+        "natural": "yes",
+        "comment": "Clearest and correct („…“ quotes OK), but 39 characters – too long for the pill. „Drücken“ also fits gesture navigation poorly (you swipe, nothing to press)."
+      },
+      {
+        "text": "Zum Beenden noch mal drücken",
+        "natural": "yes",
+        "comment": "Friendly, natural everyday register, short (28). But it doesn't say what to press: with gesture navigation a child won't know. Best of the four if the wording must stay as given."
+      },
+      {
+        "text": "Zum Beenden erneut drücken",
+        "natural": "mostly",
+        "comment": "Standard system wording; „erneut“ sounds a bit formal for a family app or a 5-year-old. Same problem: no object, and „drücken“ with gestures."
+      },
+      {
+        "text": "Zum Beenden erneut „Zurück“ drücken",
+        "natural": "mostly",
+        "comment": "Clear, but long (35) and „erneut“ is stiff. Mixes a formal word with a quoted label – reads like a system message."
+      }
+    ],
+    "proposed": "Zum Beenden noch mal zurück",
+    "comment": "27 characters, shorter than all except variant 3. „Zurück“ names the action, not a button, so it fits both the Back button and the back gesture. Elliptical but very common in spoken German and clear for children („noch mal zurück“). Duden recommends „noch mal“ (two words). If the own variant is rejected, use „Zum Beenden noch mal drücken“."
+  }
+}

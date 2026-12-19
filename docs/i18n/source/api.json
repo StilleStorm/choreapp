@@ -361,18 +361,19 @@
  },
  "api_label.licenses_builtin_pack": {
   "pl": "Ikonki zadań i nagród (wbudowane)",
-  "who": "parent",
+  "who": "both",
   "where": "Ekran licencji – nazwa wbudowanej paczki ikon (pierwsza pozycja listy z GET /licenses)",
   "where_en": "Licences screen: name of the built-in icon pack (first item of the list from GET /licenses)",
-  "file": "apps/api/src/routes/shop.ts:709"
+  "file": "apps/api/src/routes/shop.ts:709",
+  "note": "Ekran licencji widzi też dziecko (/about → /licenses) – dlatego who: both."
  },
  "api_label.licenses_builtin_attribution": {
   "pl": "Fluent Emoji © Microsoft Corporation, licencja MIT",
-  "who": "parent",
+  "who": "both",
   "where": "Ekran licencji – atrybucja wbudowanej paczki",
   "where_en": "Licences screen: attribution of the built-in pack",
   "file": "apps/api/src/routes/shop.ts:712",
-  "note": "Nazwy własne i nota prawna; tłumaczyć tylko słowo „licencja”."
+  "note": "Nazwy własne i nota prawna; tłumaczyć tylko słowo „licencja”. Ekran licencji widzi też dziecko (/about → /licenses) – dlatego who: both."
  },
  "page_common.html_title": {
   "pl": "{title} – {app_name}",

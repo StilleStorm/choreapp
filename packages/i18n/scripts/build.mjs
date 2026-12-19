@@ -1,10 +1,10 @@
 // Builds the runtime dictionaries from the editorial catalogue (docs/i18n).
 // Source of truth: docs/i18n/source (Polish + context) and docs/i18n/translations/<code>.
-// Output (git-ignored): generated/<bundle>/<locale>.json and generated/keys.ts.
+// Output (git-ignored): generated/<bundle>/<locale>.json, generated/readings/ja.json and generated/keys.ts.
 //   app     – mobile UI          server – Worker (push, e-mail, legal pages, labels)
 //   catalog – sticker/pack names  tools  – store listing and tester e-mail (scripts/)
 // `--strict` fails on missing keys, variable mismatches or missing plural forms.
-import { mkdirSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -97,6 +97,29 @@ const writeAtomic = (file, text) => {
 for (const [bundle, byLocale] of Object.entries(bundles)) {
   mkdirSync(join(out, bundle), { recursive: true });
   for (const [locale, dict] of Object.entries(byLocale)) writeAtomic(join(out, bundle, `${locale}.json`), JSON.stringify(dict));
+}
+
+// Japanese readings of numbers with counters, dates and weekdays (what Intl and variables produce,
+// so no dictionary entry can spell it in kana): docs/i18n/lang/ja-readings.json without its notes.
+// The app loads it together with the Japanese dictionaries only (apps/mobile/src/lib/jaReadings.ts).
+{
+  const file = join(docs, 'lang', 'ja-readings.json');
+  if (!existsSync(file)) problems.push('ja-readings.json: missing');
+  else {
+    const { notes: _notes, ...readings } = read(file);
+    for (const table of ['month', 'dayOfMonth', 'weekdayLong', 'weekdayShort', 'relative']) {
+      if (!readings[table] || typeof readings[table] !== 'object') problems.push(`ja-readings.json: ${table} missing`);
+    }
+    for (const [table, size] of [['month', 12], ['dayOfMonth', 31], ['weekdayLong', 7], ['weekdayShort', 7]]) {
+      for (let n = 1; n <= size; n++) if (!readings[table]?.[n]) problems.push(`ja-readings.json: ${table}.${n} missing`);
+    }
+    if (!Array.isArray(readings.counters)) problems.push('ja-readings.json: counters missing');
+    for (const c of readings.counters ?? []) {
+      if (!c.kanji || !c.sense || typeof c.default !== 'string' || typeof c.special !== 'object') problems.push(`ja-readings.json: counter ${c.kanji ?? '?'} incomplete`);
+    }
+    mkdirSync(join(out, 'readings'), { recursive: true });
+    writeAtomic(join(out, 'readings', 'ja.json'), JSON.stringify(readings));
+  }
 }
 
 const iface = (name, vars) =>

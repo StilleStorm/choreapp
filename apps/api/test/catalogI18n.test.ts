@@ -228,6 +228,28 @@ describe('catalogue names: a Japanese member', () => {
   });
 });
 
+describe('attribution of the built-in emoji packs', () => {
+  const FLUENT = 'builtin-fluent-minki';
+  beforeAll(() => run(seedLines((l) => l.startsWith('INSERT INTO pack ') && l.includes(`'${FLUENT}'`))));
+  afterAll(() => env.DB.prepare('DELETE FROM pack WHERE id = ?').bind(FLUENT).run());
+  const attributions = async (token: string) => {
+    const packs = (await call('GET', '/v1/packs', { token })).body as any[];
+    return Object.fromEntries(packs.map((p) => [p.id, p.attribution]));
+  };
+
+  it('is stored in Polish and shown in the reader’s language; names of authors stay as stored', async () => {
+    const pl = await attributions((await family('pl')).fam.parentToken);
+    expect(pl[FLUENT]).toBe('Fluent Emoji © Microsoft Corporation, licencja MIT');
+    const german = await family('de');
+    const de = await attributions(german.fam.parentToken);
+    expect(de[FLUENT]).toBe('Fluent Emoji © Microsoft Corporation, MIT-Lizenz');
+    expect(de[DUCKS]).toBe(pl[DUCKS]);
+    const licenses = (await call('GET', '/v1/licenses', { token: german.fam.parentToken })).body as any[];
+    expect(licenses.filter((l) => /Polish|licencja/.test(l.attribution ?? ''))).toEqual([]);
+    expect(licenses.filter((l) => l.attribution === 'Fluent Emoji © Microsoft Corporation, MIT-Lizenz').length).toBe(2); // the icons and this pack
+  });
+});
+
 describe('catalogue names: a language without rows', () => {
   it('falls back to the Polish catalogue', async () => {
     const { kid } = await family('de');

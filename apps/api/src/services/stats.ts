@@ -20,7 +20,7 @@ import {
 } from '@choreapp/core';
 import type { HistoryEntryDto, LedgerEntryDto, StreakDto } from '@choreapp/shared';
 import { all, allIn, first } from '../lib/db.js';
-import { translator } from '../lib/i18n.js';
+import { KANA_LOCALE, translator } from '../lib/i18n.js';
 import { catalogName, loadCatalogNames } from './catalogNames.js';
 import type { FamilyRow } from '../lib/rows.js';
 
@@ -175,7 +175,12 @@ export async function ledger(db: D1Database, memberId: string, locale: string, l
   );
   // Bought built-in items are named in the reader's language.
   const names = rows.some((r) => r.item_id) ? await loadCatalogNames(db, locale) : null;
-  return rows.map((r) => ledgerEntry(r.item_id ? { ...r, item_name: catalogName(names, `item.${r.item_id}`, r.item_name ?? '') } : r, locale));
+  return rows.map((r) =>
+    ledgerEntry(
+      r.item_id ? { ...r, item_name: catalogName(names, `item.${r.item_id}`, r.item_name ?? ''), item_name_kana: names?.kana[`item.${r.item_id}`] } : r,
+      locale,
+    ),
+  );
 }
 
 type LedgerRow = {
@@ -187,18 +192,32 @@ type LedgerRow = {
   task_title?: string | null;
   reward_name?: string | null;
   item_name?: string | null;
+  /** Japanese: the bought item's name in kana, when the catalogue has it. */
+  item_name_kana?: string;
 };
 
-/** `label` is in the language of whoever reads the ledger; names and reasons stay as the family wrote them. */
+/**
+ * `label` is in the language of whoever reads the ledger; names and reasons stay as the family wrote them.
+ * Japanese: `labelKana` is the same label in kana (the app shows it to a child who reads kana, or
+ * puts it above the kanji), left out when the two are the same.
+ */
 export function ledgerEntry(r: LedgerRow, locale: string): LedgerEntryDto {
-  const t = translator(locale);
+  const label = ledgerLabel(r, locale);
+  const kana = locale === 'ja' ? ledgerLabel(r.item_name_kana ? { ...r, item_name: r.item_name_kana } : r, KANA_LOCALE) : label;
   return {
     id: r.id,
     amount: r.amount,
     reason: r.reason,
     createdAt: r.created_at,
     ...(r.reason === 'bonus' ? { note: r.note } : {}),
-    label:
+    label,
+    ...(kana !== label ? { labelKana: kana } : {}),
+  };
+}
+
+function ledgerLabel(r: LedgerRow, locale: string): string {
+  const t = translator(locale);
+  return (
       r.reason === 'bonus'
         ? t('api_label.ledger_bonus', { note: r.note ?? '' })
         : r.reason === 'task'
@@ -217,8 +236,8 @@ export function ledgerEntry(r: LedgerRow, locale: string): LedgerEntryDto {
                       ? t('api_label.ledger_piggy_out')
                       : r.reason === 'piggy_bonus'
                         ? t('api_label.ledger_piggy_bonus')
-                        : t('api_label.ledger_refund', { reward: r.reward_name ?? '' }),
-  };
+                        : t('api_label.ledger_refund', { reward: r.reward_name ?? '' })
+  );
 }
 
 /** Last `days` days of tasks for the parent's history view, newest first. */

@@ -20,6 +20,9 @@ const email = z.string().trim().toLowerCase().email().max(200);
 const password = z.string().min(8).max(200);
 /** A language the app speaks (packages/i18n LOCALES); kept per member for push, e-mail and labels. */
 export const locale = z.string().refine(isLocale, 'invalid_locale');
+/** How a Japanese child reads (member.ja_script): kana only, kanji with readings above, or standard kanji. */
+export const JA_SCRIPTS = ['kana', 'furigana', 'kanji'] as const;
+export const jaScript = z.enum(JA_SCRIPTS);
 
 export const THEMES = [
   'kawaii',
@@ -86,6 +89,7 @@ export const updateMeBody = z.object({
   name: name.optional(),
   theme: z.enum(ALL_THEMES).optional(),
   locale: locale.optional(),
+  jaScript: jaScript.optional(),
 });
 
 /** An adult changes their own login; both need the current password. */
@@ -131,7 +135,7 @@ export const updateFamilyBody = z.object({
   priceLegendary: z.number().int().min(1).max(10_000).optional(),
 });
 
-export const updateMemberBody = z.object({ name: name.optional(), locale: locale.optional() });
+export const updateMemberBody = z.object({ name: name.optional(), locale: locale.optional(), jaScript: jaScript.optional() });
 
 export const createInviteBody = z.object({
   role: z.enum(['parent', 'child']),

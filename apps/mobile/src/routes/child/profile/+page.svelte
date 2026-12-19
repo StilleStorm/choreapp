@@ -224,7 +224,7 @@
       <h2 class="section-title">{t('lang.script_title')}</h2>
       <div class="segmented scripts" lang="ja">
         {#each JA_SCRIPTS as s (s.value)}
-          <button aria-pressed={i18n.script === s.value} onclick={() => i18n.setScript(s.value)}>{s.label}</button>
+          <button aria-pressed={i18n.script === s.value} onclick={() => session.setJaScript(s.value)}>{s.label}</button>
         {/each}
       </div>
     {/if}

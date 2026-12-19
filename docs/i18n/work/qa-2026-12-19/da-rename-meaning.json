@@ -1,0 +1,37 @@
+{
+ "email_reset.intro": {
+  "decision": "keep_translator",
+  "text": "Nogen har bedt om at skifte adgangskoden til en konto i familieappen {app_name} med udfordringer og belønninger.",
+  "reason": "Gloss folded into sentence: family app, challenges, rewards = pl gloss."
+ },
+ "email_reset.reply_footer": {
+  "decision": "keep_translator",
+  "text": "Udvikleren af appen {app_name} modtager svar på denne mail.",
+  "reason": "Sense, facts, variables match pl."
+ },
+ "page_delete.subtitle": {
+  "decision": "keep_translator",
+  "text": "{controller} – appen {app_name}",
+  "reason": "Sense, facts, variables match pl."
+ },
+ "tester_email.subject": {
+  "decision": "fix",
+  "text": "Den nye version {version} af appen {app_name} venter allerede på jer",
+  "reason": "Keeps pl 'już czeka' and {version}; avoids double '!' and the Klaret!/klar echo of the naturalness proposal."
+ },
+ "tester_email.intro_html": {
+  "decision": "keep_translator",
+  "text": "En ny version af appen {app_name} er kommet. Tak fordi I tester med!",
+  "reason": "Sense, facts, variables match pl."
+ },
+ "tester_email.intro_text": {
+  "decision": "keep_translator",
+  "text": "Version {version} af appen {app_name} er kommet. Tak fordi I tester med!",
+  "reason": "Sense, facts, variables match pl."
+ },
+ "tester_email.footer_unsubscribe": {
+  "decision": "keep_translator",
+  "text": "I er på testerlisten for appen {app_name} og får derfor denne mail. Vil I ikke teste mere? Svar »afmeld«.",
+  "reason": "Matches pl; 'og får derfor denne mail' is only an explanation (as sv/nb), no new promise; keeps name off the full stop."
+ }
+}

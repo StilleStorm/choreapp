@@ -20,6 +20,8 @@ export interface FamilyDto {
   adminMemberId: string | null;
 }
 
+export type JaScript = 'kana' | 'furigana' | 'kanji';
+
 export interface MemberDto {
   id: string;
   role: Role;
@@ -32,6 +34,8 @@ export interface MemberDto {
   theme: string;
   /** Language of the member's notifications, e-mails and labels (a code from packages/i18n). Missing in data cached by older versions: Polish. */
   locale?: string;
+  /** A child's Japanese writing, once chosen (kana only, kanji with readings above, standard kanji). Missing: never chosen, standard kanji. */
+  jaScript?: JaScript;
   email?: string;
   /** Whether a phone is currently logged in to this profile (own devices only). */
   connected?: boolean;
@@ -292,6 +296,8 @@ export interface LedgerEntryDto {
   /** task, drop_fallback, streak_fallback, shop, reward, reward_refund, bonus, piggy_in, piggy_out, piggy_bonus */
   reason: string;
   label: string;
+  /** Japanese only: `label` spelled in kana, when that differs (for a child who reads kana or kanji with readings). */
+  labelKana?: string;
   createdAt: number;
   /** bonus only: the parent's reason (also part of label). */
   note?: string | null;
@@ -462,6 +468,8 @@ export interface PackDto {
 
 export interface LicenseDto {
   pack: string;
+  /** Japanese only: `pack` spelled in kana, when that differs. */
+  packKana?: string;
   source: string;
   license: string;
   attribution: string | null;

@@ -1,6 +1,8 @@
 /** Dates, numbers and lists in the app language (Intl) plus counted nouns from the dictionaries. */
 import { parseDate, type LocalDate } from '@choreapp/core';
-import { intlTag, t } from './i18n.svelte.js';
+import { registerFormatted, registerSegments } from './furigana.js';
+import { i18n, intlTag, t } from './i18n.svelte.js';
+import { counted, writtenDate, writtenRelativeDay, type JaReadings, type Written } from './jaReadings.js';
 
 const cache = new Map<string, Intl.DateTimeFormat>();
 
@@ -17,9 +19,35 @@ function utc(date: LocalDate): number {
   return Date.UTC(y, m - 1, d);
 }
 
+/**
+ * Japanese for a child who reads kana or kanji with readings above (かな, 漢字＋ふりがな): what
+ * Intl writes (12月19日土曜日, 昨日) is spelled in kana, or its readings are handed to the
+ * furigana layer. Undefined for everyone else, adults included: Intl's text as it is.
+ */
+function jaChild(): JaReadings | undefined {
+  return i18n.locale === 'ja' && i18n.script !== 'kanji' ? i18n.readings : undefined;
+}
+
+/** Kana as it is; kanji with the readings registered for wherever this exact string is shown. */
+function jaShown(w: Written): string {
+  if (i18n.script === 'kana') return w.kana;
+  const shown = w.segments.map((s) => (typeof s === 'string' ? s : s.base)).join('');
+  registerSegments(shown, w.segments);
+  return shown;
+}
+
+/** A date or a weekday; `instant` is formatted in the time zone of `options` (UTC for calendar days). */
+function formatDate(options: Intl.DateTimeFormatOptions, instant: number): string {
+  const ja = jaChild();
+  if (!ja) return dateFormat(options).format(instant);
+  // Only calendar days (UTC) are formatted with a weekday, so the weekday is the UTC one.
+  const isoWeekday = new Date(instant).getUTCDay() || 7;
+  return jaShown(writtenDate(ja, dateFormat(options).formatToParts(instant), isoWeekday));
+}
+
 /** "wtorek" */
 export function weekdayName(date: LocalDate): string {
-  return dateFormat({ timeZone: 'UTC', weekday: 'long' }).format(utc(date));
+  return formatDate({ timeZone: 'UTC', weekday: 'long' }, utc(date));
 }
 
 /**
@@ -27,7 +55,7 @@ export function weekdayName(date: LocalDate): string {
  * an abbreviation, so Portuguese is cut to its usual three letters with a dot ("seg.").
  */
 function shortWeekday(instant: number): string {
-  const short = dateFormat({ timeZone: 'UTC', weekday: 'short' }).format(instant);
+  const short = formatDate({ timeZone: 'UTC', weekday: 'short' }, instant);
   return intlTag().startsWith('pt') ? short.slice(0, 3) + '.' : short;
 }
 
@@ -48,17 +76,17 @@ export function isoWeekdayShort(isoDay: number): string {
 
 /** Full name of an ISO weekday (1 = Monday … 7 = Sunday). */
 export function isoWeekdayLong(isoDay: number): string {
-  return dateFormat({ timeZone: 'UTC', weekday: 'long' }).format(Date.UTC(2024, 0, isoDay));
+  return formatDate({ timeZone: 'UTC', weekday: 'long' }, Date.UTC(2024, 0, isoDay));
 }
 
 /** "24 listopada" */
 export function dayMonth(date: LocalDate): string {
-  return dateFormat({ timeZone: 'UTC', day: 'numeric', month: 'long' }).format(utc(date));
+  return formatDate({ timeZone: 'UTC', day: 'numeric', month: 'long' }, utc(date));
 }
 
 /** "Wtorek, 24 listopada" */
 export function longDate(date: LocalDate): string {
-  return capitalize(dateFormat({ timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long' }).format(utc(date)));
+  return capitalize(formatDate({ timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long' }, utc(date)));
 }
 
 export function capitalize(s: string): string {
@@ -83,7 +111,10 @@ export function waitingFor(parentNames: readonly string[]): string {
 export function relativeDay(date: LocalDate, today: LocalDate): string {
   const diff = Math.round((utc(date) - utc(today)) / 86_400_000);
   if (diff > 1) return dayMonth(date);
-  return new Intl.RelativeTimeFormat(intlTag(), { numeric: 'auto' }).format(diff, 'day');
+  const text = new Intl.RelativeTimeFormat(intlTag(), { numeric: 'auto' }).format(diff, 'day');
+  const ja = jaChild();
+  const written = ja && writtenRelativeDay(ja, text);
+  return written ? jaShown(written) : text;
 }
 
 /** A plain number in the app language ("1,5" / "1.5"). */
@@ -116,7 +147,30 @@ export function streakHint(left: number): string {
 
 /** "3 dni" */
 export function days(n: number): string {
-  return t('fmt.days', { count: n });
+  const text = t('fmt.days', { count: n });
+  // Japanese with readings: 7日 keeps its reading (なのか) inside the sentence it is put into.
+  if (jaChild() && i18n.script === 'furigana') registerFormatted(text);
+  return text;
+}
+
+/**
+ * A number of days for a big counter (the streak): the digits, shown large, and what follows
+ * them. Japanese: `digits` + 日, or にち after them in kana; a number read as one word (7日 =
+ * なのか) has no digits to enlarge and comes whole in `rest`. Null where the language puts the
+ * word elsewhere: show the plain number.
+ */
+export function daysCounter(n: number): { digits: string; rest: string } | null {
+  if (i18n.locale !== 'ja') return null;
+  const text = days(n);
+  const digits = /^\d+/.exec(text)?.[0] ?? '';
+  const rest = text.slice(digits.length);
+  if (i18n.script !== 'furigana' || !jaChild()) return { digits, rest };
+  // Readings above: one reading over digits and counter cannot be cut in two.
+  const read = counted(jaChild()!, n, rest);
+  if (!read) return { digits, rest };
+  if (read.length === 1) return { digits: '', rest: text };
+  registerSegments(rest, read.slice(1));
+  return { digits, rest };
 }
 
 export function clockTime(epochMs: number, tz: string): string {
@@ -124,7 +178,7 @@ export function clockTime(epochMs: number, tz: string): string {
 }
 
 export function dateTime(epochMs: number, tz: string): string {
-  return dateFormat({ timeZone: tz, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }).format(epochMs);
+  return formatDate({ timeZone: tz, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }, epochMs);
 }
 
 /** Joins short facts on one line ("Codziennie · 10 pkt"); Japanese uses 「・」. */

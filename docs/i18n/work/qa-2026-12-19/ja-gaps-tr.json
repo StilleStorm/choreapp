@@ -1,0 +1,11 @@
+{
+  "api_label.licenses_builtin_pack": {"file": "api.json", "text": "ミッションとごほうびのアイコン（はじめから入っているもの）", "kana": "ミッションと ごほうびの アイコン（はじめから はいっている もの）", "note": "内蔵 → はじめから入っているもの (comes with the app; 蔵 is grade 6 but the word is too hard for a child)."},
+  "api_label.licenses_builtin_attribution": {"file": "api.json", "text": "Fluent Emoji © Microsoft Corporation（MITライセンス）", "note": "Confirmed unchanged: no kanji, single Japanese phrase (MITライセンス) — kana identical, so omitted."},
+  "err.parent_only": {"file": "routes-other-lib-core.json", "text": "これは、おうちの人しかできないよ。", "kana": "これは、おうちの ひとしか できないよ。"},
+  "notify.bonus_title": {"file": "api.json", "text": "ボーナス！　+{amount}ポイント", "kana": "ボーナス！ +{amount}ポイント"},
+  "child_today.profile_aria": {"file": "routes-parent-child.json", "text": "自分のプロフィール", "kana": "じぶんの プロフィール"},
+  "child_profile.your_name_label": {"file": "routes-parent-child.json", "text": "自分の名前", "kana": "じぶんの なまえ"},
+  "child_profile.my_avatars": {"file": "routes-parent-child.json", "text": "自分のアバター", "kana": "じぶんの アバター"},
+  "back_notice.press_again_to_exit": {"file": "components.json", "text": "もう一回おすとアプリを閉じるよ", "kana": "もう いっかい おすと アプリを とじるよ", "note": "Button name dropped (like de). 閉じる = grade 6, already used app-wide (「閉じる」). Kana W 19,0 → 「もう いっかい おすと」 10,5 / 「アプリを とじるよ」 8,5 – two lines at 14, no lonely よ. Shorter option without アプリ (「もう いっかい おすと おわるよ」, W 14,5) is less clear about what ends."},
+  "shield_meter.next": {"file": "components.json", "text": "次のたてまでの日数：{progress}／{every}", "kana": "つぎの たてまでの にっすう：{progress}／{every}", "note": "日 moved before the fraction as 日数 (にっすう, 数 = grade 2) – no counter after {every}, so no なのか problem. にっすう may be a bit hard for a 5-year-old, but the fraction next to the shield icons carries the meaning; parent also sees it, where 日数 is natural."}
+}

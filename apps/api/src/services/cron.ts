@@ -17,6 +17,7 @@
 import { addDays, localDateAt, reminderDue, zonedToEpoch, type LocalDate } from '@choreapp/core';
 import type { Env } from '../env.js';
 import { all, run } from '../lib/db.js';
+import { readerLocaleSql } from '../lib/i18n.js';
 import type { FamilyRow } from '../lib/rows.js';
 import { cleanupInvites } from '../routes/invites.js';
 import { cleanupPasswordResets } from '../routes/passwordReset.js';
@@ -41,7 +42,7 @@ export async function sendReminders(env: Env, family: CronFamily, now: number): 
   const today = localDateAt(now, family.timezone);
   const children = await all<{ id: string; locale: string; last_reminder_date: string | null }>(
     env.DB,
-    "SELECT id, locale, last_reminder_date FROM member WHERE family_id = ? AND role = 'child' AND removed_at IS NULL",
+    `SELECT id, ${readerLocaleSql()} AS locale, last_reminder_date FROM member WHERE family_id = ? AND role = 'child' AND removed_at IS NULL`,
     family.id,
   );
   const dueChildren = children.filter((c) => reminderDue(now, family.timezone, family.reminder_time, c.last_reminder_date));

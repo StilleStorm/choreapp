@@ -5,15 +5,16 @@
  *    for a member is sent as one summary notification in the morning.
  * The cron delivers whatever is due.
  *
- * Texts are in the recipient's language (member.locale): a notification is
- * rendered when it is queued, the overnight summary when it is sent.
+ * Texts are in the recipient's language (member.locale; kana spelling for a
+ * Japanese child who reads kana or furigana, see `readerLocaleSql`): a
+ * notification is rendered when it is queued, the overnight summary when it is sent.
  */
 import { isQuietAt, quietEndsAt } from '@choreapp/core';
 import type { DropResultDto } from '@choreapp/shared';
 import type { Env } from '../env.js';
 import { newId } from '../lib/crypto.js';
 import { all, allIn, first, placeholders, run } from '../lib/db.js';
-import { translator, tr, type Translator } from '../lib/i18n.js';
+import { readerLocaleSql, translator, tr, type Translator } from '../lib/i18n.js';
 import type { FamilyRow } from '../lib/rows.js';
 import type { PendingCompletion } from './approval.js';
 import { sendPush, type PushMessage } from './fcm.js';
@@ -38,7 +39,7 @@ interface OutboxRow {
   deliver_after: number;
 }
 
-/** Who gets a notification, with the language to write it in. */
+/** Who gets a notification, with the language to write it in (`readerLocaleSql`). */
 export interface Recipient {
   id: string;
   locale: string;
@@ -149,7 +150,7 @@ export async function deliverDue(env: Env, now = Date.now(), memberIds?: string[
     // Every logged-in device of the member; a token whose session has ended gets nothing.
     // The member's language comes along for the summary text.
     (ph) =>
-      `SELECT d.member_id, d.push_token, m.locale FROM device d JOIN member m ON m.id = d.member_id LEFT JOIN session s ON s.id = d.session_id
+      `SELECT d.member_id, d.push_token, ${readerLocaleSql('m')} AS locale FROM device d JOIN member m ON m.id = d.member_id LEFT JOIN session s ON s.id = d.session_id
         WHERE d.member_id IN (${ph}) AND (d.session_id IS NULL OR (s.revoked_at IS NULL AND s.kind = 'device'))`,
     [...byMember.keys()],
   );
@@ -171,7 +172,7 @@ async function parents(env: Env, familyId: string): Promise<Recipient[]> {
 }
 
 async function members(env: Env, ids: string[]): Promise<Recipient[]> {
-  return allIn<Recipient>(env.DB, (ph) => `SELECT id, locale FROM member WHERE id IN (${ph})`, ids);
+  return allIn<Recipient>(env.DB, (ph) => `SELECT id, ${readerLocaleSql()} AS locale FROM member WHERE id IN (${ph})`, ids);
 }
 
 async function memberName(env: Env, id: string): Promise<string> {

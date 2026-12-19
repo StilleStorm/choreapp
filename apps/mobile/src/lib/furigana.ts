@@ -6,7 +6,10 @@
  *     says which kana belong to which run of kanji. Pure.
  *  2. A registry `shown string -> segments`. `i18n.lookup` fills it for dictionary texts (aligned
  *     as TEMPLATES, variables filled afterwards, so a name or a task title is never annotated and
- *     never disturbs the alignment); `registerReading` fills it for catalogue names from the API.
+ *     never disturbs the alignment); `registerReading` fills it for catalogue names from the API;
+ *     `registerSegments` for what lib/format.ts writes (dates, weekdays, relative days). A variable
+ *     that is such a formatted string, or a number before a counter the kana spelling keeps in
+ *     kanji ("{count}日"), brings its readings into the sentence (lib/jaReadings.ts).
  *  3. `startFurigana()`: one MutationObserver that shows registered strings as ruby. Screens keep
  *     rendering plain `{t('key')}` text nodes.
  *
@@ -36,6 +39,8 @@
  * a visually hidden span. The sentence is read once, as in 漢字 mode. Attributes (aria-label,
  * placeholder, alt, title) are strings from `t()` and stay plain.
  */
+
+import { countValue } from './jaReadings.js';
 
 export type Segment = string | { base: string; reading: string };
 
@@ -199,10 +204,25 @@ type Vars = Record<string, string | number>;
 const LIMIT = 2000;
 /** Shown string -> its segments; only strings that have a reading. Oldest use first. */
 const registry = new Map<string, readonly Segment[]>();
-/** Template pair -> segments (null: no pairing, or nothing to annotate). */
-const templates = new Map<string, readonly Segment[] | null>();
+/** Template pair -> its segments (null: the two spellings do not pair). */
+const templates = new Map<string, { segments: readonly Segment[]; plain: boolean; counter: boolean } | null>();
 let byLength: string[] | null = null;
 let onNewEntry: (() => void) | null = null;
+/** Strings written by lib/format.ts (a date, 昨日, 7日) -> segments, for when one is a variable of a dictionary text. */
+const formatted = new Map<string, readonly Segment[]>();
+const FORMATTED_LIMIT = 500;
+
+/** Reads a number with the counter kanji that follows its placeholder ("{count}日" with 7: 7日 = なのか). */
+export interface CounterReader {
+  kanji: ReadonlySet<string>;
+  read: (n: number, kanji: string) => Segment[] | null;
+}
+let counters: CounterReader | null = null;
+/** Set with the Japanese reading tables (i18n.svelte.ts); null: counters after numbers stay unread. */
+export function setCounterReader(reader: CounterReader | null): void {
+  counters = reader;
+  templates.clear();
+}
 
 function remember(shown: string, segments: readonly Segment[]): void {
   const fresh = !registry.delete(shown);
@@ -213,16 +233,61 @@ function remember(shown: string, segments: readonly Segment[]): void {
   onNewEntry?.();
 }
 
-function paired(text: string, kana: string): readonly Segment[] | null {
+/** `{var}` directly before a counter kanji in a plain part of a template. */
+function hasCounter(segments: readonly Segment[]): boolean {
+  const known = counters?.kanji;
+  if (!known) return false;
+  return segments.some((s) => typeof s === 'string' && [...s.matchAll(/\{\w+\}(\p{Script=Han})/gu)].some((m) => known.has(m[1]!)));
+}
+
+/**
+ * The template cut into segments. Null: the spellings do not pair. A template without any reading
+ * of its own comes back with `plain` set: it is worth filling only when a variable brings one.
+ */
+function paired(text: string, kana: string): { segments: readonly Segment[]; plain: boolean; counter: boolean } | null {
   const id = `${text}\u0000${kana}`;
-  let segments = templates.get(id);
-  if (segments === undefined) {
-    const found = HAS_HAN.test(text) ? alignDetailed(text, kana).segments : null;
-    segments = found && hasRuby(found) ? found : null;
+  let hit = templates.get(id);
+  if (hit === undefined) {
+    const found: readonly Segment[] | null = HAS_HAN.test(text) ? alignDetailed(text, kana).segments : text.replace(/\s+/g, '') === kana.replace(/\s+/g, '') ? [text] : null;
+    hit = found ? { segments: found, plain: !hasRuby(found), counter: hasCounter(found) } : null;
     if (templates.size > LIMIT) templates.clear();
-    templates.set(id, segments);
+    templates.set(id, hit);
   }
-  return segments;
+  return hit;
+}
+
+/** A plain part of a template with its variables filled in; formatted values and counted numbers bring their readings. */
+function filled(part: string, vars: Vars | undefined, out: Segment[]): void {
+  const plain = (s: string): void => {
+    if (!s) return;
+    const last = out.length - 1;
+    if (typeof out[last] === 'string') out[last] += s;
+    else out.push(s);
+  };
+  if (!vars) return plain(part);
+  let pos = 0;
+  for (const m of part.matchAll(/\{(\w+)\}/g)) {
+    plain(part.slice(pos, m.index));
+    pos = m.index + m[0].length;
+    const name = m[1]!;
+    if (!(name in vars)) {
+      plain(m[0]);
+      continue;
+    }
+    const value = vars[name]!;
+    const next = part[pos];
+    const n = next !== undefined && counters?.kanji.has(next) ? countValue(value) : null;
+    const read = n === null ? null : counters!.read(n, next!);
+    const known = read ?? (typeof value === 'string' ? formatted.get(value) : undefined);
+    if (known) {
+      for (const s of known) {
+        if (typeof s === 'string') plain(s);
+        else out.push(s);
+      }
+    } else plain(String(value));
+    if (read) pos++;
+  }
+  plain(part.slice(pos));
 }
 
 let pluralRule: Intl.PluralRules | undefined;
@@ -240,8 +305,35 @@ function form(entry: Entry, vars: Vars | undefined): string | undefined {
  */
 export function registerReading(text: string, kana: string | undefined): void {
   if (!kana || !text) return;
-  const segments = paired(text, kana);
-  if (segments) remember(text, segments);
+  const hit = paired(text, kana);
+  if (hit && !hit.plain) remember(text, hit.segments);
+}
+
+/**
+ * A string lib/format.ts wrote from Intl output (a date, a weekday, 昨日, 3日前) with its readings:
+ * shown with them wherever it stands alone, and inside a dictionary text it is a variable of.
+ */
+export function registerSegments(shown: string, segments: readonly Segment[]): void {
+  if (!shown || !hasRuby(segments) || baseOf(segments) !== shown) return;
+  remember(shown, segments);
+  if (!formatted.has(shown) && formatted.size >= FORMATTED_LIMIT) formatted.clear();
+  formatted.set(shown, segments);
+}
+
+/**
+ * A dictionary text that lib/format.ts returns to be put into another text (`days(7)` = 7日 into
+ * "{days}連続で…"): its readings go with it.
+ */
+export function registerFormatted(shown: string): void {
+  const segments = registry.get(shown);
+  if (segments) registerSegments(shown, segments);
+}
+
+/** Whether a variable would bring readings into a text that has none of its own. */
+export function bringsReadings(vars: Vars | undefined): boolean {
+  if (!vars || !formatted.size) return false;
+  for (const name in vars) if (formatted.has(vars[name] as string)) return true;
+  return false;
 }
 
 /**
@@ -255,10 +347,15 @@ export function registerEntry(shown: string, text: Entry | undefined, kana: Entr
   if (!textForm || !kanaForm) return;
   const template = paired(textForm, kanaForm);
   if (!template) return;
-  const fill = (s: string) => (vars ? s.replace(/\{(\w+)\}/g, (whole, name: string) => (name in vars ? String(vars[name]) : whole)) : s);
-  const segments = template.map((s) => (typeof s === 'string' ? fill(s) : s));
+  // No reading of its own: only a counted number or a formatted variable can bring one.
+  if (template.plain && !template.counter && !bringsReadings(vars)) return;
+  const segments: Segment[] = [];
+  for (const s of template.segments) {
+    if (typeof s === 'string') filled(s, vars, segments);
+    else segments.push(s);
+  }
   // Anything unexpected in the filling (the lookup fell back to another dictionary): no readings.
-  if (baseOf(segments) !== shown) return;
+  if (!hasRuby(segments) || baseOf(segments) !== shown) return;
   if (!shown.includes('<')) return remember(shown, segments);
   // A text with markup (`tHtml`, rendered with {@html}) reaches the DOM as one text node per piece between tags.
   let piece: Segment[] = [];
@@ -333,6 +430,7 @@ export function segmentsFor(content: string): Segment[] | null {
 export function clearReadings(): void {
   registry.clear();
   templates.clear();
+  formatted.clear();
   byLength = null;
 }
 

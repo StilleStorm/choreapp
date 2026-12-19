@@ -16,7 +16,7 @@ class ApiFailure extends Error {
     super(String(status));
   }
 }
-type Member = { id: string; role: 'parent' | 'child'; name: string; locale?: string };
+type Member = { id: string; role: 'parent' | 'child'; name: string; locale?: string; jaScript?: 'kana' | 'furigana' | 'kanji' };
 const meOf = (m: Member) => ({ me: m, family: { id: 'f1', name: 'Kowalscy' }, members: [], now: Date.now(), today: '2026-12-19' });
 /** Members by token on the "server"; `online = false` makes every call fail like a dead network. */
 const servers = new Map<string, Member>();
@@ -28,7 +28,7 @@ const request = vi.fn(async (_method: string, path: string, opts: { token?: stri
   if (path === '/v1/auth/logout') return { ok: true };
   const m = servers.get(opts.token ?? active ?? '');
   if (!m) throw new ApiFailure(401);
-  return meOf(m);
+  return meOf({ ...m });
 });
 vi.mock('./api.js', () => ({
   ApiFailure,
@@ -41,12 +41,12 @@ vi.mock('./api.js', () => ({
       servers.set('child-swap', m);
       return { token: 'child-swap', ...meOf(m) };
     },
-    patch: async (path: string, body: { locale: string }) => {
+    patch: async (path: string, body: Partial<Member>) => {
       if (!online) throw new ApiFailure(0);
       patches.push({ path, body });
       const m = path === '/v1/me' ? servers.get(active!)! : [...servers.values()].find((x) => path.endsWith(`/${x.id}`))!;
-      m.locale = body.locale;
-      return m;
+      Object.assign(m, body);
+      return { ...m };
     },
   },
   request,
@@ -70,6 +70,9 @@ async function start(phoneLanguages: string[]) {
   await session.init();
   return { session, i18n, t };
 }
+
+/** Lets the best-effort save of the writing (not awaited by /me) finish. */
+const flush = () => new Promise((r) => setTimeout(r, 0));
 
 beforeEach(() => {
   prefs.clear();
@@ -218,5 +221,97 @@ describe('Japanese writing', () => {
     await i18n.setScript('furigana');
     expect(i18n.script).toBe('furigana');
     expect(prefs.get('ja_script')).toBe('furigana');
+  });
+
+  it('the choice is saved on the account and follows the child to another phone', async () => {
+    const ola: Member = { id: 'c1', role: 'child', name: 'Ola', locale: 'ja' };
+    holds('tc', ola);
+    const first = await start(['ja-JP']);
+    await first.session.setJaScript('kana');
+    expect(patches).toEqual([{ path: '/v1/me', body: { jaScript: 'kana' } }]);
+    expect(ola.jaScript).toBe('kana');
+    expect(first.session.me?.jaScript).toBe('kana');
+    await first.session.refresh();
+    await flush();
+    expect(patches.length).toBe(1); // saved once
+
+    // Another phone: nothing stored but the session.
+    prefs.clear();
+    holds('tc2', ola);
+    const second = await start(['ja-JP']);
+    expect(second.i18n.script).toBe('kana');
+    expect(prefs.get('ja_script')).toBe('kana');
+    expect(patches.length).toBe(1);
+  });
+
+  it('a choice made on another phone, or by a parent, arrives with the next /me', async () => {
+    const ola: Member = { id: 'c1', role: 'child', name: 'Ola', locale: 'ja', jaScript: 'kana' };
+    holds('tc', ola);
+    const { session, i18n } = await start(['ja-JP']);
+    expect(i18n.script).toBe('kana');
+    ola.jaScript = 'furigana';
+    await session.refresh();
+    expect(i18n.script).toBe('furigana');
+    expect(prefs.get('ja_script')).toBe('furigana');
+    await flush();
+    expect(patches).toEqual([]);
+  });
+
+  it('a phone updated from a version that kept the choice only on the phone uploads it once', async () => {
+    prefs.set('ja_script', 'furigana');
+    const ola: Member = { id: 'c1', role: 'child', name: 'Ola', locale: 'ja' };
+    holds('tc', ola);
+    const { session, i18n } = await start(['ja-JP']);
+    await flush();
+    expect(i18n.script).toBe('furigana');
+    expect(patches).toEqual([{ path: '/v1/me', body: { jaScript: 'furigana' } }]);
+    await session.refresh();
+    await flush();
+    expect(patches.length).toBe(1);
+    // The account's value wins from then on.
+    ola.jaScript = 'kanji';
+    await session.refresh();
+    expect(i18n.script).toBe('kanji');
+  });
+
+  it('chosen offline: kept on the phone and sent when the server answers again', async () => {
+    const ola: Member = { id: 'c1', role: 'child', name: 'Ola', locale: 'ja', jaScript: 'kanji' };
+    holds('tc', ola);
+    const { session, i18n } = await start(['ja-JP']);
+    online = false;
+    await session.setJaScript('kana');
+    expect(i18n.script).toBe('kana');
+    expect(ola.jaScript).toBe('kanji');
+    online = true;
+    await session.refresh(); // /me still says kanji: the newer choice on this phone is not undone
+    await flush();
+    expect(i18n.script).toBe('kana');
+    expect(ola.jaScript).toBe('kana');
+
+    // The same after the app was closed while offline.
+    online = false;
+    await session.setJaScript('furigana');
+    const again = await start(['ja-JP']);
+    expect(again.i18n.script).toBe('furigana');
+    online = true;
+    await again.session.refresh();
+    await flush();
+    expect(ola.jaScript).toBe('furigana');
+  });
+
+  it('two children on a parent phone each keep their own writing; a child without one reads kanji', async () => {
+    holds('tp', { id: 'p1', role: 'parent', name: 'Mama', locale: 'ja' });
+    servers.set('ta', { id: 'c1', role: 'child', name: 'Ola', locale: 'ja', jaScript: 'kana' });
+    const jan: Member = { id: 'c2', role: 'child', name: 'Jan', locale: 'ja' };
+    servers.set('tb', jan);
+    const { session, i18n } = await start(['ja-JP']);
+    await session.swapToChild('c1');
+    expect(i18n.script).toBe('kana');
+    await session.returnToParent();
+    await session.swapToChild('c2');
+    await flush();
+    expect(i18n.script).toBe('kanji');
+    expect(jan.jaScript).toBeUndefined();
+    expect(patches).toEqual([]);
   });
 });

@@ -169,6 +169,7 @@ export const account = new Hono<AppBindings>()
     if (b.name !== undefined) await run(c.env.DB, 'UPDATE member SET name = ? WHERE id = ?', b.name, memberId);
     if (b.theme !== undefined) await run(c.env.DB, 'UPDATE member SET theme = ? WHERE id = ?', b.theme, memberId);
     if (b.locale !== undefined) await run(c.env.DB, 'UPDATE member SET locale = ? WHERE id = ?', b.locale, memberId);
+    if (b.jaScript !== undefined) await run(c.env.DB, 'UPDATE member SET ja_script = ? WHERE id = ?', b.jaScript, memberId);
     return c.json(await memberDto(c.env, new URL(c.req.url).origin, (await loadMember(c.env, memberId))!, true));
   })
 
@@ -377,6 +378,7 @@ export const account = new Hono<AppBindings>()
     if (m.role === 'parent' && m.id !== auth.memberId) await assertFamilyAdmin(c.env.DB, auth);
     if (b.name !== undefined) await run(c.env.DB, 'UPDATE member SET name = ? WHERE id = ?', b.name, m.id);
     if (b.locale !== undefined) await run(c.env.DB, 'UPDATE member SET locale = ? WHERE id = ?', b.locale, m.id);
+    if (b.jaScript !== undefined) await run(c.env.DB, 'UPDATE member SET ja_script = ? WHERE id = ?', b.jaScript, m.id);
     return c.json(await memberDto(c.env, new URL(c.req.url).origin, (await loadMember(c.env, m.id))!, true));
   })
 

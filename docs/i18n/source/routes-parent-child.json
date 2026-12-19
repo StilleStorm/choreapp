@@ -3226,15 +3226,16 @@
   "file": "apps/mobile/src/routes/child/shop/+page.svelte:211"
  },
  "child_shop.cost_line": {
-  "pl": "Koszt: {cost} pkt · masz {balance}",
+  "pl": "Koszt: <strong>{cost} pkt</strong> · masz {balance}",
   "vars": {
    "cost": "koszt",
    "balance": "saldo dziecka"
   },
   "who": "child",
-  "where": "Panel zakupu, linia z kosztem (koszt pogrubiony) i saldem",
-  "where_en": "Purchase panel, line with the cost (cost in bold) and the balance",
-  "file": "apps/mobile/src/routes/child/shop/+page.svelte:213"
+  "where": "Panel zakupu, linia z kosztem (koszt razem ze słowem „pkt” pogrubiony) i saldem",
+  "where_en": "Purchase panel, line with the cost (the number together with its unit word in bold) and the balance",
+  "file": "apps/mobile/src/routes/child/shop/+page.svelte:213",
+  "note": "Zawiera <strong> – zachować znacznik; obejmuje liczbę {cost} RAZEM ze słowem jednostki (pkt), w kolejności danego języka."
  },
  "child_shop.missing_points": {
   "plural": {
@@ -3320,14 +3321,15 @@
   "file": "apps/mobile/src/routes/child/piggy/+page.svelte:132"
  },
  "child_piggy.inside": {
-  "pl": "W środku: {points} pkt",
+  "pl": "W środku: <strong>{points} pkt</strong>",
   "vars": {
    "points": "zebrane punkty"
   },
   "who": "child",
-  "where": "Pod obrazkiem świnki, ile punktów w skarbonce (liczba pogrubiona)",
-  "where_en": "Under the piggy bank image, how many points are in it (bold number)",
-  "file": "apps/mobile/src/routes/child/piggy/+page.svelte:150"
+  "where": "Pod obrazkiem świnki, ile punktów w skarbonce (liczba razem ze słowem „pkt” pogrubiona)",
+  "where_en": "Under the piggy bank image, how many points are in it (the number together with its unit word in bold)",
+  "file": "apps/mobile/src/routes/child/piggy/+page.svelte:150",
+  "note": "Zawiera <strong> – zachować znacznik; obejmuje liczbę {points} RAZEM ze słowem jednostki (pkt), w kolejności danego języka."
  },
  "child_piggy.intro_title": {
   "pl": "Na co zbierasz?",

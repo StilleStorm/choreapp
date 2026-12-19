@@ -9,7 +9,7 @@ import type { Env } from '../env.js';
 import { newId } from '../lib/crypto.js';
 import { first } from '../lib/db.js';
 import { ApiError } from '../lib/http.js';
-import { plMessage } from '../lib/i18n.js';
+import { plMessage, readerLocaleSql } from '../lib/i18n.js';
 import type { FamilyRow } from '../lib/rows.js';
 import { rollRewards } from './rewards.js';
 
@@ -30,14 +30,14 @@ export interface PendingCompletion {
   title: string;
   date: string;
   due_time: string | null;
-  /** The child's language, for the notification about the review. */
+  /** The language to write to the child in (`readerLocaleSql`), for the notification about the review. */
   locale: string;
 }
 
 export async function loadPendingCompletion(env: Env, familyId: string, completionId: string): Promise<PendingCompletion> {
   const c = await first<PendingCompletion>(
     env.DB,
-    `SELECT c.id, c.occurrence_id, c.member_id, c.status, c.reported_at, t.points, t.shared_mode, t.title, o.date, t.due_time, m.locale
+    `SELECT c.id, c.occurrence_id, c.member_id, c.status, c.reported_at, t.points, t.shared_mode, t.title, o.date, t.due_time, ${readerLocaleSql('m')} AS locale
        FROM completion c JOIN occurrence o ON o.id = c.occurrence_id JOIN task t ON t.id = o.task_id
        JOIN member m ON m.id = c.member_id
       WHERE c.id = ? AND t.family_id = ?`,

@@ -137,10 +137,16 @@
 :lang(ja) ruby {
   ruby-position: over;
   ruby-align: center;
+  /* A reading wider than its kanji stays over its own kanji: WebViews that let it hang over the
+     neighbouring text also let it hang out of the line at its start. Ignored where unknown. */
+  ruby-overhang: none;
 }
 :lang(ja) rt {
   font-family: var(--font-ja), system-ui, sans-serif;
   font-size: 50%;
+  /* Small texts (task cards, 12.8px): half would be 6.4px. A floor near 9px, but never more than
+     0.7 of the text, so a tab label or a chip does not grow. min()/max(): Chrome 79+. */
+  font-size: max(50%, min(70%, 9px));
   font-weight: 500;
   font-style: normal;
   letter-spacing: 0;

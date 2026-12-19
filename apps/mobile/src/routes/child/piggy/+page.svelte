@@ -22,8 +22,6 @@
   let shop = $state<ShopDto | null>(null);
   let error = $state('');
   const busy = new Busy();
-  /** Stands in for a value while its sentence is fetched, to show that value in bold. */
-  const MARK = '\uE000';
 
   async function load() {
     try {
@@ -151,9 +149,8 @@
         height="180"
       />
       {#if piggy.saved > 0 || piggy.goal}
-        <!-- The amount stays bold wherever the sentence puts it. -->
-        {@const [before, after = ''] = t('child_piggy.inside', { points: MARK }).split(MARK)}
-        <p class="inside">{before}<strong>{piggy.saved}</strong>{after}</p>
+        <!-- The text carries its own <strong> around the amount. -->
+        <p class="inside">{@html tHtml('child_piggy.inside', { points: piggy.saved })}</p>
       {/if}
     </section>
 

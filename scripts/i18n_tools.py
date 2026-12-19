@@ -97,7 +97,7 @@ def kanji_sets():
     return _kanji_lists
 
 
-COUNTER_KANJI = re.compile(r"(?<=[0-9}])[日分人]")     # zostają kanji także w zapisie kana
+COUNTER_KANJI = re.compile(r"(?<=})日")     # od 19.12.2026: kanji w zapisie kana tylko jako licznik po ZMIENNEJ (odczyt: docs/i18n/lang/ja-readings.json); po stałej cyfrze kana
 LEAD_COUNTER = re.compile(r"^[日分人]")                # etykieta stojąca pod liczbą („日連続”)     # zostają kanji także w zapisie kana
 KANA_RUN = "[ぁ-ゖァ-ヺー]+"
 

@@ -15,6 +15,6 @@ Spójność z innymi partiami (pisanymi równolegle): trzymaj się dosłownie se
 
 Kontrola przed oddaniem (napraw wszystko, co dotyczy Twojej partii; jeśli `max` jest naprawdę nie do spełnienia, zostaw najkrótszą naturalną wersję i dodaj `note`):
 `python3 scripts/i18n_tools.py check ja tr | grep -F '[<partia>]'`
-Skrypt sprawdza: komplet kluczy, zmienne, plural = tylko `other`, szerokość W ≤ max/2 w obu zapisach, kanji spoza 教育漢字 (child/both) i 常用漢字 (parent/public), brak kanji w `kana` (wyjątek 日/分/人 po liczbie), czy `kana` to to samo zdanie co `text`, słowa zakazane.
+Skrypt sprawdza: komplet kluczy, zmienne, plural = tylko `other`, szerokość W ≤ max/2 w obu zapisach, kanji spoza 教育漢字 (child/both) i 常用漢字 (parent/public), brak kanji w `kana` (wyjątek od 19.12.2026: tylko 日 po zmiennej; po stałej cyfrze kana), czy `kana` to to samo zdanie co `text`, słowa zakazane.
 
 Nie zmieniaj żadnych innych plików. Nie commituj. Raport (≤120 słów, po polsku): liczba wpisów, liczba notatek, wynik kontroli, propozycje do karty/glosariusza.

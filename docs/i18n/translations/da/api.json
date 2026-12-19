@@ -78,7 +78,7 @@
   "text": "[{app_name}] Kode til at skifte adgangskode"
  },
  "email_reset.intro": {
-  "text": "Nogen har bedt om at skifte adgangskoden til en konto i appen {app_name} (familiens udfordringer og belønninger)."
+  "text": "Nogen har bedt om at skifte adgangskoden til en konto i familieappen {app_name} med udfordringer og belønninger."
  },
  "email_reset.code_line": {
   "text": "Din kode: {code}"
@@ -90,7 +90,7 @@
   "text": "Hvis det ikke var dig, kan du se bort fra denne mail."
  },
  "email_reset.reply_footer": {
-  "text": "Svar på denne mail går til udvikleren af appen {app_name}."
+  "text": "Udvikleren af appen {app_name} modtager svar på denne mail."
  },
  "api_label.ledger_bonus": {
   "text": "Bonus fra en voksen: {note}"
@@ -363,7 +363,7 @@
   "text": "Sådan sletter du din konto i appen {app_name}"
  },
  "page_delete.subtitle": {
-  "text": "Appen {app_name}, {controller}"
+  "text": "{controller} – appen {app_name}"
  },
  "page_delete.in_app_heading": {
   "text": "I appen (med det samme)"
@@ -414,7 +414,7 @@
   "text": "Sletning af konto"
  },
  "tester_email.subject": {
-  "text": "En ny version af appen {app_name} ({version}) er klar!"
+  "text": "Den nye version {version} af appen {app_name} venter allerede på jer"
  },
  "tester_email.header_tagline": {
   "text": "familiens udfordringer · version {version}"
@@ -423,10 +423,10 @@
   "text": "Hej!"
  },
  "tester_email.intro_html": {
-  "text": "Der er kommet en ny version af appen {app_name}. Tak fordi I tester med!"
+  "text": "En ny version af appen {app_name} er kommet. Tak fordi I tester med!"
  },
  "tester_email.intro_text": {
-  "text": "Der er kommet en ny version af appen {app_name} ({version}). Tak fordi I tester med!"
+  "text": "Version {version} af appen {app_name} er kommet. Tak fordi I tester med!"
  },
  "tester_email.whats_new_heading": {
   "text": "Det er nyt"
@@ -501,6 +501,6 @@
   "text": "Mange hilsner til hele familien!"
  },
  "tester_email.footer_unsubscribe": {
-  "text": "I er på listen over testere af appen {app_name}. Vil I ikke teste mere? Svar »afmeld«."
+  "text": "I er på testerlisten for appen {app_name} og får derfor denne mail. Vil I ikke teste mere? Svar »afmeld«."
  }
 }

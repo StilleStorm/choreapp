@@ -18,6 +18,7 @@ import {
   type RewardDto,
   type ShopDto,
 } from '@choreapp/shared';
+import { SOURCE_LOCALE } from '@choreapp/i18n';
 import { Hono } from 'hono';
 import { z } from 'zod';
 import type { AppBindings, AuthInfo, Env } from '../env.js';
@@ -26,7 +27,7 @@ import { newId } from '../lib/crypto.js';
 import { all, first, isUniqueViolation, run } from '../lib/db.js';
 import { requireCustomPacks } from '../lib/features.js';
 import { IMAGE_TYPES, MAX_ITEM_BYTES } from '../lib/files.js';
-import { tr } from '../lib/i18n.js';
+import { KANA_LOCALE, tr } from '../lib/i18n.js';
 import { ApiError, background, badRequest, body, conflict, forbidden, notFound, query } from '../lib/http.js';
 import { itemDto, loadFamily, priceOf, type ItemRow } from '../lib/rows.js';
 import { ACTIVE_PACKS, activeItems } from '../services/catalog.js';
@@ -229,6 +230,15 @@ const uploadQuery = z.object({
   /** "drop" = only from drops, "shop" = only for sale, "both". */
   availability: z.enum(['drop', 'shop', 'both']).default('drop'),
 });
+
+/**
+ * The attribution of a built-in pack in the reader's language. The catalogue (seed) stores it in
+ * Polish; the Fluent Emoji packs carry the very sentence of `api_label.licenses_builtin_attribution`,
+ * which every language has. Other attributions are names and stay as stored.
+ */
+function builtInAttribution(locale: string, stored: string | null): string | null {
+  return stored !== null && stored === tr(SOURCE_LOCALE, 'api_label.licenses_builtin_attribution') ? tr(locale, 'api_label.licenses_builtin_attribution') : stored;
+}
 
 export const shop = new Hono<AppBindings>()
   // -------------------------------------------------------------------------
@@ -562,7 +572,7 @@ export const shop = new Hono<AppBindings>()
       name: p.name,
       source: p.source,
       license: p.license,
-      attribution: p.attribution,
+      attribution: p.family_id === null ? builtInAttribution(locale, p.attribution) : p.attribution,
       builtIn: p.family_id === null,
       active: !!p.effective_active,
       itemCount: p.item_count,
@@ -720,16 +730,24 @@ export const shop = new Hono<AppBindings>()
         ORDER BY p.name`,
       familyId,
     );
+    const builtInKana = locale === 'ja' ? tr(KANA_LOCALE, 'api_label.licenses_builtin_pack') : '';
     const dto: LicenseDto[] = [
       {
         pack: tr(locale, 'api_label.licenses_builtin_pack'),
+        ...(builtInKana && builtInKana !== tr(locale, 'api_label.licenses_builtin_pack') ? { packKana: builtInKana } : {}),
         source: 'https://github.com/microsoft/fluentui-emoji',
         license: 'MIT',
         attribution: tr(locale, 'api_label.licenses_builtin_attribution'),
       },
       ...sortByName(
         names,
-        packs.map((p) => ({ pack: catalogName(names, `pack.${p.id}`, p.name), source: p.source, license: p.license, attribution: p.attribution })),
+        packs.map((p) => ({
+          pack: catalogName(names, `pack.${p.id}`, p.name),
+          ...(names?.kana[`pack.${p.id}`] ? { packKana: names.kana[`pack.${p.id}`] } : {}),
+          source: p.source,
+          license: p.license,
+          attribution: p.id.startsWith('builtin-') ? builtInAttribution(locale, p.attribution) : p.attribution,
+        })),
         (p) => p.pack,
       ),
     ];

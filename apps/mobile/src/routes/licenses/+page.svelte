@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { LicenseDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
+  import { serverText } from '#lib/catalogNames.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
@@ -23,7 +24,7 @@
   <div class="list">
     {#each list as l (l.pack)}
       <div class="row lic">
-        <strong>{l.pack}</strong>
+        <strong>{serverText(l.pack, l.packKana)}</strong>
         <span class="small">{t('licenses.license_line', { license: l.license === 'private' ? t('licenses.private') : l.license })}</span>
         {#if l.attribution}<span class="small muted">{l.attribution}</span>{/if}
         {#if session.isParent && l.source.startsWith('http')}<a class="small" href={l.source} target="_blank" rel="noopener">{l.source}</a>{:else}<span class="small muted">{l.source}</span>{/if}

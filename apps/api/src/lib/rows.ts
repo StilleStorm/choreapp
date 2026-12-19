@@ -1,6 +1,6 @@
 /** Row types and DTO mappers. */
 import { describeRecurrence, nextOccurrence, parseRRule, type LocalDate, type Rarity } from '@choreapp/core';
-import { NEUTRAL_THEME, type FamilyDto, type ItemDto, type MemberDto, type TaskDto } from '@choreapp/shared';
+import { JA_SCRIPTS, NEUTRAL_THEME, type FamilyDto, type ItemDto, type JaScript, type MemberDto, type TaskDto } from '@choreapp/shared';
 
 const CHILD_DEFAULT_THEME = 'kawaii';
 import type { Env } from '../env.js';
@@ -35,6 +35,8 @@ export interface MemberRow {
   frame_item_id: string | null;
   theme: string;
   locale: string;
+  /** A child's Japanese writing (migration 0021); NULL until chosen. */
+  ja_script?: string | null;
   last_reminder_date: string | null;
   created_at: number;
   removed_at: number | null;
@@ -152,6 +154,7 @@ export async function memberDto(env: Env, origin: string, m: MemberRow, includeE
     frameItemId: m.frame_item_id,
     theme: m.theme,
     locale: m.locale,
+    ...(JA_SCRIPTS.includes(m.ja_script as JaScript) ? { jaScript: m.ja_script as JaScript } : {}),
     connected: m.devices > 0,
     ...(m.role === 'child' && includeEmail ? { devices: m.devices } : {}),
     ...(includeEmail && m.email ? { email: m.email } : {}),

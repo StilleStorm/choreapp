@@ -838,10 +838,11 @@
  },
  "err.parent_only": {
   "pl": "To może zrobić tylko rodzic.",
-  "who": "parent",
+  "who": "both",
   "where": "Komunikat błędu API (kod „parent_only”) w czerwonej ramce lub toaście",
   "where_en": "API error message (code \"parent_only\") in a red box or toast",
-  "file": "apps/mobile/src/lib/messages.ts:9"
+  "file": "apps/mobile/src/lib/messages.ts:9",
+  "note": "Może je zobaczyć dziecko (np. nieaktualna sesja na ekranie dziecka) – dlatego who: both."
  },
  "err.child_only": {
   "pl": "To może zrobić tylko dziecko.",

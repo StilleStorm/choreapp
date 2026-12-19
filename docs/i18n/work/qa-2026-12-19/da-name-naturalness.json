@@ -1,0 +1,37 @@
+{
+  "verdicts": [
+    {
+      "id": "c1",
+      "label": "Klaret!",
+      "natural": "yes",
+      "comment": "Very natural, everyday Danish ('done it / sorted it'), warm and child-friendly; perfect brand link to the big button 'Klaret!' and to the app's own text »Klaret!«. Not school/work, not religious, no Nordic-neighbour forms. Weak points: in running text the '!' makes it slightly bumpy (»appen Klaret! (1.2) er klar!« gives a double exclamation and a Klaret/klar echo), and 'klaret' can also mean 'clarified' (klaret smør), but in this context nobody will read it that way. Pairs well with the store title 'Udfordringer for familien' (name = what the child says, title = what the app is). Recommendation: keep the '!' under the icon and as brand title; in sentences either keep it as is or write »Klaret!« in guillemets in longer texts."
+    },
+    {
+      "id": "c2",
+      "label": "Udfordring",
+      "natural": "no",
+      "comment": "Plain singular common noun and the app's core term, so it repeats the problem of the current name: 'appen Udfordring' reads as an incomplete sentence (singular noun without article) and sentences like 'Udfordring er gratis' sound like 'challenge is free'. Flat and generic as a brand, and next to the store title 'Udfordringer for familien' it just looks like a truncated copy. Fits exactly 10 chars, so no room on narrow launchers either."
+    },
+    {
+      "id": "c3",
+      "label": "Kom så!",
+      "natural": "mostly",
+      "comment": "Idiomatic Danish cheer ('come on!'), used in sport and encouragement, playful. But it is also what an impatient parent says to hurry a child ('Kom så, skynd dig!'), so it carries a nagging undertone in a family app. It says nothing about challenges or being done. In sentences it parses badly: 'Privatlivspolitik for appen Kom så!' / 'kan appen Kom så! også hentes' reads like an imperative inserted into the sentence."
+    },
+    {
+      "id": "c4",
+      "label": "Jeg kan!",
+      "natural": "no",
+      "comment": "Sounds translated. Danish 'kan' needs a complement; a native would say 'Jeg kan godt!', 'Det kan jeg!' or, most idiomatically for children, 'Kan selv!'. Bare 'Jeg kan!' feels unfinished. In sentences ('appen Jeg kan!') the first-person pronoun is awkward in parent/legal/email texts."
+    }
+  ],
+  "own_candidates": [
+    {
+      "label": "Kan selv",
+      "chars": 8,
+      "comment": "The classic Danish toddler/child phrase ('jeg kan selv!' = I can do it myself), warm, proud, instantly recognised by every Danish parent; the natural version of what c4 tries to say. Reads cleanly in sentences without punctuation issues ('appen Kan selv'). Downside: stresses independence rather than challenges/points, and is a less direct link to the 'Klaret!' button than c1."
+    }
+  ],
+  "ranking": ["Klaret!", "Kan selv", "Kom så!", "Jeg kan!", "Udfordring"],
+  "note": "Clear winner: 'Klaret!' – natural, short (7), on-brand with the main button, no unwanted associations. If the '!' is a problem for sentences/emails, the lang card could allow »Klaret!« in guillemets in longer texts; do not drop the '!' only in some places (inconsistent brand). The lang card's current rule 'always »appen …«' remains valid for any candidate."
+}

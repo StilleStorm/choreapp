@@ -7,6 +7,8 @@ Tekst ma brzmieć tak, jak napisałby go **rodzic, dla którego to język ojczys
 - polskich idiomów dosłownie („zebrać punkty”, „odhaczyć zadanie” → to, co mówi się w tym języku),
 - polskiej interpunkcji i typografii (cudzysłowy, myślniki, spacje – według karty języka).
 
+Znak końca zdania: pełne zdanie stojące jako akapit lub komunikat (np. `webview.update_webview`, `webview.open_failed`) kończy znak końca zdania danego języka – tak samo we wszystkich językach; przyciski, zakładki, etykiety, nagłówki i krótkie dymki – bez kropki (japoński: według karty `lang/ja.md`).
+
 ## 2. Odbiorcy i ton
 - `who: child` – dziecko 5–12 lat: krótko, ciepło, konkretnie, z radością; forma „ty”; bez ironii i bez trudnych słów.
 - `who: parent` – rodzic: uprzejmie i rzeczowo, forma przyjęta w aplikacjach w danym języku (zwykle „ty”/du/tu/tú; wyjątki w karcie języka).

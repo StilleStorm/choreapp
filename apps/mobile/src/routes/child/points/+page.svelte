@@ -1,11 +1,12 @@
 <script lang="ts">
   import type { PointsDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
+  import { serverText } from '#lib/catalogNames.js';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import ShieldMeter from '#lib/components/ShieldMeter.svelte';
   import ShieldSavedNotice from '#lib/components/ShieldSavedNotice.svelte';
-  import { dateTime, days, streakHint } from '#lib/format.js';
+  import { dateTime, days, daysCounter, streakHint } from '#lib/format.js';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
@@ -28,6 +29,19 @@
   });
 </script>
 
+<!--
+  The big streak number. Japanese reads the number together with its counter (7日 = なのか, 11日),
+  so the counter stands beside the digits and the label under it has no number to belong to.
+-->
+{#snippet counter(n: number)}
+  {@const ja = daysCounter(n)}
+  {#if ja}
+    <span class="num">{#if ja.digits}<span>{ja.digits}</span>{/if}<span class={ja.digits ? 'unit' : 'word'}>{ja.rest}</span></span>
+  {:else}
+    <span class="num">{n}</span>
+  {/if}
+{/snippet}
+
 <main class="screen">
   <header class="screen-header"><h1>{t('child_points.title')}</h1></header>
   {#if error}<div class="error-box">{error}</div>{/if}
@@ -44,7 +58,7 @@
     <section class="streaks">
       <div class="card stat">
         <span class="flame" class:lit={data.streak.current > 0}><Icon name="flame" size={30} /></span>
-        <span class="num">{data.streak.current}</span>
+        {@render counter(data.streak.current)}
         <span class="muted small">{t('child_points.streak_days_in_row', { count: data.streak.current })}</span>
         {#if data.streak.shields}<span class="shield-meter"><ShieldMeter shields={data.streak.shields} /></span>{/if}
       </div>
@@ -84,7 +98,7 @@
         {#each data.ledger as e (e.id)}
           <div class="row">
             <span class="grow">
-              <span class="title">{e.label}</span>
+              <span class="title">{serverText(e.label, e.labelKana)}</span>
               <span class="meta">{dateTime(e.createdAt, session.family!.timezone)}</span>
             </span>
             <span class="amount" class:neg={e.amount < 0}>{e.amount > 0 ? '+' : ''}{e.amount}</span>
@@ -139,6 +153,14 @@
     font-family: var(--font-display);
     font-size: 2rem;
     font-weight: 900;
+  }
+  /* Japanese: the counter after the digits (日, にち), and a number read as one word (なのか). */
+  .stat .num .unit {
+    margin-left: 2px;
+    font-size: 1rem;
+  }
+  .stat .num .word {
+    font-size: 1.35rem;
   }
   .shield-meter {
     margin-top: 6px;

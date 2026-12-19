@@ -47,7 +47,7 @@ Japońskie dzieci uczą się kanji stopniowo (80 znaków w 1. klasie … 1026 do
   - partykuły (は が を に で の と も へ から まで よ ね) zawsze przyklejone do poprzedniego wyrazu;
   - końcówki i czasowniki pomocnicze przyklejone do czasownika: „おわった”, „している”, „してね”, „もらったよ”, „あけよう” (bez rozdzielania „して いる”);
   - spacja U+0020, nigdy pełnej szerokości U+3000 (kod łamie wiersz na spacjach).
-- **Wyjątek – liczniki z nieregularnym odczytem:** po cyfrze lub zmiennej liczbowej kanji **日, 分, 人** zostają kanji także w `kana` (odczyt zależy od liczby: 1日 ついたち/いちにち, 3日 みっか, 1分 いっぷん, 2人 ふたり – kana „3にち” byłaby błędna). Wszystkie trzy to kanji 1. klasy; furigana dla nich jest pomijana. Daty i dni tygodnia z Intl („12月18日（金）”) też zostają w zapisie standardowym.
+- **Liczniki kanji po liczbie (reguła od 19.12.2026; zastępuje wyjątek „日/分/人 zostają kanji” z 18.12):** dane odczytów są w `lang/ja-readings.json` (pole `notes` = instrukcja dla kodu). (1) Po **stałej cyfrze** `kana` pisze licznik wprost hiraganą: „15ふん”, „3にんに”, „1かい” – odczyt jest znany. (2) Po **zmiennej liczbowej** kanji licznika zostaje w OBU zapisach słowo w słowo („{count}日”, „{days}日”) – to jedyny dozwolony kanji w `kana`; kod przy wstawianiu liczby podmienia go według `ja-readings.json`. Dziś dotyczy to tylko 日 (czas trwania); 個/枚/件 mają w `kana` zwykłe こ/まい/けん. (3) Co widzi dziecko: tryb かな – odczyt regularny = cyfry + kana („11にち れんぞく”, „12がつ 19にち(ど)”), odczyt nieregularny (`special`: 1–10, 14, 20, 24 i każde …4 dla dni; ひとり/ふたり/よにん; しがつ/しちがつ/くがつ) = całe słowo hiraganą bez cyfry („なのか れんぞく”, „しがつ みっか”); nigdy „7にち” ani „7か”. Tryb 漢字＋ふりがな – regularny: ruby tylko nad kanji; nieregularny: jedna grupa ruby nad cyfrą i kanji (7日 → なのか). Daty, dni tygodnia i „今日/明日/昨日” z Intl dostają odczyty z tego samego pliku. (4) Nie pisać licznika kanji po ułamku „X／Y” (karta: postęp bez licznika) – `shield_meter.next`.
 
 ### Para `text` ↔ `kana` (TWARDA REGUŁA – z niej powstaje furigana)
 - `kana` to **dokładnie to samo zdanie co `text`, słowo w słowo, z tymi samymi odczytami** – różni się tylko zapisem (kanji → kana) i spacjami wakachigaki. **Żadnych innych słów, innej kolejności, innej interpunkcji, innych partykuł.** Usuń spacje z `kana`, zamień kanji w `text` na ich odczyt – oba ciągi muszą być identyczne (skrypt to sprawdza).
@@ -95,7 +95,7 @@ Japońskie dzieci uczą się kanji stopniowo (80 znaków w 1. klasie … 1026 do
 - Ten sam rodzaj zmiennej, ta sama pozycja w obu wariantach (`text` i `kana`).
 
 ### Liczniki (助数詞) przy liczbach i `{count}`
-Licznik stoi zaraz po liczbie, bez spacji. W `kana` licznik hiraganą (poza wyjątkiem 日/分/人).
+Licznik stoi zaraz po liczbie, bez spacji. W `kana` licznik hiraganą; wyjątek: 日 po ZMIENNEJ zostaje kanji w obu zapisach (kod podmienia odczyt według `ja-readings.json` – sekcja Pismo).
 
 | Rzecz w aplikacji | `text` (漢字, dziecko i rodzic) | `kana` | Uwaga |
 |---|---|---|---|
@@ -103,11 +103,11 @@ Licznik stoi zaraz po liczbie, bez spacji. W `kana` licznik hiraganą (poza wyj�
 | naklejki | {count}枚 | {count}まい | 枚 = 6. klasa |
 | misje | {count}個 (rodzic), dziecko też 個 | {count}こ | nie 件 (biurowe) w tekstach dziecka; rodzic: 「{count}件の承認待ち」 OK |
 | nagrody, awatary, ramki, paczki | {count}個 | {count}こ | 「パック 2こ」 |
-| dni (seria, okres) | {count}日 | {count}日 | wyjątek – kanji zostaje |
+| dni (seria, okres) | {count}日 | {count}日 | po zmiennej kanji zostaje – odczyt z `ja-readings.json` (なのか / 11にち) |
 | tygodnie | {count}週間 | {count}しゅうかん | |
 | razy/powtórzenia | {count}回 | {count}かい | |
-| minuty | {count}分 | {count}分 | wyjątek |
-| osoby, dzieci | {count}人 | {count}人 | wyjątek |
+| minuty | {count}分 | po stałej cyfrze: 15ふん / 1ぷん | po zmiennej (dziś brak): jak 日, dane w `ja-readings.json` (`byLastDigit`) |
+| osoby, dzieci | {count}人 | po stałej cyfrze: 3にん, ひとり, ふたり | po zmiennej (dziś brak): jak 日 |
 | urządzenia | {count}台 | {count}だい | zwykle tylko rodzic |
 | strony albumu | {page}ページ | {page}ページ | 「{total}ページ中{page}ページ」 / dziecko: 「{page}／{total}」 |
 | postęp „X z Y” | {done}／{total} | {done}／{total} | ／ pełnej szerokości; krótko i bez licznika |
@@ -278,9 +278,9 @@ Terminy (w tekstach public i parent):
 
 ## Do etapu kodu
 - **Tryb pisma w profilu dziecka** (かな / 漢字＋ふりがな / 漢字), wybierany na ekranie startowym profilu dziecka (wzorem gier: trzy duże przykłady 「きょうの ミッション」 / 今日(きょう)のミッション z ruby / 「今日のミッション」); domyślnie zaznaczony **漢字＋ふりがな** (czytelny dla każdego, kto zna kanę; starszy wybierze 漢字, młodszy かな). Zmiana w ustawieniach dziecka i rodzica. Teksty `parent`/`public` zawsze standardowe. Wpisy `both` widziane na ekranie rodzica – wariant `text` bez furigany.
-- **Furigana generowana automatycznie, nie przez tłumaczy:** z pary `text` + `kana` (kana bez spacji) – algorytm dopasowania: odcinki kana w `text` są kotwicami w `kana`, odcinki kanji dostają odczyt pomiędzy kotwicami (ruby na cały złożony wyraz, 熟語ルビ, gdy nie da się rozdzielić). Kontrola: odczyt z analizatora morfologicznego (kuromoji / kuroshiro, odpowiednik MeCab w JS) porównany z `kana`; rozbieżności → lista do ręcznego przejrzenia przez redaktora. Wygenerowane ruby zapisywać w buildzie (statycznie), nie w runtime – zero kosztu i działa offline. Pomijać ruby dla 日/分/人 po liczbach i dla dat z Intl.
+- **Furigana generowana automatycznie, nie przez tłumaczy:** z pary `text` + `kana` (kana bez spacji) – algorytm dopasowania: odcinki kana w `text` są kotwicami w `kana`, odcinki kanji dostają odczyt pomiędzy kotwicami (ruby na cały złożony wyraz, 熟語ルビ, gdy nie da się rozdzielić). Kontrola: odczyt z analizatora morfologicznego (kuromoji / kuroshiro, odpowiednik MeCab w JS) porównany z `kana`; rozbieżności → lista do ręcznego przejrzenia przez redaktora. Wygenerowane ruby zapisywać w buildzie (statycznie), nie w runtime – zero kosztu i działa offline. (19.12.2026) Ruby dla liczników po liczbach i dla dat/dni tygodnia/dni względnych z Intl – według `lang/ja-readings.json` (pole `notes`).
 - Render: `<ruby>今日<rt>きょう</rt></ruby>`, `rt { font-size: 50% }`, `ruby-position: over`; w trybie furigany **line-height ≥ 1,8** i sprawdzić wysokość przycisków/chipów (ruby dodaje wysokość, szerokość tylko gdy odczyt jest > 2× dłuższy niż kanji – rzadkie). QA wizualne osobno dla trzech trybów.
-- Skrypt kontroli: szerokość W (sekcja Długość) dla `text` i `kana`; kanji `child`/`both` ⊂ 教育漢字; kanji w `kana` ⊂ {日, 分, 人} tylko po cyfrze/zmiennej; `kana` bez spacji == `text` po zamianie kanji na odczyt (przez kuroshiro, z listą wyjątków); `parent`/`public` ⊂ 常用漢字; brak znaków ASCII ! ? , . ( ) w tekście japońskim; plural tylko `other`.
+- Skrypt kontroli: szerokość W (sekcja Długość) dla `text` i `kana`; kanji `child`/`both` ⊂ 教育漢字; kanji w `kana`: tylko licznik z `ja-readings.json` bezpośrednio po zmiennej (dziś 日); po stałej cyfrze – kana (`COUNTER_KANJI` w `scripts/i18n_tools.py` zmienione 19.12.2026); `kana` bez spacji == `text` po zamianie kanji na odczyt (przez kuroshiro, z listą wyjątków); `parent`/`public` ⊂ 常用漢字; brak znaków ASCII ! ? , . ( ) w tekście japońskim; plural tylko `other`.
 - **Czcionka CJK:** obecne pliki w `apps/mobile/static/fonts` mają tylko podzbiory latin/latin-ext – brak glifów japońskich. Badanie czcionek (18.12.2026): `work/ja/fonts-proposal.md`. Wnioski: użytkownicy sami wpisują tytuły misji, nagrody i imiona, więc czcionka musi mieć pełne japońskie pokrycie – **nie przycinamy do znaków z tłumaczeń**. M PLUS Rounded 1c NIE ma pełnego pokrycia (brak ok. 1450 kanji JIS poziomu 2 i 129 znaków imiennych) – odpada jako czcionka treści. Zapas zawsze: czcionka systemowa (`system-ui`, pełne pokrycie, 0 MB). Wariant ładniejszy: **Zen Maru Gothic** 500 + 700 (OFL, komplet JIS 1+2, ok. 2,9 MB) (rozważane pobieranie na żądanie przy wyborze języka – odrzucone jako zbędna komplikacja przy tym rozmiarze). Czcionki ozdobne motywów (DotGothic16, Dela Gothic One) tylko dla naszych stałych tekstów i nagłówków, nigdy dla treści użytkownika. **Decyzja Pjotera 18.12.2026: bez pobierania – Zen Maru Gothic 500 + 700 z pełnym pokryciem dołączamy do paczki (+ok. 2,9 MB APK), czcionka systemowa jako zapas.** Czcionki ozdobne motywów – później. **`<html lang="ja">`** obowiązkowo – inaczej Android może pokazać kanji w kształtach chińskich (Han unification).
 - **Łamanie wierszy:** `line-break: strict` (kinsoku: bez ゃ ッ ー 。 、 na początku wiersza); tryb かな: `word-break: keep-all` – łamanie tylko na spacjach wakachigaki; tryby z kanji: `word-break: auto-phrase` (Chromium 119+, WebView Android) z fallbackiem BudouX (Google, Apache-2.0) wstawiającym `<wbr>`. `overflow-wrap: anywhere` tylko dla łaciny (e-maile, URL).
 - **Daty i liczby przez Intl** `ja-JP`: „12月18日（金）” (`month: 'long', day: 'numeric', weekday: 'short'`), godziny 24h „18:30”; separator tysięcy przecinek „1,000”. Dni tygodnia skrótem: 月火水木金土日 (z Intl).
@@ -290,8 +290,8 @@ Terminy (w tekstach public i parent):
 - Launcher: 「できた！」 = 4 znaki pełnej szerokości – mieści się (limit ok. 6).
 - **Separatory list i dni:** w ja 「、」 (zdania, listy imion przez Intl.ListFormat) i 「・」 (etykiety, chipy) zamiast „, ” i „ · ” – dotyczy `core.recurrence_*` (lista dni tygodnia), `{extras}` i wszystkich podpisów sklejanych w kodzie (meta wierszy, `parent_rewards.request_meta`, `pack_meta`, `built_in_suffix`).
 - **Strona awaryjna WebView** (static) – wyświetlana zanim jest profil dziecka: używać zapisu `text` (bez furigany i bez kana).
-- **relativeDay i daty z Intl w trybie かな:** „今日／明日／昨日” z kodu zamieniać na きょう／あした／きのう; daty Intl („12月18日（金）”) zostają (wyjątek z sekcji Pismo).
+- **relativeDay, daty i dni tygodnia z Intl (19.12.2026):** w trybach かな i 漢字＋ふりがな kod stosuje `lang/ja-readings.json` (tabele `month`, `dayOfMonth`, `weekdayLong`, `weekdayShort`, `relative`, `counters`; instrukcja w `notes`): きょう／あした／きのう／おととい／あさって, „12がつ 19にち(ど)”, „しがつ みっか”. Wcześniejsze „daty Intl zostają” – nieaktualne.
 - **Domyślny tytuł misji z `task_icon.*`** pokazywać dziecku w jego trybie pisma (para `text`/`kana`), dopóki rodzic nie wpisze własnego.
 - **Przełącznik Zrobiłem/Zrobiłam** ukryty dla ja (`done_label.m` = `done_label.f` = 「できた！」).
-- **`child_points.streak_days_in_row`:** w pl liczba stoi nad napisem „dni z rzędu”; w ja zamiast etykiety 「日連続」 pod liczbą lepiej składać jeden napis 「{count}日連続」 (jak `fmt.streak`), a liczbę wyróżnić stylem.
+- **`child_points.streak_days_in_row` (19.12.2026):** w ja etykieta pod liczbą to teraz 「連続」/「れんぞく」 (bez 日), a DUŻY element ma pokazywać wynik `fmt.days(count)` w trybie pisma dziecka: 「7日」 / 「なのか」 / ruby nad „7日”; „11日” → „11にち”. Bez tej zmiany w kodzie tryb 漢字 pokaże „7 / 連続” (zrozumiałe, ale bez 日). Inne języki bez zmian.
 - **Opis sklepu (ja):** nagłówki sekcji w 【】 (【子ども向け】), punkty listy 「・」, bez emoji i bez wersalików – konwencja Google Play JP; nie zamieniać na „• ”.

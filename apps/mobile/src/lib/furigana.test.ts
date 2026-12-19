@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest';
-import { align, alignDetailed, clearReadings, registerEntry, registerReading, segmentsFor, startFurigana, type Segment } from './furigana.js';
+import { align, alignDetailed, clearReadings, registerEntry, registerReading, registerSegments, segmentsFor, setCounterReader, startFurigana, type Segment } from './furigana.js';
 import { i18n, t } from './i18n.svelte.js';
 
 const flat = (segments: Segment[]): string => segments.map((s) => (typeof s === 'string' ? s : `[${s.base}|${s.reading}]`)).join('');
@@ -112,6 +112,62 @@ describe('registry', () => {
     registerEntry('今の<b>1.0 &amp; 2</b>で、<strong>+5ポイントの力</strong>！', '今の<b>{v}</b>で、<strong>+{bonus}ポイントの力</strong>！', 'いまの <b>{v}</b>で、 <strong>+{bonus}ポイントの ちから</strong>！', { v: '1.0 &amp; 2', bonus: 5 });
     expect(flat(segmentsFor('今の')!)).toBe('[今|いま]の');
     expect(flat(segmentsFor('+5ポイントの力')!)).toBe('+5ポイントの[力|ちから]');
+  });
+
+  it('the shop cost line and the piggy line: bold part without kanji, the rest with readings', () => {
+    registerEntry('<strong>30ポイント</strong>必要・いまは505ポイント', '<strong>{cost}ポイント</strong>必要・いまは{balance}ポイント', '<strong>{cost}ポイント</strong> ひつよう・いまは {balance}ポイント', { cost: 30, balance: 505 }); // prettier-ignore
+    expect(flat(segmentsFor('必要・いまは505ポイント')!)).toBe('[必要|ひつよう]・いまは505ポイント');
+    expect(segmentsFor('30ポイント')).toBeNull();
+    registerEntry('中身：<strong>0ポイント</strong>', '中身：<strong>{points}ポイント</strong>', 'なかみ：<strong>{points}ポイント</strong>', { points: 0 });
+    expect(flat(segmentsFor('中身：')!)).toBe('[中身|なかみ]：');
+  });
+
+  it('kanji inside the bold part, kanji on both sides of a tag, and the same texts without markup', () => {
+    registerEntry('今日は<strong>3回</strong>目', '今日は<strong>{n}回</strong>目', 'きょうは <strong>{n}かい</strong>め', { n: 3 });
+    expect(flat(segmentsFor('今日は')!)).toBe('[今日|きょう]は');
+    expect(flat(segmentsFor('3回')!)).toBe('3[回|かい]');
+    expect(flat(segmentsFor('目')!)).toBe('[目|め]');
+    // Before the texts carried their own <strong>: one text node, the whole sentence.
+    registerEntry('30ポイント必要・いまは505ポイント', '{cost}ポイント必要・いまは{balance}ポイント', '{cost}ポイント ひつよう・いまは {balance}ポイント', { cost: 30, balance: 505 });
+    expect(flat(segmentsFor('30ポイント必要・いまは505ポイント')!)).toBe('30ポイント[必要|ひつよう]・いまは505ポイント');
+  });
+
+  it('a variable that was escaped for markup does not break the pairing', () => {
+    registerEntry('<strong>A &amp; B</strong>の本', '<strong>{name}</strong>の本', '<strong>{name}</strong>の ほん', { name: 'A &amp; B' });
+    expect(flat(segmentsFor('の本')!)).toBe('の[本|ほん]');
+  });
+
+  it('a counter the kana spelling keeps in kanji after a number variable is read with the number', () => {
+    setCounterReader({
+      kanji: new Set(['日']),
+      read: (n, kanji) => (n === 7 ? [{ base: `7${kanji}`, reading: 'なのか' }] : [String(n), { base: kanji, reading: 'にち' }]),
+    });
+    try {
+      registerEntry('次のたてまで：3／7日', '次のたてまで：{progress}／{every}日', 'つぎの たてまで：{progress}／{every}日', { progress: 3, every: 7 });
+      expect(flat(segmentsFor('次のたてまで：3／7日')!)).toBe('[次|つぎ]のたてまで：3／[7日|なのか]');
+      // A text with nothing but the counter (it is its own kana twin).
+      registerEntry('11日', { other: '{count}日' }, { other: '{count}日' }, { count: 11 });
+      expect(flat(segmentsFor('11日')!)).toBe('11[日|にち]');
+      // Not a whole number, or not from a variable: untouched.
+      registerEntry('あと1,000日', 'あと{count}日', 'あと{count}日', { count: '1,000' });
+      expect(segmentsFor('あと1,000日')).toBeNull();
+      registerEntry('3日目', '{title}', '{title}', { title: '3日目' });
+      expect(segmentsFor('3日目')).toBeNull();
+    } finally {
+      setCounterReader(null);
+    }
+  });
+
+  it('a formatted value (a date from lib/format.ts) brings its readings into the sentence', () => {
+    registerSegments('12月7日', ['12', { base: '月', reading: 'がつ' }, { base: '7日', reading: 'なのか' }]);
+    expect(flat(segmentsFor('12月7日')!)).toBe('12[月|がつ][7日|なのか]');
+    registerEntry('12月7日までだったよ', '{day}までだったよ', '{day}までだったよ', { day: '12月7日' }); // no kanji of its own
+    expect(flat(segmentsFor('12月7日までだったよ')!)).toBe('12[月|がつ][7日|なのか]までだったよ');
+    registerEntry('12月7日は休み', '{day}は休み', '{day}は やすみ', { day: '12月7日' });
+    expect(flat(segmentsFor('12月7日は休み')!)).toBe('12[月|がつ][7日|なのか]は[休|やす]み');
+    // Segments that are not this string are refused.
+    registerSegments('昨日', [{ base: '今日', reading: 'きょう' }]);
+    expect(segmentsFor('昨日')).toBeNull();
   });
 
   it('longest registered text wins', () => {

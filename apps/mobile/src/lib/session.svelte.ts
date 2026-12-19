@@ -4,7 +4,7 @@ import { tick } from 'svelte';
 import { goto } from '$app/navigation';
 import { Preferences } from '@capacitor/preferences';
 import { ApiFailure, api, hasToken, request, setToken, setUnauthorizedHandler } from './api.js';
-import { i18n } from './i18n.svelte.js';
+import { i18n, type JaScript } from './i18n.svelte.js';
 import { offline } from './offline.svelte.js';
 import { NO_HOMES, activeHome, addHome, removeHome, restoreHomes, switchHome, updateHome, type Home, type Homes } from './homes.js';
 
@@ -150,6 +150,32 @@ class Session {
     if (token && home && (home.familyName !== data.family.name || home.memberName !== data.me.name || !home.familyId)) {
       await this.setHomes(updateHome(this.homes, token, detailsOf(data)));
     }
+    void this.saveJaScript();
+  }
+
+  /**
+   * A Japanese child chose how to read (kana, kanji with readings, kanji): the screen changes at
+   * once, the account is told, so the choice follows the child to another phone and the server
+   * writes notifications to match. Offline: sent with the next /me.
+   */
+  async setJaScript(script: JaScript): Promise<void> {
+    await i18n.setScript(script);
+    await this.saveJaScript();
+  }
+
+  /** Saves on the child's account a writing chosen on this phone that the account does not have yet. */
+  private async saveJaScript(): Promise<void> {
+    const me = this.me;
+    const token = this.homes.active;
+    const script = me?.role === 'child' ? i18n.scriptToUpload(me.id) : null;
+    if (!me || !script) return;
+    try {
+      await api.patch<MemberDto>('/v1/me', { jaScript: script });
+      await i18n.scriptUploaded(me.id, script);
+      if (this.data?.me.id === me.id && token === this.homes.active) this.data = { ...this.data, me: { ...this.data.me, jaScript: script } };
+    } catch {
+      /* offline: stays marked, the next /me sends it */
+    }
   }
 
   /**
@@ -216,6 +242,7 @@ class Session {
     const saving = this.setHomes(addHome(NO_HOMES, { token: s.token, ...detailsOf(s) }));
     void goto('/child', { replace: true });
     await saving;
+    void this.saveJaScript();
   }
 
   /**

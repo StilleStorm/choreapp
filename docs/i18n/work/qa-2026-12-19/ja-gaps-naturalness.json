@@ -1,0 +1,11 @@
+{
+ "j1": {"verdict": "ok", "comment": "Natural label; 入っている is grade-1 kanji, kana parallel, もの correctly its own phrase."},
+ "j2": {"verdict": "ok", "comment": "Standard attribution; full-width parentheses, no extra spaces."},
+ "j3": {"verdict": "ok", "comment": "Warm plain form, natural for a child; おうちの人 matches the glossary; kana parallel."},
+ "j4": {"verdict": "ok", "comment": "Natural push title; U+3000 after ！ in text, U+0020 in kana as per the card."},
+ "j5": {"verdict": "ok", "comment": "自分 (grade 2) is fine and consistent; aria-label reads naturally."},
+ "j6": {"verdict": "ok", "comment": "Natural field label; kana parallel."},
+ "j7": {"verdict": "ok", "comment": "Natural section title; kana W=9.5, under 15."},
+ "j8": {"verdict": "ok", "comment": "Natural, about as short as it can be while staying clear (drop アプリを and it is unclear what closes). 閉 is grade 6. In kana it breaks well: 「もう いっかい おすと」 (11) / 「アプリを とじるよ」 (9), with no stranded character."},
+ "j9": {"verdict": "change", "preferred": "b", "proposed": "次のたてまで：{progress}／{every}", "proposed_kana": "つぎの たてまで：{progress}／{every}", "comment": "日数／にっすう is a dry, arithmetic-type word for 5–8-year-olds and sounds stiff even for 8–12. With the shield icons beside it, 「次のたてまで：3／7」 is clear for both ages. Do not add 日 after {every}: 「3／7日」 reads like a date (3月7日)."}
+}

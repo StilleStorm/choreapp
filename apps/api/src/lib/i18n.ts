@@ -13,6 +13,7 @@ import fi from '@choreapp/i18n/generated/server/fi.json';
 import fr from '@choreapp/i18n/generated/server/fr.json';
 import it from '@choreapp/i18n/generated/server/it.json';
 import ja from '@choreapp/i18n/generated/server/ja.json';
+import jaKana from '@choreapp/i18n/generated/server/ja-kana.json';
 import lt from '@choreapp/i18n/generated/server/lt.json';
 import nb from '@choreapp/i18n/generated/server/nb.json';
 import nl from '@choreapp/i18n/generated/server/nl.json';
@@ -36,10 +37,26 @@ export function knownLocale(locale: string | null | undefined): string {
   return isLocale(locale) && DICTS[locale] ? locale : SOURCE_LOCALE;
 }
 
-/** The text of `key` in `locale` (plural form by `vars.count`). */
+/**
+ * Japanese spelled in kana, for a child who reads kana or kanji with readings above (a
+ * notification cannot show readings). Not a member.locale: the language `readerLocaleSql` gives
+ * such a child. Texts without a kana twin (no kanji in them) come from the Japanese dictionary.
+ */
+export const KANA_LOCALE = 'ja-kana';
+
+/**
+ * SQL for the language to write to a member in: member.locale, or `KANA_LOCALE` for a Japanese
+ * child whose writing (member.ja_script) is kana or furigana. Never chosen (NULL) or kanji:
+ * standard spelling, as the app shows it. `alias`: the member table's alias in the query.
+ */
+export const readerLocaleSql = (alias = 'member'): string =>
+  `CASE WHEN ${alias}.role = 'child' AND ${alias}.locale = 'ja' AND ${alias}.ja_script IN ('kana', 'furigana') THEN '${KANA_LOCALE}' ELSE ${alias}.locale END`;
+
+/** The text of `key` in `locale` (a member.locale or `KANA_LOCALE`; plural form by `vars.count`). */
 export function tr<K extends ServerKey>(locale: string, key: K, ...[vars]: VarsArg<K>): string {
-  const l = knownLocale(locale);
-  return translate(l, [DICTS[l], DICTS[FALLBACK_LOCALE], DICTS[SOURCE_LOCALE]], key, vars) ?? key;
+  const kana = locale === KANA_LOCALE;
+  const l = kana ? 'ja' : knownLocale(locale);
+  return translate(l, [kana ? (jaKana as Dict) : undefined, DICTS[l], DICTS[FALLBACK_LOCALE], DICTS[SOURCE_LOCALE]], key, vars) ?? key;
 }
 
 /** `tr` bound to one language. */

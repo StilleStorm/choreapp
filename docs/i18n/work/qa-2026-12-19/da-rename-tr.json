@@ -1,0 +1,44 @@
+{
+ "email_reset.intro": {
+  "file": "api.json",
+  "old": "Nogen har bedt om at skifte adgangskoden til en konto i appen {app_name} (familiens udfordringer og belønninger).",
+  "text": "Nogen har bedt om at skifte adgangskoden til en konto i familieappen {app_name} med udfordringer og belønninger.",
+  "note": "Bracket glued after '!' (»Klaret! (familiens …)«). Parenthetical gloss folded into the sentence; same facts (family app, challenges, rewards). 'familieappen {app_name}' keeps the 'appen …' pattern."
+ },
+ "email_reset.reply_footer": {
+  "file": "api.json",
+  "old": "Svar på denne mail går til udvikleren af appen {app_name}.",
+  "text": "Udvikleren af appen {app_name} modtager svar på denne mail.",
+  "note": "Name moved off the sentence end (as nb). Same fact: replies reach the app's author."
+ },
+ "page_delete.subtitle": {
+  "file": "api.json",
+  "old": "Appen {app_name}, {controller}",
+  "text": "{controller} – appen {app_name}",
+  "note": "No comma glued after '!' and name no longer at the start; subtitle without full stop, so name at the end is fine (like titles)."
+ },
+ "tester_email.subject": {
+  "file": "api.json",
+  "old": "En ny version af appen {app_name} ({version}) er klar!",
+  "text": "Nu venter den nye version {version} af appen {app_name} på jer!",
+  "note": "Avoids echo »Klaret! (…) er klar!« and the bracket after '!'. Keeps 'new version', number and 'already waiting' (pl: już czeka)."
+ },
+ "tester_email.intro_html": {
+  "file": "api.json",
+  "old": "Der er kommet en ny version af appen {app_name}. Tak fordi I tester med!",
+  "text": "En ny version af appen {app_name} er kommet. Tak fordi I tester med!",
+  "note": "Name off the sentence end (parallel to sv/nb)."
+ },
+ "tester_email.intro_text": {
+  "file": "api.json",
+  "old": "Der er kommet en ny version af appen {app_name} ({version}). Tak fordi I tester med!",
+  "text": "Version {version} af appen {app_name} er kommet. Tak fordi I tester med!",
+  "note": "Avoids '(' right after '!' and the name before the bracket; version number kept, parallel to intro_html."
+ },
+ "tester_email.footer_unsubscribe": {
+  "file": "api.json",
+  "old": "I er på listen over testere af appen {app_name}. Vil I ikke teste mere? Svar »afmeld«.",
+  "text": "I er på testerlisten for appen {app_name} og får derfor denne mail. Vil I ikke teste mere? Svar »afmeld«.",
+  "note": "Name off the sentence end; same solution as sv/nb ('og får derfor denne mail' = true explanation, no new promise). Reply word »afmeld« unchanged."
+ }
+}

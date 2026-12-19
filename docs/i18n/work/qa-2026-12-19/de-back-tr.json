@@ -1,0 +1,10 @@
+{
+  "back_notice.press_again_to_exit": {
+    "text": "Zum Beenden noch mal drücken",
+    "alternatives": [
+      "Zum Beenden erneut drücken",
+      "Zum Beenden erneut „Zurück“ drücken"
+    ],
+    "note": "Best: 28 chars (was 39). This is the usual German Android toast pattern ('Zum Beenden erneut drücken'). The button name is left out on purpose: the user has just pressed Back, and with gesture navigation there is no button labelled 'Zurück' at all. This differs from the source note, which asks to name the button, so the editor should confirm. 'noch mal' (Duden spelling) is warmer for a child than 'erneut'. Alt 1: 26 chars, the standard wording but a bit formal. Alt 2: 35 chars, keeps the button name if the editor wants it named."
+  }
+}

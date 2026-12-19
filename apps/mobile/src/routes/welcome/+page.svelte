@@ -89,15 +89,14 @@
   /* Top corner, above the stickers: small, out of the way of the four actions. */
   .lang {
     position: absolute;
-    top: calc(var(--safe-top) + 4px);
-    right: 10px;
+    /* The picker's tap target is 44px high around a 32px pill: the pill sits 4px under the safe area. */
+    top: calc(var(--safe-top) - 2px);
+    right: 12px;
     z-index: 2;
     color: var(--brown);
   }
   .lang :global(.pill) {
-    min-height: 32px;
     background: var(--cream);
-    font-size: 0.85rem;
   }
   .stage {
     position: relative;

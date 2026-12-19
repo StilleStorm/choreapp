@@ -1,6 +1,7 @@
 <script lang="ts">
   import { LOCALES, localeInfo } from '@choreapp/i18n';
   import type { Snippet } from 'svelte';
+  import { metaJoin } from '../format.js';
   import { i18n, t } from '../i18n.svelte.js';
   import { errorMessage } from '../messages.js';
   import BusyDuck from './BusyDuck.svelte';
@@ -9,7 +10,9 @@
 
   /**
    * The language choice: a row (inside a `.list`) or, with `compact`, a small
-   * pill for screens before login. Languages are listed by their own names.
+   * pill for screens before login: a globe and the language code ("PL"), so the
+   * screen title beside it keeps its line; the full name is the accessible label.
+   * Languages are listed by their own names.
    * Without `onpick` it changes the language of this phone only; screens for a
    * logged-in member pass `onpick` to save it on the account.
    */
@@ -56,9 +59,11 @@
 </script>
 
 {#if compact}
-  <button type="button" class="pill" aria-label={t('lang.title')} onclick={show}>
-    <Icon name="globe" size={18} />
-    <span lang={current}>{localeInfo(current).name}</span>
+  <button type="button" class="pill-tap" aria-label={metaJoin([t('lang.title'), localeInfo(current).name])} onclick={show}>
+    <span class="pill" data-no-furi>
+      <Icon name="globe" size={16} />
+      <span>{current.toUpperCase()}</span>
+    </span>
   </button>
 {:else}
   <button type="button" class="row pick-row" onclick={show}>
@@ -107,24 +112,36 @@
   .pick-row[aria-current='true'] {
     background: var(--accent-soft);
   }
-  /* Takes the colours of the screen it sits on (the welcome screen has its own). */
-  .pill {
+  /* The button is the 44px tap target; the pill drawn inside it is smaller. */
+  .pill-tap {
     appearance: none;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    min-height: 36px;
-    padding: 4px 12px;
-    border: 2px solid currentColor;
-    border-radius: 18px;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
     background: none;
     font: inherit;
-    font-size: 0.9rem;
-    font-weight: 700;
     color: inherit;
     cursor: pointer;
-    /* Next to a long screen title the pill was squeezed and a CJK name broke in two lines (日本 / 語): the title wraps, the pill does not. */
-    white-space: nowrap;
     flex-shrink: 0;
+    /* In a header the empty spacer before it costs one more gap: taken back, the title needs the room. */
+    margin: 0 -2px 0 -6px;
+  }
+  /* Takes the colours of the screen it sits on (the welcome screen has its own). */
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    min-height: 32px;
+    padding: 2px 6px 2px 4px;
+    border: 2px solid currentColor;
+    border-radius: 16px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
   }
 </style>

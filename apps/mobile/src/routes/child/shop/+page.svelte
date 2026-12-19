@@ -12,7 +12,7 @@
   import PiggyTile from '#lib/components/PiggyTile.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
-  import { intlTag, t } from '#lib/i18n.svelte.js';
+  import { intlTag, t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { kindLabel, rarityLabel } from '#lib/rarity.js';
   import { packs } from '#lib/packs.svelte.js';
@@ -116,9 +116,6 @@
   );
   const albums = $derived([...new Set(items.map((i) => i.album))]);
   let expanded = $state(new Set<string>());
-
-  /** Stands in for a value while its sentence is fetched, to show that value in bold. */
-  const MARK = '\uE000';
 </script>
 
 <main class="screen">
@@ -214,9 +211,8 @@
       <p class="success-text">{result}</p>
       <button class="btn primary block" onclick={() => (open = false)}>{t('child_shop.super_button')}</button>
     {:else}
-      <!-- The cost stays bold wherever the sentence puts it. -->
-      {@const [beforeCost, afterCost = ''] = t('child_shop.cost_line', { cost: MARK, balance: shop?.balance ?? 0 }).split(MARK)}
-      <p>{beforeCost}<strong>{cost}</strong>{afterCost}</p>
+      <!-- The text carries its own <strong> around the cost. -->
+      <p>{@html tHtml('child_shop.cost_line', { cost, balance: shop?.balance ?? 0 })}</p>
       {#if !enough}
         <p class="muted">{t('child_shop.missing_points', { count: cost - (shop?.balance ?? 0) })}</p>
       {/if}
