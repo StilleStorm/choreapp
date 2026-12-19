@@ -10,6 +10,7 @@
  */
 import { goto } from '$app/navigation';
 import { request } from './api.js';
+import { t } from './i18n.svelte.js';
 import { isNative, appVersion } from './native.js';
 import { notices } from './notices.svelte.js';
 import { session } from './session.svelte.js';
@@ -33,15 +34,17 @@ export async function setupPush(): Promise<void> {
   if (!isNative || !__PUSH_ENABLED__ || !session.me || session.swapped) return;
   const { PushNotifications } = await import('@capacitor/push-notifications');
 
+  // Every time, not once: Android renames an existing channel, so its name follows the app language.
+  await PushNotifications.createChannel({
+    id: 'default',
+    name: t('push.channel_name'),
+    description: t('push.channel_description'),
+    importance: 4,
+    visibility: 1,
+  }).catch(() => {});
+
   if (!installed) {
     installed = true;
-    await PushNotifications.createChannel({
-      id: 'default',
-      name: 'Zadania i nagrody',
-      description: 'Nowe zadania, zatwierdzenia, przypomnienia',
-      importance: 4,
-      visibility: 1,
-    }).catch(() => {});
     await PushNotifications.addListener('registration', async ({ value }) => {
       if (session.swapped) return;
       const v = await appVersion().catch(() => null);
@@ -58,7 +61,7 @@ export async function setupPush(): Promise<void> {
       void goto(routeFor((notification.data as Record<string, string> | undefined)?.screen));
     });
     await PushNotifications.addListener('pushNotificationReceived', (n) => {
-      notices.show(n.title ?? 'Powiadomienie', n.body ?? '', routeFor((n.data as Record<string, string> | undefined)?.screen));
+      notices.show(n.title ?? t('push.fallback_title'), n.body ?? '', routeFor((n.data as Record<string, string> | undefined)?.screen));
     });
   }
 

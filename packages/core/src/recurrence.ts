@@ -183,20 +183,52 @@ export function nextOccurrence(s: Schedule, from: LocalDate, horizonDays = 400):
   return expandOccurrences(s, from, addDays(from, horizonDays))[0] ?? null;
 }
 
-/** Polish summary of a recurrence, for the parent's task list. */
+/**
+ * What a recurrence summary says, without any wording: the app turns it into
+ * text in its own language (weekday names from Intl).
+ */
+export type RecurrenceSummary =
+  | { kind: 'once' }
+  | { kind: 'daily' }
+  | { kind: 'weekly'; days: Weekday[] }
+  | { kind: 'everyNWeeks'; interval: number; days: Weekday[] }
+  /** `orLastDay`: the day is 29-31, so shorter months use their last day. */
+  | { kind: 'monthly'; day: number; orLastDay: boolean };
+
+export function summarizeRecurrence(r: Recurrence): RecurrenceSummary {
+  switch (r.kind) {
+    case 'once':
+      return { kind: 'once' };
+    case 'daily':
+      return { kind: 'daily' };
+    case 'weekly': {
+      const days = sortedDays(r.days);
+      if (r.interval === 1) return days.length === 7 ? { kind: 'daily' } : { kind: 'weekly', days };
+      return { kind: 'everyNWeeks', interval: r.interval, days };
+    }
+    case 'monthly':
+      return { kind: 'monthly', day: r.day, orLastDay: r.day >= 29 };
+  }
+}
+
+/**
+ * Polish summary of a recurrence. Only the API uses it, for `recurrenceText`
+ * read by app versions from before languages; the app builds its own text from
+ * summarizeRecurrence.
+ */
 export function describeRecurrence(r: Recurrence): string {
   const names = ['pon', 'wt', 'śr', 'czw', 'pt', 'sob', 'niedz'];
-  switch (r.kind) {
+  const s = summarizeRecurrence(r);
+  switch (s.kind) {
     case 'once':
       return 'Jednorazowo';
     case 'daily':
       return 'Codziennie';
-    case 'weekly': {
-      const days = sortedDays(r.days).map((d) => names[d - 1]).join(', ');
-      if (r.interval === 1) return r.days.length === 7 ? 'Codziennie' : `Co tydzień: ${days}`;
-      return `Co ${r.interval} tyg.: ${days}`;
-    }
+    case 'weekly':
+      return `Co tydzień: ${s.days.map((d) => names[d - 1]).join(', ')}`;
+    case 'everyNWeeks':
+      return `Co ${s.interval} tyg.: ${s.days.map((d) => names[d - 1]).join(', ')}`;
     case 'monthly':
-      return r.day >= 29 ? `Co miesiąc, ${r.day}. (lub ostatni dzień)` : `Co miesiąc, ${r.day}.`;
+      return s.orLastDay ? `Co miesiąc, ${s.day}. (lub ostatni dzień)` : `Co miesiąc, ${s.day}.`;
   }
 }

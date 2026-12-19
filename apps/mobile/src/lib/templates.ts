@@ -5,30 +5,32 @@
  */
 import { addDays, isoWeekday, parseDate, type LocalDate, type Recurrence, type Weekday } from '@choreapp/core';
 import type { TaskDto, TemplateDto } from '@choreapp/shared';
-import { dayMonth } from './format.js';
+import { dayMonth, nameList, relativeDay } from './format.js';
+import { t, tMaybe } from './i18n.svelte.js';
 
-/** "Ola", "Ola i Zosia", "Ola, Zosia i Kuba" (names stay as typed, no declension). */
-export function nameList(names: string[]): string {
-  if (names.length <= 1) return names[0] ?? '';
-  return `${names.slice(0, -1).join(', ')} i ${names[names.length - 1]}`;
-}
+/** @deprecated Import it from `#lib/format.js`. */
+export { nameList };
 
 /** The short status under a menu entry. */
-export function templateBadge(t: TemplateDto, nameOf: (id: string) => string | undefined, today: LocalDate): string {
+export function templateBadge(tpl: TemplateDto, nameOf: (id: string) => string | undefined, today: LocalDate): string {
   const namesOf = (ids: string[]) => ids.map(nameOf).filter((n): n is string => !!n);
-  const recurring = t.recurrence.kind !== 'once';
-  const running = namesOf(t.activeMembers);
-  if (recurring && running.length > 0) return `Trwa: ${nameList(running)}`;
-  if (t.upcoming > 0 && t.lastDate) {
+  const recurring = tpl.recurrence.kind !== 'once';
+  const running = namesOf(tpl.activeMembers);
+  if (recurring && running.length > 0) return t('templates.badge_running', { names: nameList(running) });
+  if (tpl.upcoming > 0 && tpl.lastDate) {
     // An older server sends no upcomingMembers; its activeMembers are the one-offs' children.
-    const names = namesOf(t.upcomingMembers ?? (recurring ? [] : t.activeMembers));
+    const names = namesOf(tpl.upcomingMembers ?? (recurring ? [] : tpl.activeMembers));
     // For a recurring template this is a day changed by hand after its series ended.
-    const when = t.lastDate === today ? 'dziś' : t.lastDate === addDays(today, 1) ? 'jutro' : dayMonth(t.lastDate);
-    return names.length > 0 ? `Zlecone na ${when}: ${nameList(names)}` : `Zlecone na ${when}`;
+    const when = relativeDay(tpl.lastDate, today);
+    return names.length > 0 ? t('templates.badge_assigned_names', { when, names: nameList(names) }) : t('templates.badge_assigned', { when });
   }
-  if (recurring) return 'Nie zlecone';
-  if (t.lastDate) return `Ostatnio ${dayMonth(t.lastDate)}`;
-  return 'Jeszcze nie zlecone';
+  if (recurring) return t('templates.badge_not_assigned');
+  if (tpl.lastDate) {
+    const date = dayMonth(tpl.lastDate);
+    // i18n-missing: `templates.badge_last` is in the catalogue but has no translations, so it is not in the dictionaries.
+    return tMaybe('templates.badge_last', { date }) ?? `Ostatnio ${date}`;
+  }
+  return t('templates.badge_never');
 }
 
 /**

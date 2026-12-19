@@ -1,8 +1,10 @@
 import type { ItemDto } from '@choreapp/shared';
+import { tMaybe } from './i18n.svelte.js';
 import { THEME_LIST } from './themes/themes.js';
 
 export interface ThemeAvatarGroup {
   theme: string;
+  /** In the app language at the time of the call: call it from a `$derived`. */
   title: string;
   items: ItemDto[];
 }
@@ -23,7 +25,7 @@ export function groupThemeAvatars(items: ItemDto[], ownTheme: string | undefined
   for (const theme of order) {
     const list = byTheme.get(theme);
     if (!list?.length || theme === ownTheme) continue;
-    others.push({ theme, title: THEME_LIST.find((t) => t.id === theme)?.title ?? list[0]!.album, items: list });
+    others.push({ theme, title: tMaybe(`theme.${theme}.title`) ?? list[0]!.album, items: list });
   }
   return { own: (ownTheme && byTheme.get(ownTheme)) || [], others };
 }

@@ -57,6 +57,15 @@ export function nameList(names: readonly string[]): string {
   return new Intl.ListFormat(intlTag(), { style: 'long', type: 'conjunction' }).format(names);
 }
 
+/**
+ * Under a reported task on the child's screen: "Czeka na sprawdzenie: Mama i Tata".
+ * Names stay as typed; with no adult's name, a neutral word for a parent.
+ */
+export function waitingFor(parentNames: readonly string[]): string {
+  const names = parentNames.map((n) => n.trim()).filter(Boolean);
+  return t('task_card.waiting_for', { parent: names.length > 0 ? nameList(names) : t('fmt.parent_acc_both') });
+}
+
 /** Relative day label used on task cards: "dziś", "jutro", "wczoraj", "3 dni temu", else the date. */
 export function relativeDay(date: LocalDate, today: LocalDate): string {
   const diff = Math.round((utc(date) - utc(today)) / 86_400_000);

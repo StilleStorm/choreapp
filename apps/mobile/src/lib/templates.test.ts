@@ -1,6 +1,6 @@
 import type { TemplateDto } from '@choreapp/shared';
 import { describe, expect, it } from 'vitest';
-import { assignmentFromTemplate, nameList, recurrenceOf, recurrenceState, seriesFormStart, templateBadge } from './templates.js';
+import { assignmentFromTemplate, recurrenceOf, recurrenceState, seriesFormStart, templateBadge } from './templates.js';
 
 const today = '2026-11-28';
 const names: Record<string, string> = { o: 'Ola', z: 'Zosia', k: 'Kuba' };
@@ -27,13 +27,6 @@ function tpl(extra: Partial<TemplateDto> = {}): TemplateDto {
 }
 
 describe('template helpers', () => {
-  it('lists names the Polish way', () => {
-    expect(nameList([])).toBe('');
-    expect(nameList(['Ola'])).toBe('Ola');
-    expect(nameList(['Ola', 'Zosia'])).toBe('Ola i Zosia');
-    expect(nameList(['Ola', 'Zosia', 'Kuba'])).toBe('Ola, Zosia i Kuba');
-  });
-
   it('badges for recurring and one-off templates', () => {
     expect(templateBadge(tpl({ recurrence: { kind: 'daily' }, activeMembers: ['o', 'z'] }), nameOf, today)).toBe('Trwa: Ola i Zosia');
     expect(templateBadge(tpl({ recurrence: { kind: 'daily' } }), nameOf, today)).toBe('Nie zlecone');
@@ -47,7 +40,7 @@ describe('template helpers', () => {
     expect(templateBadge(tpl(), nameOf, today)).toBe('Jeszcze nie zlecone');
     expect(templateBadge(tpl({ lastDate: '2026-11-12' }), nameOf, today)).toBe('Ostatnio 12 listopada');
     expect(templateBadge(tpl({ lastDate: '2026-11-29', upcoming: 1, activeMembers: ['o'] }), nameOf, today)).toBe('Zlecone na jutro: Ola');
-    expect(templateBadge(tpl({ lastDate: today, upcoming: 1, activeMembers: ['gone'] }), nameOf, today)).toBe('Zlecone na dziś');
+    expect(templateBadge(tpl({ lastDate: today, upcoming: 1, activeMembers: ['gone'] }), nameOf, today)).toBe('Zlecone na dzisiaj'); // the day's wording comes from Intl (CLDR)
   });
 
   it('fills a new assignment from the template', () => {

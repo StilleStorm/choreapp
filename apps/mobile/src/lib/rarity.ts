@@ -1,4 +1,14 @@
 import type { Rarity } from '@choreapp/core';
+import { t } from './i18n.svelte.js';
 
-export const RARITY_LABEL: Record<Rarity, string> = { common: 'Zwykła', rare: 'Rzadka', legendary: 'Legendarna' };
-export const KIND_LABEL = { sticker: 'Naklejka', avatar: 'Awatar', frame: 'Ramka' } as const;
+export type ItemKind = 'sticker' | 'avatar' | 'frame';
+
+/** "Rzadka" */
+export function rarityLabel(rarity: Rarity): string {
+  return t(`rarity.${rarity}`);
+}
+
+/** "Naklejka" */
+export function kindLabel(kind: ItemKind): string {
+  return t(`item_kind.${kind}`);
+}

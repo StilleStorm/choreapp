@@ -1,10 +1,10 @@
 import { ADULT_HIDDEN_THEMES, NEUTRAL_THEME } from '@choreapp/shared';
+import { tMaybe } from '../i18n.svelte.js';
 import { THEME_LIST, type ThemeInfo } from './themes.js';
 
 /** The adults' default: no data-theme, just the base tokens from app.css. */
 export const NEUTRAL: ThemeInfo = {
   id: NEUTRAL_THEME,
-  title: 'Domyślny',
   dark: false,
   preview: {
     bg: '#fff6ea',
@@ -15,9 +15,13 @@ export const NEUTRAL: ThemeInfo = {
     radius: '20px',
     border: '2px solid #4a2a14',
   },
-  doneLabel: 'Zatwierdź',
   decorations: '',
 };
+
+/** A theme's name in the app language (`theme.<id>.title`), also for the neutral style. */
+export function themeTitle(id: string): string {
+  return tMaybe(`theme.${id}.title`) ?? id;
+}
 
 /** Themes offered to children: all 25 from the mockups. */
 export const CHILD_THEMES: ThemeInfo[] = THEME_LIST;

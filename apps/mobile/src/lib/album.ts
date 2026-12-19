@@ -1,4 +1,5 @@
 import type { AlbumDto } from '@choreapp/shared';
+import { t } from './i18n.svelte.js';
 
 type AlbumItem = AlbumDto['items'][number];
 
@@ -44,6 +45,7 @@ export function pageRange(slots: readonly { no: number }[]): string {
   if (!slots.length) return '';
   const a = slots[0]!.no;
   const b = slots[slots.length - 1]!.no;
+  // i18n-missing: no catalogue key for the page header ("naklejka 13" / "naklejki 1–6").
   return a === b ? `naklejka ${a}` : `naklejki ${a}–${b}`;
 }
 
@@ -80,8 +82,8 @@ export function percent(owned: number, total: number): number {
 export function toGoText(owned: number, total: number): string {
   const left = total - owned;
   if (total === 0) return '';
-  if (left <= 0) return 'Komplet!';
-  return `Jeszcze ${left} do kompletu!`;
+  if (left <= 0) return t('album.complete');
+  return t('album.to_go', { count: left });
 }
 
 /**

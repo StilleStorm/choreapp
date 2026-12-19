@@ -2,6 +2,7 @@
  * The phone's own unlock (fingerprint/face, or the screen-lock PIN, pattern or
  * password) before an adult gets their account back from a child.
  */
+import { t } from './i18n.svelte.js';
 import { isNative } from './native.js';
 
 /** `password`: the phone has no screen lock (or this is a browser), ask for the app password. */
@@ -14,11 +15,11 @@ export async function unlockPhone(): Promise<UnlockResult> {
     const info = await BiometricAuth.checkBiometry();
     if (!info.deviceIsSecure) return 'password';
     await BiometricAuth.authenticate({
-      reason: 'Wróć do konta rodzica',
-      cancelTitle: 'Anuluj',
+      reason: t('unlock.reason'),
+      cancelTitle: t('unlock.cancel'),
       allowDeviceCredential: true,
-      androidTitle: 'Wróć do rodzica',
-      androidSubtitle: 'Odblokuj tak jak telefon',
+      androidTitle: t('unlock.android_title'),
+      androidSubtitle: t('unlock.android_subtitle'),
       androidConfirmationRequired: false,
     });
     return 'ok';

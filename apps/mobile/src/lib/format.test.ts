@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { afterAll, beforeAll } from 'vitest';
-import { capitalize, dayMonth, days, deviceStatus, devices, isoWeekdayShort, longDate, nameList, points, relativeDay, streakHint } from './format.js';
+import { capitalize, dayMonth, days, deviceStatus, devices, isoWeekdayShort, longDate, nameList, points, relativeDay, streakHint, waitingFor } from './format.js';
 import { i18n, t, tMaybe } from './i18n.svelte.js';
 
 describe('Polish formatting', () => {
@@ -48,8 +48,16 @@ describe('Polish formatting', () => {
   });
 
   it('name lists are joined by Intl, never inflected', () => {
+    expect(nameList([])).toBe('');
     expect(nameList(['Ola'])).toBe('Ola');
+    expect(nameList(['Ola', 'Zosia'])).toBe('Ola i Zosia');
     expect(nameList(['Ola', 'Zosia', 'Kuba'])).toBe('Ola, Zosia i Kuba');
+  });
+
+  it('who a reported task waits for: names as typed, no guessing from them', () => {
+    expect(waitingFor(['Mama', 'Tata'])).toBe('Czeka na sprawdzenie: Mama i Tata');
+    expect(waitingFor(['Anna'])).toBe('Czeka na sprawdzenie: Anna');
+    expect(waitingFor([])).toBe('Czeka na sprawdzenie: rodzic');
   });
 });
 
