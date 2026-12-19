@@ -117,6 +117,11 @@ now = int(time.time())
 assertion = jwt.encode({"iss": k["client_email"], "scope": "https://www.googleapis.com/auth/androidpublisher",
                         "aud": k["token_uri"], "iat": now, "exp": now + 3600}, k["private_key"], algorithm="RS256")
 tok = requests.post(k["token_uri"], data={"grant_type": "urn:ietf:params:oauth:grant-type:jwt-bearer", "assertion": assertion}).json()["access_token"]
+# Google answers a 5xx now and then in the middle of a long edit: retry those with a pause.
+from requests.adapters import HTTPAdapter  # noqa: E402
+from urllib3.util.retry import Retry  # noqa: E402
+S = requests.Session()
+S.mount("https://", HTTPAdapter(max_retries=Retry(total=6, backoff_factor=3, status_forcelist=[500, 502, 503, 504], allowed_methods=None)))
 H = {"Authorization": f"Bearer {tok}"}
 B = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PKG}"
 U = f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}"
@@ -128,32 +133,32 @@ def ok(r, what):
     return r.json() if r.text else {}
 
 
-edit = ok(requests.post(f"{B}/edits", headers=H), "edit")["id"]
+edit = ok(S.post(f"{B}/edits", headers=H), "edit")["id"]
 print("edit", edit)
 if not LISTINGS_ONLY:
     with open(AAB, "rb") as f:
-        b = ok(requests.post(f"{U}/edits/{edit}/bundles?uploadType=media", headers={**H, "Content-Type": "application/octet-stream"}, data=f, timeout=600), "bundle")
+        b = ok(S.post(f"{U}/edits/{edit}/bundles?uploadType=media", headers={**H, "Content-Type": "application/octet-stream"}, data=f.read(), timeout=600), "bundle")
     vc = b["versionCode"]; print("bundle versionCode", vc)
     release_notes = [{"language": loc, "text": notes[lang]} for lang in notes for loc in PLAY_LOCALES[lang]]
-    ok(requests.put(f"{B}/edits/{edit}/tracks/{TRACK}", headers=H, json={"track": TRACK, "releases": [{
+    ok(S.put(f"{B}/edits/{edit}/tracks/{TRACK}", headers=H, json={"track": TRACK, "releases": [{
         "name": VNAME, "versionCodes": [str(vc)], "status": "completed", "releaseNotes": release_notes}]}), "track")
     print("track updated,", len(release_notes), "release notes")
 if os.environ.get("CONTACT_EMAIL"):
-    d = ok(requests.get(f"{B}/edits/{edit}/details", headers=H), "details")
+    d = ok(S.get(f"{B}/edits/{edit}/details", headers=H), "details")
     d["contactEmail"] = os.environ["CONTACT_EMAIL"]
-    ok(requests.put(f"{B}/edits/{edit}/details", headers=H, json=d), "details update")
+    ok(S.put(f"{B}/edits/{edit}/details", headers=H, json=d), "details update")
     print("contact email", d["contactEmail"])
 for lang, (locales, texts, shots, graphic) in plan.items():
     for loc in locales:
-        ok(requests.put(f"{B}/edits/{edit}/listings/{loc}", headers=H, json={"language": loc, **texts}), f"listing {loc}")
+        ok(S.put(f"{B}/edits/{edit}/listings/{loc}", headers=H, json={"language": loc, **texts}), f"listing {loc}")
         if graphic:
-            ok(requests.delete(f"{B}/edits/{edit}/listings/{loc}/featureGraphic", headers=H), f"delete graphic {loc}")
+            ok(S.delete(f"{B}/edits/{edit}/listings/{loc}/featureGraphic", headers=H), f"delete graphic {loc}")
             with open(graphic, "rb") as f:
-                ok(requests.post(f"{U}/edits/{edit}/listings/{loc}/featureGraphic?uploadType=media", headers={**H, "Content-Type": "image/png"}, data=f), f"graphic {loc}")
-        ok(requests.delete(f"{B}/edits/{edit}/listings/{loc}/phoneScreenshots", headers=H), f"delete shots {loc}")
+                ok(S.post(f"{U}/edits/{edit}/listings/{loc}/featureGraphic?uploadType=media", headers={**H, "Content-Type": "image/png"}, data=f.read()), f"graphic {loc}")
+        ok(S.delete(f"{B}/edits/{edit}/listings/{loc}/phoneScreenshots", headers=H), f"delete shots {loc}")
         for p in shots:
             with open(p, "rb") as f:
-                ok(requests.post(f"{U}/edits/{edit}/listings/{loc}/phoneScreenshots?uploadType=media", headers={**H, "Content-Type": "image/png"}, data=f), f"shot {loc} {p}")
+                ok(S.post(f"{U}/edits/{edit}/listings/{loc}/phoneScreenshots?uploadType=media", headers={**H, "Content-Type": "image/png"}, data=f.read()), f"shot {loc} {p}")
         print("listing", loc, len(shots), "shots")
-ok(requests.post(f"{B}/edits/{edit}:commit", headers=H), "commit")
+ok(S.post(f"{B}/edits/{edit}:commit", headers=H), "commit")
 print("committed and sent for review")
