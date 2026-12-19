@@ -361,7 +361,7 @@
       <p class="muted small hint">{t('child_album.hint')}</p>
 
       {#if !opened}
-        <button class="bk-cover {tone}" class:opening onclick={openCover} aria-label={t('child_album.open_cover_aria', { album: album.name, owned: album.owned, total: album.total })}>
+        <button class="bk-cover {tone}" class:opening onclick={openCover} aria-label={t('child_album.open_cover_aria', { album: albumTitle(album), owned: album.owned, total: album.total })}>
           <span class="ribbon" aria-hidden="true">{album.owned}/{album.total}</span>
           <span class="cv-kicker" aria-hidden="true">{t('child_album.cover_kicker')}</span>
           <span class="cv-window" aria-hidden="true">
@@ -372,7 +372,8 @@
               <span class="sil" style:--src={`url("${cover.item.imageUrl}")`}></span>
             {/if}
           </span>
-          <span class="cv-title" aria-hidden="true">{album.name}</span>
+          <!-- album.name is the Polish identity (routes, favourite); the cover shows the name in the app language like the header. -->
+          <span class="cv-title" aria-hidden="true">{albumTitle(album)}</span>
           <span class="cv-bar" aria-hidden="true"><span style:width="{percent(album.owned, album.total)}%"></span></span>
           <span class="cv-hint" aria-hidden="true">{t('child_album.cover_hint')} <Icon name="chevron" size={22} stroke={2.4} /></span>
         </button>

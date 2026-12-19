@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 /**
@@ -7,7 +8,7 @@ import { describe, expect, it } from 'vitest';
  * letters in app code are the tell-tale of a text typed in by hand; comments
  * may quote UI labels.
  */
-const SRC = join(import.meta.dirname, '..');
+const SRC = join(dirname(fileURLToPath(import.meta.url)), '..');
 const POLISH = /[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]/;
 /** Theme design notes (not shown to anyone) and sample data in tests. */
 const SKIP = [/\.test\.ts$/, /themes\/themes\.ts$/];

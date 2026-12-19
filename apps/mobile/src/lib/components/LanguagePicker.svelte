@@ -123,5 +123,8 @@
     font-weight: 700;
     color: inherit;
     cursor: pointer;
+    /* Next to a long screen title the pill was squeezed and a CJK name broke in two lines (日本 / 語): the title wraps, the pill does not. */
+    white-space: nowrap;
+    flex-shrink: 0;
   }
 </style>

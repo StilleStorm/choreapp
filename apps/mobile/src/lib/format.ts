@@ -22,15 +22,28 @@ export function weekdayName(date: LocalDate): string {
   return dateFormat({ timeZone: 'UTC', weekday: 'long' }).format(utc(date));
 }
 
-/** "wt." */
+/**
+ * Intl's short weekday. pt-PT gives the whole word ("segunda") where every other language gives
+ * an abbreviation, so Portuguese is cut to its usual three letters with a dot ("seg.").
+ */
+function shortWeekday(instant: number): string {
+  const short = dateFormat({ timeZone: 'UTC', weekday: 'short' }).format(instant);
+  return intlTag().startsWith('pt') ? short.slice(0, 3) + '.' : short;
+}
+
+/**
+ * "wt" – a column header of the week grid, where seven of them share the phone's width:
+ * no trailing dot, and Polish Sunday ("niedz.") keeps the "nd" the grid always had.
+ */
 export function weekdayShort(date: LocalDate): string {
-  return dateFormat({ timeZone: 'UTC', weekday: 'short' }).format(utc(date));
+  const short = shortWeekday(utc(date)).replace(/\.$/, '');
+  return short === 'niedz' ? 'nd' : short;
 }
 
 /** Short name of an ISO weekday (1 = Monday … 7 = Sunday) for day pickers and recurrence summaries. */
 export function isoWeekdayShort(isoDay: number): string {
   // 2024-01-01 was a Monday.
-  return dateFormat({ timeZone: 'UTC', weekday: 'short' }).format(Date.UTC(2024, 0, isoDay));
+  return shortWeekday(Date.UTC(2024, 0, isoDay));
 }
 
 /** Full name of an ISO weekday (1 = Monday … 7 = Sunday). */
