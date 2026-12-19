@@ -34,6 +34,7 @@ export interface MemberRow {
   avatar_item_id: string | null;
   frame_item_id: string | null;
   theme: string;
+  locale: string;
   last_reminder_date: string | null;
   created_at: number;
   removed_at: number | null;
@@ -109,14 +110,21 @@ export interface ItemRow {
  * kawaii theme, adults with the neutral one; built-in packs are on for everyone
  * unless the family switches them off). Shared by registration, invites and
  * children added without a phone.
+ *
+ * Language: the one the phone sent; else that of `localeOf` (the adult adding a
+ * child without a phone); else Polish, which is what app versions from before
+ * the translations speak.
  */
 export function insertMember(
   db: D1Database,
-  m: { id: string; familyId: string; role: 'parent' | 'child'; name: string; now: number },
+  m: { id: string; familyId: string; role: 'parent' | 'child'; name: string; now: number; locale?: string; localeOf?: string },
 ): D1PreparedStatement {
   return db
-    .prepare('INSERT INTO member (id, family_id, role, name, theme, created_at) VALUES (?, ?, ?, ?, ?, ?)')
-    .bind(m.id, m.familyId, m.role, m.name, m.role === 'child' ? CHILD_DEFAULT_THEME : NEUTRAL_THEME, m.now);
+    .prepare(
+      `INSERT INTO member (id, family_id, role, name, theme, created_at, locale)
+       VALUES (?, ?, ?, ?, ?, ?, COALESCE(?, (SELECT locale FROM member WHERE id = ?), 'pl'))`,
+    )
+    .bind(m.id, m.familyId, m.role, m.name, m.role === 'child' ? CHILD_DEFAULT_THEME : NEUTRAL_THEME, m.now, m.locale ?? null, m.localeOf ?? null);
 }
 
 export function familyDto(f: FamilyRow): FamilyDto {
@@ -143,6 +151,7 @@ export async function memberDto(env: Env, origin: string, m: MemberRow, includeE
     avatarItemId: m.avatar_item_id,
     frameItemId: m.frame_item_id,
     theme: m.theme,
+    locale: m.locale,
     connected: m.devices > 0,
     ...(m.role === 'child' && includeEmail ? { devices: m.devices } : {}),
     ...(includeEmail && m.email ? { email: m.email } : {}),

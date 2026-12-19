@@ -57,9 +57,9 @@ export const requireAuth: MiddlewareHandler<AppBindings> = async (c, next) => {
   const token = header.startsWith('Bearer ') ? header.slice(7).trim() : '';
   if (!token) throw new ApiError(401, 'unauthorized');
   const sessionId = await sha256Hex(token);
-  const row = await first<{ member_id: string; family_id: string; role: 'parent' | 'child'; last_seen_at: number; kind: SessionKind }>(
+  const row = await first<{ member_id: string; family_id: string; role: 'parent' | 'child'; locale: string; last_seen_at: number; kind: SessionKind }>(
     c.env.DB,
-    `SELECT s.member_id, m.family_id, m.role, s.last_seen_at, s.kind
+    `SELECT s.member_id, m.family_id, m.role, m.locale, s.last_seen_at, s.kind
        FROM session s JOIN member m ON m.id = s.member_id
       WHERE s.id = ? AND s.revoked_at IS NULL AND m.removed_at IS NULL`,
     sessionId,
@@ -69,7 +69,7 @@ export const requireAuth: MiddlewareHandler<AppBindings> = async (c, next) => {
   if (now - row.last_seen_at > TOUCH_EVERY_MS) {
     await run(c.env.DB, 'UPDATE session SET last_seen_at = ? WHERE id = ?', now, sessionId);
   }
-  c.set('auth', { memberId: row.member_id, familyId: row.family_id, role: row.role, sessionId, sessionKind: row.kind });
+  c.set('auth', { memberId: row.member_id, familyId: row.family_id, role: row.role, locale: row.locale, sessionId, sessionKind: row.kind });
   await next();
 };
 

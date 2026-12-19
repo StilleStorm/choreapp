@@ -13,6 +13,8 @@ export interface AuthInfo {
   memberId: string;
   familyId: string;
   role: 'parent' | 'child';
+  /** The member's language, for labels in responses. */
+  locale: string;
   sessionId: string;
   /** 'swap': an adult's phone switched into a child's account. */
   sessionKind: 'device' | 'swap';

@@ -1,6 +1,7 @@
 /** Feature switches. Mutable so tests can exercise a switched-off feature both ways. */
 import { CUSTOM_PACKS_ENABLED } from '@choreapp/shared';
 import { ApiError } from './http.js';
+import { plMessage } from './i18n.js';
 
 export const features = { customPacks: CUSTOM_PACKS_ENABLED };
 
@@ -11,5 +12,5 @@ export function featureDisabled(message: string): ApiError {
 
 export function requireCustomPacks(): void {
   if (!features.customPacks)
-    throw featureDisabled('Własne paczki naklejek są wyłączone w darmowej wersji. Paczki dodane wcześniej działają dalej.');
+    throw featureDisabled(plMessage('api_err.feature_disabled'));
 }

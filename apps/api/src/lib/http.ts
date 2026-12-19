@@ -2,7 +2,7 @@ import type { Context } from 'hono';
 import type { ContentfulStatusCode } from 'hono/utils/http-status';
 import type { z } from 'zod';
 
-/** Errors carry a stable English code; the app maps codes to Polish messages. */
+/** Errors carry a stable English code; the app translates codes itself (a Polish message rides along only for app versions older than a code). */
 export class ApiError extends Error {
   constructor(
     public status: ContentfulStatusCode,

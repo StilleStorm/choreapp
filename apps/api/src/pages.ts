@@ -1,21 +1,37 @@
 /**
  * Public pages linked from Google Play and the app: the privacy policy and
  * how to delete an account. Static HTML with inline styles, no external resources.
+ *
+ * Language: `?lang=` if given, else the browser's Accept-Language, else Polish
+ * (the addresses are registered in Google Play as the Polish documents).
  */
-import { Hono } from 'hono';
+import { LOCALES, SOURCE_LOCALE, isLocale, localeInfo, matchLocale } from '@choreapp/i18n';
+import { Hono, type Context } from 'hono';
 import type { AppBindings } from './env.js';
+import { translator, type PlainKey, type Translator } from './lib/i18n.js';
 
 const CONTACT = 'hello@stillestormstudio.com';
 const CONTROLLER = 'Stille Storm Studio';
-const UPDATED = '25 listopada 2026';
+/** Day of the last change to the policy (UTC noon, so every zone prints the same date). */
+const UPDATED = Date.UTC(2026, 10, 25, 12);
 
-function page(title: string, content: string): string {
+type PageId = 'privacy' | 'delete-account';
+
+/**
+ * The texts carry their own markup (<strong>, <a>) and come from our catalogue,
+ * not from users, so they go into the page as they are.
+ */
+function page(id: PageId, locale: string, title: string, content: string): string {
+  const t = translator(locale);
+  const switcher = LOCALES.map((l) =>
+    l.code === locale ? `<strong lang="${l.code}">${l.name}</strong>` : `<a href="/${id}?lang=${l.code}" lang="${l.code}" hreflang="${l.code}">${l.name}</a>`,
+  ).join(' · ');
   return `<!doctype html>
-<html lang="pl">
+<html lang="${locale}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${title} – Zadania</title>
+<title>${t('page_common.html_title', { title })}</title>
 <style>
   :root { color-scheme: light dark; --bg: #fbfaf7; --fg: #1f2328; --muted: #5b6168; --accent: #2f6f5e; --card: #ffffff; --line: #e4e1da; }
   @media (prefers-color-scheme: dark) { :root { --bg: #16181b; --fg: #e9e7e2; --muted: #a4a9af; --accent: #7cc4ad; --card: #1f2226; --line: #33373c; } }
@@ -32,117 +48,143 @@ function page(title: string, content: string): string {
   table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
   th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
   .table { overflow-x: auto; }
+  .langs { margin: 40px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.9rem; line-height: 2; }
 </style>
 </head>
 <body><main>
-${content}
+${content
+    // Links between the two pages keep the reader's language.
+    .replace(/href="\/(privacy|delete-account)"/g, `href="/$1?lang=${locale}"`)}
+<nav class="langs">${switcher}</nav>
 </main></body>
 </html>`;
 }
 
-const privacy = page(
-  'Polityka prywatności',
-  `<h1>Polityka prywatności aplikacji Zadania</h1>
-<p class="muted">Ostatnia zmiana: ${UPDATED}</p>
+const items = (t: Translator, keys: PlainKey[]) => keys.map((k) => `<li>${t<PlainKey>(k)}</li>`).join('\n');
+
+function privacy(locale: string): string {
+  const t = translator(locale);
+  const contact = { contact_email: CONTACT };
+  const updated = new Intl.DateTimeFormat(localeInfo(locale).intl, { dateStyle: 'long', timeZone: 'UTC' }).format(UPDATED);
+  const rows = Array.from({ length: 11 }, (_, i) => {
+    const cell = (column: 'data' | 'whose' | 'purpose') => `<td>${t<PlainKey>(`page_privacy.s2_row${i + 1}_${column}` as PlainKey)}</td>`;
+    return `<tr>${cell('data')}${cell('whose')}${cell('purpose')}</tr>`;
+  }).join('\n');
+  return page(
+    'privacy',
+    locale,
+    t('page_privacy.html_title'),
+    `<h1>${t('page_privacy.title')}</h1>
+<p class="muted">${t('page_privacy.updated', { updated_date: updated })}</p>
 
 <div class="box">
-<p><strong>W skrócie:</strong> zbieramy tylko to, co potrzebne, żeby aplikacja działała w rodzinie. Dzieci nie podają e-maila, hasła ani prawdziwego imienia. Nie ma reklam, analityki ani śledzenia. Nie sprzedajemy danych i nikomu ich nie udostępniamy poza firmami, które technicznie obsługują aplikację.</p>
+<p>${t('page_privacy.intro_summary')}</p>
 </div>
 
-<h2>1. Kto odpowiada za dane</h2>
-<p>Administratorem danych jest ${CONTROLLER}. Kontakt we wszystkich sprawach dotyczących danych: <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
+<h2>${t('page_privacy.s1_heading')}</h2>
+<p>${t('page_privacy.s1_p1', { controller: CONTROLLER, ...contact })}</p>
 
-<h2>2. Jakie dane zbieramy i po co</h2>
+<h2>${t('page_privacy.s2_heading')}</h2>
 <div class="table"><table>
-<tr><th>Dane</th><th>Czyje</th><th>Po co</th></tr>
-<tr><td>Adres e-mail i hasło (przechowujemy tylko skrót hasła PBKDF2, nigdy samo hasło)</td><td>dorośli</td><td>logowanie, zmiana zapomnianego hasła</td></tr>
-<tr><td>Imię dorosłego, nazwa rodziny</td><td>dorośli</td><td>pokazanie w aplikacji członkom rodziny</td></tr>
-<tr><td>Nazwa dziecka wybrana w aplikacji (może być pseudonim; prosimy, żeby nie wpisywać nazwiska)</td><td>dzieci</td><td>pokazanie w aplikacji członkom rodziny</td></tr>
-<tr><td>Zdjęcie profilowe (opcjonalne, zmniejszane na telefonie do 256 pikseli)</td><td>tylko dorośli</td><td>obrazek profilu widoczny dla rodziny</td></tr>
-<tr><td>Wybrany awatar i ramka (gotowe obrazki z aplikacji)</td><td>wszyscy</td><td>obrazek profilu widoczny dla rodziny</td></tr>
-<tr><td>Zadania, zgłoszenia ich wykonania, akceptacje, komentarze rodzica, punkty, naklejki, nagrody i ich odbiór</td><td>rodzina</td><td>działanie aplikacji</td></tr>
-<tr><td>Obrazki dodane przez rodzica do własnych paczek naklejek</td><td>dorośli</td><td>naklejki i nagrody w rodzinie</td></tr>
-<tr><td>Ustawienia: strefa czasowa, godziny ciszy, godzina przypomnienia, wygląd aplikacji</td><td>rodzina</td><td>działanie aplikacji</td></tr>
-<tr><td>Token powiadomień push (Firebase Cloud Messaging) i numer wersji aplikacji</td><td>wszyscy</td><td>wysyłanie powiadomień o zadaniach i nagrodach</td></tr>
-<tr><td>Identyfikator sesji (losowy, przechowujemy tylko jego skrót)</td><td>wszyscy</td><td>utrzymanie zalogowania</td></tr>
-<tr><td>Adres IP</td><td>wszyscy</td><td>ochrona przed zgadywaniem haseł i kodów (liczniki prób kasowane po 15–60 minutach) oraz techniczne logi serwera (kilka dni)</td></tr>
+<tr><th>${t('page_privacy.s2_table_header_1')}</th><th>${t('page_privacy.s2_table_header_2')}</th><th>${t('page_privacy.s2_table_header_3')}</th></tr>
+${rows}
 </table></div>
-<p>Nie zbieramy lokalizacji, kontaktów, numeru telefonu, identyfikatora reklamowego ani danych o korzystaniu z innych aplikacji. Aplikacja nie zawiera reklam ani narzędzi analitycznych.</p>
-<p>Kod QR do dołączenia skanuje skaner Google (Google ML Kit / usługi Google Play) bezpośrednio na telefonie; aplikacja nie dostaje dostępu do aparatu ani zdjęć z niego.</p>
+<p>${t('page_privacy.s2_p1')}</p>
+<p>${t('page_privacy.s2_p2')}</p>
 
-<h2>3. Dzieci</h2>
+<h2>${t('page_privacy.s3_heading')}</h2>
 <ul>
-<li>Profil dziecka zakłada i nim zarządza rodzic lub opiekun. Dziecko dołącza jednorazowym kodem QR albo 6 cyframi od dorosłego; zgoda i nadzór należą do rodzica.</li>
-<li>Od dziecka nie zbieramy e-maila, hasła, nazwiska, daty urodzenia ani lokalizacji. Dziecko wybiera tylko nazwę (może być pseudonim) oraz awatar i ramkę spośród gotowych obrazków w aplikacji. Dzieci nie mogą dodawać zdjęć.</li>
-<li>Dane dziecka widzi tylko jego rodzina w aplikacji. Nie są publiczne i nie trafiają do nikogo innego.</li>
-<li>Rodzic może w każdej chwili zmienić nazwę dziecka albo usunąć jego profil razem ze wszystkimi danymi (Ustawienia → dziecko → Usuń z rodziny).</li>
+${items(t, ['page_privacy.s3_item1', 'page_privacy.s3_item2', 'page_privacy.s3_item3', 'page_privacy.s3_item4'])}
 </ul>
 
-<h2>4. Podstawa prawna (RODO)</h2>
+<h2>${t('page_privacy.s4_heading')}</h2>
 <ul>
-<li>Wykonanie umowy, czyli świadczenie usługi, z której korzystasz (art. 6 ust. 1 lit. b RODO): konto, rodzina, zadania, powiadomienia.</li>
-<li>Prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO): bezpieczeństwo, ochrona przed nadużyciami, logi techniczne.</li>
-<li>Dane dziecka przetwarzamy na prośbę i pod nadzorem rodzica lub opiekuna prawnego, który zakłada jego profil.</li>
+${items(t, ['page_privacy.s4_item1', 'page_privacy.s4_item2', 'page_privacy.s4_item3'])}
 </ul>
 
-<h2>5. Gdzie są dane i kto je przetwarza</h2>
-<p>Nie sprzedajemy danych i nie udostępniamy ich innym firmom w celach marketingowych. Korzystamy tylko z dostawców, którzy technicznie obsługują aplikację na nasze zlecenie:</p>
+<h2>${t('page_privacy.s5_heading')}</h2>
+<p>${t('page_privacy.s5_p1')}</p>
 <ul>
-<li><strong>Cloudflare, Inc.</strong>: serwer aplikacji, baza danych i pliki (Cloudflare Workers, D1, R2). Baza i pliki są przechowywane w Europie (region Europa Zachodnia). Cloudflare wysyła też e-maile z kodem do zmiany hasła (Cloudflare Email Sending).</li>
-<li><strong>Google (Firebase Cloud Messaging)</strong>: dostarczanie powiadomień push na telefon. Powiadomienie zawiera krótki tekst, np. tytuł zadania i nazwę osoby.</li>
-<li><strong>Google ML Kit / usługi Google Play</strong>: skaner kodu QR działający na telefonie.</li>
+${items(t, ['page_privacy.s5_item1', 'page_privacy.s5_item2', 'page_privacy.s5_item3'])}
 </ul>
-<p>Jeśli dostawca przetwarza dane poza Europejskim Obszarem Gospodarczym, odbywa się to na podstawie standardowych klauzul umownych lub decyzji Komisji Europejskiej o odpowiednim poziomie ochrony.</p>
-<p>Połączenie z serwerem jest szyfrowane (HTTPS). Zdjęcia i obrazki są dostępne tylko przez podpisane adresy ważne najwyżej 48 godzin.</p>
+<p>${t('page_privacy.s5_p2')}</p>
+<p>${t('page_privacy.s5_p3')}</p>
 
-<h2>6. Jak długo przechowujemy dane</h2>
+<h2>${t('page_privacy.s6_heading')}</h2>
 <ul>
-<li>Dane konta i rodziny: dopóki konto istnieje. Po usunięciu konta lub rodziny dane są kasowane od razu, łącznie ze zdjęciami.</li>
-<li>Kody zaproszeń i kody zmiany hasła: ważne 15 minut, potem bezużyteczne.</li>
-<li>Liczniki prób logowania (z adresem IP lub e-mailem): od 15 minut do 1 godziny.</li>
-<li>Logi techniczne serwera u Cloudflare: kilka dni.</li>
-<li>Tokeny powiadomień: do wylogowania, usunięcia konta albo unieważnienia tokenu przez Google.</li>
+${items(t, ['page_privacy.s6_item1', 'page_privacy.s6_item2', 'page_privacy.s6_item3', 'page_privacy.s6_item4', 'page_privacy.s6_item5'])}
 </ul>
 
-<h2>7. Usunięcie konta</h2>
-<p>Konto można usunąć w aplikacji: Ustawienia → Konto → Usuń konto. Administrator rodziny może najpierw przekazać rolę administratora innemu dorosłemu i usunąć tylko swoje konto albo usunąć całą rodzinę ze wszystkimi danymi. Można też napisać na <a href="mailto:${CONTACT}">${CONTACT}</a> z adresu e-mail konta. Szczegóły: <a href="/delete-account">jak usunąć konto</a>.</p>
+<h2>${t('page_privacy.s7_heading')}</h2>
+<p>${t('page_privacy.s7_p1', contact)}</p>
 
-<h2>8. Twoje prawa</h2>
-<p>Masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przeniesienia oraz sprzeciwu. Rodzic lub opiekun wykonuje te prawa w imieniu dziecka. Większość zmian zrobisz sam w aplikacji; w innych sprawach napisz na <a href="mailto:${CONTACT}">${CONTACT}</a>, odpowiemy w ciągu 30 dni.</p>
-<p>Masz też prawo wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
+<h2>${t('page_privacy.s8_heading')}</h2>
+<p>${t('page_privacy.s8_p1', contact)}</p>
+<p>${t('page_privacy.s8_p2')}</p>
 
-<h2>9. Zmiany</h2>
-<p>O ważnych zmianach tej polityki poinformujemy w aplikacji. Data ostatniej zmiany jest na górze strony.</p>`,
-);
+<h2>${t('page_privacy.s9_heading')}</h2>
+<p>${t('page_privacy.s9_p1')}</p>`,
+  );
+}
 
-const deleteAccount = page(
-  'Usuwanie konta',
-  `<h1>Jak usunąć konto w aplikacji Zadania</h1>
-<p class="muted">Aplikacja Zadania, ${CONTROLLER}</p>
+function deleteAccount(locale: string): string {
+  const t = translator(locale);
+  return page(
+    'delete-account',
+    locale,
+    t('page_delete.html_title'),
+    `<h1>${t('page_delete.title')}</h1>
+<p class="muted">${t('page_delete.subtitle', { controller: CONTROLLER })}</p>
 
-<h2>W aplikacji (od razu)</h2>
+<h2>${t('page_delete.in_app_heading')}</h2>
 <ol>
-<li>Zaloguj się jako dorosły.</li>
-<li>Otwórz <strong>Ustawienia</strong> i przewiń do sekcji <strong>Konto</strong>.</li>
-<li>Dotknij <strong>Usuń konto</strong>.</li>
-<li>Wpisz swoje hasło i potwierdź.</li>
+${items(t, ['page_delete.in_app_item1', 'page_delete.in_app_item2', 'page_delete.in_app_item3', 'page_delete.in_app_item4'])}
 </ol>
-<p><strong>Administrator rodziny</strong> (dorosły, który ją założył, albo ten, któremu przekazano tę rolę): jeśli chcesz odejść, a rodzinę zostawić, najpierw przekaż rolę innemu dorosłemu: <strong>Ustawienia → Rodzice i opiekunowie → Przekaż rolę administratora</strong> (ten sam przycisk jest też w oknie <strong>Usuń rodzinę</strong>). Potem usuń swoje konto przyciskiem <strong>Usuń konto</strong> na dole Ustawień; rodzina zostaje, a Twoje zadania przechodzą na nowego administratora. Możesz też od razu usunąć całą rodzinę przyciskiem <strong>Usuń rodzinę</strong> na dole Ustawień. Jeśli jesteś jedynym dorosłym, możesz usunąć tylko całą rodzinę.</p>
-<p>Profil dziecka usuwa administrator rodziny: <strong>Ustawienia → dotknij dziecka → Usuń z rodziny</strong>. Dzieci nie mają własnego konta z e-mailem.</p>
+<p>${t('page_delete.in_app_p1')}</p>
+<p>${t('page_delete.in_app_p2')}</p>
 
-<h2>E-mailem (do 30 dni)</h2>
-<p>Jeśli nie masz dostępu do aplikacji, napisz na <a href="mailto:${CONTACT}?subject=Usuni%C4%99cie%20konta">${CONTACT}</a> z adresu e-mail, którego używasz do logowania, z prośbą o usunięcie konta (albo całej rodziny, jeśli jesteś jej administratorem). Usuniemy dane w ciągu 30 dni i potwierdzimy to e-mailem.</p>
+<h2>${t('page_delete.by_email_heading')}</h2>
+<p>${t('page_delete.by_email_p1', { contact_email: CONTACT })}</p>
 
-<h2>Co zostaje usunięte</h2>
+<h2>${t('page_delete.what_deleted_heading')}</h2>
 <ul>
-<li><strong>Konto dorosłego:</strong> e-mail, skrót hasła, imię, zdjęcie profilowe, sesje, tokeny powiadomień, kody zaproszeń i zmiany hasła. Zadania, które ta osoba założyła, zostają w rodzinie (przypisane administratorowi, także nowemu, jeśli usuwający przekazał rolę), bez jej danych.</li>
-<li><strong>Cała rodzina (administrator):</strong> wszyscy członkowie i ich dane, zadania, zgłoszenia, punkty, naklejki, nagrody, własne paczki naklejek, wszystkie zdjęcia i obrazki, ustawienia rodziny.</li>
-<li><strong>Profil dziecka:</strong> nazwa, awatar i ramki, punkty, naklejki, historia zadań i nagród, sesje i tokeny powiadomień.</li>
+${items(t, ['page_delete.what_deleted_item1', 'page_delete.what_deleted_item2', 'page_delete.what_deleted_item3'])}
 </ul>
-<p>Usunięcie w aplikacji jest natychmiastowe i nieodwracalne. Nie przechowujemy kopii usuniętych danych. Krótkotrwałe logi techniczne serwera (adres IP, czas zapytania) znikają same po kilku dniach.</p>
-<p><a href="/privacy">Polityka prywatności</a></p>`,
-);
+<p>${t('page_delete.what_deleted_p1')}</p>
+<p>${t('page_delete.what_deleted_p2')}</p>`,
+  );
+}
 
-export const pages = new Hono<AppBindings>()
-  .get('/privacy', (c) => c.html(privacy))
-  .get('/delete-account', (c) => c.html(deleteAccount));
+/** `?lang=` wins; then the browser's languages in its order of preference; then Polish. */
+export function pageLocale(lang: string | undefined, acceptLanguage: string | undefined): string {
+  if (isLocale(lang)) return lang;
+  const tags = (acceptLanguage ?? '')
+    .split(',')
+    .map((part) => {
+      const [tag = '', ...params] = part.trim().split(';');
+      const q = params.map((p) => /^\s*q=([\d.]+)\s*$/.exec(p)?.[1]).find((v) => v !== undefined);
+      return { tag, q: q === undefined ? 1 : Number(q) };
+    })
+    .filter((x) => x.tag && x.q > 0)
+    .sort((a, b) => b.q - a.q)
+    .map((x) => x.tag);
+  return matchLocale(tags, SOURCE_LOCALE);
+}
+
+// Each page is built once per language and isolate.
+const built = new Map<string, string>();
+
+function serve(id: PageId, build: (locale: string) => string) {
+  return (c: Context<AppBindings>) => {
+    const locale = pageLocale(c.req.query('lang'), c.req.header('Accept-Language'));
+    const key = `${id}:${locale}`;
+    let html = built.get(key);
+    if (!html) built.set(key, (html = build(locale)));
+    // The same address answers in several languages: caches must not mix them up.
+    c.header('Content-Language', locale);
+    c.header('Vary', 'Accept-Language');
+    return c.html(html);
+  };
+}
+
+export const pages = new Hono<AppBindings>().get('/privacy', serve('privacy', privacy)).get('/delete-account', serve('delete-account', deleteAccount));

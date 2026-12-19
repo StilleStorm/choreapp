@@ -76,7 +76,7 @@ export const publicAccount = new Hono<AppBindings>()
           b.timezone ?? DEFAULT_TIME_ZONE,
           now,
         ),
-        insertMember(c.env.DB, { id: memberId, familyId, role: 'parent', name: b.parentName, now }),
+        insertMember(c.env.DB, { id: memberId, familyId, role: 'parent', name: b.parentName, now, locale: b.locale }),
         c.env.DB.prepare(
           'INSERT INTO parent_login (member_id, email, password_hash, password_salt, password_iterations) VALUES (?, ?, ?, ?, ?)',
         ).bind(memberId, b.email, pw.hash, pw.salt, pw.iterations),
@@ -168,6 +168,7 @@ export const account = new Hono<AppBindings>()
     if (b.theme !== undefined && !themeAllowed(role, b.theme)) throw badRequest('invalid_input');
     if (b.name !== undefined) await run(c.env.DB, 'UPDATE member SET name = ? WHERE id = ?', b.name, memberId);
     if (b.theme !== undefined) await run(c.env.DB, 'UPDATE member SET theme = ? WHERE id = ?', b.theme, memberId);
+    if (b.locale !== undefined) await run(c.env.DB, 'UPDATE member SET locale = ? WHERE id = ?', b.locale, memberId);
     return c.json(await memberDto(c.env, new URL(c.req.url).origin, (await loadMember(c.env, memberId))!, true));
   })
 
@@ -247,9 +248,9 @@ export const account = new Hono<AppBindings>()
    */
   .post('/members', requireParent, async (c) => {
     const b = await body(c, createChildBody);
-    const { familyId } = c.get('auth');
+    const { familyId, memberId } = c.get('auth');
     const id = newId();
-    await insertMember(c.env.DB, { id, familyId, role: 'child', name: b.name, now: Date.now() }).run();
+    await insertMember(c.env.DB, { id, familyId, role: 'child', name: b.name, now: Date.now(), locale: b.locale, localeOf: memberId }).run();
     return c.json(await memberDto(c.env, new URL(c.req.url).origin, (await loadMember(c.env, id))!, true), 201);
   })
 
@@ -375,6 +376,7 @@ export const account = new Hono<AppBindings>()
     // Children are everyone's; another adult's profile is the administrator's.
     if (m.role === 'parent' && m.id !== auth.memberId) await assertFamilyAdmin(c.env.DB, auth);
     if (b.name !== undefined) await run(c.env.DB, 'UPDATE member SET name = ? WHERE id = ?', b.name, m.id);
+    if (b.locale !== undefined) await run(c.env.DB, 'UPDATE member SET locale = ? WHERE id = ?', b.locale, m.id);
     return c.json(await memberDto(c.env, new URL(c.req.url).origin, (await loadMember(c.env, m.id))!, true));
   })
 

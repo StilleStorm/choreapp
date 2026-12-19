@@ -30,7 +30,7 @@ export const points = new Hono<AppBindings>()
     const today = localDateAt(now, family.timezone);
     const [b, entries, history] = await Promise.all([
       balances(c.env.DB, memberId),
-      ledger(c.env.DB, memberId),
+      ledger(c.env.DB, memberId, auth.locale),
       loadHistory(c.env.DB, family, memberId, today),
     ]);
     const occs = streakOccurrences(history);
@@ -58,7 +58,7 @@ export const points = new Hono<AppBindings>()
     const byKey = () => first<Row>(c.env.DB, 'SELECT id, member_id, amount, reason, created_at, note FROM points_ledger WHERE client_op_id = ?', b.clientOpId);
     const replay = async (row: Row) => {
       if (row.member_id !== memberId || row.reason !== 'bonus') throw new ApiError(409, 'conflict');
-      const dto: BonusResultDto = { entry: ledgerEntry(row), balance: (await balances(c.env.DB, memberId)).balance };
+      const dto: BonusResultDto = { entry: ledgerEntry(row, auth.locale), balance: (await balances(c.env.DB, memberId)).balance };
       return c.json(dto);
     };
     const earlier = await byKey();
@@ -86,7 +86,7 @@ export const points = new Hono<AppBindings>()
     }
     const family = await loadFamily(c.env, auth.familyId);
     await background(c, notifyBonus(c.env, family, memberId, row.amount, b.reason, row.created_at));
-    const dto: BonusResultDto = { entry: ledgerEntry(row), balance: (await balances(c.env.DB, memberId)).balance };
+    const dto: BonusResultDto = { entry: ledgerEntry(row, auth.locale), balance: (await balances(c.env.DB, memberId)).balance };
     return c.json(dto, 201);
   })
 

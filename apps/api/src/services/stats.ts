@@ -20,6 +20,8 @@ import {
 } from '@choreapp/core';
 import type { HistoryEntryDto, LedgerEntryDto, StreakDto } from '@choreapp/shared';
 import { all, allIn, first } from '../lib/db.js';
+import { translator } from '../lib/i18n.js';
+import { catalogName, loadCatalogNames } from './catalogNames.js';
 import type { FamilyRow } from '../lib/rows.js';
 
 interface MemberOccRow {
@@ -142,7 +144,7 @@ export async function balances(db: D1Database, memberId: string): Promise<{ bala
   return r ?? { balance: 0, earned: 0, spent: 0 };
 }
 
-export async function ledger(db: D1Database, memberId: string, limit = 50): Promise<LedgerEntryDto[]> {
+export async function ledger(db: D1Database, memberId: string, locale: string, limit = 50): Promise<LedgerEntryDto[]> {
   const rows = await all<{
     id: string;
     amount: number;
@@ -152,10 +154,11 @@ export async function ledger(db: D1Database, memberId: string, limit = 50): Prom
     task_title: string | null;
     reward_name: string | null;
     item_name: string | null;
+    item_id: string | null;
   }>(
     db,
     `SELECT l.id, l.amount, l.reason, l.created_at, l.note,
-            t.title AS task_title, rw.name AS reward_name, i.name AS item_name
+            t.title AS task_title, rw.name AS reward_name, i.name AS item_name, i.id AS item_id
        FROM points_ledger l
        LEFT JOIN completion c ON c.id = l.completion_id
        LEFT JOIN occurrence o ON o.id = c.occurrence_id
@@ -170,7 +173,9 @@ export async function ledger(db: D1Database, memberId: string, limit = 50): Prom
     memberId,
     limit,
   );
-  return rows.map(ledgerEntry);
+  // Bought built-in items are named in the reader's language.
+  const names = rows.some((r) => r.item_id) ? await loadCatalogNames(db, locale) : null;
+  return rows.map((r) => ledgerEntry(r.item_id ? { ...r, item_name: catalogName(names, `item.${r.item_id}`, r.item_name ?? '') } : r, locale));
 }
 
 type LedgerRow = {
@@ -184,7 +189,9 @@ type LedgerRow = {
   item_name?: string | null;
 };
 
-export function ledgerEntry(r: LedgerRow): LedgerEntryDto {
+/** `label` is in the language of whoever reads the ledger; names and reasons stay as the family wrote them. */
+export function ledgerEntry(r: LedgerRow, locale: string): LedgerEntryDto {
+  const t = translator(locale);
   return {
     id: r.id,
     amount: r.amount,
@@ -193,24 +200,24 @@ export function ledgerEntry(r: LedgerRow): LedgerEntryDto {
     ...(r.reason === 'bonus' ? { note: r.note } : {}),
     label:
       r.reason === 'bonus'
-        ? `Bonus od rodzica: ${r.note ?? ''}`
+        ? t('api_label.ledger_bonus', { note: r.note ?? '' })
         : r.reason === 'task'
-        ? (r.task_title ?? 'Zadanie')
-        : r.reason === 'drop_fallback'
-          ? 'Bonus: wszystkie naklejki zebrane'
-          : r.reason === 'streak_fallback'
-            ? 'Bonus za serię'
-            : r.reason === 'shop'
-              ? `Sklep: ${r.item_name ?? 'przedmiot'}`
-              : r.reason === 'reward'
-                ? `Nagroda: ${r.reward_name ?? ''}`
-                : r.reason === 'piggy_in'
-                  ? 'Do skarbonki'
-                  : r.reason === 'piggy_out'
-                    ? 'Ze skarbonki'
-                    : r.reason === 'piggy_bonus'
-                      ? 'Premia za oszczędzanie'
-                      : `Zwrot: ${r.reward_name ?? ''}`,
+          ? (r.task_title ?? t('api_label.ledger_task_fallback'))
+          : r.reason === 'drop_fallback'
+            ? t('api_label.ledger_drop_fallback')
+            : r.reason === 'streak_fallback'
+              ? t('api_label.ledger_streak_fallback')
+              : r.reason === 'shop'
+                ? t('api_label.ledger_shop', { item: r.item_name ?? t('api_label.ledger_shop_item_fallback') })
+                : r.reason === 'reward'
+                  ? t('api_label.ledger_reward', { reward: r.reward_name ?? '' })
+                  : r.reason === 'piggy_in'
+                    ? t('api_label.ledger_piggy_in')
+                    : r.reason === 'piggy_out'
+                      ? t('api_label.ledger_piggy_out')
+                      : r.reason === 'piggy_bonus'
+                        ? t('api_label.ledger_piggy_bonus')
+                        : t('api_label.ledger_refund', { reward: r.reward_name ?? '' }),
   };
 }
 

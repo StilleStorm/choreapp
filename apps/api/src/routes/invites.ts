@@ -23,6 +23,7 @@ import { assertFamilyAdmin, clientIp, isFamilyAdmin, createSession, requireParen
 import { hashPassword, newId, randomToken, sha256Hex, sixDigitCode } from '../lib/crypto.js';
 import { all, first, hit, isLimited, isUniqueViolation, run } from '../lib/db.js';
 import { ApiError, badRequest, body, conflict, forbidden, notFound } from '../lib/http.js';
+import { plMessage } from '../lib/i18n.js';
 import { insertMember } from '../lib/rows.js';
 import { sessionResponse } from './account.js';
 
@@ -42,8 +43,8 @@ export const GLOBAL_CODE_FAIL_LIMIT = 50;
 const GLOBAL_CODE_FAIL_KEY = 'invite-code-fail:all';
 
 // Polish messages ride along so app versions that don't know a code still show something readable.
-const INVITE_INVALID_MESSAGE = 'Kod nie działa — mógł wygasnąć. Poproś rodzica o nowy kod i spróbuj jeszcze raz.';
-const inviteExpired = () => new ApiError(410, 'invite_expired', 'Ten kod wygasł albo został już użyty — poproś rodzica o nowy kod.');
+const INVITE_INVALID_MESSAGE = plMessage('api_err.invite_invalid');
+const inviteExpired = () => new ApiError(410, 'invite_expired', plMessage('api_err.invite_expired'));
 
 interface InviteRow {
   id: string;
@@ -143,7 +144,7 @@ export const publicInvites = new Hono<AppBindings>()
     let memberId: string;
     if (kind === 'join') {
       memberId = newId();
-      const stmts = [insertMember(c.env.DB, { id: memberId, familyId: i.family_id, role: i.role, name: b.name!, now })];
+      const stmts = [insertMember(c.env.DB, { id: memberId, familyId: i.family_id, role: i.role, name: b.name!, now, locale: b.locale })];
       if (i.role === 'parent') {
         const pw = await hashPassword(b.password!);
         stmts.push(

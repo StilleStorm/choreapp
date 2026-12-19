@@ -4,9 +4,10 @@
   "private": true,
   "type": "module",
   "exports": { ".": "./src/index.ts" },
-  "scripts": { "typecheck": "tsc --noEmit" },
+  "scripts": { "typecheck": "pnpm --filter @choreapp/i18n build && tsc --noEmit" },
   "dependencies": {
     "@choreapp/core": "workspace:*",
+    "@choreapp/i18n": "workspace:*",
     "zod": "^4.6.7"
   },
   "devDependencies": { "typescript": "^7.0.2" }

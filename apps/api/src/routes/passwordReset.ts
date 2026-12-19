@@ -18,14 +18,14 @@ const MAX_CODE_ATTEMPTS = 5;
 const FAIL_WINDOW = 15 * 60_000;
 const FAIL_LIMIT = 10;
 
-async function findAdult(db: D1Database, email: string): Promise<string | null> {
-  const row = await first<{ member_id: string }>(
+async function findAdult(db: D1Database, email: string): Promise<{ id: string; locale: string } | null> {
+  const row = await first<{ member_id: string; locale: string }>(
     db,
-    `SELECT pl.member_id FROM parent_login pl JOIN member m ON m.id = pl.member_id
+    `SELECT pl.member_id, m.locale FROM parent_login pl JOIN member m ON m.id = pl.member_id
       WHERE pl.email = ? AND m.role = 'parent' AND m.removed_at IS NULL`,
     email,
   );
-  return row?.member_id ?? null;
+  return row ? { id: row.member_id, locale: row.locale } : null;
 }
 
 export const passwordReset = new Hono<AppBindings>()
@@ -36,8 +36,9 @@ export const passwordReset = new Hono<AppBindings>()
     const emailOk = ipOk && (await hit(c.env.DB, `forgot-email:${b.email}`, 3, 60 * 60_000));
     if (!ipOk || !emailOk) throw new ApiError(429, 'too_many_attempts');
 
-    const memberId = await findAdult(c.env.DB, b.email);
-    if (memberId) {
+    const adult = await findAdult(c.env.DB, b.email);
+    if (adult) {
+      const memberId = adult.id;
       const now = Date.now();
       const code = sixDigitCode();
       await c.env.DB.batch([
@@ -48,7 +49,7 @@ export const passwordReset = new Hono<AppBindings>()
         ).bind(newId(), memberId, await sha256Hex(code), now, now + RESET_TTL_MS),
       ]);
       try {
-        await c.env.EMAIL.send(passwordResetEmail(b.email, code));
+        await c.env.EMAIL.send(passwordResetEmail(b.email, code, adult.locale));
       } catch (e) {
         console.error('password reset e-mail failed', (e as { code?: string }).code, e);
       }
@@ -61,7 +62,7 @@ export const passwordReset = new Hono<AppBindings>()
     const failKey = `reset-fail:${clientIp(c.req.raw)}`;
     if (await isLimited(c.env.DB, failKey, FAIL_LIMIT, FAIL_WINDOW)) throw new ApiError(429, 'too_many_attempts');
     const now = Date.now();
-    const memberId = await findAdult(c.env.DB, b.email);
+    const memberId = (await findAdult(c.env.DB, b.email))?.id ?? null;
     const reset = memberId
       ? await first<{ id: string; code_hash: string; attempts: number }>(
           c.env.DB,

@@ -30,6 +30,8 @@ export interface MemberDto {
   avatarItemId: string | null;
   frameItemId: string | null;
   theme: string;
+  /** Language of the member's notifications, e-mails and labels (a code from packages/i18n). Missing in data cached by older versions: Polish. */
+  locale?: string;
   email?: string;
   /** Whether a phone is currently logged in to this profile (own devices only). */
   connected?: boolean;
@@ -196,8 +198,16 @@ export interface ItemDto {
   id: string;
   packId: string;
   kind: 'sticker' | 'avatar' | 'frame';
+  /** Display name, in the requesting member's language for built-in items. */
   name: string;
+  /** Japanese members only: `name` spelled in kana, when the catalogue has it. */
+  nameKana?: string;
+  /** The album's identity: its Polish name (routes, favourite album, grouping). Never translated. */
   album: string;
+  /** The album's name in the member's language. Absent = show `album` (Polish member, custom album, older API). */
+  albumName?: string;
+  /** Japanese members only: `albumName` in kana. */
+  albumNameKana?: string;
   rarity: Rarity;
   imageUrl: string;
   /** Effective price, or null when only available from drops. */
@@ -365,7 +375,10 @@ export interface PiggyDto {
 export interface PiggyGoalDto {
   kind: 'reward' | 'item';
   id: string;
+  /** For a built-in item: in the requesting member's language. */
   name: string;
+  /** Japanese members, built-in items only: `name` in kana. */
+  nameKana?: string;
   /** reward: task icon key; item: null (use imageUrl). */
   icon: string | null;
   imageUrl: string | null;
@@ -407,7 +420,12 @@ export interface ShopDto {
 }
 
 export interface AlbumDto {
+  /** The album's identity: its Polish name (same as `ItemDto.album`, `favoriteAlbum`). Never translated. */
   name: string;
+  /** Name to show, in the member's language. Absent = show `name`. */
+  title?: string;
+  /** Japanese members only: `title` in kana. */
+  titleKana?: string;
   owned: number;
   total: number;
   items: (ItemDto & { owned: boolean; isNew: boolean })[];
@@ -426,14 +444,20 @@ export interface CollectionDto {
 
 export interface PackDto {
   id: string;
+  /** For a built-in pack: in the requesting member's language. */
   name: string;
+  /** Japanese members only: `name` in kana. */
+  nameKana?: string;
   source: string;
   license: string;
   attribution: string | null;
   builtIn: boolean;
   active: boolean;
   itemCount: number;
+  /** Album identities (Polish names). */
   albums: string[];
+  /** Display names for `albums`, same order. Absent = show `albums`. */
+  albumTitles?: string[];
 }
 
 export interface LicenseDto {
