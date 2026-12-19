@@ -1,0 +1,59 @@
+{
+  "candidates": [
+    {
+      "label": "Klaret!",
+      "chars": 7,
+      "reasoning": "Exactly the child's big button »Klaret!« (glossary/da.md: 'Zrobiłem' = Klaret!), so it follows the sv 'Fixat!' / nb 'Klarte det!' / it 'Fatto!' / en 'I Did It!' / ja 'できた！' pattern 1:1. Natural Danish exclamation of pride ('Klaret!' / 'Sejt klaret!'), one form for every child, no gender. Short, narrow letters, fits any launcher. Name and button are told apart the same way as in sv/nb: the name has no quotes, the button always stands in »…«.",
+      "consistency_with_store_title": "Medium/low on wording: 'Udfordringer for familien' does not contain 'Klaret!', unlike sv/nb/it/en/ja, where the store title starts with the label. In meaning it fits well: the title says what the app is (challenges for the family) and the icon says what the child shouts when one is done. Full consistency would need a store title like 'Klaret! Udfordringer for familien' in a later release.",
+      "sentences_to_rebuild": [
+        "email_reset.reply_footer – '…udvikleren af appen {app_name}.' (name + full stop at the end) → move the name to the middle, e.g. 'Når du svarer på denne mail, skriver du til udvikleren af appen {app_name} og ikke til …' (the editor keeps the content)",
+        "tester_email.intro_html – '…appen {app_name}. Tak fordi I tester med!' → 'Appen {app_name} er kommet i en ny version' is not allowed (start); suggestion: 'Der er en ny version af appen {app_name} klar til jer. Tak fordi I tester med!'",
+        "tester_email.footer_unsubscribe – '…testere af appen {app_name}. Vil I …' → 'I er på testerlisten for appen {app_name} lige nu. Vil I ikke teste mere? Svar »afmeld«.'",
+        "page_delete.subtitle – 'Appen {app_name}, {controller}' → comma right after '!' (nb rule: avoid) and the name sits almost at the start; suggestion: 'Appen {app_name} · {controller}' or '{controller} – appen {app_name}'",
+        "store.full_description (outside {app_name}: the name is written in literally twice, 'Med appen Udfordringer…' and 'Appen Udfordringer er gratis.') – must be updated by hand if the label changes, even though the store title stays",
+        "Fine without changes: email_reset.subject, email_reset.intro, page_privacy.title, page_delete.title, page_common.html_title, tester_email.subject, tester_email.intro_text ('({version}).'), kids_intro, kids_after_launch, pack_stage.brand_title"
+      ],
+      "collision_risk": "Low, as far as I know: I know of no well-known Danish app, brand or TV programme called 'Klaret!'. Notes: (1) 'klaret' is also a rare/old Danish noun for claret or spiced wine; with '!' and in a children's app it reads only as the participle 'done', but without the '!' that meaning would be more visible, so the '!' must always stay; (2) 'Klar' (unrelated) and phrases like 'Sejt klaret' are common in Danish ads and school material, which is not a brand problem. The arbiter should check Google Play DK and DKPTO/EUIPO."
+    },
+    {
+      "label": "Udfordring",
+      "chars": 10,
+      "reasoning": "Singular of the current name and of the main term: the smallest possible change, the same meaning as the store title, no rebuilding of sentences ('appen Udfordring'). Risk: it fills the full 10-character limit, starts with a wide capital U, and the current name was cut after 9 characters ('Udfordrin…'), so on a Pixel it may still show as 'Udfordri…'. It has to be tested on a device before it is accepted. A bare singular common noun is also a slightly flat brand ('appen Udfordring' sounds like 'the Challenge app', and is easily read as one task).",
+      "consistency_with_store_title": "High: the same word as the start of 'Udfordringer for familien' (singular instead of plural).",
+      "sentences_to_rebuild": [
+        "None for the grammar ('appen Udfordring' works in all the listed sentences, no punctuation problem)",
+        "store.full_description: the name written in literally ('appen Udfordringer') → 'appen Udfordring' by hand",
+        "da.md convention ('appen …' always, never alone in a sentence) stays, because the name is still the same as the term"
+      ],
+      "collision_risk": "Medium as a brand: a generic word, so hard to protect and easily lost among other apps with 'udfordring' in the name (fitness, quiz, 'Dagens udfordring'). I know of no single well-known app named exactly 'Udfordring'. The bigger problem is the width test, not a collision."
+    },
+    {
+      "label": "Kom så!",
+      "chars": 7,
+      "reasoning": "A very Danish shout of encouragement ('Kom så!', 'Kom så, Danmark!'), positive and playful, fits the challenge idea (the parent sets a challenge: 'kom så!'). Shorter than 'Klaret!' and easy to read. Weaker than 'Klaret!' because it is the cheer before the challenge, not the child's pride after it, and it is not the button word, so the sibling pattern (label = button) is lost. In sentences, 'appen Kom så!' reads a little odd ('the app Come on!').",
+      "consistency_with_store_title": "Medium: 'Kom så!' + 'Udfordringer for familien' reads naturally as an invitation to take on challenges, but shares no word with the title.",
+      "sentences_to_rebuild": [
+        "Same as 'Klaret!': email_reset.reply_footer, tester_email.intro_html, tester_email.footer_unsubscribe, page_delete.subtitle (+ store.full_description by hand)",
+        "Also email_reset.intro: '…i appen Kom så! (familiens udfordringer …)' sounds clumsy; better: 'i familieappen Kom så!' or rebuild"
+      ],
+      "collision_risk": "Medium: 'Kom så' is an everyday phrase used a lot in sports and campaign slogans (football and DIF campaigns, fitness apps); there may be apps or podcasts with this name. I know of no dominant brand of that name, but the arbiter should search."
+    },
+    {
+      "label": "Jeg kan!",
+      "chars": 8,
+      "reasoning": "The child's 'I can!', self-confidence and growth, fits ages 5–12 and the meaning of challenges. Natural, but a bit generic and pedagogical, and like 'Kom så!' it is not the button word. 'appen Jeg kan!' is grammatically odd in mails ('the app I can!').",
+      "consistency_with_store_title": "Medium/low: no shared word; reads as a motto next to 'Udfordringer for familien'.",
+      "sentences_to_rebuild": [
+        "Same as 'Klaret!': email_reset.reply_footer, tester_email.intro_html, tester_email.footer_unsubscribe, page_delete.subtitle (+ store.full_description by hand)"
+      ],
+      "collision_risk": "Medium: 'Jeg kan' is a common title of children's books, learning material and therapy/pedagogy programmes; I am not sure whether a Danish learning app of this name exists. The arbiter should search."
+    }
+  ],
+  "ranking": [
+    "Klaret!",
+    "Udfordring",
+    "Kom så!",
+    "Jeg kan!"
+  ],
+  "note": "Recommendation: 'Klaret!'. It is the button the child already knows and follows the approach of sv/nb/it/en/ja; for the full pattern, a later store title could be 'Klaret! Familiens udfordringer' (30 characters = Play limit; 'Klaret! Udfordringer for familien' is 33, too long). Choosing 'Klaret!' also frees the term 'udfordring' from the name conflict (da.md: 'Udfordringer er gratis' is ambiguous), so 'appen …' would then be a style convention, not a necessity. If 'Udfordring' is chosen, test it on a Pixel first (10 characters, wide U). Rejected: 'Mission' (religious), 'Opgaver' (school/work), 'Sejt!' (slang + possible collision), 'Hjemmehelt' (10, but 'hjemme' points to housework), 'Klaret det!'/'Sejt klaret!' (11/12 > 10), 'Klaret' without '!' (reads as the wine 'klaret'). The welcome.tagline / header_tagline ('familiens udfordringer') can stay with every candidate."
+}

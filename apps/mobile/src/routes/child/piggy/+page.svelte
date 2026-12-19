@@ -3,6 +3,7 @@
   import type { ItemDto, PiggyBreakDto, PiggyDto, ShopDto } from '@choreapp/shared';
   import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
+  import { itemName } from '#lib/catalogNames.js';
   import { Busy } from '#lib/busy.svelte.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
@@ -11,7 +12,7 @@
   import PiggyCoins from '#lib/components/PiggyCoins.svelte';
   import PiggyGoalIcon from '#lib/components/PiggyGoalIcon.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
-  import { plural } from '#lib/format.js';
+  import { t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { packs } from '#lib/packs.svelte.js';
   import { pending } from '#lib/pending.js';
@@ -110,7 +111,7 @@
     try {
       const result = await api.post<PiggyBreakDto>('/v1/piggy/break');
       const item = goal.kind === 'item' ? (shop?.items.find((i) => i.id === goal.id) ?? null) : null;
-      broke = { result, name: goal.name, cost: goal.cost, kind: goal.kind, item };
+      broke = { result, name: itemName(goal), cost: goal.cost, kind: goal.kind, item };
     } catch (e) {
       error = errorMessage(e);
       await load();
@@ -129,7 +130,7 @@
 </script>
 
 <main class="screen">
-  <BackHeader title="Skarbonka" back="/child/shop">
+  <BackHeader title={t('child_piggy.title')} back="/child/shop">
     {#snippet action()}
       {#if shop}<span class="balance-pill"><Icon name="star" size={18} /> {balance}</span>{/if}
     {/snippet}
@@ -147,57 +148,59 @@
         width="180"
         height="180"
       />
-      {#if piggy.saved > 0 || piggy.goal}<p class="inside">W środku: <strong>{piggy.saved} pkt</strong></p>{/if}
+      {#if piggy.saved > 0 || piggy.goal}
+        <!-- The text carries its own <strong> around the amount. -->
+        <p class="inside">{@html tHtml('child_piggy.inside', { points: piggy.saved })}</p>
+      {/if}
     </section>
 
     {#if !piggy.goal}
       <section class="card stack intro">
-        <h2>Na co zbierasz?</h2>
-        <p>Wybierz nagrodę od rodziców albo naklejkę, awatar lub ramkę ze sklepu i wrzucaj do skarbonki punkty. Gdy uzbierasz całość, rozbijesz skarbonkę, dostaniesz to, na co zbierasz, i jeszcze <strong>premię 10%</strong>!</p>
-        <p class="muted small">Cel musi kosztować co najmniej {piggy.minGoal} pkt.</p>
-        <button class="btn primary block" onclick={openGoals}>Wybierz cel</button>
+        <h2>{t('child_piggy.intro_title')}</h2>
+        <p>{@html tHtml('child_piggy.intro_text')}</p>
+        <p class="muted small">{t('child_piggy.min_goal', { points: piggy.minGoal })}</p>
+        <button class="btn primary block" onclick={openGoals}>{t('child_piggy.choose_goal')}</button>
       </section>
     {:else}
       <section class="card stack">
         <div class="goal">
           <PiggyGoalIcon goal={piggy.goal} size={48} />
           <span class="grow">
-            <span class="label">Cel</span>
-            <span class="name">{piggy.goal.name}</span>
+            <span class="label">{t('child_piggy.goal_label')}</span>
+            <span class="name">{itemName(piggy.goal)}</span>
           </span>
-          <span class="cost">{piggy.goal.cost} pkt</span>
+          <span class="cost">{t('child_piggy.points_value', { points: piggy.goal.cost })}</span>
         </div>
 
         {#if stage === 'gone'}
-          <div class="warning-box">Tej nagrody nie ma już w sklepie. Twoje {piggy.saved} pkt są bezpieczne: wybierz nowy cel albo zabierz punkty.</div>
-          <button class="btn primary block" onclick={openGoals}>Wybierz nowy cel</button>
-          {#if piggy.saved > 0}<button class="btn block" onclick={() => (emptyOpen = true)}>Zabierz punkty</button>{/if}
+          <div class="warning-box">{t('child_piggy.goal_gone_warning', { points: piggy.saved })}</div>
+          <button class="btn primary block" onclick={openGoals}>{t('child_piggy.choose_new_goal_button')}</button>
+          {#if piggy.saved > 0}<button class="btn block" onclick={() => (emptyOpen = true)}>{t('child_piggy.take_points_button')}</button>{/if}
         {:else}
           <div class="bar" aria-hidden="true">
             <i style="width:{progressOf(piggy) * 100}%"></i><b style="left:25%"></b><b style="left:50%"></b><b style="left:75%"></b>
           </div>
           <div class="meta">
-            <span class="nums">{piggy.saved} / {piggy.goal.cost} pkt</span>
+            <span class="nums">{t('child_piggy.progress_nums', { saved: piggy.saved, cost: piggy.goal.cost })}</span>
             <PiggyCoins lit={litCoins(piggy)} bonus={piggy.shownBonus} big />
           </div>
           {#if stage === 'reached'}
-            <p class="ready">Uzbierane! Rozbij skarbonkę: cel będzie Twój, a do tego <strong>+{piggy.bonus} pkt premii</strong>.</p>
-            <button class="btn primary block smash" use:pending={busy.is('break')} onclick={smash}>🔨 Rozbij skarbonkę!</button>
+            <p class="ready">{@html tHtml('child_piggy.ready', { bonus: piggy.bonus })}</p>
+            <button class="btn primary block smash" use:pending={busy.is('break')} onclick={smash}>{t('child_piggy.smash_button')}</button>
           {:else}
             <p class="muted small">
-              Brakuje {piggy.room} {plural(piggy.room, 'punktu', 'punktów', 'punktów')}. Co ćwierć celu zapala się złota moneta. Premia +{piggy.bonus} pkt czeka na rozbicie skarbonki;
-              jeśli wyjmiesz punkty, monety zgasną.
+              {t('child_piggy.missing_explainer', { count: piggy.room, bonus: piggy.bonus })}
             </p>
             <div class="two">
-              <button class="btn primary" onclick={() => openMove('in')} disabled={balance === 0}>Wrzuć</button>
-              <button class="btn" onclick={() => openMove('out')} disabled={piggy.saved === 0}>Wyjmij</button>
+              <button class="btn primary" onclick={() => openMove('in')} disabled={balance === 0}>{t('child_piggy.put_in_button')}</button>
+              <button class="btn" onclick={() => openMove('out')} disabled={piggy.saved === 0}>{t('child_piggy.take_out_button')}</button>
             </div>
-            {#if balance === 0}<p class="muted small">Zrób zadania, żeby mieć punkty do wrzucenia.</p>{/if}
+            {#if balance === 0}<p class="muted small">{t('child_piggy.no_balance_hint')}</p>{/if}
           {/if}
           {#if stage === 'reached' && piggy.saved > 0}
-            <button class="btn ghost small" onclick={() => openMove('out')}>Wyjmij punkty</button>
+            <button class="btn ghost small" onclick={() => openMove('out')}>{t('child_piggy.take_out_points_button')}</button>
           {/if}
-          <button class="btn ghost small" onclick={openGoals}>Zmień cel</button>
+          <button class="btn ghost small" onclick={openGoals}>{t('child_piggy.change_goal_button')}</button>
         {/if}
       </section>
     {/if}
@@ -206,12 +209,12 @@
   {/if}
 </main>
 
-<Sheet bind:open={goalOpen} title="Wybierz cel">
+<Sheet bind:open={goalOpen} title={t('child_piggy.choose_goal')}>
   <div class="stack">
-    {#if piggy && piggy.saved > 0}<p class="muted small">Punkty w skarbonce ({piggy.saved}) zostają przy zmianie celu. Jeśli nowy cel kosztuje mniej, reszta wróci do Ciebie.</p>{/if}
+    {#if piggy && piggy.saved > 0}<p class="muted small">{t('child_piggy.goal_change_keeps_points', { points: piggy.saved })}</p>{/if}
     {#if goalError}<div class="error-box">{goalError}</div>{/if}
     {#if choices.length === 0}
-      <p class="muted">Rodzic nie dodał jeszcze nagrody za co najmniej {piggy?.minGoal ?? 30} pkt. Poproś go o nagrodę!</p>
+      <p class="muted">{t('child_piggy.no_goals', { points: piggy?.minGoal ?? 30 })}</p>
     {/if}
     <div class="choices">
       {#each choices as g (g.kind + g.id)}
@@ -219,39 +222,38 @@
         <button class="choice" class:current onclick={() => pick(g)} use:pending={{ busy: busy.is(`goal:${g.id}`), disabled: current }}>
           <PiggyGoalIcon goal={g} size={40} />
           <span class="grow name">{g.name}</span>
-          <span class="cost">{current ? 'teraz' : `${g.cost} pkt`}</span>
+          <span class="cost">{current ? t('child_piggy.goal_current') : t('child_piggy.points_value', { points: g.cost })}</span>
         </button>
       {/each}
     </div>
     <!-- Stickers are picked in the shop's albums ("Odkładaj w skarbonce" on the sticker). -->
-    <button class="btn block" onclick={toStickers}>Lub wybierz naklejkę, awatar albo ramkę</button>
+    <button class="btn block" onclick={toStickers}>{t('child_piggy.pick_sticker_button')}</button>
   </div>
 </Sheet>
 
-<Sheet bind:open={moveOpen} title={mode === 'in' ? 'Wrzuć do skarbonki' : 'Wyjmij ze skarbonki'}>
+<Sheet bind:open={moveOpen} title={t(mode === 'in' ? 'child_piggy.put_in_title' : 'child_piggy.take_out_title')}>
   <div class="stack">
     {#if mode === 'in' && piggy}
-      <p class="muted small">Masz {balance} pkt · do celu brakuje {piggy.room} pkt</p>
+      <p class="muted small">{t('child_piggy.put_in_info', { balance, missing: piggy.room })}</p>
     {:else if piggy}
-      <p class="muted small">W skarbonce: {piggy.saved} pkt. Wyjęte punkty wracają do Ciebie, a premia zmaleje.</p>
+      <p class="muted small">{t('child_piggy.take_out_info', { points: piggy.saved })}</p>
     {/if}
     <div class="amounts">
       {#each amounts as a (a)}
-        <button class="chip" aria-pressed={amount === a} onclick={() => (amount = a)}>{a === maxMove && amounts.length > 1 ? `Wszystko (${a})` : a}</button>
+        <button class="chip" aria-pressed={amount === a} onclick={() => (amount = a)}>{a === maxMove && amounts.length > 1 ? t('child_piggy.amount_all', { points: a }) : a}</button>
       {/each}
     </div>
     {#if moveError}<div class="error-box">{moveError}</div>{/if}
     <button class="btn primary block" use:pending={{ busy: busy.is('move'), disabled: amount <= 0 }} onclick={move}>
-      {mode === 'in' ? 'Wrzucam' : 'Wyjmuję'}
-      {amount} pkt
+      {t(mode === 'in' ? 'child_piggy.put_in_submit' : 'child_piggy.take_out_submit', { points: amount })}
     </button>
   </div>
 </Sheet>
 
-<Sheet bind:open={emptyOpen} title="Zabrać punkty?">
+<Sheet bind:open={emptyOpen} title={t('child_piggy.take_all_title')}>
   <div class="stack">
-    <p>Wszystkie {piggy?.saved ?? 0} pkt wrócą do Ciebie, bez premii. Potem możesz wybrać nowy cel.</p>
-    <button class="btn primary block" use:pending={busy.is('empty')} onclick={takeAll}>Zabieram punkty</button>
+    <p>{t('child_piggy.take_all_info', { points: piggy?.saved ?? 0 })}</p>
+    <button class="btn primary block" use:pending={busy.is('empty')} onclick={takeAll}>{t('child_piggy.take_all_button')}</button>
   </div>
 </Sheet>
 

@@ -1,0 +1,2429 @@
+{
+ "app.name": {
+  "text": "Missões",
+  "who": "both",
+  "max": 12,
+  "where": "App name: Android home screen icon, activity title, WebView title, large heading on the welcome screen and the About screen"
+ },
+ "welcome.tagline": {
+  "text": "missões em família",
+  "who": "both",
+  "where": "Welcome screen, subtitle under the app name (lowercase)"
+ },
+ "welcome.swapped_logged_out": {
+  "text": "A sessão da criança neste telefone terminou.",
+  "who": "both",
+  "where": "Welcome screen on a parent's phone lent to a child, when the child's session has ended; text above the return-to-parent button"
+ },
+ "welcome.kids_lead": {
+  "text": "<b>Para crianças.</b> Missões cumpridas, pontos ganhos e stickers para colecionar.",
+  "who": "child",
+  "where": "Welcome screen, paragraph above the orange button for children; the beginning is bold"
+ },
+ "welcome.kid_button": {
+  "text": "Código da mãe ou do pai",
+  "who": "child",
+  "max": 24,
+  "where": "Welcome screen, large orange button with a QR icon for the child"
+ },
+ "welcome.parents_lead": {
+  "text": "<b>Para os pais.</b> Escolha as missões e as recompensas; depois, é só aprovar.",
+  "who": "parent",
+  "where": "Welcome screen, paragraph above the buttons for parents; the beginning is bold"
+ },
+ "welcome.parent_login_button": {
+  "text": "Entrar como mãe ou pai",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, white parent login button"
+ },
+ "welcome.second_parent_button": {
+  "text": "Outro adulto? Tenho código",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, dashed-border button with a QR icon (joining as a second parent)"
+ },
+ "welcome.new_family_button": {
+  "text": "Criar uma família nova",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, link-style button below"
+ },
+ "auth.email_label": {
+  "text": "E-mail",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the email field in the login, registration, parent join and password reset forms"
+ },
+ "auth.password_label": {
+  "text": "Senha",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the password field (login, registration, parent join)"
+ },
+ "auth.password_hint": {
+  "text": "Pelo menos 8 caracteres.",
+  "who": "parent",
+  "where": "Hint under the new password field"
+ },
+ "auth.repeat_password_label": {
+  "text": "Repetir senha",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat-password field (registration, parent join)"
+ },
+ "auth.new_password_label": {
+  "text": "Nova senha",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the new password field (reset with an emailed code or a code from the admin)"
+ },
+ "auth.repeat_new_password_label": {
+  "text": "Repetir nova senha",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat new password field"
+ },
+ "auth.your_name_label": {
+  "text": "O seu nome",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the parent's name field (registration, joining as a parent)"
+ },
+ "auth.password_too_short": {
+  "text": "A senha tem de ter pelo menos 8 caracteres.",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.passwords_differ": {
+  "text": "As senhas não coincidem.",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.code_six_digits": {
+  "text": "O código tem 6 dígitos.",
+  "who": "both",
+  "where": "Red error message after entering a code of the wrong length"
+ },
+ "auth.code_input_aria": {
+  "text": "Código de 6 dígitos",
+  "who": "both",
+  "where": "aria-label of the large 6-digit code field (screen reader)"
+ },
+ "login.title": {
+  "text": "Entrada dos pais",
+  "who": "parent",
+  "max": 28,
+  "where": "Login screen heading (bar with a back button)"
+ },
+ "login.submit": {
+  "text": "Entrar",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the login form"
+ },
+ "login.forgot_button": {
+  "text": "Esqueci a senha",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the login form"
+ },
+ "login.reset_hint": {
+  "text": "O código para mudar a senha chega por e-mail. Também pode pedir ao administrador da família um código em Ajustes e escolher “Código da mãe ou do pai”.",
+  "who": "parent",
+  "where": "Small grey text under the login buttons"
+ },
+ "register.title": {
+  "text": "Família nova",
+  "who": "parent",
+  "max": 28,
+  "where": "Registration screen heading"
+ },
+ "register.intro": {
+  "text": "Vai criar a família como primeiro adulto. Depois, convide o outro adulto e as crianças com um código QR.",
+  "who": "parent",
+  "where": "Grey paragraph above the registration form"
+ },
+ "register.family_name_label": {
+  "text": "Nome da família",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the family name field"
+ },
+ "register.family_name_placeholder": {
+  "text": "ex.: Família Silva",
+  "who": "parent",
+  "where": "Placeholder of the family name field"
+ },
+ "register.parent_name_placeholder": {
+  "text": "ex.: Mãe",
+  "who": "parent",
+  "where": "Placeholder of the parent's name field"
+ },
+ "register.submit": {
+  "text": "Criar família",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the registration form"
+ },
+ "register.privacy_consent": {
+  "text": "Ao criar a família, confirma que leu a <link>política de privacidade</link>.",
+  "who": "parent",
+  "where": "Small grey text under the registration button; a fragment is a link to the privacy policy"
+ },
+ "join.too_many_attempts": {
+  "text": "Tentativas a mais com o código. Aguarde 15 minutos e tente de novo.",
+  "who": "both",
+  "where": "Red error message after too many wrong codes"
+ },
+ "join.not_invite_code": {
+  "text": "Este não é um código de convite.",
+  "who": "both",
+  "where": "Error message after scanning a foreign QR code"
+ },
+ "join.scanner_installing": {
+  "text": "O telefone ainda não tem o leitor de códigos pronto. Tente daqui a pouco ou escreva os 6 dígitos.",
+  "who": "both",
+  "where": "Error message when Google is still installing the scanner module"
+ },
+ "join.scanner_failed": {
+  "text": "Não foi possível abrir o leitor. Escreva os 6 dígitos que aparecem no telefone do adulto.",
+  "who": "both",
+  "where": "Error message when the QR scanner failed to start"
+ },
+ "join.title_reset": {
+  "text": "Nova senha",
+  "who": "parent",
+  "max": 28,
+  "where": "Join screen heading after entering a password reset code"
+ },
+ "join.title_welcome": {
+  "text": "Boas-vindas!",
+  "who": "both",
+  "max": 28,
+  "where": "Join screen heading after entering a valid invitation code"
+ },
+ "join.title_add_home": {
+  "text": "Adicionar outra casa",
+  "who": "child",
+  "max": 28,
+  "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's)"
+ },
+ "join.title_as_parent": {
+  "text": "Juntar-se como mãe ou pai",
+  "who": "parent",
+  "max": 28,
+  "where": "Heading of the screen for joining as a second parent"
+ },
+ "join.title_default": {
+  "text": "Entrar na família",
+  "who": "child",
+  "max": 28,
+  "where": "Heading of the screen for a child joining"
+ },
+ "join.intro_add_home": {
+  "text": "Vamos adicionar outra casa. Peça o código a um adulto dessa casa: Ajustes → Adicionar criança. A casa atual continua neste telefone.",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child adding a home)"
+ },
+ "join.intro_as_parent": {
+  "text": "Peça o código a um adulto que já está na família: Ajustes → Adicionar outro adulto. Aparece um código QR e 6 dígitos. Depois de inserir o código, crie a sua conta (e-mail e senha).",
+  "who": "parent",
+  "where": "Grey paragraph above the code field (second parent)"
+ },
+ "join.intro_child": {
+  "text": "A mãe ou o pai mostra o código QR e os 6 dígitos em Ajustes → Adicionar criança.",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child)"
+ },
+ "join.scan_button": {
+  "text": "Ler código QR",
+  "who": "both",
+  "max": 24,
+  "where": "Large button with a QR icon (Android app only)"
+ },
+ "join.or_type_code": {
+  "text": "ou escreva o código",
+  "who": "both",
+  "where": "Small centred text between the scan button and the code field"
+ },
+ "join.code_placeholder": {
+  "text": "000 000",
+  "who": "both",
+  "where": "Placeholder of the 6-digit code field"
+ },
+ "join.next_button": {
+  "text": "Continuar",
+  "who": "both",
+  "max": 16,
+  "where": "Button under the code field"
+ },
+ "join.family_label": {
+  "text": "Família",
+  "who": "both",
+  "max": 16,
+  "where": "Small grey caption above the family name on the card shown after entering a code"
+ },
+ "join.already_here_warning": {
+  "text": "Este telefone já está na casa “{family_name}”. Entrar de novo cria lá um perfil novo e vazio. Para manter os pontos, peça à mãe ou ao pai o código do perfil em Ajustes: “Adicionar outro dispositivo”.",
+  "who": "child",
+  "where": "Red warning box when this phone is already in that family",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "join.child_name_label": {
+  "text": "Que nome vamos usar?",
+  "who": "child",
+  "max": 28,
+  "where": "Label of the child's name field"
+ },
+ "join.child_name_hint": {
+  "text": "Só o primeiro nome ou um nome inventado, sem o nome completo.",
+  "who": "child",
+  "where": "Small hint under the child's name field"
+ },
+ "join.avatar_later": {
+  "text": "O avatar e a moldura ficam para depois, em Perfil.",
+  "who": "child",
+  "where": "Small grey text under the child's name field"
+ },
+ "join.parent_intro": {
+  "text": "Vai entrar como mãe ou pai. Para entrar, use o e-mail e a senha.",
+  "who": "parent",
+  "where": "Grey paragraph above the second parent's form"
+ },
+ "join.reconnect_intro": {
+  "text": "Olá, <b>{name}</b>! Este dispositivo vai usar o mesmo perfil. Os pontos e os stickers continuam guardados.",
+  "who": "child",
+  "where": "Paragraph after entering a device reconnect code (name in bold)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.reconnect_add_device": {
+  "text": "Nos outros dispositivos, o perfil continua aberto.",
+  "who": "child",
+  "where": "Small grey text under the greeting (adding another device)"
+ },
+ "join.reconnect_replace_device": {
+  "text": "Os outros dispositivos vão sair do perfil.",
+  "who": "child",
+  "where": "Small grey text under the greeting (moving to a new device)"
+ },
+ "join.reset_intro": {
+  "text": "Crie uma senha nova para <b>{name}</b>.",
+  "who": "parent",
+  "where": "Paragraph above the new password fields (reset code from the admin)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.submit_reset": {
+  "text": "Guardar senha",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the form (password reset)"
+ },
+ "join.submit_reconnect": {
+  "text": "Usar este dispositivo",
+  "who": "child",
+  "max": 24,
+  "where": "Main button of the form (reconnecting a device)"
+ },
+ "join.submit_join": {
+  "text": "Entrar na família",
+  "who": "both",
+  "max": 24,
+  "where": "Main button of the form (joining a family)"
+ },
+ "forgot.title": {
+  "text": "Esqueci a senha",
+  "who": "parent",
+  "max": 28,
+  "where": "Password reset screen heading"
+ },
+ "forgot.intro": {
+  "text": "Indique o e-mail da sua conta. Vamos enviar para lá um código para mudar a senha.",
+  "who": "parent",
+  "where": "Grey paragraph above the email field"
+ },
+ "forgot.send_code": {
+  "text": "Enviar código",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button (step 1)"
+ },
+ "forgot.code_sent": {
+  "text": "Se <b>{email}</b> tiver conta, vai receber daqui a pouco um código de 6 dígitos. O código é válido durante 15 minutos.",
+  "who": "parent",
+  "where": "Paragraph at the top of step 2 (the address is bold)",
+  "vars": [
+   "email"
+  ]
+ },
+ "forgot.submit": {
+  "text": "Mudar senha e entrar",
+  "who": "parent",
+  "max": 28,
+  "where": "Main button (step 2)"
+ },
+ "forgot.resend": {
+  "text": "Enviar código de novo",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the form (step 2)"
+ },
+ "forgot.sender_hint": {
+  "text": "O código vem de {sender_email}. Veja também a pasta de spam.",
+  "who": "parent",
+  "where": "Small grey text at the bottom of the screen",
+  "vars": [
+   "sender_email"
+  ]
+ },
+ "about.title": {
+  "text": "Sobre",
+  "who": "both",
+  "max": 28,
+  "where": "About screen heading"
+ },
+ "about.version": {
+  "text": "Versão {version}",
+  "who": "both",
+  "where": "Small grey text under the app name",
+  "vars": [
+   "version"
+  ]
+ },
+ "about.made_by": {
+  "text": "Criado por {studio}",
+  "who": "both",
+  "where": "Line on the About card; for parents the studio name is a link to its website, for children plain text",
+  "vars": [
+   "studio"
+  ]
+ },
+ "about.contact": {
+  "text": "E-mail: {email}",
+  "who": "parent",
+  "where": "Line with an email address (mailto link)",
+  "vars": [
+   "email"
+  ]
+ },
+ "about.support_prompt": {
+  "text": "Gostou? {support_link}",
+  "who": "parent",
+  "where": "Line with a link to support the creator (parent only)",
+  "vars": [
+   "support_link"
+  ]
+ },
+ "about.privacy_note": {
+  "text": "Não guardamos dados das crianças além do nome escolhido para cada uma.",
+  "who": "both",
+  "where": "Small grey text at the bottom of the card"
+ },
+ "about.licenses_row": {
+  "text": "Licenças e autores das imagens",
+  "who": "both",
+  "max": 32,
+  "where": "List row leading to the licences screen"
+ },
+ "about.privacy_row": {
+  "text": "Política de privacidade",
+  "who": "parent",
+  "max": 32,
+  "where": "List row with a link to the privacy policy (parent only)"
+ },
+ "licenses.title": {
+  "text": "Licenças das imagens",
+  "who": "both",
+  "max": 28,
+  "where": "Licences screen heading"
+ },
+ "licenses.intro": {
+  "text": "Todas as imagens vêm de fontes que permitem o seu uso ou foram criadas por nós. Alguns stickers, avatares e molduras são ilustrações originais criadas com ajuda de IA para a Stille Storm Studio: não representam personagens nem símbolos de desenhos animados, jogos ou filmes existentes. Eis de onde vêm:",
+  "who": "both",
+  "where": "Small grey paragraph above the list of licences"
+ },
+ "licenses.license_line": {
+  "text": "Licença: {license}",
+  "who": "both",
+  "where": "Small line in a graphics pack row",
+  "vars": [
+   "license"
+  ]
+ },
+ "licenses.private": {
+  "text": "privada (imagens próprias)",
+  "who": "both",
+  "where": "Value of the licence placeholder when the artwork is the studio's own"
+ },
+ "update.title": {
+  "text": "Atualização",
+  "who": "both",
+  "max": 28,
+  "where": "Update screen heading"
+ },
+ "update.installed_version": {
+  "text": "Versão instalada: <b>{version}</b>",
+  "who": "both",
+  "where": "First line of the update card",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.play_only": {
+  "text": "As atualizações chegam pela loja Google Play.",
+  "who": "both",
+  "where": "Grey text in the Google Play version"
+ },
+ "update.latest_version": {
+  "text": "Versão mais recente: <b>{version}</b>",
+  "who": "both",
+  "where": "Update card line (GitHub version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.retry": {
+  "text": "Tentar de novo",
+  "who": "both",
+  "max": 24,
+  "where": "Main button after a download error"
+ },
+ "update.download_install": {
+  "text": "Instalar atualização",
+  "who": "both",
+  "max": 24,
+  "where": "Main button for downloading the update"
+ },
+ "update.explain_with_size": {
+  "text": "A nova versão ({size}) chega automaticamente e o instalador abre logo a seguir. Os pontos e os stickers não se perdem.",
+  "who": "both",
+  "where": "Small grey text under the download button when the file size is known",
+  "vars": [
+   "size"
+  ]
+ },
+ "update.explain": {
+  "text": "A nova versão chega automaticamente e o instalador abre logo a seguir. Os pontos e os stickers não se perdem.",
+  "who": "both",
+  "where": "Same as above, when the size is unknown"
+ },
+ "update.downloading": {
+  "text": "Atualização: {percent}%",
+  "who": "both",
+  "where": "Text above the progress bar",
+  "vars": [
+   "percent"
+  ]
+ },
+ "update.progress_of": {
+  "text": "{done} de {total}",
+  "who": "both",
+  "where": "Small grey text under the progress bar, showing downloaded and total size",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "update.permission_title": {
+  "text": "Só mais uma autorização",
+  "who": "both",
+  "where": "Bold heading of the install-permission step"
+ },
+ "update.permission_body": {
+  "text": "O telefone vai pedir autorização para instalar as atualizações. Vamos abrir as opções do sistema: ative <b>“Permitir desta fonte”</b> e volte aqui (com a seta de voltar).",
+  "who": "both",
+  "where": "Paragraph with instructions for the install permission"
+ },
+ "update.ask_parent": {
+  "text": "Se não souber como fazer, peça ajuda à mãe ou ao pai.",
+  "who": "child",
+  "where": "Small grey text (child only)"
+ },
+ "update.open_settings": {
+  "text": "Abrir opções do sistema",
+  "who": "both",
+  "max": 24,
+  "where": "Main button that opens the Android settings"
+ },
+ "update.already_enabled": {
+  "text": "Já está ativo, instalar",
+  "who": "both",
+  "max": 28,
+  "where": "Second (ghost) button in the permission step"
+ },
+ "update.ready": {
+  "text": "Atualização recebida e verificada.",
+  "who": "both",
+  "where": "Green text after the download"
+ },
+ "update.ready_hint": {
+  "text": "Na janela do telefone, toque em “Instalar” (ou “Atualizar”).",
+  "who": "both",
+  "where": "Small grey text; refers to the buttons of the Android system installer"
+ },
+ "update.install": {
+  "text": "Instalar",
+  "who": "both",
+  "max": 24,
+  "where": "Main button to reopen the installer"
+ },
+ "update.up_to_date": {
+  "text": "Esta é a versão mais recente.",
+  "who": "both",
+  "where": "Green text when there is no update"
+ },
+ "update.no_info": {
+  "text": "Sem informações sobre uma versão mais recente.",
+  "who": "both",
+  "where": "Grey text when the server returned no release"
+ },
+ "err.network": {
+  "text": "Sem internet. Tente daqui a pouco.",
+  "who": "both",
+  "where": "API error message (code \"network\") in a red box or toast"
+ },
+ "err.server_error": {
+  "text": "Algo falhou do nosso lado. Tente de novo.",
+  "who": "both",
+  "where": "API error message (code \"server_error\") in a red box or toast"
+ },
+ "err.unauthorized": {
+  "text": "A sessão terminou. Entre de novo.",
+  "who": "both",
+  "where": "API error message (code \"unauthorized\") in a red box or toast"
+ },
+ "err.forbidden": {
+  "text": "Sem permissão para fazer isto.",
+  "who": "both",
+  "where": "API error message (code \"forbidden\") in a red box or toast"
+ },
+ "err.parent_only": {
+  "text": "Só a mãe ou o pai pode fazer isto.",
+  "who": "parent",
+  "where": "API error message (code \"parent_only\") in a red box or toast"
+ },
+ "err.child_only": {
+  "text": "Só uma criança pode fazer isto.",
+  "who": "parent",
+  "where": "API error message (code \"child_only\") in a red box or toast"
+ },
+ "err.not_found": {
+  "text": "Não encontrado.",
+  "who": "both",
+  "where": "API error message (code \"not_found\") in a red box or toast"
+ },
+ "err.invalid_input": {
+  "text": "Verifique se todos os campos estão bem preenchidos.",
+  "who": "both",
+  "where": "API error message (code \"invalid_input\") in a red box or toast"
+ },
+ "err.invalid_json": {
+  "text": "Dados inválidos.",
+  "who": "both",
+  "where": "API error message (code \"invalid_json\") in a red box or toast"
+ },
+ "err.too_many_attempts": {
+  "text": "Tentativas a mais. Aguarde 15 minutos e tente de novo.",
+  "who": "both",
+  "where": "API error message (code \"too_many_attempts\") in a red box or toast"
+ },
+ "err.invalid_credentials": {
+  "text": "E-mail ou senha incorretos.",
+  "who": "parent",
+  "where": "API error message (code \"invalid_credentials\") in a red box or toast"
+ },
+ "err.email_taken": {
+  "text": "Este e-mail já tem uma conta.",
+  "who": "parent",
+  "where": "API error message (code \"email_taken\") in a red box or toast"
+ },
+ "err.wrong_password": {
+  "text": "A senha atual está incorreta.",
+  "who": "parent",
+  "where": "API error message (code \"wrong_password\") in a red box or toast"
+ },
+ "err.reset_code_invalid": {
+  "text": "O código está errado, expirou ou já foi usado. Peça um código novo.",
+  "who": "parent",
+  "where": "API error message (code \"reset_code_invalid\") in a red box or toast"
+ },
+ "err.invite_invalid": {
+  "text": "O código não funciona — pode ter expirado. Peça um código novo à mãe ou ao pai e tente de novo.",
+  "who": "both",
+  "where": "API error message (code \"invite_invalid\") in a red box or toast"
+ },
+ "err.invite_expired": {
+  "text": "Este código expirou ou já foi usado — peça um código novo à mãe ou ao pai.",
+  "who": "both",
+  "where": "API error message (code \"invite_expired\") in a red box or toast"
+ },
+ "err.name_required": {
+  "text": "Escreva um nome.",
+  "who": "both",
+  "where": "API error message (code \"name_required\") in a red box or toast"
+ },
+ "err.email_password_required": {
+  "text": "Escreva o e-mail e a senha.",
+  "who": "parent",
+  "where": "API error message (code \"email_password_required\") in a red box or toast"
+ },
+ "err.password_required": {
+  "text": "Escreva a nova senha.",
+  "who": "parent",
+  "where": "API error message (code \"password_required\") in a red box or toast"
+ },
+ "err.token_or_code": {
+  "text": "Leia o código QR ou escreva os 6 dígitos.",
+  "who": "both",
+  "where": "API error message (code \"token_or_code\") in a red box or toast"
+ },
+ "err.role_mismatch": {
+  "text": "Não é possível criar este convite.",
+  "who": "parent",
+  "where": "API error message (code \"role_mismatch\") in a red box or toast"
+ },
+ "err.member_not_found": {
+  "text": "Esta pessoa não foi encontrada.",
+  "who": "parent",
+  "where": "API error message (code \"member_not_found\") in a red box or toast"
+ },
+ "err.last_parent": {
+  "text": "A família precisa de pelo menos um adulto.",
+  "who": "parent",
+  "where": "API error message (code \"last_parent\") in a red box or toast"
+ },
+ "err.admin_only": {
+  "text": "Só o administrador da família pode fazer isto.",
+  "who": "parent",
+  "where": "API error message (code \"admin_only\") in a red box or toast"
+ },
+ "err.admin_cannot_be_removed": {
+  "text": "O administrador da família não pode ser removido.",
+  "who": "parent",
+  "where": "API error message (code \"admin_cannot_be_removed\") in a red box or toast"
+ },
+ "err.admin_must_delete_family": {
+  "text": "Primeiro, o administrador passa a função a outro adulto ou apaga a família inteira.",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_delete_family\") in a red box or toast"
+ },
+ "err.admin_must_be_adult": {
+  "text": "Só um adulto da família pode ser administrador.",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_be_adult\") in a red box or toast"
+ },
+ "err.already_admin": {
+  "text": "Esta pessoa já tem a função de administrador.",
+  "who": "parent",
+  "where": "API error message (code \"already_admin\") in a red box or toast"
+ },
+ "err.child_photo_not_allowed": {
+  "text": "As crianças escolhem um avatar em vez de uma foto.",
+  "who": "child",
+  "where": "API error message (code \"child_photo_not_allowed\") in a red box or toast"
+ },
+ "err.unsupported_image_type": {
+  "text": "Este formato de foto não funciona aqui.",
+  "who": "both",
+  "where": "API error message (code \"unsupported_image_type\") in a red box or toast"
+ },
+ "err.empty_image": {
+  "text": "A foto está vazia.",
+  "who": "both",
+  "where": "API error message (code \"empty_image\") in a red box or toast"
+ },
+ "err.image_too_large": {
+  "text": "A foto é grande demais.",
+  "who": "both",
+  "where": "API error message (code \"image_too_large\") in a red box or toast"
+ },
+ "err.item_not_owned": {
+  "text": "Isto ainda não está na coleção.",
+  "who": "child",
+  "where": "API error message (code \"item_not_owned\") in a red box or toast"
+ },
+ "err.album_not_found": {
+  "text": "Este álbum já não existe.",
+  "who": "child",
+  "where": "API error message (code \"album_not_found\") in a red box or toast"
+ },
+ "err.bad_signature": {
+  "text": "Este link expirou.",
+  "who": "both",
+  "where": "API error message (code \"bad_signature\") in a red box or toast"
+ },
+ "err.invalid_recurrence": {
+  "text": "Verifique as opções de repetição.",
+  "who": "parent",
+  "where": "API error message (code \"invalid_recurrence\") in a red box or toast"
+ },
+ "err.assignee_not_child": {
+  "text": "Só é possível dar missões às crianças da família.",
+  "who": "parent",
+  "where": "API error message (code \"assignee_not_child\") in a red box or toast"
+ },
+ "err.task_not_found": {
+  "text": "Esta missão já não existe.",
+  "who": "both",
+  "where": "API error message (code \"task_not_found\") in a red box or toast"
+ },
+ "err.task_has_history": {
+  "text": "Esta missão já foi cumprida, por isso não pode ser alterada. Pode dar a mesma missão para um novo dia.",
+  "who": "parent",
+  "where": "API error message (code \"task_has_history\") in a red box or toast"
+ },
+ "err.task_ended": {
+  "text": "Esta missão já terminou.",
+  "who": "parent",
+  "where": "API error message (code \"task_ended\") in a red box or toast"
+ },
+ "err.not_one_off": {
+  "text": "Só missões sem repetição podem ser dadas de novo.",
+  "who": "parent",
+  "where": "API error message (code \"not_one_off\") in a red box or toast"
+ },
+ "err.occurrence_not_found": {
+  "text": "Esta missão já não existe.",
+  "who": "both",
+  "where": "API error message (code \"occurrence_not_found\") in a red box or toast"
+ },
+ "err.template_not_found": {
+  "text": "Esta missão já não está na lista de missões.",
+  "who": "parent",
+  "where": "API error message (code \"template_not_found\") in a red box or toast"
+ },
+ "err.not_recurring": {
+  "text": "Esta missão não se repete.",
+  "who": "parent",
+  "where": "API error message (code \"not_recurring\") in a red box or toast"
+ },
+ "err.past_day": {
+  "text": "Um dia que já passou não pode ser alterado. Escolha hoje ou um dia seguinte.",
+  "who": "parent",
+  "where": "API error message (code \"past_day\") in a red box or toast"
+ },
+ "err.not_assigned": {
+  "text": "Esta missão é de outra criança.",
+  "who": "child",
+  "where": "API error message (code \"not_assigned\") in a red box or toast"
+ },
+ "err.not_reportable": {
+  "text": "Esta missão não pode ser marcada agora.",
+  "who": "child",
+  "where": "API error message (code \"not_reportable\") in a red box or toast"
+ },
+ "err.future_task": {
+  "text": "Esta missão é para outro dia. Só as missões de hoje e as atrasadas podem ser marcadas.",
+  "who": "child",
+  "where": "API error message (code \"future_task\") in a red box or toast"
+ },
+ "err.already_reported": {
+  "text": "Esta missão já foi marcada.",
+  "who": "child",
+  "where": "API error message (code \"already_reported\") in a red box or toast"
+ },
+ "err.move_to_today": {
+  "text": "Para contar com atraso, a missão tem de passar para hoje.",
+  "who": "child",
+  "where": "API error message (code \"move_to_today\") in a red box or toast"
+ },
+ "err.move_to_today_future": {
+  "text": "Para contar, esta missão tem de passar para hoje.",
+  "who": "child",
+  "where": "API error message (code \"move_to_today_future\") in a red box or toast"
+ },
+ "err.date_in_past": {
+  "text": "Não é possível adicionar missões a um dia que já passou. Adicione para hoje.",
+  "who": "parent",
+  "where": "API error message (code \"date_in_past\") in a red box or toast"
+ },
+ "err.points_too_high": {
+  "text": "No máximo, os pontos da missão.",
+  "who": "parent",
+  "where": "API error message (code \"points_too_high\") in a red box or toast"
+ },
+ "err.already_done": {
+  "text": "Esta missão já foi cumprida.",
+  "who": "both",
+  "where": "API error message (code \"already_done\") in a red box or toast"
+ },
+ "err.not_pending": {
+  "text": "Esta missão já foi verificada.",
+  "who": "parent",
+  "where": "API error message (code \"not_pending\") in a red box or toast"
+ },
+ "err.insufficient_points": {
+  "text": "Ainda faltam pontos.",
+  "who": "child",
+  "where": "API error message (code \"insufficient_points\") in a red box or toast"
+ },
+ "err.already_owned": {
+  "text": "Isto já está na coleção.",
+  "who": "child",
+  "where": "API error message (code \"already_owned\") in a red box or toast"
+ },
+ "err.not_for_sale": {
+  "text": "Isto não está na loja.",
+  "who": "child",
+  "where": "API error message (code \"not_for_sale\") in a red box or toast"
+ },
+ "err.reward_inactive": {
+  "text": "Esta recompensa não está disponível agora.",
+  "who": "child",
+  "where": "API error message (code \"reward_inactive\") in a red box or toast"
+ },
+ "err.goal_not_found": {
+  "text": "Esta recompensa não existe.",
+  "who": "child",
+  "where": "API error message (code \"goal_not_found\") in a red box or toast"
+ },
+ "err.goal_unavailable": {
+  "text": "Esta recompensa já não está na loja. Escolha um novo objetivo ou tire os pontos.",
+  "who": "child",
+  "where": "API error message (code \"goal_unavailable\") in a red box or toast"
+ },
+ "err.goal_too_small": {
+  "text": "O objetivo do cofrinho tem de custar pelo menos 30 pontos.",
+  "who": "child",
+  "where": "API error message (code \"goal_too_small\") in a red box or toast"
+ },
+ "err.no_goal": {
+  "text": "Primeiro, escolha um objetivo para o cofrinho.",
+  "who": "child",
+  "where": "API error message (code \"no_goal\") in a red box or toast"
+ },
+ "err.piggy_full": {
+  "text": "Não cabe tanto: o cofrinho já tem quase tudo o que é preciso.",
+  "who": "child",
+  "where": "API error message (code \"piggy_full\") in a red box or toast"
+ },
+ "err.not_enough_saved": {
+  "text": "O cofrinho não tem tantos pontos.",
+  "who": "child",
+  "where": "API error message (code \"not_enough_saved\") in a red box or toast"
+ },
+ "err.goal_not_reached": {
+  "text": "Ainda faltam pontos. Só mais um pouco!",
+  "who": "child",
+  "where": "API error message (code \"goal_not_reached\") in a red box or toast"
+ },
+ "err.piggy_changed": {
+  "text": "O cofrinho mudou. Tente outra vez.",
+  "who": "child",
+  "where": "API error message (code \"piggy_changed\") in a red box or toast"
+ },
+ "err.pack_builtin": {
+  "text": "Um pacote incluído não pode ser editado, só desativado.",
+  "who": "parent",
+  "where": "API error message (code \"pack_builtin\") in a red box or toast"
+ },
+ "err.feature_disabled": {
+  "text": "Esta função não está disponível na versão gratuita.",
+  "who": "parent",
+  "where": "API error message (code \"feature_disabled\") in a red box or toast"
+ },
+ "err.conflict": {
+  "text": "Isto já foi guardado.",
+  "who": "both",
+  "where": "API error message (code \"conflict\") in a red box or toast"
+ },
+ "err.generic": {
+  "text": "Ocorreu um erro.",
+  "who": "both",
+  "where": "API error message with an unknown code (when the server gave no text)"
+ },
+ "err.unexpected": {
+  "text": "Ocorreu um erro inesperado.",
+  "who": "both",
+  "where": "Error message not related to the API"
+ },
+ "updater_err.network": {
+  "text": "Não foi possível obter a atualização. Verifique a internet e tente de novo.",
+  "who": "both",
+  "where": "Update download/install error (native code \"network\"), red box on the update screen"
+ },
+ "updater_err.size_mismatch": {
+  "text": "A atualização chegou incompleta. Tente de novo.",
+  "who": "both",
+  "where": "Update download/install error (native code \"size_mismatch\"), red box on the update screen"
+ },
+ "updater_err.checksum_mismatch": {
+  "text": "A atualização chegou danificada. Tente de novo.",
+  "who": "both",
+  "where": "Update download/install error (native code \"checksum_mismatch\"), red box on the update screen"
+ },
+ "updater_err.wrong_package": {
+  "text": "O que foi recebido não é uma atualização válida.",
+  "who": "both",
+  "where": "Update download/install error (native code \"wrong_package\"), red box on the update screen"
+ },
+ "updater_err.install_failed": {
+  "text": "Não foi possível abrir o instalador. Tente de novo.",
+  "who": "both",
+  "where": "Update download/install error (native code \"install_failed\"), red box on the update screen"
+ },
+ "updater_err.no_file": {
+  "text": "Primeiro, toque em “Instalar atualização”.",
+  "who": "both",
+  "where": "Update download/install error (native code \"no_file\"), red box on the update screen"
+ },
+ "updater_err.busy": {
+  "text": "A atualização já está a caminho.",
+  "who": "both",
+  "where": "Update download/install error (native code \"busy\"), red box on the update screen"
+ },
+ "updater_err.unknown": {
+  "text": "Algo falhou na atualização. Tente de novo.",
+  "who": "both",
+  "where": "Update error with an unknown code"
+ },
+ "fmt.parent_acc_mama": {
+  "text": "a mãe",
+  "who": "child",
+  "where": "Accusative form for the \"waiting for ...\" sentence (components), when the only parent is called by a mother-type name"
+ },
+ "fmt.parent_acc_tata": {
+  "text": "o pai",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when the only parent is called by a father-type name"
+ },
+ "fmt.parent_acc_both": {
+  "text": "a mãe ou o pai",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when both a mother and a father exist"
+ },
+ "fmt.parent_acc_generic": {
+  "text": "um adulto",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\" in all other cases"
+ },
+ "fmt.points": {
+  "plural": {
+   "one": "{count} ponto",
+   "many": "{count} pontos",
+   "other": "{count} pontos"
+  },
+  "who": "both",
+  "where": "Number of points, used in many places (points())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.devices": {
+  "plural": {
+   "one": "{count} dispositivo",
+   "many": "{count} dispositivos",
+   "other": "{count} dispositivos"
+  },
+  "who": "parent",
+  "where": "Status of a child's devices in parent's Settings (devices())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.no_device": {
+  "text": "Sem telefone",
+  "who": "parent",
+  "max": 20,
+  "where": "Status of a child without a device in parent's Settings (deviceStatus)"
+ },
+ "fmt.streak_hint": {
+  "plural": {
+   "one": "Hoje ainda falta {count} missão. Com ela, a sequência cresce!",
+   "many": "Hoje ainda faltam {count} missões. Com elas, a sequência cresce!",
+   "other": "Hoje ainda faltam {count} missões. Com elas, a sequência cresce!"
+  },
+  "who": "child",
+  "where": "Text under the streak counter when missions remain today (streakHint)",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.days": {
+  "plural": {
+   "one": "{count} dia",
+   "many": "{count} dias",
+   "other": "{count} dias"
+  },
+  "who": "both",
+  "where": "Number of days, e.g. streak length (days())",
+  "vars": [
+   "count"
+  ]
+ },
+ "templates.name_list": {
+  "text": "{names_but_last} e {last_name}",
+  "who": "parent",
+  "where": "List of children's names joined with a conjunction (nameList), in the statuses of the missions menu and the piggy bank",
+  "vars": [
+   "names_but_last",
+   "last_name"
+  ]
+ },
+ "templates.badge_running": {
+  "text": "Ativa para: {names}",
+  "who": "parent",
+  "where": "Short status under a missions menu item: the recurring mission is running for the children",
+  "vars": [
+   "names"
+  ]
+ },
+ "templates.badge_assigned_names": {
+  "text": "Marcada para {when}: {names}",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day to the children",
+  "vars": [
+   "when",
+   "names"
+  ]
+ },
+ "templates.badge_assigned": {
+  "text": "Marcada para {when}",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day (without names)",
+  "vars": [
+   "when"
+  ]
+ },
+ "templates.badge_not_assigned": {
+  "text": "Não ativa",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a recurring menu item that is not running"
+ },
+ "templates.badge_never": {
+  "text": "Ainda não usada",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a menu item that was never assigned"
+ },
+ "push.channel_name": {
+  "text": "Missões e recompensas",
+  "who": "both",
+  "max": 40,
+  "where": "Name of the notification channel in Android system settings"
+ },
+ "push.channel_description": {
+  "text": "Missões novas, aprovações, lembretes",
+  "who": "both",
+  "where": "Description of the notification channel in Android system settings"
+ },
+ "push.fallback_title": {
+  "text": "Notificação",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner when a push notification has no title"
+ },
+ "update_notice.title": {
+  "text": "Nova versão disponível",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner about an available update"
+ },
+ "update_notice.body": {
+  "text": "A versão {version} está pronta. Toque para instalar.",
+  "who": "both",
+  "where": "Body of the update banner (tapping opens the update screen)",
+  "vars": [
+   "version"
+  ]
+ },
+ "pack_reason.first_task": {
+  "text": "Pela primeira missão do dia!",
+  "who": "child",
+  "where": "Caption when opening a sticker pack: what it was earned for"
+ },
+ "pack_reason.bonus_task": {
+  "text": "Um extra pela missão!",
+  "who": "child",
+  "where": "Caption when opening a sticker pack"
+ },
+ "pack_reason.streak_days": {
+  "text": "Pacote pela sequência de {days} dias!",
+  "who": "child",
+  "where": "Caption when opening a pack earned for a streak",
+  "vars": [
+   "days"
+  ]
+ },
+ "pack_reason.streak": {
+  "text": "Pacote pela sequência!",
+  "who": "child",
+  "where": "Caption of a streak pack without the number of days"
+ },
+ "pack_reason.shop": {
+  "text": "Trocado na loja",
+  "who": "child",
+  "where": "Caption of a pack bought in the shop"
+ },
+ "pack_reason.piggy": {
+  "text": "Do cofrinho!",
+  "who": "child",
+  "where": "Caption of a pack from the piggy bank"
+ },
+ "piggy.saver_item": {
+  "text": "{name} ({saved}/{cost} pts)",
+  "who": "parent",
+  "where": "Item in the list of children saving up for a reward (in piggy.savers_note)",
+  "vars": [
+   "name",
+   "saved",
+   "cost"
+  ]
+ },
+ "piggy.savers_note": {
+  "plural": {
+   "one": "{names} guarda pontos no cofrinho para esta recompensa.",
+   "many": "{names} guardam pontos nos cofrinhos para esta recompensa.",
+   "other": "{names} guardam pontos nos cofrinhos para esta recompensa."
+  },
+  "who": "parent",
+  "where": "Parent's warning when editing a reward that children are saving up for",
+  "vars": [
+   "count",
+   "names"
+  ]
+ },
+ "album.complete": {
+  "text": "Completo!",
+  "who": "child",
+  "max": 20,
+  "where": "Text under the album progress bar when everything is collected"
+ },
+ "album.to_go": {
+  "plural": {
+   "one": "Falta {count} para completar!",
+   "many": "Faltam {count} para completar!",
+   "other": "Faltam {count} para completar!"
+  },
+  "who": "child",
+  "where": "Text under the album progress bar",
+  "vars": [
+   "count"
+  ]
+ },
+ "rarity.common": {
+  "text": "Comum",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "rarity.rare": {
+  "text": "Raro",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "rarity.legendary": {
+  "text": "Lendário",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "item_kind.sticker": {
+  "text": "Sticker",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "item_kind.avatar": {
+  "text": "Avatar",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "item_kind.frame": {
+  "text": "Moldura",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "pending.busy_label": {
+  "text": "Um momento…",
+  "who": "both",
+  "where": "Hidden screen-reader text in a button while sending is in progress (a duck instead of the label)"
+ },
+ "support.label": {
+  "text": "Apoie com um café",
+  "who": "parent",
+  "where": "Text of the tip link for the creator (About, parent's Settings)"
+ },
+ "unlock.reason": {
+  "text": "Voltar à conta de adulto",
+  "who": "parent",
+  "where": "System unlock dialog (fingerprint/face/PIN) when a parent returns from child mode: description"
+ },
+ "unlock.cancel": {
+  "text": "Cancelar",
+  "who": "parent",
+  "max": 16,
+  "where": "Cancel button in the system unlock dialog"
+ },
+ "unlock.android_title": {
+  "text": "Voltar à conta de adulto",
+  "who": "parent",
+  "max": 32,
+  "where": "Title of the Android system biometric dialog"
+ },
+ "unlock.android_subtitle": {
+  "text": "Desbloqueie como no telefone",
+  "who": "parent",
+  "max": 40,
+  "where": "Subtitle of the Android system biometric dialog"
+ },
+ "done_label.m": {
+  "text": "Consegui!",
+  "who": "child",
+  "max": 14,
+  "where": "Large \"done\" button on the child's mission card (masculine form, default)"
+ },
+ "done_label.f": {
+  "text": "Consegui!",
+  "who": "child",
+  "max": 14,
+  "where": "Large \"done\" button (feminine form)"
+ },
+ "task_icon.group_home": {
+  "text": "Casa",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_kitchen": {
+  "text": "Cozinha",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_hygiene": {
+  "text": "Higiene",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_clothes": {
+  "text": "Roupa",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_school": {
+  "text": "Escola",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_hobbies": {
+  "text": "Passatempos",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_sport": {
+  "text": "Movimento",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_pets": {
+  "text": "Animais",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_nature": {
+  "text": "Natureza",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_other": {
+  "text": "Outros",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_rewards": {
+  "text": "Recompensas",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.broom": {
+  "text": "Varrer",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"broom\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.bucket": {
+  "text": "Lavar o chão",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"bucket\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.sponge": {
+  "text": "Lavar a louça",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"sponge\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.plate": {
+  "text": "Pôr a mesa",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"plate\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.bed": {
+  "text": "Fazer a cama",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"bed\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.basket": {
+  "text": "Lavar roupa",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"basket\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.trash": {
+  "text": "Lixo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"trash\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.recycle": {
+  "text": "Separar o lixo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"recycle\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.window": {
+  "text": "Janelas",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"window\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.couch": {
+  "text": "Sala",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"couch\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.toilet": {
+  "text": "WC",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"toilet\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.paper": {
+  "text": "Papel",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"paper\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.toolbox": {
+  "text": "Consertos",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.house": {
+  "text": "Casa",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.cart": {
+  "text": "Compras",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.package": {
+  "text": "Arrumação",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.teddy": {
+  "text": "Brinquedos",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.puzzle": {
+  "text": "Organizar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.cooking": {
+  "text": "Cozinhar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.pot": {
+  "text": "Almoço",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.bread": {
+  "text": "Lanche",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.salad": {
+  "text": "Legumes",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.apple": {
+  "text": "Fruta",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.carrot": {
+  "text": "Cenoura",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.milk": {
+  "text": "Beber água",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.tea": {
+  "text": "Chá",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.knife": {
+  "text": "Cortar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.toothbrush": {
+  "text": "Escovar os dentes",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.tooth": {
+  "text": "Dentes",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.shower": {
+  "text": "Banho",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.bath": {
+  "text": "Banheira",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.soap": {
+  "text": "Lavar as mãos",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.lotion": {
+  "text": "Creme",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.pill": {
+  "text": "Remédio",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.tshirt": {
+  "text": "Vestir-se",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.socks": {
+  "text": "Meias",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.jeans": {
+  "text": "Calças",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.coat": {
+  "text": "Casaco",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.sneaker": {
+  "text": "Sapatos",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.cap": {
+  "text": "Boné",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.books": {
+  "text": "Estudar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.book": {
+  "text": "Leitura",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.pencil": {
+  "text": "Escrita",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.notebook": {
+  "text": "Caderno",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.backpack": {
+  "text": "Mochila",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.abacus": {
+  "text": "Matemática",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.ruler": {
+  "text": "Régua",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.globe": {
+  "text": "Geografia",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.testtube": {
+  "text": "Ciências",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.laptop": {
+  "text": "Computador",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.memo": {
+  "text": "Anotações",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.palette": {
+  "text": "Desenhar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.crayon": {
+  "text": "Colorir",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.paintbrush": {
+  "text": "Pintar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.scissors": {
+  "text": "Recortes",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.piano": {
+  "text": "Piano",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.guitar": {
+  "text": "Guitarra",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.violin": {
+  "text": "Violino",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.drum": {
+  "text": "Bateria",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.microphone": {
+  "text": "Cantar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.chess": {
+  "text": "Xadrez",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.yarn": {
+  "text": "Trabalhos manuais",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.soccer": {
+  "text": "Futebol",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.basketball": {
+  "text": "Basquetebol",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.bicycle": {
+  "text": "Bicicleta",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.skate": {
+  "text": "Patins",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.kite": {
+  "text": "Ao ar livre",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.goggles": {
+  "text": "Piscina",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.hike": {
+  "text": "Caminhada",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.dog": {
+  "text": "Cão",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.cat": {
+  "text": "Gato",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.hamster": {
+  "text": "Hamster",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.rabbit": {
+  "text": "Coelho",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.fish": {
+  "text": "Peixes",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.bird": {
+  "text": "Passarinho",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.bone": {
+  "text": "Dar de comer",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.paws": {
+  "text": "Passear o cão",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.plant": {
+  "text": "Flores",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.seedling": {
+  "text": "Jardim",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.leaves": {
+  "text": "Folhas",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.snow": {
+  "text": "Tirar a neve",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.droplet": {
+  "text": "Regar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.tree": {
+  "text": "Floresta",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.alarm": {
+  "text": "Acordar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.hourglass": {
+  "text": "Tempo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.bulb": {
+  "text": "Ideia",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.gift": {
+  "text": "Presente",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.hug": {
+  "text": "Ajudar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.phone": {
+  "text": "Telefone",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.star": {
+  "text": "Estrela",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.sparkles": {
+  "text": "Algo divertido",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.party": {
+  "text": "Festa",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.rocket": {
+  "text": "Desafio",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.game": {
+  "text": "Jogar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.icecream": {
+  "text": "Sobremesa",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.pizza": {
+  "text": "Pizza",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.movie": {
+  "text": "Filme",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.popcorn": {
+  "text": "Cinema",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.ticket": {
+  "text": "Sair juntos",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.money": {
+  "text": "Mesada",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.coin": {
+  "text": "Moeda",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.mobile": {
+  "text": "Telefone",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.tv": {
+  "text": "Desenhos animados",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.balloon": {
+  "text": "Diversão",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.donut": {
+  "text": "Doce",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.candy": {
+  "text": "Guloseima",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.rollercoaster": {
+  "text": "Parque de diversões",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.camping": {
+  "text": "Acampar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.toy": {
+  "text": "Brinquedo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.bookgift": {
+  "text": "Livro",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.burger": {
+  "text": "Hambúrguer",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.bubbletea": {
+  "text": "Bubble tea",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.crown": {
+  "text": "Escolher a refeição",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.latenight": {
+  "text": "Deitar mais tarde",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.dogwalk": {
+  "text": "Passear com o cão",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.art": {
+  "text": "Atividade artística",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.ferris": {
+  "text": "Excursão",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.music": {
+  "text": "Música",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.match": {
+  "text": "Ver um jogo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "theme.kawaii.title": {
+  "text": "Kawaii pastel",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.kawaii.done_label": {
+  "text": "Consegui!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.manga.title": {
+  "text": "Manga shonen",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.manga.done_label": {
+  "text": "Missão feita!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.pixel.title": {
+  "text": "RPG em pixel art",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.pixel.done_label": {
+  "text": "COMPLETO",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.neon.title": {
+  "text": "Mecha neon",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.neon.done_label": {
+  "text": "CONCLUÍDO",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.forest.title": {
+  "text": "Floresta acolhedora",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.forest.done_label": {
+  "text": "Feito",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.magical.title": {
+  "text": "Menina mágica (magical girl)",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.magical.done_label": {
+  "text": "Magia feita!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.shoujo.title": {
+  "text": "Manga shoujo",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.shoujo.done_label": {
+  "text": "Feito",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.notebook.title": {
+  "text": "Caderno da escola",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.notebook.done_label": {
+  "text": "Feito!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.guild.title": {
+  "text": "Guilda isekai",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.guild.done_label": {
+  "text": "Cumprido",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ink.title": {
+  "text": "Ninjas e tinta",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ink.done_label": {
+  "text": "Concluído",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.retro90.title": {
+  "text": "Anime clássico dos anos 90",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.retro90.done_label": {
+  "text": "Pronto!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.space.title": {
+  "text": "Ópera espacial",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.space.done_label": {
+  "text": "Concluído",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.sport.title": {
+  "text": "Anime de competição",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.sport.done_label": {
+  "text": "Vitória!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.monsters.title": {
+  "text": "Monstrinhos colecionáveis",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.monsters.done_label": {
+  "text": "Hora de comer!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ghosts.title": {
+  "text": "Fantasminhas de arrepiar",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ghosts.done_label": {
+  "text": "Xô, fantasma!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.idols.title": {
+  "text": "Ídolos pop no palco",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.idols.done_label": {
+  "text": "Arrasei!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.lanterns.title": {
+  "text": "Festival das lanternas",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.lanterns.done_label": {
+  "text": "Luz acesa!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.waves.title": {
+  "text": "Ondas e xilogravura",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.waves.done_label": {
+  "text": "Feito",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.detective.title": {
+  "text": "Pequena detetive",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.detective.done_label": {
+  "text": "RESOLVIDO",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.bento.title": {
+  "text": "Café e bento",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.bento.done_label": {
+  "text": "Servido!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ducks.title": {
+  "text": "Patos e gansos",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ducks.done_label": {
+  "text": "Quá-quá!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.capybara.title": {
+  "text": "Capivara zen",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.capybara.done_label": {
+  "text": "Feito",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.axolotl.title": {
+  "text": "Axolote e sapinhos",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.axolotl.done_label": {
+  "text": "Splash!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.comic.title": {
+  "text": "Comics pop art",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.comic.done_label": {
+  "text": "BAM!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.minimal.title": {
+  "text": "Minimalista para adolescentes",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.minimal.done_label": {
+  "text": "Feito",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.neutral.title": {
+  "text": "Padrão",
+  "who": "parent",
+  "max": 30,
+  "where": "Name of the default adults' theme in the theme list"
+ },
+ "theme.neutral.done_label": {
+  "text": "Aprovar",
+  "who": "parent",
+  "max": 14,
+  "where": "Button text in the default adults' theme"
+ },
+ "core.recurrence_once": {
+  "text": "Só uma vez",
+  "who": "parent",
+  "max": 24,
+  "where": "Recurrence description in the parent's mission list (describeRecurrence)"
+ },
+ "core.recurrence_daily": {
+  "text": "Todos os dias",
+  "who": "parent",
+  "max": 24,
+  "where": "Recurrence description: every day (also weekly with all 7 days)"
+ },
+ "core.recurrence_weekly": {
+  "text": "Todas as semanas: {days}",
+  "who": "parent",
+  "where": "Recurrence description: selected weekdays",
+  "vars": [
+   "days"
+  ]
+ },
+ "core.recurrence_every_n_weeks": {
+  "text": "A cada {interval} semanas: {days}",
+  "who": "parent",
+  "where": "Recurrence description: every N weeks on selected weekdays",
+  "vars": [
+   "interval",
+   "days"
+  ]
+ },
+ "core.recurrence_monthly_late": {
+  "text": "Todos os meses, dia {day} (ou o último dia)",
+  "who": "parent",
+  "where": "Monthly recurrence description for days 29-31",
+  "vars": [
+   "day"
+  ]
+ },
+ "core.recurrence_monthly": {
+  "text": "Todos os meses, dia {day}",
+  "who": "parent",
+  "where": "Monthly recurrence description",
+  "vars": [
+   "day"
+  ]
+ }
+}

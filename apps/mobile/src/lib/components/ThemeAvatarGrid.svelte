@@ -1,6 +1,8 @@
 <script lang="ts">
   import type { ItemDto } from '@choreapp/shared';
   import type { Snippet } from 'svelte';
+  import { itemAlbum, itemName } from '../catalogNames.js';
+  import { t } from '../i18n.svelte.js';
   import { groupThemeAvatars } from '../themeAvatars.js';
 
   /**
@@ -28,7 +30,7 @@
 {#snippet grid(items: ItemDto[])}
   <div class="grid">
     {#each items as a (a.id)}
-      <button class="pick" aria-pressed={selectedId === a.id} aria-label={`${a.album}: ${a.name}`} onclick={() => onpick(a)}>
+      <button class="pick" aria-pressed={selectedId === a.id} aria-label={t('theme_avatar_grid.item_aria', { album: itemAlbum(a), name: itemName(a) })} onclick={() => onpick(a)}>
         <img src={a.imageUrl} alt="" width="64" height="64" loading="lazy" decoding="async" />
       </button>
     {/each}
@@ -36,12 +38,12 @@
 {/snippet}
 
 {#if groups.own.length}
-  <h3 class="section-title">Twój motyw</h3>
+  <h3 class="section-title">{t('theme_avatar_grid.own_theme')}</h3>
   {@render grid(groups.own)}
 {/if}
 {@render children?.()}
 {#if groups.others.length}
-  <h3 class="section-title">{groups.own.length ? 'Inne motywy' : 'Awatary motywów'}</h3>
+  <h3 class="section-title">{groups.own.length ? t('theme_avatar_grid.other_themes') : t('theme_avatar_grid.theme_avatars')}</h3>
 {/if}
 {#each groups.others as g (g.theme)}
   <h4 class="theme-title muted">{g.title}</h4>

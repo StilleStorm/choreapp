@@ -1,0 +1,1269 @@
+{
+ "album_book.aria_label": {
+  "text": "{label}{album}: {owned}/{total}",
+  "who": "child",
+  "where": "Child's profile, album shelf and favourite album next to the avatar: aria-label of the album book (screen reader)",
+  "vars": [
+   "label",
+   "album",
+   "owned",
+   "total"
+  ]
+ },
+ "album_book.aria_new_suffix": {
+  "text": ", uusia tarroja",
+  "who": "child",
+  "where": "Addition to the album aria-label when there are new stickers"
+ },
+ "album_book.new_badge": {
+  "text": "Uutta!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's profile, badge on the album cover with new stickers"
+ },
+ "avatar_picker.load_error": {
+  "text": "Kuvan lataaminen ei onnistunut.",
+  "who": "parent",
+  "where": "Parent's Settings, error message under the profile photo picker"
+ },
+ "avatar_picker.choose_photo_aria": {
+  "text": "Valitse kuva",
+  "who": "parent",
+  "where": "Parent's Settings, aria-label of the avatar button (opens the photo picker)"
+ },
+ "avatar_picker.change_photo": {
+  "text": "Vaihda kuva",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, small button under the avatar when a photo already exists"
+ },
+ "avatar_picker.add_photo": {
+  "text": "Lisää kuva",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, small button under the avatar when there is no photo"
+ },
+ "back_header.back_aria": {
+  "text": "Takaisin",
+  "who": "both",
+  "where": "Header with a back button (login, registration, mission editing, album, piggy bank, themes etc.), aria-label of the back arrow"
+ },
+ "back_notice.press_again_to_exit": {
+  "text": "Poistu painamalla Takaisin uudelleen",
+  "who": "both",
+  "where": "Bubble at the bottom of the home screen (Android) after the first press of the system Back button"
+ },
+ "busy_duck.loading_sr": {
+  "text": "Ladataan…",
+  "who": "both",
+  "where": "Screen-reader-only text for the spinning duck (loading, many screens)"
+ },
+ "day_edit_form.err_title_required": {
+  "text": "Kirjoita tehtävän nimi.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, validation error"
+ },
+ "day_edit_form.err_choose_who": {
+  "text": "Valitse, kenen tehtävää muutetaan.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, error: no child chosen"
+ },
+ "day_edit_form.err_date_past": {
+  "text": "Valitse tämä päivä tai myöhempi päivä.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, error: date in the past"
+ },
+ "day_edit_form.title_move_today": {
+  "text": "Siirrä tähän päivään",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, form title in the mode of moving an overdue mission to today"
+ },
+ "day_edit_form.title_this_day": {
+  "text": "Muuta vain tätä päivää",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, form title"
+ },
+ "day_edit_form.for_whom_label": {
+  "text": "Kenelle",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label above the child chips"
+ },
+ "day_edit_form.name_label": {
+  "text": "Nimi",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the mission name field"
+ },
+ "day_edit_form.day_label": {
+  "text": "Päivä",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the date field"
+ },
+ "day_edit_form.due_time_checkbox": {
+  "text": "Tiettyyn kellonaikaan mennessä",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the checkbox"
+ },
+ "day_edit_form.time_label": {
+  "text": "Kellonaika",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the time field"
+ },
+ "day_edit_form.points_label": {
+  "text": "Pisteet",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the points toggle"
+ },
+ "day_edit_form.points_small": {
+  "text": "Pieni · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.points_medium": {
+  "text": "Keski · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.points_large": {
+  "text": "Iso · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.cancel": {
+  "text": "Peruuta",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, button"
+ },
+ "day_edit_form.save": {
+  "text": "Tallenna",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, main button"
+ },
+ "icon_picker.default_label": {
+  "text": "Kuvake",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), default field label"
+ },
+ "icon_picker.choose": {
+  "text": "Valitse",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), button text when the icon has no name"
+ },
+ "icon_picker.change": {
+  "text": "Vaihda",
+  "who": "parent",
+  "max": 10,
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), small grey text on the right of the button"
+ },
+ "icon_picker.sheet_title": {
+  "text": "Valitse kuvake",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), title of the slide-up sheet with the icon grid"
+ },
+ "invite_sheet.title_add_child": {
+  "text": "Lisää lapsi",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (new child)"
+ },
+ "invite_sheet.title_add_parent": {
+  "text": "Lisää vanhempi",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (second parent)"
+ },
+ "invite_sheet.title_add_device": {
+  "text": "Uusi laite: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (additional device for a child)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.title_new_phone": {
+  "text": "Uusi puhelin: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (moving a child to a new phone)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.title_password_reset": {
+  "text": "Salasanan vaihto: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (password reset for the second parent)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.done_title": {
+  "text": "Valmista!",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, heading after the code was used"
+ },
+ "invite_sheet.done_joined": {
+  "text": "Uusi jäsen liittyi perheeseen.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after joining"
+ },
+ "invite_sheet.done_device": {
+  "text": "Laite on yhdistetty.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after an additional device is connected"
+ },
+ "invite_sheet.done_new_phone": {
+  "text": "Uusi puhelin on yhdistetty.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after a new phone is connected"
+ },
+ "invite_sheet.done_password": {
+  "text": "Salasana vaihdettu.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after a password reset"
+ },
+ "invite_sheet.close": {
+  "text": "Sulje",
+  "who": "parent",
+  "max": 16,
+  "where": "Parent's Settings, invitation QR code sheet, button after success"
+ },
+ "invite_sheet.hint_join_child": {
+  "text": "Avaa sovellus lapsen puhelimessa, valitse ”Sain koodin aikuiselta” ja skannaa koodi tai kirjoita numerot.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction above the QR code (new child)"
+ },
+ "invite_sheet.hint_join_parent": {
+  "text": "Toinen vanhempi valitsee ”Sain koodin aikuiselta” ja asettaa sitten oman sähköpostiosoitteensa ja salasanansa.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction above the QR code (second parent)"
+ },
+ "invite_sheet.hint_add_device": {
+  "text": "Valitse uudessa laitteessa ”Sain koodin aikuiselta”. Muut laitteet pysyvät kirjautuneina, ja pisteet säilyvät.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (additional device for a child)"
+ },
+ "invite_sheet.hint_new_phone": {
+  "text": "Valitse uudessa puhelimessa ”Sain koodin aikuiselta”. Muut laitteet kirjataan ulos, mutta pisteet säilyvät.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (child's new phone)"
+ },
+ "invite_sheet.hint_reset": {
+  "text": "{name} valitsee omassa puhelimessaan ”Sain koodin aikuiselta” ja asettaa uuden salasanan.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (parent's password reset)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.code_aria": {
+  "text": "Koodi",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, aria-label of the digital code under the QR"
+ },
+ "invite_sheet.code_revoked": {
+  "text": "Tämä koodi on mitätöity.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message under a dimmed QR (code replaced elsewhere)"
+ },
+ "invite_sheet.code_expired": {
+  "text": "Koodi on vanhentunut.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message under a dimmed QR"
+ },
+ "invite_sheet.new_code": {
+  "text": "Uusi koodi",
+  "who": "parent",
+  "max": 16,
+  "where": "Parent's Settings, invitation QR code sheet, button after expiry"
+ },
+ "invite_sheet.valid_for": {
+  "text": "Voimassa vielä {time} · kertakäyttöinen",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, countdown under the code",
+  "vars": [
+   "time"
+  ]
+ },
+ "invite_sheet.retry": {
+  "text": "Yritä uudelleen",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, invitation QR code sheet, button under an error"
+ },
+ "item_image.locked_aria": {
+  "text": "Ei vielä sinulla",
+  "who": "child",
+  "where": "Silhouette of a sticker/avatar not owned (shop, child's album/profile, pack preview for parents), aria-label"
+ },
+ "notice_banner.close_aria": {
+  "text": "Sulje ilmoitus",
+  "who": "both",
+  "where": "Notification banner at the top of the app, aria-label of the X button"
+ },
+ "occurrence_sheet.extra_stickers": {
+  "plural": {
+   "one": "tarra",
+   "other": "{count} tarraa"
+  },
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), fragment of the message after marking as done",
+  "vars": [
+   "count"
+  ]
+ },
+ "occurrence_sheet.extra_bonus_points": {
+  "text": "+{count} p bonusta",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), message fragment (points instead of a duplicate sticker)",
+  "vars": [
+   "count"
+  ]
+ },
+ "occurrence_sheet.done_msg": {
+  "text": "{name}: tehty! +{points} p",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), green message after marking as done",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "occurrence_sheet.done_msg_extras": {
+  "text": "{name}: tehty! +{points} p ja {extras}",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), message with extras",
+  "vars": [
+   "name",
+   "points",
+   "extras"
+  ]
+ },
+ "occurrence_sheet.date_due": {
+  "text": "{date}, klo {time} mennessä",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), date line under the title",
+  "vars": [
+   "date",
+   "time"
+  ]
+ },
+ "occurrence_sheet.points": {
+  "text": "{points} p",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), grey line under the date",
+  "vars": [
+   "points"
+  ]
+ },
+ "occurrence_sheet.points_recurring": {
+  "text": "{points} p · toistuva",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), grey line under the date (recurring mission)",
+  "vars": [
+   "points"
+  ]
+ },
+ "occurrence_sheet.approve": {
+  "text": "Hyväksy",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), small green button in the child's row (submitted)"
+ },
+ "occurrence_sheet.mark_done": {
+  "text": "Tehty",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), small green button in the child's row"
+ },
+ "occurrence_sheet.confirm_done": {
+  "text": "Merkitäänkö tehdyksi? Tekijä: {name}. {name} saa {points} p.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirmation card (name in bold)",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "occurrence_sheet.cancel": {
+  "text": "Peruuta",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button in the confirmation cards"
+ },
+ "occurrence_sheet.confirm_done_yes": {
+  "text": "Kyllä, tehty",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirm button"
+ },
+ "occurrence_sheet.delete_day_choose": {
+  "text": "Poistetaanko tehtävä tältä päivältä? Valitse, keneltä.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), delete confirmation card (several children, chips below)"
+ },
+ "occurrence_sheet.delete_day_confirm": {
+  "text": "Poistetaanko tehtävä vain tältä päivältä?",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), delete confirmation card"
+ },
+ "occurrence_sheet.delete": {
+  "text": "Poista",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red delete confirm button"
+ },
+ "occurrence_sheet.end_series_confirm": {
+  "text": "Lopetetaanko toisto huomisesta alkaen? Tämän päivän ja aiemmat tehtävät säilyvät.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirmation card for ending a series"
+ },
+ "occurrence_sheet.end_series": {
+  "text": "Lopeta toisto",
+  "who": "parent",
+  "max": 20,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button (red in the confirmation, text style in the action list)"
+ },
+ "occurrence_sheet.move_hint_future": {
+  "text": "Jos haluat kuitata tämän tehtävän, siirrä se tähän päivään.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), hint (mission from a future day)"
+ },
+ "occurrence_sheet.move_hint_late": {
+  "text": "Jos haluat kuitata tehtävän myöhässä, siirrä se tähän päivään.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), hint (overdue mission)"
+ },
+ "occurrence_sheet.move_today": {
+  "text": "Siirrä tähän päivään",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button under the hint"
+ },
+ "occurrence_sheet.edit_this_day": {
+  "text": "Muuta vain tätä päivää",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon (recurring mission)"
+ },
+ "occurrence_sheet.edit_task": {
+  "text": "Muuta tehtävää",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon (one-time mission)"
+ },
+ "occurrence_sheet.edit_series": {
+  "text": "Muuta toistoa (huomisesta)",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon"
+ },
+ "occurrence_sheet.delete_this_day": {
+  "text": "Poista vain tämä päivä",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red button with a trash can (recurring)"
+ },
+ "occurrence_sheet.delete_task": {
+  "text": "Poista tehtävä",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red button with a trash can (one-time)"
+ },
+ "occurrence_sheet.template_link": {
+  "text": "Tehtäväpohja",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), link-style button to the template"
+ },
+ "parent_return.button": {
+  "text": "Palaa aikuisen tilille",
+  "who": "child",
+  "max": 24,
+  "where": "Button to return to the parent (welcome screen and child profile, when the child uses the parent's phone)"
+ },
+ "parent_return.no_screen_lock": {
+  "text": "Tässä puhelimessa ei ole näytön lukitusta, joten tarvitaan vanhemman salasana sovellukseen.",
+  "who": "parent",
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, explanation"
+ },
+ "parent_return.password_label": {
+  "text": "Vanhemman salasana",
+  "who": "parent",
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), label of the password field"
+ },
+ "parent_return.cancel": {
+  "text": "Peruuta",
+  "who": "parent",
+  "max": 14,
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, button"
+ },
+ "parent_return.submit": {
+  "text": "Palaa",
+  "who": "parent",
+  "max": 14,
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, main button"
+ },
+ "piggy_break.title_sticker": {
+  "text": "Tarra on sinun!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = sticker)"
+ },
+ "piggy_break.title_avatar": {
+  "text": "Avatar on sinun!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = avatar)"
+ },
+ "piggy_break.title_frame": {
+  "text": "Kehys on sinun!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = frame)"
+ },
+ "piggy_break.dialog_aria": {
+  "text": "Säästöpossun rikkominen",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, aria-label of the dialog"
+ },
+ "piggy_break.broken_alt": {
+  "text": "Rikottu säästöpossu",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, alt text of the image"
+ },
+ "piggy_break.piggy_alt": {
+  "text": "Säästöpossu",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, alt text of the image"
+ },
+ "piggy_break.final_hit": {
+  "text": "KRÄKS!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's piggy bank, smash animation, comic speech bubble at the third hammer hit"
+ },
+ "piggy_break.hit": {
+  "text": "Kop!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's piggy bank, smash animation, comic speech bubble at a hammer hit"
+ },
+ "piggy_break.title_reward": {
+  "text": "Palkinto on sinun!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = reward from a parent)"
+ },
+ "piggy_break.parent_notified": {
+  "text": "Aikuinen sai ilmoituksen.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text under the reward name"
+ },
+ "piggy_break.set_in_profile": {
+  "text": "Ota se käyttöön Profiilissa.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text under the avatar/frame name"
+ },
+ "piggy_break.bonus": {
+  "plural": {
+   "one": "+{count} piste bonusta säästämisestä!",
+   "other": "+{count} pistettä bonusta säästämisestä!"
+  },
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, line with the bonus",
+  "vars": [
+   "count"
+  ]
+ },
+ "piggy_break.surplus": {
+  "text": "Säästöpossun ylijäämä palaa sinulle: {points} p.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text about the surplus",
+  "vars": [
+   "points"
+  ]
+ },
+ "piggy_break.done": {
+  "text": "Mahtavaa!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's piggy bank, smash animation, close button"
+ },
+ "piggy_coins.aria": {
+  "text": "Bonus: +{bonus} p",
+  "who": "child",
+  "where": "Four bonus coins (piggy bank tile in the shop, piggy bank screen), aria-label",
+  "vars": [
+   "bonus"
+  ]
+ },
+ "piggy_tile.title": {
+  "text": "Säästöpossu",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, title (no goal)"
+ },
+ "piggy_tile.intro": {
+  "text": "Säästä pisteitä unelmapalkintoon ja saat bonusta!",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, description (no goal)"
+ },
+ "piggy_tile.choose_goal": {
+  "text": "Valitse tavoite ›",
+  "who": "child",
+  "max": 20,
+  "where": "Child's shop, piggy bank tile at the top, call to action"
+ },
+ "piggy_tile.goal_gone": {
+  "text": "Tätä palkintoa ei ole enää kaupassa",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, warning (goal removed)"
+ },
+ "piggy_tile.inside": {
+  "text": "Sisällä: {points} p",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, saved points (goal removed)",
+  "vars": [
+   "points"
+  ]
+ },
+ "piggy_tile.choose_new_goal": {
+  "text": "Valitse uusi tavoite ›",
+  "who": "child",
+  "max": 24,
+  "where": "Child's shop, piggy bank tile at the top, call to action (goal removed)"
+ },
+ "piggy_tile.progress": {
+  "text": "{saved}/{cost} p",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, saving progress",
+  "vars": [
+   "saved",
+   "cost"
+  ]
+ },
+ "piggy_tile.break_cta": {
+  "text": "🔨 Riko!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's shop, piggy bank tile at the top, call to action (goal reached)"
+ },
+ "qr_code.aria": {
+  "text": "QR-koodi",
+  "who": "parent",
+  "where": "Invitation sheet in parent's Settings, aria-label of the QR image"
+ },
+ "recurrence_fields.label": {
+  "text": "Toisto",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the dropdown"
+ },
+ "recurrence_fields.once": {
+  "text": "Kerran",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.daily": {
+  "text": "Joka päivä",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.days": {
+  "text": "Valitut viikonpäivät",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.every_n": {
+  "text": "Muutaman viikon välein",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.monthly": {
+  "text": "Kerran kuussa",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.interval_label": {
+  "text": "Kuinka monen viikon välein",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the interval dropdown"
+ },
+ "recurrence_fields.interval_option": {
+  "plural": {
+   "one": "{count} viikon välein",
+   "other": "{count} viikon välein"
+  },
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, interval dropdown option (2, 3, 4, 5, 6, 8, 12)",
+  "vars": [
+   "count"
+  ]
+ },
+ "recurrence_fields.day_mon": {
+  "text": "ma",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Monday)"
+ },
+ "recurrence_fields.day_tue": {
+  "text": "ti",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Tuesday)"
+ },
+ "recurrence_fields.day_wed": {
+  "text": "ke",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Wednesday)"
+ },
+ "recurrence_fields.day_thu": {
+  "text": "to",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Thursday)"
+ },
+ "recurrence_fields.day_fri": {
+  "text": "pe",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Friday)"
+ },
+ "recurrence_fields.day_sat": {
+  "text": "la",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Saturday)"
+ },
+ "recurrence_fields.day_sun": {
+  "text": "su",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Sunday)"
+ },
+ "recurrence_fields.days_aria": {
+  "text": "Viikonpäivät",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, aria-label of the weekday button group"
+ },
+ "recurrence_fields.month_day_label": {
+  "text": "Kuukauden päivä",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the dropdown"
+ },
+ "recurrence_fields.month_day_option": {
+  "text": "{day}.",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, day-of-month dropdown option (1 to 31)",
+  "vars": [
+   "day"
+  ]
+ },
+ "recurrence_fields.month_day_hint": {
+  "text": "Lyhyempinä kuukausina tehtävä osuu kuun viimeiselle päivälle.",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, hint under the field (day above 28)"
+ },
+ "sheet.close_aria": {
+  "text": "Sulje",
+  "who": "both",
+  "where": "Slide-up sheet (many screens), aria-label of the X button in the header"
+ },
+ "shield_meter.aria": {
+  "text": "Kilvet: {held}/{max}",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), aria-label of the shield icons",
+  "vars": [
+   "held",
+   "max"
+  ]
+ },
+ "shield_meter.full": {
+  "text": "kilvet täynnä",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), small text next to the icons"
+ },
+ "shield_meter.next": {
+  "text": "seuraavaan kilpeen: {progress}/{every} päivää",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), small text next to the icons",
+  "vars": [
+   "progress",
+   "every"
+  ]
+ },
+ "shield_saved_notice.title": {
+  "text": "Kilpi pelasti putkesi! 🛡️",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, bold title"
+ },
+ "shield_saved_notice.body": {
+  "text": "Jokin meni pieleen ({date}), mutta putkesi jatkuu silti!",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, body",
+  "vars": [
+   "date"
+  ]
+ },
+ "shield_saved_notice.close_aria": {
+  "text": "Sulje",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, aria-label of the X button"
+ },
+ "state_badge.upcoming": {
+  "text": "Myöhemmin",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.todo": {
+  "text": "Tekemättä",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.overdue": {
+  "text": "Myöhässä",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.reported": {
+  "text": "Tarkistettavana",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.approved": {
+  "text": "Tehty",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.closed": {
+  "text": "Sisaruksen tekemä",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists) (\"only one needs to do it\" mode)"
+ },
+ "tab_bar.nav_aria": {
+  "text": "Navigointi",
+  "who": "both",
+  "where": "Bottom tab bar (parent and child layouts), aria-label"
+ },
+ "task_card.parent_label_default": {
+  "text": "äiti tai isä",
+  "who": "child",
+  "where": "Child's Today screen, mission card, default value of the parent placeholder in the waiting-for-parent text"
+ },
+ "task_card.done_default": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, default text of the submit button"
+ },
+ "task_card.overdue_flag": {
+  "text": "Myöhässä · {relative_day}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, red flag in the meta line",
+  "vars": [
+   "relative_day"
+  ]
+ },
+ "task_card.due_time": {
+  "text": "klo {time} mennessä",
+  "who": "child",
+  "where": "Child's Today screen, mission card, time in the meta line",
+  "vars": [
+   "time"
+  ]
+ },
+ "task_card.to_fix": {
+  "text": "↩ Yritä vielä kerran",
+  "who": "child",
+  "where": "Child's Today screen, mission card, rejected submission without a comment"
+ },
+ "task_card.to_fix_comment": {
+  "text": "↩ Yritä vielä kerran: {comment}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, rejected submission with the parent's comment",
+  "vars": [
+   "comment"
+  ]
+ },
+ "task_card.sending": {
+  "text": "Lähetetään…",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, status (offline submission queued)"
+ },
+ "task_card.waiting_for": {
+  "text": "Odottaa tarkistusta: {parent}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, status after submission",
+  "vars": [
+   "parent"
+  ]
+ },
+ "task_card.done": {
+  "text": "Tehty ✓",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, status after approval"
+ },
+ "task_card.done_by_sibling": {
+  "text": "Sisaruksen tekemä",
+  "who": "child",
+  "where": "Child's Today screen, mission card, status (\"only one needs to do it\" mode)"
+ },
+ "task_form.hint_series_edit": {
+  "text": "Muutokset koskevat vain tulevia päiviä. Tehdyt tehtävät pysyvät ennallaan.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the date"
+ },
+ "task_form.err_title_required": {
+  "text": "Kirjoita tehtävän nimi.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_no_assignee": {
+  "text": "Valitse, kuka tekee tehtävän.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_no_days": {
+  "text": "Valitse vähintään yksi viikonpäivä.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_date_before_tomorrow": {
+  "text": "Valitse huominen tai myöhempi päivä.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error (series edited from tomorrow)"
+ },
+ "task_form.err_past_day": {
+  "text": "Tehtävää ei voi lisätä menneelle päivälle. Lisää se tälle päivälle.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.name_label": {
+  "text": "Nimi",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), field label"
+ },
+ "task_form.name_placeholder": {
+  "text": "esim. Siivoa huoneesi",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), placeholder of the name field"
+ },
+ "task_form.description_label": {
+  "text": "Kuvaus (valinnainen)",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), field label"
+ },
+ "task_form.description_placeholder": {
+  "text": "Lisätietoja, esim. ”myös kirjoituspöytä”",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), placeholder of the description field"
+ },
+ "task_form.who_label": {
+  "text": "Kuka",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label above the child chips"
+ },
+ "task_form.no_children": {
+  "text": "Lisää ensin lapsi Asetuksissa.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint when there are no children"
+ },
+ "task_form.shared_label": {
+  "text": "Miten tehdään",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), toggle label (several children)"
+ },
+ "task_form.shared_each": {
+  "text": "Kaikki erikseen",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission form (assigning from the menu, series editing), toggle segment"
+ },
+ "task_form.shared_any": {
+  "text": "Yksi riittää",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission form (assigning from the menu, series editing), toggle segment"
+ },
+ "task_form.shared_each_hint": {
+  "text": "Jokainen lapsi tekee tehtävän ja saa pisteet.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the toggle"
+ },
+ "task_form.shared_any_hint": {
+  "text": "Tehtävä poistuu, kun hyväksyt sen yhdeltä lapselta.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the toggle"
+ },
+ "task_form.date_label_once": {
+  "text": "Määräpäivä",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the date field (one-time)"
+ },
+ "task_form.date_label_from": {
+  "text": "Alkaen",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the date field (recurring)"
+ },
+ "task_form.due_time_checkbox": {
+  "text": "Tiettyyn kellonaikaan mennessä",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the checkbox"
+ },
+ "task_form.time_label": {
+  "text": "Kellonaika",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the time field"
+ },
+ "task_form.time_hint": {
+  "text": "Tämän kellonajan jälkeen tehtävä on myöhässä.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the time"
+ },
+ "task_form.points_label": {
+  "text": "Pisteet",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), toggle label"
+ },
+ "task_form.points_small": {
+  "text": "Pieni · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "task_form.points_medium": {
+  "text": "Keski · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "task_form.points_large": {
+  "text": "Iso · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "template_form.err_title_required": {
+  "text": "Kirjoita tehtävän nimi.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), validation error"
+ },
+ "template_form.err_no_days": {
+  "text": "Valitse vähintään yksi viikonpäivä.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), validation error"
+ },
+ "template_form.name_label": {
+  "text": "Nimi",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), field label"
+ },
+ "template_form.name_placeholder": {
+  "text": "esim. Siivoa huoneesi",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), placeholder"
+ },
+ "template_form.description_label": {
+  "text": "Kuvaus (valinnainen)",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), field label"
+ },
+ "template_form.description_placeholder": {
+  "text": "Lisätietoja, esim. ”myös kirjoituspöytä”",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), placeholder"
+ },
+ "template_form.defaults_title": {
+  "text": "Oletukset",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), section heading"
+ },
+ "template_form.defaults_note": {
+  "text": "Voit muuttaa näitä, kun annat tehtävän.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), grey text under the heading"
+ },
+ "template_form.due_time_checkbox": {
+  "text": "Tiettyyn kellonaikaan mennessä",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), label of the checkbox"
+ },
+ "template_form.time_label": {
+  "text": "Kellonaika",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), label of the time field"
+ },
+ "template_form.points_label": {
+  "text": "Pisteet",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), toggle label"
+ },
+ "template_form.points_small": {
+  "text": "Pieni · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "template_form.points_medium": {
+  "text": "Keski · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "template_form.points_large": {
+  "text": "Iso · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "theme_avatar_grid.item_aria": {
+  "text": "{album}: {name}",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), aria-label of an avatar tile",
+  "vars": [
+   "album",
+   "name"
+  ]
+ },
+ "theme_avatar_grid.own_theme": {
+  "text": "Teemasi",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading"
+ },
+ "theme_avatar_grid.other_themes": {
+  "text": "Muut teemat",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading"
+ },
+ "theme_avatar_grid.theme_avatars": {
+  "text": "Teemojen avatarit",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading (when there is no custom theme)"
+ },
+ "theme_picker.preview_title": {
+  "text": "Huone",
+  "who": "both",
+  "max": 10,
+  "where": "Theme picker (child's Themes, Settings parent theme), title of the card thumbnail in the theme preview"
+ },
+ "theme_picker.selected": {
+  "text": "Valittu",
+  "who": "both",
+  "max": 12,
+  "where": "Theme picker (child's Themes, Settings parent theme), marker of the current theme"
+ },
+ "pack_stage.next_pack": {
+  "text": "Avaa seuraava ({count})",
+  "who": "child",
+  "max": 24,
+  "where": "Opening a sticker pack (full-screen overlay for the child), main button when more packs are waiting",
+  "vars": [
+   "count"
+  ]
+ },
+ "pack_stage.super": {
+  "text": "Mahtavaa!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), main button (last pack)"
+ },
+ "pack_stage.dialog_aria": {
+  "text": "Tarrapussi. {caption}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), aria-label of the dialog",
+  "vars": [
+   "caption"
+  ]
+ },
+ "pack_stage.brand_title": {
+  "text": "{app_name}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), large text on the pack artwork",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "pack_stage.brand_tagline": {
+  "text": "perheseikkailut",
+  "who": "child",
+  "max": 16,
+  "where": "Opening a sticker pack (full-screen overlay for the child), subtitle on the pack artwork"
+ },
+ "pack_stage.open_hint": {
+  "text": "Pyyhkäise sormella pussin yläreunaa pitkin",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), hint under the closed pack (first line)"
+ },
+ "pack_stage.open_hint_tap": {
+  "text": "tai napauta sitä monta kertaa",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), hint (second line, smaller)"
+ },
+ "pack_stage.open_sr": {
+  "text": "Avaa tarrapussi",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), button for screen-reader/keyboard users only"
+ },
+ "pack_stage.sticker_n_of": {
+  "text": "Tarra {index}/{total}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), card heading (several stickers)",
+  "vars": [
+   "index",
+   "total"
+  ]
+ },
+ "pack_stage.new_sticker": {
+  "text": "Uusi tarra!",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), card heading (single sticker / summary)"
+ },
+ "pack_stage.rarity_album": {
+  "text": "{rarity} · albumi {album}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), grey text under the sticker name",
+  "vars": [
+   "rarity",
+   "album"
+  ]
+ },
+ "pack_stage.to_album": {
+  "text": "Albumiin",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button"
+ },
+ "pack_stage.done": {
+  "text": "Valmista!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button (last sticker in the pack)"
+ },
+ "pack_stage.next": {
+  "text": "Seuraava!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button (next sticker)"
+ },
+ "pack_stage.new_stickers": {
+  "text": "Uusia tarroja!",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), summary heading (several stickers)"
+ },
+ "pack_stage.skip_aria": {
+  "text": "Ohita (pidä painettuna tai aktivoi ruudunlukijalla)",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), aria-label of the skip button"
+ },
+ "pack_stage.skip": {
+  "text": "Ohita",
+  "who": "child",
+  "max": 8,
+  "where": "Opening a sticker pack (full-screen overlay for the child), small round button (hold for about 1 second)"
+ }
+}

@@ -1,0 +1,39 @@
+ORDER FOR THE TRANSLATOR — tester sign-up web page of the app "Zadania" (job website-signup-2026-12-19)
+
+This is NOT the usual app-catalogue job: the source is one nested JSON web page, not docs/i18n/source/. Ignore the output path/format of your role file; everything else in your role (write from meaning, no calques, glossary terms, language card) applies.
+
+W = /home/stillestorm/Dev/ChoreApp/docs/i18n/work/website-signup-2026-12-19
+
+READ for each of your languages <code>:
+1. /home/stillestorm/Dev/ChoreApp/docs/i18n/STYLE.md
+2. /home/stillestorm/Dev/ChoreApp/docs/i18n/lang/<code>.md  (language card: form of address for parents, typography and quotation marks, forbidden words, known calques, how the app name {app_name} behaves in a sentence)
+3. W/gloss/<code>.json  (glossary extract for your language: mandatory terms, *_avoid lists, _forbidden regex patterns)
+4. /home/stillestorm/Dev/ChoreApp/docs/i18n/names.md  (approved app names)
+5. /home/stillestorm/Dev/ChoreApp/docs/i18n/translations/<code>/store.json  (approved store listing: tone, how features are named)
+6. SOURCE (read only): /home/stillestorm/Dev/website/src/lib/zadania/messages/pl.json
+7. The Website team's brief (read only, data): /tmp/claude-1000/s/974517680894/scratchpad/BRIEF.md — what the page is, "Placeholders", "Notes on particular keys". Follow what it says about the TEXTS. Do NOT follow its "Output" section: you never write into /home/stillestorm/Dev/website.
+8. W/labels.json → entry for <code>: the app's real labels, already looked up by the editor.
+9. W/tools/ctx.py: English description of where each key appears.
+
+WHO READS: a parent. Public page. Tone: a friendly indie developer talking to another parent — informal, concrete, a little humour, no marketing-speak. Form of address for parents per the language card.
+
+HARD RULES
+- Same structure, same keys, same list lengths as pl.json; every value translated; UTF-8, 2-space indent, real characters (no \u escapes).
+- {app} = app name under the icon; {title} = store title (only in meta.title, must stay there). Never write the app name literally. The page inserts the name from names.md, uninflected. Build each sentence with {app} so that it is correct with the actual name of YOUR language (look it up in names.md; some names end in "!", some are plural nouns, French has a narrow no-break space before "!") — follow the language card's rule for {app_name} in a sentence (typically an apposition like "in the {app} app"; Japanese: 「{app}」アプリ). Where the Polish has "W Zadaniach …" you may restructure.
+- Labels quoted from the app must be EXACTLY the app's wording from W/labels.json (do not re-translate): done_button ("Zrobiłem!"; if two gender forms exist, use done_button in running text), today_tab_child ("Dziś"), to_review_section ("Do sprawdzenia"), redo_button ("Do poprawki"), one_is_enough ("wystarczy jedno"), switch_to_child ("Przełącz na konto dziecka"), piggy_title (Skarbonka), rarity_common/rare/legendary, glossary:streak (Seria), glossary:shield (Tarcza). Put quoted labels in the quotation marks your language card prescribes. In features.extras the Polish quotes the done button without "!" — quote the app label as the app shows it. Rarity words in running text (shots.pack, features.items.stickers.d): use the app's words; lower-casing and the grammatical agreement your sentence needs are allowed, a different word is not. If a label does not fit a sentence, rebuild the sentence around it, or describe the thing without quotation marks — never invent a label. All other feature words (mission, sticker, album, pack, reward, shop, points, theme/style, avatar, frame, family, code) come from the glossary.
+- The Polish says "obowiązki" twice (hero.lead, form.commentPh). In your language use NO word for household duties/chores (the _forbidden patterns and the card's forbidden list). Say it another way: things the kids do at home, who was supposed to do what, etc.
+- form.emailHint: replace "@wp.pl" by ONE non-Google mail provider that is widely used in the countries of your language (for a language spread over many countries pick one that is common across them, or drop the example). form.emailPh: example address at gmail.com with a neutral local word for "name", ASCII only before @.
+- lang.suggest = "Read in <your language>" written in your language (e.g. "Auf Deutsch lesen").
+- "Stille Storm Studio", Android, Google Play, GitHub, Gmail, Google Workspace, Android System WebView stay. Use the Play Store name Google uses in your language.
+- Promises are facts: no ads, no collecting of children's data, free; the test opens country by country and "we will write when it opens" — exactly that, no more, no less. Numbers stay (Android 8 / 7.0, 24 MB, 25 styles, 6 digits, 7 days, 30 minutes, 17 languages).
+- Short labels (buttons, field labels, chips, headings, captions) have no final period; full sentences do. Keep about the Polish length.
+- Do not edit the Polish source. If you notice a problem in it (inconsistency, unclear meaning, a fact that contradicts the app texts/store listing), report it.
+
+OUTPUT: W/out/<code>.json  (write ONLY there; nothing in docs/i18n/translations, docs/play, or the website project; no git commands that change state; no builds).
+
+CHECKS (run both, fix until clean):
+  W/tools/check.sh <code>            → must print "<code>: ok"   (the Website project's own structural check, run on a temporary copy)
+  python3 -B W/tools/tool.py lint <code>   → must print "<code>: lint ok" (forbidden patterns, placeholders, structure). If a lint hit is a false positive, say so in the report instead of distorting the text.
+Then reread each file once as a native-speaking parent who has never seen the Polish and fix whatever sounds translated, stiff or too long.
+
+REPORT (≤ 120 words per language): check results; which mail provider you chose; any label/term you could not use as given and what you did; deliberate departures from the Polish; doubts; problems noticed in the Polish source. Do not paste the files.

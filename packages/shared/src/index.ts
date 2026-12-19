@@ -2,6 +2,7 @@
  * Request schemas and response types shared by the API and the app.
  */
 import { isLocalDate, isLocalTime, isValidTimeZone } from '@choreapp/core';
+import { isLocale } from '@choreapp/i18n';
 import { z } from 'zod';
 
 export * from './types.js';
@@ -17,6 +18,11 @@ export const id = z.string().min(1).max(64);
 const name = z.string().trim().min(1).max(40);
 const email = z.string().trim().toLowerCase().email().max(200);
 const password = z.string().min(8).max(200);
+/** A language the app speaks (packages/i18n LOCALES); kept per member for push, e-mail and labels. */
+export const locale = z.string().refine(isLocale, 'invalid_locale');
+/** How a Japanese child reads (member.ja_script): kana only, kanji with readings above, or standard kanji. */
+export const JA_SCRIPTS = ['kana', 'furigana', 'kanji'] as const;
+export const jaScript = z.enum(JA_SCRIPTS);
 
 export const THEMES = [
   'kawaii',
@@ -73,6 +79,8 @@ export const registerBody = z.object({
   email,
   password,
   timezone: timeZone.optional(),
+  /** The phone's app language. Apps from before the translations don't send it: Polish. */
+  locale: locale.optional(),
 });
 
 export const loginBody = z.object({ email, password: z.string().min(1).max(200) });
@@ -80,6 +88,8 @@ export const loginBody = z.object({ email, password: z.string().min(1).max(200) 
 export const updateMeBody = z.object({
   name: name.optional(),
   theme: z.enum(ALL_THEMES).optional(),
+  locale: locale.optional(),
+  jaScript: jaScript.optional(),
 });
 
 /** An adult changes their own login; both need the current password. */
@@ -125,7 +135,7 @@ export const updateFamilyBody = z.object({
   priceLegendary: z.number().int().min(1).max(10_000).optional(),
 });
 
-export const updateMemberBody = z.object({ name: name.optional() });
+export const updateMemberBody = z.object({ name: name.optional(), locale: locale.optional(), jaScript: jaScript.optional() });
 
 export const createInviteBody = z.object({
   role: z.enum(['parent', 'child']),
@@ -136,7 +146,8 @@ export const createInviteBody = z.object({
 });
 
 /** An adult adds a child who has no phone (uses the adult's phone). Nickname only. */
-export const createChildBody = z.object({ name });
+/** Without `locale` the child gets the language of the adult who adds them. */
+export const createChildBody = z.object({ name, locale: locale.optional() });
 
 /** Either the QR token or the short code typed by hand. */
 export const inviteRef = z
@@ -160,6 +171,8 @@ export const redeemInviteBody = z.object({
   name: name.optional(),
   email: email.optional(),
   password: password.optional(),
+  /** New members only (a child or another adult joining): the phone's app language; missing = Polish. */
+  locale: locale.optional(),
 });
 
 export const registerDeviceBody = z.object({

@@ -1,0 +1,2420 @@
+{
+ "app.name": {
+  "text": "I Did It!",
+  "who": "both",
+  "max": 12,
+  "where": "App name: Android home screen icon, activity title, WebView title, large heading on the welcome screen and the About screen"
+ },
+ "welcome.tagline": {
+  "text": "family missions",
+  "who": "both",
+  "where": "Welcome screen, subtitle under the app name (lowercase)"
+ },
+ "welcome.swapped_logged_out": {
+  "text": "Your kid has been signed out on this phone.",
+  "who": "both",
+  "where": "Welcome screen on a parent's phone lent to a child, when the child's session has ended; text above the return-to-parent button"
+ },
+ "welcome.kids_lead": {
+  "text": "<b>For kids.</b> Finish your missions, earn points, and collect stickers.",
+  "who": "child",
+  "where": "Welcome screen, paragraph above the orange button for children; the beginning is bold"
+ },
+ "welcome.kid_button": {
+  "text": "I have a code",
+  "who": "child",
+  "max": 24,
+  "where": "Welcome screen, large orange button with a QR icon for the child"
+ },
+ "welcome.parents_lead": {
+  "text": "<b>For parents.</b> You set the missions and rewards, then just approve.",
+  "who": "parent",
+  "where": "Welcome screen, paragraph above the buttons for parents; the beginning is bold"
+ },
+ "welcome.parent_login_button": {
+  "text": "Parent sign-in",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, white parent login button"
+ },
+ "welcome.second_parent_button": {
+  "text": "Second parent? I have a code",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, dashed-border button with a QR icon (joining as a second parent)"
+ },
+ "welcome.new_family_button": {
+  "text": "Start a new family",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, link-style button below"
+ },
+ "auth.email_label": {
+  "text": "Email",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the email field in the login, registration, parent join and password reset forms"
+ },
+ "auth.password_label": {
+  "text": "Password",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the password field (login, registration, parent join)"
+ },
+ "auth.password_hint": {
+  "text": "At least 8 characters.",
+  "who": "parent",
+  "where": "Hint under the new password field"
+ },
+ "auth.repeat_password_label": {
+  "text": "Confirm password",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat-password field (registration, parent join)"
+ },
+ "auth.new_password_label": {
+  "text": "New password",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the new password field (reset with an emailed code or a code from the admin)"
+ },
+ "auth.repeat_new_password_label": {
+  "text": "Confirm new password",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat new password field"
+ },
+ "auth.your_name_label": {
+  "text": "Your name",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the parent's name field (registration, joining as a parent)"
+ },
+ "auth.password_too_short": {
+  "text": "Your password needs at least 8 characters.",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.passwords_differ": {
+  "text": "The passwords don’t match.",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.code_six_digits": {
+  "text": "The code has 6 digits.",
+  "who": "both",
+  "where": "Red error message after entering a code of the wrong length"
+ },
+ "auth.code_input_aria": {
+  "text": "6-digit code",
+  "who": "both",
+  "where": "aria-label of the large 6-digit code field (screen reader)"
+ },
+ "login.title": {
+  "text": "Parent sign-in",
+  "who": "parent",
+  "max": 28,
+  "where": "Login screen heading (bar with a back button)"
+ },
+ "login.submit": {
+  "text": "Sign in",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the login form"
+ },
+ "login.forgot_button": {
+  "text": "Forgot password?",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the login form"
+ },
+ "login.reset_hint": {
+  "text": "We’ll email you a code to reset your password. Or ask your family admin for a reset code in Settings, then tap “I have a code.”",
+  "who": "parent",
+  "where": "Small grey text under the login buttons"
+ },
+ "register.title": {
+  "text": "New family",
+  "who": "parent",
+  "max": 28,
+  "where": "Registration screen heading"
+ },
+ "register.intro": {
+  "text": "You’re setting up the family as the first parent. You can invite the other parent and your kids with a QR code.",
+  "who": "parent",
+  "where": "Grey paragraph above the registration form"
+ },
+ "register.family_name_label": {
+  "text": "Family name",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the family name field"
+ },
+ "register.family_name_placeholder": {
+  "text": "e.g. The Smiths",
+  "who": "parent",
+  "where": "Placeholder of the family name field"
+ },
+ "register.parent_name_placeholder": {
+  "text": "e.g. Mom",
+  "who": "parent",
+  "where": "Placeholder of the parent's name field"
+ },
+ "register.submit": {
+  "text": "Create family",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the registration form"
+ },
+ "register.privacy_consent": {
+  "text": "By creating a family, you confirm you’ve read the <link>privacy policy</link>.",
+  "who": "parent",
+  "where": "Small grey text under the registration button; a fragment is a link to the privacy policy"
+ },
+ "join.too_many_attempts": {
+  "text": "Too many tries. Wait 15 minutes and try again.",
+  "who": "both",
+  "where": "Red error message after too many wrong codes"
+ },
+ "join.not_invite_code": {
+  "text": "That’s not an invite code.",
+  "who": "both",
+  "where": "Error message after scanning a foreign QR code"
+ },
+ "join.scanner_installing": {
+  "text": "Your phone is downloading the code scanner. Try again in a moment, or type the 6 digits.",
+  "who": "both",
+  "where": "Error message when Google is still installing the scanner module"
+ },
+ "join.scanner_failed": {
+  "text": "The scanner didn’t start. Type the 6 digits from the parent’s screen.",
+  "who": "both",
+  "where": "Error message when the QR scanner failed to start"
+ },
+ "join.title_reset": {
+  "text": "New password",
+  "who": "parent",
+  "max": 28,
+  "where": "Join screen heading after entering a password reset code"
+ },
+ "join.title_welcome": {
+  "text": "Welcome!",
+  "who": "both",
+  "max": 28,
+  "where": "Join screen heading after entering a valid invitation code"
+ },
+ "join.title_add_home": {
+  "text": "Add another home",
+  "who": "child",
+  "max": 28,
+  "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's)"
+ },
+ "join.title_as_parent": {
+  "text": "Join as a parent",
+  "who": "parent",
+  "max": 28,
+  "where": "Heading of the screen for joining as a second parent"
+ },
+ "join.title_default": {
+  "text": "Join your family",
+  "who": "child",
+  "max": 28,
+  "where": "Heading of the screen for a child joining"
+ },
+ "join.intro_add_home": {
+  "text": "You’re adding another home. Ask a grown-up from that home for a code: Settings → Add a child. Your current home stays on this phone.",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child adding a home)"
+ },
+ "join.intro_as_parent": {
+  "text": "Ask an adult who’s already in the family for a code: Settings → Add a parent or caregiver. They’ll see a QR code and 6 digits. After you enter the code, you’ll create your own account (email and password).",
+  "who": "parent",
+  "where": "Grey paragraph above the code field (second parent)"
+ },
+ "join.intro_child": {
+  "text": "Your parent can show you a QR code and 6 digits in their app: Settings → Add a child.",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child)"
+ },
+ "join.scan_button": {
+  "text": "Scan QR code",
+  "who": "both",
+  "max": 24,
+  "where": "Large button with a QR icon (Android app only)"
+ },
+ "join.or_type_code": {
+  "text": "or type the code",
+  "who": "both",
+  "where": "Small centred text between the scan button and the code field"
+ },
+ "join.code_placeholder": {
+  "text": "000 000",
+  "who": "both",
+  "where": "Placeholder of the 6-digit code field"
+ },
+ "join.next_button": {
+  "text": "Next",
+  "who": "both",
+  "max": 16,
+  "where": "Button under the code field"
+ },
+ "join.family_label": {
+  "text": "Family",
+  "who": "both",
+  "max": 16,
+  "where": "Small grey caption above the family name on the card shown after entering a code"
+ },
+ "join.already_here_warning": {
+  "text": "This phone is already in the “{family_name}” home. Joining will create a new, empty profile there. To keep your points, ask your parent for a code from your profile in Settings: “Add another device.”",
+  "who": "child",
+  "where": "Red warning box when this phone is already in that family",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "join.child_name_label": {
+  "text": "What should we call you?",
+  "who": "child",
+  "max": 28,
+  "where": "Label of the child's name field"
+ },
+ "join.child_name_hint": {
+  "text": "A nickname is fine. Don’t enter your last name.",
+  "who": "child",
+  "where": "Small hint under the child's name field"
+ },
+ "join.avatar_later": {
+  "text": "You can pick an avatar and frame later in Profile.",
+  "who": "child",
+  "where": "Small grey text under the child's name field"
+ },
+ "join.parent_intro": {
+  "text": "You’re joining as a parent. You’ll sign in with your email and password.",
+  "who": "parent",
+  "where": "Grey paragraph above the second parent's form"
+ },
+ "join.reconnect_intro": {
+  "text": "Hi, <b>{name}</b>! This device will be linked to your profile. You’ll keep your points and stickers.",
+  "who": "child",
+  "where": "Paragraph after entering a device reconnect code (name in bold)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.reconnect_add_device": {
+  "text": "You’ll stay signed in on your other devices.",
+  "who": "child",
+  "where": "Small grey text under the greeting (adding another device)"
+ },
+ "join.reconnect_replace_device": {
+  "text": "You’ll be signed out on your other devices.",
+  "who": "child",
+  "where": "Small grey text under the greeting (moving to a new device)"
+ },
+ "join.reset_intro": {
+  "text": "Set a new password for <b>{name}</b>.",
+  "who": "parent",
+  "where": "Paragraph above the new password fields (reset code from the admin)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.submit_reset": {
+  "text": "Save password",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the form (password reset)"
+ },
+ "join.submit_reconnect": {
+  "text": "Link device",
+  "who": "child",
+  "max": 24,
+  "where": "Main button of the form (reconnecting a device)"
+ },
+ "join.submit_join": {
+  "text": "Join",
+  "who": "both",
+  "max": 24,
+  "where": "Main button of the form (joining a family)"
+ },
+ "forgot.title": {
+  "text": "Forgot password",
+  "who": "parent",
+  "max": 28,
+  "where": "Password reset screen heading"
+ },
+ "forgot.intro": {
+  "text": "Enter the email you use to sign in. We’ll send you a code to reset your password.",
+  "who": "parent",
+  "where": "Grey paragraph above the email field"
+ },
+ "forgot.send_code": {
+  "text": "Send code",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button (step 1)"
+ },
+ "forgot.code_sent": {
+  "text": "If there’s an account for <b>{email}</b>, a 6-digit code is on its way. It’s valid for 15 minutes.",
+  "who": "parent",
+  "where": "Paragraph at the top of step 2 (the address is bold)",
+  "vars": [
+   "email"
+  ]
+ },
+ "forgot.submit": {
+  "text": "Reset password and sign in",
+  "who": "parent",
+  "max": 28,
+  "where": "Main button (step 2)"
+ },
+ "forgot.resend": {
+  "text": "Resend code",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the form (step 2)"
+ },
+ "forgot.sender_hint": {
+  "text": "The code will come from {sender_email}. Check your spam folder, too.",
+  "who": "parent",
+  "where": "Small grey text at the bottom of the screen",
+  "vars": [
+   "sender_email"
+  ]
+ },
+ "about.title": {
+  "text": "About",
+  "who": "both",
+  "max": 28,
+  "where": "About screen heading"
+ },
+ "about.version": {
+  "text": "Version {version}",
+  "who": "both",
+  "where": "Small grey text under the app name",
+  "vars": [
+   "version"
+  ]
+ },
+ "about.made_by": {
+  "text": "Made by {studio}",
+  "who": "both",
+  "where": "Line on the About card; for parents the studio name is a link to its website, for children plain text",
+  "vars": [
+   "studio"
+  ]
+ },
+ "about.contact": {
+  "text": "Contact: {email}",
+  "who": "parent",
+  "where": "Line with an email address (mailto link)",
+  "vars": [
+   "email"
+  ]
+ },
+ "about.support_prompt": {
+  "text": "Enjoying the app? {support_link}",
+  "who": "parent",
+  "where": "Line with a link to support the creator (parent only)",
+  "vars": [
+   "support_link"
+  ]
+ },
+ "about.privacy_note": {
+  "text": "The app doesn’t collect any data about kids beyond the name chosen in the app.",
+  "who": "both",
+  "where": "Small grey text at the bottom of the card"
+ },
+ "about.licenses_row": {
+  "text": "Licenses and artwork credits",
+  "who": "both",
+  "max": 32,
+  "where": "List row leading to the licences screen"
+ },
+ "about.privacy_row": {
+  "text": "Privacy policy",
+  "who": "parent",
+  "max": 32,
+  "where": "List row with a link to the privacy policy (parent only)"
+ },
+ "licenses.title": {
+  "text": "Artwork licenses",
+  "who": "both",
+  "max": 28,
+  "where": "Licences screen heading"
+ },
+ "licenses.intro": {
+  "text": "All artwork in the app comes from sources that allow us to use it, or was made by us. Some of the stickers, avatars, and frames are original illustrations created with the help of AI for Stille Storm Studio: they don’t depict characters or symbols from existing cartoons, games, or movies. Here’s where everything comes from:",
+  "who": "both",
+  "where": "Small grey paragraph above the list of licences"
+ },
+ "licenses.license_line": {
+  "text": "License: {license}",
+  "who": "both",
+  "where": "Small line in a graphics pack row",
+  "vars": [
+   "license"
+  ]
+ },
+ "licenses.private": {
+  "text": "private (our own artwork)",
+  "who": "both",
+  "where": "Value of the licence placeholder when the artwork is the studio's own"
+ },
+ "update.title": {
+  "text": "Update",
+  "who": "both",
+  "max": 28,
+  "where": "Update screen heading"
+ },
+ "update.installed_version": {
+  "text": "Installed version: <b>{version}</b>",
+  "who": "both",
+  "where": "First line of the update card",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.play_only": {
+  "text": "Updates come from the Google Play Store.",
+  "who": "both",
+  "where": "Grey text in the Google Play version"
+ },
+ "update.latest_version": {
+  "text": "Latest version: <b>{version}</b>",
+  "who": "both",
+  "where": "Update card line (GitHub version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.retry": {
+  "text": "Try again",
+  "who": "both",
+  "max": 24,
+  "where": "Main button after a download error"
+ },
+ "update.download_install": {
+  "text": "Download and install",
+  "who": "both",
+  "max": 24,
+  "where": "Main button for downloading the update"
+ },
+ "update.explain_with_size": {
+  "text": "The app will download the new version ({size}) and open the installer. You’ll keep your points and stickers.",
+  "who": "both",
+  "where": "Small grey text under the download button when the file size is known",
+  "vars": [
+   "size"
+  ]
+ },
+ "update.explain": {
+  "text": "The app will download the new version and open the installer. You’ll keep your points and stickers.",
+  "who": "both",
+  "where": "Same as above, when the size is unknown"
+ },
+ "update.downloading": {
+  "text": "Downloading… {percent}%",
+  "who": "both",
+  "where": "Text above the progress bar",
+  "vars": [
+   "percent"
+  ]
+ },
+ "update.progress_of": {
+  "text": "{done} of {total}",
+  "who": "both",
+  "where": "Small grey text under the progress bar, showing downloaded and total size",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "update.permission_title": {
+  "text": "One more permission",
+  "who": "both",
+  "where": "Bold heading of the install-permission step"
+ },
+ "update.permission_body": {
+  "text": "Your phone will ask whether this app can install its own updates. We’ll open settings: turn on <b>“Allow from this source”</b>, then come back here (use the back arrow).",
+  "who": "both",
+  "where": "Paragraph with instructions for the install permission"
+ },
+ "update.ask_parent": {
+  "text": "Not sure how? Ask a parent.",
+  "who": "child",
+  "where": "Small grey text (child only)"
+ },
+ "update.open_settings": {
+  "text": "Open settings",
+  "who": "both",
+  "max": 24,
+  "where": "Main button that opens the Android settings"
+ },
+ "update.already_enabled": {
+  "text": "Already on, install",
+  "who": "both",
+  "max": 28,
+  "where": "Second (ghost) button in the permission step"
+ },
+ "update.ready": {
+  "text": "Downloaded and verified.",
+  "who": "both",
+  "where": "Green text after the download"
+ },
+ "update.ready_hint": {
+  "text": "In the window that pops up, tap “Install” (or “Update”).",
+  "who": "both",
+  "where": "Small grey text; refers to the buttons of the Android system installer"
+ },
+ "update.install": {
+  "text": "Install",
+  "who": "both",
+  "max": 24,
+  "where": "Main button to reopen the installer"
+ },
+ "update.up_to_date": {
+  "text": "You have the latest version.",
+  "who": "both",
+  "where": "Green text when there is no update"
+ },
+ "update.no_info": {
+  "text": "No info about a newer version.",
+  "who": "both",
+  "where": "Grey text when the server returned no release"
+ },
+ "err.network": {
+  "text": "No internet connection. Try again in a moment.",
+  "who": "both",
+  "where": "API error message (code \"network\") in a red box or toast"
+ },
+ "err.server_error": {
+  "text": "Something went wrong on our end. Please try again.",
+  "who": "both",
+  "where": "API error message (code \"server_error\") in a red box or toast"
+ },
+ "err.unauthorized": {
+  "text": "Your session expired. Please sign in again.",
+  "who": "both",
+  "where": "API error message (code \"unauthorized\") in a red box or toast"
+ },
+ "err.forbidden": {
+  "text": "You don’t have permission to do that.",
+  "who": "both",
+  "where": "API error message (code \"forbidden\") in a red box or toast"
+ },
+ "err.parent_only": {
+  "text": "Only a parent can do that.",
+  "who": "parent",
+  "where": "API error message (code \"parent_only\") in a red box or toast"
+ },
+ "err.child_only": {
+  "text": "Only a child can do that.",
+  "who": "parent",
+  "where": "API error message (code \"child_only\") in a red box or toast"
+ },
+ "err.not_found": {
+  "text": "Not found.",
+  "who": "both",
+  "where": "API error message (code \"not_found\") in a red box or toast"
+ },
+ "err.invalid_input": {
+  "text": "Check that all fields are filled in correctly.",
+  "who": "both",
+  "where": "API error message (code \"invalid_input\") in a red box or toast"
+ },
+ "err.invalid_json": {
+  "text": "Invalid data.",
+  "who": "both",
+  "where": "API error message (code \"invalid_json\") in a red box or toast"
+ },
+ "err.too_many_attempts": {
+  "text": "Too many tries. Wait 15 minutes and try again.",
+  "who": "both",
+  "where": "API error message (code \"too_many_attempts\") in a red box or toast"
+ },
+ "err.invalid_credentials": {
+  "text": "Wrong email or password.",
+  "who": "parent",
+  "where": "API error message (code \"invalid_credentials\") in a red box or toast"
+ },
+ "err.email_taken": {
+  "text": "This email is already in use.",
+  "who": "parent",
+  "where": "API error message (code \"email_taken\") in a red box or toast"
+ },
+ "err.wrong_password": {
+  "text": "Your current password is incorrect.",
+  "who": "parent",
+  "where": "API error message (code \"wrong_password\") in a red box or toast"
+ },
+ "err.reset_code_invalid": {
+  "text": "This code is invalid, expired, or already used. Request a new one.",
+  "who": "parent",
+  "where": "API error message (code \"reset_code_invalid\") in a red box or toast"
+ },
+ "err.invite_invalid": {
+  "text": "That code didn’t work—it may have expired. Ask your parent for a new code and try again.",
+  "who": "both",
+  "where": "API error message (code \"invite_invalid\") in a red box or toast"
+ },
+ "err.invite_expired": {
+  "text": "This code has expired or was already used—ask your parent for a new one.",
+  "who": "both",
+  "where": "API error message (code \"invite_expired\") in a red box or toast"
+ },
+ "err.name_required": {
+  "text": "Enter a name.",
+  "who": "both",
+  "where": "API error message (code \"name_required\") in a red box or toast"
+ },
+ "err.email_password_required": {
+  "text": "Enter your email and password.",
+  "who": "parent",
+  "where": "API error message (code \"email_password_required\") in a red box or toast"
+ },
+ "err.password_required": {
+  "text": "Enter a new password.",
+  "who": "parent",
+  "where": "API error message (code \"password_required\") in a red box or toast"
+ },
+ "err.token_or_code": {
+  "text": "Scan the QR code or type the 6 digits.",
+  "who": "both",
+  "where": "API error message (code \"token_or_code\") in a red box or toast"
+ },
+ "err.role_mismatch": {
+  "text": "This invite can’t be created.",
+  "who": "parent",
+  "where": "API error message (code \"role_mismatch\") in a red box or toast"
+ },
+ "err.member_not_found": {
+  "text": "We couldn’t find this person.",
+  "who": "parent",
+  "where": "API error message (code \"member_not_found\") in a red box or toast"
+ },
+ "err.last_parent": {
+  "text": "The family needs at least one parent.",
+  "who": "parent",
+  "where": "API error message (code \"last_parent\") in a red box or toast"
+ },
+ "err.admin_only": {
+  "text": "Only the family admin can do that.",
+  "who": "parent",
+  "where": "API error message (code \"admin_only\") in a red box or toast"
+ },
+ "err.admin_cannot_be_removed": {
+  "text": "The family admin can’t be removed.",
+  "who": "parent",
+  "where": "API error message (code \"admin_cannot_be_removed\") in a red box or toast"
+ },
+ "err.admin_must_delete_family": {
+  "text": "The admin needs to transfer the role to another adult first, or delete the whole family.",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_delete_family\") in a red box or toast"
+ },
+ "err.admin_must_be_adult": {
+  "text": "Only an adult in the family can become admin.",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_be_adult\") in a red box or toast"
+ },
+ "err.already_admin": {
+  "text": "This person is already the admin.",
+  "who": "parent",
+  "where": "API error message (code \"already_admin\") in a red box or toast"
+ },
+ "err.child_photo_not_allowed": {
+  "text": "Kids pick an avatar instead of a photo.",
+  "who": "child",
+  "where": "API error message (code \"child_photo_not_allowed\") in a red box or toast"
+ },
+ "err.unsupported_image_type": {
+  "text": "This photo format isn’t supported.",
+  "who": "both",
+  "where": "API error message (code \"unsupported_image_type\") in a red box or toast"
+ },
+ "err.empty_image": {
+  "text": "The photo is empty.",
+  "who": "both",
+  "where": "API error message (code \"empty_image\") in a red box or toast"
+ },
+ "err.image_too_large": {
+  "text": "The photo is too large.",
+  "who": "both",
+  "where": "API error message (code \"image_too_large\") in a red box or toast"
+ },
+ "err.item_not_owned": {
+  "text": "You don’t have this in your collection yet.",
+  "who": "child",
+  "where": "API error message (code \"item_not_owned\") in a red box or toast"
+ },
+ "err.album_not_found": {
+  "text": "This album is gone.",
+  "who": "child",
+  "where": "API error message (code \"album_not_found\") in a red box or toast"
+ },
+ "err.bad_signature": {
+  "text": "The file link has expired.",
+  "who": "both",
+  "where": "API error message (code \"bad_signature\") in a red box or toast"
+ },
+ "err.invalid_recurrence": {
+  "text": "Check the repeat settings.",
+  "who": "parent",
+  "where": "API error message (code \"invalid_recurrence\") in a red box or toast"
+ },
+ "err.assignee_not_child": {
+  "text": "Missions can only be assigned to kids in the family.",
+  "who": "parent",
+  "where": "API error message (code \"assignee_not_child\") in a red box or toast"
+ },
+ "err.task_not_found": {
+  "text": "This mission no longer exists.",
+  "who": "both",
+  "where": "API error message (code \"task_not_found\") in a red box or toast"
+ },
+ "err.task_has_history": {
+  "text": "This mission is already done, so it can’t be changed. You can assign it again for a new day.",
+  "who": "parent",
+  "where": "API error message (code \"task_has_history\") in a red box or toast"
+ },
+ "err.task_ended": {
+  "text": "This mission has already ended.",
+  "who": "parent",
+  "where": "API error message (code \"task_ended\") in a red box or toast"
+ },
+ "err.not_one_off": {
+  "text": "Only one-time missions can be assigned again.",
+  "who": "parent",
+  "where": "API error message (code \"not_one_off\") in a red box or toast"
+ },
+ "err.occurrence_not_found": {
+  "text": "This mission no longer exists.",
+  "who": "both",
+  "where": "API error message (code \"occurrence_not_found\") in a red box or toast"
+ },
+ "err.template_not_found": {
+  "text": "This mission is no longer on the menu.",
+  "who": "parent",
+  "where": "API error message (code \"template_not_found\") in a red box or toast"
+ },
+ "err.not_recurring": {
+  "text": "This isn’t a repeating mission.",
+  "who": "parent",
+  "where": "API error message (code \"not_recurring\") in a red box or toast"
+ },
+ "err.past_day": {
+  "text": "Past days can’t be changed. Pick today or a later day.",
+  "who": "parent",
+  "where": "API error message (code \"past_day\") in a red box or toast"
+ },
+ "err.not_assigned": {
+  "text": "This mission isn’t assigned to you.",
+  "who": "child",
+  "where": "API error message (code \"not_assigned\") in a red box or toast"
+ },
+ "err.not_reportable": {
+  "text": "You can’t mark this mission as done right now.",
+  "who": "child",
+  "where": "API error message (code \"not_reportable\") in a red box or toast"
+ },
+ "err.future_task": {
+  "text": "This mission is for another day. You can only mark today’s and overdue missions as done.",
+  "who": "child",
+  "where": "API error message (code \"future_task\") in a red box or toast"
+ },
+ "err.already_reported": {
+  "text": "You already marked this mission as done.",
+  "who": "child",
+  "where": "API error message (code \"already_reported\") in a red box or toast"
+ },
+ "err.move_to_today": {
+  "text": "To count an overdue mission, move it to today.",
+  "who": "child",
+  "where": "API error message (code \"move_to_today\") in a red box or toast"
+ },
+ "err.move_to_today_future": {
+  "text": "To count this mission, move it to today.",
+  "who": "child",
+  "where": "API error message (code \"move_to_today_future\") in a red box or toast"
+ },
+ "err.date_in_past": {
+  "text": "You can’t add a mission for a past day. Add it for today instead.",
+  "who": "parent",
+  "where": "API error message (code \"date_in_past\") in a red box or toast"
+ },
+ "err.points_too_high": {
+  "text": "Can’t be more than the mission’s points.",
+  "who": "parent",
+  "where": "API error message (code \"points_too_high\") in a red box or toast"
+ },
+ "err.already_done": {
+  "text": "This mission is already done.",
+  "who": "both",
+  "where": "API error message (code \"already_done\") in a red box or toast"
+ },
+ "err.not_pending": {
+  "text": "This has already been reviewed.",
+  "who": "parent",
+  "where": "API error message (code \"not_pending\") in a red box or toast"
+ },
+ "err.insufficient_points": {
+  "text": "Not enough points.",
+  "who": "child",
+  "where": "API error message (code \"insufficient_points\") in a red box or toast"
+ },
+ "err.already_owned": {
+  "text": "You already have this in your collection.",
+  "who": "child",
+  "where": "API error message (code \"already_owned\") in a red box or toast"
+ },
+ "err.not_for_sale": {
+  "text": "This can’t be bought.",
+  "who": "child",
+  "where": "API error message (code \"not_for_sale\") in a red box or toast"
+ },
+ "err.reward_inactive": {
+  "text": "This reward isn’t available right now.",
+  "who": "child",
+  "where": "API error message (code \"reward_inactive\") in a red box or toast"
+ },
+ "err.goal_not_found": {
+  "text": "That reward doesn’t exist.",
+  "who": "child",
+  "where": "API error message (code \"goal_not_found\") in a red box or toast"
+ },
+ "err.goal_unavailable": {
+  "text": "This reward isn’t in the shop anymore. Pick a new goal or take your points out.",
+  "who": "child",
+  "where": "API error message (code \"goal_unavailable\") in a red box or toast"
+ },
+ "err.goal_too_small": {
+  "text": "A piggy bank goal has to cost at least 30 points.",
+  "who": "child",
+  "where": "API error message (code \"goal_too_small\") in a red box or toast"
+ },
+ "err.no_goal": {
+  "text": "Pick a piggy bank goal first.",
+  "who": "child",
+  "where": "API error message (code \"no_goal\") in a red box or toast"
+ },
+ "err.piggy_full": {
+  "text": "That won’t fit: your piggy bank is almost at its goal.",
+  "who": "child",
+  "where": "API error message (code \"piggy_full\") in a red box or toast"
+ },
+ "err.not_enough_saved": {
+  "text": "Your piggy bank doesn’t have that many points.",
+  "who": "child",
+  "where": "API error message (code \"not_enough_saved\") in a red box or toast"
+ },
+ "err.goal_not_reached": {
+  "text": "Not there yet. Add a few more points!",
+  "who": "child",
+  "where": "API error message (code \"goal_not_reached\") in a red box or toast"
+ },
+ "err.piggy_changed": {
+  "text": "Your piggy bank changed. Try again.",
+  "who": "child",
+  "where": "API error message (code \"piggy_changed\") in a red box or toast"
+ },
+ "err.pack_builtin": {
+  "text": "Built-in packs can’t be edited, only turned off.",
+  "who": "parent",
+  "where": "API error message (code \"pack_builtin\") in a red box or toast"
+ },
+ "err.feature_disabled": {
+  "text": "This feature isn’t available in the free version.",
+  "who": "parent",
+  "where": "API error message (code \"feature_disabled\") in a red box or toast"
+ },
+ "err.conflict": {
+  "text": "This has already been saved.",
+  "who": "both",
+  "where": "API error message (code \"conflict\") in a red box or toast"
+ },
+ "err.generic": {
+  "text": "Something went wrong.",
+  "who": "both",
+  "where": "API error message with an unknown code (when the server gave no text)"
+ },
+ "err.unexpected": {
+  "text": "An unexpected error occurred.",
+  "who": "both",
+  "where": "Error message not related to the API"
+ },
+ "updater_err.network": {
+  "text": "The update couldn’t download. Check your internet connection and try again.",
+  "who": "both",
+  "where": "Update download/install error (native code \"network\"), red box on the update screen"
+ },
+ "updater_err.size_mismatch": {
+  "text": "The downloaded file is incomplete. Try again.",
+  "who": "both",
+  "where": "Update download/install error (native code \"size_mismatch\"), red box on the update screen"
+ },
+ "updater_err.checksum_mismatch": {
+  "text": "The downloaded file is damaged. Try again.",
+  "who": "both",
+  "where": "Update download/install error (native code \"checksum_mismatch\"), red box on the update screen"
+ },
+ "updater_err.wrong_package": {
+  "text": "The downloaded file isn’t an update for this app.",
+  "who": "both",
+  "where": "Update download/install error (native code \"wrong_package\"), red box on the update screen"
+ },
+ "updater_err.install_failed": {
+  "text": "The installer couldn’t open. Try again.",
+  "who": "both",
+  "where": "Update download/install error (native code \"install_failed\"), red box on the update screen"
+ },
+ "updater_err.no_file": {
+  "text": "Download the update first.",
+  "who": "both",
+  "where": "Update download/install error (native code \"no_file\"), red box on the update screen"
+ },
+ "updater_err.busy": {
+  "text": "The update is already downloading.",
+  "who": "both",
+  "where": "Update download/install error (native code \"busy\"), red box on the update screen"
+ },
+ "updater_err.unknown": {
+  "text": "Something went wrong with the update. Try again.",
+  "who": "both",
+  "where": "Update error with an unknown code"
+ },
+ "fmt.parent_acc_mama": {
+  "text": "Mom",
+  "who": "child",
+  "where": "Accusative form for the \"waiting for ...\" sentence (components), when the only parent is called by a mother-type name"
+ },
+ "fmt.parent_acc_tata": {
+  "text": "Dad",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when the only parent is called by a father-type name"
+ },
+ "fmt.parent_acc_both": {
+  "text": "Mom or Dad",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when both a mother and a father exist"
+ },
+ "fmt.parent_acc_generic": {
+  "text": "a parent",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\" in all other cases"
+ },
+ "fmt.points": {
+  "plural": {
+   "one": "{count} point",
+   "other": "{count} points"
+  },
+  "who": "both",
+  "where": "Number of points, used in many places (points())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.devices": {
+  "plural": {
+   "one": "{count} device",
+   "other": "{count} devices"
+  },
+  "who": "parent",
+  "where": "Status of a child's devices in parent's Settings (devices())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.no_device": {
+  "text": "No phone",
+  "who": "parent",
+  "max": 20,
+  "where": "Status of a child without a device in parent's Settings (deviceStatus)"
+ },
+ "fmt.streak_hint": {
+  "plural": {
+   "one": "Just {count} mission left today. Finish it to grow your streak!",
+   "other": "{count} missions left today. Finish them to grow your streak!"
+  },
+  "who": "child",
+  "where": "Text under the streak counter when missions remain today (streakHint)",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.days": {
+  "plural": {
+   "one": "{count} day",
+   "other": "{count} days"
+  },
+  "who": "both",
+  "where": "Number of days, e.g. streak length (days())",
+  "vars": [
+   "count"
+  ]
+ },
+ "templates.name_list": {
+  "text": "{names_but_last} and {last_name}",
+  "who": "parent",
+  "where": "List of children's names joined with a conjunction (nameList), in the statuses of the missions menu and the piggy bank",
+  "vars": [
+   "names_but_last",
+   "last_name"
+  ]
+ },
+ "templates.badge_running": {
+  "text": "Ongoing: {names}",
+  "who": "parent",
+  "where": "Short status under a missions menu item: the recurring mission is running for the children",
+  "vars": [
+   "names"
+  ]
+ },
+ "templates.badge_assigned_names": {
+  "text": "Assigned for {when}: {names}",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day to the children",
+  "vars": [
+   "when",
+   "names"
+  ]
+ },
+ "templates.badge_assigned": {
+  "text": "Assigned for {when}",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day (without names)",
+  "vars": [
+   "when"
+  ]
+ },
+ "templates.badge_not_assigned": {
+  "text": "Not assigned",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a recurring menu item that is not running"
+ },
+ "templates.badge_never": {
+  "text": "Not assigned yet",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a menu item that was never assigned"
+ },
+ "push.channel_name": {
+  "text": "Missions and rewards",
+  "who": "both",
+  "max": 40,
+  "where": "Name of the notification channel in Android system settings"
+ },
+ "push.channel_description": {
+  "text": "New missions, approvals, reminders",
+  "who": "both",
+  "where": "Description of the notification channel in Android system settings"
+ },
+ "push.fallback_title": {
+  "text": "Notification",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner when a push notification has no title"
+ },
+ "update_notice.title": {
+  "text": "New app version",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner about an available update"
+ },
+ "update_notice.body": {
+  "text": "Version {version} is ready. Tap to download.",
+  "who": "both",
+  "where": "Body of the update banner (tapping opens the update screen)",
+  "vars": [
+   "version"
+  ]
+ },
+ "pack_reason.first_task": {
+  "text": "For your first mission of the day!",
+  "who": "child",
+  "where": "Caption when opening a sticker pack: what it was earned for"
+ },
+ "pack_reason.bonus_task": {
+  "text": "Mission bonus!",
+  "who": "child",
+  "where": "Caption when opening a sticker pack"
+ },
+ "pack_reason.streak_days": {
+  "text": "A pack for your {days}-day streak!",
+  "who": "child",
+  "where": "Caption when opening a pack earned for a streak",
+  "vars": [
+   "days"
+  ]
+ },
+ "pack_reason.streak": {
+  "text": "Streak pack!",
+  "who": "child",
+  "where": "Caption of a streak pack without the number of days"
+ },
+ "pack_reason.shop": {
+  "text": "Bought in the shop",
+  "who": "child",
+  "where": "Caption of a pack bought in the shop"
+ },
+ "pack_reason.piggy": {
+  "text": "From your piggy bank!",
+  "who": "child",
+  "where": "Caption of a pack from the piggy bank"
+ },
+ "piggy.saver_item": {
+  "text": "{name} ({saved}/{cost} pts)",
+  "who": "parent",
+  "where": "Item in the list of children saving up for a reward (in piggy.savers_note)",
+  "vars": [
+   "name",
+   "saved",
+   "cost"
+  ]
+ },
+ "piggy.savers_note": {
+  "plural": {
+   "one": "{names} is saving up for this reward in a piggy bank.",
+   "other": "{names} are saving up for this reward in their piggy banks."
+  },
+  "who": "parent",
+  "where": "Parent's warning when editing a reward that children are saving up for",
+  "vars": [
+   "count",
+   "names"
+  ]
+ },
+ "album.complete": {
+  "text": "All collected!",
+  "who": "child",
+  "max": 20,
+  "where": "Text under the album progress bar when everything is collected"
+ },
+ "album.to_go": {
+  "text": "Just {count} more to finish it!",
+  "who": "child",
+  "where": "Text under the album progress bar",
+  "vars": [
+   "count"
+  ]
+ },
+ "rarity.common": {
+  "text": "Common",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "rarity.rare": {
+  "text": "Rare",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "rarity.legendary": {
+  "text": "Legendary",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "item_kind.sticker": {
+  "text": "Sticker",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "item_kind.avatar": {
+  "text": "Avatar",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "item_kind.frame": {
+  "text": "Frame",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "pending.busy_label": {
+  "text": "Loading…",
+  "who": "both",
+  "where": "Hidden screen-reader text in a button while sending is in progress (a duck instead of the label)"
+ },
+ "support.label": {
+  "text": "Buy me a coffee",
+  "who": "parent",
+  "where": "Text of the tip link for the creator (About, parent's Settings)"
+ },
+ "unlock.reason": {
+  "text": "Go back to the parent account",
+  "who": "parent",
+  "where": "System unlock dialog (fingerprint/face/PIN) when a parent returns from child mode: description"
+ },
+ "unlock.cancel": {
+  "text": "Cancel",
+  "who": "parent",
+  "max": 16,
+  "where": "Cancel button in the system unlock dialog"
+ },
+ "unlock.android_title": {
+  "text": "Back to parent",
+  "who": "parent",
+  "max": 32,
+  "where": "Title of the Android system biometric dialog"
+ },
+ "unlock.android_subtitle": {
+  "text": "Unlock the way you unlock your phone",
+  "who": "parent",
+  "max": 40,
+  "where": "Subtitle of the Android system biometric dialog"
+ },
+ "done_label.m": {
+  "text": "I did it!",
+  "who": "child",
+  "max": 14,
+  "where": "Large \"done\" button on the child's mission card (masculine form, default)"
+ },
+ "done_label.f": {
+  "text": "I did it!",
+  "who": "child",
+  "max": 14,
+  "where": "Large \"done\" button (feminine form)"
+ },
+ "task_icon.group_home": {
+  "text": "Home",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_kitchen": {
+  "text": "Kitchen",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_hygiene": {
+  "text": "Hygiene",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_clothes": {
+  "text": "Clothes",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_school": {
+  "text": "School",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_hobbies": {
+  "text": "Hobbies",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_sport": {
+  "text": "Active play",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_pets": {
+  "text": "Pets",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_nature": {
+  "text": "Nature",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_other": {
+  "text": "Other",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_rewards": {
+  "text": "Rewards",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.broom": {
+  "text": "Sweeping",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"broom\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.bucket": {
+  "text": "Mopping",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"bucket\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.sponge": {
+  "text": "Doing the dishes",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"sponge\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.plate": {
+  "text": "Setting the table",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"plate\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.bed": {
+  "text": "Making the bed",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"bed\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.basket": {
+  "text": "Laundry",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"basket\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.trash": {
+  "text": "Trash",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"trash\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.recycle": {
+  "text": "Recycling",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"recycle\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.window": {
+  "text": "Windows",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"window\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.couch": {
+  "text": "Living room",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"couch\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.toilet": {
+  "text": "Bathroom",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"toilet\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.paper": {
+  "text": "Paper",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"paper\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.toolbox": {
+  "text": "Fixing things",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.house": {
+  "text": "Home",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.cart": {
+  "text": "Shopping",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.package": {
+  "text": "Tidying up",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.teddy": {
+  "text": "Toys",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.puzzle": {
+  "text": "Putting things away",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.cooking": {
+  "text": "Cooking",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.pot": {
+  "text": "Dinner",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.bread": {
+  "text": "Breakfast",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.salad": {
+  "text": "Veggies",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.apple": {
+  "text": "Fruit",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.carrot": {
+  "text": "Carrot",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.milk": {
+  "text": "Drinking water",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.tea": {
+  "text": "Tea",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.knife": {
+  "text": "Chopping",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.toothbrush": {
+  "text": "Brushing teeth",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.tooth": {
+  "text": "Teeth",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.shower": {
+  "text": "Shower",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.bath": {
+  "text": "Bath",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.soap": {
+  "text": "Washing hands",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.lotion": {
+  "text": "Lotion",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.pill": {
+  "text": "Medicine",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.tshirt": {
+  "text": "Getting dressed",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.socks": {
+  "text": "Socks",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.jeans": {
+  "text": "Pants",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.coat": {
+  "text": "Jacket",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.sneaker": {
+  "text": "Shoes",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.cap": {
+  "text": "Hat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.books": {
+  "text": "Schoolwork",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.book": {
+  "text": "Reading",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.pencil": {
+  "text": "Writing",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.notebook": {
+  "text": "Notebook",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.backpack": {
+  "text": "Backpack",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.abacus": {
+  "text": "Math",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.ruler": {
+  "text": "Ruler",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.globe": {
+  "text": "Geography",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.testtube": {
+  "text": "Experiment",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.laptop": {
+  "text": "Computer",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.memo": {
+  "text": "Notes",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.palette": {
+  "text": "Drawing",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.crayon": {
+  "text": "Coloring",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.paintbrush": {
+  "text": "Painting",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.scissors": {
+  "text": "Paper crafts",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.piano": {
+  "text": "Piano",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.guitar": {
+  "text": "Guitar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.violin": {
+  "text": "Violin",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.drum": {
+  "text": "Drums",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.microphone": {
+  "text": "Singing",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.chess": {
+  "text": "Chess",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.yarn": {
+  "text": "Knitting & sewing",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.soccer": {
+  "text": "Soccer",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.basketball": {
+  "text": "Basketball",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.bicycle": {
+  "text": "Bike ride",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.skate": {
+  "text": "Ice skating",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.kite": {
+  "text": "Playing outside",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.goggles": {
+  "text": "Swimming",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.hike": {
+  "text": "Going for a walk",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.dog": {
+  "text": "Dog",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.cat": {
+  "text": "Cat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.hamster": {
+  "text": "Hamster",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.rabbit": {
+  "text": "Bunny",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.fish": {
+  "text": "Fish",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.bird": {
+  "text": "Bird",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.bone": {
+  "text": "Feeding pets",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.paws": {
+  "text": "Walking the dog",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.plant": {
+  "text": "Plants",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.seedling": {
+  "text": "Garden",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.leaves": {
+  "text": "Raking leaves",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.snow": {
+  "text": "Shoveling snow",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.droplet": {
+  "text": "Watering plants",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.tree": {
+  "text": "Woods",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.alarm": {
+  "text": "Waking up",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.hourglass": {
+  "text": "Time",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.bulb": {
+  "text": "Idea",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.gift": {
+  "text": "Gift",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.hug": {
+  "text": "Helping out",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.phone": {
+  "text": "Phone call",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.star": {
+  "text": "Star",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.sparkles": {
+  "text": "Something fun",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.party": {
+  "text": "Party",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.rocket": {
+  "text": "Challenge",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.game": {
+  "text": "Game time",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.icecream": {
+  "text": "Ice cream",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.pizza": {
+  "text": "Pizza",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.movie": {
+  "text": "Movie",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.popcorn": {
+  "text": "Movie theater",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.ticket": {
+  "text": "Outing",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.money": {
+  "text": "Allowance",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.coin": {
+  "text": "Coin",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.mobile": {
+  "text": "Phone time",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.tv": {
+  "text": "Cartoons",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.balloon": {
+  "text": "Fun activity",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.donut": {
+  "text": "Sweet treat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.candy": {
+  "text": "Candy",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.rollercoaster": {
+  "text": "Amusement park",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.camping": {
+  "text": "Camping",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.toy": {
+  "text": "Toy",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.bookgift": {
+  "text": "Book",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.burger": {
+  "text": "Burger",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.bubbletea": {
+  "text": "Bubble tea",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.crown": {
+  "text": "Pick dinner",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.latenight": {
+  "text": "Later bedtime",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.dogwalk": {
+  "text": "Walk with the dog",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.art": {
+  "text": "Art class",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.ferris": {
+  "text": "Day trip",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.music": {
+  "text": "Music",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.match": {
+  "text": "Sports game",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "theme.kawaii.title": {
+  "text": "Pastel kawaii",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.kawaii.done_label": {
+  "text": "Yay, done!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.manga.title": {
+  "text": "Shonen manga",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.manga.done_label": {
+  "text": "Mission clear!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.pixel.title": {
+  "text": "Pixel RPG",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.pixel.done_label": {
+  "text": "QUEST CLEAR",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.neon.title": {
+  "text": "Neon mecha",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.neon.done_label": {
+  "text": "COMPLETE",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.forest.title": {
+  "text": "Cozy forest",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.forest.done_label": {
+  "text": "All done",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.magical.title": {
+  "text": "Magical girl",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.magical.done_label": {
+  "text": "Ta-da!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.shoujo.title": {
+  "text": "Shoujo manga",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.shoujo.done_label": {
+  "text": "Done",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.notebook.title": {
+  "text": "School notebook",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.notebook.done_label": {
+  "text": "Done!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.guild.title": {
+  "text": "Isekai guild",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.guild.done_label": {
+  "text": "Quest done",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ink.title": {
+  "text": "Ninja & ink",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ink.done_label": {
+  "text": "Complete",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.retro90.title": {
+  "text": "’90s retro anime",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.retro90.done_label": {
+  "text": "All set!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.space.title": {
+  "text": "Space opera",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.space.done_label": {
+  "text": "Mission done",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.sport.title": {
+  "text": "Sports anime",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.sport.done_label": {
+  "text": "Nailed it!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.monsters.title": {
+  "text": "Monsters to collect",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.monsters.done_label": {
+  "text": "Feed me!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ghosts.title": {
+  "text": "Spooky-cute ghosts",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ghosts.done_label": {
+  "text": "Shooed away!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.idols.title": {
+  "text": "Idols on stage",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.idols.done_label": {
+  "text": "That’s a wrap!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.lanterns.title": {
+  "text": "Lantern festival",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.lanterns.done_label": {
+  "text": "Light it!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.waves.title": {
+  "text": "Waves & woodblock prints",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.waves.done_label": {
+  "text": "Done",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.detective.title": {
+  "text": "Little detective",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.detective.done_label": {
+  "text": "CASE CLOSED",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.bento.title": {
+  "text": "Café & bento",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.bento.done_label": {
+  "text": "Order up!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ducks.title": {
+  "text": "Ducks & geese",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ducks.done_label": {
+  "text": "Quack!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.capybara.title": {
+  "text": "Chill capybara",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.capybara.done_label": {
+  "text": "Done",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.axolotl.title": {
+  "text": "Axolotl & frogs",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.axolotl.done_label": {
+  "text": "Splash!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.comic.title": {
+  "text": "Pop-art comic",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.comic.done_label": {
+  "text": "BAM!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.minimal.title": {
+  "text": "Minimal for teens",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.minimal.done_label": {
+  "text": "Done",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.neutral.title": {
+  "text": "Default",
+  "who": "parent",
+  "max": 30,
+  "where": "Name of the default adults' theme in the theme list"
+ },
+ "theme.neutral.done_label": {
+  "text": "Approve",
+  "who": "parent",
+  "max": 14,
+  "where": "Button text in the default adults' theme"
+ },
+ "core.recurrence_once": {
+  "text": "One time",
+  "who": "parent",
+  "max": 24,
+  "where": "Recurrence description in the parent's mission list (describeRecurrence)"
+ },
+ "core.recurrence_daily": {
+  "text": "Every day",
+  "who": "parent",
+  "max": 24,
+  "where": "Recurrence description: every day (also weekly with all 7 days)"
+ },
+ "core.recurrence_weekly": {
+  "text": "Weekly: {days}",
+  "who": "parent",
+  "where": "Recurrence description: selected weekdays",
+  "vars": [
+   "days"
+  ]
+ },
+ "core.recurrence_every_n_weeks": {
+  "text": "Every {interval} weeks: {days}",
+  "who": "parent",
+  "where": "Recurrence description: every N weeks on selected weekdays",
+  "vars": [
+   "interval",
+   "days"
+  ]
+ },
+ "core.recurrence_monthly_late": {
+  "text": "Monthly on day {day} (or the last day)",
+  "who": "parent",
+  "where": "Monthly recurrence description for days 29-31",
+  "vars": [
+   "day"
+  ]
+ },
+ "core.recurrence_monthly": {
+  "text": "Monthly on day {day}",
+  "who": "parent",
+  "where": "Monthly recurrence description",
+  "vars": [
+   "day"
+  ]
+ }
+}

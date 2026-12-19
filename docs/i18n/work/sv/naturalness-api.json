@@ -1,0 +1,57 @@
+{
+ "notify.reward_title": {
+  "verdict": "change",
+  "proposed": "{name} har valt en belöning",
+  "reason": "Notisen kommer efteråt – perfekt låter naturligare än presens."
+ },
+ "notify.rejected_body_default": {
+  "verdict": "change",
+  "proposed": "Mamma eller pappa vill att du försöker en gång till.",
+  "reason": "”gör om det” låter lite som tillrättavisning; varmare för barn och i linje med rubriken ”Försök igen”."
+ },
+ "api_err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Du kan inte ge fler poäng än uppdraget är värt.",
+  "reason": "Elliptiskt och oklart; en hel mening är tydligare."
+ },
+ "api_label.ledger_refund": {
+  "verdict": "change",
+  "proposed": "Poäng tillbaka: {reward}",
+  "reason": "”Tillbaka:” ensamt är oklart i poänghistoriken."
+ },
+ "page_privacy.s2_row11_purpose": {
+  "verdict": "change",
+  "proposed": "skydd mot försök att gissa lösenord och koder (räknarna för försök nollställs efter 15–60 minuter) samt serverns tekniska loggar (några dagar)",
+  "reason": "Undviker substantivering ”gissning av”."
+ },
+ "page_privacy.s3_item1": {
+  "verdict": "change",
+  "proposed": "Barnets profil skapas och hanteras av en förälder eller vårdnadshavare. Barnet går med via en QR-kod för engångsbruk eller en 6-siffrig kod från en vuxen; samtycke och tillsyn är förälderns ansvar.",
+  "reason": "”6 siffror från en vuxen” låter avhugget; ”6-siffrig kod” enligt kortet."
+ },
+ "page_privacy.s7_p1": {
+  "verdict": "change",
+  "proposed": "Du kan ta bort ditt konto i appen: Alternativ → Konto → Ta bort kontot. Familjens administratör kan först lämna över administratörsrollen till en annan vuxen och bara ta bort sitt eget konto, eller ta bort hela familjen med alla uppgifter. Du kan också mejla <a href=\"mailto:{contact_email}\">{contact_email}</a> från kontots e-postadress. Mer information: <a href=\"/delete-account\">så tar du bort ditt konto</a>.",
+  "reason": "Knappen i appen heter ”Ta bort kontot”."
+ },
+ "page_privacy.s8_p1": {
+  "verdict": "change",
+  "proposed": "Du har rätt att få tillgång till dina personuppgifter, att få dem rättade eller raderade, att begära begränsning av behandlingen, rätt till dataportabilitet och rätt att invända mot behandlingen. En förälder eller vårdnadshavare utövar dessa rättigheter för barnets räkning. De flesta ändringar kan du göra själv i appen; i andra frågor kan du mejla <a href=\"mailto:{contact_email}\">{contact_email}</a> – vi svarar inom 30 dagar.",
+  "reason": "”rätt till tillgång till … rättelse” är klumpigt; formulering som hos IMY."
+ },
+ "page_delete.in_app_item3": {
+  "verdict": "change",
+  "proposed": "Tryck på <strong>Ta bort kontot</strong>.",
+  "reason": "Knappen i appen heter ”Ta bort kontot”."
+ },
+ "tester_email.kids_no_phone_body": {
+  "verdict": "change",
+  "proposed": "Använd appen från Google Play på en förälders telefon: välj ”Byt till barnets konto” under Alternativ och ge telefonen till barnet. För att komma tillbaka till förälderns konto låser ni upp med fingeravtryck, pinkod eller mönster, precis som när ni låser upp telefonen.",
+  "reason": "”precis som själva telefonen” är otydligt."
+ },
+ "tester_email.kids_no_phone_text": {
+  "verdict": "change",
+  "proposed": "Barnet har ingen egen telefon: använd appen från Google Play på en förälders telefon. Välj ”Byt till barnets konto” under Alternativ och ge telefonen till barnet. För att komma tillbaka till förälderns konto låser ni upp med fingeravtryck, pinkod eller mönster, precis som när ni låser upp telefonen.",
+  "reason": "Samma som HTML-versionen."
+ }
+}

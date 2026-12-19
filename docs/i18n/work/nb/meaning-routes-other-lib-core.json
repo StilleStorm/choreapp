@@ -1,0 +1,68 @@
+{
+ "err.not_for_sale": {
+  "decision": "fix",
+  "text": "Dette kan ikke kjøpes.",
+  "reason": "«for poeng» er lagt til; pl sier bare at det ikke kan kjøpes"
+ },
+ "join.too_many_attempts": {
+  "decision": "fix",
+  "text": "For mange forsøk på å skrive inn koden. Vent 15 minutter og prøv igjen.",
+  "reason": "«med feil kode» er lagt til"
+ },
+ "register.privacy_consent": {
+  "decision": "fix",
+  "text": "Når du oppretter en familie, bekrefter du at du kjenner til <link>personvernerklæringen</link>.",
+  "reason": "pl «znasz» (kjenner til), ikke «har lest»; bekreftelsen ble sterkere"
+ },
+ "pack_reason.shop": {
+  "decision": "fix",
+  "text": "Kjøpt i butikken",
+  "reason": "pl «Kupione» – «kjøpt» gikk tapt"
+ },
+ "task_icon.fish": {
+  "decision": "use_naturalness",
+  "reason": "proposal keeps meaning"
+ },
+ "task_icon.couch": {
+  "decision": "use_naturalness",
+  "reason": "proposal keeps meaning"
+ },
+ "fmt.streak_hint": {
+  "decision": "use_naturalness",
+  "reason": "proposal keeps meaning"
+ },
+ "login.reset_hint": {
+  "decision": "fix",
+  "text": "Du får en kode på e-post for å endre passordet. Du kan også be familiens administrator lage en tilbakestillingskode under «Oppsett», og så velge «Kode fra en voksen».",
+  "reason": "naturalness drops «reset» (kod resetu); keep tilbakestillingskode"
+ },
+ "licenses.intro": {
+  "decision": "use_naturalness",
+  "reason": "proposal keeps meaning"
+ },
+ "err.not_reportable": {
+  "decision": "use_naturalness",
+  "reason": "proposal keeps meaning"
+ },
+ "err.future_task": {
+  "decision": "use_naturalness",
+  "reason": "proposal keeps meaning"
+ },
+ "err.already_reported": {
+  "decision": "use_naturalness",
+  "reason": "proposal keeps meaning"
+ },
+ "err.piggy_full": {
+  "decision": "fix",
+  "text": "Så mye får ikke plass – sparegrisen har nesten nådd målet allerede.",
+  "reason": "«full» shifts meaning: pl says the goal is nearly reached"
+ },
+ "err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "proposal keeps meaning"
+ },
+ "unlock.android_subtitle": {
+  "decision": "use_naturalness",
+  "reason": "proposal keeps meaning"
+ }
+}

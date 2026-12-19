@@ -1,0 +1,193 @@
+{
+ "decisions": [
+  "(a) Tryb かな: liczba + licznik czytany wprost zostaje cyfrą + hiragana (11にち, 100にち, 365にち, 3にん, 15ふん, 1ぷん, 12がつ); gdy odczyt jest nieregularny (ja-readings.json → special: 1–10, 14, 20, 24 i każde …4 dla dni; ひとり/ふたり/よにん; しがつ/しちがつ/くがつ) całość pisana hiraganą bez cyfry: 「なのか れんぞく」, 「さんじゅうよっか」. Daty Intl w かな: 「12がつ 19にち(ど)」, 「12がつ ついたち」, 「しがつ みっか」 (spacja między miesiącem i dniem). „7にち”/„7か” nigdy.",
+  "(b) Tryb 漢字＋ふりがな: przypadek regularny – ruby tylko nad kanji (11日 → 日:にち, 15分 → 分:ふん, 12月 → 月:がつ); przypadek special – jedna grupa ruby nad cyfrą i kanji (7日 → なのか, 1人 → ひとり, 4月 → しがつ). Dni tygodnia i 今日/昨日/明日/一昨日/明後日 – jedna grupa ruby nad całym słowem. Tryb 漢字 bez zmian.",
+  "(c) Licznik po ZMIENNEJ: `text` i `kana` zostają słowo w słowo z „{var}日” (para dla furigany nienaruszona); kod zamienia odczyt przy interpolacji szablonu według ja-readings.json (nigdy regexem po gotowym tekście – treść użytkownika bez zmian). Licznik po STAŁEJ cyfrze: `kana` pisane wprost (15ふん, 3にんに). Wyjątek „日/分/人 zostają kanji w kana” z 18.12.2026 – wycofany.",
+  "(d) `child_points.streak_days_in_row` (ja): etykieta = 「連続」/「れんぞく」, duży element pokazuje fmt.days(count) w trybie pisma dziecka (「7日」 / 「なのか」 / ruby); cyfry duże, licznik zwykłym rozmiarem. Bez tego „7” + „日 れんぞく” czytałoby się źle.",
+  "(e) `fmt.days`: kana = 「{count}日」 (jak text); kod przetwarza wynik według ja-readings.json, a wynik wstawiany jako {days} (next_pack_title, next_pack_progress_*, shield_rule) jest już w trybie pisma dziecka.",
+  "Względne dni dla dziecka: きょう, きのう, あした (nie あす), おととい (nie いっさくじつ), あさって; „3 日前” → みっかまえ, „12 日前” → 12にちまえ."
+ ],
+ "kana_changes": {
+  "join.too_many_attempts": {
+   "file": "routes-other-lib-core.json",
+   "text": "コードを何回もまちがえたよ。15分まってから、もう一回やってみてね。",
+   "kana": "コードを なんかいも まちがえたよ。15ふん まってから、もう いっかい やってみてね。"
+  },
+  "err.too_many_attempts": {
+   "file": "routes-other-lib-core.json",
+   "text": "ためした回数が多すぎたよ。15分まってから、もう一回やってみてね。",
+   "kana": "ためした かいすうが おおすぎたよ。15ふん まってから、もう いっかい やってみてね。"
+  },
+  "item.set-akademia-ninja-clone-trio": {
+   "file": "catalog.json",
+   "text": "3人に分身",
+   "kana": "3にんに ぶんしん"
+  },
+  "child_points.streak_days_in_row": {
+   "file": "routes-parent-child.json",
+   "plural": {
+    "other": "連続"
+   },
+   "kana": {
+    "other": "れんぞく"
+   },
+   "note": "Only together with the code change in ja-readings.json notes §5 (big element = days(count)); otherwise kanji mode would lose 日."
+  },
+  "fmt.days": {
+   "file": "routes-other-lib-core.json",
+   "plural": {
+    "other": "{count}日"
+   },
+   "kana": {
+    "other": "{count}日"
+   }
+  }
+ },
+ "inventory": [
+  {
+   "kanji": "日",
+   "variable": true,
+   "sense": "duration",
+   "keys": [
+    "fmt.days",
+    "shield_meter.next",
+    "pack_reason.streak_days",
+    "child_points.streak_days_in_row",
+    "child_points.next_pack_title ({days}=fmt.days)",
+    "child_points.next_pack_progress_legendary ({days}=fmt.days)",
+    "child_points.next_pack_progress_rare ({days}=fmt.days)",
+    "child_points.shield_rule ({days}=fmt.days)"
+   ]
+  },
+  {
+   "kanji": "日",
+   "variable": true,
+   "sense": "date (Intl)",
+   "keys": [
+    "intl:dayMonth → child_week.day_title {date}, shield_saved_notice.body {date}",
+    "intl:longDate → child_today header, occurrence_sheet.date_due {date}"
+   ]
+  },
+  {
+   "kanji": "月",
+   "variable": true,
+   "sense": "month (Intl)",
+   "keys": [
+    "intl:dayMonth",
+    "intl:longDate"
+   ]
+  },
+  {
+   "kanji": "曜日 / weekday",
+   "variable": true,
+   "sense": "Intl",
+   "keys": [
+    "intl:weekdayName → child_week.day_title {weekday}",
+    "intl:longDate",
+    "intl:weekdayShort / isoWeekdayShort (week grid, day pickers)"
+   ]
+  },
+  {
+   "kanji": "一昨日 昨日 今日 明日 明後日 / 日前 日後",
+   "variable": true,
+   "sense": "Intl relative",
+   "keys": [
+    "intl:relativeDay → task_card.overdue_flag {relative_day}, TaskCard date line"
+   ]
+  },
+  {
+   "kanji": "個",
+   "variable": true,
+   "keys": [
+    "notify.reminder_body",
+    "fmt.streak_hint",
+    "shield_meter.aria",
+    "child_today.progress_aria"
+   ]
+  },
+  {
+   "kanji": "枚",
+   "variable": true,
+   "keys": [
+    "album_book.aria_label",
+    "album.to_go"
+   ]
+  },
+  {
+   "kanji": "枚",
+   "variable": false,
+   "keys": [
+    "child_points.next_pack_progress_legendary",
+    "child_points.next_pack_progress_rare",
+    "child_piggy.missing_explainer"
+   ]
+  },
+  {
+   "kanji": "件",
+   "variable": true,
+   "keys": [
+    "notify.digest_title"
+   ]
+  },
+  {
+   "kanji": "分",
+   "variable": false,
+   "keys": [
+    "join.too_many_attempts",
+    "err.too_many_attempts"
+   ]
+  },
+  {
+   "kanji": "人",
+   "variable": false,
+   "keys": [
+    "item.set-akademia-ninja-clone-trio"
+   ]
+  },
+  {
+   "kanji": "回",
+   "variable": false,
+   "keys": [
+    "child_shop.one_time_badge",
+    "child_shop.one_time_info"
+   ]
+  },
+  {
+   "kanji": "本",
+   "variable": false,
+   "keys": [
+    "item.fluent-crossed-swords"
+   ]
+  },
+  {
+   "kanji": "点",
+   "variable": false,
+   "keys": [
+    "item.fluent-hundred-points"
+   ]
+  },
+  {
+   "kanji": "台",
+   "variable": false,
+   "keys": [
+    "join.already_here_warning"
+   ]
+  },
+  {
+   "kanji": "年 (年代)",
+   "variable": false,
+   "keys": [
+    "album.Retro anime lat 90.",
+    "item.frame-retro90",
+    "theme.retro90.title"
+   ]
+  },
+  {
+   "kanji": "つ (kana, no data needed)",
+   "variable": false,
+   "keys": [
+    "update.permission_title"
+   ]
+  }
+ ]
+}

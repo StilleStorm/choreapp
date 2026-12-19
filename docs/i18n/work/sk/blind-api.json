@@ -1,0 +1,945 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "{count} nové upozornenie",
+   "few": "{count} nové upozornenia",
+   "many": "{count} nového upozornenia",
+   "other": "{count} nových upozornení"
+  },
+  "who": "both",
+  "where": "Push notification title: morning digest of notifications held back during quiet hours",
+  "vars": [
+   "count"
+  ]
+ },
+ "notify.digest_body_more": {
+  "text": "{titles} a ďalšie",
+  "who": "both",
+  "where": "Push notification body of the digest when more than 3 notifications were held back (with 3 or fewer the body is just the titles)",
+  "vars": [
+   "titles"
+  ]
+ },
+ "notify.task_new_title": {
+  "text": "Nová úloha",
+  "who": "child",
+  "where": "Push notification title: a parent added a mission for the child; body = mission title"
+ },
+ "notify.report_title": {
+  "text": "{name}: hotovo!",
+  "who": "parent",
+  "where": "Push notification title to parents: a child reported a mission as done",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.report_body": {
+  "text": "{title}. Skontrolujte a schváľte.",
+  "who": "parent",
+  "where": "Push notification body to parents: submission waiting for approval",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.approved_title": {
+  "text": "Schválené! +{points} b.",
+  "who": "child",
+  "where": "Push notification title to the child: a parent approved the mission",
+  "vars": [
+   "points"
+  ]
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · máš novú nálepku!",
+  "who": "child",
+  "where": "Push notification body after approval when the child got a sticker; without a sticker the body is just the mission title",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_title": {
+  "text": "Skús ešte raz: {title}",
+  "who": "child",
+  "where": "Push notification title to the child: a parent sent the submission back",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_body_default": {
+  "text": "Rodič prosí: skús to ešte raz.",
+  "who": "child",
+  "where": "Push notification body on rejection when the parent wrote no comment (otherwise the body is the parent's comment)"
+ },
+ "notify.reward_title": {
+  "text": "{name} si vyberá odmenu",
+  "who": "parent",
+  "where": "Push notification title to parents: a child chose a reward",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} b.). Keď ju odovzdáte, označte to.",
+  "who": "parent",
+  "where": "Push notification body to parents: reward waiting to be handed over",
+  "vars": [
+   "reward",
+   "cost"
+  ]
+ },
+ "notify.bonus_title": {
+  "text": "Bonus! +{amount} b.",
+  "who": "child",
+  "where": "Push notification title to the child: a parent gave bonus points",
+  "vars": [
+   "amount"
+  ]
+ },
+ "notify.bonus_body": {
+  "text": "Za: {reason}",
+  "who": "child",
+  "where": "Push notification body of the bonus",
+  "vars": [
+   "reason"
+  ]
+ },
+ "notify.reminder_title": {
+  "text": "Dnešné úlohy",
+  "who": "child",
+  "where": "Push notification title: daily reminder about unfinished missions (at the family's reminder time)"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Zostáva ti už len jedna úloha. Zvládneš to!",
+   "few": "Zostávajú ti {count} úlohy. Zvládneš to!",
+   "many": "Zostáva ti {count} úlohy. Zvládneš to!",
+   "other": "Zostáva ti {count} úloh. Zvládneš to!"
+  },
+  "who": "child",
+  "where": "Push notification body of the daily reminder",
+  "vars": [
+   "count"
+  ]
+ },
+ "api_err.date_in_past": {
+  "text": "Úlohu nie je možné pridať na deň, ktorý už uplynul. Pridajte ju na dnes.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code date_in_past) when adding a mission with a past date"
+ },
+ "api_err.task_has_history": {
+  "text": "Táto úloha už je splnená, preto ju nie je možné zmeniť. Ak ju chcete zadať znova, aktualizujte aplikáciu.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code task_has_history) when editing a mission that already has completions (relevant to older app versions)"
+ },
+ "api_err.invite_invalid": {
+  "text": "Kód nefunguje – možno už vypršal. Popros rodiča o nový kód a skús to znova.",
+  "who": "child",
+  "where": "Error message (HTTP 404, code invite_invalid) when checking/using an invitation code (QR or 6 digits)"
+ },
+ "api_err.invite_expired": {
+  "text": "Tento kód vypršal alebo už bol použitý – popros rodiča o nový kód.",
+  "who": "child",
+  "where": "Error message (HTTP 410, code invite_expired): the invitation code expired or was already used"
+ },
+ "api_err.points_too_high": {
+  "text": "Najviac toľko bodov, koľko má úloha.",
+  "who": "parent",
+  "where": "Error message (HTTP 400, code points_too_high): accepting for fewer points with more points than the mission is worth"
+ },
+ "api_err.feature_disabled": {
+  "text": "Vlastné balíčky nálepiek sú v bezplatnej verzii vypnuté. Balíčky pridané skôr fungujú ďalej.",
+  "who": "parent",
+  "where": "Error message (HTTP 403, code feature_disabled) when trying to add a custom pack/sticker image while the feature is turned off"
+ },
+ "api_err.move_to_today": {
+  "text": "Ak chcete uznať úlohu po termíne, presuňte ju na dnes.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today) when approving/accepting a mission from a past day"
+ },
+ "api_err.move_to_today_future": {
+  "text": "Ak chcete túto úlohu uznať, presuňte ju na dnes.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today_future) when a parent marks done a mission scheduled for a future day"
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Kód na zmenu hesla",
+  "who": "parent",
+  "where": "Password reset email, subject line",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.intro": {
+  "text": "Niekto požiadal o zmenu hesla k účtu v aplikácii {app_name} (rodinné úlohy a odmeny).",
+  "who": "parent",
+  "where": "Password reset email, first paragraph (text and HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.code_line": {
+  "text": "Váš kód: {code}",
+  "who": "parent",
+  "where": "Password reset email, line with the code (in HTML the code is bold and enlarged)",
+  "vars": [
+   "code"
+  ]
+ },
+ "email_reset.validity": {
+  "text": "Kód platí 15 minút.",
+  "who": "parent",
+  "where": "Password reset email, paragraph about how long the code is valid"
+ },
+ "email_reset.not_you": {
+  "text": "Ak ste to neboli vy, túto správu ignorujte.",
+  "who": "parent",
+  "where": "Password reset email, security paragraph"
+ },
+ "email_reset.reply_footer": {
+  "text": "Odpovede na tento e-mail dostane autor aplikácie {app_name}.",
+  "who": "parent",
+  "where": "Password reset email, footer (grey and smaller in HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "api_label.ledger_bonus": {
+  "text": "Bonus od rodiča: {note}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: bonus from a parent",
+  "vars": [
+   "note"
+  ]
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Úloha",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points for a mission when it has no title (normally the mission title is shown)"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Bonus: všetky nálepky zozbierané",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a sticker when the child already has them all"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Bonus za sériu",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a streak pack"
+ },
+ "api_label.ledger_shop": {
+  "text": "Obchod: {item}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: purchase in the shop",
+  "vars": [
+   "item"
+  ]
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "položka",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: fallback item name in the shop purchase entry when the item has no name"
+ },
+ "api_label.ledger_reward": {
+  "text": "Odmena: {reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: chosen reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "Do pokladničky",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: deposit into the piggy bank"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "Z pokladničky",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: withdrawal from the piggy bank"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Bonus za sporenie",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: piggy bank bonus"
+ },
+ "api_label.ledger_refund": {
+  "text": "Vrátené body: {reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: refund of points for a cancelled reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Ikony úloh a odmien (vstavané)",
+  "who": "parent",
+  "where": "Licences screen: name of the built-in icon pack (first item of the list from GET /licenses)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, licencia MIT",
+  "who": "parent",
+  "where": "Licences screen: attribution of the built-in pack"
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}",
+  "who": "public",
+  "where": "Privacy policy and account deletion pages: browser tab title (<title>)",
+  "vars": [
+   "title",
+   "app_name"
+  ]
+ },
+ "page_privacy.html_title": {
+  "text": "Zásady ochrany osobných údajov",
+  "who": "public",
+  "where": "Privacy policy page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_privacy.title": {
+  "text": "Zásady ochrany osobných údajov aplikácie {app_name}",
+  "who": "public",
+  "where": "Privacy policy page: H1 heading of the page"
+ },
+ "page_privacy.updated": {
+  "text": "Posledná zmena: {updated_date}",
+  "who": "public",
+  "where": "Privacy policy page: grey subtitle under the H1",
+  "vars": [
+   "updated_date"
+  ]
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>Stručne:</strong> zbierame len to, čo je potrebné, aby aplikácia v rodine fungovala. Deti nezadávajú e-mail, heslo ani skutočné meno. Nie sú tu reklamy, analytika ani sledovanie. Údaje nepredávame a s nikým ich nezdieľame okrem firiem, ktoré technicky zabezpečujú prevádzku aplikácie.",
+  "who": "public",
+  "where": "Privacy policy page: summary paragraph in a highlighted box"
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Kto zodpovedá za údaje",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s1_p1": {
+  "text": "Prevádzkovateľom je {controller}. Kontakt vo všetkých veciach týkajúcich sa osobných údajov: <a href=\"mailto:{contact_email}\">{contact_email}</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email",
+   "controller"
+  ]
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. Aké údaje zbierame a prečo",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Údaje",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 1"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "Čie",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 2"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Na čo",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 3"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "E-mailová adresa a heslo (uchovávame len hash hesla PBKDF2, nikdy samotné heslo)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'data'"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "dospelí",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'whose'"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "prihlásenie, zmena zabudnutého hesla",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'purpose'"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Meno dospelého, názov rodiny",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'data'"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "dospelí",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'whose'"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "zobrazenie členom rodiny v aplikácii",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'purpose'"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Meno dieťaťa zvolené v aplikácii (môže to byť prezývka; prosíme, nezadávajte priezvisko)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'data'"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "deti",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'whose'"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "zobrazenie členom rodiny v aplikácii",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'purpose'"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Profilová fotka (nepovinná, v telefóne sa zmenší na 256 pixelov)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'data'"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "len dospelí",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'whose'"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "profilový obrázok viditeľný pre rodinu",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'purpose'"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Zvolený avatar a rámček (hotové obrázky z aplikácie)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'data'"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "všetci",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'whose'"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "profilový obrázok viditeľný pre rodinu",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'purpose'"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Úlohy, hlásenia o ich splnení, schválenia, komentáre rodiča, body, nálepky, odmeny a ich odovzdanie",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'data'"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "rodina",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'whose'"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "fungovanie aplikácie",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'purpose'"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Obrázky, ktoré rodič pridal do vlastných balíčkov nálepiek",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'data'"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "dospelí",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'whose'"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "nálepky a odmeny v rodine",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'purpose'"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Nastavenia: časové pásmo, tiché hodiny, čas pripomenutia, vzhľad aplikácie",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'data'"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "rodina",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'whose'"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "fungovanie aplikácie",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'purpose'"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Token push upozornení (Firebase Cloud Messaging) a číslo verzie aplikácie",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'data'"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "všetci",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'whose'"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "posielanie upozornení o úlohách a odmenách",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'purpose'"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Identifikátor relácie (náhodný, uchovávame len jeho hash)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'data'"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "všetci",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'whose'"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "udržanie prihlásenia",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'purpose'"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "IP adresa",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'data'"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "všetci",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'whose'"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "ochrana pred hádaním hesiel a kódov (počítadlá pokusov sa vymažú po 15–60 minútach) a technické logy servera (niekoľko dní)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'purpose'"
+ },
+ "page_privacy.s2_p1": {
+  "text": "Nezbierame polohu, kontakty, telefónne číslo, reklamný identifikátor ani údaje o používaní iných aplikácií. Aplikácia neobsahuje reklamy ani analytické nástroje.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s2_p2": {
+  "text": "QR kód na pripojenie naskenuje skener Google (Google ML Kit / služby Google Play) priamo v telefóne; aplikácia nezíska prístup k fotoaparátu ani k fotkám z neho.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Deti",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s3_item1": {
+  "text": "Profil dieťaťa zakladá a spravuje rodič alebo opatrovník. Dieťa sa pripojí jednorazovým QR kódom alebo 6 číslicami od dospelého; súhlas a dohľad patria rodičovi.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item2": {
+  "text": "Od dieťaťa nezbierame e-mail, heslo, priezvisko, dátum narodenia ani polohu. Dieťa si vyberá len meno (môže to byť prezývka), avatar a rámček z hotových obrázkov v aplikácii. Deti nemôžu pridávať fotky.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item3": {
+  "text": "Údaje dieťaťa vidí v aplikácii len jeho rodina. Nie sú verejné a nedostanú sa k nikomu inému.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item4": {
+  "text": "Rodič môže kedykoľvek zmeniť meno dieťaťa alebo odstrániť jeho profil spolu so všetkými údajmi (Nastavenia → dieťa → Odstrániť z rodiny).",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Právny základ (GDPR)",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Plnenie zmluvy, t. j. poskytovanie služby, ktorú používate (čl. 6 ods. 1 písm. b) GDPR): účet, rodina, úlohy, upozornenia.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item2": {
+  "text": "Oprávnený záujem (čl. 6 ods. 1 písm. f) GDPR): bezpečnosť, ochrana pred zneužitím, technické logy.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item3": {
+  "text": "Údaje dieťaťa spracúvame na žiadosť a pod dohľadom rodiča alebo zákonného zástupcu, ktorý zakladá jeho profil.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Kde sú údaje a kto ich spracúva",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s5_p1": {
+  "text": "Údaje nepredávame a neposkytujeme ich iným firmám na marketingové účely. Využívame len poskytovateľov, ktorí v našom mene technicky zabezpečujú prevádzku aplikácie:",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: aplikačný server, databáza a súbory (Cloudflare Workers, D1, R2). Databáza a súbory sú uložené v Európe (región západná Európa). Cloudflare posiela aj e-maily s kódom na zmenu hesla (Cloudflare Email Sending).",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: doručovanie push upozornení do telefónu. Upozornenie obsahuje krátky text, napr. názov úlohy a meno osoby.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit / služby Google Play</strong>: skener QR kódov, ktorý funguje priamo v telefóne.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_p2": {
+  "text": "Ak poskytovateľ spracúva údaje mimo Európskeho hospodárskeho priestoru, deje sa tak na základe štandardných zmluvných doložiek alebo rozhodnutia Európskej komisie o primeranej úrovni ochrany.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_p3": {
+  "text": "Spojenie so serverom je šifrované (HTTPS). Fotky a obrázky sú dostupné len cez podpísané odkazy platné najviac 48 hodín.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. Ako dlho uchovávame údaje",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Údaje účtu a rodiny: kým účet existuje. Po odstránení účtu alebo rodiny sa údaje okamžite vymažú vrátane fotiek.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item2": {
+  "text": "Pozývacie kódy a kódy na zmenu hesla: platia 15 minút, potom sú nepoužiteľné.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item3": {
+  "text": "Počítadlá pokusov o prihlásenie (s IP adresou alebo e-mailom): od 15 minút do 1 hodiny.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item4": {
+  "text": "Technické logy servera u Cloudflare: niekoľko dní.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item5": {
+  "text": "Tokeny upozornení: do odhlásenia, odstránenia účtu alebo zneplatnenia tokenu spoločnosťou Google.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Odstránenie účtu",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s7_p1": {
+  "text": "Účet sa dá odstrániť v aplikácii: Nastavenia → Účet → Odstrániť účet. Správca rodiny môže najprv odovzdať rolu správcu inému dospelému a odstrániť len svoj účet, alebo môže odstrániť celú rodinu so všetkými údajmi. Môžete nám tiež napísať na <a href=\"mailto:{contact_email}\">{contact_email}</a> z e-mailovej adresy účtu. Podrobnosti: <a href=\"/delete-account\">ako odstrániť účet</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Vaše práva",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s8_p1": {
+  "text": "Máte právo na prístup k svojim údajom, na ich opravu, vymazanie, obmedzenie spracúvania a prenosnosť, ako aj právo namietať. Rodič alebo opatrovník uplatňuje tieto práva v mene dieťaťa. Väčšinu zmien urobíte sami v aplikácii; v ostatných veciach napíšte na <a href=\"mailto:{contact_email}\">{contact_email}</a>, odpovieme do 30 dní.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_p2": {
+  "text": "Máte tiež právo podať sťažnosť poľskému dozornému orgánu – predsedovi Úradu na ochranu osobných údajov (Prezes Urzędu Ochrony Danych Osobowych, UODO), ul. Stawki 2, 00-193 Varšava, Poľsko, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Zmeny",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s9_p1": {
+  "text": "O dôležitých zmenách týchto zásad vás budeme informovať v aplikácii. Dátum poslednej zmeny je uvedený na začiatku stránky.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_delete.html_title": {
+  "text": "Odstránenie účtu",
+  "who": "public",
+  "where": "Account deletion page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_delete.title": {
+  "text": "Ako odstrániť účet v aplikácii {app_name}",
+  "who": "public",
+  "where": "Account deletion page: H1 heading of the page"
+ },
+ "page_delete.subtitle": {
+  "text": "Aplikácia {app_name}, {controller}",
+  "who": "public",
+  "where": "Account deletion page: grey subtitle under the H1",
+  "vars": [
+   "controller"
+  ]
+ },
+ "page_delete.in_app_heading": {
+  "text": "V aplikácii (okamžite)",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Prihláste sa ako dospelý.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item2": {
+  "text": "Otvorte <strong>Nastavenia</strong> a posuňte sa do sekcie <strong>Účet</strong>.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item3": {
+  "text": "Ťuknite na <strong>Odstrániť účet</strong>.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item4": {
+  "text": "Zadajte svoje heslo a potvrďte.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Správca rodiny</strong> (dospelý, ktorý rodinu založil, alebo ten, komu bola táto rola odovzdaná): ak sú v rodine ďalší dospelí, vyberte <strong>Odovzdať rolu správcu a odstrániť len môj účet</strong> a určte nového správcu; rodina zostane. Môžete tiež vybrať <strong>Odstrániť celú rodinu</strong>. Ak ste jediný dospelý, môžete odstrániť len celú rodinu. Rolu môžete odovzdať aj bez odstránenia účtu: <strong>Nastavenia → Rodičia a opatrovníci → Odovzdať rolu správcu</strong>.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.in_app_p2": {
+  "text": "Profil dieťaťa odstraňuje správca rodiny: <strong>Nastavenia → ťuknite na dieťa → Odstrániť z rodiny</strong>. Deti nemajú vlastný účet s e-mailom.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.by_email_heading": {
+  "text": "E-mailom (do 30 dní)",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "Ak nemáte prístup k aplikácii, napíšte na <a href=\"mailto:{contact_email}?subject=Odstr%C3%A1nenie%20%C3%BA%C4%8Dtu\">{contact_email}</a> z e-mailovej adresy, ktorou sa prihlasujete, a požiadajte o odstránenie účtu (alebo celej rodiny, ak ste jej správcom). Údaje vymažeme do 30 dní a potvrdíme vám to e-mailom.",
+  "who": "public",
+  "where": "Account deletion page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "Čo sa odstráni",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>Účet dospelého:</strong> e-mail, hash hesla, meno, profilová fotka, relácie, tokeny upozornení, pozývacie kódy a kódy na zmenu hesla. Úlohy, ktoré táto osoba vytvorila, zostanú v rodine (priradené správcovi, prípadne novému správcovi, ak mu odchádzajúci odovzdal rolu), bez jej údajov.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Celá rodina (správca):</strong> všetci členovia a ich údaje, úlohy, hlásenia o splnení, body, nálepky, odmeny, vlastné balíčky nálepiek, všetky fotky a obrázky, nastavenia rodiny.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Profil dieťaťa:</strong> meno, avatar a rámčeky, body, nálepky, história úloh a odmien, relácie a tokeny upozornení.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "Odstránenie v aplikácii je okamžité a nevratné. Kópie odstránených údajov neuchovávame. Krátkodobé technické logy servera (IP adresa, čas požiadavky) samy zmiznú po niekoľkých dňoch.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Zásady ochrany osobných údajov</a>",
+  "who": "public",
+  "where": "Account deletion page: link to the privacy policy at the end of the page"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Odstránenie účtu",
+  "who": "public",
+  "where": "Account deletion page: default email subject in the mailto link (URL-encoded)"
+ },
+ "tester_email.subject": {
+  "text": "Nová verzia aplikácie {app_name} ({version}) je tu!",
+  "who": "public",
+  "where": "Email to testers (Google Play): subject line",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.header_tagline": {
+  "text": "rodinné misie · verzia {version}",
+  "who": "public",
+  "max": 40,
+  "where": "Email to testers (Google Play): HTML header, caption under the app name (small font)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.greeting": {
+  "text": "Ahojte!",
+  "who": "public",
+  "where": "Email to testers (Google Play): greeting (HTML and text)"
+ },
+ "tester_email.intro_html": {
+  "text": "Je tu nová verzia aplikácie {app_name}. Ďakujeme, že ju testujete s nami!",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (HTML)"
+ },
+ "tester_email.intro_text": {
+  "text": "Je tu nová verzia aplikácie {app_name} ({version}). Ďakujeme, že ju testujete s nami!",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (text version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.whats_new_heading": {
+  "text": "Čo je nové",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the box listing what is new (with a colon in the text version); list items are release notes from a file"
+ },
+ "tester_email.parents_heading": {
+  "text": "Pre rodičov",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for parents (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "Ešte netestujete?",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Pripojte sa a nainštalujte si aplikáciu z Google Play pod tým istým účtom Google, na ktorý prišiel tento e-mail.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who have not joined yet (HTML)"
+ },
+ "tester_email.parents_join_text": {
+  "text": "Ešte netestujete? Pripojte sa tu (pod tým istým účtom Google, na ktorý prišiel tento e-mail):",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the opt-in link (text version; the link is on the next line)"
+ },
+ "tester_email.join_button": {
+  "text": "Pripojiť sa k testovaniu",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): orange button, the Google Play opt-in link"
+ },
+ "tester_email.pending_review": {
+  "text": "Google túto verziu ešte kontroluje. K testovaniu sa môžete pripojiť už teraz, a ak Google Play ukáže, že aplikácia nie je dostupná, pozrite sa znova o niekoľko hodín.",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note under the button, only when the version is awaiting review (PENDING_REVIEW=1)"
+ },
+ "tester_email.parents_already_heading": {
+  "text": "Už testujete?",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Aktualizujte aplikáciu v Google Play.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who already joined (HTML)"
+ },
+ "tester_email.parents_update_text": {
+  "text": "Už testujete? Aktualizujte aplikáciu v Google Play:",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the store link (text version)"
+ },
+ "tester_email.store_button": {
+  "text": "Otvoriť v Google Play",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the app's Google Play page"
+ },
+ "tester_email.kids_heading": {
+  "text": "Pre deti",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for children (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play neumožňuje deťom (účtom Google neplnoletých) pripojiť sa k testovaniu. Počas testovania môže dieťa používať aplikáciu {app_name} jedným z dvoch spôsobov:",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph of the children's section (HTML and text)"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Dieťa nemá vlastný telefón",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Použite aplikáciu z Google Play v telefóne rodiča: v Nastaveniach vyberte „Prepnúť na účet dieťaťa“ a podajte telefón dieťaťu. Návrat do účtu rodiča odomknete odtlačkom prsta, PIN kódom alebo vzorom, rovnako ako samotný telefón.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Dieťa nemá vlastný telefón: použite aplikáciu z Google Play v telefóne rodiča. V Nastaveniach vyberte „Prepnúť na účet dieťaťa“ a podajte telefón dieťaťu. Návrat do účtu rodiča odomknete odtlačkom prsta, PIN kódom alebo vzorom, rovnako ako samotný telefón.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph (text version)"
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Dieťa má vlastný telefón",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Nainštalujte doň aplikáciu z tohto odkazu. Android sa opýta na povolenie inštalácie mimo obchodu a ďalšie verzie si už aplikácia stiahne sama.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child with their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Dieťa má vlastný telefón: nainštalujte doň aplikáciu z tohto odkazu (Android sa opýta na povolenie inštalácie mimo obchodu, ďalšie verzie si aplikácia stiahne sama):",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the APK link (text version)"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Stiahnuť do telefónu dieťaťa",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the APK file"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "Po oficiálnom vydaní bude aplikácia {app_name} v Google Play dostupná aj v telefónoch detí.",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note at the end of the children's section (HTML and text)"
+ },
+ "tester_email.feedback_html": {
+  "text": "Niečo nefunguje alebo máte nápad? Odpíšte na tento e-mail, čítame všetko.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (HTML)"
+ },
+ "tester_email.feedback_text": {
+  "text": "Niečo nefunguje alebo máte nápad? Jednoducho odpíšte na tento e-mail.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (text version)"
+ },
+ "tester_email.signoff": {
+  "text": "Srdečne pozdravujeme celú rodinu!",
+  "who": "public",
+  "where": "Email to testers (Google Play): farewell line before the studio signature (HTML and text)"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "Ste na zozname testerov aplikácie {app_name}. Už nechcete testovať? Odpíšte „odhlásiť“.",
+  "who": "public",
+  "where": "Email to testers (Google Play): footer (small grey font, HTML only)"
+ }
+}

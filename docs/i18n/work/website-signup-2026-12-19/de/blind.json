@@ -1,0 +1,486 @@
+{
+ "_page": "Public web page for parents: a small indie studio looks for parents to test its free Android family app in a closed Google Play test. Tone: a friendly indie developer talking to another parent; informal, concrete, a little humour, no marketing-speak.",
+ "_reader": "who: public (a parent)",
+ "_placeholders": {
+  "{app}": "app name under the icon, inserted by the page: \"Missionen\" (fixed, cannot be inflected or changed)",
+  "{title}": "store title, inserted by the page: \"Missionen für die Familie\""
+ },
+ "_fixed_app_labels": {
+  "done_button": "Geschafft!",
+  "done_button_f": "Geschafft!",
+  "today_tab_child": "Heute",
+  "to_review_section": "Zum Bestätigen",
+  "redo_button": "Zurückschicken",
+  "one_is_enough": "Eins reicht",
+  "switch_to_child": "Zum Konto des Kindes wechseln",
+  "piggy_title": "Sparschwein",
+  "rarity_common": "Gewöhnlich",
+  "rarity_rare": "Selten",
+  "rarity_legendary": "Legendär",
+  "term_streak": "Serie",
+  "term_shield": "Schild"
+ },
+ "_note": "Fixed app labels and glossary terms are the app's real wording: do not propose other words for them; you may comment on how the sentence around them is built. Lower-casing / agreement of rarity words in running text is allowed.",
+ "keys": {
+  "meta.title": {
+   "text": "{title} · Testfamilien gesucht",
+   "who": "public",
+   "where": "Browser tab / search result title. {title} = the app's store title; after it a short 'we are looking for testers'"
+  },
+  "meta.description": {
+   "text": "Familien-App für Android: Missionen für Kinder, Punkte, Belohnungen und Sticker. Melde dich für den geschlossenen Test bei Google Play an.",
+   "who": "public",
+   "where": "Search-engine description of the page: what the app is, and an invitation to sign up for the closed test on Google Play"
+  },
+  "back": {
+   "text": "Stille Storm Studio",
+   "who": "public",
+   "where": "Top-left link back to the studio's site; studio name, never translated"
+  },
+  "lang.label": {
+   "text": "Sprache",
+   "who": "public",
+   "where": "Label of the language picker"
+  },
+  "lang.suggest": {
+   "text": "Auf Deutsch lesen",
+   "who": "public",
+   "where": "Short link shown to a visitor whose browser is set to this language while the page is in another one: 'Read in <this language>'"
+  },
+  "lang.dismiss": {
+   "text": "Schließen",
+   "who": "public",
+   "where": "Button closing that language suggestion"
+  },
+  "hero.badge": {
+   "text": "Testfamilien gesucht",
+   "who": "public",
+   "where": "Small badge above the app name at the top of the page"
+  },
+  "hero.chips[0]": {
+   "text": "Android",
+   "who": "public",
+   "where": "Chip under the headline (platform name)"
+  },
+  "hero.chips[1]": {
+   "text": "Geschlossener Test bei Google Play",
+   "who": "public",
+   "where": "Chip under the headline: the kind of test (closed test on Google Play)"
+  },
+  "hero.chips[2]": {
+   "text": "17 Sprachen",
+   "who": "public",
+   "where": "Chip under the headline: the app comes in 17 languages"
+  },
+  "hero.lead": {
+   "text": "Du teilst ein, welches Kind was macht – und am Ende bleibt das Nachhaken trotzdem an dir hängen? In der App „{app}“ gibst du deinem Kind eine Mission, es tippt auf „Geschafft!“, und du bestätigst, sobald du das aufgeräumte Zimmer wirklich gesehen hast. Mit den Punkten kauft sich dein Kind Belohnungen, die du festlegst, und sammelt Sticker fürs Album.",
+   "who": "public",
+   "where": "Lead paragraph at the top. Opens with the parent's everyday problem (you hand out things for the kids to do and still end up keeping track of who was supposed to do what), then what the app does: you give the child a mission, the child taps the done button (quoted app label), you approve once you have actually seen the tidy room; the child spends points on rewards you choose and collects stickers into an album. {app} = app name"
+  },
+  "hero.promise": {
+   "text": "Keine Werbung, keine Datensammlung über Kinder.",
+   "who": "public",
+   "where": "One short line under the lead: no ads, no collecting of children's data"
+  },
+  "hero.cta": {
+   "text": "Jetzt mittesten",
+   "who": "public",
+   "where": "Main button: scrolls to the sign-up form (become a tester)"
+  },
+  "hero.github": {
+   "text": "Code auf GitHub",
+   "who": "public",
+   "where": "Secondary link to the source code on GitHub"
+  },
+  "shots.title": {
+   "text": "So sieht es aus",
+   "who": "public",
+   "where": "Heading of the screenshot gallery"
+  },
+  "shots.welcome": {
+   "text": "Start: Familie anlegen oder per Code beitreten",
+   "who": "public",
+   "where": "Screenshot caption: start screen, you create a family or join with a code"
+  },
+  "shots.today": {
+   "text": "„Heute“ beim Kind: Missionen für heute und ein Fortschrittsbalken",
+   "who": "public",
+   "where": "Screenshot caption: the child's Today screen (quoted tab label) with today's missions and a progress bar"
+  },
+  "shots.frames": {
+   "text": "Avatar-Rahmen und Designs – jedes Kind sucht sich seine aus",
+   "who": "public",
+   "where": "Screenshot caption: avatar frames and themes, each child picks their own"
+  },
+  "shots.approvals": {
+   "text": "„Zum Bestätigen“: bestätigen oder zurückschicken",
+   "who": "public",
+   "where": "Screenshot caption: the parent's section of reported missions (quoted app section heading); you approve or send back to be redone"
+  },
+  "shots.shop": {
+   "text": "Shop: Belohnungen gegen Punkte – du legst sie fest",
+   "who": "public",
+   "where": "Screenshot caption: shop, rewards for points, chosen by the parent"
+  },
+  "shots.album": {
+   "text": "Stickeralbum",
+   "who": "public",
+   "where": "Screenshot caption: sticker album"
+  },
+  "shots.pack": {
+   "text": "Päckchen öffnen: gewöhnlich, selten, legendär",
+   "who": "public",
+   "where": "Screenshot caption: opening a sticker pack; the three rarities (app's rarity words)"
+  },
+  "shots.switch": {
+   "text": "Kein eigenes Handy? Dein Kind nutzt deins",
+   "who": "public",
+   "where": "Screenshot caption: a child without a phone uses the parent's phone"
+  },
+  "shots.prev": {
+   "text": "Vorheriger Screenshot",
+   "who": "public",
+   "where": "Accessible label of the gallery's 'previous screenshot' arrow"
+  },
+  "shots.next": {
+   "text": "Nächster Screenshot",
+   "who": "public",
+   "where": "Accessible label of the gallery's 'next screenshot' arrow"
+  },
+  "features.title": {
+   "text": "Was die App kann",
+   "who": "public",
+   "where": "Heading of the feature list (what the app can do)"
+  },
+  "features.items.missions.t": {
+   "text": "Missionen für Kinder",
+   "who": "public",
+   "where": "Feature card title: missions for children"
+  },
+  "features.items.missions.d": {
+   "text": "Einmalig oder wiederkehrend (täglich oder an bestimmten Tagen), mit Punkten und optionaler Frist. Für jedes Kind einzeln oder mit „Eins reicht“, wenn es genügt, dass ein Kind sie macht.",
+   "who": "public",
+   "where": "Feature card text: one-off or repeating (daily / on chosen days), with points and an optional deadline; for every child, or the app option where one child doing it is enough (quoted app label)"
+  },
+  "features.items.approve.t": {
+   "text": "Eltern checken vor Ort",
+   "who": "public",
+   "where": "Feature card title: the parent checks in real life (colloquial, slightly humorous)"
+  },
+  "features.items.approve.d": {
+   "text": "Dein Kind meldet die Mission, und du bestätigst, tippst auf „Zurückschicken“ oder gibst bei Verspätung weniger Punkte. Du kannst sie auch selbst für dein Kind als geschafft markieren.",
+   "who": "public",
+   "where": "Feature card text: the child reports, you approve, send it back (quoted app button label) or give fewer points for being late; you can also tick it off for the child"
+  },
+  "features.items.shop.t": {
+   "text": "Punkte und Belohnungsshop",
+   "who": "public",
+   "where": "Feature card title: points and a reward shop"
+  },
+  "features.items.shop.d": {
+   "text": "Die Belohnungen denkst du dir aus, z. B. 30 Minuten Zocken. Dein Kind kauft sie mit den gesammelten Punkten.",
+   "who": "public",
+   "where": "Feature card text: you invent the rewards (example: 30 minutes of gaming); the child buys them with collected points"
+  },
+  "features.items.streak.t": {
+   "text": "Serie und Schild",
+   "who": "public",
+   "where": "Feature card title: the two app terms 'streak' and 'shield'"
+  },
+  "features.items.streak.d": {
+   "text": "Eine Serie guter Tage. Alle 7 Tage gibt es einen Schild, der die Serie an einem schlechteren Tag rettet.",
+   "who": "public",
+   "where": "Feature card text: a streak of good days; every 7 days the child gets a shield that saves the streak on a worse day"
+  },
+  "features.items.stickers.t": {
+   "text": "Sticker und Alben",
+   "who": "public",
+   "where": "Feature card title: stickers and album"
+  },
+  "features.items.stickers.d": {
+   "text": "Päckchen mit Öffnungsanimation und drei Seltenheitsstufen: gewöhnlich, selten, legendär. Alles landet im Regal mit den Alben.",
+   "who": "public",
+   "where": "Feature card text: packs with an opening animation and rarities (app's three rarity words); everything lands on a shelf of albums"
+  },
+  "features.items.piggy.t": {
+   "text": "Sparschwein",
+   "who": "public",
+   "where": "Feature card title: the app's piggy bank feature"
+  },
+  "features.items.piggy.d": {
+   "text": "Dein Kind spart Punkte für ein selbst gewähltes Ziel, und ist das Sparschwein voll, wird es mit dem Hammer geknackt.",
+   "who": "public",
+   "where": "Feature card text: the child saves points towards a chosen goal and, when the piggy bank is full, smashes it with a hammer"
+  },
+  "features.items.styles.t": {
+   "text": "25 Designs zur Auswahl",
+   "who": "public",
+   "where": "Feature card title: 25 visual styles to choose from"
+  },
+  "features.items.styles.d": {
+   "text": "Jedes Kind bekommt seinen eigenen Look: Kawaii, Pixel-RPG, Manga, Weltall, Enten, Capybara… Dazu Avatare und Rahmen.",
+   "who": "public",
+   "where": "Feature card text: each child has their own look; examples of style names (kawaii, pixel RPG, manga, space, ducks, capybara…); plus avatars and frames"
+  },
+  "features.items.nomail.t": {
+   "text": "Kinder ohne E-Mail-Adresse",
+   "who": "public",
+   "where": "Feature card title: the child needs no e-mail address"
+  },
+  "features.items.nomail.d": {
+   "text": "Dein Kind tritt per QR-Code oder mit einem 6-stelligen Code von dir bei. Ohne E-Mail-Adresse und ohne echten Namen. Kein Handy? Klappt auch auf dem Handy der Eltern.",
+   "who": "public",
+   "where": "Feature card text: the child joins with a QR code or 6 digits from the parent; no e-mail, no real name; no phone? it also works on the parent's phone"
+  },
+  "features.extras": {
+   "text": "Außerdem: Erinnerungen mit Ruhezeiten, Wochenansicht, Missionsvorlagen und „Geschafft!“, das auch offline funktioniert.",
+   "who": "public",
+   "where": "One line under the cards: also reminders with quiet hours, a week view, mission templates, and the done button (quoted app label) working offline"
+  },
+  "how.title": {
+   "text": "So läuft der Test",
+   "who": "public",
+   "where": "Heading: how the test works"
+  },
+  "how.steps[0].t": {
+   "text": "Du meldest dich an",
+   "who": "public",
+   "where": "Step 1 title: you sign up"
+  },
+  "how.steps[0].d": {
+   "text": "Das Formular unten dauert eine Minute. Wir brauchen die E-Mail-Adresse deines Google-Kontos, weil der Test über Google Play läuft.",
+   "who": "public",
+   "where": "Step 1 text: the form below takes a minute; the e-mail of your Google account is needed because the test runs through Google Play"
+  },
+  "how.steps[1].t": {
+   "text": "Wir nehmen dich in den Test auf",
+   "who": "public",
+   "where": "Step 2 title: we add you to the test"
+  },
+  "how.steps[1].d": {
+   "text": "Wir schicken dir per E-Mail einen Link: Du trittst dem Test bei und installierst die App aus dem Play Store.",
+   "who": "public",
+   "where": "Step 2 text: you get an e-mail from us with a link; you join the test and install the app from the Play Store"
+  },
+  "how.steps[2].t": {
+   "text": "Ihr nutzt die App und sagt uns, was hakt",
+   "who": "public",
+   "where": "Step 3 title: you (the family, plural) use it and tell us what is not working"
+  },
+  "how.steps[2].d": {
+   "text": "Ganz normal, mit den Kindern, im Alltag. Jede Rückmeldung hilft – vor allem die grummelige.",
+   "who": "public",
+   "where": "Step 3 text: normally, with the kids, day to day; every remark helps, especially the grumpy one (light humour)"
+  },
+  "how.kids": {
+   "text": "Für Kinder mit eigenem Handy liegt der Einladung eine eigene Anleitung bei. Ein Kind ohne Handy nutzt das Handy der Eltern („Zum Konto des Kindes wechseln“).",
+   "who": "public",
+   "where": "Note under the steps: children with their own phone get separate instructions in the same e-mail; a child without a phone uses the parent's phone (quoted app label of the switch-to-child-account row)"
+  },
+  "reqs.title": {
+   "text": "Was du brauchst",
+   "who": "public",
+   "where": "Heading: what you need"
+  },
+  "reqs.items[0]": {
+   "text": "Android 8 oder neuer (läuft ab 7.0 mit aktuellem Android System WebView)",
+   "who": "public",
+   "where": "Requirement: Android 8 or newer (works from 7.0 with an up-to-date Android System WebView)"
+  },
+  "reqs.items[1]": {
+   "text": "Ein Google-Konto (Gmail oder Workspace)",
+   "who": "public",
+   "where": "Requirement: a Google account (Gmail or Workspace)"
+  },
+  "reqs.items[2]": {
+   "text": "Ein Land, in dem der Test schon läuft. Wir starten Land für Land. Wenn es bei dir noch nicht so weit ist, melde dich trotzdem an – wir schreiben dir, sobald es losgeht",
+   "who": "public",
+   "where": "Requirement: a country where the test already runs; we open country by country; if yours is not open yet, sign up and we will write when it opens"
+  },
+  "reqs.items[3]": {
+   "text": "Ca. 24 MB Speicherplatz",
+   "who": "public",
+   "where": "Requirement: about 24 MB of space"
+  },
+  "reqs.items[4]": {
+   "text": "Berechtigungen: Internet und optional Benachrichtigungen. Keine Kamera, kein Standort, keine Kontakte",
+   "who": "public",
+   "where": "Requirement/permissions: internet and optionally notifications; no camera, location or contacts"
+  },
+  "reqs.items[5]": {
+   "text": "Die App gibt es in 17 Sprachen, sie ist kostenlos und ohne Werbung",
+   "who": "public",
+   "where": "Fact line: the app works in 17 languages, is free and has no ads"
+  },
+  "form.title": {
+   "text": "Für den Test anmelden",
+   "who": "public",
+   "where": "Form heading: sign up for the test"
+  },
+  "form.lead": {
+   "text": "Ausfüllen, fertig. Wir melden uns per E-Mail mit dem Link zum Test.",
+   "who": "public",
+   "where": "Text under the form heading: fill it in and you are done; we will e-mail you a link to the test"
+  },
+  "form.name": {
+   "text": "Vorname oder Spitzname",
+   "who": "public",
+   "where": "Field label: first name or nickname"
+  },
+  "form.email": {
+   "text": "E-Mail-Adresse des Google-Kontos",
+   "who": "public",
+   "where": "Field label: e-mail of your Google account"
+  },
+  "form.emailPh": {
+   "text": "name@gmail.com",
+   "who": "public",
+   "where": "Placeholder: example gmail.com address with a neutral local word for 'name' (ASCII only before @)"
+  },
+  "form.emailHint": {
+   "text": "Gmail oder Google Workspace. Andere Adressen (z. B. von GMX) lehnt Google Play ab.",
+   "who": "public",
+   "where": "Hint under the e-mail field: Gmail or Google Workspace; Google Play rejects other addresses (may give one local non-Google provider as an example)"
+  },
+  "form.country": {
+   "text": "Land",
+   "who": "public",
+   "where": "Field label: country"
+  },
+  "form.countryPh": {
+   "text": "Land auswählen",
+   "who": "public",
+   "where": "Select placeholder: choose a country"
+  },
+  "form.countryOther": {
+   "text": "Anderes Land",
+   "who": "public",
+   "where": "Select option: another country"
+  },
+  "form.countryHint": {
+   "text": "Das Land deines Play-Store-Kontos. Der Test startet Land für Land. Wenn es bei dir noch nicht so weit ist, schreiben wir dir, sobald es losgeht.",
+   "who": "public",
+   "where": "Hint under the country field: the country of your Play Store account; the test opens country by country; if yours is not open yet, we will write when it opens"
+  },
+  "form.consent": {
+   "text": "Ich bin einverstanden, E-Mails zum Test zu bekommen (Link, Anleitung, Bitten um Feedback)",
+   "who": "public",
+   "where": "Checkbox: I agree to receive e-mails about the test (link, instructions, requests for feedback)"
+  },
+  "form.optional": {
+   "text": "Freiwillig, aber hilfreich",
+   "who": "public",
+   "where": "Sub-heading of the optional fields: optional, but it helps"
+  },
+  "form.kidsAges": {
+   "text": "Alter der Kinder",
+   "who": "public",
+   "where": "Field label: children's ages"
+  },
+  "form.kidsAgesHint": {
+   "text": "Z. B. 7, 10. Nur das Alter, keine Namen.",
+   "who": "public",
+   "where": "Hint: e.g. 7, 10; ages only, no names"
+  },
+  "form.kidsPhones": {
+   "text": "Haben die Kinder eigene Handys?",
+   "who": "public",
+   "where": "Question: do the children have their own phones?"
+  },
+  "form.yes": {
+   "text": "Ja",
+   "who": "public",
+   "where": "Radio option: yes"
+  },
+  "form.no": {
+   "text": "Nein",
+   "who": "public",
+   "where": "Radio option: no"
+  },
+  "form.android": {
+   "text": "Android-Version",
+   "who": "public",
+   "where": "Field label: Android version"
+  },
+  "form.device": {
+   "text": "Handymodell",
+   "who": "public",
+   "where": "Field label: phone model"
+  },
+  "form.comment": {
+   "text": "Sonst noch was?",
+   "who": "public",
+   "where": "Field label: anything else?"
+  },
+  "form.commentPh": {
+   "text": "Z. B. was euch am meisten nervt, wenn es darum geht, wer zu Hause was macht",
+   "who": "public",
+   "where": "Placeholder: e.g. what wears you (the family) out most about keeping track of who does what at home"
+  },
+  "form.privacy": {
+   "text": "Wir fragen nicht nach Namen, E-Mail-Adressen oder Fotos von Kindern und wollen sie auch nicht bekommen.",
+   "who": "public",
+   "where": "Privacy line: we do not ask for children's names, e-mail addresses or photos and do not want to receive them"
+  },
+  "form.privacyLink": {
+   "text": "Datenschutzerklärung",
+   "who": "public",
+   "where": "Link: privacy policy"
+  },
+  "form.submit": {
+   "text": "Jetzt anmelden",
+   "who": "public",
+   "where": "Submit button, first person: 'I'm signing up' / sign me up"
+  },
+  "form.sending": {
+   "text": "Wird gesendet…",
+   "who": "public",
+   "where": "Submit button while sending"
+  },
+  "form.success": {
+   "text": "Du stehst auf der Liste!",
+   "who": "public",
+   "where": "Success heading: you are on the list!"
+  },
+  "form.successText": {
+   "text": "Danke! Wir schicken dir den Link zum Test per E-Mail, meist innerhalb von ein, zwei Tagen. Falls der Test in deinem Land noch nicht läuft, melden wir uns, sobald es losgeht.",
+   "who": "public",
+   "where": "Success text: thanks; we will e-mail the test link, usually within a day or two; if the test has not opened in your country yet, we will get in touch when it does"
+  },
+  "form.error": {
+   "text": "Da ist etwas schiefgelaufen. Versuch es gleich noch mal.",
+   "who": "public",
+   "where": "Error message: something went wrong, try again in a moment"
+  },
+  "form.rateLimited": {
+   "text": "Zu viele Versuche auf einmal. Versuch es in ein paar Minuten noch mal.",
+   "who": "public",
+   "where": "Error message: too many attempts at once, try again in a few minutes"
+  },
+  "form.invalid": {
+   "text": "Bitte prüfe die markierten Felder.",
+   "who": "public",
+   "where": "Error message: check the highlighted fields"
+  },
+  "footer.made": {
+   "text": "Gemacht von Stille Storm Studio.",
+   "who": "public",
+   "where": "Footer: made by Stille Storm Studio (studio name untranslated)"
+  },
+  "footer.repo": {
+   "text": "Quellcode auf GitHub",
+   "who": "public",
+   "where": "Footer link: source code on GitHub"
+  },
+  "footer.privacy": {
+   "text": "Datenschutzerklärung",
+   "who": "public",
+   "where": "Footer link: privacy policy"
+  },
+  "footer.studio": {
+   "text": "Zurück zu Stille Storm Studio",
+   "who": "public",
+   "where": "Footer link: back to Stille Storm Studio"
+  }
+ }
+}

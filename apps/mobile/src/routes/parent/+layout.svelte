@@ -3,6 +3,7 @@
   import TabBar, { type Tab } from '#lib/components/TabBar.svelte';
   import { api } from '#lib/api.js';
   import { pendingCounts } from '#lib/badges.svelte.js';
+  import { t } from '#lib/i18n.svelte.js';
   import { session } from '#lib/session.svelte.js';
   import { dataThemeFor } from '#lib/themes/pickable.js';
   import type { LayoutProps } from './$types';
@@ -41,12 +42,12 @@
   });
 
   const tabs: Tab[] = $derived([
-    { href: '/parent/today', label: 'Dziś', icon: 'today', badge: pendingCounts.approvals },
-    { href: '/parent/week', label: 'Tydzień', icon: 'week' },
-    { href: '/parent/tasks', label: 'Zadania', icon: 'tasks' },
-    { href: '/parent/kids', label: 'Dzieci', icon: 'kids' },
-    { href: '/parent/rewards', label: 'Nagrody', icon: 'gift', badge: pendingCounts.redemptions },
-    { href: '/parent/settings', label: 'Ustawienia', icon: 'settings' },
+    { href: '/parent/today', label: t('parent_layout.tab_today'), icon: 'today', badge: pendingCounts.approvals },
+    { href: '/parent/week', label: t('parent_layout.tab_week'), icon: 'week' },
+    { href: '/parent/tasks', label: t('parent_layout.tab_tasks'), icon: 'tasks' },
+    { href: '/parent/kids', label: t('parent_layout.tab_kids'), icon: 'kids' },
+    { href: '/parent/rewards', label: t('parent_layout.tab_rewards'), icon: 'gift', badge: pendingCounts.redemptions },
+    { href: '/parent/settings', label: t('parent_layout.tab_settings'), icon: 'settings' },
   ]);
 </script>
 

@@ -1,0 +1,366 @@
+{
+ "terms": {
+  "task": {
+   "t": "missão",
+   "avoid": [
+    "tarefa",
+    "tarefa doméstica",
+    "afazer",
+    "obrigação",
+    "dever",
+    "trabalho de casa",
+    "lição de casa",
+    "serviço de casa"
+   ],
+   "note": "termo principal, como o nome «Missões»; pl. missões; „completar/cumprir uma missão”; „tarefa” = trabalho de casa da escola (BR) e obrigações – nunca"
+  },
+  "mission": {
+   "t": "missão",
+   "avoid": [],
+   "note": "idêntico a task; feminino: „missão nova”, „missão aprovada”"
+  },
+  "done_button": {
+   "t": "Consegui!",
+   "avoid": [
+    "Feito!",
+    "Pronto!",
+    "Concluído!",
+    "Terminei!",
+    "Fiz!",
+    "Já está!"
+   ],
+   "note": "uma só forma sem género, igual em PT e BR (9 car., max 12); grito de orgulho; seletor Zrobiłem/Zrobiłam desnecessário"
+  },
+  "approve": {
+   "t": "aprovar",
+   "avoid": [
+    "confirmar",
+    "validar",
+    "autorizar",
+    "aceitar (= pass_late)"
+   ],
+   "note": "botão „Aprovar”, estado „Aprovada”; PROPOSITADAMENTE diferente de pass_late"
+  },
+  "reject": {
+   "t": "devolver",
+   "avoid": [
+    "rejeitar",
+    "recusar",
+    "reprovar",
+    "chumbar"
+   ],
+   "note": "suave, sem castigo: botão „Devolver”, estado „Devolvida”; a criança vê „Vamos tentar outra vez?”"
+  },
+  "points": {
+   "t": "pontos",
+   "avoid": [
+    "moedas",
+    "dinheiro",
+    "ptos."
+   ],
+   "note": "ponto/pontos; abreviatura „pts” („50 pts”); „ganhar pontos”; não é dinheiro"
+  },
+  "sticker": {
+   "t": "sticker",
+   "avoid": [
+    "figurinha",
+    "cromo",
+    "autocolante",
+    "adesivo",
+    "selo",
+    "estampa"
+   ],
+   "note": "masculino: o sticker, os stickers; único termo entendido igual em PT e BR (figurinha/adesivo = BR, cromo/autocolante = PT)"
+  },
+  "album": {
+   "t": "álbum",
+   "avoid": [
+    "caderneta",
+    "livro",
+    "caderno"
+   ],
+   "note": "álbum de stickers; pl. álbuns"
+  },
+  "pack": {
+   "t": "pacote",
+   "avoid": [
+    "saqueta",
+    "pacotinho",
+    "embalagem",
+    "booster",
+    "pack"
+   ],
+   "note": "pacote de stickers; „Vamos abrir o pacote!”; pacotes ganham-se com a sequência, não se compram"
+  },
+  "piggy_bank": {
+   "t": "cofrinho",
+   "avoid": [
+    "mealheiro",
+    "porquinho",
+    "poupança (como termo)",
+    "conta poupança"
+   ],
+   "note": "neutro (mealheiro = só PT); „guardar no cofrinho”; no fim „abrir o cofrinho” (também „quebrar” em tom de brincadeira)"
+  },
+  "reward": {
+   "t": "recompensa",
+   "avoid": [
+    "prémio",
+    "prêmio",
+    "presente (como termo)",
+    "prenda",
+    "galardão"
+   ],
+   "note": "termo e títulos „Recompensas”; separador (max 10) = „Mimos” (Recompensas 11 car.; prémio/prêmio com acento diferente); comprada com pontos"
+  },
+  "shop": {
+   "t": "loja",
+   "avoid": [
+    "lojinha",
+    "store",
+    "shop",
+    "mercado"
+   ],
+   "note": "separador „Loja”; só com pontos, nunca com dinheiro de verdade"
+  },
+  "streak": {
+   "t": "sequência",
+   "avoid": [
+    "série",
+    "streak",
+    "ofensiva",
+    "combo"
+   ],
+   "note": "dias seguidos („sequência de 7 dias”, „7 dias seguidos”); NUNCA para schedule"
+  },
+  "bonus": {
+   "t": "extra",
+   "avoid": [
+    "bónus",
+    "bônus",
+    "bonificação",
+    "prémio (= reward)",
+    "gratificação"
+   ],
+   "note": "substantivo: „um extra de {points} pts”, chip „+{points} pts extra”; bónus/bônus com acento diferente em PT e BR"
+  },
+  "theme": {
+   "t": "tema",
+   "avoid": [
+    "motivo",
+    "skin",
+    "visual (como termo)"
+   ],
+   "note": "como Android („Tema escuro”); 25 temas"
+  },
+  "avatar": {
+   "t": "avatar",
+   "avoid": [
+    "foto de perfil (fora do sentido de foto)"
+   ],
+   "note": "masculino: avatar comum/raro"
+  },
+  "frame": {
+   "t": "moldura",
+   "avoid": [
+    "borda",
+    "contorno",
+    "quadro"
+   ],
+   "note": "moldura do avatar; FEMININO: „moldura rara”, „moldura lendária”"
+  },
+  "rarity_common": {
+   "t": "comum",
+   "avoid": [
+    "normal",
+    "básico",
+    "vulgar"
+   ],
+   "note": "como nos jogos: comum / raro / lendário; concorda: „sticker comum”, pl. „comuns”"
+  },
+  "rarity_rare": {
+   "t": "raro",
+   "avoid": [
+    "escasso",
+    "pouco comum (como etiqueta)"
+   ],
+   "note": "„sticker raro”, „moldura rara”; concordância de género/número"
+  },
+  "rarity_legendary": {
+   "t": "lendário",
+   "avoid": [
+    "épico",
+    "mítico"
+   ],
+   "note": "„sticker lendário”, „moldura lendária”"
+  },
+  "family": {
+   "t": "família",
+   "avoid": [
+    "apelido",
+    "sobrenome",
+    "clã"
+   ],
+   "note": "„nome da família” = nome na app; „apelido” = sobrenome (PT) / alcunha (BR) – nunca"
+  },
+  "home": {
+   "t": "casa",
+   "avoid": [
+    "lar (como termo)",
+    "apartamento",
+    "andar",
+    "moradia"
+   ],
+   "note": "„na casa da mãe”, „na casa do pai”, „duas casas”; „lar” lembra tarefas domésticas"
+  },
+  "parent": {
+   "t": "pai ou mãe / pais",
+   "avoid": [
+    "progenitor",
+    "responsável",
+    "encarregado de educação",
+    "tutor (fora de textos legais)"
+   ],
+   "note": "sing. sem forma neutra: à criança „a mãe ou o pai”, nas definições „pai ou mãe” ou „adulto”; pl. „pais”; legal: „titular das responsabilidades parentais”"
+  },
+  "adult": {
+   "t": "adulto",
+   "avoid": [
+    "pessoa adulta",
+    "os mais velhos",
+    "os grandes",
+    "maior de idade (fora de textos legais)"
+   ],
+   "note": "à criança (grown-up): „um adulto da família”, „a mãe, o pai ou outro adulto”"
+  },
+  "child": {
+   "t": "criança",
+   "avoid": [
+    "miúdo",
+    "garoto",
+    "guri",
+    "moleque",
+    "puto",
+    "menin@",
+    "criançx"
+   ],
+   "note": "pl. „crianças” (feminino para ambos os sexos – sem problema de género); separador „Crianças”; „filho/filha” só na relação"
+  },
+  "today": {
+   "t": "Hoje",
+   "avoid": [
+    "Hoje em dia",
+    "Resumo do dia"
+   ],
+   "note": "separador e ecrã principal"
+  },
+  "invite_code": {
+   "t": "código",
+   "avoid": [
+    "PIN",
+    "senha",
+    "palavra-passe"
+   ],
+   "note": "código de 6 dígitos ou código QR"
+  },
+  "device": {
+   "t": "dispositivo",
+   "avoid": [
+    "telemóvel",
+    "celular",
+    "aparelho",
+    "device"
+   ],
+   "note": "à criança „telefone” / „tablet”; telemóvel (PT) e celular (BR) regionais"
+  },
+  "profile": {
+   "t": "perfil",
+   "avoid": [
+    "conta (outro termo)"
+   ],
+   "note": "masculino"
+  },
+  "collection": {
+   "t": "coleção",
+   "avoid": [
+    "colecção",
+    "colecta",
+    "coleta"
+   ],
+   "note": "„a coleção” (AO90, igual em PT e BR)"
+  },
+  "pass_late": {
+   "t": "aceitar",
+   "avoid": [
+    "aprovar",
+    "validar",
+    "contar (como botão)",
+    "passar"
+   ],
+   "note": "pedido fora de prazo: „Aceitar”, „Aceitar por {points} pts”; PROPOSITADAMENTE diferente de approve; particípio difere (PT aceite / BR aceita) – nos estados evitar o particípio"
+  },
+  "template_list": {
+   "t": "Missões (separador)",
+   "avoid": [
+    "menu",
+    "catálogo",
+    "modelos (como nome do separador)"
+   ],
+   "note": "separador dos pais com modelos de missões"
+  },
+  "schedule": {
+   "t": "repetição",
+   "avoid": [
+    "série",
+    "sequência",
+    "calendário (como termo principal)",
+    "horário"
+   ],
+   "note": "atribuição cíclica: „Parar de repetir”, „repetições ativas”, „Mudar a repetição (a partir de amanhã)”; NÃO streak"
+  },
+  "shield": {
+   "t": "escudo",
+   "avoid": [
+    "proteção (como termo)",
+    "protetor"
+   ],
+   "note": "„O escudo salvou a sequência!”"
+  }
+ },
+ "forbidden": [
+  "\\btarefas?\\b",
+  "\\bafazeres?\\b",
+  "\\blidas?\\s+(da|de)\\s+casa\\b",
+  "\\btrabalhos?\\s+de\\s+casa\\b",
+  "\\bTPCs?\\b",
+  "\\bli[çc](ão|ões)\\s+de\\s+casa\\b",
+  "\\bdeveres?\\s+de\\s+casa\\b",
+  "\\bobriga[çc](ão|ões)\\s+(dom[ée]sticas?|de\\s+casa)\\b",
+  "\\bservi[çc]os?\\s+(de\\s+casa|dom[ée]sticos?)\\b",
+  "\\bfaxinas?\\b",
+  "\\btelem[óo]ve(l|is)\\b",
+  "\\bcelular(es)?\\b",
+  "\\bmealheiros?\\b",
+  "\\bfigurinhas?\\b",
+  "\\bcromos?\\b",
+  "\\bautocolantes?\\b",
+  "\\bmam[ãa]e\\b",
+  "\\bpapai\\b",
+  "\\bmamã\\b",
+  "\\bpapá\\b",
+  "\\bapelidos?\\b",
+  "\\butilizador(es|as?)?\\b",
+  "\\busu[áa]ri[oa]s?\\b",
+  "\\baplicativos?\\b",
+  "\\bpr[éê]mios?\\b",
+  "\\bb[óô]nus\\b",
+  "\\bvoc[êe]\\b",
+  "\\b(o|a)\\s+senhora?\\b",
+  "\\b(teu|tua|teus|tuas)\\b",
+  "\\b(colec|ac|direc|selec|protec|correc)ção\\b",
+  "\\bóptim[oa]s?\\b",
+  "\\brapariga\\b",
+  "\\bputos?\\b",
+  "\\bbichas?\\b"
+ ]
+}

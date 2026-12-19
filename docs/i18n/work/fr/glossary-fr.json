@@ -1,0 +1,332 @@
+{
+ "terms": {
+  "task": {
+   "t": "mission",
+   "avoid": [
+    "tâche (comme terme principal)",
+    "corvée",
+    "tâche ménagère",
+    "devoir",
+    "travail",
+    "boulot"
+   ],
+   "note": "terme principal, comme le nom du store « Mes missions » ; « réussir / terminer une mission »"
+  },
+  "mission": {
+   "t": "mission",
+   "avoid": [],
+   "note": "identique à task ; pluriel missions"
+  },
+  "done_button": {
+   "t": "Ça y est !",
+   "avoid": [
+    "J’ai fini !",
+    "C’est fait !",
+    "Terminé !",
+    "J’ai fait !"
+   ],
+   "note": "une seule forme sans genre ; cri de fierté ; même texte que le nom de l’appli (comme en « I did it! ») ; U+202F avant « ! »"
+  },
+  "approve": {
+   "t": "valider",
+   "avoid": [
+    "approuver",
+    "autoriser",
+    "accepter (réservé à pass_late)",
+    "confirmer"
+   ],
+   "note": "bouton « Valider », état « Validé » ; VOLONTAIREMENT différent de pass_late"
+  },
+  "reject": {
+   "t": "renvoyer",
+   "avoid": [
+    "refuser",
+    "rejeter",
+    "décliner",
+    "échouer"
+   ],
+   "note": "doux, sans punition ; bouton « Renvoyer » ; l’enfant voit « À refaire », « Encore un petit effort ! »"
+  },
+  "points": {
+   "t": "points",
+   "avoid": [
+    "pièces",
+    "jetons",
+    "argent",
+    "crédits"
+   ],
+   "note": "point/points ; abréviation « pts » sans point final, espace insécable (« 50 pts ») ; « gagner des points », pas « collecter » ; aucune vraie monnaie"
+  },
+  "sticker": {
+   "t": "autocollant",
+   "avoid": [
+    "sticker",
+    "gommette",
+    "collant",
+    "vignette",
+    "image"
+   ],
+   "note": "l’autocollant (masc.) ; compris en FR, BE, CH et QC ; « sticker » = anglicisme, « collant » = québécois, « gommette » = maternelle"
+  },
+  "album": {
+   "t": "album",
+   "avoid": [
+    "cahier",
+    "livre",
+    "classeur"
+   ],
+   "note": "album d’autocollants ; pluriel albums"
+  },
+  "pack": {
+   "t": "pochette",
+   "avoid": [
+    "paquet",
+    "booster",
+    "pack",
+    "sachet",
+    "colis"
+   ],
+   "note": "comme les pochettes Panini ; « pochette d’autocollants », « Ouvre ta pochette ! » ; récompense de série, jamais achetée"
+  },
+  "piggy_bank": {
+   "t": "tirelire",
+   "avoid": [
+    "cochon",
+    "caisse",
+    "compte épargne"
+   ],
+   "note": "« mettre dans la tirelire », à la fin « casser la tirelire » (expression naturelle) ou « ouvrir »"
+  },
+  "reward": {
+   "t": "récompense",
+   "avoid": [
+    "prix (ambigu : prix = cena)",
+    "cadeau (sauf onglet)",
+    "lot",
+    "gain"
+   ],
+   "note": "récompense choisie par la famille, payée en points ; « Récompenses » = 11 car. → onglet (max 10) « Cadeaux »"
+  },
+  "shop": {
+   "t": "boutique",
+   "avoid": [
+    "magasin",
+    "commerce",
+    "store",
+    "shop",
+    "petite boutique"
+   ],
+   "note": "onglet « Boutique » (8) ; uniquement des points, jamais de vrai argent"
+  },
+  "streak": {
+   "t": "série",
+   "avoid": [
+    "streak",
+    "suite",
+    "répétition",
+    "enchaînement"
+   ],
+   "note": "jours d’affilée, comme Duolingo FR (« série de 7 jours », « 7 jours d’affilée ») ; JAMAIS pour schedule"
+  },
+  "bonus": {
+   "t": "bonus",
+   "avoid": [
+    "prime",
+    "extra",
+    "supplément"
+   ],
+   "note": "invariable (« des bonus », « +5 pts de bonus ») ; prime = prime salariale"
+  },
+  "theme": {
+   "t": "thème",
+   "avoid": [
+    "motif",
+    "skin",
+    "apparence (comme terme)"
+   ],
+   "note": "comme Android FR (« Thème sombre ») ; 25 thèmes"
+  },
+  "avatar": {
+   "t": "avatar",
+   "avoid": [
+    "photo de profil (sauf vraie photo)",
+    "personnage"
+   ],
+   "note": "l’avatar (masc.) : avatar commun / rare / légendaire"
+  },
+  "frame": {
+   "t": "cadre",
+   "avoid": [
+    "bordure",
+    "contour",
+    "encadrement"
+   ],
+   "note": "cadre d’avatar (masc.)"
+  },
+  "rarity_common": {
+   "t": "commun",
+   "avoid": [
+    "ordinaire",
+    "normal",
+    "banal",
+    "standard"
+   ],
+   "note": "comme dans les jeux : commun / rare / légendaire ; accord : autocollant commun, pochette commune ; adjectif APRÈS le nom"
+  },
+  "rarity_rare": {
+   "t": "rare",
+   "avoid": [
+    "peu commun"
+   ],
+   "note": "autocollant rare (après le nom ; « un rare autocollant » = un des rares)"
+  },
+  "rarity_legendary": {
+   "t": "légendaire",
+   "avoid": [
+    "épique",
+    "mythique"
+   ],
+   "note": "autocollant légendaire"
+  },
+  "family": {
+   "t": "famille",
+   "avoid": [
+    "foyer",
+    "ménage",
+    "nom de famille (= nazwisko)"
+   ],
+   "note": "« nom de la famille », « nom de votre famille » – jamais « nom de famille » (= nom patronymique) ; adjectif « familial » ou « en famille »"
+  },
+  "home": {
+   "t": "maison",
+   "avoid": [
+    "foyer",
+    "ménage",
+    "domicile (sauf textes juridiques)",
+    "logement"
+   ],
+   "note": "l’enfant peut avoir plusieurs maisons : « chez maman », « chez papa », « deux maisons »"
+  },
+  "parent": {
+   "t": "parent",
+   "avoid": [
+    "parent·e",
+    "tuteur (sauf textes juridiques)",
+    "géniteur"
+   ],
+   "note": "masc. épicène ; dans les textes enfant : « papa ou maman », « tes parents » ; juridique : « titulaire de l’autorité parentale » si nécessaire"
+  },
+  "adult": {
+   "t": "adulte",
+   "avoid": [
+    "grande personne",
+    "grand",
+    "majeur"
+   ],
+   "note": "épicène ; aussi dans les textes enfant (« Demande à un adulte ») – pas de distinction adult/grown-up en fr"
+  },
+  "child": {
+   "t": "enfant",
+   "avoid": [
+    "gamin",
+    "gosse",
+    "môme",
+    "kid",
+    "bambin"
+   ],
+   "note": "épicène (un/une enfant) ; pluriel enfants ; onglet « Enfants »"
+  },
+  "today": {
+   "t": "Aujourd’hui",
+   "avoid": [
+    "Auj.",
+    "Ce jour",
+    "Tableau de bord"
+   ],
+   "note": "onglet et écran principal ; 11 car. > max 10 de l’onglet → à décider : relever max à 11, sinon « Jour » (paire avec « Semaine ») ; apostrophe U+2019"
+  },
+  "invite_code": {
+   "t": "code",
+   "avoid": [
+    "PIN",
+    "mot de passe",
+    "code d’invitation (sauf si clarté nécessaire)"
+   ],
+   "note": "« code à 6 chiffres » ou « code QR »"
+  },
+  "device": {
+   "t": "appareil",
+   "avoid": [
+    "device",
+    "dispositif",
+    "machine"
+   ],
+   "note": "dans les textes enfant : « téléphone », « tablette » (jamais portable/cellulaire/natel)"
+  },
+  "profile": {
+   "t": "profil",
+   "avoid": [
+    "compte (autre notion)"
+   ],
+   "note": "le profil (masc.)"
+  },
+  "collection": {
+   "t": "collection",
+   "avoid": [
+    "recueil"
+   ],
+   "note": "« ma collection » ; verbe « collectionner »"
+  },
+  "pass_late": {
+   "t": "accepter",
+   "avoid": [
+    "valider (réservé à approve)",
+    "compter",
+    "passer",
+    "approuver"
+   ],
+   "note": "accepter une déclaration en retard – VOLONTAIREMENT différent de approve ; bouton « Accepter », « Accepter pour {points} pts »"
+  },
+  "template_list": {
+   "t": "Missions",
+   "avoid": [
+    "Menu",
+    "Modèles (comme nom d’onglet)",
+    "Catalogue",
+    "Liste"
+   ],
+   "note": "onglet parent avec les modèles de missions (8 car.)"
+  },
+  "schedule": {
+   "t": "répétition",
+   "avoid": [
+    "série",
+    "planning",
+    "périodicité",
+    "programme"
+   ],
+   "note": "attribution récurrente ; « Arrêter la répétition », « répétitions en cours », « se répète chaque lundi » ; « récurrence » acceptable dans les réglages ; JAMAIS streak"
+  },
+  "shield": {
+   "t": "bouclier",
+   "avoid": [
+    "protection",
+    "écu",
+    "gel de série"
+   ],
+   "note": "« Le bouclier a sauvé ta série ! » (masc.)"
+  }
+ },
+ "forbidden": [
+  "\\bcorvées?\\b",
+  "\\btâches?\\s+(ménagères?|domestiques?)\\b",
+  "\\btravaux\\s+(ménagers|domestiques)\\b",
+  "\\btravail\\s+(ménager|domestique)\\b",
+  "\\bfaire\\s+le\\s+ménage\\b",
+  "\\bdevoirs\\b",
+  "\\bobligations?\\b(?!\\s+l[ée]gales?)",
+  "\\bstickers?\\b",
+  "\\bstreaks?\\b",
+  "\\bboosters?\\b"
+ ]
+}

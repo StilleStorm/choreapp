@@ -1,0 +1,118 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Google Play feature graphic (template)</title>
+<!--
+  Template of the 1024x500 Google Play feature graphic. Rendered by scripts/feature-graphic.py, which passes
+  the texts in the URL: template.html?d=<base64url of JSON {lang, name, tagline, lines:[..], sizes?}>.
+  The page fits each text element to the text column (shrinks the font size step by step, down to a floor)
+  and writes the result (JSON) to the data-fit attribute of the body. With "sizes" given it only applies them (second pass).
+  Fonts are the app's own bundled files (apps/mobile/static/fonts): Inter 700 for Latin and Cyrillic,
+  Zen Maru Gothic 700 (+ the Noto Sans JP supplement) for Japanese.
+-->
+<style>
+@font-face { font-family: 'FG Latin'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/Inter-700-latin.woff2') format('woff2'); }
+@font-face { font-family: 'FG LatinExt'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/Inter-700-latin-ext.woff2') format('woff2'); }
+@font-face { font-family: 'FG Cyrillic'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/cyrillic/Inter-700-cyrillic.woff2') format('woff2'); }
+@font-face { font-family: 'FG Ja'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/ja/ZenMaruGothic-700-ja.woff2') format('woff2'); }
+@font-face { font-family: 'FG JaSup'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/ja/NotoSansJP-700-ja-supplement.woff2') format('woff2'); }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1024px; height: 500px; overflow: hidden; background: #f7891c; }
+body {
+  position: relative;
+  /* each file is a subset, so the browser falls through the list glyph by glyph */
+  font-family: 'FG Latin', 'FG LatinExt', 'FG Cyrillic', 'FG Ja', 'FG JaSup', sans-serif;
+  font-weight: 700;
+  font-synthesis: none;
+  font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(ellipse 720px 520px at 36% 50%, #fcab34 0%, #f99c2b 45%, rgba(247, 137, 28, 0) 100%),
+    linear-gradient(90deg, #f7891c 0%, #f78b1e 50%, #f68016 100%);
+}
+#glow {
+  position: absolute; left: 44px; top: 88px; width: 324px; height: 324px; border-radius: 84px;
+  background: #ffc23c; opacity: 0.55; filter: blur(10px);
+}
+#icon {
+  position: absolute; left: 56px; top: 100px; width: 300px; height: 300px; border-radius: 68px;
+  background: url('../icon-512.png') center / 100% 100% no-repeat;
+}
+#col { position: absolute; left: 402px; top: 0; width: 582px; height: 500px; }
+#col > div { position: absolute; left: 0; white-space: pre; }
+#name { top: 106px; height: 108px; line-height: 108px; font-size: 96px; color: #ffffff; text-shadow: 3px 4px 0 #aa5000; letter-spacing: -0.01em; }
+#tagline { top: 219px; height: 52px; line-height: 52px; font-size: 44px; color: #fff7e6; text-shadow: 2px 3px 0 #aa5000; }
+#lines { top: 302px; line-height: 36px; font-size: 28.5px; color: #5a2800; }
+#avatars { top: 388px; left: -2px !important; display: flex; gap: 12px; }
+#avatars span {
+  display: block; width: 92px; height: 92px; border-radius: 50%; border: 5px solid #ffffff;
+  background-color: #ffecc8; background-size: cover; background-position: center;
+}
+/* Japanese: full-width glyphs are taller and wider than Latin ones at the same size */
+html[lang='ja'] #name { font-size: 80px; letter-spacing: 0; }
+html[lang='ja'] #tagline { font-size: 39px; }
+html[lang='ja'] #lines { font-size: 27px; }
+</style>
+</head>
+<body>
+<div id="glow"></div>
+<div id="icon"></div>
+<div id="col">
+  <div id="name"></div>
+  <div id="tagline"></div>
+  <div id="lines"></div>
+  <div id="avatars">
+    <span style="background-image:url('../../../apps/api/public/builtin/theme-avatars/kawaii/girl1.webp')"></span>
+    <span style="background-image:url('../../../apps/api/public/builtin/theme-avatars/space/boy2.webp')"></span>
+    <span style="background-image:url('../../../apps/api/public/builtin/theme-avatars/capybara/girl2.webp')"></span>
+  </div>
+</div>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search).get('d');
+  const b64 = q.replace(/-/g, '+').replace(/_/g, '/');
+  const data = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64), (c) => c.charCodeAt(0))));
+  document.documentElement.lang = data.lang;
+  const el = { name: document.getElementById('name'), tagline: document.getElementById('tagline'), lines: document.getElementById('lines') };
+  el.name.textContent = data.name;
+  el.tagline.textContent = data.tagline;
+  el.lines.textContent = data.lines.join('\n');
+  await document.fonts.load("700 40px 'FG Latin'", data.name + data.tagline + data.lines.join(''));
+  await Promise.all([...document.fonts].map((f) => f.load().catch(() => null)));
+  await document.fonts.ready;
+
+  const FLOOR = { name: 48, tagline: 24, lines: 19 }; // px; below this the text is too small for a store banner
+  const STEP = 0.5;
+  const maxW = document.getElementById('col').clientWidth;
+  const fit = {};
+  for (const k of ['name', 'tagline', 'lines']) {
+    const e = el[k];
+    const base = parseFloat(getComputedStyle(e).fontSize);
+    let size = base;
+    if (data.sizes) {
+      size = data.sizes[k];
+      e.style.fontSize = size + 'px';
+    } else {
+      // the shadow of the name and the tagline adds a few px to the right
+      const extra = k === 'lines' ? 0 : 4;
+      while (e.getBoundingClientRect().width + extra > maxW && size - STEP >= FLOOR[k]) {
+        size -= STEP;
+        e.style.fontSize = size + 'px';
+      }
+    }
+    const w = e.getBoundingClientRect().width;
+    fit[k] = { base, size, width: Math.round(w * 10) / 10, overflow: w > maxW };
+  }
+  // when the two dark lines shrink, tighten their line height so the block stays under the tagline
+  const ls = parseFloat(getComputedStyle(el.lines).fontSize);
+  el.lines.style.lineHeight = Math.max(27, Math.round(ls * 1.26)) + 'px';
+  fit.maxWidth = maxW;
+  fit.lineCount = data.lines.length;
+  fit.fontsFailed = [...document.fonts].filter((f) => f.status !== 'loaded').map((f) => f.family);
+  document.body.dataset.fit = JSON.stringify(fit);
+})().catch((e) => { document.body.dataset.fit = JSON.stringify({ error: String(e) }); });
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+ "part_A_names": [
+  {"id": "a1", "verdict": "acceptable", "comment": "Stjernedag = 'star day'. A parent reads it as 'a great day' or 'a day where you shine'. Warm, positive, and a 6-year-old says it easily. It is not a set phrase, so it sounds a little like a one-off event (a theme day at school or kindergarten) rather than an app, and stars are not something the app actually uses (points and stickers are). Nothing negative to confuse it with. 10 characters, fits under the icon."},
+  {"id": "a2", "verdict": "acceptable", "comment": "Heltemærker = 'hero badges/stickers'. Clear and playful, but it describes a sticker or badge collection, not missions and rewards, so a parent may expect a sticker app. A plural compound sounds more like a product or a scout-badge set than a brand. 'mærker' also means brands or marks, which is mildly ambiguous. A child can say it, but it is the clunkiest of the four. Grammatically awkward in 'appen Heltemærker'."},
+  {"id": "a3", "verdict": "natural", "comment": "Heltedag = 'hero day'. Children know 'helt' from 'superhelt'. 'I dag er du helt' is exactly the playful tone you want, with no sense of duty. Short (8), easy for a 6-year-old to say, and works smoothly in 'appen Heltedag'. A slight risk of sounding like an event ('heltedag i børnehaven'), but that reads as fun, not wrong. Main drawback: closeness to DayHero (see part E)."},
+  {"id": "a4", "verdict": "acceptable", "comment": "Stjernejagt = 'star hunt'. It echoes 'skattejagt' (treasure hunt), so it is very playful and children like it. It sounds like a game or an outdoor activity (or stargazing) rather than an everyday family app, and the app has no stars to hunt. 'jagt' is fine for children in this compound. 11 characters."},
+  {"id": "ranking_A", "verdict": "rank", "comment": "1. Heltedag, 2. Stjernedag, 3. Stjernejagt, 4. Heltemærker. If the DayHero closeness is a real concern, Stjernedag is a safe and close second."}
+ ],
+ "part_B_store_titles": [
+  {"id": "t1", "verdict": "acceptable", "tells_what_app_is": "partly", "comment": "Grammatical, and it says 'family'. But in Danish 'udfordringer i familien' often means family difficulties or problems, so 'familieudfordringer' can sound like a counselling or therapy app at first glance. Needs a positive word next to it, which does not fit in 30 characters."},
+  {"id": "t2", "verdict": "natural", "tells_what_app_is": "partly", "comment": "'sjove' removes the 'problems' reading and sets a playful tone. Reads naturally. It does not say 'children' or 'family', but the icon and screenshots will."},
+  {"id": "t3", "verdict": "acceptable", "tells_what_app_is": "no", "comment": "Correct but bare and vague. On its own, 'udfordringer' can mean problems, fitness challenges or puzzles."},
+  {"id": "t4", "verdict": "odd", "tells_what_app_is": "no", "comment": "Reads like a sticker pack, for example for chat apps. Misleading about what the app does."},
+  {"id": "t5", "verdict": "acceptable", "tells_what_app_is": "yes", "comment": "Tells a parent it is a reward system, which is what many Danish parents search for. Singular 'belønning' sounds slightly clipped; 'point og belønninger' would be more natural but is 31 characters."}
+ ],
+ "ranking_B": ["t2", "t5", "t1", "t3", "t4"],
+ "own_titles": [
+  {"title": "Heltedag – belønningsskema", "chars": 26, "comment": "'belønningsskema' (reward chart) is the everyday Danish word parents use and search for. It says exactly what the app replaces, with no sense of duty."},
+  {"title": "Heltedag – helte i hverdagen", "chars": 28, "comment": "Playful and natural ('hverdagens helte' is a familiar phrase). It explains the name but says less about what the app does than the title above."}
+ ],
+ "part_C_sentences": [
+  {"id": "s1", "verdict": "ok", "better": null, "proposed": null, "comment": "Natural subject line."},
+  {"id": "s2", "verdict": "change", "better": null, "proposed": "Nogen har bedt om at skifte adgangskoden til en konto i Heltedag – familieappen med udfordringer og belønninger.", "comment": "The trailing 'med udfordringer og belønninger' hangs awkwardly after the name (it reads as if the account comes with challenges). Moving the description into an appositive after a dash reads naturally."},
+  {"id": "s3", "verdict": "ok", "better": "a", "proposed": null, "comment": "a is the usual Danish wording for this footer. b is correct but sounds stiff and translated."},
+  {"id": "s4", "verdict": "ok", "better": null, "proposed": null, "comment": "Fine."},
+  {"id": "s5", "verdict": "ok", "better": null, "proposed": null, "comment": "Fine."},
+  {"id": "s6", "verdict": "ok", "better": null, "proposed": null, "comment": "Natural."},
+  {"id": "s7", "verdict": "ok", "better": "a", "proposed": "Heltedag fra Stille Storm Studio", "comment": "a is acceptable; b with a comma reads like an address line. In a subtitle, 'appen' is unnecessary. 'Heltedag fra Stille Storm Studio' is the most natural option, but a can stay."},
+  {"id": "s8", "verdict": "ok", "better": "a", "proposed": null, "comment": "a is natural and friendly. In b, 'venter allerede på jer' sounds translated, and 'Den nye version' with the definite form is odd in a subject line."},
+  {"id": "s9", "verdict": "ok", "better": "a", "proposed": null, "comment": "The 'Der er kommet…' construction is the idiomatic Danish way to say this. b is correct but a bit stiff."},
+  {"id": "s10", "verdict": "ok", "better": "b", "proposed": null, "comment": "Both are correct. b matches s9 and flows better. a ending on 'er kommet' is a little flat."},
+  {"id": "s11", "verdict": "change", "better": null, "proposed": "Google Play tillader ikke at børn (Google-konti for personer under 18 år) er med i test. Så længe testen kører, kan barnet bruge appen Heltedag på to måder:", "comment": "'på en af to måder' is a calque; Danish says 'på to måder'. 'deltager i test' is fine, but 'er med i test' is more everyday. 'Så længe testen kører' sounds more natural than 'Mens testen står på'."},
+  {"id": "s12", "verdict": "change", "better": null, "proposed": "Efter lanceringen kan børnene også hente appen Heltedag fra Google Play på deres egne telefoner.", "comment": "The passive 'kan … hentes … på børns telefoner' is stiff, and 'børns' without an article sounds generic or legal. Use the active voice with 'børnene'."},
+  {"id": "s13", "verdict": "ok", "better": null, "proposed": null, "comment": "Natural; »afmeld« is clear."}
+ ],
+ "part_D_store_description": [
+  {"id": "d1", "verdict": "ok", "comment": "Natural, warm opening; 'sjove' keeps 'udfordringer' positive."},
+  {"id": "d2", "verdict": "ok", "comment": "Fine. 'Heltedag er gratis.' without 'appen' would be slightly more natural in a store description, but this is not wrong."}
+ ],
+ "part_E_proximity": [
+  {"id": "e1", "verdict": "see comment", "comment": "Stjernedag: faint (only 'dag' is shared). Heltemærker: faint (only 'helt' is shared). Stjernejagt: none. Heltedag: noticeable, close to confusing. It is DayHero translated word for word with the parts swapped (dag + helt). Danish parents routinely translate English names in their heads, and DayHero is in the same niche (children's daily routines) and is used in Danish schools and institutions. In conversation ('the app with hero and day…'), parents could mix them up, and a search for 'helte dag app' might surface both. Not a deal-breaker, but a real consideration for the Danish market."}
+ ],
+ "note": "Recurring point for the language card: in Danish, 'udfordring(er)' on its own (especially next to 'familie') can mean difficulties or problems. In store titles and first sentences, pair it with a positive word ('sjove udfordringer'). Also, 'appen' before the name is natural in running text but redundant in subtitles, page headers and store descriptions."
+}

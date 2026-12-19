@@ -1,0 +1,1269 @@
+{
+ "album_book.aria_label": {
+  "text": "{label}{album}: {owned} av {total}",
+  "who": "child",
+  "where": "Child's profile, album shelf and favourite album next to the avatar: aria-label of the album book (screen reader)",
+  "vars": [
+   "label",
+   "album",
+   "owned",
+   "total"
+  ]
+ },
+ "album_book.aria_new_suffix": {
+  "text": ", nye klistremerker",
+  "who": "child",
+  "where": "Addition to the album aria-label when there are new stickers"
+ },
+ "album_book.new_badge": {
+  "text": "Nytt!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's profile, badge on the album cover with new stickers"
+ },
+ "avatar_picker.load_error": {
+  "text": "Kunne ikke laste inn dette bildet.",
+  "who": "parent",
+  "where": "Parent's Settings, error message under the profile photo picker"
+ },
+ "avatar_picker.choose_photo_aria": {
+  "text": "Velg bilde",
+  "who": "parent",
+  "where": "Parent's Settings, aria-label of the avatar button (opens the photo picker)"
+ },
+ "avatar_picker.change_photo": {
+  "text": "Bytt bilde",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, small button under the avatar when a photo already exists"
+ },
+ "avatar_picker.add_photo": {
+  "text": "Legg til bilde",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, small button under the avatar when there is no photo"
+ },
+ "back_header.back_aria": {
+  "text": "Tilbake",
+  "who": "both",
+  "where": "Header with a back button (login, registration, mission editing, album, piggy bank, themes etc.), aria-label of the back arrow"
+ },
+ "back_notice.press_again_to_exit": {
+  "text": "Trykk Tilbake én gang til for å avslutte",
+  "who": "both",
+  "where": "Bubble at the bottom of the home screen (Android) after the first press of the system Back button"
+ },
+ "busy_duck.loading_sr": {
+  "text": "Laster inn …",
+  "who": "both",
+  "where": "Screen-reader-only text for the spinning duck (loading, many screens)"
+ },
+ "day_edit_form.err_title_required": {
+  "text": "Skriv inn navnet på oppdraget.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, validation error"
+ },
+ "day_edit_form.err_choose_who": {
+  "text": "Velg hvem endringen gjelder.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, error: no child chosen"
+ },
+ "day_edit_form.err_date_past": {
+  "text": "Velg i dag eller en senere dag.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, error: date in the past"
+ },
+ "day_edit_form.title_move_today": {
+  "text": "Flytt til i dag",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, form title in the mode of moving an overdue mission to today"
+ },
+ "day_edit_form.title_this_day": {
+  "text": "Endre bare denne dagen",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, form title"
+ },
+ "day_edit_form.for_whom_label": {
+  "text": "For hvem",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label above the child chips"
+ },
+ "day_edit_form.name_label": {
+  "text": "Navn",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the mission name field"
+ },
+ "day_edit_form.day_label": {
+  "text": "Dag",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the date field"
+ },
+ "day_edit_form.due_time_checkbox": {
+  "text": "Innen et bestemt klokkeslett",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the checkbox"
+ },
+ "day_edit_form.time_label": {
+  "text": "Klokkeslett",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the time field"
+ },
+ "day_edit_form.points_label": {
+  "text": "Poeng",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the points toggle"
+ },
+ "day_edit_form.points_small": {
+  "text": "Små · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.points_medium": {
+  "text": "Middels · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.points_large": {
+  "text": "Store · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.cancel": {
+  "text": "Avbryt",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, button"
+ },
+ "day_edit_form.save": {
+  "text": "Lagre",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, main button"
+ },
+ "icon_picker.default_label": {
+  "text": "Ikon",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), default field label"
+ },
+ "icon_picker.choose": {
+  "text": "Velg",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), button text when the icon has no name"
+ },
+ "icon_picker.change": {
+  "text": "Endre",
+  "who": "parent",
+  "max": 10,
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), small grey text on the right of the button"
+ },
+ "icon_picker.sheet_title": {
+  "text": "Velg ikon",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), title of the slide-up sheet with the icon grid"
+ },
+ "invite_sheet.title_add_child": {
+  "text": "Legg til barn",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (new child)"
+ },
+ "invite_sheet.title_add_parent": {
+  "text": "Legg til forelder",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (second parent)"
+ },
+ "invite_sheet.title_add_device": {
+  "text": "Ekstra enhet: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (additional device for a child)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.title_new_phone": {
+  "text": "Ny telefon: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (moving a child to a new phone)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.title_password_reset": {
+  "text": "Nytt passord: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (password reset for the second parent)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.done_title": {
+  "text": "Klart!",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, heading after the code was used"
+ },
+ "invite_sheet.done_joined": {
+  "text": "En ny person er med i familien.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after joining"
+ },
+ "invite_sheet.done_device": {
+  "text": "Enheten er koblet til.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after an additional device is connected"
+ },
+ "invite_sheet.done_new_phone": {
+  "text": "Den nye telefonen er koblet til.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after a new phone is connected"
+ },
+ "invite_sheet.done_password": {
+  "text": "Passordet er endret.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after a password reset"
+ },
+ "invite_sheet.close": {
+  "text": "Lukk",
+  "who": "parent",
+  "max": 16,
+  "where": "Parent's Settings, invitation QR code sheet, button after success"
+ },
+ "invite_sheet.hint_join_child": {
+  "text": "Åpne appen på barnets telefon, velg «Kode fra en voksen» og skann koden eller skriv inn sifrene.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction above the QR code (new child)"
+ },
+ "invite_sheet.hint_join_parent": {
+  "text": "Den andre forelderen velger «Kode fra en voksen» og legger så inn e-postadressen sin og et passord.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction above the QR code (second parent)"
+ },
+ "invite_sheet.hint_add_device": {
+  "text": "Velg «Kode fra en voksen» på den nye enheten. De andre enhetene forblir logget inn, og poengene blir værende.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (additional device for a child)"
+ },
+ "invite_sheet.hint_new_phone": {
+  "text": "Velg «Kode fra en voksen» på den nye telefonen. De andre enhetene blir logget ut, men poengene blir værende.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (child's new phone)"
+ },
+ "invite_sheet.hint_reset": {
+  "text": "{name} velger «Kode fra en voksen» på telefonen sin og lager et nytt passord.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (parent's password reset)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.code_aria": {
+  "text": "Kode",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, aria-label of the digital code under the QR"
+ },
+ "invite_sheet.code_revoked": {
+  "text": "Denne koden er ikke lenger gyldig.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message under a dimmed QR (code replaced elsewhere)"
+ },
+ "invite_sheet.code_expired": {
+  "text": "Koden har utløpt.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message under a dimmed QR"
+ },
+ "invite_sheet.new_code": {
+  "text": "Ny kode",
+  "who": "parent",
+  "max": 16,
+  "where": "Parent's Settings, invitation QR code sheet, button after expiry"
+ },
+ "invite_sheet.valid_for": {
+  "text": "Gyldig i {time} til · engangskode",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, countdown under the code",
+  "vars": [
+   "time"
+  ]
+ },
+ "invite_sheet.retry": {
+  "text": "Prøv igjen",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, invitation QR code sheet, button under an error"
+ },
+ "item_image.locked_aria": {
+  "text": "Ikke ditt ennå",
+  "who": "child",
+  "where": "Silhouette of a sticker/avatar not owned (shop, child's album/profile, pack preview for parents), aria-label"
+ },
+ "notice_banner.close_aria": {
+  "text": "Lukk varselet",
+  "who": "both",
+  "where": "Notification banner at the top of the app, aria-label of the X button"
+ },
+ "occurrence_sheet.extra_stickers": {
+  "plural": {
+   "one": "{count} klistremerke",
+   "other": "{count} klistremerker"
+  },
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), fragment of the message after marking as done",
+  "vars": [
+   "count"
+  ]
+ },
+ "occurrence_sheet.extra_bonus_points": {
+  "text": "+{count} bonuspoeng",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), message fragment (points instead of a duplicate sticker)",
+  "vars": [
+   "count"
+  ]
+ },
+ "occurrence_sheet.done_msg": {
+  "text": "{name}: ferdig! +{points} poeng",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), green message after marking as done",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "occurrence_sheet.done_msg_extras": {
+  "text": "{name}: ferdig! +{points} poeng og {extras}",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), message with extras",
+  "vars": [
+   "name",
+   "points",
+   "extras"
+  ]
+ },
+ "occurrence_sheet.date_due": {
+  "text": "{date}, innen {time}",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), date line under the title",
+  "vars": [
+   "date",
+   "time"
+  ]
+ },
+ "occurrence_sheet.points": {
+  "text": "{points} poeng",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), grey line under the date",
+  "vars": [
+   "points"
+  ]
+ },
+ "occurrence_sheet.points_recurring": {
+  "text": "{points} poeng · gjentas",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), grey line under the date (recurring mission)",
+  "vars": [
+   "points"
+  ]
+ },
+ "occurrence_sheet.approve": {
+  "text": "Godkjenn",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), small green button in the child's row (submitted)"
+ },
+ "occurrence_sheet.mark_done": {
+  "text": "Ferdig",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), small green button in the child's row"
+ },
+ "occurrence_sheet.confirm_done": {
+  "text": "Merke oppdraget som ferdig for {name}? {name} får {points} poeng.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirmation card (name in bold)",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "occurrence_sheet.cancel": {
+  "text": "Avbryt",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button in the confirmation cards"
+ },
+ "occurrence_sheet.confirm_done_yes": {
+  "text": "Ja, ferdig",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirm button"
+ },
+ "occurrence_sheet.delete_day_choose": {
+  "text": "Slette oppdraget fra denne dagen? Velg for hvem.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), delete confirmation card (several children, chips below)"
+ },
+ "occurrence_sheet.delete_day_confirm": {
+  "text": "Slette oppdraget bare fra denne dagen?",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), delete confirmation card"
+ },
+ "occurrence_sheet.delete": {
+  "text": "Slett",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red delete confirm button"
+ },
+ "occurrence_sheet.end_series_confirm": {
+  "text": "Stoppe gjentakelsen fra i morgen? Oppdrag fra i dag og tidligere blir værende.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirmation card for ending a series"
+ },
+ "occurrence_sheet.end_series": {
+  "text": "Stopp gjentakelsen",
+  "who": "parent",
+  "max": 20,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button (red in the confirmation, text style in the action list)"
+ },
+ "occurrence_sheet.move_hint_future": {
+  "text": "Vil du merke oppdraget som ferdig, må du flytte det til i dag.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), hint (mission from a future day)"
+ },
+ "occurrence_sheet.move_hint_late": {
+  "text": "Vil du godta oppdraget etter fristen, må du flytte det til i dag.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), hint (overdue mission)"
+ },
+ "occurrence_sheet.move_today": {
+  "text": "Flytt til i dag",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button under the hint"
+ },
+ "occurrence_sheet.edit_this_day": {
+  "text": "Endre bare denne dagen",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon (recurring mission)"
+ },
+ "occurrence_sheet.edit_task": {
+  "text": "Endre oppdraget",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon (one-time mission)"
+ },
+ "occurrence_sheet.edit_series": {
+  "text": "Endre alle fra i morgen",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon"
+ },
+ "occurrence_sheet.delete_this_day": {
+  "text": "Slett bare denne dagen",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red button with a trash can (recurring)"
+ },
+ "occurrence_sheet.delete_task": {
+  "text": "Slett oppdraget",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red button with a trash can (one-time)"
+ },
+ "occurrence_sheet.template_link": {
+  "text": "Malen under Oppdrag",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), link-style button to the template"
+ },
+ "parent_return.button": {
+  "text": "Tilbake til forelderen",
+  "who": "child",
+  "max": 24,
+  "where": "Button to return to the parent (welcome screen and child profile, when the child uses the parent's phone)"
+ },
+ "parent_return.no_screen_lock": {
+  "text": "Denne telefonen har ingen skjermlås, så du trenger foreldrepassordet til appen.",
+  "who": "parent",
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, explanation"
+ },
+ "parent_return.password_label": {
+  "text": "Foreldrepassord",
+  "who": "parent",
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), label of the password field"
+ },
+ "parent_return.cancel": {
+  "text": "Avbryt",
+  "who": "parent",
+  "max": 14,
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, button"
+ },
+ "parent_return.submit": {
+  "text": "Tilbake",
+  "who": "parent",
+  "max": 14,
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, main button"
+ },
+ "piggy_break.title_sticker": {
+  "text": "Klistremerket er ditt!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = sticker)"
+ },
+ "piggy_break.title_avatar": {
+  "text": "Avataren er din!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = avatar)"
+ },
+ "piggy_break.title_frame": {
+  "text": "Rammen er din!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = frame)"
+ },
+ "piggy_break.dialog_aria": {
+  "text": "Sparegrisen knuses",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, aria-label of the dialog"
+ },
+ "piggy_break.broken_alt": {
+  "text": "Knust sparegris",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, alt text of the image"
+ },
+ "piggy_break.piggy_alt": {
+  "text": "Sparegris",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, alt text of the image"
+ },
+ "piggy_break.final_hit": {
+  "text": "KRASJ!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's piggy bank, smash animation, comic speech bubble at the third hammer hit"
+ },
+ "piggy_break.hit": {
+  "text": "Dunk!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's piggy bank, smash animation, comic speech bubble at a hammer hit"
+ },
+ "piggy_break.title_reward": {
+  "text": "Premien er din!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = reward from a parent)"
+ },
+ "piggy_break.parent_notified": {
+  "text": "De voksne har fått beskjed.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text under the reward name"
+ },
+ "piggy_break.set_in_profile": {
+  "text": "Velg den under Profil.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text under the avatar/frame name"
+ },
+ "piggy_break.bonus": {
+  "plural": {
+   "one": "+{count} bonuspoeng for sparingen!",
+   "other": "+{count} bonuspoeng for sparingen!"
+  },
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, line with the bonus",
+  "vars": [
+   "count"
+  ]
+ },
+ "piggy_break.surplus": {
+  "text": "Resten i sparegrisen går tilbake til deg: {points} poeng.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text about the surplus",
+  "vars": [
+   "points"
+  ]
+ },
+ "piggy_break.done": {
+  "text": "Super!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's piggy bank, smash animation, close button"
+ },
+ "piggy_coins.aria": {
+  "text": "Bonus: +{bonus} poeng",
+  "who": "child",
+  "where": "Four bonus coins (piggy bank tile in the shop, piggy bank screen), aria-label",
+  "vars": [
+   "bonus"
+  ]
+ },
+ "piggy_tile.title": {
+  "text": "Sparegris",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, title (no goal)"
+ },
+ "piggy_tile.intro": {
+  "text": "Spar poeng til drømmepremien din og få bonus!",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, description (no goal)"
+ },
+ "piggy_tile.choose_goal": {
+  "text": "Velg mål ›",
+  "who": "child",
+  "max": 20,
+  "where": "Child's shop, piggy bank tile at the top, call to action"
+ },
+ "piggy_tile.goal_gone": {
+  "text": "Denne premien finnes ikke lenger i butikken",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, warning (goal removed)"
+ },
+ "piggy_tile.inside": {
+  "text": "Inni: {points} poeng",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, saved points (goal removed)",
+  "vars": [
+   "points"
+  ]
+ },
+ "piggy_tile.choose_new_goal": {
+  "text": "Velg nytt mål ›",
+  "who": "child",
+  "max": 24,
+  "where": "Child's shop, piggy bank tile at the top, call to action (goal removed)"
+ },
+ "piggy_tile.progress": {
+  "text": "{saved} / {cost} poeng",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, saving progress",
+  "vars": [
+   "saved",
+   "cost"
+  ]
+ },
+ "piggy_tile.break_cta": {
+  "text": "🔨 Knus den!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's shop, piggy bank tile at the top, call to action (goal reached)"
+ },
+ "qr_code.aria": {
+  "text": "QR-kode",
+  "who": "parent",
+  "where": "Invitation sheet in parent's Settings, aria-label of the QR image"
+ },
+ "recurrence_fields.label": {
+  "text": "Gjentakelse",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the dropdown"
+ },
+ "recurrence_fields.once": {
+  "text": "Én gang",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.daily": {
+  "text": "Hver dag",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.days": {
+  "text": "Utvalgte ukedager",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.every_n": {
+  "text": "Med noen ukers mellomrom",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.monthly": {
+  "text": "Hver måned",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.interval_label": {
+  "text": "Hvor mange uker mellom",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the interval dropdown"
+ },
+ "recurrence_fields.interval_option": {
+  "plural": {
+   "one": "hver {count}. uke",
+   "other": "hver {count}. uke"
+  },
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, interval dropdown option (2, 3, 4, 5, 6, 8, 12)",
+  "vars": [
+   "count"
+  ]
+ },
+ "recurrence_fields.day_mon": {
+  "text": "Ma",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Monday)"
+ },
+ "recurrence_fields.day_tue": {
+  "text": "Ti",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Tuesday)"
+ },
+ "recurrence_fields.day_wed": {
+  "text": "On",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Wednesday)"
+ },
+ "recurrence_fields.day_thu": {
+  "text": "To",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Thursday)"
+ },
+ "recurrence_fields.day_fri": {
+  "text": "Fr",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Friday)"
+ },
+ "recurrence_fields.day_sat": {
+  "text": "Lø",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Saturday)"
+ },
+ "recurrence_fields.day_sun": {
+  "text": "Sø",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Sunday)"
+ },
+ "recurrence_fields.days_aria": {
+  "text": "Ukedager",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, aria-label of the weekday button group"
+ },
+ "recurrence_fields.month_day_label": {
+  "text": "Dag i måneden",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the dropdown"
+ },
+ "recurrence_fields.month_day_option": {
+  "text": "{day}.",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, day-of-month dropdown option (1 to 31)",
+  "vars": [
+   "day"
+  ]
+ },
+ "recurrence_fields.month_day_hint": {
+  "text": "I kortere måneder havner oppdraget på den siste dagen.",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, hint under the field (day above 28)"
+ },
+ "sheet.close_aria": {
+  "text": "Lukk",
+  "who": "both",
+  "where": "Slide-up sheet (many screens), aria-label of the X button in the header"
+ },
+ "shield_meter.aria": {
+  "text": "Skjold: {held} av {max}",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), aria-label of the shield icons",
+  "vars": [
+   "held",
+   "max"
+  ]
+ },
+ "shield_meter.full": {
+  "text": "alle skjold fulle",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), small text next to the icons"
+ },
+ "shield_meter.next": {
+  "text": "{progress}/{every} dager til neste skjold",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), small text next to the icons",
+  "vars": [
+   "progress",
+   "every"
+  ]
+ },
+ "shield_saved_notice.title": {
+  "text": "Skjoldet reddet rekken din! 🛡️",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, bold title"
+ },
+ "shield_saved_notice.body": {
+  "text": "Den {date} gikk ikke alt som planlagt, men rekken din fortsetter.",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, body",
+  "vars": [
+   "date"
+  ]
+ },
+ "shield_saved_notice.close_aria": {
+  "text": "Lukk",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, aria-label of the X button"
+ },
+ "state_badge.upcoming": {
+  "text": "Senere",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.todo": {
+  "text": "Gjenstår",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.overdue": {
+  "text": "Over fristen",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.reported": {
+  "text": "Til godkjenning",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.approved": {
+  "text": "Ferdig",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.closed": {
+  "text": "Gjort av søsken",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists) (\"only one needs to do it\" mode)"
+ },
+ "tab_bar.nav_aria": {
+  "text": "Navigasjon",
+  "who": "both",
+  "where": "Bottom tab bar (parent and child layouts), aria-label"
+ },
+ "task_card.parent_label_default": {
+  "text": "mamma eller pappa",
+  "who": "child",
+  "where": "Child's Today screen, mission card, default value of the parent placeholder in the waiting-for-parent text"
+ },
+ "task_card.done_default": {
+  "text": "Klarte det!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, default text of the submit button"
+ },
+ "task_card.overdue_flag": {
+  "text": "Over fristen · {relative_day}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, red flag in the meta line",
+  "vars": [
+   "relative_day"
+  ]
+ },
+ "task_card.due_time": {
+  "text": "innen {time}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, time in the meta line",
+  "vars": [
+   "time"
+  ]
+ },
+ "task_card.to_fix": {
+  "text": "↩ Prøv igjen",
+  "who": "child",
+  "where": "Child's Today screen, mission card, rejected submission without a comment"
+ },
+ "task_card.to_fix_comment": {
+  "text": "↩ Prøv igjen: {comment}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, rejected submission with the parent's comment",
+  "vars": [
+   "comment"
+  ]
+ },
+ "task_card.sending": {
+  "text": "Sender …",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, status (offline submission queued)"
+ },
+ "task_card.waiting_for": {
+  "text": "Venter på {parent}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, status after submission",
+  "vars": [
+   "parent"
+  ]
+ },
+ "task_card.done": {
+  "text": "Godkjent ✓",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, status after approval"
+ },
+ "task_card.done_by_sibling": {
+  "text": "Gjort av søsken",
+  "who": "child",
+  "where": "Child's Today screen, mission card, status (\"only one needs to do it\" mode)"
+ },
+ "task_form.hint_series_edit": {
+  "text": "Endringene gjelder bare fremover. Ferdige oppdrag blir som de er.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the date"
+ },
+ "task_form.err_title_required": {
+  "text": "Skriv inn navnet på oppdraget.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_no_assignee": {
+  "text": "Velg hvem som skal ta oppdraget.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_no_days": {
+  "text": "Velg minst én ukedag.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_date_before_tomorrow": {
+  "text": "Velg i morgen eller en senere dag.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error (series edited from tomorrow)"
+ },
+ "task_form.err_past_day": {
+  "text": "Du kan ikke legge til et oppdrag på en dag som er over. Legg det til i dag.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.name_label": {
+  "text": "Navn",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), field label"
+ },
+ "task_form.name_placeholder": {
+  "text": "f.eks. Rydd rommet",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), placeholder of the name field"
+ },
+ "task_form.description_label": {
+  "text": "Beskrivelse (valgfritt)",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), field label"
+ },
+ "task_form.description_placeholder": {
+  "text": "Detaljer, f.eks. «skrivebordet også»",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), placeholder of the description field"
+ },
+ "task_form.who_label": {
+  "text": "Hvem",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label above the child chips"
+ },
+ "task_form.no_children": {
+  "text": "Legg først til et barn under Oppsett.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint when there are no children"
+ },
+ "task_form.shared_label": {
+  "text": "Hvordan",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), toggle label (several children)"
+ },
+ "task_form.shared_each": {
+  "text": "Hver for seg",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission form (assigning from the menu, series editing), toggle segment"
+ },
+ "task_form.shared_any": {
+  "text": "Én er nok",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission form (assigning from the menu, series editing), toggle segment"
+ },
+ "task_form.shared_each_hint": {
+  "text": "Hvert barn gjør oppdraget og får poeng.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the toggle"
+ },
+ "task_form.shared_any_hint": {
+  "text": "Oppdraget forsvinner når du godkjenner det for ett av barna.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the toggle"
+ },
+ "task_form.date_label_once": {
+  "text": "Frist",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the date field (one-time)"
+ },
+ "task_form.date_label_from": {
+  "text": "Fra dato",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the date field (recurring)"
+ },
+ "task_form.due_time_checkbox": {
+  "text": "Innen et bestemt klokkeslett",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the checkbox"
+ },
+ "task_form.time_label": {
+  "text": "Klokkeslett",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the time field"
+ },
+ "task_form.time_hint": {
+  "text": "Etter dette klokkeslettet er oppdraget over fristen.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the time"
+ },
+ "task_form.points_label": {
+  "text": "Poeng",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), toggle label"
+ },
+ "task_form.points_small": {
+  "text": "Små · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "task_form.points_medium": {
+  "text": "Middels · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "task_form.points_large": {
+  "text": "Store · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "template_form.err_title_required": {
+  "text": "Skriv inn navnet på oppdraget.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), validation error"
+ },
+ "template_form.err_no_days": {
+  "text": "Velg minst én ukedag.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), validation error"
+ },
+ "template_form.name_label": {
+  "text": "Navn",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), field label"
+ },
+ "template_form.name_placeholder": {
+  "text": "f.eks. Rydd rommet",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), placeholder"
+ },
+ "template_form.description_label": {
+  "text": "Beskrivelse (valgfritt)",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), field label"
+ },
+ "template_form.description_placeholder": {
+  "text": "Detaljer, f.eks. «skrivebordet også»",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), placeholder"
+ },
+ "template_form.defaults_title": {
+  "text": "Standard",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), section heading"
+ },
+ "template_form.defaults_note": {
+  "text": "Du kan endre dette når du gir oppdraget.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), grey text under the heading"
+ },
+ "template_form.due_time_checkbox": {
+  "text": "Innen et bestemt klokkeslett",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), label of the checkbox"
+ },
+ "template_form.time_label": {
+  "text": "Klokkeslett",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), label of the time field"
+ },
+ "template_form.points_label": {
+  "text": "Poeng",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), toggle label"
+ },
+ "template_form.points_small": {
+  "text": "Små · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "template_form.points_medium": {
+  "text": "Middels · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "template_form.points_large": {
+  "text": "Store · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "theme_avatar_grid.item_aria": {
+  "text": "{album}: {name}",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), aria-label of an avatar tile",
+  "vars": [
+   "album",
+   "name"
+  ]
+ },
+ "theme_avatar_grid.own_theme": {
+  "text": "Temaet ditt",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading"
+ },
+ "theme_avatar_grid.other_themes": {
+  "text": "Andre temaer",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading"
+ },
+ "theme_avatar_grid.theme_avatars": {
+  "text": "Temaavatarer",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading (when there is no custom theme)"
+ },
+ "theme_picker.preview_title": {
+  "text": "Rommet",
+  "who": "both",
+  "max": 10,
+  "where": "Theme picker (child's Themes, Settings parent theme), title of the card thumbnail in the theme preview"
+ },
+ "theme_picker.selected": {
+  "text": "Valgt",
+  "who": "both",
+  "max": 12,
+  "where": "Theme picker (child's Themes, Settings parent theme), marker of the current theme"
+ },
+ "pack_stage.next_pack": {
+  "text": "Neste pakke ({count})",
+  "who": "child",
+  "max": 24,
+  "where": "Opening a sticker pack (full-screen overlay for the child), main button when more packs are waiting",
+  "vars": [
+   "count"
+  ]
+ },
+ "pack_stage.super": {
+  "text": "Super!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), main button (last pack)"
+ },
+ "pack_stage.dialog_aria": {
+  "text": "Klistremerkepakke. {caption}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), aria-label of the dialog",
+  "vars": [
+   "caption"
+  ]
+ },
+ "pack_stage.brand_title": {
+  "text": "{app_name}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), large text on the pack artwork",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "pack_stage.brand_tagline": {
+  "text": "familieeventyr",
+  "who": "child",
+  "max": 16,
+  "where": "Opening a sticker pack (full-screen overlay for the child), subtitle on the pack artwork"
+ },
+ "pack_stage.open_hint": {
+  "text": "Sveip over den øverste kanten av pakken",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), hint under the closed pack (first line)"
+ },
+ "pack_stage.open_hint_tap": {
+  "text": "eller trykk på den noen ganger",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), hint (second line, smaller)"
+ },
+ "pack_stage.open_sr": {
+  "text": "Åpne pakken",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), button for screen-reader/keyboard users only"
+ },
+ "pack_stage.sticker_n_of": {
+  "text": "Klistremerke {index} av {total}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), card heading (several stickers)",
+  "vars": [
+   "index",
+   "total"
+  ]
+ },
+ "pack_stage.new_sticker": {
+  "text": "Nytt klistremerke!",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), card heading (single sticker / summary)"
+ },
+ "pack_stage.rarity_album": {
+  "text": "{rarity} · album: {album}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), grey text under the sticker name",
+  "vars": [
+   "rarity",
+   "album"
+  ]
+ },
+ "pack_stage.to_album": {
+  "text": "Til albumet",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button"
+ },
+ "pack_stage.done": {
+  "text": "Ferdig!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button (last sticker in the pack)"
+ },
+ "pack_stage.next": {
+  "text": "Neste!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button (next sticker)"
+ },
+ "pack_stage.new_stickers": {
+  "text": "Nye klistremerker!",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), summary heading (several stickers)"
+ },
+ "pack_stage.skip_aria": {
+  "text": "Hopp over (hold inne eller aktiver med skjermleser)",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), aria-label of the skip button"
+ },
+ "pack_stage.skip": {
+  "text": "Videre",
+  "who": "child",
+  "max": 8,
+  "where": "Opening a sticker pack (full-screen overlay for the child), small round button (hold for about 1 second)"
+ }
+}

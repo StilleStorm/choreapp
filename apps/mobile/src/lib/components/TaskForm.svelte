@@ -2,6 +2,7 @@
   import { POINT_SIZES } from '@choreapp/core';
   import type { TaskDto, TaskInput } from '@choreapp/shared';
   import { untrack } from 'svelte';
+  import { t } from '../i18n.svelte.js';
   import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
   import { DEFAULT_TASK_ICON } from '../taskIcons.js';
@@ -51,7 +52,7 @@
     dateHint !== undefined
       ? dateHint
       : initial && initial.recurrence.kind !== 'once'
-        ? 'Zmiany dotyczą tylko przyszłości. Zrobione zadania zostają bez zmian.'
+        ? t('task_form.hint_series_edit')
         : null,
   );
 
@@ -61,12 +62,12 @@
   function submit(e: SubmitEvent) {
     e.preventDefault();
     error = '';
-    if (!title.trim()) return void (error = 'Wpisz nazwę zadania.');
-    if (assignees.length === 0) return void (error = 'Wybierz, kto ma zrobić zadanie.');
-    if ((rec.mode === 'days' || rec.mode === 'everyN') && rec.days.length === 0) return void (error = 'Wybierz co najmniej jeden dzień tygodnia.');
-    if (minDate && startDate < minDate) return void (error = 'Wybierz jutrzejszy albo późniejszy dzień.');
+    if (!title.trim()) return void (error = t('task_form.err_title_required'));
+    if (assignees.length === 0) return void (error = t('task_form.err_no_assignee'));
+    if ((rec.mode === 'days' || rec.mode === 'everyN') && rec.days.length === 0) return void (error = t('task_form.err_no_days'));
+    if (minDate && startDate < minDate) return void (error = t('task_form.err_date_before_tomorrow'));
     // No tasks on past days (1.0.23): add it for today and tick it off there. An edited task may keep its date.
-    if (startDate < today && startDate !== init?.startDate) return void (error = 'Nie można dodać zadania na miniony dzień. Dodaj je na dziś.');
+    if (startDate < today && startDate !== init?.startDate) return void (error = t('task_form.err_past_day'));
     onsubmit({
       title: title.trim(),
       icon,
@@ -83,21 +84,21 @@
 
 <form class="stack" onsubmit={submit}>
   <label class="field">
-    <span>Nazwa</span>
-    <input type="text" bind:value={title} maxlength="80" placeholder="np. Posprzątaj pokój" required />
+    <span>{t('task_form.name_label')}</span>
+    <input type="text" bind:value={title} maxlength="80" placeholder={t('task_form.name_placeholder')} required />
   </label>
 
   <IconPicker bind:value={icon} />
 
   <label class="field">
-    <span>Opis (opcjonalnie)</span>
-    <textarea bind:value={description} maxlength="500" placeholder="Szczegóły, np. „razem z biurkiem”"></textarea>
+    <span>{t('task_form.description_label')}</span>
+    <textarea bind:value={description} maxlength="500" placeholder={t('task_form.description_placeholder')}></textarea>
   </label>
 
   <div class="field">
-    <span>Kto</span>
+    <span>{t('task_form.who_label')}</span>
     {#if session.children.length === 0}
-      <p class="muted small">Najpierw dodaj dziecko w Ustawieniach.</p>
+      <p class="muted small">{t('task_form.no_children')}</p>
     {/if}
     <div class="chips">
       {#each session.children as child (child.id)}
@@ -111,13 +112,13 @@
 
   {#if assignees.length > 1}
     <div class="field">
-      <span>Jak robią</span>
+      <span>{t('task_form.shared_label')}</span>
       <div class="segmented" role="group">
-        <button type="button" aria-pressed={sharedMode === 'each'} onclick={() => (sharedMode = 'each')}>Każde osobno</button>
-        <button type="button" aria-pressed={sharedMode === 'any'} onclick={() => (sharedMode = 'any')}>Wystarczy jedno</button>
+        <button type="button" aria-pressed={sharedMode === 'each'} onclick={() => (sharedMode = 'each')}>{t('task_form.shared_each')}</button>
+        <button type="button" aria-pressed={sharedMode === 'any'} onclick={() => (sharedMode = 'any')}>{t('task_form.shared_any')}</button>
       </div>
       <span class="hint">
-        {sharedMode === 'each' ? 'Każde dziecko robi zadanie i dostaje punkty.' : 'Zadanie znika, gdy zatwierdzisz je u jednego dziecka.'}
+        {sharedMode === 'each' ? t('task_form.shared_each_hint') : t('task_form.shared_any_hint')}
       </span>
     </div>
   {/if}
@@ -125,29 +126,29 @@
   <RecurrenceFields bind:value={rec} />
 
   <label class="field">
-    <span>{rec.mode === 'once' ? 'Termin' : 'Od kiedy'}</span>
+    <span>{rec.mode === 'once' ? t('task_form.date_label_once') : t('task_form.date_label_from')}</span>
     <input type="date" bind:value={startDate} min={pickerMin} required />
     {#if hint}<span class="hint">{hint}</span>{/if}
   </label>
 
   <label class="inline">
     <input type="checkbox" bind:checked={hasDueTime} />
-    <span>Do konkretnej godziny</span>
+    <span>{t('task_form.due_time_checkbox')}</span>
   </label>
   {#if hasDueTime}
     <label class="field">
-      <span>Godzina</span>
+      <span>{t('task_form.time_label')}</span>
       <input type="time" bind:value={dueTime} required />
-      <span class="hint">Po tej godzinie zadanie będzie zaległe.</span>
+      <span class="hint">{t('task_form.time_hint')}</span>
     </label>
   {/if}
 
   <div class="field">
-    <span>Punkty</span>
+    <span>{t('task_form.points_label')}</span>
     <div class="segmented" role="group">
-      <button type="button" aria-pressed={points === 5} onclick={() => (points = 5)}>Małe · 5</button>
-      <button type="button" aria-pressed={points === 10} onclick={() => (points = 10)}>Średnie · 10</button>
-      <button type="button" aria-pressed={points === 20} onclick={() => (points = 20)}>Duże · 20</button>
+      <button type="button" aria-pressed={points === 5} onclick={() => (points = 5)}>{t('task_form.points_small')}</button>
+      <button type="button" aria-pressed={points === 10} onclick={() => (points = 10)}>{t('task_form.points_medium')}</button>
+      <button type="button" aria-pressed={points === 20} onclick={() => (points = 20)}>{t('task_form.points_large')}</button>
     </div>
   </div>
 

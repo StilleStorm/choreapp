@@ -1,9 +1,11 @@
 <script lang="ts">
+  import { t } from '../i18n.svelte.js';
+
   /** Four golden coins, one lit per full quarter of the goal, and the bonus promised so far. */
   let { lit, bonus, big = false }: { lit: number; bonus: number; big?: boolean } = $props();
 </script>
 
-<span class="coins" class:big aria-label="Premia: +{bonus} pkt">
+<span class="coins" class:big aria-label={t('piggy_coins.aria', { bonus })}>
   {#each [0, 1, 2, 3] as i (i)}<span class="coin" class:off={i >= lit}></span>{/each}
   <span class="plus">+{bonus}</span>
 </span>

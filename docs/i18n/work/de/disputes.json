@@ -1,0 +1,35 @@
+{
+ "parent_kid.status_rejected": {
+  "file": "routes-parent-child",
+  "pl": "Odrzucone",
+  "where": "Mission history, red status badge",
+  "max": 14,
+  "translator": "Zurückgegeben",
+  "naturalness": null,
+  "naturalness_reason": null,
+  "meaning_text": "Zurückgeschickt",
+  "meaning_reason": "Glossar zurückschicken = 15 Zeichen > max 14; „Zurückgegeben“ ist nah, aber nicht der Button-Begriff. Entweder max auf 15 oder Zurückgegeben behalten"
+ },
+ "pack_stage.skip": {
+  "file": "components",
+  "pl": "Pomiń",
+  "where": "Opening a sticker pack (full-screen overlay for the child), small round button (hold for about 1 second)",
+  "max": 8,
+  "translator": "Weiter",
+  "naturalness": null,
+  "naturalness_reason": null,
+  "meaning_text": "Weiter",
+  "meaning_reason": "PL „Pomiń“ = überspringen (12 Zeichen > max 8); „Weiter“ ändert Bedeutung (fortfahren). Max auf 12 anheben oder Weiter akzeptieren"
+ },
+ "pending.busy_label": {
+  "file": "routes-other-lib-core",
+  "pl": "Trwa ładowanie…",
+  "where": "Hidden screen-reader text in a button while sending is in progress (a duck instead of the label)",
+  "max": null,
+  "translator": "Wird geladen …",
+  "naturalness": "Wird gesendet …",
+  "naturalness_reason": "Kontext: es wird gesendet, nicht geladen",
+  "meaning_text": "Wird geladen …",
+  "meaning_reason": "pl „Trwa ładowanie“ = laden; where nennt Senden, Text ist aber generisch. Naturalness-Vorschlag „Wird gesendet …“ ändert den Sinn gegenüber pl; Arbiter entscheidet (ggf. neutral „Bitte warten …“)."
+ }
+}

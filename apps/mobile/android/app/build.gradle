@@ -23,8 +23,8 @@ android {
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         // Bump both for every APK you hand out; the app compares versionCode with the API.
-        versionCode 28
-        versionName "1.0.27"
+        versionCode 29
+        versionName "1.0.28"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -43,6 +43,9 @@ android {
         }
     }
     if (staging) sourceSets.release.res.srcDirs += 'src/staging/res'
+    // The launcher name is translated per phone language (values-<lang>); the test
+    // build keeps one name ("Zadania TEST") on every phone.
+    if (staging) defaultConfig.resourceConfigurations += ['en']
     if (sideload) {
         sourceSets.main.java.srcDirs += 'src/sideload/java'
         sourceSets.debug.manifest.srcFile 'src/sideload/AndroidManifest.xml'

@@ -2,6 +2,7 @@
   // One-time "Tarcza uratowała Twoją serię!" after a shield saved the streak.
   import { markShieldSaveSeen, seenShieldSave, shieldSaveToAnnounce } from '../shield.js';
   import { dayMonth } from '../format.js';
+  import { t } from '../i18n.svelte.js';
   import { session } from '../session.svelte.js';
   import Icon from './Icon.svelte';
 
@@ -25,10 +26,10 @@
   <div class="info-box shield-saved" role="status">
     <span class="icon"><Icon name="shield" size={28} filled /></span>
     <span class="text">
-      <strong>Tarcza uratowała Twoją serię! 🛡️</strong>
-      <span class="when">{dayMonth(shown)} coś się nie udało, ale seria trwa dalej.</span>
+      <strong>{t('shield_saved_notice.title')}</strong>
+      <span class="when">{t('shield_saved_notice.body', { date: dayMonth(shown) })}</span>
     </span>
-    <button class="close" aria-label="Zamknij" onclick={() => (closed = true)}><Icon name="x" size={18} /></button>
+    <button class="close" aria-label={t('shield_saved_notice.close_aria')} onclick={() => (closed = true)}><Icon name="x" size={18} /></button>
   </div>
 {/if}
 

@@ -1,0 +1,322 @@
+{
+ "lang": "ja",
+ "task": "Meaning review (second and last round). Compare each option with the Polish source; mark each option ok / meaning_changed / promise_changed with a reason; pick one per item or mark the item 'dispute' for the arbiter. Facts from the code are binding.",
+ "facts": [
+  "App name ja = 「がんばりシール」 (final, owner).",
+  "pack_stage.brand_title: code passes {app_name}; a translation may leave the variable unused (editor's ruling).",
+  "notify.approved_body_new_sticker is sent when the child got 1+ stickers for the mission OR only an unopened streak pack (apps/api/src/services/notify.ts:230).",
+  "Sticker packs shown with this artwork come from several sources (mission drops, streak bonus), not only bonuses.",
+  "Earlier blind review (work/names-2026-12-19/ja-ganbari-naturalness.json c1) called the name on the pack 'confusing' (reads as contents); today's blind review calls the same pair 'natural, brand_reads yes'. Two blind readers disagree.",
+  "store.short_description sits directly under the fixed title 「がんばりシール｜ミッションとごほうび」; the owner's editor asked whether repeating シール/ごほうび should go. Earlier meaning ruling: source lists stickers, repetition is not an error."
+ ],
+ "items": {
+  "item1": {
+   "keys": {
+    "pack_stage.brand_title": {
+     "pl": "{app_name}"
+    },
+    "pack_stage.brand_tagline": {
+     "pl": "rodzinne misje",
+     "max": 16
+    }
+   },
+   "translator_options": [
+    {
+     "id": "p1_keep",
+     "title": {
+      "text": "{app_name}",
+      "kana": "{app_name}"
+     },
+     "tagline": {
+      "text": "家族ミッション",
+      "kana": "かぞくミッション"
+     },
+     "back_translation_en": "Ganbari Sticker / Family missions",
+     "reasoning": "Current pair. Title W 7.0, tagline W 7.0 / 8.0. The problem the reviewer saw is real: the big line is in the slot where a Japanese wrapper names its contents, so 'Ganbari Sticker' on a sticker pack reads as 'a pack of effort stickers', and the small line 'family missions' does not tell the child that the big line is the series name. Only worth keeping if nothing else fits."
+    },
+    {
+     "id": "p2",
+     "title": {
+      "text": "{app_name}",
+      "kana": "{app_name}"
+     },
+     "tagline": {
+      "text": "ミッションパック",
+      "kana": "ミッションパック"
+     },
+     "back_translation_en": "Ganbari Sticker / Mission Pack",
+     "reasoning": "This is how Japanese trading-card and sticker wrappers are laid out: the series name big, and the product line small under it (cf. series logo + 拡張パック / ブースターパック on card packs). Once the small line says what the object is (a pack you earn with missions), the big line becomes the series or brand and stops reading as the contents. It keeps the name on the artwork and needs no literal name in the tagline. Both words are glossary terms (ミッション, パック), there is no kanji so text = kana, and it is one compound with no wakachigaki space. Widths: title 7.0, tagline 8.0 (exactly at the limit, in both scripts). It loses 'family' from the wrapper, but the welcome screen still carries 家族のミッション. It avoids a fourth シール before 新しいシール！ / シール帳."
+    },
+    {
+     "id": "p3",
+     "title": {
+      "text": "シールパック",
+      "kana": "シールパック"
+     },
+     "tagline": {
+      "text": "家族ミッション",
+      "kana": "かぞくミッション"
+     },
+     "back_translation_en": "Sticker Pack / Family missions",
+     "reasoning": "Drops the name ({app_name} is passed but not used) and prints what the object is, in the term the app already uses (シールパック in the dialog aria label and in texts about bonuses). It is honest and has no brand confusion, but it is generic: there is no brand on the pack at all, and シール is printed again right before 新しいシール！ and 「シール帳へ」. Widths: title 6.0, tagline 7.0 / 8.0."
+    }
+   ],
+   "translator_preferred": "p2",
+   "blind_keymap": {
+    "w1": "p3",
+    "w2": "p1_keep",
+    "w3": "p2"
+   },
+   "naturalness": {
+    "part": [
+     {
+      "id": "w1",
+      "verdict": "acceptable",
+      "brand_reads": "no",
+      "comment": "Natural and safe, but the brand is not on the pack at all; シールパック on a sticker pack just states the obvious. 家族ミッション as a small line reads like a series name, fine."
+     },
+     {
+      "id": "w2",
+      "verdict": "natural",
+      "brand_reads": "yes",
+      "comment": "Large maker name on the wrapper is exactly how real Japanese sticker packs/trading packs look (brand big, series small). The child already knows it is a pack, so がんばりシール reads as the maker, not the contents. 家族ミッション as the sub-line is slightly abstract on a pack but OK."
+     },
+     {
+      "id": "w3",
+      "verdict": "odd",
+      "brand_reads": "blurry",
+      "comment": "ミッションパック reads as 'a pack of missions', not a pack of stickers; contradicts what is inside and what the open screen then shows. Widths fit (7 / 8)."
+     }
+    ],
+    "ranking": [
+     "w2",
+     "w1",
+     "w3"
+    ],
+    "own": {
+     "line_A": "がんばりシール",
+     "line_B": "ボーナスパック",
+     "kana_mode": {
+      "line_A": "がんばりシール",
+      "line_B": "ボーナスパック"
+     },
+     "comment": "Width 7 / 7. Brand on top as maker, sub-line says what it is and that it was earned (matches the 'bonus sticker pack' wording elsewhere); avoids repeating シール under the name and avoids 'pack of missions'. All kana, identical in both scripts."
+    }
+   }
+  },
+  "item2": {
+   "keys": {
+    "notify.approved_body_new_sticker": {
+     "pl": "{title} · masz nową naklejkę!"
+    }
+   },
+   "translator_options": [
+    {
+     "id": "n1",
+     "key": "notify.approved_body_new_sticker",
+     "text": "{title}：シールが届いたよ！",
+     "kana": "{title}：シールが とどいたよ！",
+     "back_translation_en": "{title}: stickers have arrived (for you)!",
+     "reasoning": "With シール as the subject of a delivery verb, the line reads as an event in the app ('your sticker came in') and not as a label under the header. It says nothing about number (Japanese is unmarked), which matters: notify.ts sends this body when drop.items is non-empty (one or more stickers) OR when only a streak pack was earned (drop.streakPack), and 'arrived' is true in both cases. 届 is grade 6 kyōiku kanji. W 12.5 / 13.5 (no max)."
+    },
+    {
+     "id": "n2",
+     "key": "notify.approved_body_new_sticker",
+     "text": "{title}：シール帳に新しいシールが入ったよ！",
+     "kana": "{title}：シールちょうに あたらしい シールが はいったよ！",
+     "back_translation_en": "{title}: a new sticker went into your sticker album!",
+     "reasoning": "This makes it clearest that the sticker is the app's collectible, because シール帳 is the glossary album term. But it is factually wrong when the drop is only a streak pack (the stickers reach the album only after the pack is opened; data.screen is then 'points', not 'collection'). Use it only if the streak-pack case gets its own key. It is also longer (W 18 / 24.5 plus title)."
+    },
+    {
+     "id": "n_keep",
+     "key": "notify.approved_body_new_sticker",
+     "text": "{title}：新しいシールをもらったよ！",
+     "kana": "{title}：あたらしい シールを もらったよ！",
+     "back_translation_en": "{title}: you got a new sticker!",
+     "reasoning": "Natural and harmless for the child. The overlap with the header 「がんばりシール」 is mild because the title line 「OKが出たよ！　+{points}ポイント」 sits between them. Keep it if a change feels like too much for a small gain."
+    }
+   ],
+   "translator_preferred": "n1",
+   "blind_keymap": {
+    "m1": "n2",
+    "m2": "n1",
+    "m3": "n_keep"
+   },
+   "naturalness": {
+    "part": [
+     {
+      "id": "m1",
+      "verdict": "odd",
+      "brand_reads": "yes",
+      "comment": "Natural Japanese, but factually wrong for the bonus-pack case (stickers reach the album only after opening). Also longest; may truncate."
+     },
+     {
+      "id": "m2",
+      "verdict": "natural",
+      "brand_reads": "yes",
+      "comment": "〜が届いたよ！ is the usual app phrasing for gifts; true for both loose stickers and an unopened pack. Under the header it reads as 'stickers arrived', no clash with the brand."
+     },
+     {
+      "id": "m3",
+      "verdict": "acceptable",
+      "brand_reads": "yes",
+      "comment": "Natural for a child, but 新しい is slightly loose if the sticker is a duplicate, and for the pack case the child got a pack, not a sticker yet."
+     }
+    ],
+    "ranking": [
+     "m2",
+     "m3",
+     "m1"
+    ],
+    "also_check": [
+     {
+      "id": "o1",
+      "verdict": "fine",
+      "comment": "Clear under the header."
+     },
+     {
+      "id": "o2",
+      "verdict": "odd",
+      "comment": "Title and body both say もう一回やって… – reads repetitive. Keep the body as the parent's voice and shorten the title, e.g. 「おへやのかたづけ、もう一回！」, or vary the body (「おうちの人から：あとちょっと！」)."
+     },
+     {
+      "id": "o3",
+      "verdict": "fine",
+      "comment": "理由： is a bit adult but clear with furigana; acceptable."
+     },
+     {
+      "id": "o4",
+      "verdict": "odd",
+      "comment": "Missions counted with 個 sounds like objects; 「ミッションはあと2つ。きっとできるよ！」 is more natural for children (or 2こ only if the counter rule demands it)."
+     },
+     {
+      "id": "o5",
+      "verdict": "fine",
+      "comment": "Natural."
+     }
+    ]
+   },
+   "side_findings_out_of_scope": "o2 (rejected title/body repetition; pl: 'Do poprawki: {title}' / 'Rodzic prosi, żeby to poprawić.') and o4 (counter 個 for missions is fixed by the language card) – say only whether o2 deserves a change now."
+  },
+  "item3": {
+   "translator": {
+    "decision": "no change",
+    "changes": [],
+    "reasoning": "Welcome screen: the big name sits above 「家族のミッション」, and that subtitle is what makes the heading read as an app about family missions and not as a sticker. Changing it would weaken the one line that helps. kids_lead names シール in its own clause (ポイントとシールをゲットしよう) and does not use the name, so it meets the card's rule (no name next to シール in the same clause). The review rated it 'repetitive but acceptable' (c2). Dropping シール from kids_lead would hide a core feature from the child. The shop tab 「シール」 is a glossary term, the name is not printed on that screen, and the task-switcher overlap (c4) is the brand working as intended: the app is the sticker-reward app. Renaming the tab (e.g. シールパック) would break the glossary and the segment width for no real gain. About screen: a heading with the name only, nothing to fix."
+   },
+   "naturalness": [
+    {
+     "id": "k1",
+     "verdict": "fine",
+     "comment": "Name stands alone as a heading; tagline 家族のミッション makes it read as an app; シール in the lead is in a separate sentence, so no clash.",
+     "proposed": null
+    },
+    {
+     "id": "k2",
+     "verdict": "fine",
+     "comment": "Tab シール is a product category in the shop; the name is not on screen, no confusion.",
+     "proposed": null
+    },
+    {
+     "id": "k3",
+     "verdict": "fine",
+     "comment": "Fine; optional: a space in 「バージョン 1.0.28」 is slightly more usual, not required.",
+     "proposed": null
+    }
+   ]
+  },
+  "item4": {
+   "keys": {
+    "store.short_description": {
+     "pl": "Domowe misje dla dzieci: punkty, naklejki i nagrody. Bez reklam.",
+     "max": 80
+    }
+   },
+   "translator_options": [
+    {
+     "id": "s1",
+     "text": "おうちのおてつだいを子どものミッションに。ポイントをためてごほうびと交換。広告なし。",
+     "chars": 42,
+     "said_by_description": [
+      "missions for children at home",
+      "points",
+      "rewards",
+      "no ads"
+     ],
+     "said_only_by_title": [
+      "stickers"
+     ],
+     "back_translation_en": "Turn helping at home into missions for kids. Save up points and trade them for rewards. No ads.",
+     "reasoning": "The reviewer's proposal (c6). シール is dropped because the name directly above already says it. The freed space explains the mechanism (points are saved and traded for rewards), which the bare list did not. ごほうび repeats the title once, but here it is part of a sentence with a verb, not a keyword list, and it reads naturally. ためる is the card's verb for points; 交換 is the parent/public term."
+    },
+    {
+     "id": "s2",
+     "text": "おうちのおてつだいを子どものミッションに。クリアしてポイントをためよう。広告なし。",
+     "chars": 41,
+     "said_by_description": [
+      "missions for children at home",
+      "points",
+      "no ads"
+     ],
+     "said_only_by_title": [
+      "stickers",
+      "rewards"
+     ],
+     "back_translation_en": "Turn helping at home into missions for kids. Clear them and save up points. No ads.",
+     "reasoning": "Repeats no title word at all. The title then carries both stickers (the name) and rewards (ミッションとごほうび), so the pair still says everything. The downside is that the link between points and rewards is not stated anywhere, and the volitional ためよう speaks to the child while the listing addresses parents. It is weaker as ad copy."
+    },
+    {
+     "id": "s_keep",
+     "text": "おうちのおてつだいを子どものミッションに。ポイント・シール・ごほうび。広告なし。",
+     "chars": 40,
+     "said_by_description": [
+      "missions for children at home",
+      "points",
+      "stickers",
+      "rewards",
+      "no ads"
+     ],
+     "said_only_by_title": [],
+     "back_translation_en": "Turn helping at home into missions for kids. Points, stickers, rewards. No ads.",
+     "reasoning": "Complete on its own and keyword-rich for search, but シール and ごほうび both echo the title right above, and the bare list explains nothing."
+    }
+   ],
+   "translator_preferred": "s1",
+   "blind_keymap": {
+    "d1": "s2",
+    "d2": "s_keep",
+    "d3": "s1"
+   },
+   "naturalness": {
+    "part": [
+     {
+      "id": "d1",
+      "verdict": "acceptable",
+      "comment": "41 chars. Natural, but stickers are missing entirely and rewards only appear in the title; the listing does not mention what points are for."
+     },
+     {
+      "id": "d2",
+      "verdict": "natural",
+      "comment": "40 chars. Telegraphic noun list is very common in Play short descriptions and covers every required point (missions, points, stickers, rewards, no ads)."
+     },
+     {
+      "id": "d3",
+      "verdict": "natural",
+      "comment": "42 chars. Reads best as a sentence and explains points→rewards, but stickers are missing."
+     }
+    ],
+    "ranking": [
+     "d2",
+     "d3",
+     "d1"
+    ],
+    "own": {
+     "text": "おうちのおてつだいを子どものミッションに。シールを集めて、ポイントはごほうびと交換。広告なし。",
+     "chars": 47,
+     "comment": "Combines d3's explanation with stickers; accurate (stickers are collected, points are exchanged). シール is in a separate sentence from the name in the title line, as the card requires."
+    }
+   }
+  }
+ },
+ "output": "docs/i18n/work/ja-around-name-2026-12-19/meaning.json: {\"item1\":{\"options\":[{\"id\",\"verdict\",\"comment\"}],\"own_proposal_verdict\":{...},\"choice\":\"id|dispute\",\"reason\"}, item2.., item3.., item4.., \"note\"}"
+}

@@ -1,0 +1,37 @@
+{
+ "api_err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "sens zachowany"
+ },
+ "page_privacy.s3_item1": {
+  "decision": "use_naturalness",
+  "reason": "sens i obietnice zachowane"
+ },
+ "page_privacy.s4_item1": {
+  "decision": "use_naturalness",
+  "reason": "umowa = договір; art. 6(1)(b) bez zmian"
+ },
+ "page_privacy.s6_item2": {
+  "decision": "use_naturalness",
+  "reason": "15 minut zachowane"
+ },
+ "page_privacy.s2_row6_data": {
+  "decision": "use_naturalness",
+  "reason": "wszystkie kategorie danych zachowane"
+ },
+ "notify.digest_title": {
+  "decision": "fix",
+  "text": {
+   "one": "У вас {count} нове сповіщення",
+   "few": "У вас {count} нові сповіщення",
+   "many": "У вас {count} нових сповіщень",
+   "other": "У вас {count} нового сповіщення"
+  },
+  "reason": "zgubione „Masz”"
+ },
+ "page_privacy.s8_p1": {
+  "decision": "fix",
+  "text": "Ви маєте право на доступ до своїх даних, їх виправлення, стирання, обмеження опрацювання, перенесення даних і заперечення. Один із батьків або опікун здійснює ці права від імені дитини. Більшість змін ви зробите самі в застосунку; з інших питань пишіть на <a href=\"mailto:{contact_email}\">{contact_email}</a>, ми відповімо протягом 30 днів.",
+  "reason": "pl: „rodzic lub opiekun” (jedna osoba), nie „батьки”; „мобільність даних” → „перенесення даних” (przeniesienie)"
+ }
+}

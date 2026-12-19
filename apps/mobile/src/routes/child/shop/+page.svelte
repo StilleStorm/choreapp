@@ -4,6 +4,7 @@
   import { tick } from 'svelte';
   import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
+  import { itemAlbum, itemName } from '#lib/catalogNames.js';
   import { Busy } from '#lib/busy.svelte.js';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
@@ -11,9 +12,9 @@
   import PiggyTile from '#lib/components/PiggyTile.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
-  import { plural } from '#lib/format.js';
+  import { intlTag, t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
-  import { KIND_LABEL, RARITY_LABEL } from '#lib/rarity.js';
+  import { kindLabel, rarityLabel } from '#lib/rarity.js';
   import { packs } from '#lib/packs.svelte.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -92,14 +93,14 @@
     try {
       if (reward) {
         await api.post(`/v1/rewards/${reward.id}/redeem`);
-        result = `Wybrane! ${session.parents.length > 1 ? 'Rodzice dostali' : 'Rodzic dostał'} powiadomienie.`;
+        result = t(session.parents.length > 1 ? 'child_shop.redeemed_parents' : 'child_shop.redeemed_one_parent');
       } else if (item) {
         await api.post(`/v1/shop/items/${item.id}/buy`);
         if (item.kind === 'sticker') {
           // A bought sticker comes as a pack to open, like the earned ones.
           packs.showPurchase(item);
           open = false;
-        } else result = 'Masz to! Ustawisz w Profilu.';
+        } else result = t('child_shop.bought_item');
       }
       await load();
     } catch (e) {
@@ -111,7 +112,7 @@
   const items = $derived(
     (shop?.items ?? [])
       .filter((i) => i.kind === tab)
-      .sort((a, b) => Number(a.owned) - Number(b.owned) || (a.price ?? 0) - (b.price ?? 0) || a.name.localeCompare(b.name, 'pl')),
+      .sort((a, b) => Number(a.owned) - Number(b.owned) || (a.price ?? 0) - (b.price ?? 0) || a.name.localeCompare(b.name, intlTag())),
   );
   const albums = $derived([...new Set(items.map((i) => i.album))]);
   let expanded = $state(new Set<string>());
@@ -119,7 +120,7 @@
 
 <main class="screen">
   <header class="screen-header">
-    <h1>Sklep</h1>
+    <h1>{t('child_shop.title')}</h1>
     {#if shop}<span class="balance-pill"><Icon name="star" size={18} /> {shop.balance}</span>{/if}
   </header>
   {#if error}<div class="error-box">{error}</div>{/if}
@@ -128,13 +129,13 @@
     {#if piggy}<section class="section"><PiggyTile {piggy} /></section>{/if}
     {#if shop.pending.length > 0}
       <section class="section">
-        <h2 class="section-title">Czekają na wydanie</h2>
+        <h2 class="section-title">{t('child_shop.section_pending')}</h2>
         <div class="list">
           {#each shop.pending as p (p.id)}
             <div class="row">
               <TaskIcon icon={p.rewardIcon} size={36} />
               <span class="grow title">{p.rewardName}</span>
-              <span class="badge warning">czeka</span>
+              <span class="badge warning">{t('child_shop.pending_badge')}</span>
             </div>
           {/each}
         </div>
@@ -143,14 +144,14 @@
 
     {#if shop.rewards.length > 0}
       <section class="section">
-        <h2 class="section-title">Nagrody od rodziców</h2>
+        <h2 class="section-title">{t('child_shop.section_rewards')}</h2>
         <div class="rewards">
           {#each shop.rewards as r (r.id)}
             <button class="card reward" onclick={() => pickReward(r)}>
               <TaskIcon icon={r.icon} size={48} />
               <span class="name">{r.name}</span>
-              {#if r.oneTime}<span class="badge">jednorazowa</span>{/if}
-              <span class="price" class:short={shop.balance < r.cost}>{r.cost} pkt</span>
+              {#if r.oneTime}<span class="badge">{t('child_shop.one_time_badge')}</span>{/if}
+              <span class="price" class:short={shop.balance < r.cost}>{t('child_shop.price', { points: r.cost })}</span>
             </button>
           {/each}
         </div>
@@ -158,36 +159,36 @@
     {/if}
 
     <section class="section" id="digital">
-      <h2 class="section-title">Rzeczy cyfrowe</h2>
+      <h2 class="section-title">{t('child_shop.section_digital')}</h2>
       <div class="segmented" role="tablist">
-        <button aria-pressed={tab === 'sticker'} onclick={() => (tab = 'sticker')}>Naklejki</button>
-        <button aria-pressed={tab === 'avatar'} onclick={() => (tab = 'avatar')}>Awatary</button>
-        <button aria-pressed={tab === 'frame'} onclick={() => (tab = 'frame')}>Ramki</button>
+        <button aria-pressed={tab === 'sticker'} onclick={() => (tab = 'sticker')}>{t('child_shop.tab_stickers')}</button>
+        <button aria-pressed={tab === 'avatar'} onclick={() => (tab = 'avatar')}>{t('child_shop.tab_avatars')}</button>
+        <button aria-pressed={tab === 'frame'} onclick={() => (tab = 'frame')}>{t('child_shop.tab_frames')}</button>
       </div>
       {#each albums as album (album)}
         {@const inAlbum = items.filter((i) => i.album === album)}
         {@const visible = expanded.has(album) ? inAlbum : inAlbum.slice(0, 9)}
-        {#if albums.length > 1}<h3 class="album-title">{album}</h3>{/if}
+        {#if albums.length > 1}<h3 class="album-title">{inAlbum[0] ? itemAlbum(inAlbum[0]) : album}</h3>{/if}
         <div class="grid">
           {#each visible as i (i.id)}
-            <button class="cell" onclick={() => pickItem(i)} disabled={i.owned} aria-label="{i.name}, {i.price} punktów">
-              <ItemImage url={i.imageUrl} name={i.name} rarity={i.rarity} size={76} />
-              <span class="cell-name">{i.name}</span>
+            <button class="cell" onclick={() => pickItem(i)} disabled={i.owned} aria-label={t('child_shop.item_aria', { name: itemName(i), count: i.price ?? 0 })}>
+              <ItemImage url={i.imageUrl} name={itemName(i)} rarity={i.rarity} size={76} />
+              <span class="cell-name">{itemName(i)}</span>
               {#if i.owned}
-                <span class="owned">Masz ✓</span>
+                <span class="owned">{t('child_shop.owned')}</span>
               {:else}
-                <span class="price" class:short={shop.balance < (i.price ?? 0)}>{i.price} pkt</span>
+                <span class="price" class:short={shop.balance < (i.price ?? 0)}>{t('child_shop.price', { points: i.price ?? 0 })}</span>
               {/if}
             </button>
           {/each}
         </div>
         {#if inAlbum.length > visible.length}
           <button class="btn ghost small" onclick={() => (expanded = new Set([...expanded, album]))}>
-            Pokaż wszystkie ({inAlbum.length})
+            {t('child_shop.show_all', { count: inAlbum.length })}
           </button>
         {/if}
       {:else}
-        <p class="empty">Nic tu teraz nie ma.</p>
+        <p class="empty">{t('child_shop.empty')}</p>
       {/each}
     </section>
   {:else if !error}
@@ -195,44 +196,45 @@
   {/if}
 </main>
 
-<Sheet bind:open title={reward ? 'Nagroda' : item ? KIND_LABEL[item.kind] : ''}>
+<Sheet bind:open title={reward ? t('child_shop.sheet_reward_title') : item ? kindLabel(item.kind) : ''}>
   <div class="confirm">
     {#if reward}
       <TaskIcon icon={reward.icon} size={88} />
       <h2>{reward.name}</h2>
-      {#if reward.oneTime}<p class="muted small">Jednorazowa: po wybraniu zniknie ze sklepu.</p>{/if}
+      {#if reward.oneTime}<p class="muted small">{t('child_shop.one_time_info')}</p>{/if}
     {:else if item}
-      <ItemImage url={item.imageUrl} name={item.name} rarity={item.rarity} size={120} />
-      <h2>{item.name}</h2>
-      <span class="badge">{RARITY_LABEL[item.rarity]}</span>
+      <ItemImage url={item.imageUrl} name={itemName(item)} rarity={item.rarity} size={120} />
+      <h2>{itemName(item)}</h2>
+      <span class="badge">{rarityLabel(item.rarity)}</span>
     {/if}
     {#if result}
       <p class="success-text">{result}</p>
-      <button class="btn primary block" onclick={() => (open = false)}>Super!</button>
+      <button class="btn primary block" onclick={() => (open = false)}>{t('child_shop.super_button')}</button>
     {:else}
-      <p>Koszt: <strong>{cost} pkt</strong> · masz {shop?.balance ?? 0}</p>
+      <!-- The text carries its own <strong> around the cost. -->
+      <p>{@html tHtml('child_shop.cost_line', { cost, balance: shop?.balance ?? 0 })}</p>
       {#if !enough}
-        <p class="muted">Brakuje Ci {cost - (shop?.balance ?? 0)} {plural(cost - (shop?.balance ?? 0), 'punktu', 'punktów', 'punktów')}. Zrób jeszcze kilka zadań!</p>
+        <p class="muted">{t('child_shop.missing_points', { count: cost - (shop?.balance ?? 0) })}</p>
       {/if}
       {#if buyError}<div class="error-box">{buyError}</div>{/if}
       {#if enough}
         <button class="btn primary block" use:pending={{ busy: busy.on }} onclick={buy}>
-          {reward ? 'Wybieram!' : 'Kupuję!'}
+          {t(reward ? 'child_shop.choose_button' : 'child_shop.buy_button')}
         </button>
       {/if}
       {#if canSave}
         <button class="btn block" class:primary={!enough} use:pending={busy.is('save')} onclick={save}>
           <img src="/piggy/piggy-normal.webp" alt="" width="28" height="28" />
-          {isGoal ? 'Do skarbonki' : 'Odkładaj w skarbonce'}
+          {t(isGoal ? 'child_shop.to_piggy_button' : 'child_shop.save_in_piggy_button')}
         </button>
         {#if piggy?.goal && !isGoal}
           <p class="muted small">
-            Zastąpi obecny cel skarbonki: {piggy.goal.name}.
-            {#if piggy.saved > cost}Skarbonka będzie pełna, a {piggy.saved - cost} pkt wróci do Ciebie.{:else}Zebrane punkty zostają.{/if}
+            {t('child_shop.replace_goal', { goal: itemName(piggy.goal) })}
+            {piggy.saved > cost ? t('child_shop.replace_goal_overflow', { points: piggy.saved - cost }) : t('child_shop.replace_goal_keep')}
           </p>
         {/if}
       {:else if !enough}
-        <button class="btn primary block" disabled>{reward ? 'Wybieram!' : 'Kupuję!'}</button>
+        <button class="btn primary block" disabled>{t(reward ? 'child_shop.choose_button' : 'child_shop.buy_button')}</button>
       {/if}
     {/if}
   </div>

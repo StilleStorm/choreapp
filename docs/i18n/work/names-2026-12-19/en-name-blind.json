@@ -1,0 +1,131 @@
+{
+ "context": {
+  "who": "public",
+  "where": "A family app for Android (Google Play). Parents set playful missions (everyday things, routines) for children aged 5-12; the child taps a big 'done' button, the parent approves, the child earns points, swaps them for rewards the family invents, collects stickers in albums, avatars, frames, themes. No ads.",
+  "how_to_answer": "You are a native parent and an editor of family-app texts. Judge only the target-language text. The order of items and variants is random; nobody's preference is marked."
+ },
+ "part_B_store_titles": {
+  "task": "Google Play titles (max 30 characters) for the app named 'Missionaut'. For EACH: verdict natural / acceptable / odd, reason, does it tell a parent what the app is. Rank them. You may propose at most 2 better titles of your own (start with the name, at most 30 characters; count them).",
+  "items": [
+   {
+    "id": "t1",
+    "title": "Missionaut – Points & Rewards",
+    "chars": 29
+   },
+   {
+    "id": "t2",
+    "title": "Missionaut: Stickers & Rewards",
+    "chars": 30
+   },
+   {
+    "id": "t3",
+    "title": "Missionaut – Stickers & Points",
+    "chars": 30
+   },
+   {
+    "id": "t4",
+    "title": "Missionaut – Family Rewards",
+    "chars": 27
+   },
+   {
+    "id": "t5",
+    "title": "Missionaut – Family Missions",
+    "chars": 28
+   }
+  ]
+ },
+ "part_C_sentences": {
+  "task": "Texts of mails and web pages with the app name 'Missionaut' in place. For EACH item: verdict ok / change. Where two variants are given, say which is better (a / b / equal) and why; if neither is good, propose your own.",
+  "items": [
+   {
+    "id": "s1",
+    "where": "email reset: subject",
+    "variant_a": "[Missionaut] Your password reset code"
+   },
+   {
+    "id": "s2",
+    "where": "email reset: intro",
+    "variant_a": "Someone asked to reset the password for a Missionaut account (the family missions and rewards app).",
+    "variant_b": "Someone asked to reset the password for an account in Missionaut (family missions and rewards)."
+   },
+   {
+    "id": "s3",
+    "where": "email reset: reply footer",
+    "variant_a": "Replies to this email go to the Missionaut developer."
+   },
+   {
+    "id": "s4",
+    "where": "page common: html title",
+    "variant_a": "Privacy Policy – Missionaut"
+   },
+   {
+    "id": "s5",
+    "where": "page privacy: title",
+    "variant_a": "Missionaut Privacy Policy"
+   },
+   {
+    "id": "s6",
+    "where": "page delete: title",
+    "variant_a": "How to delete your Missionaut account"
+   },
+   {
+    "id": "s7",
+    "where": "page delete: subtitle",
+    "variant_a": "Missionaut app, Stille Storm Studio"
+   },
+   {
+    "id": "s8",
+    "where": "tester email: subject",
+    "variant_a": "A new version of Missionaut (1.0.28) is ready!",
+    "variant_b": "Missionaut 1.0.28 is ready!"
+   },
+   {
+    "id": "s9",
+    "where": "tester email: intro html",
+    "variant_a": "There’s a new version of Missionaut. Thanks for testing it with us!"
+   },
+   {
+    "id": "s10",
+    "where": "tester email: intro text",
+    "variant_a": "There’s a new version of Missionaut (1.0.28). Thanks for testing it with us!"
+   },
+   {
+    "id": "s11",
+    "where": "tester email: kids intro",
+    "variant_a": "Google Play doesn’t let kids (Google accounts of minors) join tests. While testing is on, your child can use Missionaut in one of two ways:"
+   },
+   {
+    "id": "s12",
+    "where": "tester email: kids after launch",
+    "variant_a": "After launch, Missionaut will be available on Google Play for kids’ phones, too."
+   },
+   {
+    "id": "s13",
+    "where": "tester email: footer unsubscribe",
+    "variant_a": "You’re on the Missionaut tester list. Don’t want to test anymore? Just reply “unsubscribe.”"
+   }
+  ]
+ },
+ "part_D_store_description": {
+  "task": "First and last sentence of the Google Play description. Verdict ok / change + reason.",
+  "items": [
+   {
+    "id": "d1",
+    "text": "Missionaut turns the everyday things kids do into fun family missions."
+   },
+   {
+    "id": "d2",
+    "text": "Missionaut is free."
+   }
+  ]
+ },
+ "part_E_name_in_use": {
+  "task": "The name 'Missionaut' (mission + astronaut) in running text: does it work bare, without the word 'app' (\"Missionaut is free.\", \"a Missionaut account\")? Any place in parts C and D where it reads oddly, could be mistaken for a common noun, or echoes 'missionary'? Verdict ok / change + comment.",
+  "items": [
+   {
+    "id": "e1"
+   }
+  ]
+ },
+ "output": "Write JSON to docs/i18n/work/names-2026-12-19/en-name-naturalness.json: one array per part with {\"id\",\"verdict\",\"comment\"} (part B also \"tells_what_app_is\"; part C also \"better\": \"a\"/\"b\"/\"equal\"/null and \"proposed\": null or text), plus \"ranking_B\", \"own_titles\":[{\"title\",\"chars\",\"comment\"}], \"note\". Comments in English."
+}

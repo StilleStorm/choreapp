@@ -22,7 +22,7 @@ export const piggy = new Hono<AppBindings>()
     const auth = c.get('auth');
     const memberId = await resolveChild(c.env, auth, c.req.param('id'));
     const family = await loadFamily(c.env, auth.familyId);
-    return c.json((await piggyState(c.env, family, memberId, new URL(c.req.url).origin)).dto);
+    return c.json((await piggyState(c.env, family, memberId, new URL(c.req.url).origin, c.get('auth').locale)).dto);
   })
 
   /** Choose or change the goal. Saved points stay; the bonus follows the new goal. */
@@ -31,7 +31,7 @@ export const piggy = new Hono<AppBindings>()
     const { familyId, memberId } = c.get('auth');
     const family = await loadFamily(c.env, familyId);
     const origin = new URL(c.req.url).origin;
-    const goal = await goalOf(c.env, family, memberId, input.kind, input.id, origin);
+    const goal = await goalOf(c.env, family, memberId, input.kind, input.id, origin, c.get('auth').locale);
     if (!goal) throw notFound('goal_not_found');
     if (!goal.available) throw conflict('goal_unavailable');
     if (goal.cost < PIGGY_MIN_GOAL) throw conflict('goal_too_small');
@@ -55,7 +55,7 @@ export const piggy = new Hono<AppBindings>()
         .bind(newId(), memberId, saved - goal.cost, Date.now(), saved)
         .run();
     }
-    return c.json({ ...(await piggyState(c.env, family, memberId, origin)).dto, balance: (await balances(c.env.DB, memberId)).balance });
+    return c.json({ ...(await piggyState(c.env, family, memberId, origin, c.get('auth').locale)).dto, balance: (await balances(c.env.DB, memberId)).balance });
   })
 
   /** Put points in: only towards an available goal, and never past its price. */
@@ -64,7 +64,7 @@ export const piggy = new Hono<AppBindings>()
     const { familyId, memberId } = c.get('auth');
     const family = await loadFamily(c.env, familyId);
     const origin = new URL(c.req.url).origin;
-    const { dto } = await piggyState(c.env, family, memberId, origin);
+    const { dto } = await piggyState(c.env, family, memberId, origin, c.get('auth').locale);
     if (!dto.goal) throw conflict('no_goal');
     if (!dto.goal.available) throw conflict('goal_unavailable');
     if (amount > dto.room) throw conflict('piggy_full');
@@ -77,7 +77,7 @@ export const piggy = new Hono<AppBindings>()
       .bind(newId(), memberId, -amount, Date.now(), amount, dto.goal.cost)
       .run();
     if (res.meta.changes !== 1) throw new ApiError(409, 'insufficient_points');
-    return c.json({ ...(await piggyState(c.env, family, memberId, origin)).dto, balance: (await balances(c.env.DB, memberId)).balance });
+    return c.json({ ...(await piggyState(c.env, family, memberId, origin, c.get('auth').locale)).dto, balance: (await balances(c.env.DB, memberId)).balance });
   })
 
   /** Take points out (any time, any amount up to what is saved). The shown bonus drops with it. */
@@ -92,7 +92,7 @@ export const piggy = new Hono<AppBindings>()
       .bind(newId(), memberId, amount, Date.now())
       .run();
     if (res.meta.changes !== 1) throw conflict('not_enough_saved');
-    return c.json({ ...(await piggyState(c.env, family, memberId, new URL(c.req.url).origin)).dto, balance: (await balances(c.env.DB, memberId)).balance });
+    return c.json({ ...(await piggyState(c.env, family, memberId, new URL(c.req.url).origin, c.get('auth').locale)).dto, balance: (await balances(c.env.DB, memberId)).balance });
   })
 
   /**
@@ -103,7 +103,7 @@ export const piggy = new Hono<AppBindings>()
   .post('/piggy/break', requireChild, async (c) => {
     const { familyId, memberId } = c.get('auth');
     const family = await loadFamily(c.env, familyId);
-    const { row, dto } = await piggyState(c.env, family, memberId, new URL(c.req.url).origin);
+    const { row, dto } = await piggyState(c.env, family, memberId, new URL(c.req.url).origin, c.get('auth').locale);
     if (!row || !dto.goal) throw conflict('no_goal');
     if (!dto.goal.available) throw conflict('goal_unavailable');
     if (!dto.reached) throw conflict('goal_not_reached');
@@ -173,5 +173,5 @@ export const piggy = new Hono<AppBindings>()
       ).bind(outId, memberId, Date.now()),
       c.env.DB.prepare('DELETE FROM piggy WHERE member_id = ?').bind(memberId),
     ]);
-    return c.json({ ...(await piggyState(c.env, family, memberId, new URL(c.req.url).origin)).dto, balance: (await balances(c.env.DB, memberId)).balance });
+    return c.json({ ...(await piggyState(c.env, family, memberId, new URL(c.req.url).origin, c.get('auth').locale)).dto, balance: (await balances(c.env.DB, memberId)).balance });
   });

@@ -4,6 +4,7 @@ import { tick } from 'svelte';
 import { goto } from '$app/navigation';
 import { Preferences } from '@capacitor/preferences';
 import { ApiFailure, api, hasToken, request, setToken, setUnauthorizedHandler } from './api.js';
+import { i18n, type JaScript } from './i18n.svelte.js';
 import { offline } from './offline.svelte.js';
 import { NO_HOMES, activeHome, addHome, removeHome, restoreHomes, switchHome, updateHome, type Home, type Homes } from './homes.js';
 
@@ -91,6 +92,10 @@ class Session {
     const swapped = !!parent.active && parent.active !== homes.active;
     this.swapParent = swapped ? parent : null;
     if (swap.value && !swapped) await Preferences.remove({ key: SWAP_KEY });
+    // Before the first screen: the saved language; a phone that was signed in before
+    // languages existed stays Polish; a new install takes the phone's language.
+    // /me below then brings the account's own language.
+    await i18n.init(!!homes.active || swapped);
     await this.setHomes(homes);
     if (hasToken()) {
       try {
@@ -135,6 +140,9 @@ class Session {
     const token = this.homes.active;
     const data = await api.get<MeDto>('/v1/me');
     if (token !== this.homes.active) return; // switched meanwhile
+    // The language follows the account; switched first, so its data never shows in the previous one.
+    await i18n.follow(data.me);
+    if (token !== this.homes.active) return;
     this.clockSkew = data.now - Date.now();
     this.refreshedAt = Date.now();
     this.data = data;
@@ -142,6 +150,57 @@ class Session {
     if (token && home && (home.familyName !== data.family.name || home.memberName !== data.me.name || !home.familyId)) {
       await this.setHomes(updateHome(this.homes, token, detailsOf(data)));
     }
+    void this.saveJaScript();
+  }
+
+  /**
+   * A Japanese child chose how to read (kana, kanji with readings, kanji): the screen changes at
+   * once, the account is told, so the choice follows the child to another phone and the server
+   * writes notifications to match. Offline: sent with the next /me.
+   */
+  async setJaScript(script: JaScript): Promise<void> {
+    await i18n.setScript(script);
+    await this.saveJaScript();
+  }
+
+  /** Saves on the child's account a writing chosen on this phone that the account does not have yet. */
+  private async saveJaScript(): Promise<void> {
+    const me = this.me;
+    const token = this.homes.active;
+    const script = me?.role === 'child' ? i18n.scriptToUpload(me.id) : null;
+    if (!me || !script) return;
+    try {
+      await api.patch<MemberDto>('/v1/me', { jaScript: script });
+      await i18n.scriptUploaded(me.id, script);
+      if (this.data?.me.id === me.id && token === this.homes.active) this.data = { ...this.data, me: { ...this.data.me, jaScript: script } };
+    } catch {
+      /* offline: stays marked, the next /me sends it */
+    }
+  }
+
+  /**
+   * The logged-in member's own language: saved on the account, then the screen
+   * switches. Names that come translated from the server (shop, albums, packs,
+   * the piggy goal) are in the old language until loaded again: the calling
+   * screen reloads its own, other screens load when they open.
+   */
+  async setLanguage(code: string): Promise<void> {
+    const token = this.homes.active;
+    const me = await api.patch<MemberDto>('/v1/me', { locale: code });
+    if (token !== this.homes.active) return;
+    await i18n.follow(me);
+    if (this.data && token === this.homes.active) this.data = { ...this.data, me: { ...this.data.me, locale: me.locale } };
+    try {
+      await this.refresh();
+    } catch {
+      /* offline right after saving: /me comes with the next refresh */
+    }
+  }
+
+  /** An adult sets a child's language (the screen stays in the adult's). */
+  async setMemberLanguage(memberId: string, code: string): Promise<void> {
+    await api.patch<MemberDto>(`/v1/members/${memberId}`, { locale: code });
+    await this.refresh();
   }
 
   /**
@@ -174,6 +233,7 @@ class Session {
     }
     const parent = this.homes;
     await Preferences.set({ key: SWAP_KEY, value: JSON.stringify(parent) });
+    await i18n.follow(data.me);
     // Switched together, so no screen ever sees an adult in child mode or the other way round.
     this.swapParent = parent;
     this.data = data;
@@ -182,6 +242,7 @@ class Session {
     const saving = this.setHomes(addHome(NO_HOMES, { token: s.token, ...detailsOf(s) }));
     void goto('/child', { replace: true });
     await saving;
+    void this.saveJaScript();
   }
 
   /**
@@ -202,6 +263,7 @@ class Session {
     }
     await offline.flush(); // queued taps belong to the child
     const childTokens = this.homes.list.map((h) => h.token);
+    await i18n.follow(data.me);
     this.swapParent = null;
     this.data = data;
     this.clockSkew = data.now - Date.now();

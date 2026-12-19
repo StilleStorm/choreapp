@@ -1,0 +1,302 @@
+{
+ "terms": {
+  "task": {
+   "t": "Mission",
+   "avoid": [
+    "Aufgabe (als Hauptbegriff)",
+    "Pflicht",
+    "Hausarbeit",
+    "Auftrag",
+    "Job"
+   ],
+   "note": "Hauptbegriff wie der App-Name; Plural Missionen"
+  },
+  "mission": {
+   "t": "Mission",
+   "avoid": [],
+   "note": "identisch mit task"
+  },
+  "done_button": {
+   "t": "Geschafft!",
+   "avoid": [
+    "Erledigt!",
+    "Gemacht!",
+    "Fertig!"
+   ],
+   "note": "eine Form ohne Genus; Stolz-Ausruf; 'erledigt' klingt nach Pflichten"
+  },
+  "approve": {
+   "t": "bestätigen",
+   "avoid": [
+    "genehmigen",
+    "akzeptieren",
+    "freigeben"
+   ],
+   "note": "Button: Bestätigen; bewusst anders als pass_late"
+  },
+  "reject": {
+   "t": "zurückschicken",
+   "avoid": [
+    "ablehnen",
+    "zurückweisen",
+    "abweisen"
+   ],
+   "note": "sanft, ohne Strafe; Button: Zurückschicken; Kind sieht z. B. 'Noch mal versuchen'"
+  },
+  "points": {
+   "t": "Punkte",
+   "avoid": [
+    "Münzen",
+    "Geld"
+   ],
+   "note": "Singular Punkt; Abkürzung Pkt. ('50 Pkt.'); keine echte Währung"
+  },
+  "sticker": {
+   "t": "Sticker",
+   "avoid": [
+    "Aufkleber (als Hauptbegriff)",
+    "Pickerl",
+    "Klebebild",
+    "Stickerchen"
+   ],
+   "note": "der Sticker, Plural die Sticker"
+  },
+  "album": {
+   "t": "Album",
+   "avoid": [
+    "Heft",
+    "Buch"
+   ],
+   "note": "Stickeralbum (zusammengeschrieben); Plural Alben"
+  },
+  "pack": {
+   "t": "Päckchen",
+   "avoid": [
+    "Tüte",
+    "Booster",
+    "Paket",
+    "Sackerl"
+   ],
+   "note": "Stickerpäckchen; überall in DE/AT/CH verständlich; Tüte/Sackerl regional, Booster = Sammelkarten-Jargon"
+  },
+  "piggy_bank": {
+   "t": "Sparschwein",
+   "avoid": [
+    "Spardose",
+    "Sparkonto"
+   ],
+   "note": "am Ende 'knacken' oder 'öffnen', nicht 'schlachten'"
+  },
+  "reward": {
+   "t": "Belohnung",
+   "avoid": [
+    "Preis",
+    "Prämie (außer Platznot)",
+    "Gewinn"
+   ],
+   "note": "Plural Belohnungen (11 Zeichen – Tab max 10 prüfen)"
+  },
+  "shop": {
+   "t": "Shop",
+   "avoid": [
+    "Laden",
+    "Geschäft",
+    "Kaufladen",
+    "Store",
+    "Lädchen"
+   ],
+   "note": "nur Punkte, nie echtes Geld"
+  },
+  "streak": {
+   "t": "Serie",
+   "avoid": [
+    "Streak",
+    "Strähne",
+    "Wiederholung"
+   ],
+   "note": "Tage in Folge; wie Duolingo DE ('Serie', 'Serienschutz'); NICHT für schedule"
+  },
+  "bonus": {
+   "t": "Bonus",
+   "avoid": [
+    "Prämie",
+    "Extra"
+   ],
+   "note": "Plural Boni vermeiden – 'Bonuspunkte' o. Ä."
+  },
+  "theme": {
+   "t": "Design",
+   "avoid": [
+    "Motiv",
+    "Thema",
+    "Theme",
+    "Skin"
+   ],
+   "note": "wie Android DE ('Dunkles Design'); 25 Designs"
+  },
+  "avatar": {
+   "t": "Avatar",
+   "avoid": [
+    "Profilbild (außer im Sinne Foto)"
+   ],
+   "note": "der Avatar"
+  },
+  "frame": {
+   "t": "Rahmen",
+   "avoid": [
+    "Umrandung",
+    "Bilderrahmen"
+   ],
+   "note": "Avatar-Rahmen"
+  },
+  "rarity_common": {
+   "t": "gewöhnlich",
+   "avoid": [
+    "normal",
+    "häufig",
+    "standard"
+   ],
+   "note": "wie in Spielen: gewöhnlich / selten / legendär; Adjektiv an Genus anpassen (gewöhnlicher Sticker)"
+  },
+  "rarity_rare": {
+   "t": "selten",
+   "avoid": [
+    "rar"
+   ],
+   "note": "seltener Sticker"
+  },
+  "rarity_legendary": {
+   "t": "legendär",
+   "avoid": [
+    "episch",
+    "sagenhaft"
+   ],
+   "note": "legendärer Sticker"
+  },
+  "family": {
+   "t": "Familie",
+   "avoid": [],
+   "note": "'Name der Familie', nie 'Familienname' (= Nachname)"
+  },
+  "home": {
+   "t": "Zuhause",
+   "avoid": [
+    "Haushalt",
+    "Heim",
+    "Haus",
+    "Wohnung"
+   ],
+   "note": "das Zuhause, Plural unverändert ('zwei Zuhause'); Kind: 'bei Mama', 'bei Papa'; 'Haushalt' klingt nach Hausarbeit"
+  },
+  "parent": {
+   "t": "Elternteil / Eltern",
+   "avoid": [
+    "Erziehungsberechtigter (außer Rechtstexte)"
+   ],
+   "note": "'Elternteil' nur in Einstellungen/Rechtstexten; sonst 'Eltern', im Kindertext 'Mama oder Papa', 'deine Eltern'"
+  },
+  "adult": {
+   "t": "Erwachsene",
+   "avoid": [
+    "Erziehungsberechtigte",
+    "Großer"
+   ],
+   "note": "möglichst Plural 'Erwachsene' (genderneutral); im Kindertext auch 'Mama, Papa oder andere Erwachsene'"
+  },
+  "child": {
+   "t": "Kind",
+   "avoid": [
+    "Kid",
+    "Nachwuchs",
+    "Sprössling"
+   ],
+   "note": "Plural Kinder"
+  },
+  "today": {
+   "t": "Heute",
+   "avoid": [
+    "Tagesübersicht"
+   ],
+   "note": "Tab/Hauptbildschirm"
+  },
+  "invite_code": {
+   "t": "Code",
+   "avoid": [
+    "PIN",
+    "Passwort",
+    "Einladungscode (außer Platz reicht und Klarheit nötig)"
+   ],
+   "note": "6-stelliger Code oder QR-Code"
+  },
+  "device": {
+   "t": "Gerät",
+   "avoid": [
+    "Device",
+    "Apparat"
+   ],
+   "note": "im Kindertext auch 'Handy'/'Tablet'"
+  },
+  "profile": {
+   "t": "Profil",
+   "avoid": [
+    "Konto (anderer Begriff)"
+   ],
+   "note": ""
+  },
+  "collection": {
+   "t": "Sammlung",
+   "avoid": [
+    "Kollektion"
+   ],
+   "note": ""
+  },
+  "pass_late": {
+   "t": "anrechnen",
+   "avoid": [
+    "bestätigen",
+    "zählen",
+    "bestehen",
+    "gelten lassen"
+   ],
+   "note": "verspätete Meldung annehmen – BEWUSST anders als approve; Button: Anrechnen, 'Für {points} Pkt. anrechnen'"
+  },
+  "template_list": {
+   "t": "Missionen",
+   "avoid": [
+    "Menü",
+    "Vorlagen (als Tab-Name)",
+    "Katalog"
+   ],
+   "note": "Eltern-Tab mit Missionsvorlagen"
+  },
+  "schedule": {
+   "t": "Wiederholung",
+   "avoid": [
+    "Serie",
+    "Zeitplan (als Hauptbegriff)",
+    "Plan"
+   ],
+   "note": "wiederkehrende Zuweisung; 'Wiederholung beenden', 'aktive Wiederholungen' – NICHT streak"
+  },
+  "shield": {
+   "t": "Schild",
+   "avoid": [
+    "Schutz",
+    "Schutzschild (außer Platz reicht)"
+   ],
+   "note": "der Schild (maskulin! das Schild = Verkehrsschild)"
+  }
+ },
+ "forbidden": [
+  "\\bpflichten?\\b",
+  "haushaltspflicht",
+  "\\bhausarbeit(en)?\\b",
+  "haushaltsarbeit",
+  "haushaltsaufgabe",
+  "hausaufgabe",
+  "\\bämtli",
+  "\\bhausdienst",
+  "\\bputzplan",
+  "\\bhaushaltsdienst"
+ ]
+}

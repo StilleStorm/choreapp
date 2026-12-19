@@ -3,7 +3,8 @@
  * structuredClone, Object.hasOwn) for old Android WebViews.
  */
 import type { PiggyDto, RewardDto, ShopDto } from '@choreapp/shared';
-import { nameList } from './templates.js';
+import { nameList } from './format.js';
+import { intlTag, t } from './i18n.svelte.js';
 
 export type PiggyStage = 'empty' | 'saving' | 'reached' | 'gone';
 
@@ -52,13 +53,13 @@ export function goalChoices(shop: ShopDto, min: number): GoalChoice[] {
   return shop.rewards
     .filter((r) => r.cost >= min)
     .map((r): GoalChoice => ({ kind: 'reward', id: r.id, name: r.name, icon: r.icon, imageUrl: null, rarity: null, cost: r.cost }))
-    .sort((a, b) => a.cost - b.cost || a.name.localeCompare(b.name, 'pl'));
+    .sort((a, b) => a.cost - b.cost || a.name.localeCompare(b.name, intlTag()));
 }
 
 /** Parent's warning line for a reward children save for, or '' when nobody does. */
 export function saversNote(r: Pick<RewardDto, 'savers' | 'cost'>): string {
   const s = r.savers ?? [];
   if (s.length === 0) return '';
-  const who = nameList(s.map((x) => `${x.name} (${x.saved}/${r.cost} pkt)`));
-  return s.length === 1 ? `${who} zbiera na tę nagrodę w skarbonce.` : `${who} zbierają na tę nagrodę w skarbonkach.`;
+  const names = nameList(s.map((x) => t('piggy.saver_item', { name: x.name, saved: x.saved, cost: r.cost })));
+  return t('piggy.savers_note', { count: s.length, names });
 }

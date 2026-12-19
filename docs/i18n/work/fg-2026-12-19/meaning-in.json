@@ -1,0 +1,227 @@
+{
+ "_source": {
+  "pl": "Obowiązki domowe jak gra:\npunkty, naklejki i nagrody",
+  "who": "parent",
+  "where": "Grafika główna karty Google Play (feature graphic, 1024×500): po lewej ikona, po prawej duża nazwa aplikacji, pod nią hasło (welcome.tagline), pod nim to zdanie w DWÓCH liniach (ok. 26 znaków każda, pogrubiony krój bezszeryfowy ok. 30 px), niżej trzy awatary. Tekst musi naturalnie dzielić się na dwie linie; miejsce podziału = dokładnie jeden znak nowej linii w tekście.",
+  "where_en": "Google Play feature graphic (1024×500 image): app icon on the left; on the right the app name in large type, the tagline under it, and under the tagline this sentence set in TWO lines (about 26 characters each, bold sans-serif at about 30 px), with three avatars below. The text must split naturally into two lines; the line break is marked by exactly one newline character inside the text.",
+  "max": 56,
+  "file": "docs/play/feature-graphic.png (renderowana per język)",
+  "note": "Tekst marketingowy obok nazwy aplikacji i hasła; nie powtarzać hasła słowo w słowo ani trzeci raz tego samego słowa co nazwa i hasło. Każda linia najwyżej 28 znaków (japoński: najwyżej 14 znaków pełnej szerokości w linii). Polskie „obowiązki domowe” tylko w pl – w innych językach bez słów zakazanych z kart (chores itp.): sens „to, co dziecko robi w domu, staje się grą”. Żadnych obietnic ponad pl."
+ },
+ "langs": {
+  "en": {
+   "app.name": "Missionaut",
+   "welcome.tagline": "family missions",
+   "translator": "Helping at home is a game:\npoints, stickers & rewards",
+   "translator_alt": [
+    "Everyday jobs become a game:\npoints, stickers, rewards"
+   ],
+   "translator_note": "",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "Natural banner copy; the break after the colon reads well; & is fine on a banner and matches the store style; no repetition with “family missions”. The alternative’s “jobs” leans toward chores."
+   }
+  },
+  "de": {
+   "app.name": "Missionen",
+   "welcome.tagline": "für die ganze Familie",
+   "translator": "Mithelfen wird zum Spiel:\nPunkte, Sticker, Belohnungen",
+   "translator_alt": [
+    "Helfen zu Hause als Spiel:\nPunkte, Sticker, Belohnungen"
+   ],
+   "translator_note": "„Mithelfen” w kontekście rodziny = pomaganie w domu; „&” zamiast przecinka dałoby 29 znaków w linii 2. Wariant zapasowy ma przysłówek „zu Hause” (nie rzeczownik „Haus”, którego glosariusz unika jako „dom”).",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "Idiomatic (“wird zum Spiel”), the break after the colon is natural, a list without “und” is normal on a banner; line 2 is exactly 28; no clash with “Missionen / für die ganze Familie”."
+   }
+  },
+  "uk": {
+   "app.name": "Місії",
+   "welcome.tagline": "сімейні місії",
+   "translator": "Допомога вдома – як гра:\nбали, наліпки й нагороди",
+   "translator_alt": [
+    "Допомагати вдома – це гра:\nбали, наліпки й нагороди"
+   ],
+   "translator_note": "Bez „місія” (nazwa i hasło już ją mają).",
+   "naturalness": {
+    "verdict": "change",
+    "proposed": "Допомога вдома — як гра:\nбали, наліпки й нагороди",
+    "reason": "Wording is natural; only the typography is wrong: the language card asks for an em dash (—) with spaces, not an en dash (–)."
+   }
+  },
+  "es": {
+   "app.name": "Misiones",
+   "welcome.tagline": "misiones en familia",
+   "translator": "Ayudar en casa es un juego:\npuntos, stickers y premios",
+   "translator_alt": [
+    "En casa, ayudar es jugar:\npuntos, stickers y premios"
+   ],
+   "translator_note": "Bez „misión” (nazwa i hasło już ją mają).",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "Natural and neutral for ES/LA, “premios” and “stickers” follow the glossary, the break is in a natural place, no repetition with “misiones en familia”."
+   }
+  },
+  "fr": {
+   "app.name": "Ça y est !",
+   "welcome.tagline": "missions en famille",
+   "translator": "Aider, c’est jouer : points,\nautocollants et récompenses",
+   "translator_alt": [
+    "Un jeu pour aider : points,\nautocollants et récompenses"
+   ],
+   "translator_note": "Pełna lista z „autocollants” nie mieści się w jednej linii (33 znaki), więc podział jest w środku wyliczenia, po „points,”. Wypadło też „à la maison”, bo się nie zmieściło; w kontekście aplikacji rodzinnej „aider” jest jasne. Przed „:” jest U+202F.",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "“Aider, c’est jouer” is idiomatic; U+202F before the colon is correct. Splitting the list after “points,” is not ideal, but the full list (35 characters) can’t fit on one line, so it is acceptable on a banner."
+   }
+  },
+  "cs": {
+   "app.name": "Úkoly",
+   "welcome.tagline": "rodinné mise",
+   "translator": "Pomáhat doma je hra:\nbody, samolepky a odměny",
+   "translator_alt": [
+    "Pomáhání doma jako hra:\nbody, samolepky a odměny"
+   ],
+   "translator_note": "Celowo bez „úkol” (ryzyko skojarzenia z „domácí úkoly”); „pomoc v domácnosti” jest zakazane, „pomáhat doma” nie.",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "Natural slogan ('Pomáhat doma je hra'), break after the colon is the natural place, all terms present, no repetition with 'Úkoly / rodinné mise'."
+   }
+  },
+  "sk": {
+   "app.name": "Úlohy",
+   "welcome.tagline": "rodinné misie",
+   "translator": "Pomáhať doma je hra:\nbody, nálepky a odmeny",
+   "translator_alt": [
+    "Pomoc doma ako hra:\nbody, nálepky a odmeny"
+   ],
+   "translator_note": "„doma” to przysłówek (w domu), a nie rzeczownik „dom” (= budynek), którego glosariusz unika.",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "Natural, verb-based, break after the colon; terms correct; no clash with 'Úlohy / rodinné misie'. Better than the alternative 'Pomoc doma ako hra'."
+   }
+  },
+  "lt": {
+   "app.name": "Užduotys",
+   "welcome.tagline": "šeimos misijos",
+   "translator": "Padėti namuose – žaidimas:\ntaškai, lipdukai ir prizai",
+   "translator_alt": [
+    "Pagalba namuose – žaidimas:\ntaškai, lipdukai ir prizai"
+   ],
+   "translator_note": "",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "Dash for the omitted copula between infinitive subject and noun predicate is correct Lithuanian; break after the colon is natural. Dash plus colon is a bit heavy, but nothing more natural fits in 28 characters ('– lyg žaidimas', 'virsta žaidimu' are too long)."
+   }
+  },
+  "nb": {
+   "app.name": "Klarte det!",
+   "welcome.tagline": "familieoppdrag",
+   "translator": "Hjelpsomhet blir lek: poeng,\nklistremerker og premier",
+   "translator_alt": [
+    "Hjelp hjemme gir poeng,\nklistremerker og premier",
+    "Hverdag blir lek med poeng,\nklistremerker og premier"
+   ],
+   "translator_note": "Trzy terminy z „og” albo przecinkami nie mieszczą się w jednej linii (poeng, klistremerker, premier = 29), więc lista dzieli się po „poeng,”. „Å hjelpe til blir lek:” + poeng = 29 znaków – stąd „Hjelpsomhet”. Alt 1 bez „gry”, alt 2 bez „domu”.",
+   "naturalness": {
+    "verdict": "change",
+    "proposed": "Hverdagen blir lek: poeng,\nklistremerker og premier",
+    "reason": "'Hjelpsomhet' is an abstract, stiff noun no Norwegian marketer would put on a banner. 'Hverdagen blir lek' is idiomatic and keeps the 'game' idea. Alternative 1 drops the game idea, and alternative 2's 'Hverdag' without the article is ungrammatical. The split after 'poeng,' can't be avoided (the full list is 31 characters) and is fine on a banner."
+   }
+  },
+  "sv": {
+   "app.name": "Fixat!",
+   "welcome.tagline": "familjeuppdrag",
+   "translator": "Hjälpsamhet blir lek: poäng,\nklistermärken och belöningar",
+   "translator_alt": [
+    "Att hjälpa till ger poäng,\nklistermärken och belöningar"
+   ],
+   "translator_note": "Lista trzech terminów ma min. 32 znaki – musi się dzielić. Alt bez „gry” (Pomaganie daje punkty, naklejki i nagrody).",
+   "naturalness": {
+    "verdict": "change",
+    "proposed": "Vardagen blir en lek: poäng,\nklistermärken och belöningar",
+    "reason": "'Hjälpsamhet' is an abstract, stiff noun. 'Vardagen blir en lek' is a well-known idiom (playful pun on 'easy') and keeps the game idea. The alternative 'Att hjälpa till ger poäng' drops the game. The split after 'poäng,' can't be avoided and is fine on a banner."
+   }
+  },
+  "da": {
+   "app.name": "Heltedag",
+   "welcome.tagline": "familiens udfordringer",
+   "translator": "At hjælpe til er leg: point,\nklistermærker og belønninger",
+   "translator_alt": [
+    "Hverdagen er en leg: point,\nklistermærker og belønninger"
+   ],
+   "translator_note": "„er leg” niesie też idiom „to łatwizna” – pozytywne, nie obietnica. Bez „udfordringer”. Lista ma min. 33 znaki, dzieli się po „point,”.",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "'At hjælpe til er leg' reads naturally (verb, not abstract noun); the split after 'point,' can't be avoided (the full list doesn't fit on one line) and is acceptable. Keep it over the alternative 'Hverdagen er en leg', which overpromises."
+   }
+  },
+  "fi": {
+   "app.name": "Tehtävät",
+   "welcome.tagline": "perheen seikkailut",
+   "translator": "Auttamisesta tulee leikkiä:\npisteet, tarrat, palkinnot",
+   "translator_alt": [
+    "Auttaminen muuttuu peliksi:\npisteet, tarrat, palkinnot"
+   ],
+   "translator_note": "Bez „tehtävät” i „kotityöt”; „dom” wynika z kontekstu (perheen seikkailut wyżej) – „Kotona auttaminen…” nie mieści się w 28.",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "'Auttamisesta tulee leikkiä' is a common Finnish slogan pattern; break after the colon is natural; a list without a conjunction is normal on a banner. Better than 'muuttuu peliksi'."
+   }
+  },
+  "it": {
+   "app.name": "Fatto!",
+   "welcome.tagline": "missioni in famiglia",
+   "translator": "Aiutare in casa è un gioco:\npunti, figurine e premi",
+   "translator_alt": [
+    "Dare una mano è un gioco:\npunti, figurine e premi"
+   ],
+   "translator_note": "",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "Natural Italian banner copy; break after the colon keeps the list whole; no clash with «missioni in famiglia»; figurine/premi per glossary."
+   }
+  },
+  "pt": {
+   "app.name": "Missões",
+   "welcome.tagline": "missões em família",
+   "translator": "Ajudar é um jogo: pontos,\nstickers e recompensas",
+   "translator_alt": [
+    "Ajudar em casa dá pontos,\nstickers e recompensas"
+   ],
+   "translator_note": "„Ajudar em casa é um jogo:” + pełna lista nie mieści się (lista sama = 29–30 znaków), więc w tekście głównym brak „em casa” (dom wynika z hasła „missões em família” tuż wyżej); alt ma dom, ale bez „gry”. Bez „missões”, bez „tarefas”, bez „vira/torna-se” (BR/PT).",
+   "naturalness": {
+    "verdict": "change",
+    "proposed": "Ajudar é um jogo com pontos,\nstickers e recompensas",
+    "reason": "Break after 'pontos,' leaves one list item dangling behind a colon; with 'com' it reads as one flowing sentence. Neutral PT/BR. 'Em casa' does not fit (line 2 would be 30 chars); under 'missões em família' 'Ajudar' is clearly helping at home."
+   }
+  },
+  "nl": {
+   "app.name": "Missies",
+   "welcome.tagline": "missies voor het gezin",
+   "translator": "Thuis helpen wordt een spel:\npunten, stickers, beloningen",
+   "translator_alt": [
+    "Meehelpen wordt een spel:\npunten, stickers, beloningen"
+   ],
+   "translator_note": "Obie linie po 28 znaków – na granicy. Bez „missies”, „taken”, „klusjes”.",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "Natural Dutch, V2 order fine, list without 'en' works on a banner; both lines exactly 28; 'thuis' does not clash with 'missies voor het gezin'."
+   }
+  },
+  "ja": {
+   "app.name": "がんばりシール",
+   "welcome.tagline": "家族のミッション",
+   "translator": "おうちのおてつだいがゲームに\nポイント・シール・ごほうび",
+   "translator_alt": [
+    "おてつだいがゲームになる\nシールにポイント、ごほうびも",
+    "おうちのおてつだいがゲームに\nポイントでごほうび、シールも"
+   ],
+   "translator_note": "Bez ミッション (hasło 家族のミッション wyżej). シール raz, w środku listy za ポイント – dwie linie pod nazwą (między nimi hasło), więc nie stoi tuż pod がんばりシール; lista = dokładnie pl. おてつだい jak w store.short_description (opis, nie termin). Alt 2 oddaje mechanikę (punkty → nagrody), ale シールも brzmi jak dopisek.",
+   "naturalness": {
+    "verdict": "ok",
+    "reason": "「〜がゲームに」 (なる omitted) is standard Japanese banner copy, line break natural. シール in the ・ feature list under the name reads as brand + feature list, not repetition. おてつだい allowed in store copy; hiragana is soft and common in family ads. 14/13 chars."
+   }
+  }
+ }
+}

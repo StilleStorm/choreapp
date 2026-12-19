@@ -1,0 +1,37 @@
+{
+  "part_B": [
+    {"id": "t1", "verdict": "acceptable", "tells_what_app_is": "partly", "comment": "Natural phrasing, but 'Points & Rewards' reads like a loyalty or cashback app; nothing says kids or family."},
+    {"id": "t2", "verdict": "natural", "tells_what_app_is": "yes", "comment": "Best signal for a parent: 'Stickers' says kids, 'Rewards' says motivation. Only one with a colon; pick one separator (card uses en dash) for all titles. Exactly 30, no margin."},
+    {"id": "t3", "verdict": "acceptable", "tells_what_app_is": "partly", "comment": "Says kids (stickers) but not why; 'Points' is weaker than 'Rewards' for a parent scanning search results."},
+    {"id": "t4", "verdict": "odd", "tells_what_app_is": "no", "comment": "'Family Rewards' sounds like a store loyalty program or a benefits scheme. Vague."},
+    {"id": "t5", "verdict": "acceptable", "tells_what_app_is": "partly", "comment": "Matches the in-app vocabulary, but 'Missionaut – Family Missions' repeats 'mission' and 'family missions' can read as a church/charity term (missionary trips). Says nothing about kids."}
+  ],
+  "ranking_B": ["t2", "t3", "t1", "t5", "t4"],
+  "own_titles": [
+    {"title": "Missionaut – Missions for Kids", "chars": 30, "comment": "Plain and searchable ('kids'); 'for Kids' removes the missionary reading of 'missions'. Repeats 'mission' though."},
+    {"title": "Missionaut: Kids Earn Rewards", "chars": 29, "comment": "Says who and what happens in three words; verb makes it lively. Use '–' instead of ':' if consistency with other titles matters (same length)."}
+  ],
+  "part_C": [
+    {"id": "s1", "verdict": "ok", "better": null, "proposed": null, "comment": "Standard transactional subject."},
+    {"id": "s2", "verdict": "ok", "better": "a", "proposed": null, "comment": "'a Missionaut account' is how English refers to app accounts; 'an account in Missionaut' sounds translated. The full parenthetical 'the family missions and rewards app' tells a confused recipient what this is."},
+    {"id": "s3", "verdict": "ok", "better": null, "proposed": null, "comment": "Clear. 'the Missionaut team' would sound warmer, but 'developer' is accurate for a one-studio app."},
+    {"id": "s4", "verdict": "ok", "better": null, "proposed": null, "comment": "Fine for a browser tab."},
+    {"id": "s5", "verdict": "ok", "better": null, "proposed": null, "comment": "Natural."},
+    {"id": "s6", "verdict": "ok", "better": null, "proposed": null, "comment": "Natural, matches how help pages phrase it."},
+    {"id": "s7", "verdict": "change", "better": null, "proposed": "Missionaut app by Stille Storm Studio", "comment": "Bare comma list reads like a form field; 'by' is the usual credit."},
+    {"id": "s8", "verdict": "ok", "better": "b", "proposed": null, "comment": "Shorter and punchier; a version number in parentheses in a subject line is clunky."},
+    {"id": "s9", "verdict": "ok", "better": null, "proposed": null, "comment": "Warm and natural."},
+    {"id": "s10", "verdict": "ok", "better": null, "proposed": null, "comment": "Fine for plain text."},
+    {"id": "s11", "verdict": "change", "better": null, "proposed": "Google Play doesn’t let children’s Google accounts join tests. Until launch, your child can use Missionaut in one of two ways:", "comment": "'kids (Google accounts of minors)' is a clumsy gloss; 'While testing is on' sounds translated."},
+    {"id": "s12", "verdict": "ok", "better": null, "proposed": null, "comment": "Natural. 'Once we launch,' would be slightly warmer but not needed."},
+    {"id": "s13", "verdict": "ok", "better": null, "proposed": null, "comment": "Friendly; period inside quotes is correct American style."}
+  ],
+  "part_D": [
+    {"id": "d1", "verdict": "ok", "comment": "Natural opening; 'everyday things kids do' avoids chore words. Name works bare here."},
+    {"id": "d2", "verdict": "ok", "comment": "Natural and strong as a closing line, but only if the app is fully free. If any paid tier exists or is planned, this is a promise problem; then 'Missionaut is free to download.' or keep the source's exact claim."}
+  ],
+  "part_E": [
+    {"id": "e1", "verdict": "ok", "comment": "Works bare like a brand ('Missionaut is free', 'a Missionaut account', 'Missionaut 1.0.28'); capitalized, it won't be taken for a common noun. The '-naut' ending clearly reads astronaut, not missionary. The only missionary echo risk is next to the plain word 'missions' with family/church-like framing (t5 'Family Missions'); in parts C and D nothing reads oddly."}
+  ],
+  "note": "Keep one separator for the store title (en dash per the language card; t2 alone uses a colon). Language card still lists the old name 'I Did It!' and its store title; update it to Missionaut."
+}

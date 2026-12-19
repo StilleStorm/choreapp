@@ -1,0 +1,78 @@
+{
+ "parent_tasks_new.submit_button": {
+  "decision": "use_naturalness",
+  "reason": "Salva e assegna: stesso senso (si aggiunge il modello e si passa all'assegnazione), simmetrico a 'Salva solo in Missioni'"
+ },
+ "parent_week.legend_overdue": {
+  "decision": "use_naturalness",
+  "reason": "in ritardo = zaległe, senso invariato"
+ },
+ "parent_task.stop_series_confirm": {
+  "decision": "use_naturalness",
+  "reason": "dei giorni precedenti = wcześniejsze, ok"
+ },
+ "parent_task.apply_to_series_question": {
+  "decision": "use_naturalness",
+  "reason": "stesso senso: serie attive, da domani"
+ },
+ "parent_task.end_series_too_question": {
+  "decision": "use_naturalness",
+  "reason": "stesso senso"
+ },
+ "parent_task.remove_only_button": {
+  "decision": "use_naturalness",
+  "reason": "'togli solo da Missioni' = usuń z menu, coerente con remove_button"
+ },
+ "parent_task_edit.done_locked_info": {
+  "decision": "use_naturalness",
+  "reason": "senso invariato"
+ },
+ "parent_task_edit.end_series_confirm": {
+  "decision": "use_naturalness",
+  "reason": "senso invariato"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "decision": "use_naturalness",
+  "reason": "notifiche raccolte in una al mattino = wstrzymane jako jedno zbiorcze"
+ },
+ "parent_settings.child_name_label": {
+  "decision": "use_naturalness",
+  "reason": "il suggerimento 'Va bene anche un soprannome' resta valido"
+ },
+ "parent_settings.add_device_hint": {
+  "decision": "use_naturalness",
+  "reason": "restano collegati = zostaną zalogowane (pozostają zalogowane)"
+ },
+ "parent_settings.logout_info": {
+  "decision": "use_naturalness",
+  "reason": "per rientrare serviranno email e password = zalogujesz się ponownie; promessa invariata"
+ },
+ "child_today.toast_reported": {
+  "decision": "use_naturalness",
+  "reason": "senso invariato (mamma o papà controlla)"
+ },
+ "child_shop.bought_item": {
+  "decision": "fix",
+  "text": "Evviva! Dal Profilo puoi cambiare aspetto.",
+  "reason": "la proposta 'Ora è nel Profilo' perde 'ustawisz' (si imposta nel Profilo); la versione del traduttore ha il genere sbagliato per la cornice. Testo neutro che mantiene l'azione in Profilo (avatar/cornice)."
+ },
+ "child_shop.buy_button": {
+  "decision": "use_naturalness",
+  "reason": "Compra! = Kupuję!, stessa azione"
+ },
+ "child_piggy.pick_sticker_button": {
+  "decision": "fix",
+  "text": "Oppure scegli figurine, avatar o cornici",
+  "reason": "la proposta perde il verbo 'wybierz' (pulsante che apre la scelta); questa versione tiene il verbo, resta neutra per genere e sta in 40 caratteri"
+ },
+ "parent_task.active_series_heading": {
+  "decision": "fix",
+  "text": "Ripetizioni attive",
+  "reason": "'Assegnazioni in corso' include anche le non ripetute; 'serie' = ripetizione (scheda it), come 'Modifica ripetizione'"
+ },
+ "child_shop.section_pending": {
+  "decision": "fix",
+  "text": "Premi in attesa",
+  "reason": "'in arrivo' suggerisce che arrivano da fuori; pl = in attesa di consegna da parte del genitore (come badge 'in attesa')"
+ }
+}

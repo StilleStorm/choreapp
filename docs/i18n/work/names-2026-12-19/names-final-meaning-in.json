@@ -1,0 +1,116 @@
+{
+ "note": "Final labels (owner): ja がんばりシール, da Heltedag, en Missionaut. Per key: `current` = text in translations/, `candidate` = version after translator + blind naturalness review, `alt` = other version still on the table. Source (pl, context, max) is in docs/i18n/source/<file>.json under the same key. Store title: the Polish title is only the pattern (name + what the app is); a title is acceptable when it starts with the label, promises nothing the app does not have, uses glossary terms, has no forbidden word, and is at most 30 characters. store.full_description: only the quoted passages change, the rest stays.",
+ "ja": {
+  "store.json/store.title": {
+   "current": "できた！　ミッションとシール",
+   "candidate": "がんばりシール｜ミッションとごほうび",
+   "alt": [
+    "がんばりシール　おうちのミッションとごほうび",
+    "がんばりシール　家族のミッション"
+   ],
+   "why": "blind: natural, best; must not repeat シール"
+  },
+  "store.json/store.short_description": {
+   "current": "おうちのおてつだいを子どものミッションに。ポイント・シール・ごほうび。広告なし。",
+   "candidate": "おうちのおてつだいを子どものミッションに。ポイントをためてごほうびと交換。広告なし。",
+   "alt": [
+    "(keep current)"
+   ],
+   "why": "blind: シール repeated right under a title that starts with …シール. Question for you: the source lists stickers; is dropping the word acceptable when the name in the title line above contains シール, or must it stay?"
+  },
+  "store.json/store.full_description#opening": {
+   "current": "「できた！」アプリで、おてつだいや毎日のちょっとしたことが、家族で楽しむミッションになります。保護者がミッションを作り、子どもは自分のスマホやタブレットで「できた！」をタップ。",
+   "candidate": "「がんばりシール」アプリで、おてつだいや毎日のちょっとしたことが、家族で楽しむミッションになります。保護者がミッションを作り、子どもは自分のスマホやタブレットで「できた！」ボタンをタップ。",
+   "why": "name replaced; ボタン added because 「できた！」 is no longer the app name"
+  },
+  "store.json/store.full_description#closing": {
+   "current": "「できた！」アプリは無料です。",
+   "candidate": "「がんばりシール」アプリは無料です。"
+  }
+ },
+ "da": {
+  "store.json/store.title": {
+   "current": "Udfordringer for familien",
+   "candidate": "Heltedag – sjove udfordringer",
+   "alt": [
+    "Heltedag – belønningsskema",
+    "Heltedag – point og belønning"
+   ],
+   "why": "blind: natural, rank 1"
+  },
+  "store.json/store.full_description#opening": {
+   "current": "Med appen Udfordringer bliver hverdagen til sjove udfordringer for hele familien.",
+   "candidate": "Med appen Heltedag bliver hverdagen til sjove udfordringer for hele familien."
+  },
+  "store.json/store.full_description#closing": {
+   "current": "Appen Udfordringer er gratis.",
+   "candidate": "Appen Heltedag er gratis."
+  },
+  "api.json/email_reset.intro": {
+   "current": "Nogen har bedt om at skifte adgangskoden til en konto i familieappen {app_name} med udfordringer og belønninger.",
+   "candidate": "Nogen har bedt om at skifte adgangskoden til en konto i {app_name} – familieappen med udfordringer og belønninger.",
+   "alt": [
+    "Nogen har bedt om at skifte adgangskoden til en konto i appen {app_name} (familiens udfordringer og belønninger)."
+   ],
+   "why": "blind: trailing 'med …' hangs after the name"
+  },
+  "api.json/email_reset.reply_footer": {
+   "current": "Udvikleren af appen {app_name} modtager svar på denne mail.",
+   "candidate": "Svar på denne mail går til udvikleren af appen {app_name}.",
+   "why": "back to the wording before 'Klaret!'; translator and blind agree"
+  },
+  "api.json/tester_email.subject": {
+   "current": "Den nye version {version} af appen {app_name} venter allerede på jer",
+   "candidate": "En ny version af appen {app_name} ({version}) er klar!",
+   "why": "back to earlier wording; translator and blind agree"
+  },
+  "api.json/tester_email.intro_html": {
+   "current": "En ny version af appen {app_name} er kommet. Tak fordi I tester med!",
+   "candidate": "Der er kommet en ny version af appen {app_name}. Tak fordi I tester med!",
+   "why": "back to earlier wording"
+  },
+  "api.json/tester_email.intro_text": {
+   "current": "Version {version} af appen {app_name} er kommet. Tak fordi I tester med!",
+   "candidate": "Der er kommet en ny version af appen {app_name} ({version}). Tak fordi I tester med!",
+   "why": "back to earlier wording"
+  }
+ },
+ "en": {
+  "store.json/store.title": {
+   "current": "I Did It! Missions & Stickers",
+   "candidate": "Missionaut: Stickers & Rewards",
+   "alt": [
+    "Missionaut – Stickers & Points",
+    "Missionaut – Points & Rewards"
+   ],
+   "why": "blind: natural, rank 1; colon because the en dash version has 31 characters"
+  },
+  "store.json/store.full_description#opening": {
+   "current": "I Did It! turns the everyday things kids do into fun family missions.",
+   "candidate": "Missionaut turns the everyday things kids do into fun family missions."
+  },
+  "store.json/store.full_description#closing": {
+   "current": "I Did It! is free.",
+   "candidate": "Missionaut is free."
+  },
+  "api.json/email_reset.intro": {
+   "current": "Someone asked to reset the password for an account in {app_name} (family missions and rewards).",
+   "candidate": "Someone asked to reset the password for a {app_name} account (the family missions and rewards app).",
+   "why": "blind prefers"
+  },
+  "api.json/tester_email.subject": {
+   "current": "A new version of {app_name} ({version}) is ready!",
+   "candidate": "{app_name} {version} is ready!",
+   "why": "blind prefers; simpler without the old '!' name"
+  },
+  "api.json/page_delete.subtitle": {
+   "current": "{app_name} app, {controller}",
+   "candidate": "{app_name} app by {controller}",
+   "alt": [
+    "(keep current)"
+   ],
+   "why": "blind: comma list reads like a form field. Question: {controller} is the data controller on a legal page – does 'by' keep the sense?"
+  }
+ },
+ "output": "docs/i18n/work/names-2026-12-19/names-final-meaning.json: {\"<lang>\":{\"<key as above>\":{\"decision\":\"ok\"|\"use_alt\"|\"keep_current\"|\"fix\"|\"dispute\",\"text\":\"final text\",\"reason\":\"short\"}}} – one entry for EVERY key above (final text always given)."
+}

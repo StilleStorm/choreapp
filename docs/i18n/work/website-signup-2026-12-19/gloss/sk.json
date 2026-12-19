@@ -1,0 +1,413 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "sk": "úloha",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "povinnosť",
+   "domáca úloha",
+   "zadanie (pl kalka; sk = zadanie/brief)",
+   "práca",
+   "robota",
+   "úkol (čeština)"
+  ],
+  "note_sk": "hlavný termín ako pl „zadanie“, zhodný s názvom aplikácie Úlohy; „úloha“ nikdy v spojení „domáca úloha“ (= školská); hravo, nie povinnosť"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "sk": "misia",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "poslanie",
+   "mise (čeština)"
+  ],
+  "note_sk": "hravé synonymum úlohy (obchod: „Úlohy – rodinné misie“); mn. č. misie, gen. misií"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "sk": "Mám hotovo!",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "Urobil som!",
+   "Spravil som!",
+   "Hotovo! (bez hrdosti)",
+   "Zrobil som (pl kalka)"
+  ],
+  "note_sk": "jedna forma bez rodu (11 zn., max 12); hrdý detský výkrik; prepínač rodu zbytočný; „Urobil som to!“ (14) sa nezmestí a je rodový"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "sk": "schváliť",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zatvrdiť (neexistuje, pl zatwierdzić)",
+   "akceptovať",
+   "odsúhlasiť",
+   "potvrdiť (pre tento význam)"
+  ],
+  "note_sk": "tlačidlo „Schváliť“, stav „Schválené“; ako Google Family Link sk; ZÁMERNE iné než pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "sk": "vrátiť",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zamietnuť",
+   "odmietnuť",
+   "odrzuciť (pl)"
+  ],
+  "note_sk": "jemne, bez trestu: tlačidlo „Vrátiť“, stav „Vrátené“; dieťa vidí „Skús to ešte raz“"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "sk": "body",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "pointy",
+   "mince",
+   "peniaze",
+   "punkty (pl)"
+  ],
+  "note_sk": "jedn. č. bod; skratka „b.“ („50 b.“); one 1 bod, few 2–4 body, other 0/5+ bodov, many (desatinné) bodu; nie skutočné peniaze; „získavať body“, nie „zbierať body“ všade"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "sk": "nálepka",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "samolepka (ako hlavný termín)",
+   "štiker",
+   "nalepovačka",
+   "naklejka (pl)"
+  ],
+  "note_sk": "ako albumy Panini v SR; mn. č. nálepky, gen. nálepiek; „nálepka“ je spisovná sk, nie bohemizmus"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "sk": "album",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zošit",
+   "kniha"
+  ],
+  "note_sk": "album na nálepky; mn. č. albumy; v albume"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "sk": "balíček",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "balík (= poštová zásielka)",
+   "booster",
+   "pačka (neexistuje)",
+   "vrecko"
+  ],
+  "note_sk": "balíček nálepiek na otvorenie; „Otvor balíček!“; je to odmena za sériu, nie nákup"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "sk": "pokladnička",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "kasička (čeština)",
+   "prasiatko (ako termín)",
+   "šporkasa",
+   "skarbonka (pl)"
+  ],
+  "note_sk": "sporenie bodov na cieľ; na konci „rozbiť pokladničku“ (hravo) alebo „otvoriť pokladničku“"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "sk": "odmena",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "náhrada (= odškodnenie, pl nagroda!)",
+   "cena (= výhra v súťaži)",
+   "prémia"
+  ],
+  "note_sk": "odmena dohodnutá v rodine, za body; záložka „Odmeny“ (6)"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "sk": "obchod",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "sklep (sk = pivnica!)",
+   "obchodík",
+   "predajňa",
+   "e-shop"
+  ],
+  "note_sk": "výmena bodov za odmeny a nálepky; nikdy za skutočné peniaze; záložka „Obchod“; v obchode sa „vymieňa za body“, nie „kupuje“ (v detskom texte „kúpiť za body“ je OK)"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "sk": "séria",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "pruh",
+   "streak",
+   "reťaz"
+  ],
+  "note_sk": "dni za sebou so splnenými úlohami: „séria 7 dní za sebou“; NIKDY pre opakovanie úlohy"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "sk": "bonus",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "prémia (= mzdová)",
+   "premia (pl)"
+  ],
+  "note_sk": "mn. č. bonusy"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "sk": "motív",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "téma (ako termín)",
+   "skin",
+   "vzhľad (ako termín)"
+  ],
+  "note_sk": "ako Android sk („Tmavý motív“); v sk to NIE JE kalka; 25 motívov; nadpis obrazovky môže byť „Vzhľad aplikácie“"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "sk": "avatar",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "avatár",
+   "awatar (pl)",
+   "obrázok profilu"
+  ],
+  "note_sk": "mn. č. avatary"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "sk": "rámček",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "rám",
+   "ramka (pl)",
+   "okraj"
+  ],
+  "note_sk": "ozdobný rámček okolo avatara; mn. č. rámčeky"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "sk": "bežná",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "obyčajná",
+   "zwykła (pl)",
+   "normálna"
+  ],
+  "note_sk": "zhoda v rode: nálepka bežná (ž.), avatar bežný (m.), rámček bežný (m.)"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "sk": "vzácna",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "riedka (sk riedky = redší, vodnatý! pl rzadka)",
+   "zriedkavá"
+  ],
+  "note_sk": "zhoda v rode: vzácna nálepka, vzácny avatar, vzácny rámček"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "sk": "legendárna",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "legendová"
+  ],
+  "note_sk": "zhoda v rode: legendárna nálepka, legendárny avatar/rámček"
+ },
+ "family": {
+  "pl": "rodzina",
+  "sk": "rodina",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "famílie",
+   "domácnosť"
+  ],
+  "note_sk": "„tvoja rodina“; názov rodiny = „názov rodiny“, nie „priezvisko“"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "sk": "domov",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "dom (= budova)",
+   "domácnosť (zvádza k „práce v domácnosti“)"
+  ],
+  "note_sk": "dieťa môže mať viac domovov: „u mamy“, „u ocka/otca“, „dva domovy“; v obchode neutrálne „pre rodiny s dvoma domovmi“"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "sk": "rodič",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "rodzic (pl)",
+   "starší",
+   "fotr"
+  ],
+  "note_sk": "mn. č. rodičia; pre dieťa radšej „mama alebo ocko“, „rodičia“; „rodič“ v nastaveniach a právnych textoch"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "sk": "dospelý",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "starší (= senior)",
+   "veľký"
+  ],
+  "note_sk": "sk nerozlišuje adult/grown-up; v detských textoch „niekto dospelý“, „dospelí“, „mama alebo ocko“"
+ },
+ "child": {
+  "pl": "dziecko",
+  "sk": "dieťa",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "decko",
+   "děcko (čeština)",
+   "dzieci (pl)"
+  ],
+  "note_sk": "mn. č. deti; prídavné meno „detský“ („detský účet“)"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "sk": "Dnes",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "Dneska",
+   "Dnešok",
+   "Dziś (pl)"
+  ],
+  "note_sk": "záložka a hlavná obrazovka"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "sk": "kód",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "kod (pl)",
+   "heslo"
+  ],
+  "note_sk": "jednorazový 6-ciferný kód alebo QR kód (bez spojovníka: „QR kód“)"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "sk": "zariadenie",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "prístroj",
+   "aparát",
+   "urządzenie (pl)"
+  ],
+  "note_sk": "v textoch pre rodiča; dieťaťu „telefón“ alebo „tablet“"
+ },
+ "profile": {
+  "pl": "profil",
+  "sk": "profil",
+  "sk_status": "approved",
+  "note_sk": "mn. č. profily"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "sk": "zbierka",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "kolekcia (pri nálepkách)",
+   "kolekcja (pl)"
+  ],
+  "note_sk": "„tvoja zbierka nálepiek“ – tak hovoria zberatelia v SR"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "sk": "uznať",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zaliczyť (neexistuje)",
+   "započítať (ok inde, nie ako tlačidlo)",
+   "schváliť (to je approve)",
+   "akceptovať"
+  ],
+  "note_sk": "prijatie úlohy po termíne – ZÁMERNE iné slovo než schváliť: tlačidlo „Uznať za {points} b.“, stav „Uznané!“"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "sk": "Úlohy (záložka)",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "menu",
+   "ponuka",
+   "šablóny (ako názov záložky)"
+  ],
+  "note_sk": "záložka rodiča so šablónami úloh; „Uložiť len do zoznamu“ namiesto „do menu“"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "sk": "opakovanie",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "séria (to je streak)",
+   "rozvrh",
+   "harmonogram"
+  ],
+  "note_sk": "cyklické zadanie úlohy: „Zrušiť opakovanie“, „opakuje sa každý pondelok“"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "sk": "štít",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "ochrana",
+   "tarcza (pl)"
+  ],
+  "note_sk": "„Štít zachránil tvoju sériu!“"
+ },
+ "_forbidden": [
+  "(?<!zákonnej )(?<!zákonná )(?<!zákonnú )(?<!zákonných )(?<!zmluvnej )\\bpovinnos\\w*",
+  "\\bdomác\\w*\\s+(práce|prác|úloh|povinnos|robot|činnos)\\w*",
+  "\\b(práce|prác\\w*|úloh\\w*|robot\\w*|povinnos\\w*)\\s+(v|okolo|po)\\s+(domácnost|dom)\\w*",
+  "\\bupratovacie\\s+úloh\\w*",
+  "\\bzadani[eaou]\\w*",
+  "\\btlačítk\\w*",
+  "\\bkasičk\\w*",
+  "\\bzdarma\\b",
+  "\\bnaviac\\b",
+  "\\bjedná\\s+sa\\b",
+  "\\bužívateľ\\w*",
+  "\\bdoporuč\\w*",
+  "\\bohľadne\\b",
+  "\\bkľud\\w*",
+  "\\bbehom\\b",
+  "\\bzrovna\\b",
+  "\\bsklep\\w*",
+  "\\bšuk\\w*",
+  "\\briedk\\w*\\s+(nálep|avatar|rámč)\\w*",
+  "\\bdane\\s+osobn\\w*"
+ ]
+}

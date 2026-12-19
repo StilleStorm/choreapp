@@ -2,6 +2,7 @@
   import { POINT_SIZES } from '@choreapp/core';
   import type { TemplateDto, TemplateInput } from '@choreapp/shared';
   import { untrack } from 'svelte';
+  import { t } from '../i18n.svelte.js';
   import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
   import { DEFAULT_TASK_ICON } from '../taskIcons.js';
@@ -43,8 +44,8 @@
 
   function send(alt: boolean) {
     error = '';
-    if (!title.trim()) return void (error = 'Wpisz nazwę zadania.');
-    if ((rec.mode === 'days' || rec.mode === 'everyN') && rec.days.length === 0) return void (error = 'Wybierz co najmniej jeden dzień tygodnia.');
+    if (!title.trim()) return void (error = t('template_form.err_title_required'));
+    if ((rec.mode === 'days' || rec.mode === 'everyN') && rec.days.length === 0) return void (error = t('template_form.err_no_days'));
     onsubmit(
       {
         title: title.trim(),
@@ -68,39 +69,39 @@
 
 <form class="stack" onsubmit={submit}>
   <label class="field">
-    <span>Nazwa</span>
-    <input type="text" bind:value={title} maxlength="80" placeholder="np. Posprzątaj pokój" required />
+    <span>{t('template_form.name_label')}</span>
+    <input type="text" bind:value={title} maxlength="80" placeholder={t('template_form.name_placeholder')} required />
   </label>
 
   <IconPicker bind:value={icon} />
 
   <label class="field">
-    <span>Opis (opcjonalnie)</span>
-    <textarea bind:value={description} maxlength="500" placeholder="Szczegóły, np. „razem z biurkiem”"></textarea>
+    <span>{t('template_form.description_label')}</span>
+    <textarea bind:value={description} maxlength="500" placeholder={t('template_form.description_placeholder')}></textarea>
   </label>
 
   <RecurrenceFields bind:value={rec} />
 
-  <h2 class="section-title">Domyślnie</h2>
-  <p class="muted small defaults-note">Przy zlecaniu możesz to zmienić.</p>
+  <h2 class="section-title">{t('template_form.defaults_title')}</h2>
+  <p class="muted small defaults-note">{t('template_form.defaults_note')}</p>
 
   <label class="inline">
     <input type="checkbox" bind:checked={hasDueTime} />
-    <span>Do konkretnej godziny</span>
+    <span>{t('template_form.due_time_checkbox')}</span>
   </label>
   {#if hasDueTime}
     <label class="field">
-      <span>Godzina</span>
+      <span>{t('template_form.time_label')}</span>
       <input type="time" bind:value={dueTime} required />
     </label>
   {/if}
 
   <div class="field">
-    <span>Punkty</span>
+    <span>{t('template_form.points_label')}</span>
     <div class="segmented" role="group">
-      <button type="button" aria-pressed={points === 5} onclick={() => (points = 5)}>Małe · 5</button>
-      <button type="button" aria-pressed={points === 10} onclick={() => (points = 10)}>Średnie · 10</button>
-      <button type="button" aria-pressed={points === 20} onclick={() => (points = 20)}>Duże · 20</button>
+      <button type="button" aria-pressed={points === 5} onclick={() => (points = 5)}>{t('template_form.points_small')}</button>
+      <button type="button" aria-pressed={points === 10} onclick={() => (points = 10)}>{t('template_form.points_medium')}</button>
+      <button type="button" aria-pressed={points === 20} onclick={() => (points = 20)}>{t('template_form.points_large')}</button>
     </div>
   </div>
 

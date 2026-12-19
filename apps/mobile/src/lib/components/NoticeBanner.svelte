@@ -1,5 +1,6 @@
 <script lang="ts">
   import { goto } from '$app/navigation';
+  import { t } from '../i18n.svelte.js';
   import { NOTICE_MS, notices } from '../notices.svelte.js';
   import { packs } from '../packs.svelte.js';
   import Icon from './Icon.svelte';
@@ -11,8 +12,8 @@
   $effect(() => {
     const n = visible;
     if (!n || n.sticky) return;
-    const t = setTimeout(() => notices.current === n && notices.dismiss(), NOTICE_MS);
-    return () => clearTimeout(t);
+    const timer = setTimeout(() => notices.current === n && notices.dismiss(), NOTICE_MS);
+    return () => clearTimeout(timer);
   });
 </script>
 
@@ -35,7 +36,7 @@
       </span>
     </button>
     {#if n.sticky}
-      <button class="close" aria-label="Zamknij powiadomienie" onclick={() => notices.dismiss()}>
+      <button class="close" aria-label={t('notice_banner.close_aria')} onclick={() => notices.dismiss()}>
         <Icon name="x" size={18} />
       </button>
     {/if}

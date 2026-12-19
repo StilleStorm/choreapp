@@ -1,0 +1,47 @@
+{
+ "notify.reward_title": {
+  "verdict": "change",
+  "proposed": "{name} heeft een beloning gekozen",
+  "reason": "Melding gaat over iets wat al gebeurd is; voltooide tijd is natuurlijker"
+ },
+ "api_err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Je kunt niet meer punten geven dan de missie waard is.",
+  "reason": "Zelfde als err.points_too_high; volledige zin"
+ },
+ "page_privacy.s2_p2": {
+  "verdict": "change",
+  "proposed": "De QR-code om mee te doen wordt gescand door de scanner van Google (Google ML Kit / Google Play-services), rechtstreeks op de telefoon; de app zelf krijgt geen toegang tot de camera of tot de beelden.",
+  "reason": "„de foto’s ervan” verwijst onhandig naar de camera"
+ },
+ "page_privacy.s3_item1": {
+  "verdict": "change",
+  "proposed": "Het profiel van een kind wordt aangemaakt en beheerd door een ouder of voogd. Het kind doet mee via een eenmalige QR-code of code van 6 cijfers van een volwassene; toestemming en toezicht liggen bij de ouder.",
+  "reason": "„doet mee met … 6 cijfers” is stroef"
+ },
+ "page_privacy.s4_item1": {
+  "verdict": "change",
+  "proposed": "Uitvoering van een overeenkomst, namelijk het leveren van de dienst die je gebruikt (art. 6, lid 1, onder b, AVG): account, gezin, missies, meldingen.",
+  "reason": "„dus” te spreektalig in juridische tekst"
+ },
+ "page_delete.what_deleted_item1": {
+  "verdict": "change",
+  "proposed": "<strong>Account van een volwassene:</strong> e-mailadres, wachtwoordhash, naam, profielfoto, sessies, tokens voor pushmeldingen, uitnodigingscodes en codes om het wachtwoord te wijzigen. Missies die deze persoon heeft aangemaakt, blijven in het gezin, zonder gegevens van die persoon: ze gaan naar de beheerder (of naar de nieuwe beheerder als de rol is overgedragen).",
+  "reason": "Haakje „toegewezen aan …, ook aan …” is moeilijk leesbaar"
+ },
+ "page_delete.what_deleted_p1": {
+  "verdict": "change",
+  "proposed": "Verwijderen in de app gebeurt meteen en kan niet ongedaan worden gemaakt. We bewaren geen kopieën van verwijderde gegevens. Technische serverlogs (IP-adres, tijdstip van het verzoek) worden na een paar dagen automatisch gewist.",
+  "reason": "„Kortlevende serverlogs” klinkt vertaald"
+ },
+ "tester_email.intro_html": {
+  "verdict": "change",
+  "proposed": "Er is een nieuwe versie van de app {app_name}. Bedankt dat jullie meetesten!",
+  "reason": "„samen met ons testen” is een kalk; „meetesten” is gangbaar"
+ },
+ "tester_email.intro_text": {
+  "verdict": "change",
+  "proposed": "Er is een nieuwe versie van de app {app_name} ({version}). Bedankt dat jullie meetesten!",
+  "reason": "Zelfde als intro_html"
+ }
+}

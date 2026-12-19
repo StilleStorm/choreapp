@@ -10,6 +10,7 @@
   import StateBadge, { shownState } from '#lib/components/StateBadge.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { clockTime, longDate, relativeDay } from '#lib/format.js';
+  import { intlTag, t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -57,9 +58,16 @@
       const r = await api.post<ApproveResultDto>(`/v1/completions/${a.completionId}/approve`, points === undefined ? undefined : { points });
       lessOpen = false;
       const extras: string[] = [];
-      if (r.drop.items.length > 0) extras.push(r.drop.items.length === 1 ? 'naklejka' : `${r.drop.items.length} naklejki`);
-      if (r.drop.fallbackPoints > 0) extras.push(`+${r.drop.fallbackPoints} pkt bonusu`);
-      showToast(`${a.memberName}: +${r.drop.points} pkt${extras.length ? ` i ${extras.join(', ')}` : ''}`);
+      if (r.drop.items.length > 0) extras.push(t('parent_today.toast_extra_stickers', { count: r.drop.items.length }));
+      if (r.drop.fallbackPoints > 0) extras.push(t('parent_today.toast_extra_bonus', { points: r.drop.fallbackPoints }));
+      const list = extras.join(intlTag().startsWith('ja') ? '、' : ', ');
+      showToast(
+        t('parent_today.toast_approved', {
+          name: a.memberName,
+          points: r.drop.points,
+          extras: extras.length ? t('parent_today.toast_extras_joiner', { list }) : '',
+        }),
+      );
       await load();
     } catch (e) {
       showToast(errorMessage(e));
@@ -97,7 +105,7 @@
     try {
       await api.post(`/v1/completions/${rejecting.completionId}/reject`, { comment: comment.trim() || null });
       rejectOpen = false;
-      showToast('Wróciło do poprawki.');
+      showToast(t('parent_today.toast_sent_back'));
       await load();
     } catch (e) {
       showToast(errorMessage(e));
@@ -126,7 +134,7 @@
   let occMove = $state(false);
   function moveToToday(a: ApprovalDto) {
     const item = agenda?.items.find((i) => i.occurrenceId === a.occurrenceId);
-    if (!item) return showToast('Nie znalazłem tego zadania. Odśwież ekran.');
+    if (!item) return showToast(t('parent_today.toast_task_not_found'));
     occItem = item;
     occMove = true;
     occOpen = true;
@@ -136,18 +144,18 @@
 <main class="screen">
   <header class="screen-header">
     <div>
-      <h1>Dziś</h1>
+      <h1>{t('parent_today.title')}</h1>
       <p class="sub">{longDate(today)}</p>
     </div>
   </header>
   {#if error}<div class="error-box">{error}</div>{/if}
 
   <section class="section">
-    <h2 class="section-title">Do sprawdzenia {approvals.length > 0 ? `(${approvals.length})` : ''}</h2>
+    <h2 class="section-title">{t('parent_today.section_to_review')} {approvals.length > 0 ? `(${approvals.length})` : ''}</h2>
     {#if !agenda && !error}
       <BusyDuck />
     {:else if approvals.length === 0}
-      <p class="card muted small">Nic nie czeka na sprawdzenie.</p>
+      <p class="card muted small">{t('parent_today.no_approvals')}</p>
     {:else}
       {#each approvals as a (a.completionId)}
         {@const m = session.member(a.memberId)}
@@ -157,10 +165,12 @@
             <div class="grow">
               <strong>{a.memberName}</strong>
               <span class="muted small">
-                zgłosił(a) {clockTime(a.reportedAt, session.family!.timezone)}{a.date !== today ? ` · zadanie z ${relativeDay(a.date, today)}` : ''}
+                {t('parent_today.reported_at', { time: clockTime(a.reportedAt, session.family!.timezone) })}{a.date !== today
+                  ? t('parent_today.task_from_day', { day: relativeDay(a.date, today) })
+                  : ''}
               </span>
             </div>
-            {#if a.late}<span class="badge danger">po terminie</span>{/if}
+            {#if a.late}<span class="badge danger">{t('parent_today.late_badge')}</span>{/if}
           </div>
           <div class="what">
             <TaskIcon icon={a.icon} size={40} />
@@ -169,32 +179,37 @@
           </div>
           {#if a.late && a.lateSameDay === false}
             <!-- Reported after the grace (05:00 the next morning): approve only after a move to today. -->
-            <p class="muted small late-hint">Zgłoszone za późno na tamten dzień. Żeby zaliczyć zadanie po terminie, przenieś je na dziś.</p>
+            <p class="muted small late-hint">{t('parent_today.late_other_day_hint')}</p>
             <div class="actions">
               <button class="btn danger" onclick={() => openReject(a)} disabled={busy.is(a.completionId)}>
-                <Icon name="x" size={20} /> Odrzuć
+                <Icon name="x" size={20} />
+                {t('parent_today.reject_button')}
               </button>
-              <button class="btn primary" onclick={() => moveToToday(a)}>Przenieś na dziś</button>
+              <button class="btn primary" onclick={() => moveToToday(a)}>{t('parent_today.move_to_today_button')}</button>
             </div>
           {:else if a.late}
-            {#if a.lateSameDay}<p class="muted small late-hint">Spóźnione, ale tego samego dnia. Zaliczone nie przerwie serii.</p>{/if}
+            {#if a.lateSameDay}<p class="muted small late-hint">{t('parent_today.late_same_day_hint')}</p>{/if}
             <!-- Late: the parent decides. "Zalicz za mniej" gives fewer points. -->
             <div class="actions three">
               <button class="btn danger" onclick={() => openReject(a)} disabled={busy.is(a.completionId)}>
-                <Icon name="x" size={20} /> Odrzuć
+                <Icon name="x" size={20} />
+                {t('parent_today.reject_button')}
               </button>
-              <button class="btn" onclick={() => openLess(a)} disabled={busy.is(a.completionId)}>Za mniej</button>
+              <button class="btn" onclick={() => openLess(a)} disabled={busy.is(a.completionId)}>{t('parent_today.less_button')}</button>
               <button class="btn success" onclick={() => approve(a)} use:pending={busy.is(a.completionId)}>
-                <Icon name="check" size={20} /> Zalicz
+                <Icon name="check" size={20} />
+                {t('parent_today.pass_button')}
               </button>
             </div>
           {:else}
             <div class="actions">
               <button class="btn danger" onclick={() => openReject(a)} disabled={busy.is(a.completionId)}>
-                <Icon name="x" size={20} /> Do poprawki
+                <Icon name="x" size={20} />
+                {t('parent_today.redo_button')}
               </button>
               <button class="btn success" onclick={() => approve(a)} use:pending={busy.is(a.completionId)}>
-                <Icon name="check" size={20} /> Zatwierdź
+                <Icon name="check" size={20} />
+                {t('parent_today.approve_button')}
               </button>
             </div>
           {/if}
@@ -213,7 +228,7 @@
           <Avatar name={child.name} url={child.avatarUrl} frameUrl={child.frameUrl} size={32} />
           <h2>{child.name}</h2>
           <span class="spacer"></span>
-          {#if todays.length > 0}<span class="muted small">{done} z {todays.length} zrobione</span>{/if}
+          {#if todays.length > 0}<span class="muted small">{t('parent_today.child_done_count', { done, total: todays.length })}</span>{/if}
         </div>
         <div class="list">
           {#each items as item (item.occurrenceId)}
@@ -233,43 +248,49 @@
               <StateBadge state={shownState(stateOf(item, child.id), item.addedLate)} />
             </button>
           {:else}
-            <p class="empty small">Brak zadań na dziś.</p>
+            <p class="empty small">{t('parent_today.child_no_tasks')}</p>
           {/each}
         </div>
       </section>
     {/each}
     {#if session.children.length === 0}
       <div class="card empty">
-        <p>Dodaj dziecko w Ustawieniach, a potem pierwsze zadanie.</p>
-        <a class="btn primary" style="margin-top: 12px" href="/parent/settings">Przejdź do ustawień</a>
+        <p>{t('parent_today.no_children')}</p>
+        <a class="btn primary" style="margin-top: 12px" href="/parent/settings">{t('parent_today.go_to_settings_button')}</a>
       </div>
     {/if}
   {/if}
 </main>
 
-<Sheet bind:open={rejectOpen} title="Do poprawki">
+<!-- "Ola: Odkurzanie" with the name in bold; the dictionary decides the order and the punctuation. -->
+{#snippet taskLine(a: ApprovalDto)}
+  {@const parts = t('parent_today.sheet_task_line', { name: '\u0000', task: a.title }).split('\u0000')}
+  <p>{parts[0]}<strong>{a.memberName}</strong>{parts.slice(1).join('')}</p>
+{/snippet}
+
+<Sheet bind:open={rejectOpen} title={t('parent_today.reject_sheet_title')}>
   {#if rejecting}
-    <p><strong>{rejecting.memberName}</strong>: {rejecting.title}</p>
+    {@render taskLine(rejecting)}
     <label class="field">
-      <span>Co poprawić? (opcjonalnie)</span>
-      <textarea bind:value={comment} maxlength="300" placeholder="np. Pod łóżkiem dalej są klocki"></textarea>
+      <span>{t('parent_today.reject_comment_label')}</span>
+      <textarea bind:value={comment} maxlength="300" placeholder={t('parent_today.reject_comment_placeholder')}></textarea>
     </label>
-    <button class="btn danger block" onclick={reject} use:pending={!!rejecting && busy.is(rejecting.completionId)}>Odeślij do poprawki</button>
+    <button class="btn danger block" onclick={reject} use:pending={!!rejecting && busy.is(rejecting.completionId)}>{t('parent_today.reject_submit_button')}</button>
   {/if}
 </Sheet>
 
-<Sheet bind:open={lessOpen} title="Zalicz za mniej">
+<Sheet bind:open={lessOpen} title={t('parent_today.less_sheet_title')}>
   {#if lessFor}
     {@const lf = lessFor}
-    <p><strong>{lf.memberName}</strong>: {lf.title}</p>
-    <p class="muted small">Ile punktów? Zadanie jest za {lf.points} pkt.</p>
+    {@render taskLine(lf)}
+    <p class="muted small">{t('parent_today.less_question', { points: lf.points })}</p>
     <div class="amounts">
       {#each lessChoices(lf.points) as v (v)}
-        <button class="chip" aria-pressed={lessPoints === v} onclick={() => (lessPoints = v)}>{v} pkt</button>
+        <button class="chip" aria-pressed={lessPoints === v} onclick={() => (lessPoints = v)}>{t('parent_today.less_chip', { points: v })}</button>
       {/each}
     </div>
     <button class="btn success block" onclick={() => approve(lf, lessPoints)} use:pending={busy.is(lf.completionId)}>
-      Zalicz za {lessPoints} pkt
+      {t('parent_today.less_submit_button', { points: lessPoints })}
     </button>
   {/if}
 </Sheet>

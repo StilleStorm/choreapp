@@ -1,0 +1,351 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "uk": "місія",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "завдання (jako główny termin)",
+   "обов’язок",
+   "домашні справи"
+  ],
+  "note_uk": "główny termin = місія, spójnie z nazwą «Місії»; „завдання” tylko technicznie w tekstach rodzica, gdy „місія” brzmi sztucznie; nigdy „домашнє завдання”"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "uk": "місія",
+  "uk_status": "approved",
+  "note_uk": "місія, місії, місій; „виконати місію”"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "uk": "Я зробив! / Я зробила!",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "Зробив! (bez zaimka)",
+   "Виконано!"
+  ],
+  "note_uk": "dwie formy rodzaju jak w pl; bez znanego rodzaju: „Готово!”"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "uk": "підтвердити",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "затвердити",
+   "схвалити (jako przycisk)"
+  ],
+  "note_uk": "przycisk „Підтвердити”; stan „Підтверджено”; CELOWO inne niż pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "uk": "повернути",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "відхилити",
+   "відмовити",
+   "забракувати"
+  ],
+  "note_uk": "łagodnie: „Повернути”, „Спробуй ще раз”; bez karania"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "uk": "бали",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "очки",
+   "поінти",
+   "пойнти"
+  ],
+  "note_uk": "бал/бали/балів/бала; „заробити бали”; skrót przy ciasnym max: „бал.”"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "uk": "наліпка",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "наклейка",
+   "стікер"
+  ],
+  "note_uk": "наліпка, наліпки, наліпок; rodzaj żeński (zgodność z rzadkością)"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "uk": "альбом",
+  "uk_status": "approved",
+  "note_uk": "альбом для наліпок"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "uk": "пакунок",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "пачка",
+   "пак",
+   "бустер",
+   "пакет"
+  ],
+  "note_uk": "пакунок наліпок; „Відкрий пакунок!”; pl „paczka” ≠ uk „пачка”"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "uk": "скарбничка",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "копилка",
+   "копілка"
+  ],
+  "note_uk": "„покласти у скарбничку”, „розбити скарбничку”"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "uk": "нагорода",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "винагорода",
+   "приз (jako termin)"
+  ],
+  "note_uk": "винагорода = wynagrodzenie (pieniądze)"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "uk": "крамниця",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "лавка",
+   "магазинчик",
+   "шоп"
+  ],
+  "note_uk": "zakładka „Крамниця” (9 zn.); bez prawdziwych pieniędzy"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "uk": "серія",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "стрік",
+   "стрик",
+   "підряд"
+  ],
+  "note_uk": "„серія 7 днів поспіль”; nigdy dla powtarzania zadania (schedule)"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "uk": "бонус",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "премія"
+  ],
+  "note_uk": "премія = premia pracownicza"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "uk": "тема",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "мотив",
+   "скін"
+  ],
+  "note_uk": "тема оформлення; 25 тем"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "uk": "аватар",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "аватарка (w tekstach formalnych)"
+  ],
+  "note_uk": "rodzaj męski: звичайний/рідкісний аватар"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "uk": "рамка",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "обрамлення"
+  ],
+  "note_uk": "рамка для аватара; rodzaj żeński"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "uk": "звичайна",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "проста",
+   "звичайненька"
+  ],
+  "note_uk": "zgodność rodzaju z rzeczownikiem (звичайний аватар)"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "uk": "рідкісна",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "рідка"
+  ],
+  "note_uk": "рідкий = płynny/rzadki w sensie gęstości; zgodność rodzaju"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "uk": "легендарна",
+  "uk_status": "approved",
+  "note_uk": "zgodność rodzaju"
+ },
+ "family": {
+  "pl": "rodzina",
+  "uk": "родина",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "фамілія"
+  ],
+  "note_uk": "przymiotnik: сімейний (jak w «Сімейні місії»); „сім’я” też poprawne; фамілія = nazwisko; „назва родини” = nazwa w aplikacji"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "uk": "дім",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "хата",
+   "квартира"
+  ],
+  "note_uk": "„у мами”, „у тата”, „два доми”; dziecko może mieć kilka domów"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "uk": "батьки",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "батько (jako ogólny rodzic)",
+   "родитель",
+   "предок"
+  ],
+  "note_uk": "uk nie ma neutralnej l.poj.: батько = ojciec; w l.poj. obejść: „дорослий”, „мама чи тато”; prawnie „один із батьків”; „для батьків”, „батьківський”"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "uk": "дорослий",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "взрослий",
+   "старший (jako termin)"
+  ],
+  "note_uk": "do dziecka: „дорослі”, „хтось із дорослих” (brak rozróżnienia adult/grown-up)"
+ },
+ "child": {
+  "pl": "dziecko",
+  "uk": "дитина",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "ребьонок",
+   "дитинка (poza tekstami ciepłymi)"
+  ],
+  "note_uk": "l.mn. діти; zakładka „Діти”"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "uk": "Сьогодні",
+  "uk_status": "approved",
+  "note_uk": "zakładka i ekran główny"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "uk": "код",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "пароль",
+   "інвайт"
+  ],
+  "note_uk": "6-cyfrowy kod albo QR-код"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "uk": "пристрій",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "девайс",
+   "устройство"
+  ],
+  "note_uk": "телефон w tekstach do dziecka"
+ },
+ "profile": {
+  "pl": "profil",
+  "uk": "профіль",
+  "uk_status": "approved",
+  "note_uk": "rodzaj męski"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "uk": "колекція",
+  "uk_status": "approved",
+  "note_uk": "„моя колекція”"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "uk": "зарахувати",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "підтвердити",
+   "прийняти"
+  ],
+  "note_uk": "przyjęcie zgłoszenia po terminie; „Зарахувати”, „Зараховано!”; CELOWO inne niż approve"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "uk": "Місії (zakładka)",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "меню"
+  ],
+  "note_uk": "zakładka rodzica z szablonami misji"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "uk": "розклад",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "серія",
+   "графік (do dziecka)"
+  ],
+  "note_uk": "powtarzanie misji; „Змінити розклад (з завтра)”; NIE streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "uk": "щит",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "щиток"
+  ],
+  "note_uk": "щиток = tablica elektryczna/ochraniacz; „Щит урятував твою серію!”"
+ },
+ "_forbidden": [
+  "обов['’ʼ]яз(ок|ку|ком|ки|ків|кам|ками|ках)\\b",
+  "домашн\\w*\\s+(справ|робот|обов|завдан)\\w*",
+  "хатн\\w*\\s+(справ|робот)\\w*",
+  "по\\s+господарству",
+  "\\bнаклейк\\w*",
+  "\\bкоп[иі]лк\\w*",
+  "\\bочк(и|ів|ами|ам|ах)\\b",
+  "\\bподряд\\b",
+  "\\bребьон\\w*"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "invite_sheet.hint_join_parent": {
+  "decision": "fix",
+  "text": "Der andere Elternteil tippt auf „Code von Mama oder Papa“ und legt dann eine eigene E-Mail-Adresse und ein Passwort fest.",
+  "reason": "zitierter Button muss welcome.kid_button „Ich habe einen Code“ sein; Naturalness-Text übernommen sonst [Redaktor: przycisk po wyrównaniu = „Code von Mama oder Papa“]"
+ },
+ "invite_sheet.hint_join_child": {
+  "decision": "fix",
+  "text": "Öffne die App auf dem Handy deines Kindes, tippe auf „Code von Mama oder Papa“ und scanne den Code oder gib die Ziffern ein.",
+  "reason": "Zitat ≠ Button „Ich habe einen Code“ [Redaktor: przycisk po wyrównaniu = „Code von Mama oder Papa“]"
+ },
+ "invite_sheet.hint_add_device": {
+  "decision": "fix",
+  "text": "Tippe auf dem weiteren Gerät auf „Code von Mama oder Papa“. Die anderen Geräte bleiben angemeldet, die Punkte bleiben erhalten.",
+  "reason": "Zitat ≠ Button [Redaktor: przycisk po wyrównaniu = „Code von Mama oder Papa“]"
+ },
+ "invite_sheet.hint_new_phone": {
+  "decision": "fix",
+  "text": "Tippe auf dem neuen Handy auf „Code von Mama oder Papa“. Die anderen Geräte werden abgemeldet, die Punkte bleiben erhalten.",
+  "reason": "Zitat ≠ Button [Redaktor: przycisk po wyrównaniu = „Code von Mama oder Papa“]"
+ },
+ "invite_sheet.hint_reset": {
+  "decision": "fix",
+  "text": "{name} tippt auf dem eigenen Handy auf „Code von Mama oder Papa“ und legt ein neues Passwort fest.",
+  "reason": "Zitat ≠ Button [Redaktor: przycisk po wyrównaniu = „Code von Mama oder Papa“]"
+ },
+ "occurrence_sheet.confirm_done": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "occurrence_sheet.delete_day_choose": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "occurrence_sheet.end_series_confirm": {
+  "decision": "use_naturalness",
+  "reason": "wie in Routen"
+ },
+ "recurrence_fields.interval_label": {
+  "decision": "use_naturalness",
+  "reason": "Optionen „alle N Wochen“ passen"
+ },
+ "task_form.shared_label": {
+  "decision": "use_naturalness",
+  "reason": "passt zu „Jedes Kind / Eins reicht“"
+ },
+ "template_form.defaults_title": {
+  "decision": "use_naturalness",
+  "reason": "Sinn gleich"
+ },
+ "pack_stage.next": {
+  "decision": "fix",
+  "text": "Nächstes!",
+  "reason": "„Następna“ bezieht sich auf Päckchen (Neutrum); „Nächster!“ falsches Genus"
+ },
+ "pack_stage.skip": {
+  "decision": "dispute",
+  "text": "Weiter",
+  "reason": "PL „Pomiń“ = überspringen (12 Zeichen > max 8); „Weiter“ ändert Bedeutung (fortfahren). Max auf 12 anheben oder Weiter akzeptieren"
+ }
+}

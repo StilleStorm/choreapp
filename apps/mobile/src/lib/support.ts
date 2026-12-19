@@ -1,20 +1,18 @@
+import { i18n, t } from './i18n.svelte.js';
 import { selfUpdates } from './update.svelte.js';
 
-/**
- * Where adults can tip the developer, per app language. The app is Polish-only
- * today, so Suppi (Polish tipping service) is used. Buy Me a Coffee stays here
- * for future non-Polish versions.
- */
-const SUPPORT_LINKS = {
-  pl: { url: 'https://suppi.pl/stillestormstudio', label: 'Wesprzyj twórcę (Suppi)' },
-  en: { url: 'https://buymeacoffee.com/stillestorq', label: 'Buy me a coffee' },
-} as const;
+/** Suppi is a Polish tipping service; every other language gets Buy Me a Coffee. */
+const SUPPI_URL = 'https://suppi.pl/stillestormstudio';
+const COFFEE_URL = 'https://buymeacoffee.com/stillestorq';
 
-const support = SUPPORT_LINKS.pl;
+/** Where adults can tip the developer, for the app language. Shown to adults only, never in the child UI. */
+export function supportUrl(): string {
+  return i18n.locale === 'pl' ? SUPPI_URL : COFFEE_URL;
+}
 
-/** Shown to adults only, never in the child UI. */
-export const SUPPORT_URL: string = support.url;
-export const SUPPORT_LABEL: string = support.label;
+export function supportLabel(): string {
+  return t('support.label');
+}
 
 /**
  * Shown in both builds. The sideloaded (GitHub) build shows it via selfUpdates;

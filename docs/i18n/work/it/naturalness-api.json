@@ -1,0 +1,37 @@
+{
+ "notify.reward_body": {
+  "verdict": "change",
+  "proposed": "{reward} ({cost} pt). Segnalalo come consegnato quando lo dai.",
+  "reason": "«Segnalo» si legge come 1ª persona («io segnalo»); serve l’imperativo con pronome"
+ },
+ "api_err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Non puoi dare più punti di quelli previsti dalla missione.",
+  "reason": "frase nominale troppo ellittica, poco chiara; coerente con err.points_too_high"
+ },
+ "page_privacy.s3_item1": {
+  "verdict": "change",
+  "proposed": "Il profilo del bambino viene creato e gestito da un genitore o tutore. Il bambino accede con un codice QR monouso o con un codice di 6 cifre ricevuto da un adulto; il consenso e la supervisione spettano al genitore.",
+  "reason": "«accede» è il verbo usuale per l’accesso a un’app; «entra» è colloquiale in un testo legale"
+ },
+ "page_privacy.s8_p1": {
+  "verdict": "change",
+  "proposed": "Hai il diritto di accesso ai tuoi dati, di rettifica, di cancellazione, di limitazione del trattamento, alla portabilità dei dati e di opposizione. Il genitore o tutore esercita questi diritti per conto del bambino. La maggior parte delle modifiche puoi farla direttamente nell’app; per tutto il resto scrivi a <a href=\"mailto:{contact_email}\">{contact_email}</a>: risponderemo entro 30 giorni.",
+  "reason": "«da solo» è maschile; «direttamente» è neutro rispetto al genere"
+ },
+ "page_delete.in_app_p1": {
+  "verdict": "change",
+  "proposed": "<strong>Amministratore della famiglia</strong> (l’adulto che l’ha creata o quello a cui è stato passato il ruolo): se in famiglia ci sono altri adulti, scegli <strong>Passa il ruolo di amministratore ed elimina solo il mio account</strong> e indica il nuovo amministratore; la famiglia resta. Puoi anche scegliere <strong>Elimina famiglia</strong>. Se non ci sono altri adulti, puoi eliminare solo tutta la famiglia. Il ruolo si può passare anche senza eliminare l’account: <strong>Impostazioni → Genitori e altri adulti → Passa il ruolo di amministratore</strong>.",
+  "reason": "«Se sei l’unico adulto» è maschile; riformulato senza genere (etichette invariate)"
+ },
+ "tester_email.kids_no_phone_body": {
+  "verdict": "change",
+  "proposed": "Usate l’app di Google Play sul telefono del genitore: in Impostazioni scegliete «Passa all’account del bambino» e date il telefono al bambino. Per tornare all’account del genitore basta usare l’impronta, il PIN o la sequenza con cui sbloccate il telefono.",
+  "reason": "«come per il telefono» è ambiguo e poco naturale"
+ },
+ "tester_email.kids_no_phone_text": {
+  "verdict": "change",
+  "proposed": "Il bambino non ha un telefono suo: usate l’app di Google Play sul telefono del genitore. In Impostazioni scegliete «Passa all’account del bambino» e date il telefono al bambino. Per tornare all’account del genitore basta usare l’impronta, il PIN o la sequenza con cui sbloccate il telefono.",
+  "reason": "come sopra"
+ }
+}

@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Rarity } from '@choreapp/core';
+  import { t } from '../i18n.svelte.js';
 
   let {
     url,
@@ -13,7 +14,7 @@
 <span class="item" data-rarity={rarity} class:locked style:width="{size}px" style:height="{size}px">
   {#if locked}
     <!-- Dark silhouette via a mask: cheaper to draw in big grids than a CSS filter on the image. -->
-    <span class="silhouette" role="img" aria-label="Jeszcze nie masz" style:--src={`url("${url}")`}></span>
+    <span class="silhouette" role="img" aria-label={t('item_image.locked_aria')} style:--src={`url("${url}")`}></span>
   {:else}
     <img src={url} alt={name} loading="lazy" decoding="async" />
   {/if}

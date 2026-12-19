@@ -10,6 +10,8 @@ import { ApiError, background, body, notFound } from '../lib/http.js';
 import { loadFamily } from '../lib/rows.js';
 import type { CompletionRow } from '../services/agenda.js';
 import { approve, loadPendingCompletion, moveToToday, moveToTodayFuture } from '../services/approval.js';
+import { plMessage } from '../lib/i18n.js';
+import { localizeDrop } from '../services/catalogNames.js';
 import { notifyParentsOfReport, notifyReviewed } from '../services/notify.js';
 
 /** How far back an offline-queued report may claim to have been made. */
@@ -183,7 +185,7 @@ export const reviews = new Hono<AppBindings>()
       throw e;
     });
     await background(c, notifyReviewed(c.env, family, pending, true, null, drop));
-    const dto: ParentCompleteResultDto = { completionId, status: 'approved', drop };
+    const dto: ParentCompleteResultDto = { completionId, status: 'approved', drop: await localizeDrop(c.env.DB, c.get('auth').locale, drop) };
     return c.json(dto, 201);
   })
 
@@ -253,10 +255,10 @@ export const reviews = new Hono<AppBindings>()
     }
     const pending = await loadPendingCompletion(c.env, familyId, c.req.param('id'));
     // "Zalicz za mniej" never gives more than the task is worth (to give more, edit the task).
-    if (b.points !== undefined && b.points > pending.points) throw new ApiError(400, 'points_too_high', 'Nie więcej niż punkty zadania.');
+    if (b.points !== undefined && b.points > pending.points) throw new ApiError(400, 'points_too_high', plMessage('api_err.points_too_high'));
     const drop = await approve(c.env, family, pending, memberId, new URL(c.req.url).origin, Date.now(), b.points);
     await background(c, notifyReviewed(c.env, family, { ...pending, points: drop.points }, true, null, drop));
-    const dto: ApproveResultDto = { completionId: pending.id, drop };
+    const dto: ApproveResultDto = { completionId: pending.id, drop: await localizeDrop(c.env.DB, c.get('auth').locale, drop) };
     return c.json(dto);
   })
 

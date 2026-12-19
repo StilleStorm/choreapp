@@ -8,17 +8,17 @@
     "#lib/*": "./src/lib/*"
   },
   "scripts": {
-    "dev": "vite dev",
-    "build": "vite build",
+    "dev": "pnpm --filter @choreapp/i18n build && vite dev",
+    "build": "pnpm --filter @choreapp/i18n build && vite build",
     "preview": "vite preview",
     "prepare": "svelte-kit sync || echo ''",
-    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
-    "typecheck": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --threshold error",
-    "test": "vitest run",
-    "cap:sync": "vite build && cap sync android",
-    "apk": "vite build && cap sync android && cd android && ./gradlew assembleRelease",
-    "aab": "VITE_DISTRIBUTION=play VITE_SHOW_SUPPORT=1 vite build && cap sync android && cd android && ./gradlew bundleRelease -Pplay",
-    "apk:staging": "VITE_DISTRIBUTION=staging VITE_SHOW_SUPPORT=1 vite build --mode staging && cap sync android && cd android && ./gradlew assembleRelease -Pstaging"
+    "check": "pnpm --filter @choreapp/i18n build && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "typecheck": "pnpm --filter @choreapp/i18n build && svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --threshold error",
+    "test": "pnpm --filter @choreapp/i18n build && vitest run",
+    "cap:sync": "pnpm --filter @choreapp/i18n build && vite build && cap sync android",
+    "apk": "pnpm --filter @choreapp/i18n build && vite build && cap sync android && cd android && ./gradlew assembleRelease",
+    "aab": "pnpm --filter @choreapp/i18n build && VITE_DISTRIBUTION=play VITE_SHOW_SUPPORT=1 vite build && cap sync android && cd android && ./gradlew bundleRelease -Pplay",
+    "apk:staging": "pnpm --filter @choreapp/i18n build && VITE_DISTRIBUTION=staging VITE_SHOW_SUPPORT=1 vite build --mode staging && cap sync android && cd android && ./gradlew assembleRelease -Pstaging"
   },
   "dependencies": {
     "@aparajita/capacitor-biometric-auth": "^10.0.0",
@@ -31,6 +31,7 @@
     "@capacitor/preferences": "^8.0.1",
     "@capacitor/push-notifications": "^8.1.3",
     "@choreapp/core": "workspace:*",
+    "@choreapp/i18n": "workspace:*",
     "@choreapp/shared": "workspace:*",
     "qrcode": "^1.5.4"
   },

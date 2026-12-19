@@ -1,0 +1,28 @@
+{
+ "update.already_enabled": {
+  "decision": "use_naturalness",
+  "reason": "same meaning"
+ },
+ "update.no_info": {
+  "decision": "use_naturalness",
+  "reason": "same meaning"
+ },
+ "licenses.private": {
+  "decision": "use_naturalness",
+  "reason": "private = not open-licensed; proprietary keeps that"
+ },
+ "theme.monsters.title": {
+  "decision": "use_naturalness",
+  "reason": "same meaning"
+ },
+ "welcome.kid_button": {
+  "decision": "fix",
+  "text": "I have a parent’s code",
+  "reason": "pl 'od rodzica' lost; 22 chars, max 24"
+ },
+ "login.reset_hint": {
+  "decision": "fix",
+  "text": "We’ll email you a code to reset your password. Or ask your family admin for a reset code in Settings, then tap “I have a parent’s code.”",
+  "reason": "must quote welcome.kid_button exactly (pl note: keep consistent)"
+ }
+}

@@ -1,0 +1,321 @@
+{
+ "terms": {
+  "task": {
+   "t": "missie",
+   "avoid": [
+    "taak (als hoofdterm)",
+    "klusje",
+    "klus",
+    "karwei",
+    "corvee",
+    "plicht",
+    "opdracht (als hoofdterm)"
+   ],
+   "note": "hoofdterm zoals de appnaam Missies; de missie, missies; ‘een missie doen/afmaken’; ‘taak’ klinkt naar school en plicht"
+  },
+  "mission": {
+   "t": "missie",
+   "avoid": [],
+   "note": "identiek aan task"
+  },
+  "done_button": {
+   "t": "Gelukt!",
+   "avoid": [
+    "Klaar!",
+    "Gedaan!",
+    "Ik heb het gedaan!",
+    "Afgevinkt"
+   ],
+   "note": "één vorm zonder geslacht; trotse uitroep (7 tekens); ‘Klaar!’ klinkt als afgevinkte klus, ‘Gedaan!’ in BE ook ‘afgelopen’"
+  },
+  "approve": {
+   "t": "goedkeuren",
+   "avoid": [
+    "bevestigen",
+    "accepteren (= pass_late)",
+    "valideren"
+   ],
+   "note": "knop: Goedkeuren; status: Goedgekeurd; bewust anders dan pass_late"
+  },
+  "reject": {
+   "t": "terugsturen",
+   "avoid": [
+    "afwijzen",
+    "weigeren",
+    "afkeuren",
+    "verwerpen"
+   ],
+   "note": "mild, zonder straf; knop: Terugsturen; status: Teruggestuurd; kind ziet bv. ‘Probeer het nog eens’"
+  },
+  "points": {
+   "t": "punten",
+   "avoid": [
+    "muntjes",
+    "geld",
+    "credits",
+    "pnt"
+   ],
+   "note": "1 punt, 2 punten; afkorting ‘pt’ zonder punt (‘50 pt’); geen echte munt"
+  },
+  "sticker": {
+   "t": "sticker",
+   "avoid": [
+    "plaatje (NL)",
+    "prentje (BE)",
+    "plakker",
+    "klever",
+    "etiket"
+   ],
+   "note": "de sticker, stickers; gedeeld NL/BE; samenstellingen aaneen: stickeralbum, stickerpakje"
+  },
+  "album": {
+   "t": "album",
+   "avoid": [
+    "boek",
+    "schrift",
+    "plakboek"
+   ],
+   "note": "stickeralbum (aaneen); het album, albums"
+  },
+  "pack": {
+   "t": "pakje",
+   "avoid": [
+    "booster",
+    "zakje",
+    "pakket",
+    "doos"
+   ],
+   "note": "het pakje, pakjes (zoals Panini in NL en BE); stickerpakje; krijg je voor een reeks, nooit te koop voor geld"
+  },
+  "piggy_bank": {
+   "t": "spaarvarken",
+   "avoid": [
+    "spaarpot (als hoofdterm)",
+    "spaarrekening",
+    "kluis"
+   ],
+   "note": "punten sparen voor een doel; ‘sparen voor …’, punten ‘opnemen’; ‘spaarvarken openen’, ‘kapotslaan’ alleen speels"
+  },
+  "reward": {
+   "t": "beloning",
+   "avoid": [
+    "prijs",
+    "premie",
+    "cadeau",
+    "traktatie"
+   ],
+   "note": "beloningen die het gezin zelf kiest, te koop voor punten; tab: Beloningen (10)"
+  },
+  "shop": {
+   "t": "winkel",
+   "avoid": [
+    "winkeltje",
+    "shop",
+    "markt",
+    "kiosk"
+   ],
+   "note": "punten inruilen voor beloningen en stickers; nooit echt geld"
+  },
+  "streak": {
+   "t": "reeks",
+   "avoid": [
+    "serie",
+    "streak",
+    "herhaling (= schedule)"
+   ],
+   "note": "dagen op rij (zoals Duolingo nl ‘je reeks’); bij kinderen met ‘dagen op rij’: ‘Je reeks: 7 dagen op rij!’"
+  },
+  "bonus": {
+   "t": "bonus",
+   "avoid": [
+    "premie",
+    "extraatje"
+   ],
+   "note": "de bonus, bonussen; ‘+{points} pt bonus’"
+  },
+  "theme": {
+   "t": "thema",
+   "avoid": [
+    "motief",
+    "skin",
+    "stijl"
+   ],
+   "note": "uiterlijk van de app (25 keuzes); het thema, thema’s; ‘Donker thema’ zoals Android"
+  },
+  "avatar": {
+   "t": "avatar",
+   "avoid": [
+    "profielfoto",
+    "poppetje"
+   ],
+   "note": "de avatar, avatars"
+  },
+  "frame": {
+   "t": "rand",
+   "avoid": [
+    "lijst (NL)",
+    "kader (BE)",
+    "frame"
+   ],
+   "note": "versierde rand om de avatar; ‘lijst’ en ‘kader’ verschillen NL/BE, ‘rand’ is gedeeld; in de catalogus ‘Rand: …’"
+  },
+  "rarity_common": {
+   "t": "gewoon",
+   "avoid": [
+    "normaal",
+    "standaard",
+    "algemeen"
+   ],
+   "note": "chip: Gewoon; verbogen: een gewone sticker, een gewoon pakje"
+  },
+  "rarity_rare": {
+   "t": "zeldzaam",
+   "avoid": [
+    "raar (= vreemd!)",
+    "bijzonder"
+   ],
+   "note": "chip: Zeldzaam; verbogen: een zeldzame sticker; let op valse vriend ‘raar’"
+  },
+  "rarity_legendary": {
+   "t": "legendarisch",
+   "avoid": [
+    "episch",
+    "mythisch"
+   ],
+   "note": "chip: Legendarisch; verbogen: een legendarische sticker"
+  },
+  "family": {
+   "t": "gezin",
+   "avoid": [
+    "familie",
+    "huishouden"
+   ],
+   "note": "het gezin = ouders en kinderen; ‘familie’ is de bredere familie (valse vriend); ‘naam van het gezin’, nooit ‘familienaam’ (= achternaam)"
+  },
+  "home": {
+   "t": "thuis",
+   "avoid": [
+    "huishouden",
+    "woning"
+   ],
+   "note": "een kind kan meerdere thuizen hebben (bij mama en bij papa); in de winkeltekst ‘gezinnen met twee thuizen’"
+  },
+  "parent": {
+   "t": "ouder",
+   "avoid": [
+    "vader/moeder als algemene term",
+    "verzorger"
+   ],
+   "note": "in instellingen en juridische teksten; in kindteksten liever ‘mama of papa’"
+  },
+  "adult": {
+   "t": "volwassene",
+   "avoid": [
+    "ouder (als je alle volwassenen bedoelt)"
+   ],
+   "note": "in kindteksten warmer: ‘mama of papa’, ‘een volwassene’, ‘grote mensen’ (NL en BE)"
+  },
+  "child": {
+   "t": "kind",
+   "avoid": [
+    "jongere",
+    "minderjarige (behalve juridisch)",
+    "kleuter"
+   ],
+   "note": "het kind, kinderen; tegen ouders ook ‘je kind’"
+  },
+  "today": {
+   "t": "Vandaag",
+   "avoid": [
+    "Heden",
+    "Nu"
+   ],
+   "note": "hoofdscherm en tab; ‘Vandaag’ (7)"
+  },
+  "invite_code": {
+   "t": "code",
+   "avoid": [
+    "pincode",
+    "wachtwoord",
+    "sleutel"
+   ],
+   "note": "eenmalige code (6 cijfers) of QR-code; ‘6-cijferige code’ formeel, ‘6 cijfers’ voor kinderen"
+  },
+  "device": {
+   "t": "apparaat",
+   "avoid": [
+    "toestel (BE)",
+    "device",
+    "gsm (BE)",
+    "mobieltje (NL)"
+   ],
+   "note": "voor ouders; tegen kinderen ‘telefoon’ of ‘tablet’"
+  },
+  "profile": {
+   "t": "profiel",
+   "avoid": [
+    "account (= ander begrip)"
+   ],
+   "note": "het profiel, profielen"
+  },
+  "collection": {
+   "t": "verzameling",
+   "avoid": [
+    "collectie"
+   ],
+   "note": "de verzameling stickers; ‘collectie’ klinkt naar mode/museum"
+  },
+  "pass_late": {
+   "t": "accepteren",
+   "avoid": [
+    "goedkeuren (= approve)",
+    "goedrekenen",
+    "meetellen"
+   ],
+   "note": "te laat ingediende missie toch aannemen; BEWUST ander woord dan goedkeuren; knop ‘Accepteren voor {points} pt’, status ‘Geaccepteerd’"
+  },
+  "template_list": {
+   "t": "Missies",
+   "avoid": [
+    "Menu",
+    "Sjablonen",
+    "Lijst"
+   ],
+   "note": "tab van de ouder met missiesjablonen; zelfde woord als appnaam – in tekst ‘de tab Missies’"
+  },
+  "schedule": {
+   "t": "herhaling",
+   "avoid": [
+    "reeks (= streak)",
+    "serie",
+    "rooster",
+    "schema"
+   ],
+   "note": "terugkerende missie; ‘Herhaling stoppen’, ‘elke week herhalen’; NOOIT ‘reeks’"
+  },
+  "shield": {
+   "t": "schild",
+   "avoid": [
+    "bescherming",
+    "joker"
+   ],
+   "note": "het schild; ‘Het schild heeft je reeks gered!’"
+  }
+ },
+ "forbidden": [
+  "\\bklus(je|jes|sen)?\\b",
+  "klusjes",
+  "\\bkarwei",
+  "\\bcorvee",
+  "huishoudelijk(e)? (werk|taken|klus)",
+  "huishoud(taak|taken|klus)",
+  "\\bplicht(en)?\\b",
+  "\\bverplichting",
+  "\\bhuiswerk",
+  "\\bta(ak|ken|akje|akjes)\\b",
+  "poetsschema",
+  "schoonmaakrooster",
+  "taakverdeling",
+  "\\bfamilienaam"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "login.reset_hint": {
+  "verdict": "change",
+  "proposed": "Te enviaremos por correo un código para cambiar la contraseña. También puedes pedir al administrador de la familia un “Código de nueva contraseña” (en Ajustes) y elegir “Código de mamá o papá”.",
+  "reason": "En Ajustes el botón se llama “Código de nueva contraseña”, no “código de restablecimiento”"
+ },
+ "register.intro": {
+  "verdict": "change",
+  "proposed": "Serás el primer adulto de la familia. Después podrás invitar al otro adulto y a los niños con un código QR.",
+  "reason": "“Creas… invitas…” en presente descriptivo suena a calco"
+ },
+ "join.intro_as_parent": {
+  "verdict": "change",
+  "proposed": "Pide un código a un adulto que ya esté en la familia: Ajustes → Añadir otro adulto. En su pantalla aparecerán un código QR y 6 dígitos. Después de escribir el código, crearás tu propia cuenta (correo y contraseña).",
+  "reason": "“Verá” tiene sujeto ambiguo"
+ },
+ "join.child_name_label": {
+  "verdict": "change",
+  "proposed": "¿Qué nombre quieres usar?",
+  "reason": "“que te llame” – no está claro quién llama; cabe en 28"
+ },
+ "join.reconnect_intro": {
+  "verdict": "change",
+  "proposed": "¡Hola, <b>{name}</b>! Este dispositivo se conectará a tu perfil. Tus puntos y stickers no se pierden.",
+  "reason": "“se quedan” suena a calco; “no se pierden” tranquiliza mejor"
+ },
+ "update.explain_with_size": {
+  "verdict": "change",
+  "proposed": "La app descargará la nueva versión ({size}) y abrirá el instalador. Tus puntos y stickers no se pierden.",
+  "reason": "Igual que join.reconnect_intro"
+ },
+ "update.explain": {
+  "verdict": "change",
+  "proposed": "La app descargará la nueva versión y abrirá el instalador. Tus puntos y stickers no se pierden.",
+  "reason": "Igual que join.reconnect_intro"
+ },
+ "err.network": {
+  "verdict": "change",
+  "proposed": "Sin conexión a internet. Inténtalo de nuevo en un momento.",
+  "reason": "“Inténtalo en un momento” suena incompleto"
+ },
+ "err.points_too_high": {
+  "verdict": "change",
+  "proposed": "No puedes dar más puntos que los de la misión.",
+  "reason": "Falta sujeto; igual que api_err.points_too_high"
+ },
+ "err.not_pending": {
+  "verdict": "change",
+  "proposed": "Esta misión ya está revisada.",
+  "reason": "“Esta misión enviada ya se revisó” es rígido"
+ },
+ "unlock.android_subtitle": {
+  "verdict": "change",
+  "proposed": "Desbloquea como siempre",
+  "reason": "“como en tu teléfono” no tiene sentido: ya estás en tu teléfono"
+ },
+ "task_icon.cap": {
+  "verdict": "change",
+  "proposed": "Gorra",
+  "reason": "El icono es una gorra con visera; “gorro” es otra prenda"
+ },
+ "theme.lanterns.done_label": {
+  "verdict": "change",
+  "proposed": "¡Encendido!",
+  "reason": "Las demás etiquetas celebran algo hecho; “¡Enciéndelo!” suena a una orden pendiente"
+ }
+}

@@ -17,6 +17,7 @@
 import { addDays, localDateAt, reminderDue, zonedToEpoch, type LocalDate } from '@choreapp/core';
 import type { Env } from '../env.js';
 import { all, run } from '../lib/db.js';
+import { readerLocaleSql } from '../lib/i18n.js';
 import type { FamilyRow } from '../lib/rows.js';
 import { cleanupInvites } from '../routes/invites.js';
 import { cleanupPasswordResets } from '../routes/passwordReset.js';
@@ -39,12 +40,13 @@ type CronFamily = Pick<
 
 export async function sendReminders(env: Env, family: CronFamily, now: number): Promise<number> {
   const today = localDateAt(now, family.timezone);
-  const children = await all<{ id: string; last_reminder_date: string | null }>(
+  const children = await all<{ id: string; locale: string; last_reminder_date: string | null }>(
     env.DB,
-    "SELECT id, last_reminder_date FROM member WHERE family_id = ? AND role = 'child' AND removed_at IS NULL",
+    `SELECT id, ${readerLocaleSql()} AS locale, last_reminder_date FROM member WHERE family_id = ? AND role = 'child' AND removed_at IS NULL`,
     family.id,
   );
-  const due = children.filter((c) => reminderDue(now, family.timezone, family.reminder_time, c.last_reminder_date)).map((c) => c.id);
+  const dueChildren = children.filter((c) => reminderDue(now, family.timezone, family.reminder_time, c.last_reminder_date));
+  const due = dueChildren.map((c) => c.id);
   if (due.length === 0) return 0;
   // Mark first: a slow or failing push must not cause a second reminder.
   // (A family has far fewer than D1's 100 bound parameters of children.)
@@ -53,10 +55,10 @@ export async function sendReminders(env: Env, family: CronFamily, now: number): 
   const fam = family as FamilyRow;
   const items = await buildAgenda(env.DB, fam, { from: today, to: today, today, now, includeOverdue: true });
   let sent = 0;
-  for (const childId of due) {
-    const open = items.filter((i) => i.children.some((c) => c.memberId === childId && (c.state === 'todo' || c.state === 'overdue'))).length;
+  for (const child of dueChildren) {
+    const open = items.filter((i) => i.children.some((c) => c.memberId === child.id && (c.state === 'todo' || c.state === 'overdue'))).length;
     if (open === 0) continue;
-    await notifyReminder(env, fam, childId, open, now);
+    await notifyReminder(env, fam, child, open, now);
     sent++;
   }
   return sent;

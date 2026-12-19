@@ -1,0 +1,522 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "{count} naujas pranešimas",
+   "few": "{count} nauji pranešimai",
+   "many": "{count} naujo pranešimo",
+   "other": "{count} naujų pranešimų"
+  }
+ },
+ "notify.digest_body_more": {
+  "text": "{titles} ir dar daugiau"
+ },
+ "notify.task_new_title": {
+  "text": "Nauja užduotis"
+ },
+ "notify.report_title": {
+  "text": "{name}: padaryta!"
+ },
+ "notify.report_body": {
+  "text": "{title}. Patikrinkite ir patvirtinkite."
+ },
+ "notify.approved_title": {
+  "text": "Patvirtinta! +{points} tšk."
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · gavai naują lipduką!"
+ },
+ "notify.rejected_title": {
+  "text": "Pabandyk dar kartą: {title}"
+ },
+ "notify.rejected_body_default": {
+  "text": "Tėvai prašo tai pataisyti."
+ },
+ "notify.reward_title": {
+  "text": "{name} išsirinko prizą"
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} tšk.). Pažymėkite, kai jį įteiksite."
+ },
+ "notify.bonus_title": {
+  "text": "Priedas! +{amount} tšk."
+ },
+ "notify.bonus_body": {
+  "text": "Už: {reason}"
+ },
+ "notify.reminder_title": {
+  "text": "Šiandienos užduotys"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Liko {count} užduotis. Tau pavyks!",
+   "few": "Liko {count} užduotys. Tau pavyks!",
+   "many": "Liko {count} užduoties. Tau pavyks!",
+   "other": "Liko {count} užduočių. Tau pavyks!"
+  }
+ },
+ "api_err.date_in_past": {
+  "text": "Užduoties praėjusiai dienai pridėti negalima. Pridėkite ją šiandienai."
+ },
+ "api_err.task_has_history": {
+  "text": "Ši užduotis jau atlikta, todėl jos pakeisti negalima. Atnaujinkite programėlę, kad galėtumėte ją paskirti dar kartą."
+ },
+ "api_err.invite_invalid": {
+  "text": "Kodas neveikia – galbūt jis nebegalioja. Paprašyk tėvų naujo kodo ir bandyk dar kartą."
+ },
+ "api_err.invite_expired": {
+  "text": "Šis kodas nebegalioja arba jau panaudotas – paprašyk tėvų naujo kodo."
+ },
+ "api_err.points_too_high": {
+  "text": "Negalima skirti daugiau taškų, nei verta užduotis."
+ },
+ "api_err.feature_disabled": {
+  "text": "Nemokamoje versijoje savi lipdukų pakeliai išjungti. Anksčiau pridėti pakeliai veikia toliau."
+ },
+ "api_err.move_to_today": {
+  "text": "Kad įskaitytumėte pavėluotą užduotį, perkelkite ją į šiandieną."
+ },
+ "api_err.move_to_today_future": {
+  "text": "Kad įskaitytumėte šią užduotį, perkelkite ją į šiandieną."
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Slaptažodžio keitimo kodas"
+ },
+ "email_reset.intro": {
+  "text": "Kažkas paprašė pakeisti paskyros slaptažodį programėlėje „{app_name}“ (šeimos užduotys ir prizai)."
+ },
+ "email_reset.code_line": {
+  "text": "Jūsų kodas: {code}"
+ },
+ "email_reset.validity": {
+  "text": "Kodas galioja 15 minučių."
+ },
+ "email_reset.not_you": {
+  "text": "Jei to prašėte ne jūs, šio laiško nepaisykite."
+ },
+ "email_reset.reply_footer": {
+  "text": "Atsakymai į šį laišką pasiekia programėlės „{app_name}“ autorių."
+ },
+ "api_label.ledger_bonus": {
+  "text": "Tėvų skirti papildomi taškai: {note}"
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Užduotis"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Priedas: visi lipdukai surinkti"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Priedas už seriją"
+ },
+ "api_label.ledger_shop": {
+  "text": "Parduotuvė: {item}"
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "daiktas"
+ },
+ "api_label.ledger_reward": {
+  "text": "Prizas: {reward}"
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "Į taupyklę"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "Iš taupyklės"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Priedas už taupymą"
+ },
+ "api_label.ledger_refund": {
+  "text": "Taškai grąžinti: {reward}"
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Užduočių ir prizų piktogramos (įtaisytos)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, MIT licencija"
+ },
+ "api_label.licenses_dicebear_remix": {
+  "text": "DiceBear adaptacija"
+ },
+ "api_label.licenses_builtin_source": {
+  "text": "originali grafika, sugeneruota naudojant dirbtinį intelektą (OpenAI gpt-image-1.5) „Stille Storm Studio“ užsakymu"
+ },
+ "api_label.licenses_builtin_source_illustrations": {
+  "text": "iliustracijos, sugeneruotos „Stille Storm Studio“ užsakymu (OpenAI gpt-image-1.5)"
+ },
+ "api_label.licenses_builtin_source_own": {
+  "text": "sava kūryba (piešia pati programėlė)"
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}"
+ },
+ "page_privacy.html_title": {
+  "text": "Privatumo politika"
+ },
+ "page_privacy.title": {
+  "text": "Programėlės „{app_name}“ privatumo politika"
+ },
+ "page_privacy.updated": {
+  "text": "Paskutinį kartą atnaujinta: {updated_date}"
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>Trumpai:</strong> renkame tik tai, ko reikia, kad programėlė veiktų šeimoje. Vaikai nenurodo nei el. pašto adreso, nei slaptažodžio, nei tikrojo vardo. Nėra reklamos, analitikos ar sekimo. Duomenų neparduodame ir niekam jų neperduodame, išskyrus įmones, kurios techniškai aptarnauja programėlę."
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Kas atsako už duomenis"
+ },
+ "page_privacy.s1_p1": {
+  "text": "Duomenų valdytojas – {controller}. Visais su duomenimis susijusiais klausimais rašykite adresu <a href=\"mailto:{contact_email}\">{contact_email}</a>."
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. Kokius duomenis renkame ir kodėl"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Duomenys"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "Kieno"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Tikslas"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "El. pašto adresas ir slaptažodis (saugome tik slaptažodžio PBKDF2 maišos reikšmę, niekada paties slaptažodžio)"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "suaugusiųjų"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "prisijungimas, pamiršto slaptažodžio keitimas"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Suaugusiojo vardas, šeimos pavadinimas"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "suaugusiųjų"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "rodoma šeimos nariams programėlėje"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Programėlėje pasirinktas vaiko vardas (gali būti slapyvardis; prašome neįrašyti pavardės)"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "vaikų"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "rodoma šeimos nariams programėlėje"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Profilio nuotrauka (neprivaloma, telefone sumažinama iki 256 pikselių)"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "tik suaugusiųjų"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "šeimai matomas profilio paveikslėlis"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Pasirinktas avataras ir rėmelis (paruošti programėlės paveikslėliai)"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "visų"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "šeimai matomas profilio paveikslėlis"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Užduotys, pranešimai apie jų atlikimą, patvirtinimai, tėvų komentarai, taškai, lipdukai, prizai ir jų įteikimas"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "šeimos"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "programėlės veikimas"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Paveikslėliai, kuriuos tėvai įkelia į savus lipdukų pakelius"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "suaugusiųjų"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "lipdukai ir prizai šeimoje"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Nustatymai: laiko juosta, tylos valandos, priminimo laikas, programėlės išvaizda"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "šeimos"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "programėlės veikimas"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Pranešimų (push) žetonas (Firebase Cloud Messaging) ir programėlės versijos numeris"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "visų"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "pranešimų apie užduotis ir prizus siuntimas"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Sesijos identifikatorius (atsitiktinis, saugome tik jo maišos reikšmę)"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "visų"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "prisijungimo palaikymas"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "IP adresas"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "visų"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "apsauga nuo slaptažodžių ir kodų spėliojimo (bandymų skaitikliai išvalomi po 15–60 minučių) ir techniniai serverio žurnalai (kelias dienas)"
+ },
+ "page_privacy.s2_p1": {
+  "text": "Nerenkame buvimo vietos, kontaktų, telefono numerio, reklamos identifikatoriaus ar duomenų apie naudojimąsi kitomis programėlėmis. Programėlėje nėra reklamos ir analitikos įrankių."
+ },
+ "page_privacy.s2_p2": {
+  "text": "Prisijungimo QR kodą nuskaito Google skaitytuvas (Google ML Kit / Google Play paslaugos) tiesiai telefone; programėlė negauna prieigos prie kameros ir jos nuotraukų."
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Vaikai"
+ },
+ "page_privacy.s3_item1": {
+  "text": "Vaiko profilį sukuria ir jį tvarko vienas iš tėvų arba globėjas. Vaikas prisijungia vienkartiniu QR kodu arba 6 skaitmenimis, gautais iš suaugusiojo; sutikimą duoda ir priežiūrą vykdo tėvai."
+ },
+ "page_privacy.s3_item2": {
+  "text": "Iš vaiko nerenkame el. pašto adreso, slaptažodžio, pavardės, gimimo datos ar buvimo vietos. Vaikas pasirenka tik vardą (gali būti slapyvardis) ir avatarą bei rėmelį iš paruoštų programėlės paveikslėlių. Vaikai negali įkelti nuotraukų."
+ },
+ "page_privacy.s3_item3": {
+  "text": "Vaiko duomenis programėlėje mato tik jo šeima. Jie nėra vieši ir niekam kitam neperduodami."
+ },
+ "page_privacy.s3_item4": {
+  "text": "Tėvai bet kada gali pakeisti vaiko vardą arba ištrinti jo profilį kartu su visais duomenimis (Nustatymai → vaikas → Pašalinti iš šeimos)."
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Teisinis pagrindas (BDAR)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Sutarties vykdymas, t. y. paslaugos, kuria naudojatės, teikimas (BDAR 6 straipsnio 1 dalies b punktas): paskyra, šeima, užduotys, pranešimai."
+ },
+ "page_privacy.s4_item2": {
+  "text": "Teisėtas interesas (BDAR 6 straipsnio 1 dalies f punktas): saugumas, apsauga nuo piktnaudžiavimo, techniniai žurnalai."
+ },
+ "page_privacy.s4_item3": {
+  "text": "Vaiko duomenis tvarkome vieno iš tėvų arba teisėto globėjo, sukūrusio vaiko profilį, prašymu ir jam prižiūrint."
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Kur saugomi duomenys ir kas juos tvarko"
+ },
+ "page_privacy.s5_p1": {
+  "text": "Duomenų neparduodame ir neperduodame kitoms įmonėms rinkodaros tikslais. Naudojamės tik paslaugų teikėjais, kurie mūsų pavedimu techniškai aptarnauja programėlę:"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: programėlės serveris, duomenų bazė ir failai (Cloudflare Workers, D1, R2). Duomenų bazė ir failai saugomi Europoje (Vakarų Europos regionas). Cloudflare taip pat siunčia el. laiškus su slaptažodžio keitimo kodu (Cloudflare Email Sending)."
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: pranešimų (push) pristatymas į telefoną. Pranešime yra trumpas tekstas, pvz., užduoties pavadinimas ir asmens vardas."
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit / Google Play paslaugos</strong>: telefone veikiantis QR kodų skaitytuvas."
+ },
+ "page_privacy.s5_p2": {
+  "text": "Jei paslaugų teikėjas duomenis tvarko už Europos ekonominės erdvės ribų, tai daroma remiantis standartinėmis sutarčių sąlygomis arba Europos Komisijos sprendimu dėl tinkamo apsaugos lygio."
+ },
+ "page_privacy.s5_p3": {
+  "text": "Ryšys su serveriu šifruojamas (HTTPS). Nuotraukos ir paveikslėliai pasiekiami tik pasirašytomis nuorodomis, galiojančiomis ne ilgiau kaip 48 valandas."
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. Kiek laiko saugome duomenis"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Paskyros ir šeimos duomenys: kol paskyra egzistuoja. Ištrynus paskyrą ar šeimą, duomenys iš karto ištrinami, kartu ir nuotraukos."
+ },
+ "page_privacy.s6_item2": {
+  "text": "Pakvietimo ir slaptažodžio keitimo kodai: galioja 15 minučių, vėliau nebetinkami."
+ },
+ "page_privacy.s6_item3": {
+  "text": "Prisijungimo bandymų skaitikliai (su IP adresu arba el. pašto adresu): nuo 15 minučių iki 1 valandos."
+ },
+ "page_privacy.s6_item4": {
+  "text": "Techniniai serverio žurnalai Cloudflare sistemoje: kelias dienas."
+ },
+ "page_privacy.s6_item5": {
+  "text": "Pranešimų žetonai: iki atsijungimo, paskyros ištrynimo arba kol Google panaikins žetono galiojimą."
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Paskyros ištrynimas"
+ },
+ "page_privacy.s7_p1": {
+  "text": "Paskyrą galima ištrinti programėlėje: Nustatymai → Paskyra → Ištrinti paskyrą. Šeimos administratorius pirmiausia gali perduoti administravimą kitam suaugusiajam ir ištrinti tik savo paskyrą arba ištrinti visą šeimą su visais duomenimis. Taip pat galima parašyti adresu <a href=\"mailto:{contact_email}\">{contact_email}</a> iš paskyros el. pašto adreso. Išsamiau: <a href=\"/delete-account\">kaip ištrinti paskyrą</a>."
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Jūsų teisės"
+ },
+ "page_privacy.s8_p1": {
+  "text": "Turite teisę susipažinti su savo duomenimis, reikalauti juos ištaisyti, ištrinti, apriboti jų tvarkymą, teisę į duomenų perkeliamumą ir teisę nesutikti, kad duomenys būtų tvarkomi. Vaiko vardu šias teises įgyvendina tėvai arba globėjas. Daugumą pakeitimų galite atlikti patys programėlėje; kitais klausimais rašykite adresu <a href=\"mailto:{contact_email}\">{contact_email}</a> – atsakysime per 30 dienų."
+ },
+ "page_privacy.s8_p2": {
+  "text": "Taip pat turite teisę pateikti skundą Lenkijos priežiūros institucijai – Asmens duomenų apsaugos tarnybos pirmininkui (Prezes Urzędu Ochrony Danych Osobowych, UODO), ul. Stawki 2, 00-193 Warszawa, Lenkija, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>."
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Pakeitimai"
+ },
+ "page_privacy.s9_p1": {
+  "text": "Apie svarbius šios politikos pakeitimus pranešime programėlėje. Paskutinio pakeitimo data nurodyta puslapio viršuje."
+ },
+ "page_delete.html_title": {
+  "text": "Paskyros ištrynimas"
+ },
+ "page_delete.title": {
+  "text": "Kaip ištrinti paskyrą programėlėje „{app_name}“"
+ },
+ "page_delete.subtitle": {
+  "text": "Programėlė „{app_name}“, {controller}"
+ },
+ "page_delete.in_app_heading": {
+  "text": "Programėlėje (iš karto)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Prisijunkite kaip suaugęs šeimos narys."
+ },
+ "page_delete.in_app_item2": {
+  "text": "Atidarykite skiltį <strong>Nustatymai</strong> ir slinkite iki skilties <strong>Paskyra</strong>."
+ },
+ "page_delete.in_app_item3": {
+  "text": "Palieskite <strong>Ištrinti paskyrą</strong>."
+ },
+ "page_delete.in_app_item4": {
+  "text": "Įveskite savo slaptažodį ir patvirtinkite."
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Šeimos administratorius</strong> (suaugusysis, kuris sukūrė šeimą, arba tas, kuriam perduotas administravimas): jei norite išeiti, o šeimą palikti, pirmiausia perduokite administravimą kitam suaugusiajam: <strong>Nustatymai → Tėvai ir globėjai → Perduoti administravimą</strong> (tas pats mygtukas yra ir lange <strong>Ištrinti šeimą</strong>). Tada ištrinkite savo paskyrą mygtuku <strong>Ištrinti paskyrą</strong> Nustatymų apačioje; šeima išliks, o jūsų sukurtos misijos atiteks naujam administratoriui. Taip pat galite iš karto ištrinti visą šeimą mygtuku <strong>Ištrinti šeimą</strong> Nustatymų apačioje. Jei šeimoje nėra kitų suaugusiųjų, galite ištrinti tik visą šeimą."
+ },
+ "page_delete.in_app_p2": {
+  "text": "Vaiko profilį ištrina šeimos administratorius: <strong>Nustatymai → palieskite vaiką → Pašalinti iš šeimos</strong>. Vaikai neturi savo paskyros su el. pašto adresu."
+ },
+ "page_delete.by_email_heading": {
+  "text": "El. paštu (iki 30 dienų)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "Jei negalite pasiekti programėlės, parašykite adresu <a href=\"mailto:{contact_email}?subject=Paskyros%20i%C5%A1trynimas\">{contact_email}</a> iš el. pašto adreso, kuriuo jungiatės, ir paprašykite ištrinti paskyrą (arba visą šeimą, jei esate jos administratorius). Duomenis ištrinsime per 30 dienų ir tai patvirtinsime el. paštu."
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "Kas ištrinama"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>Suaugusiojo paskyra:</strong> el. pašto adresas, slaptažodžio maišos reikšmė, vardas, profilio nuotrauka, sesijos, pranešimų žetonai, pakvietimo ir slaptažodžio keitimo kodai. Šio asmens sukurtos užduotys lieka šeimoje (atitenka administratoriui – arba naujajam, jei paskyrą ištrinantis asmuo perdavė administravimą), bet be jo duomenų."
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Visa šeima (administratorius):</strong> visi nariai ir jų duomenys, užduotys, pranešimai apie atlikimą, taškai, lipdukai, prizai, savi lipdukų pakeliai, visos nuotraukos ir paveikslėliai, šeimos nustatymai."
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Vaiko profilis:</strong> vardas, avataras ir rėmeliai, taškai, lipdukai, užduočių ir prizų istorija, sesijos ir pranešimų žetonai."
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "Ištrynimas programėlėje įvyksta iš karto ir yra negrįžtamas. Ištrintų duomenų kopijų nesaugome. Trumpalaikiai techniniai serverio žurnalai (IP adresas, užklausos laikas) savaime išnyksta po kelių dienų."
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Privatumo politika</a>"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Paskyros ištrynimas"
+ },
+ "tester_email.subject": {
+  "text": "Nauja programėlės „{app_name}“ versija ({version}) jau laukia!"
+ },
+ "tester_email.header_tagline": {
+  "text": "šeimos misijos · versija {version}"
+ },
+ "tester_email.greeting": {
+  "text": "Sveiki!"
+ },
+ "tester_email.intro_html": {
+  "text": "Išleista nauja programėlės „{app_name}“ versija. Ačiū, kad testuojate ją kartu su mumis!"
+ },
+ "tester_email.intro_text": {
+  "text": "Išleista nauja programėlės „{app_name}“ versija ({version}). Ačiū, kad testuojate ją kartu su mumis!"
+ },
+ "tester_email.whats_new_heading": {
+  "text": "Kas naujo"
+ },
+ "tester_email.parents_heading": {
+  "text": "Tėvams"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "Dar netestuojate?"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Prisijunkite prie testavimo ir įdiekite programėlę iš Google Play ta pačia Google paskyra, kuria gavote šį laišką."
+ },
+ "tester_email.parents_join_text": {
+  "text": "Dar netestuojate? Prisijunkite prie testavimo čia (ta pačia Google paskyra, kuria gavote šį laišką):"
+ },
+ "tester_email.join_button": {
+  "text": "Prisijungti prie testavimo"
+ },
+ "tester_email.pending_review": {
+  "text": "Google dar tikrina šią versiją. Prie testavimo galite prisijungti jau dabar, o jei Google Play rodys, kad programėlė nepasiekiama, užsukite po kelių valandų."
+ },
+ "tester_email.parents_already_heading": {
+  "text": "Jau testuojate?"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Atnaujinkite programėlę Google Play parduotuvėje."
+ },
+ "tester_email.parents_update_text": {
+  "text": "Jau testuojate? Atnaujinkite programėlę Google Play parduotuvėje:"
+ },
+ "tester_email.store_button": {
+  "text": "Atidaryti Google Play"
+ },
+ "tester_email.kids_heading": {
+  "text": "Vaikams"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play neleidžia vaikams (nepilnamečių Google paskyroms) prisijungti prie testavimo. Testavimo metu vaikas gali naudotis programėle „{app_name}“ vienu iš dviejų būdų:"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Vaikas neturi savo telefono"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Naudokite programėlę iš Google Play tėvų telefone: skiltyje „Nustatymai“ pasirinkite „Perjungti į vaiko paskyrą“ ir duokite telefoną vaikui. Grįžti į tėvų paskyrą galėsite atrakinę piršto atspaudu, PIN kodu ar atrakinimo piešiniu – taip pat, kaip atrakinate telefoną."
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Vaikas neturi savo telefono: naudokite programėlę iš Google Play tėvų telefone. Skiltyje „Nustatymai“ pasirinkite „Perjungti į vaiko paskyrą“ ir duokite telefoną vaikui. Grįžti į tėvų paskyrą galėsite atrakinę piršto atspaudu, PIN kodu ar atrakinimo piešiniu – taip pat, kaip atrakinate telefoną."
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Vaikas turi savo telefoną"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Įdiekite jame programėlę iš šios nuorodos. Android paprašys leidimo diegti ne iš parduotuvės, o vėlesnes versijas programėlė atsisiųs jau pati."
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Vaikas turi savo telefoną: įdiekite jame programėlę iš šios nuorodos (Android paprašys leidimo diegti ne iš parduotuvės, vėlesnes versijas programėlė atsisiųs pati):"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Atsisiųsti į vaiko telefoną"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "Po oficialaus išleidimo programėlė „{app_name}“ Google Play parduotuvėje bus prieinama ir vaikų telefonuose."
+ },
+ "tester_email.feedback_html": {
+  "text": "Kažkas neveikia ar turite idėją? Atsakykite į šį laišką – skaitome viską."
+ },
+ "tester_email.feedback_text": {
+  "text": "Kažkas neveikia ar turite idėją? Tiesiog atsakykite į šį laišką."
+ },
+ "tester_email.signoff": {
+  "text": "Šilti linkėjimai visai šeimai!"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "Esate programėlės „{app_name}“ testuotojų sąraše. Nebenorite testuoti? Atsakykite žodžiu „atsisakyti“."
+ }
+}

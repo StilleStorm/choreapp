@@ -1,0 +1,141 @@
+{
+ "lang": "da",
+ "label": "Heltedag",
+ "store_titles": [
+  {
+   "rank": 1,
+   "title": "Heltedag – sjove udfordringer",
+   "chars": 29,
+   "baseline": true,
+   "reasoning": "Baseline. Natural, warm, says what the app is with the core term; 'sjove' signals play, not duty."
+  },
+  {
+   "rank": 2,
+   "title": "Heltedag – udfordringer",
+   "chars": 23,
+   "baseline": false,
+   "reasoning": "Shortest and plainest; reads cleanly in search results, but loses the 'fun' cue and nothing about the reward loop."
+  },
+  {
+   "rank": 3,
+   "title": "Heltedag – familieudfordringer",
+   "chars": 30,
+   "baseline": false,
+   "reasoning": "Exactly 30; puts 'familie' in the title for parents' searches. Long compound, slightly heavy to read at a glance."
+  },
+  {
+   "rank": 4,
+   "title": "Heltedag – point og belønning",
+   "chars": 29,
+   "baseline": false,
+   "reasoning": "Names the reward loop instead of the term; 'belønning' as a mass noun is acceptable but less natural than the plural (which gives 31)."
+  },
+  {
+   "rank": 5,
+   "title": "Heltedag – klistermærker",
+   "chars": 24,
+   "baseline": false,
+   "reasoning": "Sticker-first; attractive to kids, but undersells missions and rewards and can read as a sticker-only app."
+  }
+ ],
+ "store_description": {
+  "opening": "Med appen Heltedag bliver hverdagen til sjove udfordringer for hele familien.",
+  "closing": "Appen Heltedag er gratis.",
+  "other_passages": []
+ },
+ "sentences": [
+  {
+   "key": "email_reset.subject",
+   "current": "[{app_name}] Kode til at skifte adgangskode",
+   "filled": "[Heltedag] Kode til at skifte adgangskode",
+   "proposed": null,
+   "reason": "Subject-tag exception '[{app_name}]' – fine as is."
+  },
+  {
+   "key": "email_reset.intro",
+   "current": "Nogen har bedt om at skifte adgangskoden til en konto i familieappen {app_name} med udfordringer og belønninger.",
+   "filled": "Nogen har bedt om at skifte adgangskoden til en konto i familieappen Heltedag med udfordringer og belønninger.",
+   "proposed": null,
+   "reason": "Current wording reads more naturally than the earlier bracket; 'familieappen Heltedag med udfordringer og belønninger' explains the app in one flow. No reason to go back."
+  },
+  {
+   "key": "email_reset.reply_footer",
+   "current": "Udvikleren af appen {app_name} modtager svar på denne mail.",
+   "filled": "Udvikleren af appen Heltedag modtager svar på denne mail.",
+   "proposed": "Svar på denne mail går til udvikleren af appen {app_name}.",
+   "reason": "Go back to the earlier wording: Danish puts the topic ('Svar på denne mail') first, as in en. The current word order only existed to keep 'Klaret!' away from the full stop; 'Heltedag.' at the end is fine."
+  },
+  {
+   "key": "page_common.html_title",
+   "current": "{title} – {app_name}",
+   "filled": "{title} – Heltedag",
+   "proposed": null,
+   "reason": "Page-title exception – fine."
+  },
+  {
+   "key": "page_privacy.title",
+   "current": "Privatlivspolitik for appen {app_name}",
+   "filled": "Privatlivspolitik for appen Heltedag",
+   "proposed": null,
+   "reason": "Fine."
+  },
+  {
+   "key": "page_delete.title",
+   "current": "Sådan sletter du din konto i appen {app_name}",
+   "filled": "Sådan sletter du din konto i appen Heltedag",
+   "proposed": null,
+   "reason": "Fine."
+  },
+  {
+   "key": "page_delete.subtitle",
+   "current": "{controller} – appen {app_name}",
+   "filled": "{controller} – appen Heltedag",
+   "proposed": "Appen {app_name}, {controller}",
+   "reason": "Go back to the earlier wording: product first, owner second, matching en and the other languages. The reversed order only avoided ',' right after '!'."
+  },
+  {
+   "key": "tester_email.subject",
+   "current": "Den nye version {version} af appen {app_name} venter allerede på jer",
+   "filled": "Den nye version {version} af appen Heltedag venter allerede på jer",
+   "proposed": "En ny version af appen {app_name} ({version}) er klar!",
+   "reason": "Go back to the earlier wording: shorter, the usual Danish update subject. The 'Klaret! … er klar' echo that forced the rebuild is gone with Heltedag."
+  },
+  {
+   "key": "tester_email.intro_html",
+   "current": "En ny version af appen {app_name} er kommet. Tak fordi I tester med!",
+   "filled": "En ny version af appen Heltedag er kommet. Tak fordi I tester med!",
+   "proposed": "Der er kommet en ny version af appen {app_name}. Tak fordi I tester med!",
+   "reason": "Go back to the earlier wording: the 'der er kommet' construction is the more idiomatic Danish news opener; name before the full stop is now harmless."
+  },
+  {
+   "key": "tester_email.intro_text",
+   "current": "Version {version} af appen {app_name} er kommet. Tak fordi I tester med!",
+   "filled": "Version {version} af appen Heltedag er kommet. Tak fordi I tester med!",
+   "proposed": "Der er kommet en ny version af appen {app_name} ({version}). Tak fordi I tester med!",
+   "reason": "Same as intro_html (keep the two in step); the bracket after the name is fine without '!'."
+  },
+  {
+   "key": "tester_email.kids_intro",
+   "current": "Google Play tillader ikke at børn (Google-konti for personer under 18 år) deltager i test. Mens testen står på, kan barnet bruge appen {app_name} på en af to måder:",
+   "filled": "Google Play tillader ikke at børn (Google-konti for personer under 18 år) deltager i test. Mens testen står på, kan barnet bruge appen Heltedag på en af to måder:",
+   "proposed": null,
+   "reason": "Fine."
+  },
+  {
+   "key": "tester_email.kids_after_launch",
+   "current": "Efter lanceringen kan appen {app_name} også hentes fra Google Play på børns telefoner.",
+   "filled": "Efter lanceringen kan appen Heltedag også hentes fra Google Play på børns telefoner.",
+   "proposed": null,
+   "reason": "Fine."
+  },
+  {
+   "key": "tester_email.footer_unsubscribe",
+   "current": "I er på testerlisten for appen {app_name} og får derfor denne mail. Vil I ikke teste mere? Svar »afmeld«.",
+   "filled": "I er på testerlisten for appen Heltedag og får derfor denne mail. Vil I ikke teste mere? Svar »afmeld«.",
+   "proposed": null,
+   "reason": "Keep the current wording: 'testerlisten for appen Heltedag og får derfor denne mail' is more compact than 'listen over testere af' and says why the mail arrives (useful in a mass mail). The earlier version would also work now."
+  }
+ ],
+ "card_rule": "App name (if approved): 'Heltedag' (8 chars) under the icon and as {app_name}; store title as in names.md. Do not translate or inflect it – no genitive 'Heltedags'; rephrase ('udvikleren af appen Heltedag'). In a sentence always 'appen Heltedag' (or 'familieappen Heltedag'), no quotes; »…« only for the child's button »Klaret!«, which keeps its text and is no longer the name. The '!'-handling and 'klar'-echo rules are dropped: the name may stand before a full stop, comma or bracket; still never bare at the start of a sentence (exceptions: '[Heltedag]' subject tag, page titles, the brand title).",
+ "note": "Both former 'appen Udfordringer' passages are exactly the opening and closing above, so other_passages is empty; short_description ('Udfordringer for børn med point, klistermærker og belønninger. Uden reklamer.') reads well next to the new title and stays. Bonus: the opening now plays 'Heltedag' against 'hverdagen' (every day becomes a hero day) – a happy echo, keep it. Do not use 'helt/helte' elsewhere in the description, it would overdo it. Risk from the shortlist still stands: 'DayHero' (App Store DK) – check Google Play DK and DKPTO/EUIPO before publishing. 'Heltedag' + »I dag«-skærm in the same text: no confusion. Mixed alternatives over 30 chars were dropped: 'udfordringer og point' (32), 'point og belønninger' (31), 'familiens udfordringer' (33)."
+}

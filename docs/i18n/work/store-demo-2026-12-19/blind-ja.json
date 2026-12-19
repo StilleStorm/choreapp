@@ -1,0 +1,201 @@
+{
+ "family.name": {
+  "text": "田中家",
+  "kana": "たなかけ",
+  "who": "parent",
+  "where": "Name of the family, typed by a parent at registration; shown in parent settings",
+  "max": 12
+ },
+ "parent.mother": {
+  "text": "ママ",
+  "kana": "ママ",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 5,
+  "context": "this is the mother"
+ },
+ "parent.father": {
+  "text": "パパ",
+  "kana": "パパ",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 5,
+  "context": "this is the father"
+ },
+ "child.girl": {
+  "text": "ひまり",
+  "kana": "ひまり",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 5,
+  "context": "girl, age 9"
+ },
+ "child.boy": {
+  "text": "はると",
+  "kana": "はると",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 5,
+  "context": "boy, age 7"
+ },
+ "task.t1.title": {
+  "text": "ベッドを整える",
+  "kana": "ベッドを ととのえる",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 14,
+  "context": "icon: bed; for: ひまり, はると"
+ },
+ "task.t2.title": {
+  "text": "ネコにごはんをあげる",
+  "kana": "ネコに ごはんを あげる",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 14,
+  "context": "icon: cat; for: はると"
+ },
+ "task.t2.note": {
+  "text": "カリカリをスプーン1ぱい",
+  "kana": "カリカリを スプーン 1ぱい",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 20,
+  "context": "icon: cat; for: はると; mission: ネコにごはんをあげる"
+ },
+ "task.t3.title": {
+  "text": "本を20分読む",
+  "kana": "ほんを 20ぷん よむ",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 14,
+  "context": "icon: books; for: ひまり, はると"
+ },
+ "task.t4.title": {
+  "text": "テーブルの準備",
+  "kana": "テーブルの じゅんび",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 14,
+  "context": "icon: plate; for: はると"
+ },
+ "task.t4.note": {
+  "text": "お皿・おはし・コップを出す",
+  "kana": "おさら・おはし・コップを だす",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 20,
+  "context": "icon: plate; for: はると; mission: テーブルの準備"
+ },
+ "task.t5.title": {
+  "text": "花に水をあげる",
+  "kana": "はなに みずを あげる",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 14,
+  "context": "icon: plant; for: ひまり"
+ },
+ "task.t6.title": {
+  "text": "ゴミをまとめる",
+  "kana": "ゴミを まとめる",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 14,
+  "context": "icon: trash; for: ひまり"
+ },
+ "task.t7.title": {
+  "text": "自分の部屋の片付け",
+  "kana": "じぶんの へやの かたづけ",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 14,
+  "context": "icon: broom; for: はると"
+ },
+ "task.t7.note": {
+  "text": "おもちゃは箱に、服はたんすに",
+  "kana": "おもちゃは はこに、ふくは たんすに",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 20,
+  "context": "icon: broom; for: はると; mission: 自分の部屋の片付け"
+ },
+ "task.t8.title": {
+  "text": "夕ごはん作りを手伝う",
+  "kana": "ゆうごはんづくりを てつだう",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 14,
+  "context": "icon: cooking; for: ひまり"
+ },
+ "reward.r1": {
+  "text": "週末のアイス",
+  "kana": "しゅうまつの アイス",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 12,
+  "context": "icon: icecream"
+ },
+ "reward.r2": {
+  "text": "ゲーム30分延長",
+  "kana": "ゲーム 30ぷん えんちょう",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 12,
+  "context": "icon: game"
+ },
+ "reward.r3": {
+  "text": "家族でボードゲーム",
+  "kana": "かぞくで ボードゲーム",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 12,
+  "context": "icon: chess"
+ },
+ "reward.r4": {
+  "text": "みんなで映画館へ",
+  "kana": "みんなで えいがかんへ",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 12,
+  "context": "icon: movie"
+ },
+ "reward.r5": {
+  "text": "遊園地へおでかけ",
+  "kana": "ゆうえんちへ おでかけ",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 12,
+  "context": "icon: rollercoaster"
+ },
+ "bonus.b1": {
+  "text": "おばあちゃんの草取りを手伝ってくれたね",
+  "kana": "おばあちゃんの くさとりを てつだってくれたね",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 20,
+  "context": "to はると (boy) from パパ"
+ },
+ "bonus.b2": {
+  "text": "夕ごはんの後片付け、ひとりでできたね",
+  "kana": "ゆうごはんの あとかたづけ、ひとりで できたね",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 20,
+  "context": "to ひまり (girl) from ママ"
+ },
+ "redo.n1": {
+  "text": "おしい！　ベッドの下のおもちゃも片付けてね",
+  "kana": "おしい！ ベッドの したの おもちゃも かたづけてね",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 30,
+  "context": "mission: 自分の部屋の片付け; to はると (boy) from ママ"
+ },
+ "redo.n2": {
+  "text": "キッチンのお花にも水をあげてね",
+  "kana": "キッチンの おはなにも みずを あげてね",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 30,
+  "context": "mission: 花に水をあげる; to ひまり (girl) from パパ"
+ }
+}

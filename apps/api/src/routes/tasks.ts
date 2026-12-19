@@ -22,6 +22,7 @@ import { all, first, run } from '../lib/db.js';
 import { ApiError, background, badRequest, body, conflict, notFound, query } from '../lib/http.js';
 import { loadFamily, taskDtos, type TaskRow } from '../lib/rows.js';
 import { buildAgenda } from '../services/agenda.js';
+import { plMessage } from '../lib/i18n.js';
 import { notifyNewTask } from '../services/notify.js';
 import { generateForTask } from '../services/occurrences.js';
 import {
@@ -106,7 +107,7 @@ async function takeOut(env: Env, occurrenceId: string, memberIds: string[], canc
  * they don't know.
  */
 function assertNotPast(startDate: LocalDate, today: LocalDate): void {
-  if (startDate < today) throw new ApiError(409, 'date_in_past', 'Nie można dodać zadania na miniony dzień. Dodaj je na dziś.');
+  if (startDate < today) throw new ApiError(409, 'date_in_past', plMessage('api_err.date_in_past'));
 }
 
 const agendaQuery = z.object({
@@ -182,7 +183,7 @@ export const tasks = new Hono<AppBindings>()
       // Kept as it was is fine; moving it (or anything new) into the past is not.
       if (input.startDate !== old.start_date) assertNotPast(input.startDate, today);
       // One-off: editable in place until someone has reported it.
-      if (await hasCompletions(c.env.DB, old.id)) throw new ApiError(409, 'task_has_history', 'To zadanie jest już zrobione, więc nie można go zmienić. Zaktualizuj aplikację, żeby zlecić je ponownie.');
+      if (await hasCompletions(c.env.DB, old.id)) throw new ApiError(409, 'task_has_history', plMessage('api_err.task_has_history'));
       const t = rowFromInput(
         input,
         assignees,

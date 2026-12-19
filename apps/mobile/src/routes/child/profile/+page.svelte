@@ -10,9 +10,13 @@
   import Avatar from '#lib/components/Avatar.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import ItemImage from '#lib/components/ItemImage.svelte';
+  import LanguagePicker from '#lib/components/LanguagePicker.svelte';
   import ParentReturn from '#lib/components/ParentReturn.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import ThemeAvatarGrid from '#lib/components/ThemeAvatarGrid.svelte';
+  import { metaJoin } from '#lib/format.js';
+  import { itemName, withoutPrefix } from '#lib/catalogNames.js';
+  import { i18n, t, type JaScript } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -70,6 +74,22 @@
     }
   }
 
+  // Language (saved on the account), and for Japanese how it is written (kept on this phone).
+  async function setLanguage(code: string) {
+    await session.setLanguage(code);
+    await load(); // album and sticker names come translated from the server
+  }
+  /**
+   * Japanese writing modes, labelled in Japanese whatever the app language
+   * (they are only shown in Japanese): kana only / kanji with readings above
+   * (furigana) / standard kanji.
+   */
+  const JA_SCRIPTS: readonly { value: JaScript; label: string }[] = [
+    { value: 'kana', label: 'かな' },
+    { value: 'furigana', label: '漢字＋ふりがな' },
+    { value: 'kanji', label: '漢字' },
+  ];
+
   // Avatar item / frame
   let lookOpen = $state(false);
   /** One look change at a time (a child tapping through avatars sends one request, not a race). */
@@ -118,6 +138,9 @@
     if (h) await session.leaveHome(h.token);
   }
 
+  /** Stands in for a value while its sentence is fetched, to show that value in bold. */
+  const MARK = '\uE000';
+
   function isWorn(i: ItemDto): boolean {
     return i.kind === 'avatar' ? me.avatarItemId === i.id : me.frameItemId === i.id;
   }
@@ -133,28 +156,28 @@
   <section class="profile-head">
     <div class="hero">
       <span></span>
-      <button class="avatar-btn" onclick={() => (lookOpen = true)} aria-label="Zmień wygląd">
+      <button class="avatar-btn" onclick={() => (lookOpen = true)} aria-label={t('child_profile.change_look_aria')}>
         <Avatar name={me.name} url={me.avatarUrl} frameUrl={me.frameUrl} size={112} />
       </button>
       {#if favorite}
         <!-- The favourite album lies next to the avatar, nudged at its top-left corner. -->
-        <div class="favorite"><AlbumBook album={favorite} tone="c1" label="Ulubiony album " /></div>
+        <div class="favorite"><AlbumBook album={favorite} tone="c1" label={t('child_profile.favorite_album_label')} /></div>
       {/if}
     </div>
     <h1>{me.name}</h1>
     <div class="inline">
-      <button class="btn small" onclick={openEdit}><Icon name="edit" size={18} /> Nazwa</button>
-      <button class="btn small" onclick={() => (lookOpen = true)}><Icon name="user" size={18} /> Awatar i ramka</button>
+      <button class="btn small" onclick={openEdit}><Icon name="edit" size={18} /> {t('child_profile.name_button')}</button>
+      <button class="btn small" onclick={() => (lookOpen = true)}><Icon name="user" size={18} /> {t('child_profile.avatar_frame')}</button>
     </div>
-    <a class="btn small ghost" href="/child/themes"><Icon name="palette" size={18} /> Wygląd aplikacji</a>
+    <a class="btn small ghost" href="/child/themes"><Icon name="palette" size={18} /> {t('child_profile.app_look_button')}</a>
   </section>
 
   {#if error}<div class="error-box">{error}</div>{/if}
 
   <section class="section">
     <div class="inline">
-      <h2 class="section-title grow">Moja kolekcja</h2>
-      {#if collection}<span class="badge accent">{totals.owned} z {totals.total}</span>{/if}
+      <h2 class="section-title grow">{t('child_profile.my_collection')}</h2>
+      {#if collection}<span class="badge accent">{t('child_profile.collection_count', { owned: totals.owned, total: totals.total })}</span>{/if}
     </div>
     {#if collection}
       <AlbumShelf albums={collection.albums} />
@@ -165,7 +188,7 @@
 
   {#if !session.swapped}
   <section class="section">
-    <h2 class="section-title">Domy</h2>
+    <h2 class="section-title">{t('child_profile.homes_heading')}</h2>
     <div class="card homes">
       {#each session.homes.list as h (h.token)}
         {@const active = h.token === session.homes.active}
@@ -175,75 +198,94 @@
             <span class="home-text">
               <strong>{h.familyName || session.family?.name}</strong>
               <span class="muted small">
-                {active ? 'Teraz tutaj' : switching === h.token ? 'Przełączanie…' : 'Dotknij, aby przełączyć'} · {h.memberName || me.name}
+                {metaJoin([
+                  t(active ? 'child_profile.home_active' : switching === h.token ? 'child_profile.home_switching' : 'child_profile.home_tap_to_switch'),
+                  h.memberName || me.name,
+                ])}
               </span>
             </span>
             {#if active}<Icon name="check" size={20} />{/if}
           </button>
-          <button class="icon-btn" aria-label="Usuń ten dom z telefonu" onclick={() => askLeave(h)}><Icon name="trash" size={20} /></button>
+          <button class="icon-btn" aria-label={t('child_profile.remove_home')} onclick={() => askLeave(h)}><Icon name="trash" size={20} /></button>
         </div>
       {/each}
     </div>
     {#if homeError}<div class="error-box">{homeError}</div>{/if}
-    <a class="btn block" href="/join?add=1"><Icon name="plus" size={18} /> Dodaj kolejny dom</a>
-    <p class="muted small">Np. dom taty albo dziadków. Poproś dorosłego z tamtego domu o kod QR albo 6 cyfr.</p>
+    <a class="btn block" href="/join?add=1"><Icon name="plus" size={18} /> {t('child_profile.add_home_button')}</a>
+    <p class="muted small">{t('child_profile.add_home_hint')}</p>
   </section>
   {/if}
 
-  <a class="btn ghost small" href="/about">O aplikacji</a>
+  <section class="section">
+    <div class="list">
+      <LanguagePicker value={me.locale ?? i18n.locale} onpick={setLanguage} />
+    </div>
+    {#if i18n.locale === 'ja'}
+      <h2 class="section-title">{t('lang.script_title')}</h2>
+      <div class="segmented scripts" lang="ja">
+        {#each JA_SCRIPTS as s (s.value)}
+          <button aria-pressed={i18n.script === s.value} onclick={() => session.setJaScript(s.value)}>{s.label}</button>
+        {/each}
+      </div>
+    {/if}
+  </section>
+
+  <a class="btn ghost small" href="/about">{t('child_profile.about_link')}</a>
 </main>
 
-<Sheet bind:open={editOpen} title="Nazwa">
+<Sheet bind:open={editOpen} title={t('child_profile.name_button')}>
   <label class="field">
-    <span>Twoja nazwa</span>
+    <span>{t('child_profile.your_name_label')}</span>
     <input type="text" bind:value={name} maxlength="40" autocomplete="off" />
-    <span class="hint muted small">Może być pseudonim. Nie wpisuj nazwiska.</span>
+    <span class="hint muted small">{t('child_profile.nickname_hint')}</span>
   </label>
   {#if editError}<div class="error-box">{editError}</div>{/if}
-  <button class="btn primary block" onclick={saveEdit} use:pending={busy}>Zapisz</button>
+  <button class="btn primary block" onclick={saveEdit} use:pending={busy}>{t('child_profile.save_button')}</button>
 </Sheet>
 
-<Sheet bind:open={leaveOpen} title="Usuń ten dom z telefonu">
+<Sheet bind:open={leaveOpen} title={t('child_profile.remove_home')}>
   {#if leaving}
-    <p>Ten telefon przestanie pokazywać dom <strong>{leaving.familyName || session.family?.name}</strong>.</p>
-    <p class="muted small">Punkty i naklejki w tym domu zostają. Aby wrócić, potrzebny będzie nowy kod od dorosłego z tego domu.</p>
+    <!-- The home's name stays bold wherever the sentence puts it. -->
+    {@const [before, after = ''] = t('child_profile.leave_home_text', { home: MARK }).split(MARK)}
+    <p>{before}<strong>{leaving.familyName || session.family?.name}</strong>{after}</p>
+    <p class="muted small">{t('child_profile.leave_home_info')}</p>
     <div class="inline">
-      <button class="btn grow" onclick={() => (leaveOpen = false)}>Anuluj</button>
-      <button class="btn danger grow" onclick={leave}>Usuń</button>
+      <button class="btn grow" onclick={() => (leaveOpen = false)}>{t('child_profile.cancel_button')}</button>
+      <button class="btn danger grow" onclick={leave}>{t('child_profile.remove_button')}</button>
     </div>
   {/if}
 </Sheet>
 
-<Sheet bind:open={lookOpen} title="Awatar i ramka">
+<Sheet bind:open={lookOpen} title={t('child_profile.avatar_frame')}>
   <ThemeAvatarGrid avatars={themeAvatars} theme={me.theme} selectedId={me.avatarItemId} onpick={(a) => wear(a.id, me.frameItemId)}>
-    <h3 class="section-title">Moje awatary</h3>
+    <h3 class="section-title">{t('child_profile.my_avatars')}</h3>
     <div class="pick-grid">
       <button class="pick" aria-pressed={!me.avatarItemId} onclick={() => wear(null, me.frameItemId)}>
         <Avatar name={me.name} size={64} />
-        <span>Domyślny</span>
+        <span>{t('child_profile.default_avatar')}</span>
       </button>
       {#each ownedAvatars as a (a.id)}
         <button class="pick" aria-pressed={isWorn(a)} onclick={() => wear(a.id, me.frameItemId)}>
           <img src={a.imageUrl} alt="" width="64" height="64" />
-          <span>{a.name}</span>
+          <span>{itemName(a)}</span>
         </button>
       {/each}
     </div>
-    {#if ownedAvatars.length === 0}<p class="muted small">Więcej awatarów kupisz w Sklepie.</p>{/if}
+    {#if ownedAvatars.length === 0}<p class="muted small">{t('child_profile.more_avatars_hint')}</p>{/if}
 
-    <h3 class="section-title">Ramka</h3>
+    <h3 class="section-title">{t('child_profile.frame_heading')}</h3>
     <div class="pick-grid">
       <button class="pick" aria-pressed={!me.frameItemId} onclick={() => wear(me.avatarItemId, null)}>
-        <span class="no-frame">bez ramki</span>
+        <span class="no-frame">{t('child_profile.no_frame')}</span>
       </button>
       {#each ownedFrames as f (f.id)}
         <button class="pick" aria-pressed={isWorn(f)} onclick={() => wear(me.avatarItemId, f.id)}>
-          <ItemImage url={f.imageUrl} name={f.name} rarity={f.rarity} size={64} />
-          <span>{f.name.replace('Ramka: ', '')}</span>
+          <ItemImage url={f.imageUrl} name={itemName(f)} rarity={f.rarity} size={64} />
+          <span>{withoutPrefix(itemName(f), t('child_profile.frame_name_prefix'))}</span>
         </button>
       {/each}
     </div>
-    {#if ownedFrames.length === 0}<p class="muted small">Ramki kupisz w Sklepie.</p>{/if}
+    {#if ownedFrames.length === 0}<p class="muted small">{t('child_profile.frames_hint')}</p>{/if}
   </ThemeAvatarGrid>
 </Sheet>
 
@@ -331,6 +373,11 @@
     flex: 1;
     display: flex;
     flex-direction: column;
+  }
+  /* The middle label (kanji with furigana) is the longest of the three. */
+  .scripts button {
+    font-size: 0.9rem;
+    padding: 0 4px;
   }
   .pick-grid {
     display: grid;

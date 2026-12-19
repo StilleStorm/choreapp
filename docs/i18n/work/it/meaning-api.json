@@ -1,0 +1,35 @@
+{
+ "notify.reward_body": {
+  "decision": "use_naturalness",
+  "reason": "corregge l'imperativo («Segnalo» era 1ª persona); sens = pl «Oznacz, gdy ją wydasz»"
+ },
+ "api_err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "sens invariato"
+ },
+ "page_privacy.s3_item1": {
+  "decision": "use_naturalness",
+  "reason": "«accede» = «entra», promessa del codice monouso/6 cifre invariata"
+ },
+ "page_privacy.s8_p1": {
+  "decision": "use_naturalness",
+  "reason": "tutti i diritti e 30 giorni invariati; «direttamente nell'app» = «sam w aplikacji»"
+ },
+ "page_delete.in_app_p1": {
+  "decision": "use_naturalness",
+  "reason": "«Se non ci sono altri adulti» = «jedynym dorosłym»; nomi dei pulsanti invariati; obbligo invariato"
+ },
+ "tester_email.kids_no_phone_body": {
+  "decision": "use_naturalness",
+  "reason": "sens invariato (sblocco come per il telefono)"
+ },
+ "tester_email.kids_no_phone_text": {
+  "decision": "use_naturalness",
+  "reason": "sens invariato"
+ },
+ "tester_email.footer_unsubscribe": {
+  "decision": "fix",
+  "text": "Siete nella lista dei tester dell’app {app_name}. Non volete più testare? Rispondete «disiscrivimi».",
+  "reason": "«{app_name} e non volete…» legge «Fatto!» come parola/soggetto ambiguo; pl ha due frasi; parola di rinuncia = card"
+ }
+}

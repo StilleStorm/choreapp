@@ -1,0 +1,40 @@
+{
+ "part_A": [
+  {"id": "a1", "verdict": "acceptable", "comment": "にこ (にこにこ, smile) + ぴか (ぴかぴか, shiny). Cute and sounds like a brand, a 6-year-old says it happily. But it tells a parent nothing about missions, points or stickers. ぴかぴか first suggests clean and shiny: toothbrushing apps, おそうじ, detergent, which pulls towards housework. Could also be a nursery, a hair salon or a character name. Fine as a brand only if the store title does all the explaining."},
+  {"id": "a2", "verdict": "acceptable", "comment": "Every Japanese parent gets it instantly, and so does a 6-year-old: がんばりシール is the ordinary reward sticker you buy at the 100-yen shop and stick on a がんばり表. That is the problem. It is a generic noun for a physical product, not a name. It sounds like a sticker sheet, not an app, and it collides with the app's own シール feature (see part C): a child saying 「がんばりシールもらった！」 means a sticker, not the app. Very good for search, weak as a brand. Tone is effort-based but positive and familiar."},
+  {"id": "a3", "verdict": "odd", "comment": "Meant as ほめ (praise) + 星. But the ear first hears うめぼし, and 〜ぼし after a verb stem reads as 干し (drying: 虫干し, 天日干し), so it comes out as 'praise-drying'. Kids will find it funny in the wrong way. Praise is a warm idea, but the word needs explaining, and the app has no stars (points are ポイント). Distinctive, though not in a good way."},
+  {"id": "a4", "verdict": "natural", "comment": "Reads at once as がんばり星, built like 一番星 or ながれぼし, and the rendaku feels natural. A parent understands 'a star for trying hard', and a 6-year-old understands it too (stars on a がんばり表 are familiar). Playful, sounds like an app or character name rather than a product on a shelf, and does not clash with シール inside the app. Small risk: some parents hear がんばり as pressure, but the word is standard and positive in Japanese parenting. Same caveat as a3: no actual stars in the app."}
+ ],
+ "ranking_A": ["a4", "a1", "a2", "a3"],
+ "part_B": [
+  {"id": "t1", "verdict": "natural", "tells_what_app_is": true, "comment": "Clear, says both the mechanism (ミッション) and the payoff (ごほうび). ｜ is a common separator in JP store titles."},
+  {"id": "t2", "verdict": "acceptable", "tells_what_app_is": false, "comment": "家族のミッション alone is vague. Missions for what? No reward or child angle. A bit dry."},
+  {"id": "t3", "verdict": "natural", "tells_what_app_is": true, "comment": "おうちのミッション is warm and hints at helping at home without any housework word. A parent gets it, but rewards are missing."},
+  {"id": "t4", "verdict": "acceptable", "tells_what_app_is": true, "comment": "Compressed ad-copy (ミッションでごほうび = 'rewards through missions'). Understandable but slightly clipped."},
+  {"id": "t5", "verdict": "natural", "tells_what_app_is": true, "comment": "ポイントでごほうび matches what parents look for (ポイント制のごほうび). Clear, but 'missions' is missing, so it could be any points app."}
+ ],
+ "ranking_B": ["t1", "t3", "t5", "t4", "t2"],
+ "own_titles": [
+  {"title": "がんばりシール　おうちのミッションとごほうび", "chars": 22, "comment": "Combines the warmth of t3 with the full picture of t1."},
+  {"title": "がんばりシール　家族のミッション・ポイントでごほうび", "chars": 25, "comment": "For search: ミッション + ポイント + ごほうび in one title."}
+ ],
+ "part_C": [
+  {"id": "c1", "verdict": "confusing", "comment": "On the pack artwork, がんばりシール reads as what is inside the pack (a pack of effort stickers), not as the brand. Then シール appears three more times (新しいシール, シール帳 x2). The worst clash.", "proposed": {"text": "ゲット！", "kana": "ゲット！"}},
+  {"id": "c2", "verdict": "repetitive", "comment": "Understandable thanks to the heading position, but name + 「シールをゲット」 makes a first-time parent think the app is only about stickers. Acceptable as is.", "proposed": null},
+  {"id": "c3", "verdict": "confusing", "comment": "Header がんばりシール over 「新しいシールをもらったよ！」 reads like a sticker category ('effort sticker: you got a new sticker'), not like the app name. Harmless for the child, but blurry. Hard to fix without dropping シール from the message.", "proposed": null},
+  {"id": "c4", "verdict": "repetitive", "comment": "The name in the task switcher and the シール tab make the app look like 'the sticker app' with the sticker tab as its main part. The tab label is a glossary term, so there is no real fix.", "proposed": null},
+  {"id": "c5", "verdict": "fine", "comment": "「」+アプリ keeps it clear despite many シール. One unrelated calque: 連続記録を続ける is a tautology (language card).", "proposed": {"text": "・毎日続けると、ボーナスのシールパックがもらえます（ノーマルからレジェンドまで）", "kana": null}},
+  {"id": "c6", "verdict": "repetitive", "comment": "The title starts with シール and the short description lists シール again right below. The name already says stickers, so use the space for the mechanism.", "proposed": {"text": "おうちのおてつだいを子どものミッションに。ポイントをためてごほうびと交換。広告なし。", "kana": null}},
+  {"id": "c7", "verdict": "fine", "comment": "「」+アプリ in the title makes the name unambiguous. The table rows about シール read as data types.", "proposed": null},
+  {"id": "c8", "verdict": "fine", "comment": "Clear.", "proposed": null},
+  {"id": "c9", "verdict": "fine", "comment": "【】 subject and 「」アプリ in the body are standard. The parenthetical explains the app well.", "proposed": null},
+  {"id": "c10", "verdict": "fine", "comment": "Clear, and the tone suits the family.", "proposed": null},
+  {"id": "c11", "verdict": "fine", "comment": "The echo with がんばり is harmless, even fitting. Not felt as pressure.", "proposed": null},
+  {"id": "c12", "verdict": "fine", "comment": "Clear.", "proposed": null},
+  {"id": "c13", "verdict": "fine", "comment": "The name is not involved; fine.", "proposed": null}
+ ],
+ "part_D": [
+  {"id": "d1", "verdict": "ok", "comment": "がんばりシール is one compound noun, so it is one unit in wakachigaki. I would never write がんばり シール. Both sentences are correct: 「がんばりシール」アプリへようこそ！ / 「がんばりシール」アプリへ ようこそ！"}
+ ],
+ "note": "Honest summary: がんばりシール is instantly understood and great for search, but it is the everyday name of a physical reward sticker, so inside an app full of シール it blurs brand and feature (c1, c3, c4) and in family speech it will mean 'a sticker'. がんばりぼし keeps the same meaning and familiarity without the clash. ほめぼし sounds like うめぼし."
+}

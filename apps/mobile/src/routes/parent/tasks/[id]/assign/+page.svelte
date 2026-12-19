@@ -7,6 +7,7 @@
   import BackHeader from '#lib/components/BackHeader.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import TaskForm from '#lib/components/TaskForm.svelte';
+  import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
   import { assignmentFromTemplate } from '#lib/templates.js';
@@ -23,7 +24,7 @@
   $effect(() => {
     api
       .get<TemplateDto>(`/v1/templates/${page.params.id}`)
-      .then((t) => (initial = assignmentFromTemplate(t, session.today, session.children.map((c) => c.id))))
+      .then((tpl) => (initial = assignmentFromTemplate(tpl, session.today, session.children.map((c) => c.id))))
       .catch((e) => (error = errorMessage(e)));
   });
 
@@ -40,11 +41,11 @@
 </script>
 
 <main class="screen">
-  <BackHeader title="Zleć zadanie" back={fresh ? '/parent/tasks' : `/parent/tasks/${page.params.id}`} />
-  {#if fresh}<p class="info-box">Zapisane w menu. Teraz wybierz, kto i kiedy.</p>{/if}
+  <BackHeader title={t('parent_tasks_assign.title')} back={fresh ? '/parent/tasks' : `/parent/tasks/${page.params.id}`} />
+  {#if fresh}<p class="info-box">{t('parent_tasks_assign.saved_info')}</p>{/if}
   {#if error}<div class="error-box">{error}</div>{/if}
   {#if initial}
-    <TaskForm {initial} submitLabel="Zleć" dateHint={null} busy={busy.on} onsubmit={save} />
+    <TaskForm {initial} submitLabel={t('parent_tasks_assign.submit_button')} dateHint={null} busy={busy.on} onsubmit={save} />
   {:else if !error}
     <BusyDuck />
   {/if}

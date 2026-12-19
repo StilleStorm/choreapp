@@ -1,0 +1,47 @@
+{
+ "item1": {
+  "options": [
+   {"id": "p1_keep", "verdict": "ok", "comment": "Name on the wrapper plus 家族ミッション = 'rodzinne misje' word for word (family missions); no promise added. Widths 7 / 8 fit."},
+   {"id": "p2", "verdict": "meaning_changed", "comment": "ミッションパック reads as 'a pack of missions' (blind reader w3), not a pack of stickers; drops 'family' and adds a claim about the contents that is not in the source."},
+   {"id": "p3", "verdict": "ok", "comment": "Tagline faithful; title does not use {app_name} (allowed), but the brand disappears from the wrapper; sense of the source line is kept."}
+  ],
+  "own_proposal_verdict": {
+   "id": "own: がんばりシール / ボーナスパック",
+   "verdict": "promise_changed",
+   "comment": "Departs fully from 'rodzinne misje' and promises a bonus; untrue for packs the child bought in the shop (packs.svelte.ts: shop purchases also use this artwork)."
+  },
+  "choice": "p1_keep",
+  "reason": "Only option that keeps the source tagline and the name; the blind naturalness readers disagree on the pair, but today's reader ranks it first and meaning does not favour any alternative. No change."
+ },
+ "item2": {
+  "options": [
+   {"id": "n1", "verdict": "ok", "comment": "True for loose stickers and for an unopened streak pack (notify.ts:230); number unmarked in Japanese. Loses only the word 'new', which is a minor shift. 届 is grade 6, text/kana pair identical word for word."},
+   {"id": "n2", "verdict": "promise_changed", "comment": "Says the sticker went into the album; false when only a streak pack was earned (stickers reach the album after opening)."},
+   {"id": "n_keep", "verdict": "ok", "comment": "Closest to the source 'masz nową naklejkę' (inherits the source's imprecision for the pack-only case)."}
+  ],
+  "choice": "n1",
+  "reason": "Meaning acceptable and avoids the overlap with the header; true in both send cases. o2 (rejected title/body repetition) is not a meaning issue; no change needed now."
+ },
+ "item3": {
+  "options": [
+   {"id": "no_change", "verdict": "ok", "comment": "Name only as heading, tagline 家族のミッション, シール in a separate clause; nothing in the source is changed."}
+  ],
+  "choice": "no_change",
+  "reason": "No change."
+ },
+ "item4": {
+  "options": [
+   {"id": "s1", "verdict": "meaning_changed", "comment": "Drops 'naklejki' from the description (source lists points, stickers, rewards). Adds the mechanism points to rewards, which is true (rewards are bought with points), but a source item is lost."},
+   {"id": "s2", "verdict": "meaning_changed", "comment": "Drops stickers and rewards from the description; クリアしてポイントをためよう addresses the child, not in source."},
+   {"id": "s_keep", "verdict": "ok", "comment": "Names all four source items (points, stickers, rewards, no ads); repetition of シール/ごほうび with the title is not an error. 40 chars."}
+  ],
+  "own_proposal_verdict": {
+   "id": "d: おうちのおてつだいを子どものミッションに。シールを集めて、ポイントはごほうびと交換。広告なし。",
+   "verdict": "ok",
+   "comment": "Covers missions at home, stickers, points, rewards, no ads; 'collect stickers' and 'exchange points for rewards' are both true. 47 chars <= 80. おてつだい allowed in store text (ja.md). Kanji limit applies to child texts only."
+  },
+  "choice": "own",
+  "reason": "Best fit: keeps every source item and adds a true mechanism. Without stickers in the description a parent loses the only explicit mention of the collectible feature: the title has シール only inside the app name, which can be read as brand, not as a feature."
+ },
+ "note": "Item 1 and item 4 decided; no item left for the arbiter."
+}

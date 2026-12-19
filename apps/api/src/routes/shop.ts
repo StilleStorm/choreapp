@@ -18,6 +18,7 @@ import {
   type RewardDto,
   type ShopDto,
 } from '@choreapp/shared';
+import { SOURCE_LOCALE } from '@choreapp/i18n';
 import { Hono } from 'hono';
 import { z } from 'zod';
 import type { AppBindings, AuthInfo, Env } from '../env.js';
@@ -26,10 +27,12 @@ import { newId } from '../lib/crypto.js';
 import { all, first, isUniqueViolation, run } from '../lib/db.js';
 import { requireCustomPacks } from '../lib/features.js';
 import { IMAGE_TYPES, MAX_ITEM_BYTES } from '../lib/files.js';
+import { KANA_LOCALE, tr } from '../lib/i18n.js';
 import { ApiError, background, badRequest, body, conflict, forbidden, notFound, query } from '../lib/http.js';
 import { itemDto, loadFamily, priceOf, type ItemRow } from '../lib/rows.js';
 import { ACTIVE_PACKS, activeItems } from '../services/catalog.js';
 import { notifyRewardChosen } from '../services/notify.js';
+import { catalogName, loadCatalogNames, localizeAlbum, localizeItems, localizePack, sortByName } from '../services/catalogNames.js';
 import { revealReasons, type NewItemRow } from '../services/rewards.js';
 import { rewardSavers } from '../services/piggy.js';
 import { balances } from '../services/stats.js';
@@ -228,6 +231,37 @@ const uploadQuery = z.object({
   availability: z.enum(['drop', 'shop', 'both']).default('drop'),
 });
 
+/**
+ * The attribution of a built-in pack in the reader's language. The catalogue (seed) stores it in
+ * Polish. Two parts of it are sentences that every language has: the Fluent Emoji packs carry the
+ * whole of `api_label.licenses_builtin_attribution`, and the avatar packs remixed from DiceBear
+ * carry `api_label.licenses_dicebear_remix` in parentheses after the author. The rest (titles,
+ * authors, licence codes) are names and stay as stored.
+ */
+function builtInAttribution(locale: string, stored: string | null): string | null {
+  if (stored === null) return null;
+  if (stored === tr(SOURCE_LOCALE, 'api_label.licenses_builtin_attribution')) return tr(locale, 'api_label.licenses_builtin_attribution');
+  return stored.replace(`(${tr(SOURCE_LOCALE, 'api_label.licenses_dicebear_remix')})`, `(${tr(locale, 'api_label.licenses_dicebear_remix')})`);
+}
+
+/** `attributionKana` only when the kana spelling differs from the standard one. */
+function kanaTwin(text: string | null, kana: string | null): { attributionKana?: string } {
+  return kana !== null && kana !== text ? { attributionKana: kana } : {};
+}
+
+/** Sources of built-in packs that are sentences: stored in Polish, every language has them. */
+const BUILT_IN_SOURCES = [
+  'api_label.licenses_builtin_source',
+  'api_label.licenses_builtin_source_illustrations',
+  'api_label.licenses_builtin_source_own',
+] as const;
+
+/** The source of a built-in pack in the reader's language; an address stays as stored. */
+function builtInSource(locale: string, stored: string): string {
+  const key = BUILT_IN_SOURCES.find((k) => tr(SOURCE_LOCALE, k) === stored);
+  return key ? tr(locale, key) : stored;
+}
+
 export const shop = new Hono<AppBindings>()
   // -------------------------------------------------------------------------
   // Shop
@@ -239,18 +273,21 @@ export const shop = new Hono<AppBindings>()
     const memberId = auth.role === 'child' ? auth.memberId : asMember ? await childOrSelf(c.env, auth, asMember) : '';
     const family = await loadFamily(c.env, auth.familyId);
     const origin = new URL(c.req.url).origin;
-    const [rewards, items, owned, b, pending] = await Promise.all([
+    const [rewards, items, owned, b, pending, names] = await Promise.all([
       all<RewardRow>(c.env.DB, 'SELECT * FROM reward WHERE family_id = ? AND active = 1 AND deleted_at IS NULL AND (one_time = 0 OR used_at IS NULL) ORDER BY cost', family.id),
       activeItems(c.env.DB, family.id),
       ownedIds(c.env, memberId),
       balances(c.env.DB, memberId),
       redemptions(c.env, family.id, "AND r.member_id = ? AND r.status = 'requested'", memberId),
+      loadCatalogNames(c.env.DB, auth.locale),
     ]);
     const forSale = items.filter((i) => priceOf(i, family) !== null);
+    const shown = localizeItems(names, await Promise.all(forSale.map(async (i) => ({ ...(await itemDto(c.env, origin, i, family)), owned: owned.has(i.id) }))));
     const dto: ShopDto = {
       balance: b.balance,
       rewards: rewards.map(rewardDto),
-      items: await Promise.all(forSale.map(async (i) => ({ ...(await itemDto(c.env, origin, i, family)), owned: owned.has(i.id) }))),
+      // The app groups the items by album in this order.
+      items: sortByName(names, shown, (i) => i.albumName ?? i.album),
       pending,
     };
     return c.json(dto);
@@ -456,13 +493,16 @@ export const shop = new Hono<AppBindings>()
       albums.set(i.album, a);
     }
     const fav = await first<{ favorite_album: string | null }>(c.env.DB, 'SELECT favorite_album FROM member WHERE id = ?', memberId);
+    // Names in the language of whoever looks (a parent may look at a child's collection).
+    const names = await loadCatalogNames(c.env.DB, auth.locale);
     const dto: CollectionDto = {
-      albums: [...albums.values()],
+      // `name` stays the album's identity (its Polish name); `title` is what to show.
+      albums: sortByName(names, [...albums.values()].map((a) => localizeAlbum(names, a)), (a) => a.title ?? a.name),
       // An album that disappeared (pack switched off, stickers deleted) is simply no favourite any more.
       favoriteAlbum: fav?.favorite_album && albums.has(fav.favorite_album) ? fav.favorite_album : null,
       // Theme avatars are free for everyone, so they are not collectibles: GET /avatars/themes lists them.
-      avatars: await Promise.all(items.filter((i) => i.kind === 'avatar' && !i.theme).map(toDto)),
-      frames: await Promise.all(items.filter((i) => i.kind === 'frame').map(toDto)),
+      avatars: localizeItems(names, await Promise.all(items.filter((i) => i.kind === 'avatar' && !i.theme).map(toDto))),
+      frames: localizeItems(names, await Promise.all(items.filter((i) => i.kind === 'frame').map(toDto))),
     };
     return c.json(dto);
   })
@@ -496,6 +536,7 @@ export const shop = new Hono<AppBindings>()
   /** Built-in theme avatars any member may wear without buying (children and adults), in theme order. */
   .get('/avatars/themes', async (c) => {
     const family = await loadFamily(c.env, c.get('auth').familyId);
+    const names = await loadCatalogNames(c.env.DB, c.get('auth').locale);
     const origin = new URL(c.req.url).origin;
     const rows = await all<ItemRow>(
       c.env.DB,
@@ -504,13 +545,13 @@ export const shop = new Hono<AppBindings>()
         ORDER BY i.sort, i.id`,
       family.id,
     );
-    const dto: ItemDto[] = await Promise.all(rows.map((r) => itemDto(c.env, origin, r, family)));
+    const dto: ItemDto[] = localizeItems(names, await Promise.all(rows.map((r) => itemDto(c.env, origin, r, family))));
     return c.json(dto);
   })
 
   /** Items the child got but has not seen yet (for the reveal animation). */
   .get('/collection/new', requireChild, async (c) => {
-    const { familyId, memberId } = c.get('auth');
+    const { familyId, memberId, locale } = c.get('auth');
     const family = await loadFamily(c.env, familyId);
     const rows = await all<ItemRow & NewItemRow>(
       c.env.DB,
@@ -523,7 +564,8 @@ export const shop = new Hono<AppBindings>()
     const dto: NewItemDto[] = await Promise.all(
       rows.map(async (r, i) => ({ ...(await itemDto(c.env, origin, r, family)), how: r.how, ...reasons[i]! })),
     );
-    return c.json(dto);
+    // Nothing new is the usual answer: no names needed then.
+    return c.json(dto.length ? localizeItems(await loadCatalogNames(c.env.DB, locale), dto) : dto);
   })
 
   /** Marks new stickers as seen (after the reveal animation). */
@@ -536,7 +578,7 @@ export const shop = new Hono<AppBindings>()
   // Packs (parent panel)
   // -------------------------------------------------------------------------
   .get('/packs', requireParent, async (c) => {
-    const familyId = c.get('auth').familyId;
+    const { familyId, locale } = c.get('auth');
     const rows = await all<PackRow & { item_count: number; albums: string | null }>(
       c.env.DB,
       `SELECT p.*, COALESCE(ps.active, p.active) AS effective_active,
@@ -550,15 +592,18 @@ export const shop = new Hono<AppBindings>()
     const dto: PackDto[] = rows.map((p) => ({
       id: p.id,
       name: p.name,
-      source: p.source,
+      source: p.family_id === null ? builtInSource(locale, p.source) : p.source,
       license: p.license,
-      attribution: p.attribution,
+      attribution: p.family_id === null ? builtInAttribution(locale, p.attribution) : p.attribution,
       builtIn: p.family_id === null,
       active: !!p.effective_active,
       itemCount: p.item_count,
       albums: p.albums ? p.albums.split(',') : [],
     }));
-    return c.json(dto);
+    const names = await loadCatalogNames(c.env.DB, locale);
+    const shown = dto.map((p) => localizePack(names, p));
+    // The family's own packs first, as in the query; each group by the shown name.
+    return c.json([...sortByName(names, shown.filter((p) => !p.builtIn), (p) => p.name), ...sortByName(names, shown.filter((p) => p.builtIn), (p) => p.name)]);
   })
 
   .post('/packs', requireParent, async (c) => {
@@ -616,7 +661,8 @@ export const shop = new Hono<AppBindings>()
     const p = await loadPack(c.env, family.id, c.req.param('id'));
     const items = await all<ItemRow>(c.env.DB, 'SELECT * FROM item WHERE pack_id = ? AND deleted_at IS NULL ORDER BY album, sort, name', p.id);
     const origin = new URL(c.req.url).origin;
-    return c.json(await Promise.all(items.map((i) => itemDto(c.env, origin, i, family))));
+    const names = p.family_id === null ? await loadCatalogNames(c.env.DB, c.get('auth').locale) : null;
+    return c.json(localizeItems(names, await Promise.all(items.map((i) => itemDto(c.env, origin, i, family)))));
   })
 
   /** One image per request; the panel uploads a batch one by one. */
@@ -694,24 +740,43 @@ export const shop = new Hono<AppBindings>()
 
   /** Sources and licences of everything the family's app shows. */
   .get('/licenses', async (c) => {
-    const familyId = c.get('auth').familyId;
-    const packs = await all<{ name: string; source: string; license: string; attribution: string | null }>(
+    const { familyId, locale } = c.get('auth');
+    const names = await loadCatalogNames(c.env.DB, locale);
+    const packs = await all<{ id: string; name: string; source: string; license: string; attribution: string | null }>(
       c.env.DB,
-      `SELECT DISTINCT p.name, p.source, p.license, p.attribution FROM pack p
+      `SELECT MIN(p.id) AS id, p.name, p.source, p.license, p.attribution FROM pack p
         WHERE p.id IN (${ACTIVE_PACKS})
            OR p.id IN (SELECT i.pack_id FROM item i JOIN member_item mi ON mi.item_id = i.id JOIN member m ON m.id = mi.member_id WHERE m.family_id = ?1)
            OR p.id IN (SELECT i.pack_id FROM item i JOIN member m ON m.avatar_item_id = i.id WHERE m.family_id = ?1)
+        GROUP BY p.name, p.source, p.license, p.attribution
         ORDER BY p.name`,
       familyId,
     );
+    const builtInKana = locale === 'ja' ? tr(KANA_LOCALE, 'api_label.licenses_builtin_pack') : '';
     const dto: LicenseDto[] = [
       {
-        pack: 'Ikonki zadań i nagród (wbudowane)',
+        pack: tr(locale, 'api_label.licenses_builtin_pack'),
+        ...(builtInKana && builtInKana !== tr(locale, 'api_label.licenses_builtin_pack') ? { packKana: builtInKana } : {}),
         source: 'https://github.com/microsoft/fluentui-emoji',
         license: 'MIT',
-        attribution: 'Fluent Emoji © Microsoft Corporation, licencja MIT',
+        attribution: tr(locale, 'api_label.licenses_builtin_attribution'),
       },
-      ...packs.map((p) => ({ pack: p.name, source: p.source, license: p.license, attribution: p.attribution })),
+      ...sortByName(
+        names,
+        packs.map((p) => ({
+          pack: catalogName(names, `pack.${p.id}`, p.name),
+          ...(names?.kana[`pack.${p.id}`] ? { packKana: names.kana[`pack.${p.id}`] } : {}),
+          source: p.id.startsWith('builtin-') ? builtInSource(locale, p.source) : p.source,
+          ...(locale === 'ja' && p.id.startsWith('builtin-') && builtInSource(KANA_LOCALE, p.source) !== builtInSource(locale, p.source)
+            ? { sourceKana: builtInSource(KANA_LOCALE, p.source) }
+            : {}),
+          license: p.license,
+          attribution: p.id.startsWith('builtin-') ? builtInAttribution(locale, p.attribution) : p.attribution,
+          // The translated part of a built-in attribution has kanji in Japanese ("DiceBearを改変"): its kana twin for a child.
+          ...(locale === 'ja' && p.id.startsWith('builtin-') ? kanaTwin(builtInAttribution(locale, p.attribution), builtInAttribution(KANA_LOCALE, p.attribution)) : {}),
+        })),
+        (p) => p.pack,
+      ),
     ];
     return c.json(dto);
   });

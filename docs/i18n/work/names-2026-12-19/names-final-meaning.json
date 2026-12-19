@@ -1,0 +1,98 @@
+{
+ "ja": {
+  "store.json/store.title": {
+   "decision": "ok",
+   "text": "がんばりシール｜ミッションとごほうび",
+   "reason": "sense, variables, glossary kept"
+  },
+  "store.json/store.short_description": {
+   "decision": "keep_current",
+   "text": "おうちのおてつだいを子どものミッションに。ポイント・シール・ごほうび。広告なし。",
+   "reason": "source lists stickers (core feature); dropping loses a source item and the candidate adds 'exchange'; repeating シール under the title is not a meaning error"
+  },
+  "store.json/store.full_description#opening": {
+   "decision": "ok",
+   "text": "「がんばりシール」アプリで、おてつだいや毎日のちょっとしたことが、家族で楽しむミッションになります。保護者がミッションを作り、子どもは自分のスマホやタブレットで「できた！」ボタンをタップ。",
+   "reason": "sense, variables, glossary kept"
+  },
+  "store.json/store.full_description#closing": {
+   "decision": "ok",
+   "text": "「がんばりシール」アプリは無料です。",
+   "reason": "sense, variables, glossary kept"
+  }
+ },
+ "da": {
+  "store.json/store.title": {
+   "decision": "ok",
+   "text": "Heltedag – sjove udfordringer",
+   "reason": "sense, variables, glossary kept"
+  },
+  "store.json/store.full_description#opening": {
+   "decision": "ok",
+   "text": "Med appen Heltedag bliver hverdagen til sjove udfordringer for hele familien.",
+   "reason": "sense, variables, glossary kept"
+  },
+  "store.json/store.full_description#closing": {
+   "decision": "ok",
+   "text": "Appen Heltedag er gratis.",
+   "reason": "sense, variables, glossary kept"
+  },
+  "api.json/email_reset.intro": {
+   "decision": "use_alt",
+   "text": "Nogen har bedt om at skifte adgangskoden til en konto i appen {app_name} (familiens udfordringer og belønninger).",
+   "reason": "card convention 'appen {app_name}' kept; sense same as pl"
+  },
+  "api.json/email_reset.reply_footer": {
+   "decision": "ok",
+   "text": "Svar på denne mail går til udvikleren af appen {app_name}.",
+   "reason": "sense, variables, glossary kept"
+  },
+  "api.json/tester_email.subject": {
+   "decision": "ok",
+   "text": "En ny version af appen {app_name} ({version}) er klar!",
+   "reason": "sense, variables, glossary kept"
+  },
+  "api.json/tester_email.intro_html": {
+   "decision": "ok",
+   "text": "Der er kommet en ny version af appen {app_name}. Tak fordi I tester med!",
+   "reason": "sense, variables, glossary kept"
+  },
+  "api.json/tester_email.intro_text": {
+   "decision": "ok",
+   "text": "Der er kommet en ny version af appen {app_name} ({version}). Tak fordi I tester med!",
+   "reason": "sense, variables, glossary kept"
+  }
+ },
+ "en": {
+  "store.json/store.title": {
+   "decision": "ok",
+   "text": "Missionaut: Stickers & Rewards",
+   "reason": "sense, variables, glossary kept"
+  },
+  "store.json/store.full_description#opening": {
+   "decision": "ok",
+   "text": "Missionaut turns the everyday things kids do into fun family missions.",
+   "reason": "sense, variables, glossary kept"
+  },
+  "store.json/store.full_description#closing": {
+   "decision": "ok",
+   "text": "Missionaut is free.",
+   "reason": "sense, variables, glossary kept"
+  },
+  "api.json/email_reset.intro": {
+   "decision": "ok",
+   "text": "Someone asked to reset the password for a {app_name} account (the family missions and rewards app).",
+   "reason": "sense, variables, glossary kept"
+  },
+  "api.json/tester_email.subject": {
+   "decision": "ok",
+   "text": "{app_name} {version} is ready!",
+   "reason": "sense, variables, glossary kept"
+  },
+  "api.json/page_delete.subtitle": {
+   "decision": "keep_current",
+   "text": "{app_name} app, {controller}",
+   "reason": "'by' asserts authorship; pl only names the data controller after a comma, legal page must stay neutral"
+  }
+ }
+}

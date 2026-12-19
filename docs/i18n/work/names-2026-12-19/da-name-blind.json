@@ -1,0 +1,156 @@
+{
+ "context": {
+  "who": "public",
+  "where": "A family app for Android (Google Play). Parents set playful missions (everyday things, routines) for children aged 5-12; the child taps a big 'done' button, the parent approves, the child earns points, swaps them for rewards the family invents, collects stickers in albums, avatars, frames, themes. No ads.",
+  "how_to_answer": "You are a native parent and an editor of family-app texts. Judge only the target-language text. The order of items and variants is random; nobody's preference is marked."
+ },
+ "part_A_names": {
+  "task": "Candidate NAMES of the app (under the home-screen icon, big heading on the welcome screen, in sentences as 'appen <name>'). For EACH: verdict natural / acceptable / odd as the name of THIS app, with reasons: what a parent understands at first sight, what a 6-year-old understands and can say, tone (playful vs duty), does it sound like an app or like an event/thing, anything it could be confused with. Rank the four.",
+  "items": [
+   {
+    "id": "a1",
+    "label": "Stjernedag"
+   },
+   {
+    "id": "a2",
+    "label": "Heltemærker"
+   },
+   {
+    "id": "a3",
+    "label": "Heltedag"
+   },
+   {
+    "id": "a4",
+    "label": "Stjernejagt"
+   }
+  ]
+ },
+ "part_B_store_titles": {
+  "task": "Google Play titles (max 30 characters) for the app named 'Heltedag'. For EACH: verdict natural / acceptable / odd, reason, does it tell a parent what the app is. Rank them. You may propose at most 2 better titles of your own (start with the name, at most 30 characters; count them).",
+  "items": [
+   {
+    "id": "t1",
+    "title": "Heltedag – familieudfordringer",
+    "chars": 30
+   },
+   {
+    "id": "t2",
+    "title": "Heltedag – sjove udfordringer",
+    "chars": 29
+   },
+   {
+    "id": "t3",
+    "title": "Heltedag – udfordringer",
+    "chars": 23
+   },
+   {
+    "id": "t4",
+    "title": "Heltedag – klistermærker",
+    "chars": 24
+   },
+   {
+    "id": "t5",
+    "title": "Heltedag – point og belønning",
+    "chars": 29
+   }
+  ]
+ },
+ "part_C_sentences": {
+  "task": "Texts of mails and web pages with the app name 'Heltedag' in place. For EACH item: verdict ok / change. Where two variants are given, say which is better (a / b / equal) and why; if neither is good, propose your own.",
+  "items": [
+   {
+    "id": "s1",
+    "where": "email reset: subject",
+    "variant_a": "[Heltedag] Kode til at skifte adgangskode"
+   },
+   {
+    "id": "s2",
+    "where": "email reset: intro",
+    "variant_a": "Nogen har bedt om at skifte adgangskoden til en konto i familieappen Heltedag med udfordringer og belønninger."
+   },
+   {
+    "id": "s3",
+    "where": "email reset: reply footer",
+    "variant_a": "Svar på denne mail går til udvikleren af appen Heltedag.",
+    "variant_b": "Udvikleren af appen Heltedag modtager svar på denne mail."
+   },
+   {
+    "id": "s4",
+    "where": "page common: html title",
+    "variant_a": "Privatlivspolitik – Heltedag"
+   },
+   {
+    "id": "s5",
+    "where": "page privacy: title",
+    "variant_a": "Privatlivspolitik for appen Heltedag"
+   },
+   {
+    "id": "s6",
+    "where": "page delete: title",
+    "variant_a": "Sådan sletter du din konto i appen Heltedag"
+   },
+   {
+    "id": "s7",
+    "where": "page delete: subtitle",
+    "variant_a": "Stille Storm Studio – appen Heltedag",
+    "variant_b": "Appen Heltedag, Stille Storm Studio"
+   },
+   {
+    "id": "s8",
+    "where": "tester email: subject",
+    "variant_a": "En ny version af appen Heltedag (1.0.28) er klar!",
+    "variant_b": "Den nye version 1.0.28 af appen Heltedag venter allerede på jer"
+   },
+   {
+    "id": "s9",
+    "where": "tester email: intro html",
+    "variant_a": "Der er kommet en ny version af appen Heltedag. Tak fordi I tester med!",
+    "variant_b": "En ny version af appen Heltedag er kommet. Tak fordi I tester med!"
+   },
+   {
+    "id": "s10",
+    "where": "tester email: intro text",
+    "variant_a": "Version 1.0.28 af appen Heltedag er kommet. Tak fordi I tester med!",
+    "variant_b": "Der er kommet en ny version af appen Heltedag (1.0.28). Tak fordi I tester med!"
+   },
+   {
+    "id": "s11",
+    "where": "tester email: kids intro",
+    "variant_a": "Google Play tillader ikke at børn (Google-konti for personer under 18 år) deltager i test. Mens testen står på, kan barnet bruge appen Heltedag på en af to måder:"
+   },
+   {
+    "id": "s12",
+    "where": "tester email: kids after launch",
+    "variant_a": "Efter lanceringen kan appen Heltedag også hentes fra Google Play på børns telefoner."
+   },
+   {
+    "id": "s13",
+    "where": "tester email: footer unsubscribe",
+    "variant_a": "I er på testerlisten for appen Heltedag og får derfor denne mail. Vil I ikke teste mere? Svar »afmeld«."
+   }
+  ]
+ },
+ "part_D_store_description": {
+  "task": "First and last sentence of the Google Play description. Verdict ok / change + reason.",
+  "items": [
+   {
+    "id": "d1",
+    "text": "Med appen Heltedag bliver hverdagen til sjove udfordringer for hele familien."
+   },
+   {
+    "id": "d2",
+    "text": "Appen Heltedag er gratis."
+   }
+  ]
+ },
+ "part_E_proximity": {
+  "task": "On the App Store in Denmark there is an app called 'DayHero', a day-structure / routine planner for children (pictogram schedules). As a Danish parent: how close is each name in part A to 'DayHero' (none / faint / noticeable / confusing)? Would you mix the two up when searching or talking about them? One comment per name; only 'noticeable' or worse needs detail.",
+  "items": [
+   {
+    "id": "e1",
+    "answer_for": "all four names of part A"
+   }
+  ]
+ },
+ "output": "Write JSON to docs/i18n/work/names-2026-12-19/da-name-naturalness.json: one array per part with {\"id\",\"verdict\",\"comment\"} (part B also \"tells_what_app_is\"; part C also \"better\": \"a\"/\"b\"/\"equal\"/null and \"proposed\": null or text), plus \"ranking_B\", \"own_titles\":[{\"title\",\"chars\",\"comment\"}], \"note\". Comments in English."
+}

@@ -1,0 +1,385 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "de": "Mission",
+  "de_status": "approved",
+  "de_avoid": [
+   "Aufgabe (als Hauptbegriff)",
+   "Pflicht",
+   "Hausarbeit",
+   "Auftrag",
+   "Job"
+  ],
+  "note_de": "Hauptbegriff wie der App-Name; Plural Missionen"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "de": "Mission",
+  "de_status": "approved",
+  "note_de": "identisch mit task"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "de": "Geschafft!",
+  "de_status": "approved",
+  "de_avoid": [
+   "Erledigt!",
+   "Gemacht!",
+   "Fertig!"
+  ],
+  "note_de": "eine Form ohne Genus; Stolz-Ausruf; 'erledigt' klingt nach Pflichten"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "de": "bestätigen",
+  "de_status": "approved",
+  "de_avoid": [
+   "genehmigen",
+   "akzeptieren",
+   "freigeben"
+  ],
+  "note_de": "Button: Bestätigen; bewusst anders als pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "de": "zurückschicken",
+  "de_status": "approved",
+  "de_avoid": [
+   "ablehnen",
+   "zurückweisen",
+   "abweisen"
+  ],
+  "note_de": "sanft, ohne Strafe; Button: Zurückschicken; Kind sieht z. B. 'Noch mal versuchen'"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "de": "Punkte",
+  "de_status": "approved",
+  "de_avoid": [
+   "Münzen",
+   "Geld"
+  ],
+  "note_de": "Singular Punkt; Abkürzung Pkt. ('50 Pkt.'); keine echte Währung"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "de": "Sticker",
+  "de_status": "approved",
+  "de_avoid": [
+   "Aufkleber (als Hauptbegriff)",
+   "Pickerl",
+   "Klebebild",
+   "Stickerchen"
+  ],
+  "note_de": "der Sticker, Plural die Sticker"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "de": "Album",
+  "de_status": "approved",
+  "de_avoid": [
+   "Heft",
+   "Buch"
+  ],
+  "note_de": "Stickeralbum (zusammengeschrieben); Plural Alben"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "de": "Päckchen",
+  "de_status": "approved",
+  "de_avoid": [
+   "Tüte",
+   "Booster",
+   "Paket",
+   "Sackerl"
+  ],
+  "note_de": "Stickerpäckchen; überall in DE/AT/CH verständlich; Tüte/Sackerl regional, Booster = Sammelkarten-Jargon"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "de": "Sparschwein",
+  "de_status": "approved",
+  "de_avoid": [
+   "Spardose",
+   "Sparkonto"
+  ],
+  "note_de": "am Ende 'knacken' oder 'öffnen', nicht 'schlachten'"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "de": "Belohnung",
+  "de_status": "approved",
+  "de_avoid": [
+   "Preis",
+   "Prämie (außer Platznot)",
+   "Gewinn"
+  ],
+  "note_de": "Plural Belohnungen (11 Zeichen – Tab max 10 prüfen)"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "de": "Shop",
+  "de_status": "approved",
+  "de_avoid": [
+   "Laden",
+   "Geschäft",
+   "Kaufladen",
+   "Store",
+   "Lädchen"
+  ],
+  "note_de": "nur Punkte, nie echtes Geld"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "de": "Serie",
+  "de_status": "approved",
+  "de_avoid": [
+   "Streak",
+   "Strähne",
+   "Wiederholung"
+  ],
+  "note_de": "Tage in Folge; wie Duolingo DE ('Serie', 'Serienschutz'); NICHT für schedule"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "de": "Bonus",
+  "de_status": "approved",
+  "de_avoid": [
+   "Prämie",
+   "Extra"
+  ],
+  "note_de": "Plural Boni vermeiden – 'Bonuspunkte' o. Ä."
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "de": "Design",
+  "de_status": "approved",
+  "de_avoid": [
+   "Motiv",
+   "Thema",
+   "Theme",
+   "Skin"
+  ],
+  "note_de": "wie Android DE ('Dunkles Design'); 25 Designs"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "de": "Avatar",
+  "de_status": "approved",
+  "de_avoid": [
+   "Profilbild (außer im Sinne Foto)"
+  ],
+  "note_de": "der Avatar"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "de": "Rahmen",
+  "de_status": "approved",
+  "de_avoid": [
+   "Umrandung",
+   "Bilderrahmen"
+  ],
+  "note_de": "Avatar-Rahmen"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "de": "gewöhnlich",
+  "de_status": "approved",
+  "de_avoid": [
+   "normal",
+   "häufig",
+   "standard"
+  ],
+  "note_de": "wie in Spielen: gewöhnlich / selten / legendär; Adjektiv an Genus anpassen (gewöhnlicher Sticker)"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "de": "selten",
+  "de_status": "approved",
+  "de_avoid": [
+   "rar"
+  ],
+  "note_de": "seltener Sticker"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "de": "legendär",
+  "de_status": "approved",
+  "de_avoid": [
+   "episch",
+   "sagenhaft"
+  ],
+  "note_de": "legendärer Sticker"
+ },
+ "family": {
+  "pl": "rodzina",
+  "de": "Familie",
+  "de_status": "approved",
+  "note_de": "'Name der Familie', nie 'Familienname' (= Nachname)"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "de": "Zuhause",
+  "de_status": "approved",
+  "de_avoid": [
+   "Haushalt",
+   "Heim",
+   "Haus",
+   "Wohnung"
+  ],
+  "note_de": "das Zuhause, Plural unverändert ('zwei Zuhause'); Kind: 'bei Mama', 'bei Papa'; 'Haushalt' klingt nach Hausarbeit"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "de": "Elternteil / Eltern",
+  "de_status": "approved",
+  "de_avoid": [
+   "Erziehungsberechtigter (außer Rechtstexte)"
+  ],
+  "note_de": "'Elternteil' nur in Einstellungen/Rechtstexten; sonst 'Eltern', im Kindertext 'Mama oder Papa', 'deine Eltern'"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "de": "Erwachsene",
+  "de_status": "approved",
+  "de_avoid": [
+   "Erziehungsberechtigte",
+   "Großer"
+  ],
+  "note_de": "möglichst Plural 'Erwachsene' (genderneutral); im Kindertext auch 'Mama, Papa oder andere Erwachsene'"
+ },
+ "child": {
+  "pl": "dziecko",
+  "de": "Kind",
+  "de_status": "approved",
+  "de_avoid": [
+   "Kid",
+   "Nachwuchs",
+   "Sprössling"
+  ],
+  "note_de": "Plural Kinder"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "de": "Heute",
+  "de_status": "approved",
+  "de_avoid": [
+   "Tagesübersicht"
+  ],
+  "note_de": "Tab/Hauptbildschirm"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "de": "Code",
+  "de_status": "approved",
+  "de_avoid": [
+   "PIN",
+   "Passwort",
+   "Einladungscode (außer Platz reicht und Klarheit nötig)"
+  ],
+  "note_de": "6-stelliger Code oder QR-Code"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "de": "Gerät",
+  "de_status": "approved",
+  "de_avoid": [
+   "Device",
+   "Apparat"
+  ],
+  "note_de": "im Kindertext auch 'Handy'/'Tablet'"
+ },
+ "profile": {
+  "pl": "profil",
+  "de": "Profil",
+  "de_status": "approved",
+  "de_avoid": [
+   "Konto (anderer Begriff)"
+  ]
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "de": "Sammlung",
+  "de_status": "approved",
+  "de_avoid": [
+   "Kollektion"
+  ]
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "de": "anrechnen",
+  "de_status": "approved",
+  "de_avoid": [
+   "bestätigen",
+   "zählen",
+   "bestehen",
+   "gelten lassen"
+  ],
+  "note_de": "verspätete Meldung annehmen – BEWUSST anders als approve; Button: Anrechnen, 'Für {points} Pkt. anrechnen'"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "de": "Missionen",
+  "de_status": "approved",
+  "de_avoid": [
+   "Menü",
+   "Vorlagen (als Tab-Name)",
+   "Katalog"
+  ],
+  "note_de": "Eltern-Tab mit Missionsvorlagen"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "de": "Wiederholung",
+  "de_status": "approved",
+  "de_avoid": [
+   "Serie",
+   "Zeitplan (als Hauptbegriff)",
+   "Plan"
+  ],
+  "note_de": "wiederkehrende Zuweisung; 'Wiederholung beenden', 'aktive Wiederholungen' – NICHT streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "de": "Schild",
+  "de_status": "approved",
+  "de_avoid": [
+   "Schutz",
+   "Schutzschild (außer Platz reicht)"
+  ],
+  "note_de": "der Schild (maskulin! das Schild = Verkehrsschild)"
+ },
+ "_forbidden": [
+  "\\bpflichten?\\b",
+  "haushaltspflicht",
+  "\\bhausarbeit(en)?\\b",
+  "haushaltsarbeit",
+  "haushaltsaufgabe",
+  "hausaufgabe",
+  "\\bämtli",
+  "\\bhausdienst",
+  "\\bputzplan",
+  "\\bhaushaltsdienst"
+ ]
+}

@@ -5,6 +5,7 @@
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { capitalize, dayMonth, weekdayName } from '#lib/format.js';
+  import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
 
@@ -30,8 +31,8 @@
 <main class="screen">
   <header class="screen-header">
     <div>
-      <h1>Tydzień</h1>
-      <p class="sub">Co czeka w kolejnych dniach</p>
+      <h1>{t('child_week.title')}</h1>
+      <p class="sub">{t('child_week.subtitle')}</p>
     </div>
   </header>
   {#if error}<div class="error-box">{error}</div>{/if}
@@ -40,17 +41,23 @@
     {#each days as d (d)}
       {@const items = itemsOn(d)}
       <section class="day">
-        <h2 class="day-title"><span class="wd">{capitalize(weekdayName(d))}</span> <span class="muted">{dayMonth(d)}</span></h2>
+        <!-- The order of weekday and date comes from the dictionary; both values are Intl output, no user text. -->
+        <h2 class="day-title">
+          {@html t('child_week.day_title', {
+            weekday: `<span class="wd">${capitalize(weekdayName(d))}</span>`,
+            date: `<span class="muted">${dayMonth(d)}</span>`,
+          })}
+        </h2>
         {#if items.length === 0}
-          <p class="muted small free">Wolne!</p>
+          <p class="muted small free">{t('child_week.free_day')}</p>
         {:else}
           <div class="list">
             {#each items as item (item.occurrenceId)}
               <div class="row">
                 <TaskIcon icon={item.icon} size={36} />
                 <span class="grow title">{item.title}</span>
-                {#if item.dueTime}<span class="muted small">do {item.dueTime}</span>{/if}
-                <span class="badge accent">+{item.points}</span>
+                {#if item.dueTime}<span class="muted small">{t('child_week.due_time', { time: item.dueTime })}</span>{/if}
+                <span class="badge accent">{t('child_week.points_badge', { points: item.points })}</span>
               </div>
             {/each}
           </div>

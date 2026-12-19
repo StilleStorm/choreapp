@@ -1,0 +1,24 @@
+{
+ "parent_today.move_to_today_button": {
+  "file": "routes-parent-child",
+  "pl": "Przenieś na dziś",
+  "where": "Late submission card, main button",
+  "max": 20,
+  "translator": "Pour aujourd’hui",
+  "naturalness": null,
+  "naturalness_reason": null,
+  "meaning_text": "Mettre à aujourd’hui",
+  "meaning_reason": "pl „Przenieś na dziś” (czasownik); „Pour aujourd’hui” gubi akcję, a podpowiedź obok mówi „déplacez-la à aujourd’hui”; „Déplacer à aujourd’hui” = 22 > max 20. Arbiter: podnieść max albo wybrać krótszy czasownik"
+ },
+ "tester_email.signoff": {
+  "file": "api",
+  "pl": "Ściskamy całą rodzinkę!",
+  "where": "Email to testers (Google Play): farewell line before the studio signature (HTML and text)",
+  "max": null,
+  "translator": "Bises à toute la famille !",
+  "naturalness": "Belle journée à toute la famille !",
+  "naturalness_reason": "« Bises » trop familier avec vouvoiement",
+  "meaning_text": "Amicalement à toute la famille !",
+  "meaning_reason": "pl « Ściskamy » = on vous serre dans nos bras (chaleur); « Belle journée » perd l’affection, « Bises » peut sembler familier pour un mail public. Compromis possible: « Amicalement à toute la famille ! »"
+ }
+}

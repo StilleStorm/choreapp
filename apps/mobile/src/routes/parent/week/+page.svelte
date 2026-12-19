@@ -10,6 +10,7 @@
   import StateBadge, { shownState } from '#lib/components/StateBadge.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import { dayMonth, longDate, weekdayShort } from '#lib/format.js';
+  import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
 
@@ -61,11 +62,11 @@
 
 <main class="screen">
   <header class="screen-header">
-    <h1>Tydzień</h1>
+    <h1>{t('parent_week.title')}</h1>
     <div class="inline nav">
-      <button class="icon-btn" aria-label="Poprzedni tydzień" onclick={() => (start = addDays(start, -7))}><Icon name="back" /></button>
+      <button class="icon-btn" aria-label={t('parent_week.prev_week_aria')} onclick={() => (start = addDays(start, -7))}><Icon name="back" /></button>
       <button class="btn small" onclick={() => (start = startOfIsoWeek(session.today))}>{dayMonth(start)}</button>
-      <button class="icon-btn" aria-label="Następny tydzień" onclick={() => (start = addDays(start, 7))}><Icon name="chevron" /></button>
+      <button class="icon-btn" aria-label={t('parent_week.next_week_aria')} onclick={() => (start = addDays(start, 7))}><Icon name="chevron" /></button>
     </div>
   </header>
 
@@ -73,7 +74,7 @@
 
   {#if week}
     {#if week.rows.length === 0}
-      <p class="empty card">Dodaj dzieci w Ustawieniach, żeby zobaczyć tydzień.</p>
+      <p class="empty card">{t('parent_week.no_children')}</p>
     {:else}
       <div class="card grid-card">
         <table class="grid">
@@ -102,7 +103,7 @@
                         class:has-overdue={c.overdue > 0}
                         class:has-waiting={c.waiting > 0 && c.overdue === 0}
                         onclick={() => openDay(row.memberId, c.date)}
-                        aria-label="{m?.name}, {longDate(c.date)}: zrobione {c.done} z {total(c)}"
+                        aria-label={t('parent_week.cell_aria', { name: m?.name ?? '', date: longDate(c.date), done: c.done, total: total(c) })}
                       >
                         {c.done}/{total(c)}
                       </button>
@@ -117,9 +118,9 @@
         </table>
       </div>
       <div class="legend small muted">
-        <span><i class="sw done"></i> wszystko zrobione</span>
-        <span><i class="sw waiting"></i> czeka na sprawdzenie</span>
-        <span><i class="sw overdue"></i> zaległe</span>
+        <span><i class="sw done"></i> {t('parent_week.legend_all_done')}</span>
+        <span><i class="sw waiting"></i> {t('parent_week.legend_waiting')}</span>
+        <span><i class="sw overdue"></i> {t('parent_week.legend_overdue')}</span>
       </div>
     {/if}
   {:else if !error}
@@ -127,7 +128,7 @@
   {/if}
 </main>
 
-<Sheet bind:open={dayOpen} title="{session.member(dayMember)?.name}: {longDate(dayDate)}">
+<Sheet bind:open={dayOpen} title={t('parent_week.day_sheet_title', { name: session.member(dayMember)?.name ?? '', date: longDate(dayDate) })}>
   <div class="list">
     {#each dayItems as item (item.occurrenceId)}
       {@const ch = item.children[0]}
@@ -144,7 +145,7 @@
         {#if ch}<StateBadge state={shownState(ch.state, item.addedLate)} />{/if}
       </button>
     {:else}
-      <p class="empty">Brak zadań.</p>
+      <p class="empty">{t('parent_week.day_sheet_empty')}</p>
     {/each}
   </div>
 </Sheet>

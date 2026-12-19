@@ -1,0 +1,412 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "nb": "oppdrag",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "oppgave (som hovedterm)",
+   "gjøremål",
+   "plikt",
+   "jobb",
+   "lekse"
+  ],
+  "note_nb": "hovedterm, som appnavnet; et oppdrag, flere oppdrag, oppdraget; «fullføre/klare et oppdrag»"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "nb": "oppdrag",
+  "nb_status": "approved",
+  "note_nb": "samme som task; ingen egen form"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "nb": "Klarte det!",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "Jeg gjorde det!",
+   "Gjort!",
+   "Ferdig!",
+   "Jeg klarte det! (15 > max 12)"
+  ],
+  "note_nb": "én kjønnsnøytral form; stolthetsrop; max 12 (11 tegn)"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "nb": "godkjenne",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "godta (reservert for pass_late)",
+   "bekrefte",
+   "akseptere"
+  ],
+  "note_nb": "knapp «Godkjenn», status «Godkjent»; BEVISST ulikt pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "nb": "sende tilbake",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "avvise",
+   "nekte",
+   "underkjenne",
+   "stryke"
+  ],
+  "note_nb": "mildt, uten straff; knapp «Send tilbake», status «Sendt tilbake» (13 ≤ 14); barnet ser «Prøv igjen»"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "nb": "poeng",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "mynter",
+   "penger",
+   "kreditter",
+   "pkt",
+   "pts"
+  ],
+  "note_nb": "samme form i entall og flertall (1 poeng, 50 poeng); helst fullt ord; «p» bare når max tvinger; «tjene/få poeng»; aldri ekte penger"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "nb": "klistremerke",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "sticker",
+   "stickers",
+   "klistermerke",
+   "klistermærke (da)",
+   "klistermärke (sv)",
+   "bilde"
+  ],
+  "note_nb": "et klistremerke, flere klistremerker; sammensetninger: klistremerkealbum, klistremerkepakke; segmentknapp max 12 → «Merker» hvis max ikke økes"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "nb": "album",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "bok",
+   "perm",
+   "hefte"
+  ],
+  "note_nb": "klistremerkealbum; et album, flere album, albumet"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "nb": "pakke",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "booster",
+   "pose",
+   "eske",
+   "pakk"
+  ],
+  "note_nb": "klistremerkepakke; «Åpne pakken din!»; belønning for rekke, aldri kjøpt"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "nb": "sparegris",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "sparebøsse",
+   "sparekonto",
+   "bank"
+  ],
+  "note_nb": "«legge i sparegrisen»; til slutt «tømme/åpne sparegrisen» («knuse» bare i lek)"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "nb": "premie",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "belønning (som hovedterm)",
+   "gave",
+   "pris",
+   "bonus"
+  ],
+  "note_nb": "familiens egne premier, kjøpt for poeng; fane «Premier» (7)"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "nb": "butikk",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "sjappe",
+   "kiosk",
+   "handel",
+   "shop"
+  ],
+  "note_nb": "bytte poeng mot premier og klistremerker; aldri ekte penger; «velge», ikke «kjøpe» i butikktekster der mulig"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "nb": "rekke",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "serie",
+   "streak",
+   "strike",
+   "stripe"
+  ],
+  "note_nb": "dager på rad; «7 dager på rad», «rekken din»; IKKE schedule"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "nb": "bonus",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "premie (= reward)",
+   "ekstra (som substantiv)"
+  ],
+  "note_nb": "bonusen, bonuser; «bonuspoeng»"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "nb": "tema",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "motiv",
+   "utseende",
+   "skin",
+   "drakt"
+  ],
+  "note_nb": "som Android nb («Mørkt tema»); et tema, flere temaer"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "nb": "avatar",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "profilbilde (bare om bilde)",
+   "figur"
+  ],
+  "note_nb": "avataren, avatarer"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "nb": "ramme",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "kant",
+   "border"
+  ],
+  "note_nb": "pyntet ramme rundt avataren; i katalog «Ramme: …»"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "nb": "vanlig",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "alminnelig",
+   "vanlige (feil kjønn)"
+  ],
+  "note_nb": "vanlig/vanlig/vanlige – bøyes etter substantivet"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "nb": "sjelden",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "rar (= merkelig!)",
+   "uvanlig"
+  ],
+  "note_nb": "sjelden/sjeldent/sjeldne"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "nb": "legendarisk",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "legendær"
+  ],
+  "note_nb": "legendarisk/legendarisk/legendariske"
+ },
+ "family": {
+  "pl": "rodzina",
+  "nb": "familie",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "hushold",
+   "husstand"
+  ],
+  "note_nb": "familien; «familiens navn» (ikke «familienavn» = etternavn)"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "nb": "hjem",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "heim (nynorsk-preg)",
+   "hus",
+   "husstand",
+   "hjemmet (for formelt)"
+  ],
+  "note_nb": "barnet kan høre til flere hjem; «hos mamma», «hos pappa»; butikk: «familier med to hjem»"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "nb": "forelder",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "mor/far (i barnetekster)",
+   "foresatt (bare i juridiske tekster)"
+  ],
+  "note_nb": "en forelder, foreldre, foreldrene; til barnet heller «mamma eller pappa»"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "nb": "voksen",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "adult",
+   "myndig person"
+  ],
+  "note_nb": "«en voksen», «de voksne i familien»; naturlig også til barn – ingen egen grown-up-form"
+ },
+ "child": {
+  "pl": "dziecko",
+  "nb": "barn",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "unge",
+   "kid",
+   "gutt/jente (generisk)"
+  ],
+  "note_nb": "et barn, flere barn, barnet; «barnets telefon»"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "nb": "I dag",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "Idag",
+   "Dagens"
+  ],
+  "note_nb": "fane og skjerm; to ord, stor I bare først i etikett"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "nb": "kode",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "passord",
+   "pin (om invitasjonskode)"
+  ],
+  "note_nb": "«6-sifret kode», «QR-kode»; knapp «Kode fra en voksen»"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "nb": "enhet",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "apparat",
+   "dings",
+   "device"
+  ],
+  "note_nb": "i foreldretekster; til barnet «telefon» eller «nettbrett»"
+ },
+ "profile": {
+  "pl": "profil",
+  "nb": "profil",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "konto (annet begrep)"
+  ],
+  "note_nb": "profilen"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "nb": "samling",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "kolleksjon"
+  ],
+  "note_nb": "«samlingen din»"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "nb": "godta",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "godkjenne (reservert for approve)",
+   "bestått",
+   "telle med",
+   "godskrive"
+  ],
+  "note_nb": "godta innsending etter fristen: «Godta for {points} poeng», «Godtatt!»; BEVISST annet ord enn approve"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "nb": "Oppdrag",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "Meny",
+   "Maler",
+   "Liste"
+  ],
+  "note_nb": "foreldrefanen med oppdragsmaler; samme ord som appnavnet"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "nb": "gjentakelse",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "serie",
+   "rekke (= streak)",
+   "plan"
+  ],
+  "note_nb": "oppdrag som gjentas; «Gjentas hver uke», «Stopp gjentakelsen»; IKKE streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "nb": "skjold",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "vern",
+   "beskyttelse"
+  ],
+  "note_nb": "skjoldet; «Skjoldet reddet rekken din!»"
+ },
+ "_forbidden": [
+  "\\bgjøremål",
+  "\\bhusarbeid",
+  "\\bhusstell",
+  "\\bhus(holdnings)?oppgave",
+  "\\bhjemmeoppgave",
+  "\\barbeidsoppgave",
+  "\\bhusplikt",
+  "\\bplikt(er|ene|en)?\\b",
+  "\\blekse(r|ne|n)?\\b",
+  "\\bstreaks?\\b",
+  "\\bstickers?\\b",
+  "\\bboosters?\\b",
+  "\\bklisterm[æä]rk",
+  "\\bopgave",
+  "\\buppdrag",
+  "\\bindstilling",
+  "\\binställning",
+  "\\b(mig|dig|hvad|efter|och|inte|också)\\b",
+  "\\b(ikkje|kva|berre|eg)\\b"
+ ]
+}

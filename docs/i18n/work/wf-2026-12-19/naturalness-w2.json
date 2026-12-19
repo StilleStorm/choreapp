@@ -1,0 +1,45 @@
+{
+  "sk": {
+    "item_1": {
+      "verdict": "ok",
+      "reason": "Natural chip wording, clear for a child; names after the colon stay nominative and it works with one or two names. Two-parent line is 29 chars, which fits. Reject the alternative 'Skontroluje: {parent}': with two names the singular verb is wrong (it would need 'Skontrolujú'), so it cannot work with both counts."
+    }
+  },
+  "da": {
+    "item_1": {
+      "verdict": "ok",
+      "reason": "Idiomatic Danish ('skal tjekkes af'), and 'tjekke' is everyday kid vocabulary. Name after 'af' is uninflected, fine with one or two names. Two-parent line is 26 chars. The alternative 'Venter på {parent}' (20 chars, same as nb/sv) is also correct and a bit warmer, but this is only taste, so no change needed."
+    }
+  },
+  "cs": {
+    "item_1": {
+      "verdict": "ok",
+      "reason": "Nominative after the colon is correct. Two-parent line is 29 chars."
+    }
+  },
+  "lt": {
+    "item_1": {
+      "verdict": "change",
+      "proposed": "Laukia patikros: {parent}",
+      "reason": "Grammar is fine (nominative subject of 'patikrins'), but the two-parent line is 36 chars ('Laukia, kol patikrins: Mama ir Tėtis') and will wrap in the 280 px bold chip. 'Laukia patikros: Mama ir Tėtis' is 30 chars, matches the status-chip pattern in the lt card ('Laukia patikros'), and the names stay nominative after the colon."
+    }
+  },
+  "fi": {
+    "item_1": {
+      "verdict": "ok",
+      "reason": "Nominative after the colon, no suffix on the variable, as the fi card requires. Two-parent line is 32 chars, a little over the target but not clearly too long. Check it on the emulator."
+    }
+  },
+  "nb": {
+    "item_1": {
+      "verdict": "ok",
+      "reason": "Names after 'på' are uninflected in Norwegian, so this is correct. Two-parent line is 24 chars."
+    }
+  },
+  "sv": {
+    "item_1": {
+      "verdict": "ok",
+      "reason": "Names after 'på' are uninflected in Swedish, so this is correct. Two-parent line is 25 chars."
+    }
+  }
+}

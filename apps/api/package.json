@@ -4,20 +4,21 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
+    "dev": "pnpm --filter @choreapp/i18n build && wrangler dev",
+    "deploy": "pnpm --filter @choreapp/i18n build && wrangler deploy",
     "db:migrate:local": "wrangler d1 migrations apply choreapp --local",
     "db:migrate:remote": "wrangler d1 migrations apply choreapp --remote",
     "db:seed:local": "wrangler d1 execute choreapp --local --file=seed/builtin.sql",
     "db:seed:remote": "wrangler d1 execute choreapp --remote --file=seed/builtin.sql",
-    "deploy:staging": "wrangler deploy --env staging",
+    "deploy:staging": "pnpm --filter @choreapp/i18n build && wrangler deploy --env staging",
     "db:migrate:staging": "wrangler d1 migrations apply choreapp-staging --env staging --remote",
     "db:seed:staging": "wrangler d1 execute choreapp-staging --env staging --remote --file=seed/builtin.sql",
-    "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "test": "pnpm --filter @choreapp/i18n build && vitest run",
+    "typecheck": "pnpm --filter @choreapp/i18n build && tsc --noEmit"
   },
   "dependencies": {
     "@choreapp/core": "workspace:*",
+    "@choreapp/i18n": "workspace:*",
     "@choreapp/shared": "workspace:*",
     "hono": "^4.13.21",
     "zod": "^4.6.7"

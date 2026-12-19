@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../i18n.svelte.js';
   import { squareWebp } from '../image.js';
   import Avatar from './Avatar.svelte';
   import Icon from './Icon.svelte';
@@ -23,19 +24,19 @@
       if (preview) URL.revokeObjectURL(preview);
       preview = URL.createObjectURL(blob);
     } catch {
-      error = 'Nie udało się wczytać tego zdjęcia.';
+      error = t('avatar_picker.load_error');
     }
   }
 </script>
 
 <div class="picker">
-  <button type="button" class="avatar-btn" onclick={() => input?.click()} aria-label="Wybierz zdjęcie">
+  <button type="button" class="avatar-btn" onclick={() => input?.click()} aria-label={t('avatar_picker.choose_photo_aria')}>
     <Avatar {name} url={preview ?? currentUrl} {size} />
     <span class="cam"><Icon name="camera" size={18} /></span>
   </button>
   <input bind:this={input} type="file" accept="image/*" hidden onchange={picked} />
   <button type="button" class="btn ghost small" onclick={() => input?.click()}>
-    {preview || currentUrl ? 'Zmień zdjęcie' : 'Dodaj zdjęcie'}
+    {preview || currentUrl ? t('avatar_picker.change_photo') : t('avatar_picker.add_photo')}
   </button>
   {#if error}<p class="error-box">{error}</p>{/if}
 </div>

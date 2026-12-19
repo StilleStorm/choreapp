@@ -4,12 +4,14 @@
   import { page as route } from '$app/state';
   import { albumPages, bookTone, coverItem, pageRange, percent, perPage, tilt, toGoText, type AlbumFilter, type Slot, type Tone } from '#lib/album.js';
   import { api } from '#lib/api.js';
+  import { albumTitle, itemName } from '#lib/catalogNames.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
-  import { RARITY_LABEL } from '#lib/rarity.js';
+  import { rarityLabel } from '#lib/rarity.js';
 
   type Item = AlbumDto['items'][number];
 
@@ -248,20 +250,20 @@
     <div class="frame">
       {#if i.owned}
         <span class="stk" style:--tilt="{tilt(s.no)}deg">
-          <img src={i.imageUrl} alt={i.name} decoding="async" draggable="false" />
+          <img src={i.imageUrl} alt={itemName(i)} decoding="async" draggable="false" />
           {#if i.rarity === 'legendary'}<span class="holo"></span>{/if}
           <span class="no" aria-hidden="true">{s.no}</span>
-          {#if i.isNew}<span class="new-badge">Nowa!</span>{/if}
+          {#if i.isNew}<span class="new-badge">{t('child_album.new_badge')}</span>{/if}
         </span>
       {:else}
         <span class="no" aria-hidden="true">{s.no}</span>
-        <span class="sil" role="img" aria-label="Naklejka {s.no}: jeszcze nie masz" style:--src={`url("${i.imageUrl}")`}></span>
+        <span class="sil" role="img" aria-label={t('child_album.missing_slot_aria', { number: s.no })} style:--src={`url("${i.imageUrl}")`}></span>
         <span class="qm" aria-hidden="true">?</span>
       {/if}
     </div>
     <div class="nm">
-      {i.owned ? i.name : '???'}
-      {#if i.rarity !== 'common'}<span class="chip-r {i.rarity}">{RARITY_LABEL[i.rarity]}</span>{/if}
+      {i.owned ? itemName(i) : t('child_album.unknown_name')}
+      {#if i.rarity !== 'common'}<span class="chip-r {i.rarity}">{rarityLabel(i.rarity)}</span>{/if}
     </div>
   </div>
 {/snippet}
@@ -269,13 +271,13 @@
 {#snippet leaf(p: number, under: boolean)}
   {@const slots = pages[p] ?? []}
   <div class="leaf card">
-    <div class="lf-head"><b>{album?.name}</b><span>{pageRange(slots)}</span></div>
+    <div class="lf-head"><b>{album ? albumTitle(album) : ''}</b><span>{pageRange(slots)}</span></div>
     {#if slots.length}
       <div class="slots" class:n6={per === 6}>
         {#each slots as s (s.no)}{@render slot(s)}{/each}
       </div>
     {:else}
-      <p class="muted nothing">{filter === 'missing' ? 'Masz już wszystkie naklejki!' : 'Tu jeszcze nic nie ma.'}</p>
+      <p class="muted nothing">{t(filter === 'missing' ? 'child_album.all_owned' : 'child_album.nothing_here')}</p>
     {/if}
     <div class="lf-foot" aria-hidden="true">— {p + 1} —</div>
     {#if under}<span class="shade under" bind:this={shadeUnderEl}></span>{/if}
@@ -283,13 +285,13 @@
 {/snippet}
 
 <main class="screen">
-  <BackHeader title={album?.name ?? 'Album'} back="/child/profile">
+  <BackHeader title={album ? albumTitle(album) : t('child_album.fallback_title')} back="/child/profile">
     {#snippet action()}
       {#if album}
         <button
           class="fav-star"
           aria-pressed={favorite}
-          aria-label={favorite ? 'Mój ulubiony album' : 'Ustaw jako ulubiony album'}
+          aria-label={t(favorite ? 'child_album.favorite_on_aria' : 'child_album.favorite_off_aria')}
           onclick={toggleFavorite}
           use:pending={favBusy}
         >
@@ -303,19 +305,19 @@
   {#if album}
     <div class="bk-area" class:closed={!opened && !opening}>
       <div class="top">
-        <b>{album.owned} z {album.total}</b>
+        <b>{t('child_album.progress', { owned: album.owned, total: album.total })}</b>
         <span class="bar"><span style:width="{percent(album.owned, album.total)}%"></span></span>
         <span class="muted small">{toGoText(album.owned, album.total)}</span>
       </div>
-      <div class="segmented" role="group" aria-label="Pokaż">
-        <button aria-pressed={filter === 'all'} onclick={() => setFilter('all')}>Wszystkie</button>
-        <button aria-pressed={filter === 'owned'} onclick={() => setFilter('owned')}>Mam</button>
-        <button aria-pressed={filter === 'missing'} onclick={() => setFilter('missing')}>Brakuje</button>
+      <div class="segmented" role="group" aria-label={t('child_album.filter_aria')}>
+        <button aria-pressed={filter === 'all'} onclick={() => setFilter('all')}>{t('child_album.filter_all')}</button>
+        <button aria-pressed={filter === 'owned'} onclick={() => setFilter('owned')}>{t('child_album.filter_owned')}</button>
+        <button aria-pressed={filter === 'missing'} onclick={() => setFilter('missing')}>{t('child_album.filter_missing')}</button>
       </div>
       <div
         class="bk-stage"
         role="region"
-        aria-label="Strona {cur + 1}"
+        aria-label={t('child_album.page_aria', { page: cur + 1 })}
         class:anim={animating}
         bind:this={stageEl}
         onpointerdown={down}
@@ -338,30 +340,30 @@
           </div>
         </div>
       </div>
-      <nav class="pager" aria-label="Strony albumu">
-        <button class="icon-btn" aria-label="Poprzednia strona" disabled={cur === 0} onclick={() => go(cur - 1)}>
+      <nav class="pager" aria-label={t('child_album.pager_aria')}>
+        <button class="icon-btn" aria-label={t('child_album.prev_page_aria')} disabled={cur === 0} onclick={() => go(cur - 1)}>
           <Icon name="back" />
         </button>
         <div class="pg-mid">
-          <span aria-live="polite">Strona {cur + 1} z {pages.length}</span>
+          <span aria-live="polite">{t('child_album.page_of', { page: cur + 1, total: pages.length })}</span>
           {#if pages.length > 1 && pages.length <= 14}
             <div class="dots">
               {#each pages as _, p (p)}
-                <button aria-label="Strona {p + 1}" aria-current={p === cur ? 'true' : undefined} onclick={() => go(p)}></button>
+                <button aria-label={t('child_album.page_aria', { page: p + 1 })} aria-current={p === cur ? 'true' : undefined} onclick={() => go(p)}></button>
               {/each}
             </div>
           {/if}
         </div>
-        <button class="icon-btn" aria-label="Następna strona" disabled={cur === pages.length - 1} onclick={() => go(cur + 1)}>
+        <button class="icon-btn" aria-label={t('child_album.next_page_aria')} disabled={cur === pages.length - 1} onclick={() => go(cur + 1)}>
           <Icon name="chevron" />
         </button>
       </nav>
-      <p class="muted small hint">Brakujące naklejki wypadają za zadania, a część z nich kupisz w Sklepie.</p>
+      <p class="muted small hint">{t('child_album.hint')}</p>
 
       {#if !opened}
-        <button class="bk-cover {tone}" class:opening onclick={openCover} aria-label="Otwórz album {album.name}, {album.owned} z {album.total}">
+        <button class="bk-cover {tone}" class:opening onclick={openCover} aria-label={t('child_album.open_cover_aria', { album: albumTitle(album), owned: album.owned, total: album.total })}>
           <span class="ribbon" aria-hidden="true">{album.owned}/{album.total}</span>
-          <span class="cv-kicker" aria-hidden="true">Album naklejek</span>
+          <span class="cv-kicker" aria-hidden="true">{t('child_album.cover_kicker')}</span>
           <span class="cv-window" aria-hidden="true">
             {#if cover?.owned}
               <img src={cover.item.imageUrl} alt="" decoding="async" />
@@ -370,9 +372,10 @@
               <span class="sil" style:--src={`url("${cover.item.imageUrl}")`}></span>
             {/if}
           </span>
-          <span class="cv-title" aria-hidden="true">{album.name}</span>
+          <!-- album.name is the Polish identity (routes, favourite); the cover shows the name in the app language like the header. -->
+          <span class="cv-title" aria-hidden="true">{albumTitle(album)}</span>
           <span class="cv-bar" aria-hidden="true"><span style:width="{percent(album.owned, album.total)}%"></span></span>
-          <span class="cv-hint" aria-hidden="true">Dotknij, aby otworzyć <Icon name="chevron" size={22} stroke={2.4} /></span>
+          <span class="cv-hint" aria-hidden="true">{t('child_album.cover_hint')} <Icon name="chevron" size={22} stroke={2.4} /></span>
         </button>
       {/if}
     </div>

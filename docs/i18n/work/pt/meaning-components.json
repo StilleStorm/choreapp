@@ -1,0 +1,15 @@
+{
+ "occurrence_sheet.move_hint_future": {
+  "decision": "use_naturalness",
+  "reason": "sens preservado"
+ },
+ "task_card.sending": {
+  "decision": "use_naturalness",
+  "reason": "sens preservado"
+ },
+ "task_card.waiting_for": {
+  "decision": "fix",
+  "text": "Aguarda {parent}",
+  "reason": "pl 'Czeka na {parent}' = espera; 'Enviada para' perde a espera pela aprovação (e fica sem concordância com o sujeito)"
+ }
+}

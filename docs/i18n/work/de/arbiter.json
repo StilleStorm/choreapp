@@ -1,0 +1,20 @@
+{
+ "parent_kid.status_rejected": {
+  "text": "Zurückgegeben",
+  "back_translation_pl": "Oddane (do poprawki)",
+  "reason": "kryterium 1 – mieści się w max 14 (13 znaków), „Zurückgeschickt“ (15) się nie mieści, a max nie podnosimy; „zurückgeben“ to ten sam łagodny sens co glosariuszowe „zurückschicken“ (odesłane do poprawki, bez kary), dziecko i rodzic rozumieją status jednoznacznie",
+  "source": null
+ },
+ "pack_stage.skip": {
+  "text": "Weiter",
+  "back_translation_pl": "Dalej",
+  "reason": "kryterium 1 – max 8 wyklucza „Überspringen“ (12) i „Auslassen“ (9); „Weiter“ (6) to w niemieckich aplikacjach typowy napis na przycisku pomijania intro/animacji, skutek (przejście dalej bez animacji) jest ten sam, a aria-label tego przycisku już mówi „Überspringen (gedrückt halten …)“, więc czytnik ekranu podaje dokładne znaczenie",
+  "source": null
+ },
+ "pending.busy_label": {
+  "text": "Bitte warten …",
+  "back_translation_pl": "Proszę czekać…",
+  "reason": "kryterium 1 – tekst ukryty dla czytnika ekranu w przycisku w trakcie akcji (wysyłanie, zapis); „Wird geladen …“ wprowadza w błąd przy wysyłaniu, „Wird gesendet …“ dopowiada więcej niż generyczny pl; „Bitte warten …“ jest prawdziwe w każdym użyciu i naturalne (kryterium 2), sens pl (trwa operacja, czekaj) zachowany",
+  "source": null
+ }
+}

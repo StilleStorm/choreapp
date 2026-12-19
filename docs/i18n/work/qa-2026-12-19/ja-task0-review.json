@@ -1,0 +1,38 @@
+{
+ "verdict": "ok_with_fixes",
+ "value_fixes": [
+  {
+   "path": "counters[kanji=日前].special.2",
+   "current": "(missing -> rule ii gives 2にちまえ)",
+   "correct": "ふつかまえ",
+   "reason": "Robustness only: Intl gives 一昨日 for -2 today, but if relativeDay is ever called with numeric:'always' (or another engine/locale build returns '2 日前'), rule (ii) would produce the wrong reading 2にちまえ. 1 needs no entry (1にちまえ = いちにちまえ is correct)."
+  },
+  {
+   "path": "counters[kanji=日後].special.2",
+   "current": "(missing -> rule ii gives 2にちご)",
+   "correct": "ふつかご",
+   "reason": "Same as above for '2 日後'."
+  }
+ ],
+ "notes_fixes": [
+  {
+   "current": "7人 = ななにん and 17日 = じゅうななにち/じゅうしちにち are both acceptable, so they are not listed.",
+   "correct": "7人 = ななにん/しちにん and 17日 = じゅうしちにち (standard, NHK) / じゅうななにち (colloquial) are both acceptable, so they are not listed (the reference table dayOfMonth uses the standard じゅうしちにち, じゅうくにち, にじゅうしちにち, にじゅうくにち).",
+   "reason": "Not a code bug, just precision: tests built from dayOfMonth must expect the standard readings, and a tester should not flag じゅうしちにち vs じゅうななにち as a mismatch."
+  },
+  {
+   "current": "Beyond the listed range use rule (ii) (e.g. 1004日 -> 1004にち); streaks that long are not realistic.",
+   "correct": "Beyond the listed range use rule (ii) (e.g. 1004日 -> 1004にち, strictly せんよっか, accepted because streaks that long are not realistic).",
+   "reason": "Make explicit that the fallback is a known (accepted) wrong reading, so nobody 'fixes' tests to treat it as correct."
+  }
+ ],
+ "rulings": {
+  "B": "Confirmed. Verified by script: every generated ...4 entry (14-994) in 日/日前/日後 and 14-94 in 人/年 matches the standard reading (さんびゃく, ろっぴゃく, はっぴゃく, よんひゃく, ななひゃく, ななじゅう, よんじゅう all correct, no gaps). Duration: 1日 = いちにち; 2-10日 = ふつか...とおか is exactly how a child and parent say a streak (「みっか れんぞく」「なのか れんぞく」「とおか れんぞく」 are natural; にちかん/なのかかん are not needed with 連続); 14日 = じゅうよっか, 20日 = はつか, 24日 = にじゅうよっか as duration are correct (じゅうよんにち/にじゅうにち would be heard as errors). 11日+ = digits+にち correct. Month, dayOfMonth, weekdays (long and short), relative words (おととい/きのう/きょう/あした/あさって), 分 by last digit (0 じゅっぷん, 1 いっぷん, 3 さんぷん, 4 よんぷん, 6 ろっぷん, 8 はっぷん; 2/5/7/9 ふん), 本 (0/1/6/8 ぽん, 3 ぼん, rest ほん), 人 (ひとり, ふたり, よにん), 年 (よねん) are all correct standard Japanese.",
+  "C1": "Reword; '3／なのか' reads as nonsense and also breaks the card rule 'progress X/Y: short and without a counter'. Proposed: text 「次のたてまで：{progress}／{every}」, kana 「つぎの たてまで：{progress}／{every}」. Same variables, no counter after the fraction, word-for-word parallel. The shield meter context (streak days) makes the unit clear; if the lead editor wants the unit visible, put it before the fraction instead of after: text 「次のたてまで（日）：…」 is NOT recommended (clunky) - prefer the plain fraction.",
+  "C2": "Keep the space (「12がつ 19にち」, 「しがつ みっか」). Without it 「しがつみっか」 is hard for a 5-6-year-old to parse; month and day are separate 文節-like units in kana texts for children. Optional: use a no-break space or `white-space: nowrap` on the date chunk so a date never wraps between month and day (the rest of the kana text keeps U+0020).",
+  "C3": "Fine. 「12がつ 19にち(ど)」 is how kana school letters/calendars for young children mark the weekday; no space before '('. ASCII parens from Intl are acceptable; full-width （ど） would look slightly better in kana mode but is not required.",
+  "C4": "Acceptable. なのか is a word children know orally from age 4-5 (calendar days ついたち...とおか are also taught in grade 1), so 「なのか」 over 「れんぞく」 is understandable; showing '7' + 'にち' would be a wrong reading, and digit+か ('7か') is not a standard spelling. The 10->11 jump (とおか -> 11にち) is a natural boundary. Make sure the medium-size word never wraps or truncates (さんじゅうよっか is 8 kana). Default mode is 漢字＋ふりがな anyway, where the big '7日' with ruby なのか keeps the digit visible."
+ },
+ "kana_changes_fixes": [],
+ "comment": "Data file is linguistically correct; the core rule (digits + kana counter for regular readings, whole hiragana word for irregular ones) matches how Japanese children's materials write counters (「3にん」「ひとり」「1ぷん」「3ぼん」「みっか」). Optional softer variant for months only: Japanese kana materials for young children very often write 「4がつ」「7がつ」「9がつ」 with the digit (children read 4がつ as しがつ by habit); the current しがつ/しちがつ/くがつ is also correct, so no change required - lead editor's choice. All 5 kana_changes are word-for-word parallel with correct readings and wakachigaki (なんかいも, 15ふん, もう いっかい, かいすうが おおすぎたよ, 3にんに ぶんしん, れんぞく). IMPORTANT for the lead editor: lang/ja.md still states the withdrawn rules and contradicts this file - section 'Wariant かな' (exception 日/分/人 stay kanji; Intl dates stay standard), the 'Liczniki' table rows 'dni', 'minuty', 'osoby' (kana {count}日/分/人 as 'wyjątek'), and 'Do etapu kodu' bullets (skip ruby for 日/分/人 and Intl dates; checker 'kanji w kana ⊂ {日,分,人}'; 'relativeDay ... daty Intl zostają'; streak_days_in_row suggesting one string {count}日連続; Intl example with full-width （金） whereas ICU actually outputs ASCII '(金)'). Missing counters: none in the current inventory. If later added child-facing: 時 (4時 よじ, 7時 しちじ, 9時 くじ are special), 時間 (4時間 よじかん), 週間 (regular, しゅうかん; 1/8/10 sound changes are automatic), 歳 is written さい in kana already."
+}

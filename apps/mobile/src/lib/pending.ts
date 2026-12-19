@@ -5,9 +5,9 @@
  * Pass `{ busy, disabled }` when the button has its own disabled rule too;
  * the action then owns the `disabled` property (don't also set it in markup).
  */
-export type PendingParam = boolean | { busy: boolean; disabled?: boolean };
+import { t } from './i18n.svelte.js';
 
-const LABEL = 'Chwileczkę…';
+export type PendingParam = boolean | { busy: boolean; disabled?: boolean };
 
 function read(p: PendingParam): { busy: boolean; disabled: boolean | undefined } {
   return typeof p === 'boolean' ? { busy: p, disabled: undefined } : { busy: p.busy, disabled: p.disabled ?? false };
@@ -36,7 +36,7 @@ export function pending(node: HTMLButtonElement, param: PendingParam) {
     if (next && !sr) {
       sr = document.createElement('span');
       sr.className = 'sr-only busy-sr';
-      sr.textContent = LABEL;
+      sr.textContent = t('pending.busy_label');
       node.appendChild(sr);
     } else if (!next && sr) {
       sr.remove();

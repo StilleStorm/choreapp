@@ -1,0 +1,42 @@
+{
+ "join.already_here_warning": {
+  "decision": "use_naturalness",
+  "reason": "Sens bewaard; 'daar' weg verliest niets (nieuw profiel in dit gezin); label 'Nog een apparaat toevoegen' klopt met add_device_button"
+ },
+ "update.download_install": {
+  "decision": "use_naturalness",
+  "reason": "Zelfde sens (pobierz = downloaden), 23 tekens"
+ },
+ "err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "Volledige zin geeft dezelfde regel: niet meer punten dan de missie waard is"
+ },
+ "unlock.android_subtitle": {
+  "decision": "use_naturalness",
+  "reason": "Sens gelijk aan pl (ontgrendel zoals de telefoon)"
+ },
+ "theme.minimal.title": {
+  "decision": "use_naturalness",
+  "reason": "Zelfde sens"
+ },
+ "register.privacy_consent": {
+  "decision": "fix",
+  "text": "Als je een gezin aanmaakt, bevestig je dat je het <link>privacybeleid</link> kent.",
+  "reason": "pl 'znasz' (kent), niet 'gelezen hebt' - zwaardere verklaring toegevoegd"
+ },
+ "update.permission_body": {
+  "decision": "fix",
+  "text": "Je telefoon vraagt of deze app zijn eigen updates mag installeren. We openen de instellingen: zet <b>“Toestaan vanuit deze bron”</b> aan en kom daarna hier terug (met de terugpijl).",
+  "reason": "Geciteerd Android-label heet in nl 'Toestaan vanuit deze bron'; moet overeenkomen met het systeem"
+ },
+ "theme.kawaii.done_label": {
+  "decision": "fix",
+  "text": "Gelukt!",
+  "reason": "pl 'Zrobiłam!' = gedaan-knop; 'Joepie!' verliest de betekenis 'gelukt'"
+ },
+ "theme.magical.done_label": {
+  "decision": "fix",
+  "text": "Gelukt!",
+  "reason": "pl 'Gotowe!' = klaar; 'Betoverd!' betekent 'bekoord', geen voltooiing"
+ }
+}

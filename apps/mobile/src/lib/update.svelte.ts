@@ -6,6 +6,7 @@
  */
 import type { AppReleaseDto } from '@choreapp/shared';
 import { api } from './api.js';
+import { t } from './i18n.svelte.js';
 import { appVersion, isNative } from './native.js';
 import { notices } from './notices.svelte.js';
 import { session } from './session.svelte.js';
@@ -34,7 +35,7 @@ class Update {
         return;
       }
       // A child stays with the notice until tapped or closed (not 6 s); it also waits for any pack being opened.
-      notices.show('Nowa wersja aplikacji', `Wersja ${this.latest!.versionName} czeka. Dotknij, żeby pobrać.`, '/update', {
+      notices.show(t('update_notice.title'), t('update_notice.body', { version: this.latest!.versionName }), '/update', {
         sticky: !session.isParent,
       });
     } catch {

@@ -1,5 +1,6 @@
 <script lang="ts">
   import QRCode from 'qrcode';
+  import { t } from '../i18n.svelte.js';
 
   let { value, size = 240 }: { value: string; size?: number } = $props();
   let svg = $state('');
@@ -9,7 +10,7 @@
   });
 </script>
 
-<div class="qr" style:width="{size}px" style:height="{size}px" role="img" aria-label="Kod QR">
+<div class="qr" style:width="{size}px" style:height="{size}px" role="img" aria-label={t('qr_code.aria')}>
   {@html svg}
 </div>
 

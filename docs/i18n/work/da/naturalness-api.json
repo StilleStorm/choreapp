@@ -1,0 +1,72 @@
+{
+ "notify.digest_body_more": {
+  "verdict": "change",
+  "proposed": "{titles} og flere",
+  "reason": "Det er flere notifikationer (tællelige), ikke »mere«"
+ },
+ "api_err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Du kan ikke give flere point end udfordringen giver.",
+  "reason": "Som err.points_too_high – samme fejl, samme tekst"
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "verdict": "change",
+  "proposed": "vare",
+  "reason": "»Butik: ting« lyder klodset; »vare« er det naturlige ord i en butik"
+ },
+ "api_label.ledger_refund": {
+  "verdict": "change",
+  "proposed": "Point tilbage: {reward}",
+  "reason": "»Tilbage: …« alene er uklart for et barn; det er point der kommer retur"
+ },
+ "page_privacy.s2_table_header_2": {
+  "verdict": "change",
+  "proposed": "Hvis data",
+  "reason": "»Om hvem« er en kalk; »Hvis data« er naturlig kolonneoverskrift"
+ },
+ "page_privacy.s3_item1": {
+  "verdict": "change",
+  "proposed": "Barnets profil oprettes og administreres af en forælder eller værge. Barnet bliver med via en QR-kode eller en 6-cifret engangskode fra en voksen; samtykke og opsyn ligger hos forælderen.",
+  "reason": "»6 cifre til engangsbrug« er oversat syntaks"
+ },
+ "page_privacy.s7_heading": {
+  "verdict": "change",
+  "proposed": "7. Sådan sletter du din konto",
+  "reason": "Kortet: undgå substantivering »Sletning af konto«"
+ },
+ "page_privacy.s7_p1": {
+  "verdict": "change",
+  "proposed": "Du kan slette kontoen i appen: Opsætning → Konto → Slet konto. Familiens administrator kan enten give administratorrollen videre til en anden voksen og kun slette sin egen konto, eller slette hele familien med alle data. Du kan også skrive til <a href=\"mailto:{contact_email}\">{contact_email}</a> fra kontoens e-mailadresse. Detaljer: <a href=\"/delete-account\">sådan sletter du din konto</a>.",
+  "reason": "»kan først overdrage … og kun slette … eller slette« er forvirrende; »enten … eller« gør valget klart"
+ },
+ "page_delete.html_title": {
+  "verdict": "change",
+  "proposed": "Slet din konto",
+  "reason": "Kortet: verbum frem for »Sletning af konto« (mailto-emnet kan blive)"
+ },
+ "page_delete.what_deleted_item1": {
+  "verdict": "change",
+  "proposed": "<strong>En voksens konto:</strong> e-mail, hashværdi af adgangskoden, navn, profilbillede, sessioner, tokens til notifikationer, invitationskoder og koder til at skifte adgangskode. Udfordringer som personen har oprettet, bliver i familien uden personens data og overgår til administratoren (eller til den nye administrator, hvis rollen er givet videre).",
+  "reason": "Parentesen »også en ny administrator, hvis den der sletter, har overdraget rollen« er svær at læse"
+ },
+ "tester_email.kids_no_phone_body": {
+  "verdict": "change",
+  "proposed": "Brug appen fra Google Play på en forælders telefon: Vælg »Skift til barnets konto« under Opsætning, og giv telefonen til barnet. Når I vil tilbage til forælderens konto, låser I op med fingeraftryk, pinkode eller mønster – ligesom selve telefonen.",
+  "reason": "»Tilbage til forælderens konto låser I op« er ugrammatisk som objekt"
+ },
+ "tester_email.kids_no_phone_text": {
+  "verdict": "change",
+  "proposed": "Barnet har ikke sin egen telefon: Brug appen fra Google Play på en forælders telefon. Vælg »Skift til barnets konto« under Opsætning, og giv telefonen til barnet. Når I vil tilbage til forælderens konto, låser I op med fingeraftryk, pinkode eller mønster – ligesom selve telefonen.",
+  "reason": "Som HTML-versionen"
+ },
+ "tester_email.kids_own_phone_body": {
+  "verdict": "change",
+  "proposed": "Installer appen på barnets telefon via dette link. Android spørger om tilladelse til at installere uden for Google Play, og derefter henter appen selv de nye versioner.",
+  "reason": "»på den fra dette link« er klodset/tvetydigt"
+ },
+ "tester_email.kids_own_phone_text": {
+  "verdict": "change",
+  "proposed": "Barnet har sin egen telefon: Installer appen på barnets telefon via dette link (Android spørger om tilladelse til at installere uden for Google Play; derefter henter appen selv de nye versioner):",
+  "reason": "Som HTML-versionen"
+ }
+}

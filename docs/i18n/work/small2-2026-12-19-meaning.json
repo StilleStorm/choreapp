@@ -1,0 +1,170 @@
+{
+ "en": {
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "fix",
+   "text": "illustrations generated on commission for Stille Storm Studio (OpenAI gpt-image-1.5)",
+   "reason": "translator added 'AI-generated' (not in pl); commission sense kept"
+  }
+ },
+ "de": {
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "keep_translator",
+   "reason": "proposal adds AI; pl illustrations has no AI -> addition"
+  },
+  "api_label.licenses_builtin_source_own": {
+   "decision": "use_naturalness",
+   "reason": "lowercase only; same meaning"
+  }
+ },
+ "uk": {
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "fix",
+   "text": "ілюстрації, згенеровані на замовлення Stille Storm Studio (OpenAI gpt-image-1.5)",
+   "reason": "'створені' = stworzone, not wygenerowane; proposal's ШІ is an addition, so only the verb is changed"
+  }
+ },
+ "es": {
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "keep_translator",
+   "reason": "proposal adds AI; pl illustrations has no AI -> addition"
+  },
+  "api_label.licenses_builtin_source_own": {
+   "decision": "use_naturalness",
+   "reason": "same meaning (los dibuja la app = drawn by the app); 'propia' dropped only stylistically"
+  }
+ },
+ "fr": {
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "keep_translator",
+   "reason": "proposal adds AI; pl illustrations has no AI -> addition"
+  }
+ },
+ "cs": {
+  "back_notice.press_again_to_exit": {
+   "decision": "use_naturalness",
+   "reason": "same meaning, 30 chars"
+  },
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "fix",
+   "text": "ilustrace vygenerované na zakázku Stille Storm Studio (OpenAI gpt-image-1.5)",
+   "reason": "'vytvořené' loses 'wygenerowane'; 'vygenerované' is natural for images"
+  }
+ },
+ "sk": {
+  "back_notice.press_again_to_exit": {
+   "decision": "use_naturalness",
+   "reason": "same meaning, 32 chars"
+  },
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "fix",
+   "text": "ilustrácie vygenerované na objednávku Stille Storm Studio (OpenAI gpt-image-1.5)",
+   "reason": "'vytvorené' loses 'wygenerowane'"
+  }
+ },
+ "lt": {
+  "api_label.licenses_builtin_source": {
+   "decision": "use_naturalness",
+   "reason": "quotes around the unadapted name in genitive position are per lt card practice (name in quotes, not inflected); name intact"
+  },
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "fix",
+   "text": "iliustracijos, sugeneruotos „Stille Storm Studio“ užsakymu (OpenAI gpt-image-1.5)",
+   "reason": "naturalness quotes accepted; 'sukurtos' -> 'sugeneruotos' (wygenerowane)"
+  },
+  "back_notice.press_again_to_exit": {
+   "decision": "use_naturalness",
+   "reason": "who: both, adult-read bubble: impersonal allowed by card; 34 chars; promise 'app closes' = 'aby wyjść'"
+  }
+ },
+ "nb": {
+  "api_label.licenses_builtin_source_own": {
+   "decision": "use_naturalness",
+   "reason": "noun phrase after 'kilde:'; same meaning"
+  },
+  "back_notice.press_again_to_exit": {
+   "decision": "use_naturalness",
+   "reason": "32 chars; 'Trykk' = Naciśnij, button name may be omitted"
+  },
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "fix",
+   "text": "illustrasjoner generert på bestilling fra Stille Storm Studio (OpenAI gpt-image-1.5)",
+   "reason": "'laget' -> 'generert' (wygenerowane)"
+  }
+ },
+ "sv": {
+  "api_label.licenses_builtin_source_own": {
+   "decision": "use_naturalness",
+   "reason": "noun phrase; same meaning"
+  },
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "fix",
+   "text": "illustrationer genererade på beställning av Stille Storm Studio (OpenAI gpt-image-1.5)",
+   "reason": "'skapade' -> 'genererade'"
+  }
+ },
+ "da": {
+  "api_label.licenses_builtin_source_own": {
+   "decision": "use_naturalness",
+   "reason": "noun phrase; same meaning"
+  },
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "fix",
+   "text": "illustrationer genereret på bestilling fra Stille Storm Studio (OpenAI gpt-image-1.5)",
+   "reason": "'lavet' -> 'genereret'"
+  }
+ },
+ "fi": {
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "keep_translator",
+   "reason": "proposal adds tekoäly (not in pl); translator version keeps sense; 'luodut' acceptable for generated"
+  }
+ },
+ "it": {
+  "api_label.licenses_builtin_source_own": {
+   "decision": "use_naturalness",
+   "reason": "same meaning (drawn by the app itself)"
+  },
+  "api_label.licenses_builtin_source": {
+   "decision": "fix",
+   "text": "immagini originali generate con l’IA (OpenAI gpt-image-1.5) su commissione di Stille Storm Studio",
+   "reason": "'per conto di' = on behalf of; 'su commissione di' = na zlecenie"
+  },
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "fix",
+   "text": "illustrazioni generate su commissione di Stille Storm Studio (OpenAI gpt-image-1.5)",
+   "reason": "same: su commissione"
+  }
+ },
+ "pt": {
+  "api_label.licenses_builtin_source_own": {
+   "decision": "fix",
+   "text": "criação própria (desenhadas pelo próprio programa)",
+   "reason": "proposal 'no código' loses 'w aplikacji' and adds technical code; translator 'a app' breaks card rule (avoid app noun, gender); 'programa' is gender-stable in PT/BR"
+  }
+ },
+ "nl": {
+  "back_notice.press_again_to_exit": {
+   "decision": "use_naturalness",
+   "reason": "34 chars; 'Ga terug' = back; same promise"
+  },
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "fix",
+   "text": "illustraties gegenereerd in opdracht van Stille Storm Studio (OpenAI gpt-image-1.5)",
+   "reason": "'gemaakt' -> 'gegenereerd'"
+  }
+ },
+ "ja": {
+  "api_label.licenses_builtin_source": {
+   "decision": "dispute",
+   "text": "Stille Storm StudioがAI（OpenAI gpt-image-1.5）に作ってもらったオリジナルの絵",
+   "kana": "Stille Storm StudioがAI（OpenAI gpt-image-1.5）に つくって もらった オリジナルの え",
+   "reason": "Naturalness 'studio ga tsukutta' drops 'na zlecenie' (studio becomes maker). Translator '注文で' is odd for artwork. Option B (recommended): studio ga AI ni tsukutte moratta = studio is orderer, AI maker (kanji 作 grade2 OK; kana spaces by wakachi). Option A: naturalness text. Option C: keep 注文で"
+  },
+  "api_label.licenses_builtin_source_illustrations": {
+   "decision": "dispute",
+   "text": "Stille Storm Studioがたのんで作ってもらったイラスト（OpenAI gpt-image-1.5）",
+   "kana": "Stille Storm Studioが たのんで つくって もらった イラスト（OpenAI gpt-image-1.5）",
+   "reason": "Naturalness drops 'na zlecenie' (and 'wygenerowane' tool-made nuance). Option B (recommended, no AI added): たのんで作ってもらった keeps orderer role (頼 not kyoiku -> kana in text). Option A: naturalness 'が作った'. Option C: keep 注文で. Keep both ja keys consistent."
+  }
+ }
+}

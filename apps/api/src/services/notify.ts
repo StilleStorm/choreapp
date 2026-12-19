@@ -4,12 +4,17 @@
  *  - inside quiet hours it waits until they end, and everything that waited
  *    for a member is sent as one summary notification in the morning.
  * The cron delivers whatever is due.
+ *
+ * Texts are in the recipient's language (member.locale; kana spelling for a
+ * Japanese child who reads kana or furigana, see `readerLocaleSql`): a
+ * notification is rendered when it is queued, the overnight summary when it is sent.
  */
 import { isQuietAt, quietEndsAt } from '@choreapp/core';
 import type { DropResultDto } from '@choreapp/shared';
 import type { Env } from '../env.js';
 import { newId } from '../lib/crypto.js';
 import { all, allIn, first, placeholders, run } from '../lib/db.js';
+import { readerLocaleSql, translator, tr, type Translator } from '../lib/i18n.js';
 import type { FamilyRow } from '../lib/rows.js';
 import type { PendingCompletion } from './approval.js';
 import { sendPush, type PushMessage } from './fcm.js';
@@ -34,17 +39,49 @@ interface OutboxRow {
   deliver_after: number;
 }
 
-export async function enqueue(env: Env, family: FamilyRow, memberIds: string[], n: Notification, now = Date.now()): Promise<void> {
-  if (memberIds.length === 0) return;
+/** Who gets a notification, with the language to write it in (`readerLocaleSql`). */
+export interface Recipient {
+  id: string;
+  locale: string;
+}
+
+async function queue(env: Env, family: FamilyRow, items: { memberId: string; n: Notification }[], now: number): Promise<void> {
+  if (items.length === 0) return;
   const deliverAfter = quietEndsAt(now, family.timezone, family.quiet_from, family.quiet_to);
   await env.DB.batch(
-    memberIds.map((m) =>
+    items.map(({ memberId, n }) =>
       env.DB.prepare(
         'INSERT INTO notification_outbox (id, member_id, type, title, body, data, created_at, deliver_after) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
-      ).bind(newId(), m, n.type, n.title, n.body, n.data ? JSON.stringify(n.data) : null, now, deliverAfter),
+      ).bind(newId(), memberId, n.type, n.title, n.body, n.data ? JSON.stringify(n.data) : null, now, deliverAfter),
     ),
   );
-  if (!isQuietAt(now, family.timezone, family.quiet_from, family.quiet_to)) await deliverDue(env, now, memberIds);
+  if (!isQuietAt(now, family.timezone, family.quiet_from, family.quiet_to)) {
+    await deliverDue(
+      env,
+      now,
+      items.map((i) => i.memberId),
+    );
+  }
+}
+
+/** Queues a ready-made notification (same text for everyone). */
+export async function enqueue(env: Env, family: FamilyRow, memberIds: string[], n: Notification, now = Date.now()): Promise<void> {
+  await queue(
+    env,
+    family,
+    memberIds.map((memberId) => ({ memberId, n })),
+    now,
+  );
+}
+
+/** Queues a notification written for each recipient in their own language. */
+async function enqueueFor(env: Env, family: FamilyRow, to: Recipient[], write: (t: Translator) => Notification, now: number): Promise<void> {
+  await queue(
+    env,
+    family,
+    to.map((r) => ({ memberId: r.id, n: write(translator(r.locale)) })),
+    now,
+  );
 }
 
 /**
@@ -62,15 +99,8 @@ export async function rescheduleHeld(env: Env, family: FamilyRow, now = Date.now
   );
 }
 
-function plural(n: number, one: string, few: string, many: string): string {
-  if (n === 1) return one;
-  const last = n % 10;
-  const lastTwo = n % 100;
-  return last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14) ? few : many;
-}
-
 /** One message per member: the notification itself, or a summary of what waited overnight. */
-export function composeForMember(rows: OutboxRow[]): PushMessage {
+export function composeForMember(rows: OutboxRow[], locale = 'pl'): PushMessage {
   if (rows.length === 1 && rows[0]!.deliver_after === rows[0]!.created_at) {
     const r = rows[0]!;
     return { title: r.title, body: r.body, data: { type: r.type, ...(r.data ? JSON.parse(r.data) : {}) } };
@@ -78,8 +108,8 @@ export function composeForMember(rows: OutboxRow[]): PushMessage {
   const titles = rows.map((r) => r.title);
   const shown = titles.slice(0, 3).join(' · ');
   return {
-    title: `Masz ${rows.length} ${plural(rows.length, 'powiadomienie', 'powiadomienia', 'powiadomień')}`,
-    body: titles.length > 3 ? `${shown} i więcej` : shown,
+    title: tr(locale, 'notify.digest_title', { count: rows.length }),
+    body: titles.length > 3 ? tr(locale, 'notify.digest_body_more', { titles: shown }) : shown,
     data: { type: 'digest' },
     tag: 'digest',
   };
@@ -115,19 +145,21 @@ export async function deliverDue(env: Env, now = Date.now(), memberIds?: string[
     await run(env.DB, `UPDATE notification_outbox SET sent_at = ? WHERE sent_at IS NULL AND id IN (${placeholders(chunk.length)})`, now, ...chunk);
   }
 
-  const devices = await allIn<{ member_id: string; push_token: string }>(
+  const devices = await allIn<{ member_id: string; push_token: string; locale: string }>(
     env.DB,
     // Every logged-in device of the member; a token whose session has ended gets nothing.
+    // The member's language comes along for the summary text.
     (ph) =>
-      `SELECT d.member_id, d.push_token FROM device d LEFT JOIN session s ON s.id = d.session_id
+      `SELECT d.member_id, d.push_token, ${readerLocaleSql('m')} AS locale FROM device d JOIN member m ON m.id = d.member_id LEFT JOIN session s ON s.id = d.session_id
         WHERE d.member_id IN (${ph}) AND (d.session_id IS NULL OR (s.revoked_at IS NULL AND s.kind = 'device'))`,
     [...byMember.keys()],
   );
   let sent = 0;
   for (const [memberId, memberRows] of byMember) {
-    const tokens = devices.filter((d) => d.member_id === memberId).map((d) => d.push_token);
+    const own = devices.filter((d) => d.member_id === memberId);
+    const tokens = own.map((d) => d.push_token);
     if (tokens.length === 0) continue;
-    const results = await sendPush(env, tokens, composeForMember(memberRows), now);
+    const results = await sendPush(env, tokens, composeForMember(memberRows, own[0]!.locale), now);
     const invalid = [...results].filter(([, r]) => r === 'invalid_token').map(([t]) => t);
     if (invalid.length > 0) await run(env.DB, `DELETE FROM device WHERE push_token IN (${placeholders(invalid.length)})`, ...invalid);
     sent += [...results.values()].filter((r) => r === 'ok').length;
@@ -135,10 +167,12 @@ export async function deliverDue(env: Env, now = Date.now(), memberIds?: string[
   return sent;
 }
 
-async function parentIds(env: Env, familyId: string): Promise<string[]> {
-  return (await all<{ id: string }>(env.DB, "SELECT id FROM member WHERE family_id = ? AND role = 'parent' AND removed_at IS NULL", familyId)).map(
-    (r) => r.id,
-  );
+async function parents(env: Env, familyId: string): Promise<Recipient[]> {
+  return all<Recipient>(env.DB, "SELECT id, locale FROM member WHERE family_id = ? AND role = 'parent' AND removed_at IS NULL", familyId);
+}
+
+async function members(env: Env, ids: string[]): Promise<Recipient[]> {
+  return allIn<Recipient>(env.DB, (ph) => `SELECT id, ${readerLocaleSql()} AS locale FROM member WHERE id IN (${ph})`, ids);
 }
 
 async function memberName(env: Env, id: string): Promise<string> {
@@ -150,16 +184,27 @@ async function memberName(env: Env, id: string): Promise<string> {
 // ---------------------------------------------------------------------------
 
 export async function notifyNewTask(env: Env, family: FamilyRow, childIds: string[], title: string, now = Date.now()): Promise<void> {
-  await enqueue(env, family, childIds, { type: 'task_new', title: 'Nowe zadanie', body: title, data: { screen: 'today' } }, now);
+  await enqueueFor(
+    env,
+    family,
+    await members(env, childIds),
+    (t) => ({ type: 'task_new', title: t('notify.task_new_title'), body: title, data: { screen: 'today' } }),
+    now,
+  );
 }
 
 export async function notifyParentsOfReport(env: Env, family: FamilyRow, childId: string, title: string, completionId: string, now = Date.now()): Promise<void> {
   const name = await memberName(env, childId);
-  await enqueue(
+  await enqueueFor(
     env,
     family,
-    await parentIds(env, family.id),
-    { type: 'report', title: `${name}: zrobione!`, body: `${title}. Sprawdź i zatwierdź.`, data: { screen: 'approvals', completionId } },
+    await parents(env, family.id),
+    (t) => ({
+      type: 'report',
+      title: t('notify.report_title', { name }),
+      body: t('notify.report_body', { title }),
+      data: { screen: 'approvals', completionId },
+    }),
     now,
   );
 }
@@ -173,43 +218,55 @@ export async function notifyReviewed(
   drop: DropResultDto | null,
   now = Date.now(),
 ): Promise<void> {
-  const n: Notification = approved
-    ? {
-        type: 'approved',
-        title: `Zatwierdzone! +${c.points} pkt`,
-        body: drop && (drop.items.length > 0 || drop.streakPack) ? `${c.title} · masz nową naklejkę!` : c.title,
-        data: { screen: drop && drop.items.length > 0 ? 'collection' : 'points' },
-      }
-    : { type: 'rejected', title: `Do poprawki: ${c.title}`, body: comment ?? 'Rodzic prosi, żeby to poprawić.', data: { screen: 'today' } };
-  await enqueue(env, family, [c.member_id], n, now);
+  await enqueueFor(
+    env,
+    family,
+    [{ id: c.member_id, locale: c.locale }],
+    (t) =>
+      approved
+        ? {
+            type: 'approved',
+            title: t('notify.approved_title', { points: c.points }),
+            body: drop && (drop.items.length > 0 || drop.streakPack) ? t('notify.approved_body_new_sticker', { title: c.title }) : c.title,
+            data: { screen: drop && drop.items.length > 0 ? 'collection' : 'points' },
+          }
+        : {
+            type: 'rejected',
+            title: t('notify.rejected_title', { title: c.title }),
+            body: comment ?? t('notify.rejected_body_default'),
+            data: { screen: 'today' },
+          },
+    now,
+  );
 }
 
 export async function notifyRewardChosen(env: Env, family: FamilyRow, childId: string, reward: string, cost: number, now = Date.now()): Promise<void> {
   const name = await memberName(env, childId);
-  await enqueue(
+  await enqueueFor(
     env,
     family,
-    await parentIds(env, family.id),
-    { type: 'reward', title: `${name} wybiera nagrodę`, body: `${reward} (${cost} pkt). Oznacz, gdy ją wydasz.`, data: { screen: 'rewards' } },
+    await parents(env, family.id),
+    (t) => ({ type: 'reward', title: t('notify.reward_title', { name }), body: t('notify.reward_body', { reward, cost }), data: { screen: 'rewards' } }),
     now,
   );
 }
 
 export async function notifyBonus(env: Env, family: FamilyRow, childId: string, amount: number, reason: string, now = Date.now()): Promise<void> {
-  await enqueue(env, family, [childId], { type: 'bonus', title: `Bonus! +${amount} pkt`, body: `Za: ${reason}`, data: { screen: 'points' } }, now);
-}
-
-export async function notifyReminder(env: Env, family: FamilyRow, childId: string, left: number, now = Date.now()): Promise<void> {
-  await enqueue(
+  await enqueueFor(
     env,
     family,
-    [childId],
-    {
-      type: 'reminder',
-      title: 'Zadania na dziś',
-      body: `${left === 1 ? 'Zostało Ci jedno zadanie' : `Zostały Ci ${left} ${plural(left, 'zadanie', 'zadania', 'zadań')}`}. Dasz radę!`,
-      data: { screen: 'today' },
-    },
+    await members(env, [childId]),
+    (t) => ({ type: 'bonus', title: t('notify.bonus_title', { amount }), body: t('notify.bonus_body', { reason }), data: { screen: 'points' } }),
+    now,
+  );
+}
+
+export async function notifyReminder(env: Env, family: FamilyRow, child: Recipient, left: number, now = Date.now()): Promise<void> {
+  await enqueueFor(
+    env,
+    family,
+    [child],
+    (t) => ({ type: 'reminder', title: t('notify.reminder_title'), body: t('notify.reminder_body', { count: left }), data: { screen: 'today' } }),
     now,
   );
 }

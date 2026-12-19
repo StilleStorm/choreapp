@@ -1,0 +1,1269 @@
+{
+ "album_book.aria_label": {
+  "text": "{label}{album}: {owned} van {total}",
+  "who": "child",
+  "where": "Child's profile, album shelf and favourite album next to the avatar: aria-label of the album book (screen reader)",
+  "vars": [
+   "label",
+   "album",
+   "owned",
+   "total"
+  ]
+ },
+ "album_book.aria_new_suffix": {
+  "text": ", nieuwe stickers",
+  "who": "child",
+  "where": "Addition to the album aria-label when there are new stickers"
+ },
+ "album_book.new_badge": {
+  "text": "Nieuw!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's profile, badge on the album cover with new stickers"
+ },
+ "avatar_picker.load_error": {
+  "text": "Deze foto kon niet worden geladen.",
+  "who": "parent",
+  "where": "Parent's Settings, error message under the profile photo picker"
+ },
+ "avatar_picker.choose_photo_aria": {
+  "text": "Foto kiezen",
+  "who": "parent",
+  "where": "Parent's Settings, aria-label of the avatar button (opens the photo picker)"
+ },
+ "avatar_picker.change_photo": {
+  "text": "Foto wijzigen",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, small button under the avatar when a photo already exists"
+ },
+ "avatar_picker.add_photo": {
+  "text": "Foto toevoegen",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, small button under the avatar when there is no photo"
+ },
+ "back_header.back_aria": {
+  "text": "Terug",
+  "who": "both",
+  "where": "Header with a back button (login, registration, mission editing, album, piggy bank, themes etc.), aria-label of the back arrow"
+ },
+ "back_notice.press_again_to_exit": {
+  "text": "Druk nog een keer op Terug om af te sluiten",
+  "who": "both",
+  "where": "Bubble at the bottom of the home screen (Android) after the first press of the system Back button"
+ },
+ "busy_duck.loading_sr": {
+  "text": "Laden…",
+  "who": "both",
+  "where": "Screen-reader-only text for the spinning duck (loading, many screens)"
+ },
+ "day_edit_form.err_title_required": {
+  "text": "Vul een naam voor de missie in.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, validation error"
+ },
+ "day_edit_form.err_choose_who": {
+  "text": "Kies voor wie je het wijzigt.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, error: no child chosen"
+ },
+ "day_edit_form.err_date_past": {
+  "text": "Kies vandaag of een latere dag.",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, error: date in the past"
+ },
+ "day_edit_form.title_move_today": {
+  "text": "Naar vandaag zetten",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, form title in the mode of moving an overdue mission to today"
+ },
+ "day_edit_form.title_this_day": {
+  "text": "Alleen deze dag wijzigen",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, form title"
+ },
+ "day_edit_form.for_whom_label": {
+  "text": "Voor wie",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label above the child chips"
+ },
+ "day_edit_form.name_label": {
+  "text": "Naam",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the mission name field"
+ },
+ "day_edit_form.day_label": {
+  "text": "Dag",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the date field"
+ },
+ "day_edit_form.due_time_checkbox": {
+  "text": "Vóór een bepaalde tijd",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the checkbox"
+ },
+ "day_edit_form.time_label": {
+  "text": "Tijd",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the time field"
+ },
+ "day_edit_form.points_label": {
+  "text": "Punten",
+  "who": "parent",
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, label of the points toggle"
+ },
+ "day_edit_form.points_small": {
+  "text": "Klein · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.points_medium": {
+  "text": "Middel · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.points_large": {
+  "text": "Groot · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, segment of the points toggle"
+ },
+ "day_edit_form.cancel": {
+  "text": "Annuleren",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, button"
+ },
+ "day_edit_form.save": {
+  "text": "Opslaan",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet (parent's Today/Week), the single-day change form, main button"
+ },
+ "icon_picker.default_label": {
+  "text": "Icoon",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), default field label"
+ },
+ "icon_picker.choose": {
+  "text": "Kiezen",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), button text when the icon has no name"
+ },
+ "icon_picker.change": {
+  "text": "Wijzigen",
+  "who": "parent",
+  "max": 10,
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), small grey text on the right of the button"
+ },
+ "icon_picker.sheet_title": {
+  "text": "Kies een icoon",
+  "who": "parent",
+  "where": "Icon picker in the mission/template/day and reward forms (Missions, parent's Rewards), title of the slide-up sheet with the icon grid"
+ },
+ "invite_sheet.title_add_child": {
+  "text": "Kind toevoegen",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (new child)"
+ },
+ "invite_sheet.title_add_parent": {
+  "text": "Ouder toevoegen",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (second parent)"
+ },
+ "invite_sheet.title_add_device": {
+  "text": "Extra apparaat: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (additional device for a child)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.title_new_phone": {
+  "text": "Nieuwe telefoon: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (moving a child to a new phone)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.title_password_reset": {
+  "text": "Nieuw wachtwoord: {name}",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, title (password reset for the second parent)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.done_title": {
+  "text": "Klaar!",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, heading after the code was used"
+ },
+ "invite_sheet.done_joined": {
+  "text": "Er is iemand nieuw bij het gezin gekomen.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after joining"
+ },
+ "invite_sheet.done_device": {
+  "text": "Het apparaat is gekoppeld.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after an additional device is connected"
+ },
+ "invite_sheet.done_new_phone": {
+  "text": "De nieuwe telefoon is gekoppeld.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after a new phone is connected"
+ },
+ "invite_sheet.done_password": {
+  "text": "Het wachtwoord is gewijzigd.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message after a password reset"
+ },
+ "invite_sheet.close": {
+  "text": "Sluiten",
+  "who": "parent",
+  "max": 16,
+  "where": "Parent's Settings, invitation QR code sheet, button after success"
+ },
+ "invite_sheet.hint_join_child": {
+  "text": "Open de app op de telefoon van je kind, kies “Code van mama of papa” en scan de code of typ de cijfers.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction above the QR code (new child)"
+ },
+ "invite_sheet.hint_join_parent": {
+  "text": "De andere ouder kiest “Code van mama of papa” en stelt daarna een eigen e-mailadres en wachtwoord in.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction above the QR code (second parent)"
+ },
+ "invite_sheet.hint_add_device": {
+  "text": "Kies op het extra apparaat “Code van mama of papa”. De andere apparaten blijven ingelogd en de punten blijven.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (additional device for a child)"
+ },
+ "invite_sheet.hint_new_phone": {
+  "text": "Kies op de nieuwe telefoon “Code van mama of papa”. De andere apparaten worden uitgelogd, de punten blijven.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (child's new phone)"
+ },
+ "invite_sheet.hint_reset": {
+  "text": "{name} kiest op de eigen telefoon “Code van mama of papa” en stelt een nieuw wachtwoord in.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, instruction (parent's password reset)",
+  "vars": [
+   "name"
+  ]
+ },
+ "invite_sheet.code_aria": {
+  "text": "Code",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, aria-label of the digital code under the QR"
+ },
+ "invite_sheet.code_revoked": {
+  "text": "Deze code is niet meer geldig.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message under a dimmed QR (code replaced elsewhere)"
+ },
+ "invite_sheet.code_expired": {
+  "text": "De code is verlopen.",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, message under a dimmed QR"
+ },
+ "invite_sheet.new_code": {
+  "text": "Nieuwe code",
+  "who": "parent",
+  "max": 16,
+  "where": "Parent's Settings, invitation QR code sheet, button after expiry"
+ },
+ "invite_sheet.valid_for": {
+  "text": "Nog {time} geldig · eenmalig",
+  "who": "parent",
+  "where": "Parent's Settings, invitation QR code sheet, countdown under the code",
+  "vars": [
+   "time"
+  ]
+ },
+ "invite_sheet.retry": {
+  "text": "Opnieuw proberen",
+  "who": "parent",
+  "max": 20,
+  "where": "Parent's Settings, invitation QR code sheet, button under an error"
+ },
+ "item_image.locked_aria": {
+  "text": "Heb je nog niet",
+  "who": "child",
+  "where": "Silhouette of a sticker/avatar not owned (shop, child's album/profile, pack preview for parents), aria-label"
+ },
+ "notice_banner.close_aria": {
+  "text": "Melding sluiten",
+  "who": "both",
+  "where": "Notification banner at the top of the app, aria-label of the X button"
+ },
+ "occurrence_sheet.extra_stickers": {
+  "plural": {
+   "one": "een sticker",
+   "other": "{count} stickers"
+  },
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), fragment of the message after marking as done",
+  "vars": [
+   "count"
+  ]
+ },
+ "occurrence_sheet.extra_bonus_points": {
+  "text": "+{count} pt bonus",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), message fragment (points instead of a duplicate sticker)",
+  "vars": [
+   "count"
+  ]
+ },
+ "occurrence_sheet.done_msg": {
+  "text": "{name}: gelukt! +{points} pt",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), green message after marking as done",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "occurrence_sheet.done_msg_extras": {
+  "text": "{name}: gelukt! +{points} pt en {extras}",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), message with extras",
+  "vars": [
+   "name",
+   "points",
+   "extras"
+  ]
+ },
+ "occurrence_sheet.date_due": {
+  "text": "{date}, vóór {time}",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), date line under the title",
+  "vars": [
+   "date",
+   "time"
+  ]
+ },
+ "occurrence_sheet.points": {
+  "text": "{points} pt",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), grey line under the date",
+  "vars": [
+   "points"
+  ]
+ },
+ "occurrence_sheet.points_recurring": {
+  "text": "{points} pt · terugkerend",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), grey line under the date (recurring mission)",
+  "vars": [
+   "points"
+  ]
+ },
+ "occurrence_sheet.approve": {
+  "text": "Goedkeuren",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), small green button in the child's row (submitted)"
+ },
+ "occurrence_sheet.mark_done": {
+  "text": "Gelukt",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), small green button in the child's row"
+ },
+ "occurrence_sheet.confirm_done": {
+  "text": "Markeren als gelukt voor {name}? {name} krijgt {points} pt.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirmation card (name in bold)",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "occurrence_sheet.cancel": {
+  "text": "Annuleren",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button in the confirmation cards"
+ },
+ "occurrence_sheet.confirm_done_yes": {
+  "text": "Ja, gelukt",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirm button"
+ },
+ "occurrence_sheet.delete_day_choose": {
+  "text": "Missie van deze dag verwijderen? Kies bij wie.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), delete confirmation card (several children, chips below)"
+ },
+ "occurrence_sheet.delete_day_confirm": {
+  "text": "Missie alleen van deze dag verwijderen?",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), delete confirmation card"
+ },
+ "occurrence_sheet.delete": {
+  "text": "Verwijderen",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red delete confirm button"
+ },
+ "occurrence_sheet.end_series_confirm": {
+  "text": "Herhaling vanaf morgen stoppen? De missies van vandaag en eerder blijven staan.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), confirmation card for ending a series"
+ },
+ "occurrence_sheet.end_series": {
+  "text": "Herhaling stoppen",
+  "who": "parent",
+  "max": 20,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button (red in the confirmation, text style in the action list)"
+ },
+ "occurrence_sheet.move_hint_future": {
+  "text": "Wil je deze missie accepteren, zet hem dan op vandaag.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), hint (mission from a future day)"
+ },
+ "occurrence_sheet.move_hint_late": {
+  "text": "Wil je de missie na de deadline nog accepteren, zet hem dan op vandaag.",
+  "who": "parent",
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), hint (overdue mission)"
+ },
+ "occurrence_sheet.move_today": {
+  "text": "Naar vandaag",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button under the hint"
+ },
+ "occurrence_sheet.edit_this_day": {
+  "text": "Alleen deze dag wijzigen",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon (recurring mission)"
+ },
+ "occurrence_sheet.edit_task": {
+  "text": "Missie wijzigen",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon (one-time mission)"
+ },
+ "occurrence_sheet.edit_series": {
+  "text": "Wijzigen vanaf morgen",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), button with a pencil icon"
+ },
+ "occurrence_sheet.delete_this_day": {
+  "text": "Alleen deze dag verwijderen",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red button with a trash can (recurring)"
+ },
+ "occurrence_sheet.delete_task": {
+  "text": "Missie verwijderen",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), red button with a trash can (one-time)"
+ },
+ "occurrence_sheet.template_link": {
+  "text": "Sjabloon in de tab Missies",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission sheet after tapping a mission (parent's Today/Week), link-style button to the template"
+ },
+ "parent_return.button": {
+  "text": "Terug naar mama of papa",
+  "who": "child",
+  "max": 24,
+  "where": "Button to return to the parent (welcome screen and child profile, when the child uses the parent's phone)"
+ },
+ "parent_return.no_screen_lock": {
+  "text": "Deze telefoon heeft geen schermvergrendeling, dus het wachtwoord van de ouder voor de app is nodig.",
+  "who": "parent",
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, explanation"
+ },
+ "parent_return.password_label": {
+  "text": "Wachtwoord van de ouder",
+  "who": "parent",
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), label of the password field"
+ },
+ "parent_return.cancel": {
+  "text": "Annuleren",
+  "who": "parent",
+  "max": 14,
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, button"
+ },
+ "parent_return.submit": {
+  "text": "Terug",
+  "who": "parent",
+  "max": 14,
+  "where": "Return-to-parent button (welcome screen and child profile, child on the parent's phone), password sheet, main button"
+ },
+ "piggy_break.title_sticker": {
+  "text": "De sticker is van jou!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = sticker)"
+ },
+ "piggy_break.title_avatar": {
+  "text": "De avatar is van jou!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = avatar)"
+ },
+ "piggy_break.title_frame": {
+  "text": "De rand is van jou!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = frame)"
+ },
+ "piggy_break.dialog_aria": {
+  "text": "Spaarvarken breken",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, aria-label of the dialog"
+ },
+ "piggy_break.broken_alt": {
+  "text": "Gebroken spaarvarken",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, alt text of the image"
+ },
+ "piggy_break.piggy_alt": {
+  "text": "Spaarvarken",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, alt text of the image"
+ },
+ "piggy_break.final_hit": {
+  "text": "KRAK!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's piggy bank, smash animation, comic speech bubble at the third hammer hit"
+ },
+ "piggy_break.hit": {
+  "text": "Tik!",
+  "who": "child",
+  "max": 8,
+  "where": "Child's piggy bank, smash animation, comic speech bubble at a hammer hit"
+ },
+ "piggy_break.title_reward": {
+  "text": "De beloning is van jou!",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, heading after smashing (goal = reward from a parent)"
+ },
+ "piggy_break.parent_notified": {
+  "text": "Mama of papa heeft een melding gekregen.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text under the reward name"
+ },
+ "piggy_break.set_in_profile": {
+  "text": "Kies hem bij Profiel.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text under the avatar/frame name"
+ },
+ "piggy_break.bonus": {
+  "plural": {
+   "one": "+{count} bonuspunt omdat je gespaard hebt!",
+   "other": "+{count} bonuspunten omdat je gespaard hebt!"
+  },
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, line with the bonus",
+  "vars": [
+   "count"
+  ]
+ },
+ "piggy_break.surplus": {
+  "text": "Wat over is in je spaarvarken, krijg je terug: {points} pt.",
+  "who": "child",
+  "where": "Child's piggy bank, smash animation, small text about the surplus",
+  "vars": [
+   "points"
+  ]
+ },
+ "piggy_break.done": {
+  "text": "Super!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's piggy bank, smash animation, close button"
+ },
+ "piggy_coins.aria": {
+  "text": "Bonus: +{bonus} pt",
+  "who": "child",
+  "where": "Four bonus coins (piggy bank tile in the shop, piggy bank screen), aria-label",
+  "vars": [
+   "bonus"
+  ]
+ },
+ "piggy_tile.title": {
+  "text": "Spaarvarken",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, title (no goal)"
+ },
+ "piggy_tile.intro": {
+  "text": "Spaar punten voor je droombeloning en krijg een bonus!",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, description (no goal)"
+ },
+ "piggy_tile.choose_goal": {
+  "text": "Kies een doel ›",
+  "who": "child",
+  "max": 20,
+  "where": "Child's shop, piggy bank tile at the top, call to action"
+ },
+ "piggy_tile.goal_gone": {
+  "text": "Deze beloning staat niet meer in de winkel",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, warning (goal removed)"
+ },
+ "piggy_tile.inside": {
+  "text": "Erin: {points} pt",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, saved points (goal removed)",
+  "vars": [
+   "points"
+  ]
+ },
+ "piggy_tile.choose_new_goal": {
+  "text": "Kies een nieuw doel ›",
+  "who": "child",
+  "max": 24,
+  "where": "Child's shop, piggy bank tile at the top, call to action (goal removed)"
+ },
+ "piggy_tile.progress": {
+  "text": "{saved} / {cost} pt",
+  "who": "child",
+  "where": "Child's shop, piggy bank tile at the top, saving progress",
+  "vars": [
+   "saved",
+   "cost"
+  ]
+ },
+ "piggy_tile.break_cta": {
+  "text": "🔨 Breken!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's shop, piggy bank tile at the top, call to action (goal reached)"
+ },
+ "qr_code.aria": {
+  "text": "QR-code",
+  "who": "parent",
+  "where": "Invitation sheet in parent's Settings, aria-label of the QR image"
+ },
+ "recurrence_fields.label": {
+  "text": "Herhalen",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the dropdown"
+ },
+ "recurrence_fields.once": {
+  "text": "Eenmalig",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.daily": {
+  "text": "Elke dag",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.days": {
+  "text": "Bepaalde dagen van de week",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.every_n": {
+  "text": "Om de paar weken",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.monthly": {
+  "text": "Elke maand",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, dropdown option"
+ },
+ "recurrence_fields.interval_label": {
+  "text": "Om de hoeveel weken",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the interval dropdown"
+ },
+ "recurrence_fields.interval_option": {
+  "plural": {
+   "one": "om de {count} week",
+   "other": "om de {count} weken"
+  },
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, interval dropdown option (2, 3, 4, 5, 6, 8, 12)",
+  "vars": [
+   "count"
+  ]
+ },
+ "recurrence_fields.day_mon": {
+  "text": "ma",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Monday)"
+ },
+ "recurrence_fields.day_tue": {
+  "text": "di",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Tuesday)"
+ },
+ "recurrence_fields.day_wed": {
+  "text": "wo",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Wednesday)"
+ },
+ "recurrence_fields.day_thu": {
+  "text": "do",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Thursday)"
+ },
+ "recurrence_fields.day_fri": {
+  "text": "vr",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Friday)"
+ },
+ "recurrence_fields.day_sat": {
+  "text": "za",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Saturday)"
+ },
+ "recurrence_fields.day_sun": {
+  "text": "zo",
+  "who": "parent",
+  "max": 3,
+  "where": "Mission/template form (new mission, edit, assign), repeat section, round weekday button (Sunday)"
+ },
+ "recurrence_fields.days_aria": {
+  "text": "Dagen van de week",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, aria-label of the weekday button group"
+ },
+ "recurrence_fields.month_day_label": {
+  "text": "Dag van de maand",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, label of the dropdown"
+ },
+ "recurrence_fields.month_day_option": {
+  "text": "{day}e",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, day-of-month dropdown option (1 to 31)",
+  "vars": [
+   "day"
+  ]
+ },
+ "recurrence_fields.month_day_hint": {
+  "text": "In kortere maanden valt de missie op de laatste dag.",
+  "who": "parent",
+  "where": "Mission/template form (new mission, edit, assign), repeat section, hint under the field (day above 28)"
+ },
+ "sheet.close_aria": {
+  "text": "Sluiten",
+  "who": "both",
+  "where": "Slide-up sheet (many screens), aria-label of the X button in the header"
+ },
+ "shield_meter.aria": {
+  "text": "Schilden: {held} van {max}",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), aria-label of the shield icons",
+  "vars": [
+   "held",
+   "max"
+  ]
+ },
+ "shield_meter.full": {
+  "text": "schilden vol",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), small text next to the icons"
+ },
+ "shield_meter.next": {
+  "text": "volgend schild: {progress}/{every} dagen",
+  "who": "both",
+  "where": "Streak shield bar (child's Points, parent's child details), small text next to the icons",
+  "vars": [
+   "progress",
+   "every"
+  ]
+ },
+ "shield_saved_notice.title": {
+  "text": "Het schild heeft je reeks gered! 🛡️",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, bold title"
+ },
+ "shield_saved_notice.body": {
+  "text": "{date} lukte er iets niet, maar je reeks gaat gewoon door.",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, body",
+  "vars": [
+   "date"
+  ]
+ },
+ "shield_saved_notice.close_aria": {
+  "text": "Sluiten",
+  "who": "child",
+  "where": "One-time info box (Today and child's Points) after a streak is saved by a shield, aria-label of the X button"
+ },
+ "state_badge.upcoming": {
+  "text": "Later",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.todo": {
+  "text": "Nog te doen",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.overdue": {
+  "text": "Achterstallig",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.reported": {
+  "text": "Te bekijken",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.approved": {
+  "text": "Gelukt",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists)"
+ },
+ "state_badge.closed": {
+  "text": "Gedaan door broer of zus",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission status badge (mission sheet and parent's Today/Week lists) (\"only one needs to do it\" mode)"
+ },
+ "tab_bar.nav_aria": {
+  "text": "Navigatie",
+  "who": "both",
+  "where": "Bottom tab bar (parent and child layouts), aria-label"
+ },
+ "task_card.parent_label_default": {
+  "text": "mama/papa",
+  "who": "child",
+  "where": "Child's Today screen, mission card, default value of the parent placeholder in the waiting-for-parent text"
+ },
+ "task_card.done_default": {
+  "text": "Gelukt!",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, default text of the submit button"
+ },
+ "task_card.overdue_flag": {
+  "text": "Achterstallig · {relative_day}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, red flag in the meta line",
+  "vars": [
+   "relative_day"
+  ]
+ },
+ "task_card.due_time": {
+  "text": "vóór {time}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, time in the meta line",
+  "vars": [
+   "time"
+  ]
+ },
+ "task_card.to_fix": {
+  "text": "↩ Probeer het nog eens",
+  "who": "child",
+  "where": "Child's Today screen, mission card, rejected submission without a comment"
+ },
+ "task_card.to_fix_comment": {
+  "text": "↩ Probeer het nog eens: {comment}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, rejected submission with the parent's comment",
+  "vars": [
+   "comment"
+  ]
+ },
+ "task_card.sending": {
+  "text": "Versturen…",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, status (offline submission queued)"
+ },
+ "task_card.waiting_for": {
+  "text": "Wacht op goedkeuring: {parent}",
+  "who": "child",
+  "where": "Child's Today screen, mission card, status after submission",
+  "vars": [
+   "parent"
+  ]
+ },
+ "task_card.done": {
+  "text": "Gelukt ✓",
+  "who": "child",
+  "max": 14,
+  "where": "Child's Today screen, mission card, status after approval"
+ },
+ "task_card.done_by_sibling": {
+  "text": "Gedaan door broer of zus",
+  "who": "child",
+  "where": "Child's Today screen, mission card, status (\"only one needs to do it\" mode)"
+ },
+ "task_form.hint_series_edit": {
+  "text": "Wijzigingen gelden alleen voor de toekomst. Missies die al gelukt zijn, blijven zoals ze zijn.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the date"
+ },
+ "task_form.err_title_required": {
+  "text": "Vul een naam voor de missie in.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_no_assignee": {
+  "text": "Kies wie de missie doet.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_no_days": {
+  "text": "Kies minstens één dag van de week.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.err_date_before_tomorrow": {
+  "text": "Kies morgen of een latere dag.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error (series edited from tomorrow)"
+ },
+ "task_form.err_past_day": {
+  "text": "Je kunt geen missie toevoegen voor een dag die al voorbij is. Zet hem op vandaag.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), validation error"
+ },
+ "task_form.name_label": {
+  "text": "Naam",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), field label"
+ },
+ "task_form.name_placeholder": {
+  "text": "bv. Je kamer opruimen",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), placeholder of the name field"
+ },
+ "task_form.description_label": {
+  "text": "Beschrijving (optioneel)",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), field label"
+ },
+ "task_form.description_placeholder": {
+  "text": "Details, bv. “ook je bureau”",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), placeholder of the description field"
+ },
+ "task_form.who_label": {
+  "text": "Wie",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label above the child chips"
+ },
+ "task_form.no_children": {
+  "text": "Voeg eerst een kind toe in Opties.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint when there are no children"
+ },
+ "task_form.shared_label": {
+  "text": "Hoe doen ze het?",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), toggle label (several children)"
+ },
+ "task_form.shared_each": {
+  "text": "Ieder apart",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission form (assigning from the menu, series editing), toggle segment"
+ },
+ "task_form.shared_any": {
+  "text": "Eén is genoeg",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission form (assigning from the menu, series editing), toggle segment"
+ },
+ "task_form.shared_each_hint": {
+  "text": "Elk kind doet de missie en krijgt punten.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the toggle"
+ },
+ "task_form.shared_any_hint": {
+  "text": "De missie verdwijnt zodra je hem bij één kind goedkeurt.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the toggle"
+ },
+ "task_form.date_label_once": {
+  "text": "Wanneer",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the date field (one-time)"
+ },
+ "task_form.date_label_from": {
+  "text": "Vanaf",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the date field (recurring)"
+ },
+ "task_form.due_time_checkbox": {
+  "text": "Vóór een bepaalde tijd",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the checkbox"
+ },
+ "task_form.time_label": {
+  "text": "Tijd",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), label of the time field"
+ },
+ "task_form.time_hint": {
+  "text": "Na deze tijd is de missie achterstallig.",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), hint under the time"
+ },
+ "task_form.points_label": {
+  "text": "Punten",
+  "who": "parent",
+  "where": "Mission form (assigning from the menu, series editing), toggle label"
+ },
+ "task_form.points_small": {
+  "text": "Klein · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "task_form.points_medium": {
+  "text": "Middel · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "task_form.points_large": {
+  "text": "Groot · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Mission form (assigning from the menu, series editing), segment"
+ },
+ "template_form.err_title_required": {
+  "text": "Vul een naam voor de missie in.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), validation error"
+ },
+ "template_form.err_no_days": {
+  "text": "Kies minstens één dag van de week.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), validation error"
+ },
+ "template_form.name_label": {
+  "text": "Naam",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), field label"
+ },
+ "template_form.name_placeholder": {
+  "text": "bv. Je kamer opruimen",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), placeholder"
+ },
+ "template_form.description_label": {
+  "text": "Beschrijving (optioneel)",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), field label"
+ },
+ "template_form.description_placeholder": {
+  "text": "Details, bv. “ook je bureau”",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), placeholder"
+ },
+ "template_form.defaults_title": {
+  "text": "Standaard",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), section heading"
+ },
+ "template_form.defaults_note": {
+  "text": "Dit kun je aanpassen als je de missie geeft.",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), grey text under the heading"
+ },
+ "template_form.due_time_checkbox": {
+  "text": "Vóór een bepaalde tijd",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), label of the checkbox"
+ },
+ "template_form.time_label": {
+  "text": "Tijd",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), label of the time field"
+ },
+ "template_form.points_label": {
+  "text": "Punten",
+  "who": "parent",
+  "where": "Template form in the missions menu (new mission, template editing), toggle label"
+ },
+ "template_form.points_small": {
+  "text": "Klein · 5",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "template_form.points_medium": {
+  "text": "Middel · 10",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "template_form.points_large": {
+  "text": "Groot · 20",
+  "who": "parent",
+  "max": 12,
+  "where": "Template form in the missions menu (new mission, template editing), segment"
+ },
+ "theme_avatar_grid.item_aria": {
+  "text": "{album}: {name}",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), aria-label of an avatar tile",
+  "vars": [
+   "album",
+   "name"
+  ]
+ },
+ "theme_avatar_grid.own_theme": {
+  "text": "Jouw thema",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading"
+ },
+ "theme_avatar_grid.other_themes": {
+  "text": "Andere thema’s",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading"
+ },
+ "theme_avatar_grid.theme_avatars": {
+  "text": "Avatars van thema’s",
+  "who": "both",
+  "where": "Theme avatar grid (parent's Settings, child's Profile), section heading (when there is no custom theme)"
+ },
+ "theme_picker.preview_title": {
+  "text": "Kamer",
+  "who": "both",
+  "max": 10,
+  "where": "Theme picker (child's Themes, Settings parent theme), title of the card thumbnail in the theme preview"
+ },
+ "theme_picker.selected": {
+  "text": "Gekozen",
+  "who": "both",
+  "max": 12,
+  "where": "Theme picker (child's Themes, Settings parent theme), marker of the current theme"
+ },
+ "pack_stage.next_pack": {
+  "text": "Volgend pakje ({count})",
+  "who": "child",
+  "max": 24,
+  "where": "Opening a sticker pack (full-screen overlay for the child), main button when more packs are waiting",
+  "vars": [
+   "count"
+  ]
+ },
+ "pack_stage.super": {
+  "text": "Super!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), main button (last pack)"
+ },
+ "pack_stage.dialog_aria": {
+  "text": "Stickerpakje. {caption}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), aria-label of the dialog",
+  "vars": [
+   "caption"
+  ]
+ },
+ "pack_stage.brand_title": {
+  "text": "{app_name}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), large text on the pack artwork",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "pack_stage.brand_tagline": {
+  "text": "voor het gezin",
+  "who": "child",
+  "max": 16,
+  "where": "Opening a sticker pack (full-screen overlay for the child), subtitle on the pack artwork"
+ },
+ "pack_stage.open_hint": {
+  "text": "Veeg met je vinger over de bovenrand van het pakje",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), hint under the closed pack (first line)"
+ },
+ "pack_stage.open_hint_tap": {
+  "text": "of tik er een paar keer op",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), hint (second line, smaller)"
+ },
+ "pack_stage.open_sr": {
+  "text": "Pakje openen",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), button for screen-reader/keyboard users only"
+ },
+ "pack_stage.sticker_n_of": {
+  "text": "Sticker {index} van {total}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), card heading (several stickers)",
+  "vars": [
+   "index",
+   "total"
+  ]
+ },
+ "pack_stage.new_sticker": {
+  "text": "Nieuwe sticker!",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), card heading (single sticker / summary)"
+ },
+ "pack_stage.rarity_album": {
+  "text": "{rarity} · album {album}",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), grey text under the sticker name",
+  "vars": [
+   "rarity",
+   "album"
+  ]
+ },
+ "pack_stage.to_album": {
+  "text": "Naar album",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button"
+ },
+ "pack_stage.done": {
+  "text": "Mooi zo!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button (last sticker in the pack)"
+ },
+ "pack_stage.next": {
+  "text": "Volgende!",
+  "who": "child",
+  "max": 14,
+  "where": "Opening a sticker pack (full-screen overlay for the child), button (next sticker)"
+ },
+ "pack_stage.new_stickers": {
+  "text": "Nieuwe stickers!",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), summary heading (several stickers)"
+ },
+ "pack_stage.skip_aria": {
+  "text": "Overslaan (ingedrukt houden of activeren met de schermlezer)",
+  "who": "child",
+  "where": "Opening a sticker pack (full-screen overlay for the child), aria-label of the skip button"
+ },
+ "pack_stage.skip": {
+  "text": "Verder",
+  "who": "child",
+  "max": 8,
+  "where": "Opening a sticker pack (full-screen overlay for the child), small round button (hold for about 1 second)"
+ }
+}

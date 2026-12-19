@@ -1,0 +1,77 @@
+{
+ "parent_rewards.one_time_hint": {
+  "verdict": "change",
+  "proposed": "子どものだれかが選ぶと、ショップから消えます（例：映画に行く）。キャンセルしてポイントを返すと、また表示されます。",
+  "reason": "「いずれかの子どもが」は硬く翻訳調。家庭向けなら「子どものだれかが」が自然"
+ },
+ "parent_rewards.permanent_hint": {
+  "verdict": "change",
+  "proposed": "何度でも交換できます（例：100ptでおこづかい300円）。",
+  "reason": "「タブレット用のおこづかい」は不自然な言い方。原文の意味がタブレット時間ならその旨に書き直すこと（例：タブレット30分）"
+ },
+ "parent_rewards.savers_warning_delete": {
+  "verdict": "change",
+  "proposed": "{savers_note}削除すると、このごほうびを目標にした貯金箱はわれなくなります。ためたポイントはなくならず、子どもは新しい目標を選ぶか、ポイントを取り出せます。",
+  "reason": "「このごほうびでは貯金箱をわれなく」は分かりにくい。最後の文は事実の断定に聞こえるので「〜できます」に"
+ },
+ "parent_rewards.savers_warning_hide": {
+  "verdict": "change",
+  "proposed": "{savers_note}非表示にすると、このごほうびを目標にした貯金箱はわれなくなります。ためたポイントはなくならず、子どもは新しい目標を選ぶか、ポイントを取り出せます。",
+  "reason": "delete版と同じ理由（分かりやすさ・統一）"
+ },
+ "parent_rewards.pack_name_placeholder": {
+  "verdict": "change",
+  "proposed": "例：ゆいの絵",
+  "reason": "「はなの絵」は「花の絵」とも読めてあいまい。名前だとはっきり分かる例に"
+ },
+ "parent_pack.upload_progress": {
+  "verdict": "change",
+  "proposed": "アップロード中…（{current}／{total}）",
+  "reason": "日本語と変数の間に半角スペースは入れない（カードの規則）。進捗は括弧で示すのが一般的"
+ },
+ "parent_pack.upload_done": {
+  "verdict": "change",
+  "proposed": "{total}枚中{done}枚を追加しました。",
+  "reason": "画像の助数詞は「枚」が自然。「件」は事務的"
+ },
+ "parent_kid.err_bonus_amount": {
+  "verdict": "change",
+  "proposed": "ポイントは1〜{max}の範囲で入力してください。",
+  "reason": "「〜の数で入力」は不自然。範囲を示す定型は「〜の範囲で」"
+ },
+ "parent_kid.err_bonus_reason": {
+  "verdict": "change",
+  "proposed": "理由を入力してください。",
+  "reason": "「ポイントの理由」は不自然な連結。入力欄のラベルが「理由」なのでこれで十分"
+ },
+ "parent_kid.status_approved": {
+  "verdict": "change",
+  "proposed": "承認済み",
+  "reason": "隣のバッジ「承認待ち」と対になる言葉。カードでも承認後の状態は「承認済み」と決まっている"
+ },
+ "parent_kid.shield_saved_on": {
+  "verdict": "change",
+  "proposed": "盾で連続記録を守った日：{dates}",
+  "reason": "カードで保護者向けは「盾」（たては子ども向けのみ）"
+ },
+ "parent_kid.shield_not_used": {
+  "verdict": "change",
+  "proposed": "盾はまだ使われていません。",
+  "reason": "保護者向けは「盾」（カード）"
+ },
+ "parent_kid.shield_explainer": {
+  "verdict": "change",
+  "proposed": "ミスなしの日が7日続くごとに、子どもは盾を1つもらえます（最大2つ）。盾が守るのは連続記録だけです。ミッションは未完了のまま残り、その日はシールパックまでの日数に入りません。",
+  "reason": "保護者向けは「盾」（カード）"
+ },
+ "parent_kid.shield_badge": {
+  "verdict": "change",
+  "proposed": "盾で連続記録を守った",
+  "reason": "保護者向けは「盾」（カード）。W=10 ≤ 13"
+ },
+ "parent_kid.bonus_amount_placeholder": {
+  "verdict": "change",
+  "proposed": "または数字を入力",
+  "reason": "入力欄では「数字を入力」が定型"
+ }
+}

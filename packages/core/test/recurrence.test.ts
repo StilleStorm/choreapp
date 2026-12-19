@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import {
   type Recurrence,
   describeRecurrence,
+  summarizeRecurrence,
   expandOccurrences,
   nextOccurrence,
   parseRRule,
@@ -139,6 +140,14 @@ describe('expanding occurrences', () => {
   it('finds the next occurrence', () => {
     expect(nextOccurrence(s({ kind: 'monthly', day: 31 }, '2026-01-31'), '2026-04-01')).toBe('2026-04-30');
     expect(nextOccurrence(s({ kind: 'once' }, '2026-01-01'), '2026-04-01')).toBeNull();
+  });
+
+  it('summarizes rules without wording', () => {
+    expect(summarizeRecurrence({ kind: 'weekly', interval: 1, days: [7, 1, 2, 3, 4, 5, 6] })).toEqual({ kind: 'daily' });
+    expect(summarizeRecurrence({ kind: 'weekly', interval: 1, days: [5, 1, 5] })).toEqual({ kind: 'weekly', days: [1, 5] });
+    expect(summarizeRecurrence({ kind: 'weekly', interval: 2, days: [6] })).toEqual({ kind: 'everyNWeeks', interval: 2, days: [6] });
+    expect(summarizeRecurrence({ kind: 'monthly', day: 28 })).toEqual({ kind: 'monthly', day: 28, orLastDay: false });
+    expect(summarizeRecurrence({ kind: 'monthly', day: 29 })).toEqual({ kind: 'monthly', day: 29, orLastDay: true });
   });
 
   it('describes rules in Polish', () => {

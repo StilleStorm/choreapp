@@ -1,0 +1,329 @@
+{
+ "en": {
+  "api_label.licenses_dicebear_remix": {
+   "text": "remix of DiceBear",
+   "alternatives": [
+    "adapted from DiceBear"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ },
+ "de": {
+  "login.title": {
+   "text": "Eltern-Anmeldung",
+   "alternatives": [
+    "Anmelden"
+   ],
+   "who": "parent",
+   "where": "Login screen heading (bar with a back button); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "login.submit": "Anmelden"
+   }
+  },
+  "join.title_add_home": {
+   "text": "Noch ein Zuhause",
+   "alternatives": [
+    "Weiteres Zuhause"
+   ],
+   "who": "child",
+   "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_add_home": "Du fügst ein weiteres Zuhause hinzu. Bitte die Erwachsenen dort um einen Code: Optionen → Kind hinzufügen. Dein jetziges Zuhause bleibt auf dem Handy."
+   }
+  },
+  "join.title_as_parent": {
+   "text": "Familie beitreten",
+   "alternatives": [
+    "Beitreten"
+   ],
+   "who": "parent",
+   "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_as_parent": "Bitte eine erwachsene Person, die schon in der Familie ist, um einen Code: Optionen → Erwachsene Person hinzufügen. Dort erscheinen ein QR-Code und 6 Ziffern. Nach der Eingabe legst du dein eigenes Konto an (E-Mail-Adresse und Passwort).",
+    "join.submit_join": "Beitreten"
+   }
+  },
+  "join.title_default": {
+   "text": "Familie beitreten",
+   "alternatives": [
+    "Mach mit!"
+   ],
+   "who": "child",
+   "where": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_child": "Deine Eltern zeigen in ihrer App einen QR-Code und 6 Ziffern: Optionen → Kind hinzufügen.",
+    "join.submit_join": "Beitreten"
+   }
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "Bearbeitung von DiceBear",
+   "alternatives": [
+    "Remix von DiceBear"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ },
+ "uk": {
+  "join.title_add_home": {
+   "text": "Ще один дім",
+   "alternatives": [
+    "Додай ще дім"
+   ],
+   "who": "child",
+   "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 16,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_add_home": "Ти додаєш ще один дім. Попроси в дорослого з того дому код: Параметри → Додати дитину. Твій теперішній дім залишиться на телефоні."
+   }
+  },
+  "join.title_as_parent": {
+   "text": "Ще один дорослий",
+   "alternatives": [
+    "Приєднатися"
+   ],
+   "who": "parent",
+   "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 16,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_as_parent": "Попросіть код у дорослого, який уже є в родині: Параметри → Додати дорослого. Там з’являться QR-код і 6 цифр. Після введення коду ви створите свій обліковий запис (електронна пошта й пароль).",
+    "join.submit_join": "Приєднатися"
+   }
+  },
+  "join.title_default": {
+   "text": "Приєднайся",
+   "alternatives": [
+    "Вхід за кодом"
+   ],
+   "who": "child",
+   "where": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 16,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_child": "Дорослі показують QR-код і 6 цифр у своєму застосунку: Параметри → Додати дитину.",
+    "join.submit_join": "Приєднатися"
+   }
+  },
+  "state_badge.upcoming": {
+   "text": "Пізніше",
+   "who": "parent",
+   "where": "Mission status badge: a small chip at the right end of a list row, beside the mission title (mission sheet and parent's Today/Week lists)",
+   "max": 15,
+   "length_rule": "as short as possible, aim for 12 characters or fewer",
+   "other_badges_in_set": {
+    "state_badge.todo": "До виконання",
+    "state_badge.overdue": "Прострочено",
+    "state_badge.reported": "До перевірки",
+    "state_badge.approved": "Виконано",
+    "state_badge.closed": "Виконав брат чи сестра"
+   },
+   "state_meaning": "scheduled for later today"
+  },
+  "state_badge.todo": {
+   "text": "До виконання",
+   "who": "parent",
+   "where": "Mission status badge: a small chip at the right end of a list row, beside the mission title (mission sheet and parent's Today/Week lists)",
+   "max": 15,
+   "length_rule": "as short as possible, aim for 12 characters or fewer",
+   "other_badges_in_set": {
+    "state_badge.upcoming": "Пізніше",
+    "state_badge.overdue": "Прострочено",
+    "state_badge.reported": "До перевірки",
+    "state_badge.approved": "Виконано",
+    "state_badge.closed": "Виконав брат чи сестра"
+   },
+   "state_meaning": "waiting for the child to do it"
+  },
+  "state_badge.overdue": {
+   "text": "Прострочено",
+   "who": "parent",
+   "where": "Mission status badge: a small chip at the right end of a list row, beside the mission title (mission sheet and parent's Today/Week lists)",
+   "max": 15,
+   "length_rule": "as short as possible, aim for 12 characters or fewer",
+   "other_badges_in_set": {
+    "state_badge.upcoming": "Пізніше",
+    "state_badge.todo": "До виконання",
+    "state_badge.reported": "До перевірки",
+    "state_badge.approved": "Виконано",
+    "state_badge.closed": "Виконав брат чи сестра"
+   },
+   "state_meaning": "past its deadline"
+  },
+  "state_badge.reported": {
+   "text": "До перевірки",
+   "alternatives": [
+    "На перевірці"
+   ],
+   "who": "parent",
+   "where": "Mission status badge: a small chip at the right end of a list row, beside the mission title (mission sheet and parent's Today/Week lists)",
+   "max": 15,
+   "length_rule": "as short as possible, aim for 12 characters or fewer",
+   "other_badges_in_set": {
+    "state_badge.upcoming": "Пізніше",
+    "state_badge.todo": "До виконання",
+    "state_badge.overdue": "Прострочено",
+    "state_badge.approved": "Виконано",
+    "state_badge.closed": "Виконав брат чи сестра"
+   },
+   "state_meaning": "the child reported it done; waiting for the parent to check and confirm"
+  },
+  "state_badge.approved": {
+   "text": "Виконано",
+   "alternatives": [
+    "Підтверджено"
+   ],
+   "who": "parent",
+   "where": "Mission status badge: a small chip at the right end of a list row, beside the mission title (mission sheet and parent's Today/Week lists)",
+   "max": 15,
+   "length_rule": "as short as possible, aim for 12 characters or fewer",
+   "other_badges_in_set": {
+    "state_badge.upcoming": "Пізніше",
+    "state_badge.todo": "До виконання",
+    "state_badge.overdue": "Прострочено",
+    "state_badge.reported": "До перевірки",
+    "state_badge.closed": "Виконав брат чи сестра"
+   },
+   "state_meaning": "done and confirmed"
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "адаптація DiceBear",
+   "alternatives": [
+    "ремікс DiceBear"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ },
+ "es": {
+  "login.title": {
+   "text": "Iniciar sesión",
+   "alternatives": [
+    "Acceso de adultos"
+   ],
+   "who": "parent",
+   "where": "Login screen heading (bar with a back button); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "login.submit": "Iniciar sesión"
+   }
+  },
+  "join.title_as_parent": {
+   "text": "Únete como adulto",
+   "alternatives": [
+    "Otro adulto"
+   ],
+   "who": "parent",
+   "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_as_parent": "Pide un código a un adulto que ya esté en la familia: Ajustes → Añadir otro adulto. En su pantalla aparecerán un código QR y 6 dígitos. Después de escribir el código, crearás tu propia cuenta (correo y contraseña).",
+    "join.submit_join": "Unirme"
+   }
+  },
+  "join.title_default": {
+   "text": "Entrar con código",
+   "alternatives": [
+    "¡Únete!"
+   ],
+   "who": "child",
+   "where": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_child": "Mamá o papá te muestra un código QR y 6 dígitos en su app: Ajustes → Añadir niño o niña.",
+    "join.submit_join": "Unirme"
+   }
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "remezcla de DiceBear",
+   "alternatives": [
+    "adaptación de DiceBear"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ },
+ "fr": {
+  "join.title_reset": {
+   "text": "Mot de passe",
+   "alternatives": [
+    "Réinitialisation"
+   ],
+   "who": "parent",
+   "where": "Join screen heading after entering a password reset code; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.reset_intro": "Nouveau mot de passe pour : <b>{name}</b>.",
+    "join.submit_reset": "Enregistrer"
+   }
+  },
+  "join.title_add_home": {
+   "text": "Une autre maison",
+   "alternatives": [
+    "Nouvelle maison"
+   ],
+   "who": "child",
+   "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_add_home": "Tu ajoutes une autre maison. Demande le code à un adulte de cette maison-là : Paramètres → Ajouter un enfant. Ta maison actuelle reste sur le téléphone."
+   }
+  },
+  "join.title_as_parent": {
+   "text": "Autre parent",
+   "alternatives": [
+    "Rejoindre"
+   ],
+   "who": "parent",
+   "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_as_parent": "Demandez le code à un adulte qui fait déjà partie de la famille : Paramètres → Ajouter un parent ou un adulte. Il affichera un code QR et 6 chiffres. Après avoir saisi le code, vous créerez votre compte (e-mail et mot de passe).",
+    "join.submit_join": "Rejoindre"
+   }
+  },
+  "join.title_default": {
+   "text": "Rejoindre",
+   "alternatives": [
+    "Code de famille"
+   ],
+   "who": "child",
+   "where": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_child": "Papa ou maman affiche un code QR et 6 chiffres dans son appli : Paramètres → Ajouter un enfant.",
+    "join.submit_join": "Rejoindre"
+   }
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "adaptation de DiceBear",
+   "alternatives": [
+    "remix de DiceBear"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ }
+}

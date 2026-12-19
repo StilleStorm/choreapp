@@ -1,0 +1,47 @@
+{
+ "store.title": {
+  "pl": "Zadania – rodzinne misje",
+  "who": "public",
+  "where": "Tytuł karty Google Play. NIE tłumaczyć: zatwierdzone nazwy per język w ~/StudioManagement/wspolne/portfolio/zadania/nazwy-jezykowe.md (Lista zatwierdzona)",
+  "where_en": "Google Play listing title. DO NOT translate: per-language names are approved in the studio's approved-names list",
+  "max": 30,
+  "file": "Play Console, domyślne informacje o aplikacji (pl-PL), odczyt 15.12.2026"
+ },
+ "store.short_description": {
+  "pl": "Domowe misje dla dzieci: punkty, naklejki i nagrody. Bez reklam.",
+  "who": "public",
+  "where": "Krótki opis w Google Play, widoczny pod tytułem",
+  "where_en": "Short description in Google Play, shown under the title",
+  "max": 80,
+  "file": "Play Console pl-PL"
+ },
+ "store.full_description": {
+  "pl": "Zadania zamieniają domowe obowiązki w rodzinne misje. Rodzic dodaje zadania, dziecko odhacza je na swoim telefonie, zbiera punkty i wymienia je na nagrody ustalone w rodzinie.\n\nDLA DZIECI\n• Własny ekran „Dziś” z listą misji na cały dzień\n• Punkty, naklejki i awatary do kolekcjonowania\n• Sklepik z nagrodami, które wymyśla rodzina\n• 25 motywów do wyboru – każde dziecko urządza aplikację po swojemu\n\nDLA RODZICÓW\n• Zadania jednorazowe i powtarzalne, z punktami za wykonanie\n• Zatwierdzanie wykonanych zadań i powiadomienia\n• Kilkoro dzieci i kilku dorosłych w jednej rodzinie\n• Dziecko może należeć do kilku domów (np. u mamy i u taty)\n\nBEZPIECZNIE DLA DZIECI\n• Dziecko nie podaje adresu e-mail ani hasła – dołącza, skanując kod QR lub wpisując jednorazowy kod od rodzica\n• Bez reklam, bez zakupów w aplikacji, bez śledzenia\n• Rodzic w każdej chwili może usunąć profil dziecka lub całą rodzinę razem z danymi\n\nAplikacja jest darmowa.",
+  "who": "public",
+  "where": "Pełny opis w Google Play",
+  "where_en": "Full description in Google Play",
+  "max": 4000,
+  "file": "Play Console pl-PL",
+  "note": "Tekst polski pisany przed obecnymi funkcjami (brak: albumy naklejek, boostery, skarbonka, sklep z naklejkami). Zaczyna się od „domowe obowiązki” – w innych językach NIE używać słów chores/obowiązki (reguła Pjotera). Pełny opis lepiej NAPISAĆ w każdym języku od nowa na bazie tej listy funkcji niż tłumaczyć."
+ },
+ "store.release_notes_template": {
+  "pl": "Nowość: {feature}.",
+  "vars": {
+   "feature": "krótki opis nowości"
+  },
+  "who": "public",
+  "where": "Informacje o wersji (co nowego) w Google Play, wzór",
+  "where_en": "Release notes (what's new) in Google Play, template",
+  "max": 500,
+  "file": "scripts/play-upload.py"
+ },
+ "store.feature_graphic_line": {
+  "pl": "Obowiązki domowe jak gra:\npunkty, naklejki i nagrody",
+  "who": "parent",
+  "where": "Grafika główna karty Google Play (feature graphic, 1024×500): po lewej ikona, po prawej duża nazwa aplikacji, pod nią hasło (welcome.tagline), pod nim to zdanie w DWÓCH liniach (ok. 26 znaków każda, pogrubiony krój bezszeryfowy ok. 30 px), niżej trzy awatary. Tekst musi naturalnie dzielić się na dwie linie; miejsce podziału = dokładnie jeden znak nowej linii w tekście.",
+  "where_en": "Google Play feature graphic (1024×500 image): app icon on the left; on the right the app name in large type, the tagline under it, and under the tagline this sentence set in TWO lines (about 26 characters each, bold sans-serif at about 30 px), with three avatars below. The text must split naturally into two lines; the line break is marked by exactly one newline character inside the text.",
+  "max": 57,
+  "file": "docs/play/feature-graphic.png (renderowana per język)",
+  "note": "Tekst marketingowy obok nazwy aplikacji i hasła; nie powtarzać hasła słowo w słowo ani trzeci raz tego samego słowa co nazwa i hasło. `max` 57 = 2 × 28 znaków + znak nowej linii (narzędzie liczy go jako 1). Każda linia najwyżej 28 znaków (japoński: najwyżej 14 znaków pełnej szerokości w linii). Polskie „obowiązki domowe” tylko w pl – w innych językach bez słów zakazanych z kart (chores itp.): sens „to, co dziecko robi w domu, staje się grą”. Żadnych obietnic ponad pl."
+ }
+}

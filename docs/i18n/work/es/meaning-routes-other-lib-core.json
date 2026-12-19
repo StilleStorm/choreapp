@@ -1,0 +1,74 @@
+{
+ "login.reset_hint": {
+  "decision": "use_naturalness",
+  "reason": "'Código de nueva contraseña' = parent_settings.password_reset_code; 'Código de mamá o papá' = welcome.kid_button"
+ },
+ "register.intro": {
+  "decision": "use_naturalness",
+  "reason": "mismo sentido (primer adulto; luego invita al otro adulto y a los ninos con QR)"
+ },
+ "join.intro_as_parent": {
+  "decision": "use_naturalness",
+  "reason": "'Añadir otro adulto' = add_adult_button; sujeto aclarado"
+ },
+ "join.child_name_label": {
+  "decision": "use_naturalness",
+  "reason": "mismo sentido (como llamarte / que nombre usar)"
+ },
+ "join.reconnect_intro": {
+  "decision": "use_naturalness",
+  "reason": "puntos y stickers se conservan: igual que pl"
+ },
+ "update.explain_with_size": {
+  "decision": "use_naturalness",
+  "reason": "igual que join.reconnect_intro"
+ },
+ "update.explain": {
+  "decision": "use_naturalness",
+  "reason": "igual que join.reconnect_intro"
+ },
+ "err.network": {
+  "decision": "use_naturalness",
+  "reason": "mismo sentido"
+ },
+ "err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "igual que api_err.points_too_high"
+ },
+ "err.not_pending": {
+  "decision": "use_naturalness",
+  "reason": "mismo sentido (ya revisada)"
+ },
+ "unlock.android_subtitle": {
+  "decision": "use_naturalness",
+  "reason": "mismo sentido (desbloquear como el telefono)"
+ },
+ "task_icon.cap": {
+  "decision": "use_naturalness",
+  "reason": "gorra = czapka (con visera); sin cambio de sentido"
+ },
+ "theme.lanterns.done_label": {
+  "decision": "use_naturalness",
+  "reason": "etiqueta de 'hecho' celebratoria; sentido equivalente a 'Zapal!'"
+ },
+ "err.move_to_today_future": {
+  "decision": "fix",
+  "text": "Para que acepten esta misión, pásala a hoy.",
+  "reason": "pl 'zaliczyć' = aceptar (distincion deliberada con aprobar/completar); 'completar' la pierde, igual que err.move_to_today"
+ },
+ "err.admin_must_delete_family": {
+  "decision": "fix",
+  "text": "Primero, el administrador cede su rol a otro adulto o elimina toda la familia.",
+  "reason": "termino coherente con 'Ceder el rol' de la app (transfer_admin); 'pasa su rol' no coincide"
+ },
+ "theme.ghosts.title": {
+  "decision": "fix",
+  "text": "Fantasmas espantosos y tiernos",
+  "reason": "pl 'straszne, ale słodkie'; 'tiernos de miedo' se lee como 'tiernos por el miedo' (max 30: 29)"
+ },
+ "task_icon.toilet": {
+  "decision": "fix",
+  "text": "Baño",
+  "reason": "pl 'Łazienka' = solo el lugar; 'Limpiar el baño' anade una accion"
+ }
+}

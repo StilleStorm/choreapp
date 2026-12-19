@@ -1,0 +1,379 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "lt": "užduotis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "pareiga",
+   "darbas (jako główny termin)",
+   "namų darbai",
+   "namų ruošos darbai",
+   "prievolė"
+  ],
+  "note_lt": "główny termin, spójnie z nazwą «Užduotys»; ż.: užduotis, užduotys, užduočių; „atlikti užduotį”; w lt neutralne i growe (kasdienės užduotys), NIE obowiązek; nigdy „namų užduotis”"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "lt": "misija",
+  "lt_status": "approved",
+  "note_lt": "synonim w tonie zabawy (nagłówki, sklep: „šeimos misijos”); misija, misijos, misijų; główny termin w UI to „užduotis”"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "lt": "Padariau!",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "Atlikta! (w przycisku dziecka – urzędowe)",
+   "Aš padariau/padariusi (forma z rodzajem)"
+  ],
+  "note_lt": "jedna forma – czas przeszły 1. os. nie ma rodzaju; przełącznik Zrobiłem/Zrobiłam zbędny"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "lt": "patvirtinti",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "užtvirtinti",
+   "aprobuoti",
+   "įskaityti (to pass_late)"
+  ],
+  "note_lt": "przycisk „Patvirtinti”, stan „Patvirtinta”; CELOWO inne niż pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "lt": "grąžinti",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "atmesti",
+   "atsisakyti",
+   "nubausti"
+  ],
+  "note_lt": "łagodnie: „Grąžinti”, dziecko: „Pabandyk dar kartą”; status „Grąžinta”"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "lt": "taškai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "punktai",
+   "očkai",
+   "balai (= oceny szkolne)"
+  ],
+  "note_lt": "taškas/taškai/taško/taškų; „uždirbti taškų” (dopełniacz cząstkowy); skrót „tšk.”"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "lt": "lipdukas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "naklejka",
+   "stikeris",
+   "lipdukėlis"
+  ],
+  "note_lt": "m.: lipdukas, lipdukai, lipduko, lipdukų; „lipdukų albumas”; rzadkość w r. męskim"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "lt": "albumas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "albumas lipdukų (szyk pl)"
+  ],
+  "note_lt": "„lipdukų albumas” – dopełniacz przed rzeczownikiem"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "lt": "pakelis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "paketas",
+   "pakas",
+   "pačka",
+   "busteris"
+  ],
+  "note_lt": "„lipdukų pakelis” (jak Panini lt); „Atidaryk pakelį!”; pakeliai to nagroda za serię, nie zakup"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "lt": "taupyklė",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "kopilka",
+   "kiaulė (sama)"
+  ],
+  "note_lt": "„įdėti į taupyklę”, „sudaužyti taupyklę” / łagodniej „atidaryti taupyklę”"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "lt": "prizas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "atlygis",
+   "atlyginimas",
+   "premija"
+  ],
+  "note_lt": "zakładka i nagłówek „Prizai”; w dłuższych/prawnych tekstach dopuszczalne „apdovanojimas”; atlygis = wynagrodzenie (pieniądze)"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "lt": "parduotuvė",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "magazinas",
+   "šopas",
+   "krautuvėlė",
+   "parduotuvėlė"
+  ],
+  "note_lt": "zakładka „Parduotuvė” (10 zn. = max); zawsze za taškai, nigdy za pieniądze („pirkti už taškus” OK u dziecka, w sklepie „iškeisti į taškus”)"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "lt": "serija",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "streakas",
+   "ruožas",
+   "kartojimas (to schedule)"
+  ],
+  "note_lt": "„7 dienų serija”, „7 dienos iš eilės”; nigdy dla powtarzania zadania"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "lt": "papildomi taškai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "bonusas",
+   "premija (= premia pracownicza, pieniądze)"
+  ],
+  "note_lt": "jako rzeczownik bez „taškai”: „priedas”; „+5 papildomi taškai”"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "lt": "tema",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "motyvas",
+   "stilius"
+  ],
+  "note_lt": "jak Android lt („Tamsioji tema”); 25 temos → „25 temos” (few)"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "lt": "avataras",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "avatarka"
+  ],
+  "note_lt": "r. męski: paprastas/retas avataras"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "lt": "rėmelis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "ramka",
+   "ramkė",
+   "rėmas (za duże – rama obrazu)"
+  ],
+  "note_lt": "„avataro rėmelis”; r. męski"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "lt": "paprastas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "dažnas",
+   "eilinis"
+  ],
+  "note_lt": "zgodność rodzaju: paprastas lipdukas/avataras/rėmelis (m.), paprasta užduotis (ż.)"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "lt": "retas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "retenybė (jako przymiotnik)"
+  ],
+  "note_lt": "zgodność rodzaju: retas lipdukas, reta (ż.)"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "lt": "legendinis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "legendarinis"
+  ],
+  "note_lt": "zgodność rodzaju: legendinis lipdukas, legendinė (ż.)"
+ },
+ "family": {
+  "pl": "rodzina",
+  "lt": "šeima",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "pavardė (= nazwisko)",
+   "giminė (= ród, krewni)"
+  ],
+  "note_lt": "„šeimos pavadinimas” = nazwa rodziny w aplikacji; przymiotnikowo dopełniacz: „šeimos misijos”"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "lt": "namai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "namas (= budynek)"
+  ],
+  "note_lt": "pluralia tantum: namai, namų; „pas mamą”, „pas tėtį”; dziecko może mieć kilka domów – w sklepie „dviejuose namuose”"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "lt": "tėvai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "tėvas (= ojciec)",
+   "gimdytojas",
+   "papa"
+  ],
+  "note_lt": "lt nie ma neutralnej l.poj.; w l.poj. obejść: „suaugęs”, „mama ar tėtis”; prawnie „vienas iš tėvų”, „tėvai (globėjai)”; rola w UI: „Tėvai”"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "lt": "suaugęs",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "didelis žmogus"
+  ],
+  "note_lt": "do dziecka: „suaugusieji”, „kas nors iš suaugusiųjų”; brak rozróżnienia adult/grown-up; „šeimos suaugusieji” w ustawieniach"
+ },
+ "child": {
+  "pl": "dziecko",
+  "lt": "vaikas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "vaikelis (infantylne)",
+   "mažylis"
+  ],
+  "note_lt": "l.mn. vaikai; zakładka „Vaikai”"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "lt": "Šiandien",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "Šiandiena",
+   "Dabar"
+  ],
+  "note_lt": "zakładka i ekran główny (8 zn.)"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "lt": "kodas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "kodas nuo … (kalka „od”)"
+  ],
+  "note_lt": "„6 skaitmenų kodas”, „QR kodas”; „Turiu kodą iš tėvų”"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "lt": "įrenginys",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "prietaisas (= sprzęt AGD)",
+   "aparatas",
+   "devaisas"
+  ],
+  "note_lt": "w tekstach do dziecka „telefonas”"
+ },
+ "profile": {
+  "pl": "profil",
+  "lt": "profilis",
+  "lt_status": "approved",
+  "note_lt": "r. męski: „tavo profilis”"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "lt": "kolekcija",
+  "lt_status": "approved",
+  "note_lt": "„mano kolekcija”"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "lt": "įskaityti",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "užskaityti",
+   "patvirtinti (to approve)",
+   "zaliczyti"
+  ],
+  "note_lt": "przyjęcie zgłoszenia po terminie; „Įskaityti už 20 tšk.”, „Įskaityta!”; CELOWO inne niż approve"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "lt": "Užduotys (zakładka)",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "Meniu",
+   "Šablonai (jako zakładka)"
+  ],
+  "note_lt": "zakładka rodzica z szablonami (8 zn.); „šablonas” dopuszczalne w opisach"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "lt": "kartojimas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "serija",
+   "tvarkaraštis (= rozkład jazdy/lekcji)"
+  ],
+  "note_lt": "powtarzanie zadania; „Keisti kartojimą (nuo rytojaus)”, „Baigti kartojimą”; NIE streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "lt": "skydas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "skydelis (= panel, „valdymo skydelis”)"
+  ],
+  "note_lt": "„Skydas išgelbėjo tavo seriją!”"
+ },
+ "_forbidden": [
+  "\\bpareig(a|os|ai|ą|oje|ų|oms|omis|ose)\\b",
+  "(?<!teisinė )(?<!teisinės )(?<!teisinę )(?<!teisine )(?<!teisinei )(?<!teisinėje )\\bprievol\\w*",
+  "\\bnamų\\s+(ruoš|darb|ūkio\\s+darb|užduot)\\w*",
+  "\\bbuities\\s+darb\\w*",
+  "\\bruošos\\s+darb\\w*",
+  "\\bnaklejk\\w*",
+  "\\bkopilk\\w*",
+  "\\bočk(ai|ų|us|ams)\\b",
+  "\\bmagazin\\w*",
+  "\\bužskait\\w*",
+  "\\bpilnai\\b",
+  "\\bsekant(is|i|į|ys|ieji|ą)\\b",
+  "\\bstiker\\w*",
+  "\\bbonus\\w*",
+  "\\bakaunt\\w*",
+  "\\baplikacij\\w*",
+  "\\bprisilogin\\w*|\\bužsilogin\\w*|\\batsilogin\\w*"
+ ]
+}

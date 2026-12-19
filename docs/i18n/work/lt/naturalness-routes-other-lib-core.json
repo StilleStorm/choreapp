@@ -1,0 +1,82 @@
+{
+ "welcome.parents_lead": {
+  "verdict": "change",
+  "proposed": "<b>Tėvams.</b> Jūs skiriate užduotis ir parenkate prizus, o paskui tik patvirtinate.",
+  "reason": "„nustatyti užduotis“ – kalka z pl „ustalać“; po lit. užduotis skiriama"
+ },
+ "login.reset_hint": {
+  "verdict": "change",
+  "proposed": "Slaptažodžio keitimo kodą atsiųsime el. paštu. Kodą taip pat gali duoti šeimos administratorius (skiltyje „Nustatymai“) – tada pasirinkite „Turiu kodą iš tėvų“.",
+  "reason": "spójność z „Slaptažodžio keitimo kodas“ w Ustawieniach (nie „atkūrimo“); jaśniejsza składnia"
+ },
+ "join.intro_add_home": {
+  "verdict": "change",
+  "proposed": "Pridedi dar vienus namus. Paprašyk, kad suaugęs iš tų namų parodytų tau kodą: Nustatymai → Pridėti vaiką. Dabartiniai tavo namai liks šiame telefone.",
+  "reason": "„suaugusiojo iš tų namų kodo“ – dwuznaczny łańcuch dopełniaczy"
+ },
+ "join.already_here_warning": {
+  "verdict": "change",
+  "proposed": "Šis telefonas jau yra šeimoje „{family_name}“. Prisijungus ten bus sukurtas naujas, tuščias profilis. Kad taškai išliktų, paprašyk tėvų kodo iš tavo profilio nustatymų („Pridėti dar vieną įrenginį“).",
+  "reason": "„kodo iš … nustatymuose“ – błędny przypadek (iš + dopełniacz)"
+ },
+ "forgot.code_sent": {
+  "verdict": "change",
+  "proposed": "Jei adresas <b>{email}</b> susietas su paskyra, netrukus gausite 6 skaitmenų kodą. Kodas galioja 15 minučių.",
+  "reason": "„Jei adresu … yra paskyra … į jį ateis“ – nienaturalne"
+ },
+ "err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Negalima skirti daugiau taškų, nei verta užduotis.",
+  "reason": "„Ne daugiau nei užduoties taškų“ – kalka, bez czasownika niezrozumiałe"
+ },
+ "err.reward_inactive": {
+  "verdict": "change",
+  "proposed": "Šio prizo dabar išsirinkti negalima.",
+  "reason": "„negalimas“ = niemożliwy, nie „niedostępny“"
+ },
+ "err.piggy_full": {
+  "verdict": "change",
+  "proposed": "Tiek netilps – iki tikslo liko mažiau taškų.",
+  "reason": "„taupyklėje jau beveik visas tikslas“ – niejasne dla dziecka"
+ },
+ "updater_err.busy": {
+  "verdict": "change",
+  "proposed": "Atnaujinimas jau atsisiunčiamas.",
+  "reason": "„siunčiamas“ = wysyłany; chodzi o pobieranie"
+ },
+ "fmt.streak_hint": {
+  "verdict": "change",
+  "proposed": {
+   "one": "Šiandien liko dar {count} užduotis. Pabaik, ir serija paaugs!",
+   "few": "Šiandien liko dar {count} užduotys. Pabaik, ir serija paaugs!",
+   "many": "Šiandien liko dar {count} užduoties. Pabaik, ir serija paaugs!",
+   "other": "Šiandien liko dar {count} užduočių. Pabaik, ir serija paaugs!"
+  },
+  "reason": "lt one obejmuje 21, 31… – „Atlik ją“ wtedy błędne; forma bez zaimka działa dla wszystkich kategorii"
+ },
+ "task_icon.kite": {
+  "verdict": "change",
+  "proposed": "Žaisti lauke",
+  "reason": "samo „Lauke“ (= na dworze) nie brzmi jak tytuł zadania"
+ },
+ "theme.magical.title": {
+  "verdict": "change",
+  "proposed": "Mažoji burtininkė",
+  "reason": "angielska glosa w nawiasie zbędna na liście dla dzieci; spójnie z „Mažoji detektyvė“"
+ },
+ "theme.monsters.title": {
+  "verdict": "change",
+  "proposed": "Kolekciniai pabaisiukai",
+  "reason": "„Pabaisiukai kolekcijai“ – kalka; przymiotnik przed rzeczownikiem"
+ },
+ "theme.minimal.title": {
+  "verdict": "change",
+  "proposed": "Minimalizmas paaugliams",
+  "reason": "sam przymiotnik m. bez rzeczownika („tema” jest ż.) brzmi urwanie"
+ },
+ "theme.retro90.title": {
+  "verdict": "change",
+  "proposed": "90-ųjų retro anime",
+  "reason": "szyk: określenie dopełniaczowe przed rzeczownikiem"
+ }
+}

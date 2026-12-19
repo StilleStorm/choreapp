@@ -4,6 +4,7 @@
   import PackOpening from '#lib/components/PackOpening.svelte';
   import TabBar, { type Tab } from '#lib/components/TabBar.svelte';
   import { doneLabel } from '#lib/doneLabel.svelte.js';
+  import { t } from '#lib/i18n.svelte.js';
   import { offline } from '#lib/offline.svelte.js';
   import { packs } from '#lib/packs.svelte.js';
   import { session } from '#lib/session.svelte.js';
@@ -38,13 +39,13 @@
     return () => document.removeEventListener('visibilitychange', onVisible);
   });
 
-  const tabs: Tab[] = [
-    { href: '/child/today', label: 'Dziś', icon: 'today' },
-    { href: '/child/week', label: 'Tydzień', icon: 'week' },
-    { href: '/child/points', label: 'Punkty', icon: 'star' },
-    { href: '/child/shop', label: 'Sklep', icon: 'shop' },
-    { href: '/child/profile', label: 'Profil', icon: 'user' },
-  ];
+  const tabs = $derived<Tab[]>([
+    { href: '/child/today', label: t('child_layout.tab_today'), icon: 'today' },
+    { href: '/child/week', label: t('child_layout.tab_week'), icon: 'week' },
+    { href: '/child/points', label: t('child_layout.tab_points'), icon: 'star' },
+    { href: '/child/shop', label: t('child_layout.tab_shop'), icon: 'shop' },
+    { href: '/child/profile', label: t('child_layout.tab_profile'), icon: 'user' },
+  ]);
 </script>
 
 {#if session.me && !session.isParent}

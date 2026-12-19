@@ -1,0 +1,178 @@
+/*
+ * Japanese: fonts, furigana and line heights. Everything here is under :lang(ja) (i18n.svelte.ts sets
+ * <html lang>), so no other language is touched and no Japanese font file is fetched for them.
+ * Font files and @font-face rules: static/fonts/ja (fonts-ja.css, linked in app.html).
+ * Source kit and reasons: local-assets/i18n/fonts-ja/README.md, docs/i18n/work/ja/fonts-proposal.md.
+ *
+ * Chain everywhere: decorative face (headings) -> Zen Maru Gothic -> supplement (rare kanji) -> the theme's
+ * Latin font -> system. The Japanese families list Japanese ranges only, so Latin letters and digits fall
+ * through to the theme's Latin font.
+ *
+ * Markup this file expects (the app generates it):
+ *   furigana   <ruby>漢字<rt>かんじ</rt></ruby>   (no <rp> needed; rt is styled for any ruby under lang=ja)
+ *   modes      class "script-furigana" or "script-kana" on the root of the child's view, or
+ *              data-ja-script="furigana" | "kana" on <html>; nothing for plain kanji.
+ */
+:root:lang(ja) {
+  --font-ja: 'Zen Maru Gothic', 'Noto Sans JP Supplement';
+  /* Decorative heading faces. Each is one woff2 in static/fonts/ja, one @font-face in fonts-ja.css and one
+     name here. To drop one: delete the file and the @font-face, and point its variable at another one, e.g.
+       --ja-rock: var(--ja-pop);    (RocknRoll One: retro90, idols)
+       --ja-pen: var(--font-ja);    (Yusei Magic: notebook) */
+  --ja-pop: 'Mochiy Pop One', var(--font-ja); /* kawaii, ducks, monsters, ghosts */
+  --ja-poster: 'Dela Gothic One', var(--font-ja); /* manga, sport, comic */
+  --ja-rock: 'RocknRoll One', var(--font-ja); /* retro90, idols */
+  --ja-serif: 'Kaisei Decol', var(--font-ja); /* shoujo, guild, waves, detective */
+  --ja-brush: 'Reggae One', var(--font-ja); /* ink, lanterns */
+  --ja-pen: 'Yusei Magic', var(--font-ja); /* notebook */
+  --ja-dot: 'DotGothic16', var(--font-ja); /* pixel (text and headings), neon (headings) */
+  --font: var(--font-ja), system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  --font-display: var(--font);
+  font-synthesis: none; /* no fake bold or fake italic on kanji (Chrome 97+; older ones may fake bold) */
+  line-break: strict;
+}
+
+:root:lang(ja)[data-theme='kawaii'] {
+  --font: var(--font-ja), 'Baloo 2', system-ui, sans-serif;
+  --font-display: var(--ja-pop), 'Baloo 2', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='manga'] {
+  --font: var(--font-ja), 'Barlow Condensed', system-ui, sans-serif;
+  --font-display: var(--ja-poster), 'Anton', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='pixel'] {
+  --font: var(--ja-dot), 'Pixelify Sans', system-ui, sans-serif;
+  --font-display: var(--ja-dot), 'Pixelify Sans', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='neon'] {
+  --font: var(--font-ja), 'Chakra Petch', system-ui, sans-serif;
+  --font-display: var(--ja-dot), 'Chakra Petch', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='forest'] {
+  --font: var(--font-ja), 'Quicksand', system-ui, sans-serif;
+  --font-display: var(--font-ja), 'Quicksand', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='magical'] {
+  --font: var(--font-ja), 'Fredoka', system-ui, sans-serif;
+  --font-display: var(--font-ja), 'Fredoka', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='shoujo'] {
+  --font: var(--font-ja), 'Nunito Sans', system-ui, sans-serif;
+  --font-display: var(--ja-serif), 'Cormorant Garamond', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='notebook'] {
+  --font: var(--font-ja), 'Patrick Hand', system-ui, sans-serif;
+  --font-display: var(--ja-pen), 'Patrick Hand', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='guild'] {
+  --font: var(--font-ja), 'Alegreya Sans', system-ui, sans-serif;
+  --font-display: var(--ja-serif), 'Cinzel', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='ink'] {
+  --font: var(--font-ja), 'Barlow', system-ui, sans-serif;
+  --font-display: var(--ja-brush), 'Kaushan Script', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='retro90'] {
+  --font: var(--font-ja), 'Rubik', system-ui, sans-serif;
+  --font-display: var(--ja-rock), 'Righteous', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='space'] {
+  --font: var(--font-ja), 'Exo 2', system-ui, sans-serif;
+  --font-display: var(--font-ja), 'Exo 2', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='sport'] {
+  --font: var(--font-ja), 'Saira Condensed', system-ui, sans-serif;
+  --font-display: var(--ja-poster), 'Saira Condensed', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='monsters'] {
+  --font: var(--font-ja), 'Nunito', system-ui, sans-serif;
+  --font-display: var(--ja-pop), 'Lilita One', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='ghosts'] {
+  --font: var(--font-ja), 'Grandstander', system-ui, sans-serif;
+  --font-display: var(--ja-pop), 'Grandstander', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='idols'] {
+  --font: var(--font-ja), 'Poppins', system-ui, sans-serif;
+  --font-display: var(--ja-rock), 'Poppins', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='lanterns'] {
+  --font: var(--font-ja), 'M PLUS Rounded 1c', system-ui, sans-serif;
+  --font-display: var(--ja-brush), 'M PLUS Rounded 1c', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='waves'] {
+  --font: var(--font-ja), 'Alegreya', system-ui, sans-serif;
+  --font-display: var(--ja-serif), 'Alegreya', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='detective'] {
+  --font: var(--font-ja), 'Courier Prime', system-ui, sans-serif;
+  --font-display: var(--ja-serif), 'Oswald', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='bento'] {
+  --font: var(--font-ja), 'Comfortaa', system-ui, sans-serif;
+  --font-display: var(--font-ja), 'Comfortaa', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='ducks'] {
+  --font: var(--font-ja), 'Baloo 2', system-ui, sans-serif;
+  --font-display: var(--ja-pop), 'Baloo 2', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='capybara'] {
+  --font: var(--font-ja), 'Outfit', system-ui, sans-serif;
+  --font-display: var(--font-ja), 'Outfit', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='axolotl'] {
+  --font: var(--font-ja), 'Varela Round', system-ui, sans-serif;
+  --font-display: var(--font-ja), 'Varela Round', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='comic'] {
+  --font: var(--font-ja), 'Nunito', system-ui, sans-serif;
+  --font-display: var(--ja-poster), 'Titan One', system-ui, sans-serif;
+}
+:root:lang(ja)[data-theme='minimal'] {
+  --font: var(--font-ja), 'Inter', system-ui, sans-serif;
+  --font-display: var(--font-ja), 'Inter', system-ui, sans-serif;
+}
+
+/* Furigana: always the base font (never pixel or poster faces), medium weight, half size. */
+:lang(ja) ruby {
+  ruby-position: over;
+  ruby-align: center;
+  /* A reading wider than its kanji stays over its own kanji: WebViews that let it hang over the
+     neighbouring text also let it hang out of the line at its start. Ignored where unknown. */
+  ruby-overhang: none;
+}
+:lang(ja) rt {
+  font-family: var(--font-ja), system-ui, sans-serif;
+  font-size: 50%;
+  /* Small texts (task cards, 12.8px): half would be 6.4px. A floor near 9px, but never more than
+     0.7 of the text, so a tab label or a chip does not grow. min()/max(): Chrome 79+. */
+  font-size: max(50%, min(70%, 9px));
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 0;
+  text-transform: none;
+}
+/* Line heights (other languages: body 1.4, headings 1.2 in app.css). */
+:root:lang(ja) body {
+  line-height: 1.6;
+}
+:root:lang(ja) :is(h1, h2, h3) {
+  line-height: 1.35;
+}
+/* Kanji with furigana: room for the readings above each line. */
+:root:lang(ja) .script-furigana,
+:root:lang(ja)[data-ja-script='furigana'] body {
+  line-height: 1.9;
+}
+:root:lang(ja) .script-furigana :is(h1, h2, h3),
+:root:lang(ja)[data-ja-script='furigana'] :is(h1, h2, h3) {
+  line-height: 1.7;
+}
+/* Kana only: break lines only at the wakachigaki spaces. */
+:root:lang(ja) .script-kana,
+:root:lang(ja)[data-ja-script='kana'] body {
+  word-break: keep-all;
+  /* A text without spaces (the standard-spelling screens for adults before login, a long title a
+     parent typed) must still wrap: keep-all alone lets it run off the screen. */
+  overflow-wrap: break-word;
+}

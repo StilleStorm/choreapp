@@ -3,6 +3,7 @@
   import { untrack } from 'svelte';
   import { api } from '../api.js';
   import { Busy } from '../busy.svelte.js';
+  import { t } from '../i18n.svelte.js';
   import { errorMessage } from '../messages.js';
   import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
@@ -38,13 +39,13 @@
   const title = $derived(
     kind === 'join'
       ? role === 'child'
-        ? 'Dodaj dziecko'
-        : 'Dodaj rodzica'
+        ? t('invite_sheet.title_add_child')
+        : t('invite_sheet.title_add_parent')
       : kind === 'reconnect'
         ? addDevice
-          ? `Kolejne urządzenie: ${memberName}`
-          : `Nowy telefon: ${memberName}`
-        : `Reset hasła: ${memberName}`,
+          ? t('invite_sheet.title_add_device', { name: memberName ?? '' })
+          : t('invite_sheet.title_new_phone', { name: memberName ?? '' })
+        : t('invite_sheet.title_password_reset', { name: memberName ?? '' }),
   );
   const remaining = $derived(invite ? Math.max(0, deadline - now) : 0);
   const expired = $derived(!!invite && (gone || remaining === 0));
@@ -114,39 +115,39 @@
   {#if done}
     <div class="done">
       <div class="tick" aria-hidden="true">✓</div>
-      <p><strong>Gotowe!</strong></p>
+      <p><strong>{t('invite_sheet.done_title')}</strong></p>
       <p class="muted">
         {kind === 'join'
-          ? 'Nowa osoba dołączyła do rodziny.'
+          ? t('invite_sheet.done_joined')
           : kind === 'reconnect'
             ? addDevice
-              ? 'Urządzenie jest połączone.'
-              : 'Nowy telefon jest połączony.'
-            : 'Hasło zostało zmienione.'}
+              ? t('invite_sheet.done_device')
+              : t('invite_sheet.done_new_phone')
+            : t('invite_sheet.done_password')}
       </p>
-      <button class="btn primary block" onclick={() => (open = false)}>Zamknij</button>
+      <button class="btn primary block" onclick={() => (open = false)}>{t('invite_sheet.close')}</button>
     </div>
   {:else if invite}
     <p class="muted small center">
-      {#if kind === 'join' && role === 'child'}Na telefonie dziecka otwórz aplikację, wybierz „Mam kod od rodzica” i zeskanuj kod albo wpisz cyfry.{/if}
-      {#if kind === 'join' && role === 'parent'}Drugi rodzic wybiera „Drugi rodzic? Mam kod”, a potem ustawia swój e-mail i hasło.{/if}
-      {#if kind === 'reconnect' && addDevice}Na kolejnym urządzeniu wybierz „Mam kod od rodzica”. Pozostałe urządzenia zostaną zalogowane, punkty zostają.{/if}
-      {#if kind === 'reconnect' && !addDevice}Na nowym telefonie wybierz „Mam kod od rodzica”. Pozostałe urządzenia zostaną wylogowane, punkty zostają.{/if}
-      {#if kind === 'reset'}Na swoim telefonie {memberName} wybiera „Mam kod od rodzica” i ustawia nowe hasło.{/if}
+      {#if kind === 'join' && role === 'child'}{t('invite_sheet.hint_join_child')}{/if}
+      {#if kind === 'join' && role === 'parent'}{t('invite_sheet.hint_join_parent')}{/if}
+      {#if kind === 'reconnect' && addDevice}{t('invite_sheet.hint_add_device')}{/if}
+      {#if kind === 'reconnect' && !addDevice}{t('invite_sheet.hint_new_phone')}{/if}
+      {#if kind === 'reset'}{t('invite_sheet.hint_reset', { name: memberName ?? '' })}{/if}
     </p>
     <div class:faded={expired}>
       <QrCode value={invite.qr} size={232} />
     </div>
-    <div class="code" aria-label="Kod">{invite.code.slice(0, 3)} {invite.code.slice(3)}</div>
+    <div class="code" aria-label={t('invite_sheet.code_aria')}>{invite.code.slice(0, 3)} {invite.code.slice(3)}</div>
     {#if expired}
-      <p class="center">{gone ? 'Ten kod został unieważniony.' : 'Kod wygasł.'}</p>
-      <button class="btn primary block" onclick={create}>Nowy kod</button>
+      <p class="center">{gone ? t('invite_sheet.code_revoked') : t('invite_sheet.code_expired')}</p>
+      <button class="btn primary block" onclick={create}>{t('invite_sheet.new_code')}</button>
     {:else}
-      <p class="center muted small">Ważny jeszcze {fmt(remaining)} · jednorazowy</p>
+      <p class="center muted small">{t('invite_sheet.valid_for', { time: fmt(remaining) })}</p>
     {/if}
   {:else if error}
     <div class="error-box">{error}</div>
-    <button class="btn block" onclick={create} use:pending={busy.on}>Spróbuj ponownie</button>
+    <button class="btn block" onclick={create} use:pending={busy.on}>{t('invite_sheet.retry')}</button>
   {:else}
     <BusyDuck />
   {/if}

@@ -1,0 +1,107 @@
+{
+ "parent_today.toast_task_not_found": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_today.no_approvals": {
+  "decision": "use_naturalness",
+  "reason": "ok; nothing waiting in 'Te bekijken' section"
+ },
+ "parent_settings.err_passwords_differ": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_settings.section_adults": {
+  "decision": "use_naturalness",
+  "reason": "Volwassenen covers parents/guardians, consistent with others_edit_by_admin"
+ },
+ "parent_settings.add_adult_button": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_settings.child_added_hint": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_rewards.toast_cancelled": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_rewards.empty": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_rewards.kind_permanent": {
+  "decision": "use_naturalness",
+  "reason": "Herhaalbaar = en 'Repeatable', matches hint"
+ },
+ "parent_rewards.permanent_hint": {
+  "decision": "fix",
+  "text": "Je kind kan deze beloning vaker kopen, bv. tablettegoed van 2,50 euro voor 100 pt.",
+  "reason": "PL '10 zl na tablet' = tablet credit (de: 'Guthaben fürs Tablet'). Naturalness dropped 'tablet' and added 'zakgeld' (not in PL); translator's double 'voor' unclear. 10 zl ~ 2,50 euro kept."
+ },
+ "parent_pack.upload_progress": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_today.toast_queued": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_today.section_overdue": {
+  "decision": "use_naturalness",
+  "reason": "ok; note state_badge.overdue/legend_overdue/time_hint/shield_explainer still say 'achterstallig' - consistency for arbiter"
+ },
+ "child_shop.bought_item": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_shop.section_pending": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_shop.to_piggy_button": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_shop.save_in_piggy_button": {
+  "decision": "use_naturalness",
+  "reason": "same action (set piggy goal); piggy shown by icon"
+ },
+ "child_piggy.missing_explainer": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_profile.remove_home": {
+  "decision": "fix",
+  "text": "Van deze telefoon halen",
+  "reason": "PL 'z telefonu': 'Thuis weghalen' loses 'from this phone' and could read as deleting the home/data; confirm sheet says only this phone stops showing it"
+ },
+ "child_profile.more_avatars_hint": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_profile.frames_hint": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_album.hint": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_profile.favorite_album_label": {
+  "decision": "fix",
+  "text": "Lievelingsalbum ",
+  "reason": "PL has trailing space; label concatenated directly with album name in album_book.aria_label (no space = 'LievelingsalbumDieren')"
+ },
+ "parent_rewards.create_pack_button": {
+  "decision": "fix",
+  "text": "Maken en afbeeldingen kiezen",
+  "reason": "'beelden' is not the term used elsewhere (afbeeldingen, parent_pack.add_images_heading); 28 chars fits max 28"
+ },
+ "parent_rewards.cancel_refund_button": {
+  "decision": "fix",
+  "text": "Punten terug",
+  "reason": "PL 'Anuluj i zwroc': NL 'Annuleren' loses the refund of points (max 16); consistent with toast_cancelled"
+ }
+}

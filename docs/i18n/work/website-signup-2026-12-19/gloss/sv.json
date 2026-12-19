@@ -1,0 +1,392 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "sv": "uppdrag",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "uppgift (som huvudterm)",
+   "syssla",
+   "jobb",
+   "göromål",
+   "plikt"
+  ],
+  "note_sv": "huvudterm som appnamnet; ett uppdrag, uppdraget, uppdrag (pl. = sing.), uppdragen"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "sv": "uppdrag",
+  "sv_status": "approved",
+  "note_sv": "identiskt med task"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "sv": "Fixat!",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "Klart!",
+   "Gjort!",
+   "Färdig!",
+   "Jag har gjort!"
+  ],
+  "note_sv": "en form utan genus; stolthetsutrop; max 12 (”Jag klarade det!” 16 för långt); ”Klart!” låter som avbockad syssla"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "sv": "godkänna",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "bekräfta",
+   "acceptera",
+   "godta (= pass_late)"
+  ],
+  "note_sv": "knapp: Godkänn; status: Godkänt; medvetet annat än pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "sv": "skicka tillbaka",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "avvisa",
+   "neka",
+   "underkänna",
+   "avslå"
+  ],
+  "note_sv": "mjukt, utan straff; knapp: Skicka tillbaka; barnet ser t.ex. ”Försök igen”"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "sv": "poäng",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "mynt",
+   "pengar",
+   "pts"
+  ],
+  "note_sv": "en poäng, flera poäng (samma form); förkortning ”p” (”50 p”); ingen riktig valuta"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "sv": "klistermärke",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "sticker (som huvudterm)",
+   "dekal",
+   "etikett",
+   "bild"
+  ],
+  "note_sv": "ett klistermärke, klistermärken; sammansättningar med -es-: klistermärkesalbum, klistermärkespaket (aldrig särskrivning)"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "sv": "album",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "bok",
+   "häfte"
+  ],
+  "note_sv": "klistermärkesalbum (ihopskrivet); ett album, flera album"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "sv": "paket",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "booster",
+   "påse",
+   "kuvert",
+   "låda"
+  ],
+  "note_sv": "ett paket, paketet; klistermärkespaket; fås för svit, köps aldrig för pengar"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "sv": "spargris",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "sparbössa",
+   "kassaskrin"
+  ],
+  "note_sv": "spara poäng mot ett mål; ”öppna spargrisen”, ”ta ut” poäng; ”slå sönder” bara i lekfull ton"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "sv": "belöning",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "pris",
+   "premie",
+   "present"
+  ],
+  "note_sv": "belöningar som familjen bestämmer, köps för poäng; flik: Belöningar (10)"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "sv": "butik",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "affär",
+   "lilla butiken",
+   "kiosk"
+  ],
+  "note_sv": "byt poäng mot belöningar och klistermärken; aldrig riktiga pengar"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "sv": "svit",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "serie",
+   "streak",
+   "rad (ensamt)"
+  ],
+  "note_sv": "dagar i rad med klarade uppdrag; i barntexter gärna med ”dagar i rad” (”Din svit: 7 dagar i rad!”); INTE schedule"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "sv": "bonus",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "premie"
+  ],
+  "note_sv": "en bonus, bonusen, bonusar"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "sv": "tema",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "motiv",
+   "skal",
+   "design"
+  ],
+  "note_sv": "appens utseende (25 att välja); ett tema, teman; ”Mörkt tema” som i Android"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "sv": "avatar",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "profilbild (om figuren)",
+   "gubbe"
+  ],
+  "note_sv": "en avatar, avatarer"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "sv": "ram",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "kant",
+   "bård"
+  ],
+  "note_sv": "dekorativ ram runt avataren; en ram, ramar; i katalogen prefix ”Ram: …”"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "sv": "vanlig",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "vardaglig",
+   "simpel"
+  ],
+  "note_sv": "kongruens: vanligt klistermärke, vanliga"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "sv": "sällsynt",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "ovanlig",
+   "rar"
+  ],
+  "note_sv": "sällsynt klistermärke, sällsynta"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "sv": "legendarisk",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "episk",
+   "mytisk"
+  ],
+  "note_sv": "legendariskt klistermärke, legendariska"
+ },
+ "family": {
+  "pl": "rodzina",
+  "sv": "familj",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "släkt",
+   "hushåll"
+  ],
+  "note_sv": "en familj, familjen"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "sv": "hem",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "hushåll",
+   "bostad",
+   "hemma (som substantiv)"
+  ],
+  "note_sv": "barnet kan höra till flera hem: ”hos mamma och hos pappa”; i butiken neutralt ”två hem”"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "sv": "förälder",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "målsman",
+   "vårdnadshavare (utom juridiska texter)"
+  ],
+  "note_sv": "en förälder, föräldrar; till barnet hellre ”mamma eller pappa”"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "sv": "vuxen",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "äldre",
+   "storfolk"
+  ],
+  "note_sv": "en vuxen, vuxna; naturligt även i barntexter (grown-up = samma ord på svenska)"
+ },
+ "child": {
+  "pl": "dziecko",
+  "sv": "barn",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "unge",
+   "kid",
+   "ungdom"
+  ],
+  "note_sv": "ett barn, barnen"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "sv": "I dag",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "Idag (i flikar/rubriker)",
+   "Nu"
+  ],
+  "note_sv": "huvudskärmen; Språkrådet och finlandssvensk norm rekommenderar ”i dag”; mitt i mening: ”i dag”"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "sv": "kod",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "inbjudningskod (i korta etiketter)",
+   "pinkod",
+   "lösenord"
+  ],
+  "note_sv": "engångskod (6 siffror) eller QR-kod; ”6-siffrig kod” formellt, ”6 siffror” för barn"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "sv": "enhet",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "apparat",
+   "manick"
+  ],
+  "note_sv": "i föräldertexter; till barnet ”telefon” eller ”surfplatta”"
+ },
+ "profile": {
+  "pl": "profil",
+  "sv": "profil",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "konto (om profilen)"
+  ],
+  "note_sv": "en profil, profilen"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "sv": "samling",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "kollektion"
+  ],
+  "note_sv": "en samling, samlingen"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "sv": "godta",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "godkänna (= approve)",
+   "acceptera",
+   "räkna"
+  ],
+  "note_sv": "godta en inlämning efter tidsfristen; knapp: ”Godta för {points} p”; MEDVETET annat ord än approve"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "sv": "Uppdrag",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "Meny",
+   "Mallar",
+   "Lista"
+  ],
+  "note_sv": "förälderns flik med uppdragsmallar"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "sv": "upprepning",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "serie",
+   "schema",
+   "svit"
+  ],
+  "note_sv": "återkommande uppdrag; ”Sluta upprepa”, ”Upprepas varje måndag”; INTE streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "sv": "sköld",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "skydd",
+   "försvar"
+  ],
+  "note_sv": "räddar sviten en dag; ”Skölden räddade din svit!”"
+ },
+ "_forbidden": [
+  "syssl(a|an|or|orna)\\b",
+  "hush[åa]llsarbet",
+  "\\bhemarbet",
+  "hush[åa]llsuppgift",
+  "\\bhemuppgift",
+  "\\bplikt(en|er|erna)?\\b",
+  "l[äa]x(a|an|or|orna|hj[äa]lp)\\b",
+  "\\bg[öo]rom[åa]l",
+  "\\bm[åa]sten(a)?\\b",
+  "st[äa]dschema",
+  "st[äa]dlist"
+ ]
+}

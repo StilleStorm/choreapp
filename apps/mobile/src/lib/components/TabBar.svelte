@@ -1,5 +1,6 @@
 <script lang="ts">
   import { page } from '$app/state';
+  import { t } from '../i18n.svelte.js';
   import Icon, { type IconName } from './Icon.svelte';
 
   export interface Tab {
@@ -13,18 +14,18 @@
 
   let { tabs }: { tabs: Tab[] } = $props();
 
-  function active(t: Tab): boolean {
+  function active(tab: Tab): boolean {
     const p = page.url.pathname.replace(/\/$/, '');
-    return t.exact ? p === t.href : p === t.href || p.startsWith(`${t.href}/`);
+    return tab.exact ? p === tab.href : p === tab.href || p.startsWith(`${tab.href}/`);
   }
 </script>
 
-<nav class="tabbar" aria-label="Nawigacja">
-  {#each tabs as t (t.href)}
-    <a href={t.href} aria-current={active(t) ? 'page' : undefined}>
-      <Icon name={t.icon} size={24} stroke={active(t) ? 2.4 : 2} />
-      <span>{t.label}</span>
-      {#if t.badge}<span class="dot">{t.badge}</span>{/if}
+<nav class="tabbar" aria-label={t('tab_bar.nav_aria')}>
+  {#each tabs as tab (tab.href)}
+    <a href={tab.href} aria-current={active(tab) ? 'page' : undefined}>
+      <Icon name={tab.icon} size={24} stroke={active(tab) ? 2.4 : 2} />
+      <span>{tab.label}</span>
+      {#if tab.badge}<span class="dot">{tab.badge}</span>{/if}
     </a>
   {/each}
 </nav>

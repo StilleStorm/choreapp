@@ -1,0 +1,462 @@
+{
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "it": "missione",
+  "it_status": "approved",
+  "it_avoid": [
+   "compito",
+   "compiti",
+   "faccenda",
+   "faccende domestiche",
+   "lavori di casa",
+   "mansione",
+   "incombenza",
+   "dovere",
+   "obbligo",
+   "incarico (come termine principale)",
+   "attività (come termine principale)",
+   "lavoro"
+  ],
+  "note_it": "termine principale come nel nome dello store «Missioni e figurine»; femminile: la missione, le missioni; «completare una missione»; MAI «compito/compiti» (= compiti di scuola) né «faccende»"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "it": "missione",
+  "it_status": "approved",
+  "it_avoid": [
+   "compito",
+   "incarico"
+  ],
+  "note_it": "identico a task; femminile: «nuova missione», «missione approvata»; tono di gioco dato dal contesto (sfida, impresa solo come variante nei testi bambino)"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "it": "Fatto!",
+  "it_status": "approved",
+  "it_avoid": [
+   "Ho fatto!",
+   "Finito!",
+   "Completato!",
+   "Eseguito!",
+   "Fatta!",
+   "L’ho fatto!"
+  ],
+  "note_it": "una sola forma senza genere, grido di orgoglio; stesso testo del nome dell’app; max 12 (6 car.); nei temi con max 14 accettabile «Ce l’ho fatta!» (14); il selettore Zrobiłem/Zrobiłam non serve"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "it": "approvare",
+  "it_status": "approved",
+  "it_avoid": [
+   "confermare",
+   "accettare (riservato a pass_late)",
+   "convalidare",
+   "autorizzare",
+   "validare"
+  ],
+  "note_it": "pulsante «Approva», stato «Approvata» (accordo con missione); VOLUTAMENTE diverso da pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "it": "rimandare indietro",
+  "it_status": "approved",
+  "it_avoid": [
+   "rifiutare",
+   "respingere",
+   "bocciare",
+   "scartare",
+   "rigettare",
+   "rimanda (da solo: = rinviare)"
+  ],
+  "note_it": "dolce, senza punizione: pulsante (max 14) «Fai rifare», stato «Da rifare», invio «Rimanda indietro»; il bambino vede «Riprova!», «Ancora uno sforzo!»; «bocciare» = bocciatura a scuola"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "it": "punti",
+  "it_status": "approved",
+  "it_avoid": [
+   "monete",
+   "soldi",
+   "crediti",
+   "gettoni",
+   "pti",
+   "p.ti"
+  ],
+  "note_it": "punto/punti; abbreviazione «pt» invariabile senza punto, spazio unificatore («50 pt»); «guadagnare punti» (non «raccogliere»: raccolta punti = supermercato); non è denaro vero"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "it": "figurina",
+  "it_status": "approved",
+  "it_avoid": [
+   "sticker",
+   "adesivo (come termine principale)",
+   "etichetta",
+   "figurinina",
+   "stickers"
+  ],
+  "note_it": "come le figurine Panini e il nome dello store «Missioni e figurine»; femminile: la figurina, le figurine; «attaccare la figurina nell’album»; doppioni = «doppioni»"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "it": "album",
+  "it_status": "approved",
+  "it_avoid": [
+   "quaderno",
+   "libro",
+   "raccoglitore"
+  ],
+  "note_it": "«album delle figurine»; maschile, invariabile al plurale («3 album»)"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "it": "bustina",
+  "it_status": "approved",
+  "it_avoid": [
+   "pacchetto",
+   "pacco",
+   "busta",
+   "booster",
+   "confezione",
+   "bustinella"
+  ],
+  "note_it": "come le bustine Panini: «bustina di figurine», «Apri la bustina!»; premio per la serie, mai comprata con soldi"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "it": "salvadanaio",
+  "it_status": "approved",
+  "it_avoid": [
+   "porcellino (da solo)",
+   "conto risparmio",
+   "cassa",
+   "cassaforte",
+   "salvadanaietto"
+  ],
+  "note_it": "«mettere nel salvadanaio»; alla fine «rompere il salvadanaio» (idioma naturale, tono di gioco) oppure «aprire il salvadanaio»"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "it": "premio",
+  "it_status": "approved",
+  "it_avoid": [
+   "ricompensa (come termine – più lungo e solenne)",
+   "regalo (come termine)",
+   "compenso",
+   "retribuzione",
+   "paghetta",
+   "gratifica"
+  ],
+  "note_it": "premio deciso in famiglia, si prende con i punti; plurale premi; scheda «Premi» (5); paghetta = soldi veri"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "it": "negozio",
+  "it_status": "approved",
+  "it_avoid": [
+   "shop",
+   "store",
+   "negozietto",
+   "bottega",
+   "emporio",
+   "market"
+  ],
+  "note_it": "scheda «Negozio» (7); solo punti, mai soldi veri; nei testi negozio «scegliere / prendere con i punti», «comprare con i punti» OK nei testi bambino"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "it": "serie",
+  "it_status": "approved",
+  "it_avoid": [
+   "streak",
+   "striscia",
+   "sequenza",
+   "ripetizione (= schedule)"
+  ],
+  "note_it": "giorni di fila, come Duolingo IT: «una serie di 7 giorni», «7 giorni di fila», «la tua serie»; femminile invariabile; MAI per schedule"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "it": "bonus",
+  "it_status": "approved",
+  "it_avoid": [
+   "premio (= reward)",
+   "gratifica",
+   "extra (come sostantivo)",
+   "premio produzione"
+  ],
+  "note_it": "maschile invariabile: «un bonus», «i bonus», «+5 punti bonus»"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "it": "tema",
+  "it_status": "approved",
+  "it_avoid": [
+   "motivo",
+   "skin",
+   "aspetto (come termine)",
+   "stile",
+   "argomento"
+  ],
+  "note_it": "come Android IT («Tema scuro»); maschile: il tema, i temi; «25 temi»"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "it": "avatar",
+  "it_status": "approved",
+  "it_avoid": [
+   "immagine del profilo (salvo foto vera)",
+   "personaggio",
+   "avatara"
+  ],
+  "note_it": "maschile invariabile: «un avatar comune / raro / leggendario», «2 avatar»"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "it": "cornice",
+  "it_status": "approved",
+  "it_avoid": [
+   "bordo",
+   "riquadro",
+   "telaio",
+   "frame"
+  ],
+  "note_it": "cornice dell’avatar; femminile: la cornice, le cornici; nel catalogo prefisso «Cornice: » (max 28)"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "it": "comune",
+  "it_status": "approved",
+  "it_avoid": [
+   "normale",
+   "ordinario",
+   "base",
+   "semplice"
+  ],
+  "note_it": "come nei giochi: comune / raro / leggendario; aggettivo DOPO il nome; «comune» invariabile per genere, plurale «comuni»"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "it": "raro",
+  "it_status": "approved",
+  "it_avoid": [
+   "speciale",
+   "insolito",
+   "prezioso"
+  ],
+  "note_it": "accordo: figurina rara, avatar raro, cornice rara, figurine rare; sempre DOPO il nome («una rara figurina» = poco frequente)"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "it": "leggendario",
+  "it_status": "approved",
+  "it_avoid": [
+   "epico",
+   "mitico",
+   "leggendaria (senza accordo)"
+  ],
+  "note_it": "accordo: figurina leggendaria, avatar leggendario; dopo il nome"
+ },
+ "family": {
+  "pl": "rodzina",
+  "it": "famiglia",
+  "it_status": "approved",
+  "it_avoid": [
+   "nucleo familiare",
+   "cognome (= nazwisko!)",
+   "casato",
+   "famigliola"
+  ],
+  "note_it": "«nome della famiglia» = nome nell’app, MAI «cognome»; aggettivo: «in famiglia», «della famiglia» («familiare» = parente / conosciuto – ambiguo)"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "it": "casa",
+  "it_status": "approved",
+  "it_avoid": [
+   "focolare",
+   "abitazione",
+   "domicilio",
+   "nucleo"
+  ],
+  "note_it": "il bambino può avere più case: «da mamma», «da papà», «due case»; nello store neutro «famiglie che vivono in due case»"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "it": "genitore",
+  "it_status": "approved",
+  "it_avoid": [
+   "parente (= krewny!)",
+   "tutore (salvo testi legali)",
+   "babbo"
+  ],
+  "note_it": "maschile epiceno; nei testi bambino «mamma o papà», «i tuoi genitori»; legale «genitore o tutore», «chi esercita la responsabilità genitoriale»; «parente» = krewny, falso amico"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "it": "adulto",
+  "it_status": "approved",
+  "it_avoid": [
+   "maggiorenne",
+   "persona grande",
+   "anziano"
+  ],
+  "note_it": "parent/legale: «adulto»; nei testi bambino (grown-up): «un grande» («Chiedi a un grande», «i grandi di casa») o «mamma o papà» – distinzione adult/grown-up mantenuta"
+ },
+ "child": {
+  "pl": "dziecko",
+  "it": "bambino",
+  "it_status": "approved",
+  "it_avoid": [
+   "minore (salvo testi legali)",
+   "bimbo",
+   "pargolo",
+   "ragazzino",
+   "figlio (salvo relazione)"
+  ],
+  "note_it": "plurale «bambini» (maschile generico OK); scheda «Bambini» (7); «figlio/figlia» quando si parla della relazione; «minore» solo nei testi legali; niente forme con asterisco/schwa"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "it": "Oggi",
+  "it_status": "approved",
+  "it_avoid": [
+   "Odierno",
+   "Giorno",
+   "Bacheca"
+  ],
+  "note_it": "scheda e schermata principale (4 car.)"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "it": "codice",
+  "it_status": "approved",
+  "it_avoid": [
+   "password",
+   "PIN",
+   "chiave",
+   "token"
+  ],
+  "note_it": "«codice di 6 cifre» o «codice QR»; pulsante bambino «Codice di mamma o papà»"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "it": "dispositivo",
+  "it_status": "approved",
+  "it_avoid": [
+   "device",
+   "apparecchio",
+   "cellulare",
+   "telefonino",
+   "natel",
+   "smartphone (nei testi bambino)"
+  ],
+  "note_it": "nei testi bambino «telefono», «tablet» (maschile invariabile)"
+ },
+ "profile": {
+  "pl": "profil",
+  "it": "profilo",
+  "it_status": "approved",
+  "it_avoid": [
+   "account (per il profilo bambino)",
+   "scheda"
+  ],
+  "note_it": "maschile: il profilo; «account» solo per l’account del genitore"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "it": "collezione",
+  "it_status": "approved",
+  "it_avoid": [
+   "raccolta",
+   "collezioncina"
+  ],
+  "note_it": "«la mia collezione»; verbo «collezionare»"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "it": "accettare",
+  "it_status": "approved",
+  "it_avoid": [
+   "approvare (riservato a approve)",
+   "convalidare",
+   "promuovere",
+   "far passare",
+   "contare"
+  ],
+  "note_it": "consegna in ritardo: pulsante «Accetta» (7, max 10), «Accetta per {points} pt», «Accettata!»; VOLUTAMENTE diverso da approve"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "it": "Missioni",
+  "it_status": "approved",
+  "it_avoid": [
+   "Menu",
+   "Modelli (come nome scheda)",
+   "Catalogo",
+   "Lista",
+   "Compiti"
+  ],
+  "note_it": "scheda genitore con i modelli di missioni (8 car.); «modello» per il singolo schema"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "it": "ripetizione",
+  "it_status": "approved",
+  "it_avoid": [
+   "serie (= streak)",
+   "ripetizioni (plurale da solo: = lezioni private!)",
+   "ricorrenza (= anniversario/festa)",
+   "programmazione",
+   "turno"
+  ],
+  "note_it": "assegnazione ricorrente: preferire il verbo – «si ripete ogni lunedì», «Smetti di ripetere», «Cambia la ripetizione (da domani)»; evitare il plurale «ripetizioni» da solo («missioni che si ripetono»); MAI streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "it": "scudo",
+  "it_status": "approved",
+  "it_avoid": [
+   "protezione",
+   "corazza",
+   "salvagente"
+  ],
+  "note_it": "maschile: «Lo scudo ha salvato la tua serie!»"
+ },
+ "_forbidden": [
+  "\\bfaccend[ae]\\b",
+  "\\blavori\\s+(domestici|di\\s+casa)\\b",
+  "\\blavoretti\\s+(domestici|di\\s+casa)\\b",
+  "\\bpulizie\\s+(di\\s+casa|domestiche)\\b",
+  "\\bmansion[ei]\\b",
+  "\\bincombenz[ae]\\b",
+  "\\bcompit[oi]\\b(?!\\s+di\\s+interesse)",
+  "\\bdoveri\\b",
+  "\\b(il|un|del|al|dal|nel|sul)\\s+dovere\\b",
+  "\\bobblig(o|hi)\\b(?!\\s+legal[ei])",
+  "\\bstickers?\\b",
+  "\\bstreaks?\\b",
+  "\\bboosters?\\b"
+ ]
+}

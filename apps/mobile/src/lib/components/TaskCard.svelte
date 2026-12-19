@@ -1,7 +1,9 @@
 <script lang="ts">
   import type { AgendaChildDto, AgendaItemDto } from '@choreapp/shared';
-  import { relativeDay } from '../format.js';
+  import { relativeDay, waitingFor } from '../format.js';
+  import { t } from '../i18n.svelte.js';
   import { pending as busyButton } from '../pending.js';
+  import { session } from '../session.svelte.js';
   import { shownState } from './StateBadge.svelte';
   import TaskIcon from './TaskIcon.svelte';
 
@@ -9,15 +11,15 @@
     item,
     child,
     today,
-    parentLabel = 'mamę/tatę',
     pending = false,
-    doneText = 'Zrobiłem!',
+    doneText,
     busy = false,
     onreport,
   }: {
     item: AgendaItemDto;
     child: AgendaChildDto;
     today: string;
+    /** Ignored since the texts moved to the dictionaries: the card names the family's adults itself. */
     parentLabel?: string;
     /** Report queued offline, not yet confirmed by the server. */
     pending?: boolean;
@@ -36,28 +38,28 @@
     <h3 class="title">{item.title}</h3>
     <p class="meta">
       {#if state === 'overdue'}
-        <span class="flag overdue">Zaległe · {relativeDay(item.date, today)}</span>
+        <span class="flag overdue">{t('task_card.overdue_flag', { relative_day: relativeDay(item.date, today) })}</span>
       {:else if item.date !== today}
         <span>{relativeDay(item.date, today)}</span>
       {/if}
-      {#if item.dueTime}<span>do {item.dueTime}</span>{/if}
+      {#if item.dueTime}<span>{t('task_card.due_time', { time: item.dueTime })}</span>{/if}
       <span class="points">+{item.points}</span>
     </p>
     {#if item.description}<p class="desc">{item.description}</p>{/if}
     {#if child.rejection && (state === 'todo' || state === 'overdue')}
-      <p class="rejection">↩ Do poprawki{child.rejection.comment ? `: ${child.rejection.comment}` : ''}</p>
+      <p class="rejection">{child.rejection.comment ? t('task_card.to_fix_comment', { comment: child.rejection.comment }) : t('task_card.to_fix')}</p>
     {/if}
   </div>
   <div class="action">
     {#if state === 'reported'}
-      <span class="status waiting">{pending ? 'Wysyłam…' : `Czeka na ${parentLabel}`}</span>
+      <span class="status waiting">{pending ? t('task_card.sending') : waitingFor(session.parents.map((p) => p.name))}</span>
     {:else if state === 'approved'}
-      <span class="status done">Zrobione ✓</span>
+      <span class="status done">{t('task_card.done')}</span>
     {:else if state === 'closed'}
       <!-- "Wystarczy jedno": a sibling did it and got the points. -->
-      <span class="status sibling">Zrobione przez rodzeństwo</span>
+      <span class="status sibling">{t('task_card.done_by_sibling')}</span>
     {:else if child.canReport && onreport}
-      <button class="done-btn" onclick={onreport} use:busyButton={busy}>{doneText}</button>
+      <button class="done-btn" onclick={onreport} use:busyButton={busy}>{doneText ?? t('task_card.done_default')}</button>
     {/if}
   </div>
 </article>

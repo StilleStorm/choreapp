@@ -16,6 +16,7 @@ import { all, first } from '../lib/db.js';
 import { signedFileUrl } from '../lib/files.js';
 import { priceOf, type FamilyRow, type ItemRow } from '../lib/rows.js';
 import { ACTIVE_PACKS } from './catalog.js';
+import { catalogName, loadCatalogNames } from './catalogNames.js';
 
 export interface PiggyRow {
   member_id: string;
@@ -61,6 +62,8 @@ export async function goalOf(
   kind: 'reward' | 'item',
   id: string,
   origin: string,
+  /** Language of whoever looks at the piggy, for a built-in sticker's name. */
+  locale: string,
 ): Promise<PiggyGoalDto | null> {
   if (kind === 'reward') {
     const r = await first<GoalRewardRow>(env.DB, 'SELECT * FROM reward WHERE id = ? AND family_id = ?', id, family.id);
@@ -80,10 +83,13 @@ export async function goalOf(
     first(env.DB, 'SELECT 1 FROM member_item WHERE member_id = ? AND item_id = ?', memberId, id),
   ]);
   const price = priceOf(item, family);
+  const names = await loadCatalogNames(env.DB, locale);
+  const kana = names?.kana[`item.${id}`];
   return {
     kind,
     id,
-    name: item.name,
+    name: catalogName(names, `item.${id}`, item.name),
+    ...(kana ? { nameKana: kana } : {}),
     icon: null,
     imageUrl: await signedFileUrl(env, origin, item.image_key),
     cost: price ?? 0,
@@ -104,9 +110,15 @@ export function piggyDto(goal: PiggyGoalDto | null, saved: number): PiggyDto {
   };
 }
 
-export async function piggyState(env: Env, family: FamilyRow, memberId: string, origin: string): Promise<{ row: PiggyRow | null; dto: PiggyDto }> {
+export async function piggyState(
+  env: Env,
+  family: FamilyRow,
+  memberId: string,
+  origin: string,
+  locale: string,
+): Promise<{ row: PiggyRow | null; dto: PiggyDto }> {
   const [row, saved] = await Promise.all([loadPiggy(env, memberId), savedOf(env, memberId)]);
-  const goal = row ? await goalOf(env, family, memberId, row.goal_kind, row.goal_id, origin) : null;
+  const goal = row ? await goalOf(env, family, memberId, row.goal_kind, row.goal_id, origin, locale) : null;
   return { row, dto: piggyDto(goal, saved) };
 }
 

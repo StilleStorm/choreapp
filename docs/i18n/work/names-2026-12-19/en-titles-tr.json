@@ -1,0 +1,141 @@
+{
+ "lang": "en",
+ "label": "Missionaut",
+ "store_titles": [
+  {
+   "rank": 1,
+   "title": "Missionaut: Stickers & Rewards",
+   "chars": 30,
+   "baseline": false,
+   "reasoning": "Best fit: stickers draw kids, 'Rewards' is the parents' search word (reward chart) and covers the meaning-review gap; colon because the dash gives 31."
+  },
+  {
+   "rank": 2,
+   "title": "Missionaut – Stickers & Points",
+   "chars": 30,
+   "baseline": true,
+   "reasoning": "Baseline. House en dash, clean; but 'Points' is the internal currency and says less to a parent than 'Rewards'."
+  },
+  {
+   "rank": 3,
+   "title": "Missionaut – Points & Rewards",
+   "chars": 29,
+   "baseline": false,
+   "reasoning": "Names the whole earn-and-trade loop with the dash; loses stickers, the most visible kid feature (albums, packs)."
+  },
+  {
+   "rank": 4,
+   "title": "Missionaut – Family Missions",
+   "chars": 28,
+   "baseline": false,
+   "reasoning": "Spells out the pun and puts 'family' in the title, but 'Mission' twice in a row reads as filler."
+  },
+  {
+   "rank": 5,
+   "title": "Missionaut – Family Rewards",
+   "chars": 27,
+   "baseline": false,
+   "reasoning": "Short and parent-oriented; vaguer (could suggest a loyalty or cashback app)."
+  }
+ ],
+ "store_description": {
+  "opening": "Missionaut turns the everyday things kids do into fun family missions.",
+  "closing": "Missionaut is free.",
+  "other_passages": []
+ },
+ "sentences": [
+  {
+   "key": "email_reset.subject",
+   "current": "[{app_name}] Your password reset code",
+   "filled": "[Missionaut] Your password reset code",
+   "proposed": null,
+   "reason": "Fine."
+  },
+  {
+   "key": "email_reset.intro",
+   "current": "Someone asked to reset the password for an account in {app_name} (family missions and rewards).",
+   "filled": "Someone asked to reset the password for an account in Missionaut (family missions and rewards).",
+   "proposed": "Someone asked to reset the password for a {app_name} account (the family missions and rewards app).",
+   "reason": "Simpler and more natural: the name now works as a modifier ('a Missionaut account'), which 'an I Did It! account' did not; the bracket then glosses the unfamiliar coined word."
+  },
+  {
+   "key": "email_reset.reply_footer",
+   "current": "Replies to this email go to the {app_name} developer.",
+   "filled": "Replies to this email go to the Missionaut developer.",
+   "proposed": null,
+   "reason": "Fine – 'the Missionaut developer' reads naturally."
+  },
+  {
+   "key": "page_common.html_title",
+   "current": "{title} – {app_name}",
+   "filled": "{title} – Missionaut",
+   "proposed": null,
+   "reason": "Fine."
+  },
+  {
+   "key": "page_privacy.title",
+   "current": "{app_name} Privacy Policy",
+   "filled": "Missionaut Privacy Policy",
+   "proposed": null,
+   "reason": "Fine – 'Missionaut Privacy Policy' is the standard pattern."
+  },
+  {
+   "key": "page_delete.title",
+   "current": "How to delete your {app_name} account",
+   "filled": "How to delete your Missionaut account",
+   "proposed": null,
+   "reason": "Fine."
+  },
+  {
+   "key": "page_delete.subtitle",
+   "current": "{app_name} app, {controller}",
+   "filled": "Missionaut app, {controller}",
+   "proposed": null,
+   "reason": "'Missionaut app, {controller}' is fine; keep 'app' because the coined name alone does not say what it is. '{app_name}, {controller}' would be simpler but less clear."
+  },
+  {
+   "key": "tester_email.subject",
+   "current": "A new version of {app_name} ({version}) is ready!",
+   "filled": "A new version of Missionaut ({version}) is ready!",
+   "proposed": "{app_name} {version} is ready!",
+   "reason": "Can now be simpler: product + version is the usual update subject ('Missionaut 1.0.28 is ready!'); with the old name it would have stacked two '!'."
+  },
+  {
+   "key": "tester_email.intro_html",
+   "current": "There’s a new version of {app_name}. Thanks for testing it with us!",
+   "filled": "There’s a new version of Missionaut. Thanks for testing it with us!",
+   "proposed": null,
+   "reason": "Fine."
+  },
+  {
+   "key": "tester_email.intro_text",
+   "current": "There’s a new version of {app_name} ({version}). Thanks for testing it with us!",
+   "filled": "There’s a new version of Missionaut ({version}). Thanks for testing it with us!",
+   "proposed": null,
+   "reason": "Fine; keep in step with intro_html."
+  },
+  {
+   "key": "tester_email.kids_intro",
+   "current": "Google Play doesn’t let kids (Google accounts of minors) join tests. While testing is on, your child can use {app_name} in one of two ways:",
+   "filled": "Google Play doesn’t let kids (Google accounts of minors) join tests. While testing is on, your child can use Missionaut in one of two ways:",
+   "proposed": null,
+   "reason": "Fine."
+  },
+  {
+   "key": "tester_email.kids_after_launch",
+   "current": "After launch, {app_name} will be available on Google Play for kids’ phones, too.",
+   "filled": "After launch, Missionaut will be available on Google Play for kids’ phones, too.",
+   "proposed": null,
+   "reason": "Fine."
+  },
+  {
+   "key": "tester_email.footer_unsubscribe",
+   "current": "You’re on the {app_name} tester list. Don’t want to test anymore? Just reply “unsubscribe.”",
+   "filled": "You’re on the Missionaut tester list. Don’t want to test anymore? Just reply “unsubscribe.”",
+   "proposed": null,
+   "reason": "Fine – 'the Missionaut tester list' reads naturally."
+  }
+ ],
+ "card_rule": "App name (if approved): 'Missionaut' (10 chars) under the icon and as {app_name}; store title as in names.md. Never translate, split or re-case it (not 'MissionAut', not 'Mission-aut'). In sentences use the bare name, no quotes; it may start or end a sentence and work as a modifier ('your Missionaut account'); possessive 'Missionaut’s' only when unavoidable. Quotes are only for the child's button “I did it!”, which keeps its text and is no longer the name. Do not use 'missionaut' as a common noun for the child in UI text (keeps the brand distinct, avoids the 'missionary' echo).",
+ "note": "Description: only the opening and closing carry the name; 'Missionaut turns … into fun family missions' repeats the mission root, but here it usefully explains the coined word – keep. Nothing else in full_description or short_description needs changing; the child's button “I did it!” in the description is now clearly distinct from the name (an improvement). Rank 1 uses a colon, which the brief allows when the dash does not fit; if the owner prefers the house dash at any cost, rank 2 (baseline) is the choice."
+}

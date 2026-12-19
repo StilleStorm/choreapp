@@ -5,7 +5,9 @@
   import { api, ApiFailure } from '#lib/api.js';
   import { Busy } from '#lib/busy.svelte.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import LanguagePicker from '#lib/components/LanguagePicker.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import { i18n, t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { inviteTokenFrom, isNative, scanQr } from '#lib/native.js';
   import { pending } from '#lib/pending.js';
@@ -33,14 +35,14 @@
   const alreadyHere = $derived(info?.kind === 'join' && session.homes.list.some((h) => h.familyName === info!.familyName));
 
   $effect(() => {
-    const t = page.url.searchParams.get('t');
-    if (t && !ref) void busy.runSolo(() => inspect({ token: t }), 'code');
+    const token = page.url.searchParams.get('t');
+    if (token && !ref) void busy.runSolo(() => inspect({ token }), 'code');
   });
 
   /** Too many wrong codes from this network (the whole household shares it): say how long to wait. */
   function joinError(e: unknown): string {
     if (e instanceof ApiFailure && e.code === 'too_many_attempts') {
-      return 'Za dużo prób wpisania kodu. Odczekaj 15 minut i spróbuj jeszcze raz.';
+      return t('join.too_many_attempts');
     }
     return errorMessage(e);
   }
@@ -64,15 +66,15 @@
       if (!text) return;
       const token = inviteTokenFrom(text);
       if (!token) {
-        error = 'To nie jest kod zaproszenia.';
+        error = t('join.not_invite_code');
         return;
       }
       await inspect({ token });
     } catch (e) {
       error =
         e instanceof Error && e.message === 'scanner_installing'
-          ? 'Telefon pobiera skaner kodów. Spróbuj ponownie za chwilę albo wpisz 6 cyfr.'
-          : 'Nie udało się uruchomić skanera. Wpisz 6 cyfr z ekranu rodzica.';
+          ? t('join.scanner_installing')
+          : t('join.scanner_failed');
     }
   }
 
@@ -80,7 +82,7 @@
     e.preventDefault();
     const digits = code.replace(/\D/g, '');
     if (digits.length !== 6) {
-      error = 'Kod ma 6 cyfr.';
+      error = t('auth.code_six_digits');
       return;
     }
     void busy.runSolo(() => inspect({ code: digits }), 'code');
@@ -94,11 +96,11 @@
     if (!ref || !info) return;
     error = '';
     if ((info.kind === 'reset' || (info.kind === 'join' && info.role === 'parent')) && password.length < 8) {
-      error = 'Hasło musi mieć co najmniej 8 znaków.';
+      error = t('auth.password_too_short');
       return;
     }
     if ((info.kind === 'reset' || (info.kind === 'join' && info.role === 'parent')) && password !== password2) {
-      error = 'Hasła nie są takie same.';
+      error = t('auth.passwords_differ');
       return;
     }
     try {
@@ -106,6 +108,8 @@
         '/v1/invites/redeem',
         {
           ...ref,
+          // Used when a new member joins; an existing one keeps their own language.
+          locale: i18n.locale,
           ...(info.kind === 'join' ? { name } : {}),
           ...(info.kind === 'join' && info.role === 'parent' ? { email, password } : {}),
           ...(info.kind === 'reset' ? { password } : {}),
@@ -127,21 +131,24 @@
 </script>
 
 <main class="screen no-tabs auth">
-  <BackHeader title={info ? (info.kind === 'reset' ? 'Nowe hasło' : 'Witaj!') : addingHome ? 'Dodaj kolejny dom' : asParent ? 'Dołącz jako rodzic' : 'Dołącz do rodziny'} back={addingHome ? '/child/profile' : '/welcome'} />
+  <BackHeader title={t(info ? (info.kind === 'reset' ? 'join.title_reset' : 'join.title_welcome') : addingHome ? 'join.title_add_home' : asParent ? 'join.title_as_parent' : 'join.title_default')} back={addingHome ? '/child/profile' : '/welcome'}>
+    <!-- Before login only: a signed-in child adding a home keeps the account's language. -->
+    {#snippet action()}{#if !session.me}<LanguagePicker compact />{/if}{/snippet}
+  </BackHeader>
 
   {#if !info}
     {#if addingHome}
-      <p class="muted">Dodajesz kolejny dom. Poproś dorosłego z tamtego domu o kod: Ustawienia → Dodaj dziecko. Twój obecny dom zostaje na telefonie.</p>
+      <p class="muted">{t('join.intro_add_home')}</p>
     {:else if asParent}
-      <p class="muted">Poproś dorosłego, który już jest w rodzinie, o kod: Ustawienia → Dodaj rodzica lub opiekuna. Pokaże kod QR i 6 cyfr. Po wpisaniu kodu założysz swoje konto (e-mail i hasło).</p>
+      <p class="muted">{t('join.intro_as_parent')}</p>
     {:else}
-      <p class="muted">Rodzic pokazuje kod QR i 6 cyfr w swojej aplikacji: Ustawienia → Dodaj dziecko.</p>
+      <p class="muted">{t('join.intro_child')}</p>
     {/if}
     {#if isNative}
       <button class="btn primary block big" onclick={scan} use:pending={{ busy: busy.is('scan'), disabled: busy.on }}>
-        <Icon name="qr" size={28} /> Zeskanuj kod QR
+        <Icon name="qr" size={28} /> {t('join.scan_button')}
       </button>
-      <p class="center muted small">albo wpisz kod</p>
+      <p class="center muted small">{t('join.or_type_code')}</p>
     {/if}
     <form class="stack" onsubmit={submitCode}>
       <input
@@ -150,72 +157,69 @@
         inputmode="numeric"
         autocomplete="one-time-code"
         maxlength="7"
-        placeholder="000 000"
+        placeholder={t('join.code_placeholder')}
         bind:value={code}
-        aria-label="Kod z 6 cyfr"
+        aria-label={t('auth.code_input_aria')}
       />
-      <button class="btn block" class:primary={!isNative} use:pending={{ busy: busy.is('code'), disabled: busy.on }}>Dalej</button>
+      <button class="btn block" class:primary={!isNative} use:pending={{ busy: busy.is('code'), disabled: busy.on }}>{t('join.next_button')}</button>
     </form>
   {:else}
     <div class="card family">
-      <span class="muted small">Rodzina</span>
+      <span class="muted small">{t('join.family_label')}</span>
       <strong>{info.familyName}</strong>
     </div>
     {#if alreadyHere}
-      <p class="error-box">
-        Ten telefon jest już w domu „{info.familyName}”. Dołączenie utworzy tam nowy, pusty profil. Żeby zachować punkty, poproś rodzica o
-        kod z Twojego profilu w Ustawieniach: „Dodaj kolejne urządzenie”.
-      </p>
+      <p class="error-box">{t('join.already_here_warning', { family_name: info.familyName })}</p>
     {/if}
 
     <form class="stack" onsubmit={redeem}>
       {#if info.kind === 'join' && info.role === 'child'}
         <label class="field">
-          <span>Jak mam Cię nazywać?</span>
+          <span>{t('join.child_name_label')}</span>
           <input type="text" bind:value={name} required maxlength="40" autocomplete="off" />
-          <span class="hint muted small">Może być pseudonim. Nie wpisuj nazwiska.</span>
+          <span class="hint muted small">{t('join.child_name_hint')}</span>
         </label>
-        <p class="muted small">Awatar i ramkę wybierzesz potem w Profilu.</p>
+        <p class="muted small">{t('join.avatar_later')}</p>
       {:else if info.kind === 'join'}
-        <p class="muted">Dołączasz jako rodzic. Będziesz logować się e-mailem i hasłem.</p>
+        <p class="muted">{t('join.parent_intro')}</p>
         <label class="field">
-          <span>Twoje imię</span>
+          <span>{t('auth.your_name_label')}</span>
           <input type="text" bind:value={name} required maxlength="40" />
         </label>
         <label class="field">
-          <span>E-mail</span>
+          <span>{t('auth.email_label')}</span>
           <input type="email" bind:value={email} required autocomplete="email" />
         </label>
         <label class="field">
-          <span>Hasło</span>
+          <span>{t('auth.password_label')}</span>
           <input type="password" bind:value={password} required minlength="8" autocomplete="new-password" />
-          <span class="hint">Co najmniej 8 znaków.</span>
+          <span class="hint">{t('auth.password_hint')}</span>
         </label>
         <label class="field">
-          <span>Powtórz hasło</span>
+          <span>{t('auth.repeat_password_label')}</span>
           <input type="password" bind:value={password2} required minlength="8" autocomplete="new-password" />
         </label>
       {:else if info.kind === 'reconnect'}
-        <p>Cześć, <strong>{info.memberName}</strong>! To urządzenie zostanie połączone z Twoim profilem. Punkty i naklejki zostają.</p>
+        <p>{@html tHtml('join.reconnect_intro', { name: info.memberName ?? '' })}</p>
         {#if info.addDevice}
-          <p class="muted small">Twoje pozostałe urządzenia zostaną zalogowane.</p>
+          <p class="muted small">{t('join.reconnect_add_device')}</p>
         {:else}
-          <p class="muted small">Twoje pozostałe urządzenia zostaną wylogowane.</p>
+          <p class="muted small">{t('join.reconnect_replace_device')}</p>
         {/if}
       {:else}
-        <p>Ustaw nowe hasło dla: <strong>{info.memberName}</strong>.</p>
+        <p>{@html tHtml('join.reset_intro', { name: info.memberName ?? '' })}</p>
         <label class="field">
-          <span>Nowe hasło</span>
+          <span>{t('auth.new_password_label')}</span>
           <input type="password" bind:value={password} required minlength="8" autocomplete="new-password" />
         </label>
         <label class="field">
-          <span>Powtórz nowe hasło</span>
+          <span>{t('auth.repeat_new_password_label')}</span>
           <input type="password" bind:value={password2} required minlength="8" autocomplete="new-password" />
         </label>
       {/if}
       {#if error}<div class="error-box" role="alert">{error}</div>{/if}
       <button class="btn primary block" use:pending={busy.on}>
-        {info.kind === 'reset' ? 'Zapisz hasło' : info.kind === 'reconnect' ? 'Połącz urządzenie' : 'Dołącz'}
+        {t(info.kind === 'reset' ? 'join.submit_reset' : info.kind === 'reconnect' ? 'join.submit_reconnect' : 'join.submit_join')}
       </button>
     </form>
   {/if}

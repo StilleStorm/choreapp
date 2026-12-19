@@ -1,14 +1,17 @@
 <script lang="ts" module>
   import type { ChildTaskState } from '@choreapp/core';
 
-  export const STATE_LABELS: Record<ChildTaskState, string> = {
-    upcoming: 'Później',
-    todo: 'Do zrobienia',
-    overdue: 'Zaległe',
-    reported: 'Do sprawdzenia',
-    approved: 'Zrobione',
-    closed: 'Zrobione przez rodzeństwo',
-  };
+  import { t } from '../i18n.svelte.js';
+
+  /** Dictionary keys, not texts: render with t(STATE_LABELS[state]). */
+  export const STATE_LABELS = {
+    upcoming: 'state_badge.upcoming',
+    todo: 'state_badge.todo',
+    overdue: 'state_badge.overdue',
+    reported: 'state_badge.reported',
+    approved: 'state_badge.approved',
+    closed: 'state_badge.closed',
+  } as const satisfies Record<ChildTaskState, string>;
   const CLASSES: Record<ChildTaskState, string> = {
     upcoming: '',
     todo: '',
@@ -31,4 +34,4 @@
   let { state }: { state: ChildTaskState } = $props();
 </script>
 
-<span class="badge {CLASSES[state]}">{STATE_LABELS[state]}</span>
+<span class="badge {CLASSES[state]}">{t(STATE_LABELS[state])}</span>

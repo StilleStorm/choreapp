@@ -5,6 +5,8 @@
   import { onMount, untrack } from 'svelte';
   import { goto } from '$app/navigation';
   import { page } from '$app/state';
+  import { startFurigana } from '#lib/furigana.js';
+  import { i18n, t } from '#lib/i18n.svelte.js';
   import { installNativeHandlers } from '#lib/native.js';
   import BackNotice from '#lib/components/BackNotice.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
@@ -33,6 +35,21 @@
     if (swapTarget) void goto(swapTarget, { replace: true });
   });
 
+  // Japanese writing chosen by the child (an adult always reads standard spelling, `i18n.script`
+  // says kanji then): line heights and line breaking (themes-ja.css) and readings above kanji.
+  // Here and not in the child's layout: a child also opens screens outside it (about, licences,
+  // joining another home, the way back to the adult on the welcome screen).
+  $effect(() => {
+    const script = i18n.locale === 'ja' ? i18n.script : 'kanji';
+    if (script === 'kanji') return;
+    document.documentElement.dataset.jaScript = script;
+    const stop = script === 'furigana' ? startFurigana() : undefined;
+    return () => {
+      stop?.();
+      delete document.documentElement.dataset.jaScript;
+    };
+  });
+
   onMount(() => {
     void session.init();
     void installNativeHandlers((token) => {
@@ -46,7 +63,7 @@
 </script>
 
 <svelte:head>
-  <title>Zadania</title>
+  <title>{t('app.name')}</title>
 </svelte:head>
 
 {#if session.ready && !swapTarget}

@@ -1,0 +1,59 @@
+{
+ "ja": {
+  "templates.badge_last": {
+   "text": "前回出した日：{date}",
+   "who": "parent",
+   "where": "Status under a one-time menu item that was assigned in the past",
+   "vars": [
+    "date"
+   ]
+  },
+  "album.page_range_one": {
+   "text": "シール{number}",
+   "kana": "シール{number}",
+   "who": "child",
+   "max": 24,
+   "where": "Header of a page in the opened sticker album when the page holds a single sticker slot",
+   "vars": [
+    "number"
+   ]
+  },
+  "album.page_range": {
+   "text": "シール{from}〜{to}",
+   "kana": "シール{from}〜{to}",
+   "who": "child",
+   "max": 24,
+   "where": "Header of a page in the opened sticker album: the range of sticker slot numbers on that page",
+   "vars": [
+    "from",
+    "to"
+   ]
+  },
+  "lang.title": {
+   "text": "言語",
+   "kana": "げんご",
+   "who": "both",
+   "max": 20,
+   "where": "Row label and sheet title of the app language picker (parent settings, child profile, welcome screen)"
+  },
+  "lang.hint": {
+   "text": "家族みんな、それぞれ自分の言語をえらべるよ",
+   "kana": "かぞく みんな、それぞれ じぶんの げんごを えらべるよ",
+   "who": "both",
+   "where": "Short explanation under the list of languages in the language picker sheet"
+  },
+  "lang.report_error": {
+   "text": "翻訳の誤りを報告",
+   "who": "parent",
+   "max": 40,
+   "where": "Link in the parent's settings under the language choice; opens an e-mail to the developers"
+  },
+  "lang.script_title": {
+   "text": "どの文字で読む？",
+   "kana": "どの もじで よむ？",
+   "who": "child",
+   "max": 20,
+   "where": "Heading of the writing-system choice in the child's profile; shown only in Japanese (kana / kanji with furigana / kanji)"
+  }
+ }
+}

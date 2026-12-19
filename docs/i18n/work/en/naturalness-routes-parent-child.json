@@ -1,0 +1,115 @@
+{
+ "parent_today.pass_button": {
+  "verdict": "change",
+  "proposed": "Approve",
+  "reason": "Same action as the green 'Approve' button elsewhere; glossary term is 'approve'."
+ },
+ "parent_today.late_other_day_hint": {
+  "verdict": "change",
+  "proposed": "Sent in too late for that day. To approve it late, move it to today.",
+  "reason": "Glossary: approve."
+ },
+ "parent_today.late_same_day_hint": {
+  "verdict": "change",
+  "proposed": "Late, but still the same day. Approving it won’t break the streak.",
+  "reason": "Glossary: approve."
+ },
+ "parent_task.stop_series_confirm": {
+  "verdict": "change",
+  "proposed": "End this schedule from tomorrow? Today’s and earlier missions will stay.",
+  "reason": "Same action is called 'End schedule' elsewhere; keep one verb."
+ },
+ "parent_task.stop_button": {
+  "verdict": "change",
+  "proposed": "End",
+  "reason": "Consistency with 'End schedule'."
+ },
+ "parent_tasks_new.save_only_button": {
+  "verdict": "change",
+  "proposed": "Save for later",
+  "reason": "'Just save to menu' — 'menu' is a calque; the list is the Missions tab."
+ },
+ "parent_tasks_assign.saved_info": {
+  "verdict": "change",
+  "proposed": "Saved to Missions. Now choose who does it and when.",
+  "reason": "'the menu' is a calque; 'choose who and when' is clipped."
+ },
+ "parent_task.end_series_too_hint": {
+  "verdict": "change",
+  "proposed": "The mission will be removed from Missions. Today’s and finished missions will stay.",
+  "reason": "'menu' calque; refer to the Missions tab."
+ },
+ "parent_task.remove_only_button": {
+  "verdict": "change",
+  "proposed": "No, just remove it",
+  "reason": "'menu' calque; shorter and clearer."
+ },
+ "parent_task.remove_confirm": {
+  "verdict": "change",
+  "proposed": "Remove from Missions? Missions you’ve already assigned will stay with the kids.",
+  "reason": "'menu' calque."
+ },
+ "parent_task.remove_button": {
+  "verdict": "change",
+  "proposed": "Remove from Missions",
+  "reason": "'menu' calque."
+ },
+ "parent_task_edit.done_locked_info": {
+  "verdict": "change",
+  "proposed": "This mission is already done, so it can’t be changed. You can assign it again from the Missions tab.",
+  "reason": "'mission menu' calque."
+ },
+ "parent_task_edit.template_link": {
+  "verdict": "change",
+  "proposed": "Template in Missions",
+  "reason": "'mission menu' calque; same as occurrence_sheet.template_link."
+ },
+ "parent_rewards.delivered_button": {
+  "verdict": "change",
+  "proposed": "Mark as given",
+  "reason": "A bare past participle reads as a status, not a button; matches toast 'Marked as given.'"
+ },
+ "parent_rewards.kind_permanent": {
+  "verdict": "change",
+  "proposed": "Repeatable",
+  "reason": "'Ongoing' is vague; pairs naturally with 'One-time' and the 'again and again' hint."
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "verdict": "change",
+  "proposed": "{reward} is available again. Turn on “Show in shop” so kids can see it.",
+  "reason": "Parenthetical is clunky; name the actual checkbox."
+ },
+ "parent_rewards.pack_source_own": {
+  "verdict": "change",
+  "proposed": "own work",
+  "reason": "Bare 'own' after 'source:' reads unfinished; 'own work' is the standard phrase."
+ },
+ "child_today.toast_reported": {
+  "verdict": "change",
+  "proposed": "Awesome! Now a grown-up will check it.",
+  "reason": "'just needs a check' is flat; say who checks."
+ },
+ "child_shop.to_piggy_button": {
+  "verdict": "change",
+  "proposed": "Go to piggy bank",
+  "reason": "'To piggy bank' is telegraphic."
+ },
+ "child_shop.save_in_piggy_button": {
+  "verdict": "change",
+  "proposed": "Save up for it",
+  "reason": "More natural for a kid; piggy icon carries the rest."
+ },
+ "child_piggy.goal_current": {
+  "verdict": "change",
+  "proposed": "current",
+  "reason": "'now' in place of a price is unclear."
+ },
+ "child_piggy.missing_explainer": {
+  "verdict": "change",
+  "proposed": {
+   "one": "You need {count} more point. A gold coin lights up for every quarter of your goal. You’ll get your +{bonus} pts bonus when you smash the piggy bank. If you take points out, the coins go dark.",
+   "other": "You need {count} more points. A gold coin lights up for every quarter of your goal. You’ll get your +{bonus} pts bonus when you smash the piggy bank. If you take points out, the coins go dark."
+  },
+  "reason": "'is waiting for when you smash' is awkward."
+ }
+}

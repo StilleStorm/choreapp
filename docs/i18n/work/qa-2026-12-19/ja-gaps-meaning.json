@@ -1,0 +1,55 @@
+{
+ "api_label.licenses_builtin_pack": {
+  "decision": "keep_translator",
+  "text": "ミッションとごほうびのアイコン（はじめから入っているもの）",
+  "kana": "ミッションと ごほうびの アイコン（はじめから はいっている もの）",
+  "reason": "sens, zmienne, terminy, para text/kana zgodne z pl"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "decision": "keep_translator",
+  "text": "Fluent Emoji © Microsoft Corporation（MITライセンス）",
+  "reason": "sens, zmienne, terminy, para text/kana zgodne z pl"
+ },
+ "err.parent_only": {
+  "decision": "keep_translator",
+  "text": "これは、おうちの人しかできないよ。",
+  "kana": "これは、おうちの ひとしか できないよ。",
+  "reason": "Zgodne z pl (tylko rodzic), おうちの人 = glosariusz dla dziecka; neutralne także dla rodzica."
+ },
+ "notify.bonus_title": {
+  "decision": "keep_translator",
+  "text": "ボーナス！　+{amount}ポイント",
+  "kana": "ボーナス！ +{amount}ポイント",
+  "reason": "sens, zmienne, terminy, para text/kana zgodne z pl"
+ },
+ "child_today.profile_aria": {
+  "decision": "keep_translator",
+  "text": "自分のプロフィール",
+  "kana": "じぶんの プロフィール",
+  "reason": "sens, zmienne, terminy, para text/kana zgodne z pl"
+ },
+ "child_profile.your_name_label": {
+  "decision": "keep_translator",
+  "text": "自分の名前",
+  "kana": "じぶんの なまえ",
+  "reason": "sens, zmienne, terminy, para text/kana zgodne z pl"
+ },
+ "child_profile.my_avatars": {
+  "decision": "keep_translator",
+  "text": "自分のアバター",
+  "kana": "じぶんの アバター",
+  "reason": "sens, zmienne, terminy, para text/kana zgodne z pl"
+ },
+ "back_notice.press_again_to_exit": {
+  "decision": "keep_translator",
+  "text": "もう一回おすとアプリを閉じるよ",
+  "kana": "もう いっかい おすと アプリを とじるよ",
+  "reason": "Nazwa przycisku pominięta (jak de) – sens jednoznaczny; 閉じる = zamknąć aplikację, dobrze oddaje wyjść."
+ },
+ "shield_meter.next": {
+  "decision": "use_naturalness",
+  "text": "次のたてまで：{progress}／{every}",
+  "kana": "つぎの たてまで：{progress}／{every}",
+  "reason": "PL ma jednostkę „dni”; wersja bez 日 ją gubi, ale kontekst serii i ikony tarcz czynią jednostkę oczywistą, a karta zakazuje licznika po ułamku; 日数 tłumacza jest wiernym tłumaczeniem, lecz zbyt trudnym – różnica akceptowalna."
+ }
+}

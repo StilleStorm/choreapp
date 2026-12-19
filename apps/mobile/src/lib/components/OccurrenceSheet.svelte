@@ -6,6 +6,7 @@
   import { api } from '../api.js';
   import { Busy } from '../busy.svelte.js';
   import { longDate } from '../format.js';
+  import { t } from '../i18n.svelte.js';
   import { errorMessage } from '../messages.js';
   import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
@@ -98,9 +99,14 @@
       });
       doneNow[memberId] = true;
       const extras: string[] = [];
-      if (r.drop && r.drop.items.length > 0) extras.push(r.drop.items.length === 1 ? 'naklejka' : `${r.drop.items.length} naklejki`);
-      if (r.drop && r.drop.fallbackPoints > 0) extras.push(`+${r.drop.fallbackPoints} pkt bonusu`);
-      doneMsg = `${name}: zrobione! +${r.drop?.points ?? item.points} pkt${extras.length ? ` i ${extras.join(', ')}` : ''}`;
+      if (r.drop && r.drop.items.length > 0) extras.push(t('occurrence_sheet.extra_stickers', { count: r.drop.items.length }));
+      if (r.drop && r.drop.fallbackPoints > 0) extras.push(t('occurrence_sheet.extra_bonus_points', { count: r.drop.fallbackPoints }));
+      const points = r.drop?.points ?? item.points;
+      // The catalogue defines {extras} as the pieces joined with ", ".
+      doneMsg =
+        extras.length > 0
+          ? t('occurrence_sheet.done_msg_extras', { name, points, extras: extras.join(', ') })
+          : t('occurrence_sheet.done_msg', { name, points });
       doneFor = null;
       onchange();
     } catch (e) {
@@ -186,8 +192,8 @@
     <div class="head">
       <TaskIcon icon={item.icon} size={56} />
       <div>
-        <p>{longDate(item.date)}{item.dueTime ? `, do ${item.dueTime}` : ''}</p>
-        <p class="muted small">{item.points} pkt{item.recurring ? ' · powtarzające się' : ''}</p>
+        <p>{item.dueTime ? t('occurrence_sheet.date_due', { date: longDate(item.date), time: item.dueTime }) : longDate(item.date)}</p>
+        <p class="muted small">{item.recurring ? t('occurrence_sheet.points_recurring', { points: item.points }) : t('occurrence_sheet.points', { points: item.points })}</p>
       </div>
     </div>
     {#if item.description}<p>{item.description}</p>{/if}
@@ -203,7 +209,7 @@
           />
           {#if canMarkDone(ch) && !confirm}
             <button class="btn small success" disabled={busy.on} onclick={() => (doneFor = ch.memberId)}>
-              {ch.state === 'reported' ? 'Zatwierdź' : 'Zrobione'}
+              {ch.state === 'reported' ? t('occurrence_sheet.approve') : t('occurrence_sheet.mark_done')}
             </button>
           {/if}
         </div>
@@ -215,10 +221,10 @@
     {#if doneFor}
       {@const name = session.member(doneFor)?.name ?? ''}
       <div class="card stack">
-        <p>Oznaczyć jako zrobione przez: <strong>{name}</strong>? {name} dostanie {item.points} pkt.</p>
+        <p>{t('occurrence_sheet.confirm_done', { name, points: item.points })}</p>
         <div class="inline">
-          <button class="btn grow" disabled={busy.on} onclick={() => (doneFor = null)}>Anuluj</button>
-          <button class="btn success grow" use:pending={busy.on} onclick={() => doneFor && markDone(doneFor)}>Tak, zrobione</button>
+          <button class="btn grow" disabled={busy.on} onclick={() => (doneFor = null)}>{t('occurrence_sheet.cancel')}</button>
+          <button class="btn success grow" use:pending={busy.on} onclick={() => doneFor && markDone(doneFor)}>{t('occurrence_sheet.confirm_done_yes')}</button>
         </div>
       </div>
     {/if}
@@ -232,7 +238,7 @@
     {:else if confirm === 'day'}
       <div class="card stack">
         {#if openKids.length > 1}
-          <p>Usunąć zadanie z tego dnia? Wybierz, u kogo.</p>
+          <p>{t('occurrence_sheet.delete_day_choose')}</p>
           <div class="chips">
             {#each openKids as id (id)}
               {@const m = session.member(id)}
@@ -243,52 +249,52 @@
             {/each}
           </div>
         {:else}
-          <p>Usunąć zadanie tylko z tego dnia?</p>
+          <p>{t('occurrence_sheet.delete_day_confirm')}</p>
         {/if}
         <div class="inline">
-          <button class="btn grow" onclick={() => (confirm = null)}>Anuluj</button>
-          <button class="btn danger grow" disabled={openKids.length > 1 && deleteFor.length === 0} onclick={deleteDay} use:pending={busy.on}>Usuń</button>
+          <button class="btn grow" onclick={() => (confirm = null)}>{t('occurrence_sheet.cancel')}</button>
+          <button class="btn danger grow" disabled={openKids.length > 1 && deleteFor.length === 0} onclick={deleteDay} use:pending={busy.on}>{t('occurrence_sheet.delete')}</button>
         </div>
       </div>
     {:else if confirm === 'series'}
       <div class="card stack">
-        <p>Zakończyć serię od jutra? Dzisiejsze i wcześniejsze zadania zostają.</p>
+        <p>{t('occurrence_sheet.end_series_confirm')}</p>
         <div class="inline">
-          <button class="btn grow" onclick={() => (confirm = null)}>Anuluj</button>
-          <button class="btn danger grow" onclick={endSeries} use:pending={busy.on}>Zakończ serię</button>
+          <button class="btn grow" onclick={() => (confirm = null)}>{t('occurrence_sheet.cancel')}</button>
+          <button class="btn danger grow" onclick={endSeries} use:pending={busy.on}>{t('occurrence_sheet.end_series')}</button>
         </div>
       </div>
     {:else if !doneFor}
       <div class="stack">
         {#if moveKids.length > 0}
           <div class="card stack move-hint">
-            <p>{moveFuture ? 'Żeby zaliczyć to zadanie, przenieś je na dziś.' : 'Żeby zaliczyć zadanie po terminie, przenieś je na dziś.'}</p>
-            <button class="btn primary block" onclick={() => (moving = true)}>Przenieś na dziś</button>
+            <p>{moveFuture ? t('occurrence_sheet.move_hint_future') : t('occurrence_sheet.move_hint_late')}</p>
+            <button class="btn primary block" onclick={() => (moving = true)}>{t('occurrence_sheet.move_today')}</button>
           </div>
         {/if}
         {#if canEditDay}
           <button class="btn block" onclick={() => (editingDay = true)}>
             <Icon name="edit" size={20} />
-            {item.recurring ? 'Zmień tylko ten dzień' : 'Zmień zadanie'}
+            {item.recurring ? t('occurrence_sheet.edit_this_day') : t('occurrence_sheet.edit_task')}
           </button>
         {/if}
         {#if item.recurring}
           <button class="btn block" onclick={editSeries}>
             <Icon name="edit" size={20} />
-            Zmień serię (od jutra)
+            {t('occurrence_sheet.edit_series')}
           </button>
         {/if}
         {#if canDelete}
           <button class="btn block danger" onclick={askDelete}>
             <Icon name="trash" size={20} />
-            {item.recurring ? 'Usuń tylko ten dzień' : 'Usuń zadanie'}
+            {item.recurring ? t('occurrence_sheet.delete_this_day') : t('occurrence_sheet.delete_task')}
           </button>
         {/if}
         {#if item.recurring}
-          <button class="btn ghost block danger-text" onclick={() => (confirm = 'series')}>Zakończ serię</button>
+          <button class="btn ghost block danger-text" onclick={() => (confirm = 'series')}>{t('occurrence_sheet.end_series')}</button>
         {/if}
         {#if item.templateId}
-          <button class="btn ghost block" onclick={() => item?.templateId && goto(`/parent/tasks/${item.templateId}`)}>Szablon w menu zadań</button>
+          <button class="btn ghost block" onclick={() => item?.templateId && goto(`/parent/tasks/${item.templateId}`)}>{t('occurrence_sheet.template_link')}</button>
         {/if}
       </div>
     {/if}

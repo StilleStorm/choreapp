@@ -1,0 +1,457 @@
+{
+ "cs": {
+  "join.title_add_home": {
+   "text": "Další domov",
+   "alternatives": [
+    "Přidat domov"
+   ],
+   "who": "child",
+   "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_add_home": "Přidáváš další domov. Popros někoho dospělého z toho domova o kód: Nastavení → Přidat dítě. Tvůj současný domov ti v telefonu zůstane."
+   }
+  },
+  "join.title_as_parent": {
+   "text": "Druhý rodič",
+   "alternatives": [
+    "Připojení rodiče"
+   ],
+   "who": "parent",
+   "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_as_parent": "Požádejte dospělého, který už v rodině je, o kód: Nastavení → Přidat dalšího dospělého. Zobrazí se mu QR kód a 6 číslic. Až kód zadáte, založíte si vlastní účet (e-mail a heslo).",
+    "join.submit_join": "Připojit se"
+   }
+  },
+  "join.title_default": {
+   "text": "Vstup do rodiny",
+   "alternatives": [
+    "Připoj se"
+   ],
+   "who": "child",
+   "where": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_child": "Máma nebo táta ti ukáže QR kód a 6 číslic ve své aplikaci: Nastavení → Přidat dítě.",
+    "join.submit_join": "Připojit se"
+   }
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "úprava podle DiceBear",
+   "alternatives": [
+    "remix DiceBear"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ },
+ "sk": {
+  "login.title": {
+   "text": "Prihlásenie",
+   "alternatives": [
+    "Pre rodičov"
+   ],
+   "who": "parent",
+   "where": "Login screen heading (bar with a back button); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "login.submit": "Prihlásiť sa"
+   }
+  },
+  "join.title_add_home": {
+   "text": "Ďalší domov",
+   "alternatives": [
+    "Pridaj domov"
+   ],
+   "who": "child",
+   "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_add_home": "Pridávaš ďalší domov. Popros niekoho dospelého z toho domova o kód: Nastavenia → Pridať dieťa. Tvoj súčasný domov v telefóne zostane."
+   }
+  },
+  "join.title_as_parent": {
+   "text": "Druhý rodič",
+   "alternatives": [
+    "Pripojenie rodiča"
+   ],
+   "who": "parent",
+   "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_as_parent": "Požiadajte dospelého, ktorý už je v rodine, o kód: Nastavenia → Pridať rodiča alebo opatrovníka. Zobrazí sa mu QR kód a 6 číslic. Po zadaní kódu si vytvoríte vlastný účet (e-mail a heslo).",
+    "join.submit_join": "Pripojiť sa"
+   }
+  },
+  "join.title_default": {
+   "text": "Vstup do rodiny",
+   "alternatives": [
+    "Pripoj sa"
+   ],
+   "who": "child",
+   "where": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_child": "Rodič ti ukáže QR kód a 6 číslic vo svojej aplikácii: Nastavenia → Pridať dieťa.",
+    "join.submit_join": "Pripojiť sa"
+   }
+  },
+  "state_badge.reported": {
+   "text": "Na kontrolu",
+   "alternatives": [
+    "Skontrolovať"
+   ],
+   "who": "parent",
+   "where": "Mission status badge: a small chip at the right end of a list row, beside the mission title (mission sheet and parent's Today/Week lists)",
+   "max": 15,
+   "length_rule": "as short as possible, aim for 12 characters or fewer",
+   "other_badges_in_set": {
+    "state_badge.upcoming": "Neskôr",
+    "state_badge.todo": "Treba urobiť",
+    "state_badge.overdue": "Po termíne",
+    "state_badge.approved": "Hotové",
+    "state_badge.closed": "Splnil súrodenec"
+   },
+   "state_meaning": "the child reported it done; waiting for the parent to check and confirm"
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "úprava podľa DiceBear",
+   "alternatives": [
+    "remix DiceBear"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ },
+ "lt": {
+  "login.title": {
+   "text": "Prisijungimas",
+   "alternatives": [
+    "Tėvams"
+   ],
+   "who": "parent",
+   "where": "Login screen heading (bar with a back button); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "login.submit": "Prisijungti"
+   }
+  },
+  "join.title_reset": {
+   "text": "Slaptažodis",
+   "alternatives": [
+    "Keisti slaptažodį"
+   ],
+   "who": "parent",
+   "where": "Join screen heading after entering a password reset code; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.reset_intro": "Naujas slaptažodis paskyrai: <b>{name}</b>.",
+    "join.submit_reset": "Išsaugoti slaptažodį"
+   }
+  },
+  "join.title_add_home": {
+   "text": "Dar vieni namai",
+   "alternatives": [
+    "Pridėk namus"
+   ],
+   "who": "child",
+   "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_add_home": "Pridedi dar vienus namus. Paprašyk, kad suaugęs iš tų namų parodytų tau kodą: Nustatymai → Pridėti vaiką. Dabartiniai tavo namai liks šiame telefone."
+   }
+  },
+  "join.title_as_parent": {
+   "text": "Kitas iš tėvų",
+   "alternatives": [
+    "Prisijungti"
+   ],
+   "who": "parent",
+   "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_as_parent": "Paprašykite kodo suaugusiojo, kuris jau yra šeimoje: Nustatymai → Pridėti suaugusįjį. Bus parodytas QR kodas ir 6 skaitmenys. Įvedę kodą susikursite savo paskyrą (el. paštas ir slaptažodis).",
+    "join.submit_join": "Prisijungti"
+   }
+  },
+  "join.title_default": {
+   "text": "Prisijunk su kodu",
+   "alternatives": [
+    "Į šeimą!"
+   ],
+   "who": "child",
+   "where": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_child": "Mama ar tėtis savo programėlėje parodo QR kodą ir 6 skaitmenis: Nustatymai → Pridėti vaiką.",
+    "join.submit_join": "Prisijungti"
+   }
+  },
+  "state_badge.todo": {
+   "text": "Atlikti",
+   "alternatives": [
+    "Neatlikta"
+   ],
+   "who": "parent",
+   "where": "Mission status badge: a small chip at the right end of a list row, beside the mission title (mission sheet and parent's Today/Week lists)",
+   "max": 15,
+   "length_rule": "as short as possible, aim for 12 characters or fewer",
+   "other_badges_in_set": {
+    "state_badge.upcoming": "Vėliau",
+    "state_badge.overdue": "Pavėluota",
+    "state_badge.reported": "Patikrinti",
+    "state_badge.approved": "Atlikta",
+    "state_badge.closed": "Atliko brolis ar sesuo"
+   },
+   "state_meaning": "waiting for the child to do it"
+  },
+  "state_badge.reported": {
+   "text": "Patikrinti",
+   "alternatives": [
+    "Tikrinama"
+   ],
+   "who": "parent",
+   "where": "Mission status badge: a small chip at the right end of a list row, beside the mission title (mission sheet and parent's Today/Week lists)",
+   "max": 15,
+   "length_rule": "as short as possible, aim for 12 characters or fewer",
+   "other_badges_in_set": {
+    "state_badge.upcoming": "Vėliau",
+    "state_badge.todo": "Atlikti",
+    "state_badge.overdue": "Pavėluota",
+    "state_badge.approved": "Atlikta",
+    "state_badge.closed": "Atliko brolis ar sesuo"
+   },
+   "state_meaning": "the child reported it done; waiting for the parent to check and confirm"
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "DiceBear adaptacija",
+   "alternatives": [
+    "DiceBear remiksas"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ },
+ "nb": {
+  "login.title": {
+   "text": "Logg inn",
+   "alternatives": [
+    "For foreldre"
+   ],
+   "who": "parent",
+   "where": "Login screen heading (bar with a back button); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "login.submit": "Logg inn"
+   }
+  },
+  "join.title_add_home": {
+   "text": "Et hjem til",
+   "alternatives": [
+    "Legg til hjem"
+   ],
+   "who": "child",
+   "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_add_home": "Du legger til et hjem til. Be en voksen fra det hjemmet om en kode: Oppsett → Legg til barn. Hjemmet du har nå, blir værende på telefonen."
+   }
+  },
+  "join.title_as_parent": {
+   "text": "Andre forelder",
+   "alternatives": [
+    "Bli med"
+   ],
+   "who": "parent",
+   "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_as_parent": "Be en voksen som allerede er med i familien, om en kode: Oppsett → Legg til forelder eller voksen. Der vises en QR-kode og 6 sifre. Når du har skrevet inn koden, oppretter du din egen konto (e-post og passord).",
+    "join.submit_join": "Bli med"
+   }
+  },
+  "join.title_default": {
+   "text": "Bli med",
+   "alternatives": [
+    "Inn i familien"
+   ],
+   "who": "child",
+   "where": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_child": "En voksen viser en QR-kode og 6 sifre i appen sin: Oppsett → Legg til barn.",
+    "join.submit_join": "Bli med"
+   }
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "bearbeidelse av DiceBear",
+   "alternatives": [
+    "remiks av DiceBear"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ },
+ "sv": {
+  "login.title": {
+   "text": "Logga in",
+   "alternatives": [
+    "För föräldrar"
+   ],
+   "who": "parent",
+   "where": "Login screen heading (bar with a back button); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "login.submit": "Logga in"
+   }
+  },
+  "join.title_add_home": {
+   "text": "Ett hem till",
+   "alternatives": [
+    "Lägg till hem"
+   ],
+   "who": "child",
+   "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_add_home": "Du lägger till ett hem till. Be en vuxen i det andra hemmet om en kod: Alternativ → Lägg till barn. Ditt nuvarande hem finns kvar på telefonen."
+   }
+  },
+  "join.title_as_parent": {
+   "text": "Andra föräldern",
+   "alternatives": [
+    "Gå med"
+   ],
+   "who": "parent",
+   "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_as_parent": "Be en vuxen som redan är med i familjen om en kod: Alternativ → Lägg till en vuxen. Där visas en QR-kod och 6 siffror. När du har skrivit in koden skapar du ditt eget konto (e-post och lösenord).",
+    "join.submit_join": "Gå med"
+   }
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "bearbetning av DiceBear",
+   "alternatives": [
+    "remix av DiceBear"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ },
+ "da": {
+  "login.title": {
+   "text": "Forældrelogin",
+   "alternatives": [
+    "Log ind"
+   ],
+   "who": "parent",
+   "where": "Login screen heading (bar with a back button); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "login.submit": "Log ind"
+   }
+  },
+  "join.title_add_home": {
+   "text": "Tilføj et hjem",
+   "alternatives": [
+    "Et hjem mere"
+   ],
+   "who": "child",
+   "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_add_home": "Du tilføjer et hjem mere. Bed en voksen fra det andet hjem om en kode: Opsætning → Tilføj et barn. Dit nuværende hjem bliver på telefonen."
+   }
+  },
+  "join.title_as_parent": {
+   "text": "Anden forælder",
+   "alternatives": [
+    "Ind i familien"
+   ],
+   "who": "parent",
+   "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_as_parent": "Bed en voksen der allerede er med i familien, om en kode: Opsætning → Tilføj forælder eller voksen. Der vises en QR-kode og 6 cifre. Når du har skrevet koden, opretter du din egen konto (e-mail og adgangskode).",
+    "join.submit_join": "Bliv med"
+   }
+  },
+  "join.title_default": {
+   "text": "Med i familien",
+   "alternatives": [
+    "Bliv med"
+   ],
+   "who": "child",
+   "where": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "join.intro_child": "Mor eller far viser en QR-kode og 6 cifre i sin app: Opsætning → Tilføj et barn.",
+    "join.submit_join": "Bliv med"
+   }
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "bearbejdelse af DiceBear",
+   "alternatives": [
+    "remix af DiceBear"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ },
+ "fi": {
+  "login.title": {
+   "text": "Kirjautuminen",
+   "alternatives": [
+    "Vanhemmille"
+   ],
+   "who": "parent",
+   "where": "Login screen heading (bar with a back button); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+   "max": 17,
+   "length_rule": "hard limit, must stay on one line",
+   "screen_context": {
+    "login.submit": "Kirjaudu"
+   }
+  },
+  "api_label.licenses_dicebear_remix": {
+   "text": "DiceBear-muunnelma",
+   "alternatives": [
+    "DiceBear-remiksi"
+   ],
+   "who": "both",
+   "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material.",
+   "max": 28
+  }
+ }
+}

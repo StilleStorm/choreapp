@@ -1,0 +1,86 @@
+{
+ "notify.approved_body_new_sticker": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "page_privacy.intro_summary": {
+  "decision": "fix",
+  "text": "<strong>概要：</strong>アプリを家族で使うために必要な情報だけを収集します。お子さまがメールアドレス、パスワード、本名を入力することはありません。広告、アクセス解析、トラッキングはありません。情報を販売することはなく、アプリの運営を技術的に支える事業者以外には、誰にも提供しません。",
+  "reason": "pl: 'prawdziwego imienia' = 本名; フルネーム (imię+nazwisko) zmienia regułę. Reszta propozycji (お子さま) OK. Arbiter może sprawdzić, czy 本名 nie koliduje z s3_item2 (nazwa/pseudonim dozwolone)"
+ },
+ "page_privacy.s2_p2": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "page_privacy.s3_item2": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "page_privacy.s3_item4": {
+  "decision": "use_naturalness",
+  "reason": "OK; cytaty 設定/家族から削除 zgodne"
+ },
+ "page_privacy.s4_heading": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "page_privacy.s4_item1": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "page_privacy.s4_item2": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "page_privacy.s5_p2": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "page_privacy.s8_p1": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "page_privacy.s8_p2": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "page_delete.in_app_p2": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "page_delete.what_deleted_item1": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "tester_email.header_tagline": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "tester_email.kids_own_phone_body": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "tester_email.kids_own_phone_text": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "tester_email.footer_unsubscribe": {
+  "decision": "keep_translator",
+  "reason": "pl: 'Nie chcecie już testować? Odpiszcie rezygnuję' – propozycja zmienia obietnicę na 'nie chcę maili'; 配信停止 to słowo-kod z karty"
+ },
+ "page_delete.in_app_p1": {
+  "decision": "fix",
+  "text": "<strong>家族の管理者</strong>（家族を作成した大人、またはその役割を譲られた大人）の場合：家族を残して自分だけ抜けたいときは、まず役割をほかの大人に譲ってください。<strong>「設定」→「保護者」→「管理者の役割を渡す」</strong>（同じボタンは<strong>「家族を削除」</strong>の画面にもあります）。そのあと、設定画面のいちばん下にある<strong>「アカウントを削除」</strong>ボタンで自分のアカウントを削除します。家族はそのまま残り、自分が作成したミッションは新しい管理者に引き継がれます。設定画面のいちばん下にある<strong>「家族を削除」</strong>ボタンで、家族全体をすぐに削除することもできます。大人が自分ひとりの場合は、家族全体の削除のみ可能です。",
+  "reason": "cytat nazwy z ustawień rodzica niezgodny z aktualnym tekstem klucza parent_settings.*"
+ },
+ "tester_email.kids_no_phone_body": {
+  "decision": "fix",
+  "text": "保護者のスマートフォンで、Google Playからインストールしたアプリをお使いください。「設定」で「子どものアカウントに切り替え」を選び、スマートフォンをお子さまに渡します。保護者のアカウントに戻るときは、スマートフォン本体と同じように、指紋、PIN、パターンでロックを解除します。",
+  "reason": "cytat nazwy z ustawień rodzica niezgodny z aktualnym tekstem klucza parent_settings.*"
+ },
+ "tester_email.kids_no_phone_text": {
+  "decision": "fix",
+  "text": "お子さまが自分のスマートフォンを持っていない場合：保護者のスマートフォンで、Google Playからインストールしたアプリをお使いください。「設定」で「子どものアカウントに切り替え」を選び、スマートフォンをお子さまに渡します。保護者のアカウントに戻るときは、スマートフォン本体と同じように、指紋、PIN、パターンでロックを解除します。",
+  "reason": "cytat nazwy z ustawień rodzica niezgodny z aktualnym tekstem klucza parent_settings.*"
+ }
+}

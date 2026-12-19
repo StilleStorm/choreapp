@@ -1,0 +1,19 @@
+{
+  "features.items.approve.d": {
+    "decision": "use_naturalness",
+    "reason": "proposal keeps meaning, labels, terms"
+  },
+  "features.items.nomail.d": {
+    "decision": "use_naturalness",
+    "reason": "proposal keeps meaning, labels, terms"
+  },
+  "how.steps[1].d": {
+    "decision": "use_naturalness",
+    "reason": "proposal keeps meaning, labels, terms"
+  },
+  "how.kids": {
+    "decision": "fix",
+    "text": "Kinder mit eigenem Handy bekommen in derselben E-Mail eine separate Anleitung. Ein Kind ohne Handy nutzt das Handy der Eltern („Zum Konto des Kindes wechseln“).",
+    "reason": "proposal loses 'in the same mail' (tym samym mailu); restored, kept the de-duplication of 'eigen'"
+  }
+}

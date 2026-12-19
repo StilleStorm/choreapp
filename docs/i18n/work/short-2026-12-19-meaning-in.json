@@ -1,0 +1,1804 @@
+{
+ "cs": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Přihlášení rodiče",
+   "register.title": "Nová rodina",
+   "forgot.title": "Zapomenuté heslo",
+   "join.title_reset": "Nové heslo",
+   "join.title_welcome": "Vítejte!",
+   "join.title_add_home": "Další domov",
+   "join.title_as_parent": "Druhý rodič",
+   "join.title_default": "Vstup do rodiny"
+  },
+  "keys": {
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Přidat další domov"
+    },
+    "translator": {
+     "text": "Další domov",
+     "alt": [
+      "Přidat domov"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "Přidáváš další domov. Popros někoho dospělého z toho domova o kód: Nastavení → Přidat dítě. Tvůj současný domov ti v telefonu zůstane."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Připojit se jako rodič"
+    },
+    "translator": {
+     "text": "Druhý rodič",
+     "alt": [
+      "Připojení rodiče"
+     ],
+     "note": "Tytuł jak przycisk powitalny „Druhý rodič? Mám kód”; „jako rodič” wyjaśnia join.parent_intro. Bez formy osobowej – tytuł nie zdradza vykání."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "Druhý rodič? Mám kód",
+     "join.intro_as_parent": "Požádejte dospělého, který už v rodině je, o kód: Nastavení → Přidat dalšího dospělého. Zobrazí se mu QR kód a 6 číslic. Až kód zadáte, založíte si vlastní účet (e-mail a heslo).",
+     "join.parent_intro": "Připojujete se jako rodič. Budete se přihlašovat e-mailem a heslem.",
+     "join.submit_join": "Připojit se"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Připoj se k rodině"
+    },
+    "translator": {
+     "text": "Vstup do rodiny",
+     "alt": [
+      "Připoj se"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Mám kód od rodičů",
+     "join.intro_child": "Máma nebo táta ti ukáže QR kód a 6 číslic ve své aplikaci: Nastavení → Přidat dítě.",
+     "join.submit_join": "Připojit se"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "úprava podle DiceBear",
+     "alt": [
+      "remix DiceBear"
+     ],
+     "note": "Czeski deed CC: „Upravit – remixovat, měnit…”; licencja 4.0 cs mówi o „zpracování” – nie jestem pewien oficjalnego brzmienia rzeczownika. „podle DiceBear” omija odmianę nazwy."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, licence MIT"
+     }
+    }
+   }
+  }
+ },
+ "da": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Forældrelogin",
+   "register.title": "Ny familie",
+   "forgot.title": "Glemt adgangskode",
+   "join.title_reset": "Ny adgangskode",
+   "join.title_welcome": "Velkommen!",
+   "join.title_add_home": "Tilføj et hjem",
+   "join.title_as_parent": "Anden forælder",
+   "join.title_default": "Med i familien"
+  },
+  "keys": {
+   "login.title": {
+    "pl": "Logowanie rodzica",
+    "who": "parent",
+    "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Log ind som forælder"
+    },
+    "translator": {
+     "text": "Forældrelogin",
+     "alt": [
+      "Log ind"
+     ],
+     "note": "Karta: czasownik konsekwentnie „Log ind”; rzeczownik „login” w złożeniu jest w duńskim zwykły (forældrelogin). Jeśli redaktor chce tylko czasownika – alt „Log ind”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.parent_login_button": "Log ind som forælder",
+     "login.submit": "Log ind"
+    }
+   },
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Tilføj endnu et hjem"
+    },
+    "translator": {
+     "text": "Tilføj et hjem",
+     "alt": [
+      "Et hjem mere"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "Du tilføjer et hjem mere. Bed en voksen fra det andet hjem om en kode: Opsætning → Tilføj et barn. Dit nuværende hjem bliver på telefonen."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Bliv med som forælder"
+    },
+    "translator": {
+     "text": "Anden forælder",
+     "alt": [
+      "Ind i familien"
+     ],
+     "note": "Spójnie z przyciskiem powitalnym „Anden forælder? Brug kode”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "Anden forælder? Brug kode",
+     "join.intro_as_parent": "Bed en voksen der allerede er med i familien, om en kode: Opsætning → Tilføj forælder eller voksen. Der vises en QR-kode og 6 cifre. Når du har skrevet koden, opretter du din egen konto (e-mail og adgangskode).",
+     "join.parent_intro": "Du bliver med som forælder. Du logger ind med e-mail og adgangskode.",
+     "join.submit_join": "Bliv med"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Bliv med i familien"
+    },
+    "translator": {
+     "text": "Med i familien",
+     "alt": [
+      "Bliv med"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Kode fra mor eller far",
+     "join.intro_child": "Mor eller far viser en QR-kode og 6 cifre i sin app: Opsætning → Tilføj et barn.",
+     "join.submit_join": "Bliv med"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "bearbejdelse af DiceBear",
+     "alt": [
+      "remix af DiceBear"
+     ],
+     "note": "Duński deed CC: „Bearbejd – remix, ændre…”, licencja: „bearbejdet materiale” (też termin ophavsretsloven) – z pamięci."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, MIT-licens"
+     }
+    }
+   }
+  }
+ },
+ "de": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Eltern-Anmeldung",
+   "register.title": "Neue Familie",
+   "forgot.title": "Passwort vergessen",
+   "join.title_reset": "Neues Passwort",
+   "join.title_welcome": "Willkommen!",
+   "join.title_add_home": "Noch ein Zuhause",
+   "join.title_as_parent": "Familie beitreten",
+   "join.title_default": "Familie beitreten"
+  },
+  "keys": {
+   "login.title": {
+    "pl": "Logowanie rodzica",
+    "who": "parent",
+    "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Anmeldung für Eltern"
+    },
+    "translator": {
+     "text": "Eltern-Anmeldung",
+     "alt": [
+      "Anmelden"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.parent_login_button": "Als Elternteil anmelden",
+     "login.submit": "Anmelden"
+    }
+   },
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Weiteres Zuhause hinzufügen"
+    },
+    "translator": {
+     "text": "Noch ein Zuhause",
+     "alt": [
+      "Weiteres Zuhause"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "Du fügst ein weiteres Zuhause hinzu. Bitte die Erwachsenen dort um einen Code: Optionen → Kind hinzufügen. Dein jetziges Zuhause bleibt auf dem Handy."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Als Elternteil beitreten"
+    },
+    "translator": {
+     "text": "Familie beitreten",
+     "alt": [
+      "Beitreten"
+     ],
+     "note": "17 znaków, tylko jedna wielka litera, wąskie litery – mieści się. „Als Elternteil” odpada (urzędowe, za długie); rolę wyjaśnia join.parent_intro. Ten sam tytuł co join.title_default – ekrany są osobne."
+    },
+    "naturalness": {
+     "verdict": "change",
+     "proposed": "Eltern-Beitritt",
+     "reason": "Identyczny tytuł jak join.title_default (ekran dziecka) – rodzic nie wie, czy trafił na właściwy ekran; „Eltern-Beitritt” (15) rymuje się z „Eltern-Anmeldung” i odróżnia ekrany"
+    },
+    "context": {
+     "welcome.second_parent_button": "Zweiter Elternteil? Mit Code",
+     "join.intro_as_parent": "Bitte eine erwachsene Person, die schon in der Familie ist, um einen Code: Optionen → Erwachsene Person hinzufügen. Dort erscheinen ein QR-Code und 6 Ziffern. Nach der Eingabe legst du dein eigenes Konto an (E-Mail-Adresse und Passwort).",
+     "join.parent_intro": "Du trittst als Elternteil bei. Später meldest du dich mit E-Mail-Adresse und Passwort an.",
+     "join.submit_join": "Beitreten"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Der Familie beitreten"
+    },
+    "translator": {
+     "text": "Familie beitreten",
+     "alt": [
+      "Mach mit!"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Code von Mama oder Papa",
+     "join.intro_child": "Deine Eltern zeigen in ihrer App einen QR-Code und 6 Ziffern: Optionen → Kind hinzufügen.",
+     "join.submit_join": "Beitreten"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "Bearbeitung von DiceBear",
+     "alt": [
+      "Remix von DiceBear"
+     ],
+     "note": "Niemiecki deed CC: „Bearbeiten – das Material remixen, verändern…”; licencja: „Abgewandeltes Material”. Rzeczownik wielką literą."
+    },
+    "naturalness": {
+     "verdict": "change",
+     "proposed": "auf Basis von DiceBear",
+     "reason": "„Bearbeitung von DiceBear” brzmi jak „opracowane przez DiceBear” (dwuznaczne „von”); „auf Basis von” (22) to typowe sformułowanie w atrybucjach, mała litera pasuje do nawiasu"
+    },
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, MIT-Lizenz"
+     }
+    }
+   }
+  }
+ },
+ "en": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Parent sign-in",
+   "register.title": "New family",
+   "forgot.title": "Forgot password",
+   "join.title_reset": "New password",
+   "join.title_welcome": "Welcome!",
+   "join.title_add_home": "Add another home",
+   "join.title_as_parent": "Join as a parent",
+   "join.title_default": "Join your family"
+  },
+  "keys": {
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "remix of DiceBear",
+     "alt": [
+      "adapted from DiceBear"
+     ],
+     "note": "CC: „Adapt – remix, transform, and build upon”."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, MIT License"
+     }
+    }
+   }
+  }
+ },
+ "es": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Iniciar sesión",
+   "register.title": "Nueva familia",
+   "forgot.title": "Olvidé mi contraseña",
+   "join.title_reset": "Nueva contraseña",
+   "join.title_welcome": "¡Hola!",
+   "join.title_add_home": "Añadir otra casa",
+   "join.title_as_parent": "Únete como adulto",
+   "join.title_default": "Entrar con código"
+  },
+  "keys": {
+   "login.title": {
+    "pl": "Logowanie rodzica",
+    "who": "parent",
+    "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Acceso para padres"
+    },
+    "translator": {
+     "text": "Iniciar sesión",
+     "alt": [
+      "Acceso de adultos"
+     ],
+     "note": "Jak login.submit; rolę (adulto) daje poprzedni przycisk „Iniciar sesión como adulto”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.parent_login_button": "Iniciar sesión como adulto",
+     "login.submit": "Iniciar sesión"
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Unirse como adulto"
+    },
+    "translator": {
+     "text": "Únete como adulto",
+     "alt": [
+      "Otro adulto"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "¿Otro adulto? Tengo código",
+     "join.intro_as_parent": "Pide un código a un adulto que ya esté en la familia: Ajustes → Añadir otro adulto. En su pantalla aparecerán un código QR y 6 dígitos. Después de escribir el código, crearás tu propia cuenta (correo y contraseña).",
+     "join.parent_intro": "Te unes como adulto de la familia. Iniciarás sesión con tu correo y contraseña.",
+     "join.submit_join": "Unirme"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Unirse a la familia"
+    },
+    "translator": {
+     "text": "Entrar con código",
+     "alt": [
+      "¡Únete!"
+     ],
+     "note": "„Únete a la familia” ma 18 znaków; konkret ekranu = wpisanie kodu."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Código de mamá o papá",
+     "join.intro_child": "Mamá o papá te muestra un código QR y 6 dígitos en su app: Ajustes → Añadir niño o niña.",
+     "join.submit_join": "Unirme"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "remezcla de DiceBear",
+     "alt": [
+      "adaptación de DiceBear"
+     ],
+     "note": "Hiszpański deed CC: „Adaptar – remezclar, transformar…”; licencja: „Material Adaptado”."
+    },
+    "naturalness": {
+     "verdict": "prefer_alt",
+     "proposed": "adaptación de DiceBear",
+     "reason": "W hiszpańskich tekstach licencyjnych CC rzeczownik to „adaptación”/„material adaptado”; „remezcla” pojawia się tylko jako czasownik w opisie i w nawiasie atrybucji brzmi muzycznie"
+    },
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, licencia MIT"
+     }
+    }
+   }
+  }
+ },
+ "fi": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Kirjautuminen",
+   "register.title": "Uusi perhe",
+   "forgot.title": "Unohdin salasanan",
+   "join.title_reset": "Uusi salasana",
+   "join.title_welcome": "Tervetuloa!",
+   "join.title_add_home": "Lisää uusi koti",
+   "join.title_as_parent": "Liity vanhempana",
+   "join.title_default": "Liity perheeseen"
+  },
+  "keys": {
+   "login.title": {
+    "pl": "Logowanie rodzica",
+    "who": "parent",
+    "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Vanhemman kirjautuminen"
+    },
+    "translator": {
+     "text": "Kirjautuminen",
+     "alt": [
+      "Vanhemmille"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.parent_login_button": "Kirjaudu vanhempana",
+     "login.submit": "Kirjaudu"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "DiceBear-muunnelma",
+     "alt": [
+      "DiceBear-remiksi"
+     ],
+     "note": "Fiński CC: „Muunneltu aineisto”, deed „Muokata – remiksata, muuttaa…” – z pamięci. Złożenie z łącznikiem omija końcówkę przypadka przy nazwie; zaczyna się od nazwy własnej, więc wielka D."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, MIT-lisenssi"
+     }
+    }
+   }
+  }
+ },
+ "fr": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Connexion parent",
+   "register.title": "Nouvelle famille",
+   "forgot.title": "Mot de passe oublié",
+   "join.title_reset": "Mot de passe",
+   "join.title_welcome": "Bienvenue !",
+   "join.title_add_home": "Une autre maison",
+   "join.title_as_parent": "Autre parent",
+   "join.title_default": "Rejoindre"
+  },
+  "keys": {
+   "join.title_reset": {
+    "pl": "Nowe hasło",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania po wpisaniu kodu resetu hasła",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Nouveau mot de passe"
+    },
+    "translator": {
+     "text": "Mot de passe",
+     "alt": [
+      "Réinitialisation"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.reset_intro": "Nouveau mot de passe pour : <b>{name}</b>.",
+     "join.submit_reset": "Enregistrer",
+     "auth.new_password_label": "Nouveau mot de passe"
+    }
+   },
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Ajouter une autre maison"
+    },
+    "translator": {
+     "text": "Une autre maison",
+     "alt": [
+      "Nouvelle maison"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "Tu ajoutes une autre maison. Demande le code à un adulte de cette maison-là : Paramètres → Ajouter un enfant. Ta maison actuelle reste sur le téléphone."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Rejoindre comme parent"
+    },
+    "translator": {
+     "text": "Autre parent",
+     "alt": [
+      "Rejoindre"
+     ],
+     "note": "Spójnie z przyciskiem powitalnym „Autre parent ? J’ai un code”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "Autre parent ? J’ai un code",
+     "join.intro_as_parent": "Demandez le code à un adulte qui fait déjà partie de la famille : Paramètres → Ajouter un parent ou un adulte. Il affichera un code QR et 6 chiffres. Après avoir saisi le code, vous créerez votre compte (e-mail et mot de passe).",
+     "join.parent_intro": "Vous rejoignez la famille en tant que parent. Vous vous connecterez avec votre e-mail et votre mot de passe.",
+     "join.submit_join": "Rejoindre"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Rejoindre la famille"
+    },
+    "translator": {
+     "text": "Rejoindre",
+     "alt": [
+      "Code de famille"
+     ],
+     "note": "„Rejoindre la famille” (20) i „Rejoins ta famille” (18) za długie; tytuł = przycisk, resztę mówi join.intro_child."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Code de papa ou maman",
+     "join.intro_child": "Papa ou maman affiche un code QR et 6 chiffres dans son appli : Paramètres → Ajouter un enfant.",
+     "join.submit_join": "Rejoindre"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "adaptation de DiceBear",
+     "alt": [
+      "remix de DiceBear"
+     ],
+     "note": "Francuski deed CC: „Adapter – remixer, transformer…”; licencja: „Matériel Adapté”."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, licence MIT"
+     }
+    }
+   }
+  }
+ },
+ "it": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Accesso genitore",
+   "register.title": "Nuova famiglia",
+   "forgot.title": "Password dimenticata",
+   "join.title_reset": "Nuova password",
+   "join.title_welcome": "Ciao!",
+   "join.title_add_home": "Un’altra casa",
+   "join.title_as_parent": "Altro genitore",
+   "join.title_default": "Entra in famiglia"
+  },
+  "keys": {
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Aggiungi un’altra casa"
+    },
+    "translator": {
+     "text": "Un’altra casa",
+     "alt": [
+      "Aggiungi casa"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "Stai aggiungendo un’altra casa. Chiedi il codice a un grande di quella casa: Impostazioni → Aggiungi un bambino. La casa che hai già resta sul telefono."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Entra come genitore"
+    },
+    "translator": {
+     "text": "Altro genitore",
+     "alt": [
+      "Entra in famiglia"
+     ],
+     "note": "Spójnie z przyciskiem powitalnym „Altro genitore? Ho il codice”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "Altro genitore? Ho il codice",
+     "join.intro_as_parent": "Chiedi il codice a un adulto che fa già parte della famiglia: Impostazioni → Aggiungi un genitore o un adulto. Ti mostrerà un codice QR e 6 cifre. Dopo aver inserito il codice, creerai il tuo account (email e password).",
+     "join.parent_intro": "Entri come genitore. Accederai con email e password.",
+     "join.submit_join": "Entra"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Unisciti alla famiglia"
+    },
+    "translator": {
+     "text": "Entra in famiglia",
+     "alt": [
+      "In famiglia!"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Codice di mamma o papà",
+     "join.intro_child": "Mamma o papà ti mostrano un codice QR e 6 cifre nella loro app: Impostazioni → Aggiungi un bambino.",
+     "join.submit_join": "Entra"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "adattamento di DiceBear",
+     "alt": [
+      "remix di DiceBear"
+     ],
+     "note": "Włoski deed CC: „Modificare – remixare, trasformare…”; licencja: „Materiale Adattato”."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, licenza MIT"
+     }
+    }
+   }
+  }
+ },
+ "ja": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "保護者のログイン",
+   "register.title": "新しい家族",
+   "forgot.title": "パスワードの再設定",
+   "join.title_reset": "新しいパスワード",
+   "join.title_welcome": "ようこそ！",
+   "join.title_add_home": "おうちを追加",
+   "join.title_as_parent": "保護者として参加",
+   "join.title_default": "家族に参加"
+  },
+  "keys": {
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "9 znaków pełnej szerokości (W ≤ 9) – text i kana, spacja w kana = 0,5",
+    "previous": {
+     "text": "ほかのおうちを追加",
+     "kana": "ほかの おうちを ついか"
+    },
+    "translator": {
+     "text": "おうちを追加",
+     "kana": "おうちを ついか",
+     "alt": [
+      "もう1つのおうち"
+     ],
+     "note": "W: text 6,0, kana 7,5. 追加 jak w 「子どもを追加」; „kolejny” wyjaśnia intro (ほかのおうちを追加するよ). Alt kana: 「もう 1つの おうち」 (W 8,5)."
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "ほかのおうちを追加するよ。そのおうちの大人に、「設定」→「子どもを追加」でコードを出してもらってね。今のおうちも、このスマホにのこるよ。"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "9 znaków pełnej szerokości (W ≤ 9) – text i kana, spacja w kana = 0,5",
+    "previous": {
+     "text": "家族に参加しよう！",
+     "kana": "かぞくに さんかしよう！"
+    },
+    "translator": {
+     "text": "家族に参加",
+     "kana": "かぞくに さんか",
+     "alt": [
+      "家族に入る"
+     ],
+     "note": "W: text 5,0, kana 7,5; 体言止め jak przycisk 「参加する」. 「家族に参加しよう！」 w kana ma 11,5. Alt kana: 「かぞくに はいる」 (7,5)."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "おうちの人のコード",
+     "join.intro_child": "おうちの人が、アプリの「設定」→「子どもを追加」で、QRコードと6けたの数字を見せてくれるよ。",
+     "join.submit_join": "参加する"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "DiceBearのリミックス",
+     "kana": "DiceBearの リミックス",
+     "note": "Oficjalny termin licencji CC ja to 翻案（翻案マテリアル）, ale 翻 jest spoza 教育漢字; japoński deed CC objaśnia 翻案 jako „リミックス、改変…”, więc リミックス. Nawias daje kod."
+    },
+    "naturalness": {
+     "verdict": "change",
+     "proposed": "DiceBearをもとに作成",
+     "proposed_kana": "DiceBearを もとに さくせい",
+     "reason": "„リミックス” w atrybucji kojarzy się z muzyką; japońskie dopiski licencyjne piszą 「〜をもとに作成」 (wyraźnie: utwór zależny w rozumieniu CC), dziecko też zrozumie. 作・成 z 教育漢字. W: text 10,5, kana 12,5 (≤ 14)."
+    },
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation（MITライセンス）"
+     }
+    }
+   }
+  }
+ },
+ "lt": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Prisijungimas",
+   "register.title": "Nauja šeima",
+   "forgot.title": "Pamiršau slaptažodį",
+   "join.title_reset": "Slaptažodis",
+   "join.title_welcome": "Labas!",
+   "join.title_add_home": "Dar vieni namai",
+   "join.title_as_parent": "Kitas iš tėvų",
+   "join.title_default": "Prisijunk su kodu"
+  },
+  "keys": {
+   "login.title": {
+    "pl": "Logowanie rodzica",
+    "who": "parent",
+    "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Tėvų prisijungimas"
+    },
+    "translator": {
+     "text": "Prisijungimas",
+     "alt": [
+      "Tėvams"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.parent_login_button": "Prisijungti (tėvams)",
+     "login.submit": "Prisijungti"
+    }
+   },
+   "join.title_reset": {
+    "pl": "Nowe hasło",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania po wpisaniu kodu resetu hasła",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Naujas slaptažodis"
+    },
+    "translator": {
+     "text": "Slaptažodis",
+     "alt": [
+      "Keisti slaptažodį"
+     ]
+    },
+    "naturalness": {
+     "verdict": "prefer_alt",
+     "proposed": "Keisti slaptažodį",
+     "reason": "Samo „Slaptažodis” nie mówi, co się dzieje, i myli się z ekranem logowania; „Keisti slaptažodį” (17) to typowy tytuł ekranu zmiany hasła i mieści się w limicie."
+    },
+    "context": {
+     "join.reset_intro": "Naujas slaptažodis paskyrai: <b>{name}</b>.",
+     "join.submit_reset": "Išsaugoti slaptažodį",
+     "auth.new_password_label": "Naujas slaptažodis"
+    }
+   },
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Pridėk dar vienus namus"
+    },
+    "translator": {
+     "text": "Dar vieni namai",
+     "alt": [
+      "Pridėk namus"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "Pridedi dar vienus namus. Paprašyk, kad suaugęs iš tų namų parodytų tau kodą: Nustatymai → Pridėti vaiką. Dabartiniai tavo namai liks šiame telefone."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Prisijunkite prie šeimos"
+    },
+    "translator": {
+     "text": "Kitas iš tėvų",
+     "alt": [
+      "Prisijungti"
+     ],
+     "note": "Spójnie z przyciskiem powitalnym „Kitas iš tėvų? Turiu kodą”; bez formy osobowej (jūs/tu)."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "Kitas iš tėvų? Turiu kodą",
+     "join.intro_as_parent": "Paprašykite kodo suaugusiojo, kuris jau yra šeimoje: Nustatymai → Pridėti suaugusįjį. Bus parodytas QR kodas ir 6 skaitmenys. Įvedę kodą susikursite savo paskyrą (el. paštas ir slaptažodis).",
+     "join.parent_intro": "Jungiatės prie šeimos kaip suaugęs jos narys. Prisijungti galėsite el. paštu ir slaptažodžiu.",
+     "join.submit_join": "Prisijungti"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Prisijunk prie šeimos"
+    },
+    "translator": {
+     "text": "Prisijunk su kodu",
+     "alt": [
+      "Į šeimą!"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Turiu kodą iš tėvų",
+     "join.intro_child": "Mama ar tėtis savo programėlėje parodo QR kodą ir 6 skaitmenis: Nustatymai → Pridėti vaiką.",
+     "join.submit_join": "Prisijungti"
+    }
+   },
+   "state_badge.todo": {
+    "pl": "Do zrobienia",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "limit": "jak najkrócej; cel ≤ 12 znaków (twardy max 15)",
+    "previous": {
+     "text": "Reikia atlikti"
+    },
+    "translator": {
+     "text": "Atlikti",
+     "alt": [
+      "Neatlikta"
+     ],
+     "note": "Para bezokoliczników „Atlikti / Patikrinti” = pl „Do zrobienia / Do sprawdzenia”. „Neatlikta” pasowałoby formą do „Pavėluota/Atlikta”, ale brzmi jak porażka."
+    },
+    "naturalness": {
+     "verdict": "prefer_alt",
+     "proposed": "Neatlikta",
+     "reason": "„Atlikti” różni się od „Atlikta” (zatwierdzone) jedną literą, więc w liście łatwo je pomylić; do tego bezokolicznik wygląda jak przycisk. „Neatlikta” pasuje do imiesłowów w zestawie (Pavėluota, Atlikta)."
+    },
+    "context": {
+     "state_badge.upcoming": "Vėliau",
+     "state_badge.todo": "Reikia atlikti",
+     "state_badge.overdue": "Pavėluota",
+     "state_badge.reported": "Laukia patikrinimo",
+     "state_badge.approved": "Atlikta",
+     "state_badge.closed": "Atliko brolis ar sesuo"
+    }
+   },
+   "state_badge.reported": {
+    "pl": "Do sprawdzenia",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "limit": "jak najkrócej; cel ≤ 12 znaków (twardy max 15)",
+    "previous": {
+     "text": "Laukia patikrinimo"
+    },
+    "translator": {
+     "text": "Patikrinti",
+     "alt": [
+      "Tikrinama"
+     ]
+    },
+    "naturalness": {
+     "verdict": "change",
+     "proposed": "Pateikta",
+     "reason": "Bezokolicznik „Patikrinti” wygląda jak przycisk akcji, a „Tikrinama” sugeruje, że rodzic już sprawdza. „Pateikta” (8, czyli „zgłoszone”) jest spójne z imiesłowami w zestawie. Jeśli ma być dosłowniej: „Laukia patikros” (15)."
+    },
+    "context": {
+     "state_badge.upcoming": "Vėliau",
+     "state_badge.todo": "Reikia atlikti",
+     "state_badge.overdue": "Pavėluota",
+     "state_badge.reported": "Laukia patikrinimo",
+     "state_badge.approved": "Atlikta",
+     "state_badge.closed": "Atliko brolis ar sesuo"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "DiceBear adaptacija",
+     "alt": [
+      "DiceBear remiksas"
+     ],
+     "note": "Litewski CC 4.0: „Adaptuota medžiaga”, deed „Adaptuoti – …” – z pamięci, do potwierdzenia. Nazwa przed rzeczownikiem bez odmiany, jak „MIT licencija”."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, MIT licencija"
+     }
+    }
+   }
+  }
+ },
+ "nb": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Logg inn",
+   "register.title": "Ny familie",
+   "forgot.title": "Glemt passordet",
+   "join.title_reset": "Nytt passord",
+   "join.title_welcome": "Velkommen!",
+   "join.title_add_home": "Et hjem til",
+   "join.title_as_parent": "Andre forelder",
+   "join.title_default": "Bli med"
+  },
+  "keys": {
+   "login.title": {
+    "pl": "Logowanie rodzica",
+    "who": "parent",
+    "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Logg inn som forelder"
+    },
+    "translator": {
+     "text": "Logg inn",
+     "alt": [
+      "For foreldre"
+     ],
+     "note": "„Foreldreinnlogging” 18 – za długie; rolę daje poprzedni przycisk „Logg inn som forelder”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.parent_login_button": "Logg inn som forelder",
+     "login.submit": "Logg inn"
+    }
+   },
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Legg til et hjem til"
+    },
+    "translator": {
+     "text": "Et hjem til",
+     "alt": [
+      "Legg til hjem"
+     ]
+    },
+    "naturalness": {
+     "verdict": "prefer_alt",
+     "proposed": "Legg til hjem",
+     "reason": "Jako samodzielny tytuł „Et hjem til” brzmi jak urwane zdanie („dom dla…”). „Legg til hjem” (13) jest od razu jasne."
+    },
+    "context": {
+     "join.intro_add_home": "Du legger til et hjem til. Be en voksen fra det hjemmet om en kode: Oppsett → Legg til barn. Hjemmet du har nå, blir værende på telefonen."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Bli med som forelder"
+    },
+    "translator": {
+     "text": "Andre forelder",
+     "alt": [
+      "Bli med"
+     ],
+     "note": "Spójnie z przyciskiem powitalnym „Andre forelder? Jeg har kode”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "Andre forelder? Jeg har kode",
+     "join.intro_as_parent": "Be en voksen som allerede er med i familien, om en kode: Oppsett → Legg til forelder eller voksen. Der vises en QR-kode og 6 sifre. Når du har skrevet inn koden, oppretter du din egen konto (e-post og passord).",
+     "join.parent_intro": "Du blir med som forelder. Du logger inn med e-post og passord.",
+     "join.submit_join": "Bli med"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Bli med i familien"
+    },
+    "translator": {
+     "text": "Bli med",
+     "alt": [
+      "Inn i familien"
+     ],
+     "note": "„Bli med i familien” ma 18 znaków."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Kode fra en voksen",
+     "join.intro_child": "En voksen viser en QR-kode og 6 sifre i appen sin: Oppsett → Legg til barn.",
+     "join.submit_join": "Bli med"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "bearbeidelse av DiceBear",
+     "alt": [
+      "remiks av DiceBear"
+     ],
+     "note": "Norweski deed CC: „Bearbeide – remikse, endre…”; licencja: „bearbeidet materiale” – z pamięci."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, MIT-lisens"
+     }
+    }
+   }
+  }
+ },
+ "nl": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Inloggen",
+   "register.title": "Nieuw gezin",
+   "forgot.title": "Wachtwoord vergeten",
+   "join.title_reset": "Nieuw wachtwoord",
+   "join.title_welcome": "Welkom!",
+   "join.title_add_home": "Nog een thuis",
+   "join.title_as_parent": "Meedoen als ouder",
+   "join.title_default": "Doe mee!"
+  },
+  "keys": {
+   "login.title": {
+    "pl": "Logowanie rodzica",
+    "who": "parent",
+    "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Inloggen als ouder"
+    },
+    "translator": {
+     "text": "Inloggen",
+     "alt": [
+      "Voor ouders"
+     ],
+     "note": "„Inloggen als ouder” 18; rolę daje poprzedni przycisk o tym samym brzmieniu."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.parent_login_button": "Inloggen als ouder",
+     "login.submit": "Inloggen"
+    }
+   },
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Nog een thuis toevoegen"
+    },
+    "translator": {
+     "text": "Nog een thuis",
+     "alt": [
+      "Thuis toevoegen"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "Je voegt nog een thuis toe. Vraag een volwassene van dat andere thuis om een code: Opties → Kind toevoegen. Je huidige thuis blijft op je telefoon."
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Doe mee met je gezin"
+    },
+    "translator": {
+     "text": "Doe mee!",
+     "alt": [
+      "Kom erbij!"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Code van mama of papa",
+     "join.intro_child": "Mama of papa laat in de app een QR-code en 6 cijfers zien: Opties → Kind toevoegen.",
+     "join.submit_join": "Meedoen"
+    }
+   },
+   "state_badge.overdue": {
+    "pl": "Zaległe",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "limit": "jak najkrócej; cel ≤ 12 znaków (twardy max 15)",
+    "previous": {
+     "text": "Achterstallig"
+    },
+    "translator": {
+     "text": "Te laat",
+     "note": "Według karty (Achterstallig = zaległy rachunek); spójnie z „Later / Nog te doen / Te bekijken / Gelukt”. Do ujednolicenia także parent_week.legend_overdue, task_form.time_hint, parent_kid.shield_explainer."
+    },
+    "naturalness": null,
+    "context": {
+     "state_badge.upcoming": "Later",
+     "state_badge.todo": "Nog te doen",
+     "state_badge.overdue": "Achterstallig",
+     "state_badge.reported": "Te bekijken",
+     "state_badge.approved": "Gelukt",
+     "state_badge.closed": "Gedaan door broer of zus"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "bewerking van DiceBear",
+     "alt": [
+      "remix van DiceBear"
+     ],
+     "note": "Niderlandzki deed CC: „Aanpassen – remixen, veranderen…”; licencja: „Bewerkt materiaal”."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, MIT-licentie"
+     }
+    }
+   }
+  }
+ },
+ "pt": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Entrada dos pais",
+   "register.title": "Família nova",
+   "forgot.title": "Esqueci a senha",
+   "join.title_reset": "Nova senha",
+   "join.title_welcome": "Boas-vindas!",
+   "join.title_add_home": "Mais uma casa",
+   "join.title_as_parent": "Entrar na família",
+   "join.title_default": "Entrar na família"
+  },
+  "keys": {
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Adicionar outra casa"
+    },
+    "translator": {
+     "text": "Mais uma casa",
+     "alt": [
+      "Outra casa"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "Vamos adicionar outra casa. Peça o código a um adulto dessa casa: Ajustes → Adicionar criança. A casa atual continua neste telefone."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Juntar-se como mãe ou pai"
+    },
+    "translator": {
+     "text": "Entrar na família",
+     "alt": [
+      "Outro adulto"
+     ],
+     "note": "= przycisk join.submit_join; „como mãe ou pai” wyjaśnia join.parent_intro."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "Outro adulto? Tenho código",
+     "join.intro_as_parent": "Peça o código a um adulto que já está na família: Ajustes → Adicionar outro adulto. Aparece um código QR e 6 dígitos. Depois de inserir o código, crie a sua conta (e-mail e senha).",
+     "join.parent_intro": "Vai juntar-se à família como mãe ou pai. Depois, use o e-mail e a senha para entrar.",
+     "join.submit_join": "Entrar na família"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "adaptação de DiceBear",
+     "alt": [
+      "remix de DiceBear"
+     ],
+     "note": "Deed CC pt: „Adaptar – remisturar (BR: remixar), transformar…”; licencja: „Material Adaptado”. Bez rodzajnika przy nazwie (do/da DiceBear niepewne)."
+    },
+    "naturalness": {
+     "verdict": "change",
+     "proposed": "adaptação do DiceBear",
+     "reason": "w PT/BR nazwy produktów i bibliotek biorą rodzajnik („do Android”, „do WhatsApp”), „de DiceBear” brzmi jak tłumaczenie; termin „adaptação” zgodny z CC pt (Material Adaptado); 21 znaków"
+    },
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, licença MIT"
+     }
+    }
+   }
+  }
+ },
+ "sk": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Prihlásenie",
+   "register.title": "Nová rodina",
+   "forgot.title": "Zabudnuté heslo",
+   "join.title_reset": "Nové heslo",
+   "join.title_welcome": "Vitaj!",
+   "join.title_add_home": "Ďalší domov",
+   "join.title_as_parent": "Druhý rodič",
+   "join.title_default": "Vstup do rodiny"
+  },
+  "keys": {
+   "login.title": {
+    "pl": "Logowanie rodzica",
+    "who": "parent",
+    "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Prihlásenie rodiča"
+    },
+    "translator": {
+     "text": "Prihlásenie",
+     "alt": [
+      "Pre rodičov"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.parent_login_button": "Prihlásiť sa ako rodič",
+     "login.submit": "Prihlásiť sa"
+    }
+   },
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Pridaj ďalší domov"
+    },
+    "translator": {
+     "text": "Ďalší domov",
+     "alt": [
+      "Pridaj domov"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "Pridávaš ďalší domov. Popros niekoho dospelého z toho domova o kód: Nastavenia → Pridať dieťa. Tvoj súčasný domov v telefóne zostane."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Pripojiť sa ako rodič"
+    },
+    "translator": {
+     "text": "Druhý rodič",
+     "alt": [
+      "Pripojenie rodiča"
+     ],
+     "note": "Spójnie z przyciskiem powitalnym „Druhý rodič? Mám kód”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "Druhý rodič? Mám kód",
+     "join.intro_as_parent": "Požiadajte dospelého, ktorý už je v rodine, o kód: Nastavenia → Pridať rodiča alebo opatrovníka. Zobrazí sa mu QR kód a 6 číslic. Po zadaní kódu si vytvoríte vlastný účet (e-mail a heslo).",
+     "join.parent_intro": "Pripájate sa ako rodič. Prihlasovať sa budete e-mailom a heslom.",
+     "join.submit_join": "Pripojiť sa"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Pripoj sa k rodine"
+    },
+    "translator": {
+     "text": "Vstup do rodiny",
+     "alt": [
+      "Pripoj sa"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Mám kód od rodičov",
+     "join.intro_child": "Rodič ti ukáže QR kód a 6 číslic vo svojej aplikácii: Nastavenia → Pridať dieťa.",
+     "join.submit_join": "Pripojiť sa"
+    }
+   },
+   "state_badge.reported": {
+    "pl": "Do sprawdzenia",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "limit": "jak najkrócej; cel ≤ 12 znaków (twardy max 15)",
+    "previous": {
+     "text": "Čaká na kontrolu"
+    },
+    "translator": {
+     "text": "Na kontrolu",
+     "alt": [
+      "Skontrolovať"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "state_badge.upcoming": "Neskôr",
+     "state_badge.todo": "Treba urobiť",
+     "state_badge.overdue": "Po termíne",
+     "state_badge.reported": "Čaká na kontrolu",
+     "state_badge.approved": "Hotové",
+     "state_badge.closed": "Splnil súrodenec"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "úprava podľa DiceBear",
+     "alt": [
+      "remix DiceBear"
+     ],
+     "note": "Słowacki deed CC: „Upravovať – remixovať, meniť…”; licencja: „upravený materiál” – z pamięci. „podľa DiceBear” omija odmianę."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, licencia MIT"
+     }
+    }
+   }
+  }
+ },
+ "sv": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Logga in",
+   "register.title": "Ny familj",
+   "forgot.title": "Glömt lösenordet",
+   "join.title_reset": "Nytt lösenord",
+   "join.title_welcome": "Välkommen!",
+   "join.title_add_home": "Ett hem till",
+   "join.title_as_parent": "Andra föräldern",
+   "join.title_default": "Gå med i familjen"
+  },
+  "keys": {
+   "login.title": {
+    "pl": "Logowanie rodzica",
+    "who": "parent",
+    "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Inloggning för föräldrar"
+    },
+    "translator": {
+     "text": "Logga in",
+     "alt": [
+      "För föräldrar"
+     ],
+     "note": "„Föräldrainloggning” 18 – za długie; rolę daje poprzedni przycisk „Logga in som förälder”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.parent_login_button": "Logga in som förälder",
+     "login.submit": "Logga in"
+    }
+   },
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Lägg till ett hem till"
+    },
+    "translator": {
+     "text": "Ett hem till",
+     "alt": [
+      "Lägg till hem"
+     ]
+    },
+    "naturalness": {
+     "verdict": "prefer_alt",
+     "proposed": "Lägg till hem",
+     "reason": "Jako nagłówek „Ett hem till” czyta się jak urwane „ett hem till …”. „Lägg till hem” (13) jest jednoznaczne i zgodne z da „Tilføj et hjem”."
+    },
+    "context": {
+     "join.intro_add_home": "Du lägger till ett hem till. Be en vuxen i det andra hemmet om en kod: Alternativ → Lägg till barn. Ditt nuvarande hem finns kvar på telefonen."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "17 znaków ze spacjami",
+    "previous": {
+     "text": "Gå med som förälder"
+    },
+    "translator": {
+     "text": "Andra föräldern",
+     "alt": [
+      "Gå med"
+     ],
+     "note": "Spójnie z przyciskiem powitalnym „Andra föräldern? Jag har kod”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "Andra föräldern? Jag har kod",
+     "join.intro_as_parent": "Be en vuxen som redan är med i familjen om en kod: Alternativ → Lägg till en vuxen. Där visas en QR-kod och 6 siffror. När du har skrivit in koden skapar du ditt eget konto (e-post och lösenord).",
+     "join.parent_intro": "Du går med som förälder. Du loggar in med e-post och lösenord.",
+     "join.submit_join": "Gå med"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "bearbetning av DiceBear",
+     "alt": [
+      "remix av DiceBear"
+     ],
+     "note": "Szwedzki deed CC: „Bearbeta – remixa, ändra…”; licencja: „bearbetat material”."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, MIT-licens"
+     }
+    }
+   }
+  }
+ },
+ "uk": {
+  "_all_screen_titles_after_translator": {
+   "login.title": "Вхід для батьків",
+   "register.title": "Нова родина",
+   "forgot.title": "Не пам’ятаю пароль",
+   "join.title_reset": "Новий пароль",
+   "join.title_welcome": "Вітаємо!",
+   "join.title_add_home": "Ще один дім",
+   "join.title_as_parent": "Ще один дорослий",
+   "join.title_default": "Приєднайся"
+  },
+  "keys": {
+   "join.title_add_home": {
+    "pl": "Dodaj kolejny dom",
+    "who": "child",
+    "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+    "limit": "16 znaków ze spacjami",
+    "previous": {
+     "text": "Додай ще один дім"
+    },
+    "translator": {
+     "text": "Ще один дім",
+     "alt": [
+      "Додай ще дім"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "join.intro_add_home": "Ти додаєш ще один дім. Попроси в дорослого з того дому код: Параметри → Додати дитину. Твій теперішній дім залишиться на телефоні."
+    }
+   },
+   "join.title_as_parent": {
+    "pl": "Dołącz jako rodzic",
+    "who": "parent",
+    "where": "Nagłówek ekranu dołączania drugiego rodzica",
+    "limit": "16 znaków ze spacjami",
+    "previous": {
+     "text": "Приєднатися як дорослий"
+    },
+    "translator": {
+     "text": "Ще один дорослий",
+     "alt": [
+      "Приєднатися"
+     ],
+     "note": "16 znaków; spójnie z przyciskiem powitalnym „Ще один дорослий? Маю код”."
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.second_parent_button": "Ще один дорослий? Маю код",
+     "join.intro_as_parent": "Попросіть код у дорослого, який уже є в родині: Параметри → Додати дорослого. Там з’являться QR-код і 6 цифр. Після введення коду ви створите свій обліковий запис (електронна пошта й пароль).",
+     "join.parent_intro": "Ви приєднуєтеся як один із батьків. Входитимете за допомогою електронної пошти й пароля.",
+     "join.submit_join": "Приєднатися"
+    }
+   },
+   "join.title_default": {
+    "pl": "Dołącz do rodziny",
+    "who": "child",
+    "where": "Nagłówek ekranu dołączania dziecka",
+    "limit": "16 znaków ze spacjami",
+    "previous": {
+     "text": "Приєднайся до родини"
+    },
+    "translator": {
+     "text": "Приєднайся",
+     "alt": [
+      "Вхід за кодом"
+     ]
+    },
+    "naturalness": null,
+    "context": {
+     "welcome.kid_button": "Маю код від дорослих",
+     "join.intro_child": "Дорослі показують QR-код і 6 цифр у своєму застосунку: Параметри → Додати дитину.",
+     "join.submit_join": "Приєднатися"
+    }
+   },
+   "state_badge.upcoming": {
+    "pl": "Później",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "limit": "jak najkrócej; cel ≤ 12 znaków (twardy max 15)",
+    "previous": {
+     "text": "Пізніше"
+    },
+    "translator": {
+     "text": "Пізніше"
+    },
+    "naturalness": null,
+    "context": {
+     "state_badge.upcoming": "Пізніше",
+     "state_badge.todo": "Треба виконати",
+     "state_badge.overdue": "Прострочено",
+     "state_badge.reported": "На перевірці",
+     "state_badge.approved": "Виконано",
+     "state_badge.closed": "Виконав брат чи сестра"
+    }
+   },
+   "state_badge.todo": {
+    "pl": "Do zrobienia",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "limit": "jak najkrócej; cel ≤ 12 znaków (twardy max 15)",
+    "previous": {
+     "text": "Треба виконати"
+    },
+    "translator": {
+     "text": "До виконання",
+     "note": "Zestaw: Пізніше / До виконання / Прострочено / До перевірки / Виконано – pary „До + dopełniacz” (stany oczekujące) i „-но” (stany zakończone); dokładne odpowiedniki pl „Do zrobienia / Do sprawdzenia”."
+    },
+    "naturalness": null,
+    "context": {
+     "state_badge.upcoming": "Пізніше",
+     "state_badge.todo": "Треба виконати",
+     "state_badge.overdue": "Прострочено",
+     "state_badge.reported": "На перевірці",
+     "state_badge.approved": "Виконано",
+     "state_badge.closed": "Виконав брат чи сестра"
+    }
+   },
+   "state_badge.overdue": {
+    "pl": "Zaległe",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "limit": "jak najkrócej; cel ≤ 12 znaków (twardy max 15)",
+    "previous": {
+     "text": "Прострочено"
+    },
+    "translator": {
+     "text": "Прострочено"
+    },
+    "naturalness": null,
+    "context": {
+     "state_badge.upcoming": "Пізніше",
+     "state_badge.todo": "Треба виконати",
+     "state_badge.overdue": "Прострочено",
+     "state_badge.reported": "На перевірці",
+     "state_badge.approved": "Виконано",
+     "state_badge.closed": "Виконав брат чи сестра"
+    }
+   },
+   "state_badge.reported": {
+    "pl": "Do sprawdzenia",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "limit": "jak najkrócej; cel ≤ 12 znaków (twardy max 15)",
+    "previous": {
+     "text": "На перевірці"
+    },
+    "translator": {
+     "text": "До перевірки",
+     "alt": [
+      "На перевірці"
+     ],
+     "note": "„До перевірки” = czeka na sprawdzenie (pl), „На перевірці” = już sprawdzane; zmiana dla symetrii z „До виконання”."
+    },
+    "naturalness": null,
+    "context": {
+     "state_badge.upcoming": "Пізніше",
+     "state_badge.todo": "Треба виконати",
+     "state_badge.overdue": "Прострочено",
+     "state_badge.reported": "На перевірці",
+     "state_badge.approved": "Виконано",
+     "state_badge.closed": "Виконав брат чи сестра"
+    }
+   },
+   "state_badge.approved": {
+    "pl": "Zrobione",
+    "who": "parent",
+    "where": "Plakietka stanu zadania (arkusz zadania i listy Dziś/Tydzień rodzica)",
+    "limit": "jak najkrócej; cel ≤ 12 znaków (twardy max 15)",
+    "previous": {
+     "text": "Виконано"
+    },
+    "translator": {
+     "text": "Виконано",
+     "alt": [
+      "Підтверджено"
+     ],
+     "note": "Bez zmian (pl „Zrobione”, spójne z closed „Виконав брат чи сестра”). Glosariusz approve podaje stan „Підтверджено” – jeśli redaktor woli termin z glosariusza, alt (12)."
+    },
+    "naturalness": null,
+    "context": {
+     "state_badge.upcoming": "Пізніше",
+     "state_badge.todo": "Треба виконати",
+     "state_badge.overdue": "Прострочено",
+     "state_badge.reported": "На перевірці",
+     "state_badge.approved": "Виконано",
+     "state_badge.closed": "Виконав брат чи сестра"
+    }
+   },
+   "api_label.licenses_dicebear_remix": {
+    "pl": "remiks DiceBear",
+    "who": "both",
+    "where": "Ekran licencji i szczegóły paczki u rodzica – w nawiasie w wierszu atrybucji paczki awatarów, po nazwisku autora: „Zestaw awatarów – Jan Kowalski (remiks DiceBear), CC0 1.0”. Znaczy: utwór przerobiony / zaadaptowany z biblioteki awatarów DiceBear (remiks w rozumieniu licencji Creative Commons).",
+    "limit": 28,
+    "previous": null,
+    "translator": {
+     "text": "адаптація DiceBear",
+     "alt": [
+      "ремікс DiceBear"
+     ],
+     "note": "Ukraiński przekład CC 4.0: „адаптований матеріал”, deed „адаптувати – реміксувати, змінювати…” – z pamięci, do potwierdzenia."
+    },
+    "naturalness": null,
+    "context": {
+     "api_label.licenses_builtin_attribution": {
+      "text": "Fluent Emoji © Microsoft Corporation, ліцензія MIT"
+     }
+    }
+   }
+  }
+ }
+}

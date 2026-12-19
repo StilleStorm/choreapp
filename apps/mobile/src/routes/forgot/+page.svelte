@@ -4,6 +4,7 @@
   import { page } from '$app/state';
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import { t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -15,6 +16,7 @@
   let password2 = $state('');
   let error = $state('');
   let busy = $state(false);
+  const SENDER = 'noreply@stillestormstudio.com';
 
   async function sendCode(e?: SubmitEvent) {
     e?.preventDefault();
@@ -37,15 +39,15 @@
     error = '';
     const digits = code.replace(/\D/g, '');
     if (digits.length !== 6) {
-      error = 'Kod ma 6 cyfr.';
+      error = t('auth.code_six_digits');
       return;
     }
     if (password.length < 8) {
-      error = 'Hasło musi mieć co najmniej 8 znaków.';
+      error = t('auth.password_too_short');
       return;
     }
     if (password !== password2) {
-      error = 'Hasła nie są takie same.';
+      error = t('auth.passwords_differ');
       return;
     }
     busy = true;
@@ -62,22 +64,20 @@
 </script>
 
 <main class="screen no-tabs auth">
-  <BackHeader title="Nie pamiętam hasła" back="/login" />
+  <BackHeader title={t('forgot.title')} back="/login" />
 
   {#if step === 'email'}
-    <p class="muted">Podaj e-mail, którym logujesz się do aplikacji. Wyślemy na niego kod do zmiany hasła.</p>
+    <p class="muted">{t('forgot.intro')}</p>
     <form class="stack" onsubmit={sendCode}>
       <label class="field">
-        <span>E-mail</span>
+        <span>{t('auth.email_label')}</span>
         <input type="email" bind:value={email} required autocomplete="email" />
       </label>
       {#if error}<div class="error-box" role="alert">{error}</div>{/if}
-      <button class="btn primary block" use:pending={busy}>Wyślij kod</button>
+      <button class="btn primary block" use:pending={busy}>{t('forgot.send_code')}</button>
     </form>
   {:else}
-    <p>
-      Jeśli <strong>{email}</strong> ma konto, za chwilę przyjdzie na niego 6-cyfrowy kod. Kod jest ważny 15 minut.
-    </p>
+    <p>{@html tHtml('forgot.code_sent', { email })}</p>
     <form class="stack" onsubmit={reset}>
       <input
         class="code-input"
@@ -85,26 +85,26 @@
         inputmode="numeric"
         autocomplete="one-time-code"
         maxlength="7"
-        placeholder="000 000"
+        placeholder={t('join.code_placeholder')}
         bind:value={code}
-        aria-label="Kod z 6 cyfr"
+        aria-label={t('auth.code_input_aria')}
       />
       <label class="field">
-        <span>Nowe hasło</span>
+        <span>{t('auth.new_password_label')}</span>
         <input type="password" bind:value={password} required minlength="8" autocomplete="new-password" />
-        <span class="hint">Co najmniej 8 znaków.</span>
+        <span class="hint">{t('auth.password_hint')}</span>
       </label>
       <label class="field">
-        <span>Powtórz nowe hasło</span>
+        <span>{t('auth.repeat_new_password_label')}</span>
         <input type="password" bind:value={password2} required minlength="8" autocomplete="new-password" />
       </label>
       {#if error}<div class="error-box" role="alert">{error}</div>{/if}
-      <button class="btn primary block" use:pending={busy}>Zmień hasło i zaloguj</button>
+      <button class="btn primary block" use:pending={busy}>{t('forgot.submit')}</button>
     </form>
-    <button class="btn ghost block" type="button" onclick={() => sendCode()} disabled={busy}>Wyślij kod ponownie</button>
+    <button class="btn ghost block" type="button" onclick={() => sendCode()} disabled={busy}>{t('forgot.resend')}</button>
   {/if}
 
-  <p class="muted small">Kod przyjdzie z adresu noreply@stillestormstudio.com. Sprawdź też spam.</p>
+  <p class="muted small">{t('forgot.sender_hint', { sender_email: SENDER })}</p>
 </main>
 
 <style>

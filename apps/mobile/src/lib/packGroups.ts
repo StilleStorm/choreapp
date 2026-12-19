@@ -1,5 +1,6 @@
 import { guaranteedRarityFor, type Rarity } from '@choreapp/core';
 import type { ItemDto, NewItemDto, RevealReason } from '@choreapp/shared';
+import { t } from './i18n.svelte.js';
 
 export type PackReason = RevealReason | 'piggy';
 
@@ -41,9 +42,9 @@ export function groupPacks(items: readonly NewItemDto[]): Pack[] {
 
 /** Why the child got the pack, so they learn what earns stickers. */
 export const REASON_CAPTION: Record<PackReason, (days: number | null) => string> = {
-  first_task: () => 'Za pierwsze zadanie dnia!',
-  bonus_task: () => 'Bonus za zadanie!',
-  streak: (days) => (days ? `Paczka za serię ${days} dni!` : 'Paczka za serię!'),
-  shop: () => 'Kupione w sklepie',
-  piggy: () => 'Ze skarbonki!',
+  first_task: () => t('pack_reason.first_task'),
+  bonus_task: () => t('pack_reason.bonus_task'),
+  streak: (days) => (days ? t('pack_reason.streak_days', { days }) : t('pack_reason.streak')),
+  shop: () => t('pack_reason.shop'),
+  piggy: () => t('pack_reason.piggy'),
 };
