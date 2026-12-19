@@ -1,0 +1,52 @@
+{
+ "register.privacy_consent": {
+  "verdict": "change",
+  "proposed": "Založením rodiny potvrdzujete, že ste sa oboznámili so <link>zásadami ochrany osobných údajov</link>.",
+  "reason": "„poznáte zásady“ je kalk (pl. „znasz zasady“); ustálené „oboznámiť sa so zásadami“."
+ },
+ "join.already_here_warning": {
+  "verdict": "change",
+  "proposed": "Tento telefón už je v rodine „{family_name}“. Ak sa pripojíš, vytvorí sa tam nový, prázdny profil. Ak si chceš nechať body, popros rodiča o kód zo svojho profilu v Nastaveniach: „Pridať ďalšie zariadenie“.",
+  "reason": "Pri zhode s podmetom (ty) spisovne zvratné „svojho“, nie „tvojho“."
+ },
+ "forgot.submit": {
+  "verdict": "change",
+  "proposed": "Zmeniť heslo a prihlásiť sa",
+  "reason": "„prihlásiť“ bez „sa“ = prihlásiť niekoho (na kurz); 27 znakov ≤ 28."
+ },
+ "licenses.intro": {
+  "verdict": "change",
+  "proposed": "Všetky obrázky v aplikácii pochádzajú zo zdrojov, ktoré umožňujú ich používanie, alebo sú to naše vlastné obrázky. Časť nálepiek, avatarov a rámčekov tvoria originálne ilustrácie vytvorené pomocou AI pre Stille Storm Studio: nezobrazujú postavy ani značky z existujúcich rozprávok, hier či filmov. Tu je ich pôvod:",
+  "reason": "„s pomocou AI“ → ustálené „pomocou AI“."
+ },
+ "err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Môžete dať najviac toľko bodov, koľko má úloha.",
+  "reason": "Holý fragment znie ako chybová hláška stroja; doplnené sloveso (vy). Rovnako v err.points_too_high."
+ },
+ "err.goal_not_reached": {
+  "verdict": "change",
+  "proposed": "Zatiaľ nie je nasporené. Pridaj ešte zopár bodov!",
+  "reason": "Dvakrát „ešte“ za sebou."
+ },
+ "pending.busy_label": {
+  "verdict": "change",
+  "proposed": "Odosiela sa…",
+  "reason": "Text sa číta počas odosielania, nie načítavania; jednotne s task_card.sending „Odosiela sa…“."
+ },
+ "core.recurrence_every_n_weeks": {
+  "verdict": "change",
+  "proposed": "Každý {interval}. týždeň: {days}",
+  "reason": "Skratka „týž.“ (karta: neskracovať bodkou) a „raz za {interval} týž.“ by vyžadovala plurál (2 týždne / 5 týždňov); radová číslovka sa nemení."
+ },
+ "core.recurrence_monthly": {
+  "verdict": "change",
+  "proposed": "Každý {day}. deň v mesiaci",
+  "reason": "„Každý mesiac 15. deň“ znie strojene; prirodzene „každý 15. deň v mesiaci“."
+ },
+ "core.recurrence_monthly_late": {
+  "verdict": "change",
+  "proposed": "Každý {day}. deň v mesiaci (alebo posledný deň)",
+  "reason": "Jednotne s core.recurrence_monthly."
+ }
+}

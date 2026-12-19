@@ -1,0 +1,2420 @@
+{
+ "app.name": {
+  "text": "Udfordringer",
+  "who": "both",
+  "max": 12,
+  "where": "App name: Android home screen icon, activity title, WebView title, large heading on the welcome screen and the About screen"
+ },
+ "welcome.tagline": {
+  "text": "familiens udfordringer",
+  "who": "both",
+  "where": "Welcome screen, subtitle under the app name (lowercase)"
+ },
+ "welcome.swapped_logged_out": {
+  "text": "Barnets konto på denne telefon er blevet logget ud.",
+  "who": "both",
+  "where": "Welcome screen on a parent's phone lent to a child, when the child's session has ended; text above the return-to-parent button"
+ },
+ "welcome.kids_lead": {
+  "text": "<b>For børn.</b> Klar dine udfordringer, tjen point og saml klistermærker.",
+  "who": "child",
+  "where": "Welcome screen, paragraph above the orange button for children; the beginning is bold"
+ },
+ "welcome.kid_button": {
+  "text": "Kode fra mor eller far",
+  "who": "child",
+  "max": 24,
+  "where": "Welcome screen, large orange button with a QR icon for the child"
+ },
+ "welcome.parents_lead": {
+  "text": "<b>For forældre.</b> Du bestemmer udfordringer og belønninger, og bagefter skal du bare godkende.",
+  "who": "parent",
+  "where": "Welcome screen, paragraph above the buttons for parents; the beginning is bold"
+ },
+ "welcome.parent_login_button": {
+  "text": "Log ind som forælder",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, white parent login button"
+ },
+ "welcome.second_parent_button": {
+  "text": "Anden forælder? Brug kode",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, dashed-border button with a QR icon (joining as a second parent)"
+ },
+ "welcome.new_family_button": {
+  "text": "Opret en ny familie",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, link-style button below"
+ },
+ "auth.email_label": {
+  "text": "E-mail",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the email field in the login, registration, parent join and password reset forms"
+ },
+ "auth.password_label": {
+  "text": "Adgangskode",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the password field (login, registration, parent join)"
+ },
+ "auth.password_hint": {
+  "text": "Mindst 8 tegn.",
+  "who": "parent",
+  "where": "Hint under the new password field"
+ },
+ "auth.repeat_password_label": {
+  "text": "Gentag adgangskode",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat-password field (registration, parent join)"
+ },
+ "auth.new_password_label": {
+  "text": "Ny adgangskode",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the new password field (reset with an emailed code or a code from the admin)"
+ },
+ "auth.repeat_new_password_label": {
+  "text": "Gentag ny adgangskode",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat new password field"
+ },
+ "auth.your_name_label": {
+  "text": "Dit navn",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the parent's name field (registration, joining as a parent)"
+ },
+ "auth.password_too_short": {
+  "text": "Adgangskoden skal være på mindst 8 tegn.",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.passwords_differ": {
+  "text": "Adgangskoderne er ikke ens.",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.code_six_digits": {
+  "text": "Koden har 6 cifre.",
+  "who": "both",
+  "where": "Red error message after entering a code of the wrong length"
+ },
+ "auth.code_input_aria": {
+  "text": "Kode på 6 cifre",
+  "who": "both",
+  "where": "aria-label of the large 6-digit code field (screen reader)"
+ },
+ "login.title": {
+  "text": "Log ind som forælder",
+  "who": "parent",
+  "max": 28,
+  "where": "Login screen heading (bar with a back button)"
+ },
+ "login.submit": {
+  "text": "Log ind",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the login form"
+ },
+ "login.forgot_button": {
+  "text": "Glemt adgangskode",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the login form"
+ },
+ "login.reset_hint": {
+  "text": "Du får en kode til at skifte adgangskode på e-mail. Du kan også bede familiens administrator om en nulstillingskode under Opsætning og så vælge »Kode fra mor eller far«.",
+  "who": "parent",
+  "where": "Small grey text under the login buttons"
+ },
+ "register.title": {
+  "text": "Ny familie",
+  "who": "parent",
+  "max": 28,
+  "where": "Registration screen heading"
+ },
+ "register.intro": {
+  "text": "Du opretter familien som den første forælder. Den anden forælder og børnene inviterer du med en QR-kode.",
+  "who": "parent",
+  "where": "Grey paragraph above the registration form"
+ },
+ "register.family_name_label": {
+  "text": "Familiens navn",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the family name field"
+ },
+ "register.family_name_placeholder": {
+  "text": "fx Familien Jensen",
+  "who": "parent",
+  "where": "Placeholder of the family name field"
+ },
+ "register.parent_name_placeholder": {
+  "text": "fx Mor",
+  "who": "parent",
+  "where": "Placeholder of the parent's name field"
+ },
+ "register.submit": {
+  "text": "Opret familie",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the registration form"
+ },
+ "register.privacy_consent": {
+  "text": "Når du opretter en familie, bekræfter du at du har læst <link>privatlivspolitikken</link>.",
+  "who": "parent",
+  "where": "Small grey text under the registration button; a fragment is a link to the privacy policy"
+ },
+ "join.too_many_attempts": {
+  "text": "For mange forsøg med koden. Vent 15 minutter, og prøv så igen.",
+  "who": "both",
+  "where": "Red error message after too many wrong codes"
+ },
+ "join.not_invite_code": {
+  "text": "Det er ikke en invitationskode.",
+  "who": "both",
+  "where": "Error message after scanning a foreign QR code"
+ },
+ "join.scanner_installing": {
+  "text": "Telefonen henter kodescanneren. Prøv igen om lidt, eller skriv de 6 cifre.",
+  "who": "both",
+  "where": "Error message when Google is still installing the scanner module"
+ },
+ "join.scanner_failed": {
+  "text": "Scanneren kunne ikke starte. Skriv de 6 cifre fra den voksnes skærm.",
+  "who": "both",
+  "where": "Error message when the QR scanner failed to start"
+ },
+ "join.title_reset": {
+  "text": "Ny adgangskode",
+  "who": "parent",
+  "max": 28,
+  "where": "Join screen heading after entering a password reset code"
+ },
+ "join.title_welcome": {
+  "text": "Velkommen!",
+  "who": "both",
+  "max": 28,
+  "where": "Join screen heading after entering a valid invitation code"
+ },
+ "join.title_add_home": {
+  "text": "Tilføj endnu et hjem",
+  "who": "child",
+  "max": 28,
+  "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's)"
+ },
+ "join.title_as_parent": {
+  "text": "Bliv med som forælder",
+  "who": "parent",
+  "max": 28,
+  "where": "Heading of the screen for joining as a second parent"
+ },
+ "join.title_default": {
+  "text": "Bliv med i familien",
+  "who": "child",
+  "max": 28,
+  "where": "Heading of the screen for a child joining"
+ },
+ "join.intro_add_home": {
+  "text": "Du tilføjer et hjem mere. Bed en voksen fra det andet hjem om en kode: Opsætning → Tilføj et barn. Dit nuværende hjem bliver på telefonen.",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child adding a home)"
+ },
+ "join.intro_as_parent": {
+  "text": "Bed en voksen der allerede er med i familien, om en kode: Opsætning → Tilføj forælder eller voksen. Der vises en QR-kode og 6 cifre. Når du har skrevet koden, opretter du din egen konto (e-mail og adgangskode).",
+  "who": "parent",
+  "where": "Grey paragraph above the code field (second parent)"
+ },
+ "join.intro_child": {
+  "text": "Mor eller far viser en QR-kode og 6 cifre i sin app: Opsætning → Tilføj et barn.",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child)"
+ },
+ "join.scan_button": {
+  "text": "Scan QR-kode",
+  "who": "both",
+  "max": 24,
+  "where": "Large button with a QR icon (Android app only)"
+ },
+ "join.or_type_code": {
+  "text": "eller skriv koden",
+  "who": "both",
+  "where": "Small centred text between the scan button and the code field"
+ },
+ "join.code_placeholder": {
+  "text": "000 000",
+  "who": "both",
+  "where": "Placeholder of the 6-digit code field"
+ },
+ "join.next_button": {
+  "text": "Næste",
+  "who": "both",
+  "max": 16,
+  "where": "Button under the code field"
+ },
+ "join.family_label": {
+  "text": "Familie",
+  "who": "both",
+  "max": 16,
+  "where": "Small grey caption above the family name on the card shown after entering a code"
+ },
+ "join.already_here_warning": {
+  "text": "Denne telefon er allerede med i hjemmet »{family_name}«. Hvis du bliver med igen, får du en ny, tom profil der. Vil du beholde dine point, så bed mor eller far om en kode fra din profil under Opsætning: »Tilføj endnu en enhed«.",
+  "who": "child",
+  "where": "Red warning box when this phone is already in that family",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "join.child_name_label": {
+  "text": "Hvad skal vi kalde dig?",
+  "who": "child",
+  "max": 28,
+  "where": "Label of the child's name field"
+ },
+ "join.child_name_hint": {
+  "text": "Det må gerne være et kælenavn. Skriv ikke dit efternavn.",
+  "who": "child",
+  "where": "Small hint under the child's name field"
+ },
+ "join.avatar_later": {
+  "text": "Avatar og ramme kan du vælge senere under Profil.",
+  "who": "child",
+  "where": "Small grey text under the child's name field"
+ },
+ "join.parent_intro": {
+  "text": "Du bliver med som forælder. Du logger ind med e-mail og adgangskode.",
+  "who": "parent",
+  "where": "Grey paragraph above the second parent's form"
+ },
+ "join.reconnect_intro": {
+  "text": "Hej, <b>{name}</b>! Denne enhed bliver koblet til din profil. Dine point og klistermærker bliver ved med at være der.",
+  "who": "child",
+  "where": "Paragraph after entering a device reconnect code (name in bold)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.reconnect_add_device": {
+  "text": "Dine andre enheder forbliver logget ind.",
+  "who": "child",
+  "where": "Small grey text under the greeting (adding another device)"
+ },
+ "join.reconnect_replace_device": {
+  "text": "Dine andre enheder bliver logget ud.",
+  "who": "child",
+  "where": "Small grey text under the greeting (moving to a new device)"
+ },
+ "join.reset_intro": {
+  "text": "Vælg en ny adgangskode til: <b>{name}</b>.",
+  "who": "parent",
+  "where": "Paragraph above the new password fields (reset code from the admin)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.submit_reset": {
+  "text": "Gem adgangskode",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the form (password reset)"
+ },
+ "join.submit_reconnect": {
+  "text": "Forbind enhed",
+  "who": "child",
+  "max": 24,
+  "where": "Main button of the form (reconnecting a device)"
+ },
+ "join.submit_join": {
+  "text": "Bliv med",
+  "who": "both",
+  "max": 24,
+  "where": "Main button of the form (joining a family)"
+ },
+ "forgot.title": {
+  "text": "Glemt adgangskode",
+  "who": "parent",
+  "max": 28,
+  "where": "Password reset screen heading"
+ },
+ "forgot.intro": {
+  "text": "Skriv den e-mail du logger ind med. Vi sender en kode til at skifte adgangskode til den.",
+  "who": "parent",
+  "where": "Grey paragraph above the email field"
+ },
+ "forgot.send_code": {
+  "text": "Send kode",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button (step 1)"
+ },
+ "forgot.code_sent": {
+  "text": "Hvis der findes en konto med <b>{email}</b>, får du om lidt en 6-cifret kode på den adresse. Koden gælder i 15 minutter.",
+  "who": "parent",
+  "where": "Paragraph at the top of step 2 (the address is bold)",
+  "vars": [
+   "email"
+  ]
+ },
+ "forgot.submit": {
+  "text": "Skift adgangskode og log ind",
+  "who": "parent",
+  "max": 28,
+  "where": "Main button (step 2)"
+ },
+ "forgot.resend": {
+  "text": "Send koden igen",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the form (step 2)"
+ },
+ "forgot.sender_hint": {
+  "text": "Koden kommer fra {sender_email}. Kig også i spam.",
+  "who": "parent",
+  "where": "Small grey text at the bottom of the screen",
+  "vars": [
+   "sender_email"
+  ]
+ },
+ "about.title": {
+  "text": "Om appen",
+  "who": "both",
+  "max": 28,
+  "where": "About screen heading"
+ },
+ "about.version": {
+  "text": "Version {version}",
+  "who": "both",
+  "where": "Small grey text under the app name",
+  "vars": [
+   "version"
+  ]
+ },
+ "about.made_by": {
+  "text": "Lavet af {studio}",
+  "who": "both",
+  "where": "Line on the About card; for parents the studio name is a link to its website, for children plain text",
+  "vars": [
+   "studio"
+  ]
+ },
+ "about.contact": {
+  "text": "Kontakt: {email}",
+  "who": "parent",
+  "where": "Line with an email address (mailto link)",
+  "vars": [
+   "email"
+  ]
+ },
+ "about.support_prompt": {
+  "text": "Kan du lide appen? {support_link}",
+  "who": "parent",
+  "where": "Line with a link to support the creator (parent only)",
+  "vars": [
+   "support_link"
+  ]
+ },
+ "about.privacy_note": {
+  "text": "Appen indsamler ingen data om børn ud over det navn der er valgt i appen.",
+  "who": "both",
+  "where": "Small grey text at the bottom of the card"
+ },
+ "about.licenses_row": {
+  "text": "Licenser og kreditering",
+  "who": "both",
+  "max": 32,
+  "where": "List row leading to the licences screen"
+ },
+ "about.privacy_row": {
+  "text": "Privatlivspolitik",
+  "who": "parent",
+  "max": 32,
+  "where": "List row with a link to the privacy policy (parent only)"
+ },
+ "licenses.title": {
+  "text": "Licenser for grafik",
+  "who": "both",
+  "max": 28,
+  "where": "Licences screen heading"
+ },
+ "licenses.intro": {
+  "text": "Al grafik i appen kommer fra kilder der tillader os at bruge den, eller er lavet af os selv. Nogle af klistermærkerne, avatarerne og rammerne er originale illustrationer skabt med hjælp fra AI for Stille Storm Studio: De forestiller ikke figurer eller kendetegn fra eksisterende tegnefilm, spil eller film. Her kan du se hvor det hele kommer fra:",
+  "who": "both",
+  "where": "Small grey paragraph above the list of licences"
+ },
+ "licenses.license_line": {
+  "text": "Licens: {license}",
+  "who": "both",
+  "where": "Small line in a graphics pack row",
+  "vars": [
+   "license"
+  ]
+ },
+ "licenses.private": {
+  "text": "privat (egen grafik)",
+  "who": "both",
+  "where": "Value of the licence placeholder when the artwork is the studio's own"
+ },
+ "update.title": {
+  "text": "Opdatering",
+  "who": "both",
+  "max": 28,
+  "where": "Update screen heading"
+ },
+ "update.installed_version": {
+  "text": "Installeret version: <b>{version}</b>",
+  "who": "both",
+  "where": "First line of the update card",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.play_only": {
+  "text": "Opdateringer kommer fra Google Play.",
+  "who": "both",
+  "where": "Grey text in the Google Play version"
+ },
+ "update.latest_version": {
+  "text": "Nyeste version: <b>{version}</b>",
+  "who": "both",
+  "where": "Update card line (GitHub version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.retry": {
+  "text": "Prøv igen",
+  "who": "both",
+  "max": 24,
+  "where": "Main button after a download error"
+ },
+ "update.download_install": {
+  "text": "Hent og installer",
+  "who": "both",
+  "max": 24,
+  "where": "Main button for downloading the update"
+ },
+ "update.explain_with_size": {
+  "text": "Appen henter selv den nye version ({size}) og åbner installationen. Dine point og klistermærker bliver ved med at være der.",
+  "who": "both",
+  "where": "Small grey text under the download button when the file size is known",
+  "vars": [
+   "size"
+  ]
+ },
+ "update.explain": {
+  "text": "Appen henter selv den nye version og åbner installationen. Dine point og klistermærker bliver ved med at være der.",
+  "who": "both",
+  "where": "Same as above, when the size is unknown"
+ },
+ "update.downloading": {
+  "text": "Henter … {percent} %",
+  "who": "both",
+  "where": "Text above the progress bar",
+  "vars": [
+   "percent"
+  ]
+ },
+ "update.progress_of": {
+  "text": "{done} af {total}",
+  "who": "both",
+  "where": "Small grey text under the progress bar, showing downloaded and total size",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "update.permission_title": {
+  "text": "Kun én tilladelse mere",
+  "who": "both",
+  "where": "Bold heading of the install-permission step"
+ },
+ "update.permission_body": {
+  "text": "Telefonen spørger om denne app må installere sine egne opdateringer. Vi åbner indstillingerne: Slå <b>»Tillad fra denne kilde«</b> til, og kom så tilbage hertil (med tilbagepilen).",
+  "who": "both",
+  "where": "Paragraph with instructions for the install permission"
+ },
+ "update.ask_parent": {
+  "text": "Hvis du ikke ved hvordan man gør, så spørg mor eller far.",
+  "who": "child",
+  "where": "Small grey text (child only)"
+ },
+ "update.open_settings": {
+  "text": "Åbn indstillinger",
+  "who": "both",
+  "max": 24,
+  "where": "Main button that opens the Android settings"
+ },
+ "update.already_enabled": {
+  "text": "Er slået til, installer",
+  "who": "both",
+  "max": 28,
+  "where": "Second (ghost) button in the permission step"
+ },
+ "update.ready": {
+  "text": "Hentet og kontrolleret.",
+  "who": "both",
+  "where": "Green text after the download"
+ },
+ "update.ready_hint": {
+  "text": "Tryk på »Installer« (eller »Opdater«) i vinduet på telefonen.",
+  "who": "both",
+  "where": "Small grey text; refers to the buttons of the Android system installer"
+ },
+ "update.install": {
+  "text": "Installer",
+  "who": "both",
+  "max": 24,
+  "where": "Main button to reopen the installer"
+ },
+ "update.up_to_date": {
+  "text": "Du har den nyeste version.",
+  "who": "both",
+  "where": "Green text when there is no update"
+ },
+ "update.no_info": {
+  "text": "Ingen oplysninger om en nyere version.",
+  "who": "both",
+  "where": "Grey text when the server returned no release"
+ },
+ "err.network": {
+  "text": "Ingen internetforbindelse. Prøv igen om lidt.",
+  "who": "both",
+  "where": "API error message (code \"network\") in a red box or toast"
+ },
+ "err.server_error": {
+  "text": "Hov, noget gik galt hos os. Prøv igen.",
+  "who": "both",
+  "where": "API error message (code \"server_error\") in a red box or toast"
+ },
+ "err.unauthorized": {
+  "text": "Du er blevet logget ud. Log ind igen.",
+  "who": "both",
+  "where": "API error message (code \"unauthorized\") in a red box or toast"
+ },
+ "err.forbidden": {
+  "text": "Det har du ikke adgang til.",
+  "who": "both",
+  "where": "API error message (code \"forbidden\") in a red box or toast"
+ },
+ "err.parent_only": {
+  "text": "Det kan kun en forælder gøre.",
+  "who": "parent",
+  "where": "API error message (code \"parent_only\") in a red box or toast"
+ },
+ "err.child_only": {
+  "text": "Det kan kun et barn gøre.",
+  "who": "parent",
+  "where": "API error message (code \"child_only\") in a red box or toast"
+ },
+ "err.not_found": {
+  "text": "Ikke fundet.",
+  "who": "both",
+  "where": "API error message (code \"not_found\") in a red box or toast"
+ },
+ "err.invalid_input": {
+  "text": "Tjek at alle felter er udfyldt rigtigt.",
+  "who": "both",
+  "where": "API error message (code \"invalid_input\") in a red box or toast"
+ },
+ "err.invalid_json": {
+  "text": "Ugyldige data.",
+  "who": "both",
+  "where": "API error message (code \"invalid_json\") in a red box or toast"
+ },
+ "err.too_many_attempts": {
+  "text": "For mange forsøg. Vent et kvarter, og prøv så igen.",
+  "who": "both",
+  "where": "API error message (code \"too_many_attempts\") in a red box or toast"
+ },
+ "err.invalid_credentials": {
+  "text": "Forkert e-mail eller adgangskode.",
+  "who": "parent",
+  "where": "API error message (code \"invalid_credentials\") in a red box or toast"
+ },
+ "err.email_taken": {
+  "text": "Den e-mail er allerede i brug.",
+  "who": "parent",
+  "where": "API error message (code \"email_taken\") in a red box or toast"
+ },
+ "err.wrong_password": {
+  "text": "Den nuværende adgangskode er forkert.",
+  "who": "parent",
+  "where": "API error message (code \"wrong_password\") in a red box or toast"
+ },
+ "err.reset_code_invalid": {
+  "text": "Koden er forkert, udløbet eller allerede brugt. Bed om en ny kode.",
+  "who": "parent",
+  "where": "API error message (code \"reset_code_invalid\") in a red box or toast"
+ },
+ "err.invite_invalid": {
+  "text": "Koden virker ikke – den er måske udløbet. Bed en voksen om en ny kode, og prøv igen.",
+  "who": "both",
+  "where": "API error message (code \"invite_invalid\") in a red box or toast"
+ },
+ "err.invite_expired": {
+  "text": "Koden er udløbet eller allerede brugt – bed en voksen om en ny kode.",
+  "who": "both",
+  "where": "API error message (code \"invite_expired\") in a red box or toast"
+ },
+ "err.name_required": {
+  "text": "Skriv et navn.",
+  "who": "both",
+  "where": "API error message (code \"name_required\") in a red box or toast"
+ },
+ "err.email_password_required": {
+  "text": "Skriv e-mail og adgangskode.",
+  "who": "parent",
+  "where": "API error message (code \"email_password_required\") in a red box or toast"
+ },
+ "err.password_required": {
+  "text": "Skriv en ny adgangskode.",
+  "who": "parent",
+  "where": "API error message (code \"password_required\") in a red box or toast"
+ },
+ "err.token_or_code": {
+  "text": "Scan QR-koden, eller skriv de 6 cifre.",
+  "who": "both",
+  "where": "API error message (code \"token_or_code\") in a red box or toast"
+ },
+ "err.role_mismatch": {
+  "text": "Den slags invitation kan ikke oprettes.",
+  "who": "parent",
+  "where": "API error message (code \"role_mismatch\") in a red box or toast"
+ },
+ "err.member_not_found": {
+  "text": "Personen blev ikke fundet.",
+  "who": "parent",
+  "where": "API error message (code \"member_not_found\") in a red box or toast"
+ },
+ "err.last_parent": {
+  "text": "Der skal være mindst én forælder i familien.",
+  "who": "parent",
+  "where": "API error message (code \"last_parent\") in a red box or toast"
+ },
+ "err.admin_only": {
+  "text": "Det kan kun familiens administrator gøre.",
+  "who": "parent",
+  "where": "API error message (code \"admin_only\") in a red box or toast"
+ },
+ "err.admin_cannot_be_removed": {
+  "text": "Familiens administrator kan ikke fjernes.",
+  "who": "parent",
+  "where": "API error message (code \"admin_cannot_be_removed\") in a red box or toast"
+ },
+ "err.admin_must_delete_family": {
+  "text": "Administratoren skal først overdrage rollen til en anden voksen eller slette hele familien.",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_delete_family\") in a red box or toast"
+ },
+ "err.admin_must_be_adult": {
+  "text": "Kun en voksen i familien kan blive administrator.",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_be_adult\") in a red box or toast"
+ },
+ "err.already_admin": {
+  "text": "Personen er allerede administrator.",
+  "who": "parent",
+  "where": "API error message (code \"already_admin\") in a red box or toast"
+ },
+ "err.child_photo_not_allowed": {
+  "text": "Børn vælger en avatar i stedet for et billede.",
+  "who": "child",
+  "where": "API error message (code \"child_photo_not_allowed\") in a red box or toast"
+ },
+ "err.unsupported_image_type": {
+  "text": "Det billedformat understøttes ikke.",
+  "who": "both",
+  "where": "API error message (code \"unsupported_image_type\") in a red box or toast"
+ },
+ "err.empty_image": {
+  "text": "Billedet er tomt.",
+  "who": "both",
+  "where": "API error message (code \"empty_image\") in a red box or toast"
+ },
+ "err.image_too_large": {
+  "text": "Billedet er for stort.",
+  "who": "both",
+  "where": "API error message (code \"image_too_large\") in a red box or toast"
+ },
+ "err.item_not_owned": {
+  "text": "Det har du ikke i din samling endnu.",
+  "who": "child",
+  "where": "API error message (code \"item_not_owned\") in a red box or toast"
+ },
+ "err.album_not_found": {
+  "text": "Det album findes ikke længere.",
+  "who": "child",
+  "where": "API error message (code \"album_not_found\") in a red box or toast"
+ },
+ "err.bad_signature": {
+  "text": "Linket til filen er udløbet.",
+  "who": "both",
+  "where": "API error message (code \"bad_signature\") in a red box or toast"
+ },
+ "err.invalid_recurrence": {
+  "text": "Tjek indstillingerne for gentagelse.",
+  "who": "parent",
+  "where": "API error message (code \"invalid_recurrence\") in a red box or toast"
+ },
+ "err.assignee_not_child": {
+  "text": "Udfordringer kan kun gives til børn i familien.",
+  "who": "parent",
+  "where": "API error message (code \"assignee_not_child\") in a red box or toast"
+ },
+ "err.task_not_found": {
+  "text": "Udfordringen findes ikke længere.",
+  "who": "both",
+  "where": "API error message (code \"task_not_found\") in a red box or toast"
+ },
+ "err.task_has_history": {
+  "text": "Udfordringen er allerede klaret, så den kan ikke ændres. Du kan give den igen på en ny dag.",
+  "who": "parent",
+  "where": "API error message (code \"task_has_history\") in a red box or toast"
+ },
+ "err.task_ended": {
+  "text": "Udfordringen er allerede slut.",
+  "who": "parent",
+  "where": "API error message (code \"task_ended\") in a red box or toast"
+ },
+ "err.not_one_off": {
+  "text": "Kun en engangsudfordring kan gives igen.",
+  "who": "parent",
+  "where": "API error message (code \"not_one_off\") in a red box or toast"
+ },
+ "err.occurrence_not_found": {
+  "text": "Udfordringen findes ikke længere.",
+  "who": "both",
+  "where": "API error message (code \"occurrence_not_found\") in a red box or toast"
+ },
+ "err.template_not_found": {
+  "text": "Udfordringen er ikke længere på listen.",
+  "who": "parent",
+  "where": "API error message (code \"template_not_found\") in a red box or toast"
+ },
+ "err.not_recurring": {
+  "text": "Det er ikke en udfordring der gentages.",
+  "who": "parent",
+  "where": "API error message (code \"not_recurring\") in a red box or toast"
+ },
+ "err.past_day": {
+  "text": "En dag der er gået, kan ikke ændres. Vælg i dag eller en senere dag.",
+  "who": "parent",
+  "where": "API error message (code \"past_day\") in a red box or toast"
+ },
+ "err.not_assigned": {
+  "text": "Den udfordring er ikke din.",
+  "who": "child",
+  "where": "API error message (code \"not_assigned\") in a red box or toast"
+ },
+ "err.not_reportable": {
+  "text": "Den udfordring kan du ikke melde klaret lige nu.",
+  "who": "child",
+  "where": "API error message (code \"not_reportable\") in a red box or toast"
+ },
+ "err.future_task": {
+  "text": "Den udfordring er til en anden dag. Du kan kun melde dagens og de overskredne klaret.",
+  "who": "child",
+  "where": "API error message (code \"future_task\") in a red box or toast"
+ },
+ "err.already_reported": {
+  "text": "Udfordringen er allerede meldt klaret.",
+  "who": "child",
+  "where": "API error message (code \"already_reported\") in a red box or toast"
+ },
+ "err.move_to_today": {
+  "text": "Flyt udfordringen til i dag, så den kan tælle med selv om fristen er gået.",
+  "who": "child",
+  "where": "API error message (code \"move_to_today\") in a red box or toast"
+ },
+ "err.move_to_today_future": {
+  "text": "Flyt udfordringen til i dag, så den kan tælle med.",
+  "who": "child",
+  "where": "API error message (code \"move_to_today_future\") in a red box or toast"
+ },
+ "err.date_in_past": {
+  "text": "Du kan ikke tilføje en udfordring på en dag der er gået. Tilføj den i dag.",
+  "who": "parent",
+  "where": "API error message (code \"date_in_past\") in a red box or toast"
+ },
+ "err.points_too_high": {
+  "text": "Ikke flere end udfordringens point.",
+  "who": "parent",
+  "where": "API error message (code \"points_too_high\") in a red box or toast"
+ },
+ "err.already_done": {
+  "text": "Udfordringen er allerede klaret.",
+  "who": "both",
+  "where": "API error message (code \"already_done\") in a red box or toast"
+ },
+ "err.not_pending": {
+  "text": "Udfordringen er allerede tjekket.",
+  "who": "parent",
+  "where": "API error message (code \"not_pending\") in a red box or toast"
+ },
+ "err.insufficient_points": {
+  "text": "Du har ikke point nok.",
+  "who": "child",
+  "where": "API error message (code \"insufficient_points\") in a red box or toast"
+ },
+ "err.already_owned": {
+  "text": "Det har du allerede i din samling.",
+  "who": "child",
+  "where": "API error message (code \"already_owned\") in a red box or toast"
+ },
+ "err.not_for_sale": {
+  "text": "Det kan man ikke købe.",
+  "who": "child",
+  "where": "API error message (code \"not_for_sale\") in a red box or toast"
+ },
+ "err.reward_inactive": {
+  "text": "Den belønning kan ikke vælges lige nu.",
+  "who": "child",
+  "where": "API error message (code \"reward_inactive\") in a red box or toast"
+ },
+ "err.goal_not_found": {
+  "text": "Den belønning findes ikke.",
+  "who": "child",
+  "where": "API error message (code \"goal_not_found\") in a red box or toast"
+ },
+ "err.goal_unavailable": {
+  "text": "Den belønning er ikke længere i butikken. Vælg et nyt mål, eller tag dine point ud.",
+  "who": "child",
+  "where": "API error message (code \"goal_unavailable\") in a red box or toast"
+ },
+ "err.goal_too_small": {
+  "text": "Målet for sparegrisen skal koste mindst 30 point.",
+  "who": "child",
+  "where": "API error message (code \"goal_too_small\") in a red box or toast"
+ },
+ "err.no_goal": {
+  "text": "Vælg først et mål for sparegrisen.",
+  "who": "child",
+  "where": "API error message (code \"no_goal\") in a red box or toast"
+ },
+ "err.piggy_full": {
+  "text": "Der er ikke plads til så mange: Sparegrisen er næsten nået helt op til målet.",
+  "who": "child",
+  "where": "API error message (code \"piggy_full\") in a red box or toast"
+ },
+ "err.not_enough_saved": {
+  "text": "Der er ikke så mange point i sparegrisen.",
+  "who": "child",
+  "where": "API error message (code \"not_enough_saved\") in a red box or toast"
+ },
+ "err.goal_not_reached": {
+  "text": "Ikke sparet nok op endnu. Læg lidt flere point i!",
+  "who": "child",
+  "where": "API error message (code \"goal_not_reached\") in a red box or toast"
+ },
+ "err.piggy_changed": {
+  "text": "Sparegrisen har ændret sig. Prøv igen.",
+  "who": "child",
+  "where": "API error message (code \"piggy_changed\") in a red box or toast"
+ },
+ "err.pack_builtin": {
+  "text": "En indbygget pakke kan ikke redigeres, kun slås fra.",
+  "who": "parent",
+  "where": "API error message (code \"pack_builtin\") in a red box or toast"
+ },
+ "err.feature_disabled": {
+  "text": "Den funktion er slået fra i gratisversionen.",
+  "who": "parent",
+  "where": "API error message (code \"feature_disabled\") in a red box or toast"
+ },
+ "err.conflict": {
+  "text": "Det er allerede gemt.",
+  "who": "both",
+  "where": "API error message (code \"conflict\") in a red box or toast"
+ },
+ "err.generic": {
+  "text": "Der opstod en fejl.",
+  "who": "both",
+  "where": "API error message with an unknown code (when the server gave no text)"
+ },
+ "err.unexpected": {
+  "text": "Der opstod en uventet fejl.",
+  "who": "both",
+  "where": "Error message not related to the API"
+ },
+ "updater_err.network": {
+  "text": "Opdateringen kunne ikke hentes. Tjek internettet, og prøv igen.",
+  "who": "both",
+  "where": "Update download/install error (native code \"network\"), red box on the update screen"
+ },
+ "updater_err.size_mismatch": {
+  "text": "Den hentede fil er ufuldstændig. Prøv igen.",
+  "who": "both",
+  "where": "Update download/install error (native code \"size_mismatch\"), red box on the update screen"
+ },
+ "updater_err.checksum_mismatch": {
+  "text": "Den hentede fil er beskadiget. Prøv igen.",
+  "who": "both",
+  "where": "Update download/install error (native code \"checksum_mismatch\"), red box on the update screen"
+ },
+ "updater_err.wrong_package": {
+  "text": "Den hentede fil er ikke en opdatering af denne app.",
+  "who": "both",
+  "where": "Update download/install error (native code \"wrong_package\"), red box on the update screen"
+ },
+ "updater_err.install_failed": {
+  "text": "Installationen kunne ikke åbnes. Prøv igen.",
+  "who": "both",
+  "where": "Update download/install error (native code \"install_failed\"), red box on the update screen"
+ },
+ "updater_err.no_file": {
+  "text": "Hent først opdateringen.",
+  "who": "both",
+  "where": "Update download/install error (native code \"no_file\"), red box on the update screen"
+ },
+ "updater_err.busy": {
+  "text": "Opdateringen er allerede ved at blive hentet.",
+  "who": "both",
+  "where": "Update download/install error (native code \"busy\"), red box on the update screen"
+ },
+ "updater_err.unknown": {
+  "text": "Noget gik galt med opdateringen. Prøv igen.",
+  "who": "both",
+  "where": "Update error with an unknown code"
+ },
+ "fmt.parent_acc_mama": {
+  "text": "mor",
+  "who": "child",
+  "where": "Accusative form for the \"waiting for ...\" sentence (components), when the only parent is called by a mother-type name"
+ },
+ "fmt.parent_acc_tata": {
+  "text": "far",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when the only parent is called by a father-type name"
+ },
+ "fmt.parent_acc_both": {
+  "text": "mor eller far",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when both a mother and a father exist"
+ },
+ "fmt.parent_acc_generic": {
+  "text": "en voksen",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\" in all other cases"
+ },
+ "fmt.points": {
+  "plural": {
+   "one": "{count} point",
+   "other": "{count} point"
+  },
+  "who": "both",
+  "where": "Number of points, used in many places (points())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.devices": {
+  "plural": {
+   "one": "{count} enhed",
+   "other": "{count} enheder"
+  },
+  "who": "parent",
+  "where": "Status of a child's devices in parent's Settings (devices())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.no_device": {
+  "text": "Ingen telefon",
+  "who": "parent",
+  "max": 20,
+  "where": "Status of a child without a device in parent's Settings (deviceStatus)"
+ },
+ "fmt.streak_hint": {
+  "plural": {
+   "one": "Du har kun {count} udfordring tilbage i dag. Klar den, så vokser din serie!",
+   "other": "Du har {count} udfordringer tilbage i dag. Klar dem, så vokser din serie!"
+  },
+  "who": "child",
+  "where": "Text under the streak counter when missions remain today (streakHint)",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.days": {
+  "plural": {
+   "one": "{count} dag",
+   "other": "{count} dage"
+  },
+  "who": "both",
+  "where": "Number of days, e.g. streak length (days())",
+  "vars": [
+   "count"
+  ]
+ },
+ "templates.name_list": {
+  "text": "{names_but_last} og {last_name}",
+  "who": "parent",
+  "where": "List of children's names joined with a conjunction (nameList), in the statuses of the missions menu and the piggy bank",
+  "vars": [
+   "names_but_last",
+   "last_name"
+  ]
+ },
+ "templates.badge_running": {
+  "text": "I gang: {names}",
+  "who": "parent",
+  "where": "Short status under a missions menu item: the recurring mission is running for the children",
+  "vars": [
+   "names"
+  ]
+ },
+ "templates.badge_assigned_names": {
+  "text": "Givet til {when}: {names}",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day to the children",
+  "vars": [
+   "when",
+   "names"
+  ]
+ },
+ "templates.badge_assigned": {
+  "text": "Givet til {when}",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day (without names)",
+  "vars": [
+   "when"
+  ]
+ },
+ "templates.badge_not_assigned": {
+  "text": "Ikke givet",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a recurring menu item that is not running"
+ },
+ "templates.badge_never": {
+  "text": "Endnu ikke givet",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a menu item that was never assigned"
+ },
+ "push.channel_name": {
+  "text": "Udfordringer og belønninger",
+  "who": "both",
+  "max": 40,
+  "where": "Name of the notification channel in Android system settings"
+ },
+ "push.channel_description": {
+  "text": "Nye udfordringer, godkendelser og påmindelser",
+  "who": "both",
+  "where": "Description of the notification channel in Android system settings"
+ },
+ "push.fallback_title": {
+  "text": "Notifikation",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner when a push notification has no title"
+ },
+ "update_notice.title": {
+  "text": "Ny version af appen",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner about an available update"
+ },
+ "update_notice.body": {
+  "text": "Version {version} er klar. Tryk for at hente den.",
+  "who": "both",
+  "where": "Body of the update banner (tapping opens the update screen)",
+  "vars": [
+   "version"
+  ]
+ },
+ "pack_reason.first_task": {
+  "text": "For dagens første udfordring!",
+  "who": "child",
+  "where": "Caption when opening a sticker pack: what it was earned for"
+ },
+ "pack_reason.bonus_task": {
+  "text": "Bonus for en udfordring!",
+  "who": "child",
+  "where": "Caption when opening a sticker pack"
+ },
+ "pack_reason.streak_days": {
+  "text": "En pakke for {days} dage i træk!",
+  "who": "child",
+  "where": "Caption when opening a pack earned for a streak",
+  "vars": [
+   "days"
+  ]
+ },
+ "pack_reason.streak": {
+  "text": "En pakke for din serie!",
+  "who": "child",
+  "where": "Caption of a streak pack without the number of days"
+ },
+ "pack_reason.shop": {
+  "text": "Valgt i butikken",
+  "who": "child",
+  "where": "Caption of a pack bought in the shop"
+ },
+ "pack_reason.piggy": {
+  "text": "Fra sparegrisen!",
+  "who": "child",
+  "where": "Caption of a pack from the piggy bank"
+ },
+ "piggy.saver_item": {
+  "text": "{name} ({saved}/{cost} point)",
+  "who": "parent",
+  "where": "Item in the list of children saving up for a reward (in piggy.savers_note)",
+  "vars": [
+   "name",
+   "saved",
+   "cost"
+  ]
+ },
+ "piggy.savers_note": {
+  "plural": {
+   "one": "{names} sparer op til denne belønning i sin sparegris.",
+   "other": "{names} sparer op til denne belønning i deres sparegrise."
+  },
+  "who": "parent",
+  "where": "Parent's warning when editing a reward that children are saving up for",
+  "vars": [
+   "count",
+   "names"
+  ]
+ },
+ "album.complete": {
+  "text": "Albummet er fuldt!",
+  "who": "child",
+  "max": 20,
+  "where": "Text under the album progress bar when everything is collected"
+ },
+ "album.to_go": {
+  "text": "{count} mere, så er albummet fuldt!",
+  "who": "child",
+  "where": "Text under the album progress bar",
+  "vars": [
+   "count"
+  ]
+ },
+ "rarity.common": {
+  "text": "Almindelig",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "rarity.rare": {
+  "text": "Sjælden",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "rarity.legendary": {
+  "text": "Legendarisk",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "item_kind.sticker": {
+  "text": "Klistermærke",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "item_kind.avatar": {
+  "text": "Avatar",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "item_kind.frame": {
+  "text": "Ramme",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "pending.busy_label": {
+  "text": "Vent venligst …",
+  "who": "both",
+  "where": "Hidden screen-reader text in a button while sending is in progress (a duck instead of the label)"
+ },
+ "support.label": {
+  "text": "Giv skaberen en kop kaffe",
+  "who": "parent",
+  "where": "Text of the tip link for the creator (About, parent's Settings)"
+ },
+ "unlock.reason": {
+  "text": "Gå tilbage til forælderens konto",
+  "who": "parent",
+  "where": "System unlock dialog (fingerprint/face/PIN) when a parent returns from child mode: description"
+ },
+ "unlock.cancel": {
+  "text": "Annuller",
+  "who": "parent",
+  "max": 16,
+  "where": "Cancel button in the system unlock dialog"
+ },
+ "unlock.android_title": {
+  "text": "Tilbage til de voksne",
+  "who": "parent",
+  "max": 32,
+  "where": "Title of the Android system biometric dialog"
+ },
+ "unlock.android_subtitle": {
+  "text": "Lås op, ligesom du låser telefonen op",
+  "who": "parent",
+  "max": 40,
+  "where": "Subtitle of the Android system biometric dialog"
+ },
+ "done_label.m": {
+  "text": "Klaret!",
+  "who": "child",
+  "max": 14,
+  "where": "Large \"done\" button on the child's mission card (masculine form, default)"
+ },
+ "done_label.f": {
+  "text": "Klaret!",
+  "who": "child",
+  "max": 14,
+  "where": "Large \"done\" button (feminine form)"
+ },
+ "task_icon.group_home": {
+  "text": "Hjemmet",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_kitchen": {
+  "text": "Køkken",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_hygiene": {
+  "text": "Hygiejne",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_clothes": {
+  "text": "Tøj",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_school": {
+  "text": "Skole",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_hobbies": {
+  "text": "Hobbyer",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_sport": {
+  "text": "Bevægelse",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_pets": {
+  "text": "Dyr",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_nature": {
+  "text": "Natur",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_other": {
+  "text": "Andet",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_rewards": {
+  "text": "Belønninger",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.broom": {
+  "text": "Feje",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"broom\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.bucket": {
+  "text": "Vaske gulv",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"bucket\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.sponge": {
+  "text": "Vaske op",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"sponge\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.plate": {
+  "text": "Dække bord",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"plate\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.bed": {
+  "text": "Rede seng",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"bed\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.basket": {
+  "text": "Vasketøj",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"basket\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.trash": {
+  "text": "Skrald",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"trash\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.recycle": {
+  "text": "Sortere affald",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"recycle\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.window": {
+  "text": "Vinduer",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"window\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.couch": {
+  "text": "Stuen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"couch\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.toilet": {
+  "text": "Badeværelset",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"toilet\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.paper": {
+  "text": "Papir",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"paper\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.toolbox": {
+  "text": "Reparationer",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.house": {
+  "text": "Hjemme",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.cart": {
+  "text": "Indkøb",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.package": {
+  "text": "Oprydning",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.teddy": {
+  "text": "Legetøj",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.puzzle": {
+  "text": "Lægge på plads",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.cooking": {
+  "text": "Madlavning",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.pot": {
+  "text": "Aftensmad",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.bread": {
+  "text": "Morgenmad",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.salad": {
+  "text": "Grøntsager",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.apple": {
+  "text": "Frugt",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.carrot": {
+  "text": "Gulerod",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.milk": {
+  "text": "Drikke vand",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.tea": {
+  "text": "Te",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.knife": {
+  "text": "Skære ud",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.toothbrush": {
+  "text": "Børste tænder",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.tooth": {
+  "text": "Tænder",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.shower": {
+  "text": "Brusebad",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.bath": {
+  "text": "Karbad",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.soap": {
+  "text": "Vaske hænder",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.lotion": {
+  "text": "Creme",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.pill": {
+  "text": "Medicin",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.tshirt": {
+  "text": "Tage tøj på",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.socks": {
+  "text": "Strømper",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.jeans": {
+  "text": "Bukser",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.coat": {
+  "text": "Jakke",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.sneaker": {
+  "text": "Sko",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.cap": {
+  "text": "Hue",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.books": {
+  "text": "Skolearbejde",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.book": {
+  "text": "Læsning",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.pencil": {
+  "text": "Skrivning",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.notebook": {
+  "text": "Kladdehæfte",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.backpack": {
+  "text": "Skoletaske",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.abacus": {
+  "text": "Matematik",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.ruler": {
+  "text": "Lineal",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.globe": {
+  "text": "Geografi",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.testtube": {
+  "text": "Eksperiment",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.laptop": {
+  "text": "Computer",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.memo": {
+  "text": "Noter",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.palette": {
+  "text": "Tegning",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.crayon": {
+  "text": "Farvelægning",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.paintbrush": {
+  "text": "Maling",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.scissors": {
+  "text": "Klippe-klistre",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.piano": {
+  "text": "Klaver",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.guitar": {
+  "text": "Guitar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.violin": {
+  "text": "Violin",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.drum": {
+  "text": "Trommer",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.microphone": {
+  "text": "Sang",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.chess": {
+  "text": "Skak",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.yarn": {
+  "text": "Strik og syning",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.soccer": {
+  "text": "Fodbold",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.basketball": {
+  "text": "Basketball",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.bicycle": {
+  "text": "Cykel",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.skate": {
+  "text": "Skøjter",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.kite": {
+  "text": "Lege udenfor",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.goggles": {
+  "text": "Svømmehal",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.hike": {
+  "text": "Gåtur",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.dog": {
+  "text": "Hund",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.cat": {
+  "text": "Kat",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.hamster": {
+  "text": "Hamster",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.rabbit": {
+  "text": "Kanin",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.fish": {
+  "text": "Fisk",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.bird": {
+  "text": "Fugl",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.bone": {
+  "text": "Fodre dyrene",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.paws": {
+  "text": "Lufte hunden",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.plant": {
+  "text": "Blomster",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.seedling": {
+  "text": "Have",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.leaves": {
+  "text": "Blade",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.snow": {
+  "text": "Skovle sne",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.droplet": {
+  "text": "Vande",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.tree": {
+  "text": "Skov",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.alarm": {
+  "text": "Stå op",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.hourglass": {
+  "text": "Tid",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.bulb": {
+  "text": "Idé",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.gift": {
+  "text": "Gave",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.hug": {
+  "text": "Hjælpe til",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.phone": {
+  "text": "Telefon",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.star": {
+  "text": "Stjerne",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.sparkles": {
+  "text": "Noget sjovt",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.party": {
+  "text": "Fest",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.rocket": {
+  "text": "Udfordring",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.game": {
+  "text": "Spilletid",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.icecream": {
+  "text": "Is",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.pizza": {
+  "text": "Pizza",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.movie": {
+  "text": "Film",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.popcorn": {
+  "text": "Biograf",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.ticket": {
+  "text": "Udflugt",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.money": {
+  "text": "Lommepenge",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.coin": {
+  "text": "Mønt",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.mobile": {
+  "text": "Mobil",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.tv": {
+  "text": "Tegnefilm",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.balloon": {
+  "text": "Oplevelse",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.donut": {
+  "text": "Noget sødt",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.candy": {
+  "text": "Slik",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.rollercoaster": {
+  "text": "Forlystelsespark",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.camping": {
+  "text": "Telttur",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.toy": {
+  "text": "Legetøj",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.bookgift": {
+  "text": "Bog",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.burger": {
+  "text": "Burger",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.bubbletea": {
+  "text": "Bubble tea",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.crown": {
+  "text": "Vælge aftensmad",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.latenight": {
+  "text": "Blive længe oppe",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.dogwalk": {
+  "text": "Gåtur med hunden",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.art": {
+  "text": "Kreativt værksted",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.ferris": {
+  "text": "Dagstur",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.music": {
+  "text": "Musik",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.match": {
+  "text": "Kamp",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "theme.kawaii.title": {
+  "text": "Pastel-kawaii",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.kawaii.done_label": {
+  "text": "Yay, klaret!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.manga.title": {
+  "text": "Shonen-manga",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.manga.done_label": {
+  "text": "Sådan!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.pixel.title": {
+  "text": "Pixel-RPG",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.pixel.done_label": {
+  "text": "KLARET",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.neon.title": {
+  "text": "Neonrobotter (mecha)",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.neon.done_label": {
+  "text": "FULDFØRT",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.forest.title": {
+  "text": "Hyggelig skov",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.forest.done_label": {
+  "text": "Klaret",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.magical.title": {
+  "text": "Magisk heltinde (magical girl)",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.magical.done_label": {
+  "text": "Simsalabim!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.shoujo.title": {
+  "text": "Shoujo-manga",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.shoujo.done_label": {
+  "text": "Klaret",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.notebook.title": {
+  "text": "Skolehæfte",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.notebook.done_label": {
+  "text": "Flueben!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.guild.title": {
+  "text": "Eventyrlauget (isekai)",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.guild.done_label": {
+  "text": "Fuldført",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ink.title": {
+  "text": "Ninja og tusch",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ink.done_label": {
+  "text": "Klaret",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.retro90.title": {
+  "text": "Retro-anime fra 90'erne",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.retro90.done_label": {
+  "text": "Klaret!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.space.title": {
+  "text": "Rumopera",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.space.done_label": {
+  "text": "Fuldført",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.sport.title": {
+  "text": "Sportsanime",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.sport.done_label": {
+  "text": "Mål!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.monsters.title": {
+  "text": "Monstre at samle på",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.monsters.done_label": {
+  "text": "Giv mad!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ghosts.title": {
+  "text": "Uhyggeligt søde spøgelser",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ghosts.done_label": {
+  "text": "Jaget væk!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.idols.title": {
+  "text": "Idoler på scenen",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.idols.done_label": {
+  "text": "Applaus!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.lanterns.title": {
+  "text": "Lanternefestival",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.lanterns.done_label": {
+  "text": "Tænd!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.waves.title": {
+  "text": "Bølger og træsnit",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.waves.done_label": {
+  "text": "Klaret",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.detective.title": {
+  "text": "Den lille detektiv",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.detective.done_label": {
+  "text": "OPKLARET",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.bento.title": {
+  "text": "Lille café og bento",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.bento.done_label": {
+  "text": "Serveret!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ducks.title": {
+  "text": "Ænder og gæs",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ducks.done_label": {
+  "text": "Rap rap!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.capybara.title": {
+  "text": "Capybara med ro på",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.capybara.done_label": {
+  "text": "Klaret",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.axolotl.title": {
+  "text": "Axolotl og små frøer",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.axolotl.done_label": {
+  "text": "Plask!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.comic.title": {
+  "text": "Pop-art-tegneserie",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.comic.done_label": {
+  "text": "BAM!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.minimal.title": {
+  "text": "Minimalt for teenagere",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.minimal.done_label": {
+  "text": "Klaret",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.neutral.title": {
+  "text": "Standard",
+  "who": "parent",
+  "max": 30,
+  "where": "Name of the default adults' theme in the theme list"
+ },
+ "theme.neutral.done_label": {
+  "text": "Godkend",
+  "who": "parent",
+  "max": 14,
+  "where": "Button text in the default adults' theme"
+ },
+ "core.recurrence_once": {
+  "text": "Én gang",
+  "who": "parent",
+  "max": 24,
+  "where": "Recurrence description in the parent's mission list (describeRecurrence)"
+ },
+ "core.recurrence_daily": {
+  "text": "Hver dag",
+  "who": "parent",
+  "max": 24,
+  "where": "Recurrence description: every day (also weekly with all 7 days)"
+ },
+ "core.recurrence_weekly": {
+  "text": "Hver uge: {days}",
+  "who": "parent",
+  "where": "Recurrence description: selected weekdays",
+  "vars": [
+   "days"
+  ]
+ },
+ "core.recurrence_every_n_weeks": {
+  "text": "Hver {interval}. uge: {days}",
+  "who": "parent",
+  "where": "Recurrence description: every N weeks on selected weekdays",
+  "vars": [
+   "interval",
+   "days"
+  ]
+ },
+ "core.recurrence_monthly_late": {
+  "text": "Hver måned den {day}. (eller sidste dag)",
+  "who": "parent",
+  "where": "Monthly recurrence description for days 29-31",
+  "vars": [
+   "day"
+  ]
+ },
+ "core.recurrence_monthly": {
+  "text": "Hver måned den {day}.",
+  "who": "parent",
+  "where": "Monthly recurrence description",
+  "vars": [
+   "day"
+  ]
+ }
+}

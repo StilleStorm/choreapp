@@ -1,0 +1,342 @@
+{
+ "terms": {
+  "task": {
+   "t": "misión",
+   "avoid": [
+    "tarea",
+    "tarea del hogar",
+    "quehacer",
+    "obligación",
+    "deber",
+    "labor",
+    "oficio"
+   ],
+   "note": "główny termin jak nazwa aplikacji «Misiones»; l.mn. misiones; „completar/cumplir una misión”; „tarea” = praca domowa (LA) i obowiązki – nigdy"
+  },
+  "mission": {
+   "t": "misión",
+   "avoid": [],
+   "note": "identycznie jak task; rodzaj żeński: „misión nueva”, „misión aprobada”"
+  },
+  "done_button": {
+   "t": "¡Lo hice!",
+   "avoid": [
+    "¡Hecho!",
+    "¡Terminé!",
+    "¡Listo!",
+    "¡Lo he hecho!"
+   ],
+   "note": "jedna forma bez rodzaju; okrzyk dumy; max 12; „¡Lo he hecho!” tylko ES i za długie"
+  },
+  "approve": {
+   "t": "aprobar",
+   "avoid": [
+    "confirmar",
+    "validar",
+    "autorizar",
+    "aceptar"
+   ],
+   "note": "przycisk „Aprobar”, stan „Aprobada”; CELOWO inne niż pass_late"
+  },
+  "reject": {
+   "t": "devolver",
+   "avoid": [
+    "rechazar",
+    "denegar",
+    "suspender"
+   ],
+   "note": "łagodnie, bez karania: przycisk „Devolver”, stan „Devuelta”; dziecko widzi „Inténtalo otra vez”"
+  },
+  "points": {
+   "t": "puntos",
+   "avoid": [
+    "monedas",
+    "dinero",
+    "ptos."
+   ],
+   "note": "punto/puntos; skrót „pts” („50 pts”); „ganar puntos”; to nie pieniądze"
+  },
+  "sticker": {
+   "t": "sticker",
+   "avoid": [
+    "pegatina",
+    "calcomanía",
+    "estampa",
+    "cromo",
+    "figurita",
+    "lámina",
+    "estampita"
+   ],
+   "note": "rodzaj męski: el sticker, los stickers (jak WhatsApp ES/LA); jedyne słowo rozumiane w ES i LA – pozostałe są regionalne"
+  },
+  "album": {
+   "t": "álbum",
+   "avoid": [
+    "cuaderno",
+    "libro"
+   ],
+   "note": "álbum de stickers; l.mn. álbumes; akcent także w ÁLBUM"
+  },
+  "pack": {
+   "t": "sobre",
+   "avoid": [
+    "paquete",
+    "pack",
+    "booster",
+    "sobrecito"
+   ],
+   "note": "sobre de stickers (jak sobres de cromos/figuritas – ES i LA); „¡Abre tu sobre!”"
+  },
+  "piggy_bank": {
+   "t": "alcancía",
+   "avoid": [
+    "hucha",
+    "chanchito",
+    "cochinito",
+    "marranito",
+    "cerdito",
+    "cuenta de ahorro"
+   ],
+   "note": "neutralne (hucha = ES, reszta regionalne LA); „guardar en la alcancía”; na końcu „romper/abrir la alcancía”"
+  },
+  "reward": {
+   "t": "premio",
+   "avoid": [
+    "recompensa (jako termin – za długie na zakładkę)",
+    "galardón",
+    "regalo (jako termin)",
+    "remuneración"
+   ],
+   "note": "zakładka „Premios” (7, max 10); premio ustalany przez rodzinę, kupowany za punkty"
+  },
+  "shop": {
+   "t": "tienda",
+   "avoid": [
+    "tiendita",
+    "almacén",
+    "bodega",
+    "store",
+    "shop"
+   ],
+   "note": "zakładka „Tienda”; tylko za punkty, nigdy za prawdziwe pieniądze"
+  },
+  "streak": {
+   "t": "racha",
+   "avoid": [
+    "serie",
+    "streak",
+    "seguidilla"
+   ],
+   "note": "dni z rzędu, jak Duolingo ES („racha de 7 días”); NIGDY dla schedule"
+  },
+  "bonus": {
+   "t": "puntos extra",
+   "avoid": [
+    "bono",
+    "prima",
+    "premio (= reward)"
+   ],
+   "note": "„+{points} pts extra”; „bonus” dopuszczalne w ciasnym chipie; bono = kupon, prima = premia pracownicza / kuzynka"
+  },
+  "theme": {
+   "t": "tema",
+   "avoid": [
+    "motivo",
+    "skin",
+    "aspecto (jako termin)"
+   ],
+   "note": "jak Android es („Tema oscuro”); 25 temas"
+  },
+  "avatar": {
+   "t": "avatar",
+   "avoid": [
+    "foto de perfil (poza sensem zdjęcia)",
+    "ávatar"
+   ],
+   "note": "rodzaj męski: avatar común/raro"
+  },
+  "frame": {
+   "t": "marco",
+   "avoid": [
+    "borde",
+    "orla"
+   ],
+   "note": "marco del avatar; rodzaj męski"
+  },
+  "rarity_common": {
+   "t": "común",
+   "avoid": [
+    "normal",
+    "básico",
+    "corriente"
+   ],
+   "note": "jak w grach: común / raro / legendario; sticker, avatar, marco są męskie: „sticker común”, l.mn. „comunes”"
+  },
+  "rarity_rare": {
+   "t": "raro",
+   "avoid": [
+    "escaso",
+    "poco común (jako etykieta)"
+   ],
+   "note": "„sticker raro”, „avatar raro”; zgodność rodzaju/liczby"
+  },
+  "rarity_legendary": {
+   "t": "legendario",
+   "avoid": [
+    "épico",
+    "mítico"
+   ],
+   "note": "„sticker legendario”; zgodność rodzaju/liczby"
+  },
+  "family": {
+   "t": "familia",
+   "avoid": [
+    "apellido",
+    "clan"
+   ],
+   "note": "„nombre de la familia” = nazwa w aplikacji; apellido = nazwisko"
+  },
+  "home": {
+   "t": "casa",
+   "avoid": [
+    "hogar (jako termin)",
+    "piso",
+    "departamento",
+    "vivienda"
+   ],
+   "note": "„en casa de mamá”, „en casa de papá”, „dos casas”; hogar kojarzy się z „tareas del hogar”"
+  },
+  "parent": {
+   "t": "padre o madre / padres",
+   "avoid": [
+    "progenitor",
+    "tutor (poza tekstami prawnymi)",
+    "papás (regionalne LA)"
+   ],
+   "note": "l.poj. bez neutralnej formy: do dziecka „mamá o papá”, w ustawieniach „madre o padre” lub „adulto”; l.mn. „padres”; prawnie „madre, padre o tutor legal”"
+  },
+  "adult": {
+   "t": "adulto",
+   "avoid": [
+    "persona mayor",
+    "los grandes",
+    "mayor de edad (poza prawnymi)"
+   ],
+   "note": "do dziecka (grown-up): „un adulto”, „alguien mayor de tu familia”, „mamá, papá u otro adulto”; „persona mayor” = senior!"
+  },
+  "child": {
+   "t": "niño / niña",
+   "avoid": [
+    "crío",
+    "chaval",
+    "peque",
+    "chamaco",
+    "pibe",
+    "chico",
+    "niñ@",
+    "niñxs",
+    "niñes"
+   ],
+   "note": "l.mn. „niños” (męski generyczny OK); zakładka „Niños”; bez form inkluzywnych z @/x/e; „hijo/hija” gdy mowa o relacji"
+  },
+  "today": {
+   "t": "Hoy",
+   "avoid": [
+    "Hoy día",
+    "Resumen del día"
+   ],
+   "note": "zakładka i ekran główny"
+  },
+  "invite_code": {
+   "t": "código",
+   "avoid": [
+    "PIN",
+    "contraseña",
+    "clave"
+   ],
+   "note": "código de 6 dígitos albo código QR; clave = hasło w części LA"
+  },
+  "device": {
+   "t": "dispositivo",
+   "avoid": [
+    "móvil",
+    "celular",
+    "ordenador",
+    "computadora",
+    "aparato",
+    "device"
+   ],
+   "note": "do dziecka „teléfono” / „tableta”; móvil/celular/ordenador/computadora regionalne"
+  },
+  "profile": {
+   "t": "perfil",
+   "avoid": [
+    "cuenta (inny termin)"
+   ],
+   "note": "rodzaj męski"
+  },
+  "collection": {
+   "t": "colección",
+   "avoid": [
+    "colecta"
+   ],
+   "note": "„mi colección”"
+  },
+  "pass_late": {
+   "t": "aceptar",
+   "avoid": [
+    "aprobar",
+    "validar",
+    "contar",
+    "pasar"
+   ],
+   "note": "zgłoszenie po terminie: „Aceptar”, „Aceptar por {points} pts”, „¡Aceptada!”; CELOWO inne niż approve"
+  },
+  "template_list": {
+   "t": "Misiones (pestaña)",
+   "avoid": [
+    "menú",
+    "catálogo",
+    "plantillas (jako nazwa zakładki)"
+   ],
+   "note": "zakładka rodzica z szablonami misji"
+  },
+  "schedule": {
+   "t": "repetición",
+   "avoid": [
+    "serie",
+    "racha",
+    "calendario (jako główny termin)",
+    "horario"
+   ],
+   "note": "cykliczne przypisanie: „Dejar de repetir”, „repeticiones activas”, „Cambiar la repetición (desde mañana)”; NIE streak"
+  },
+  "shield": {
+   "t": "escudo",
+   "avoid": [
+    "protector (jako termin)",
+    "protección"
+   ],
+   "note": "„¡El escudo salvó tu racha!”"
+  }
+ },
+ "forbidden": [
+  "\\btareas?\\s+(del\\s+hogar|dom[eé]sticas?|de\\s+(la\\s+)?casa)\\b",
+  "\\bquehaceres?\\b",
+  "\\blabores?\\b",
+  "\\boficios?\\s+(de\\s+la\\s+casa|del\\s+hogar|dom[eé]sticos?)\\b",
+  "\\bhacer\\s+(los|tus|sus)\\s+oficios\\b",
+  "\\bfaenas?\\b",
+  "\\bobligaciones\\s+(dom[eé]sticas|del\\s+hogar|de\\s+(la\\s+)?casa)\\b",
+  "\\bdeberes\\b",
+  "\\btrabajos?\\s+dom[eé]sticos?\\b",
+  "\\bmandados?\\b",
+  "\\bvosotr[oa]s\\b",
+  "\\bpegatinas?\\b",
+  "\\bcalcoman[ií]as?\\b",
+  "\\bhuchas?\\b",
+  "\\bordenador(es)?\\b",
+  "\\bcog(er|e|es|en|é|í|iste|ió|imos|ido|ida)\\b",
+  "\\bniñ(@|x|e)s?(?!\\w)"
+ ]
+}

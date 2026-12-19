@@ -1,0 +1,92 @@
+{
+  "parent_settings_theme.hint": {
+    "verdict": "change",
+    "proposed": "Solo tú ves este tema, en todos los dispositivos donde inicies sesión.",
+    "reason": "Parent texts use “dispositivo” (card); not only phones."
+  },
+  "parent_today.reject_comment_placeholder": {
+    "verdict": "change",
+    "proposed": "p. ej., aún hay juguetes debajo de la cama",
+    "reason": "Lowercase after “p. ej.,” in a sentence; “bloques” is ambiguous."
+  },
+  "parent_settings.password_changed": {
+    "verdict": "change",
+    "proposed": "Contraseña cambiada. Tu sesión ya no está abierta en otros dispositivos.",
+    "reason": "“La sesión está cerrada” sounds stiff; parent texts say “dispositivo”."
+  },
+  "parent_settings.new_password_hint": {
+    "verdict": "change",
+    "proposed": "Al menos 8 caracteres. Se cerrará la sesión en tus otros dispositivos.",
+    "reason": "Consistent with “dispositivo” in parent texts."
+  },
+  "parent_settings.err_quiet_hours_same": {
+    "verdict": "change",
+    "proposed": "El inicio y el fin de las horas de silencio deben ser distintos.",
+    "reason": "Avoid “horas … a horas” repetition."
+  },
+  "parent_settings.has_phone": {
+    "verdict": "change",
+    "proposed": "Tiene teléfono propio",
+    "reason": "More natural; pairs with “No tiene teléfono”."
+  },
+  "parent_settings.move_button": {
+    "verdict": "change",
+    "proposed": "Pasar",
+    "reason": "Same verb as “Pasar a un teléfono nuevo”."
+  },
+  "parent_settings.delete_family_warning": {
+    "verdict": "change",
+    "proposed": "Eliminarás la familia “{family_name}” y todo lo que contiene: perfiles de los niños, misiones, puntos, stickers, premios, sobres propios y fotos, además de las cuentas de todos los adultos. <strong>Tu cuenta también se eliminará</strong> y ya no podrás iniciar sesión con este correo. Se cerrará la sesión en todos los dispositivos.",
+    "reason": "“dispositivos” consistent with other session texts."
+  },
+  "parent_rewards.cancel_refund_button": {
+    "verdict": "change",
+    "proposed": "Devolver puntos",
+    "reason": "“Reembolsar” suggests real money; the app only uses points."
+  },
+  "parent_rewards.pack_meta": {
+    "verdict": "change",
+    "proposed": "Imágenes: {count} · {license}{built_in}",
+    "reason": "“uds.” abbreviation reads clumsy; card: no dot abbreviations."
+  },
+  "parent_rewards.permanent_hint": {
+    "verdict": "change",
+    "proposed": "Se puede elegir muchas veces, p. ej., media hora de tableta por 100 pts.",
+    "reason": "Children “choose” family rewards (“¡Lo elijo!”), consistent with one_time_hint."
+  },
+  "parent_kid.err_bonus_reason": {
+    "verdict": "change",
+    "proposed": "Escribe el motivo de los puntos.",
+    "reason": "“por qué son los puntos” is awkward."
+  },
+  "parent_kid.shield_explainer": {
+    "verdict": "change",
+    "proposed": "Cada 7 días sin fallar se gana un escudo (máximo 2). Solo protege la racha: la misión sigue atrasada y ese día no cuenta para el sobre de stickers.",
+    "reason": "“gana” read as an imperative to the parent; impersonal is clear."
+  },
+  "child_shop.redeemed_one_parent": {
+    "verdict": "change",
+    "proposed": "¡Elegido! Mamá o papá ya lo sabe.",
+    "reason": "Simpler, warmer for a child than “tiene el aviso”."
+  },
+  "child_shop.redeemed_parents": {
+    "verdict": "change",
+    "proposed": "¡Elegido! Tus padres ya lo saben.",
+    "reason": "Simpler, warmer for a child."
+  },
+  "child_shop.replace_goal": {
+    "verdict": "change",
+    "proposed": "Será tu nueva meta en lugar de: {goal}.",
+    "reason": "Missing subject made the sentence unclear for a child."
+  },
+  "child_piggy.intro_text": {
+    "verdict": "change",
+    "proposed": "Elige un premio de tu familia o un sticker, avatar o marco de la tienda y ve metiendo puntos en la alcancía. Cuando los tengas todos, rompe la alcancía: ¡la meta será tuya y además ganarás <strong>un 10 % de puntos extra</strong>!",
+    "reason": "Mood mismatch (“Cuando juntes…, rompes”); “te llevas tu meta” is odd."
+  },
+  "child_profile.home_active": {
+    "verdict": "change",
+    "proposed": "Estás aquí",
+    "reason": "“Ahora aquí” is a calque; natural status line."
+  }
+}

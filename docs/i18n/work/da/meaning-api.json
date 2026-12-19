@@ -1,0 +1,74 @@
+{
+ "notify.digest_body_more": {
+  "decision": "use_naturalness",
+  "reason": "sens bevaret"
+ },
+ "api_err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "sens bevaret"
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "decision": "use_naturalness",
+  "reason": "sens bevaret"
+ },
+ "api_label.ledger_refund": {
+  "decision": "use_naturalness",
+  "reason": "refusion af belønning = point tilbage; ok"
+ },
+ "page_privacy.s2_table_header_2": {
+  "decision": "use_naturalness",
+  "reason": "sens bevaret"
+ },
+ "page_privacy.s3_item1": {
+  "decision": "fix",
+  "text": "Barnets profil oprettes og administreres af en forælder eller værge. Barnet bliver med via en engangs-QR-kode eller en 6-cifret engangskode fra en voksen; samtykke og opsyn ligger hos forælderen.",
+  "reason": "pl 'jednorazowym' gælder QR og 6 cifre; forslaget mister engangs på QR"
+ },
+ "page_privacy.s5_p1": {
+  "decision": "fix",
+  "text": "Vi sælger ikke data og deler dem ikke med andre virksomheder til markedsføring. Vi bruger kun leverandører der står for den tekniske drift af appen på vores vegne:",
+  "reason": "fjern tilføjet '(databehandlere)' – intet tilføjet ift. pl"
+ },
+ "page_privacy.s7_heading": {
+  "decision": "use_naturalness",
+  "reason": "sens bevaret"
+ },
+ "page_privacy.s7_p1": {
+  "decision": "use_naturalness",
+  "reason": "begge valg (overdrag+slet egen / slet hele familien), sti og e-mail bevaret"
+ },
+ "page_delete.html_title": {
+  "decision": "use_naturalness",
+  "reason": "sens bevaret"
+ },
+ "page_delete.in_app_p1": {
+  "decision": "fix",
+  "text": "<strong>Familiens administrator</strong> (den voksne der har oprettet familien, eller den som rollen er overdraget til): Hvis der er andre voksne i familien, så vælg <strong>Giv administratorrollen videre og slet kun min konto</strong>, og vælg den nye administrator; familien bliver. Du kan også vælge <strong>Slet hele familien</strong>. Hvis du er den eneste voksne, kan du kun slette hele familien. Rollen kan også overdrages uden at slette kontoen: <strong>Opsætning → Forældre og andre voksne → Giv administratorrollen videre</strong>.",
+  "reason": "Citerede knapper tjekket: Slet hele familien, Forældre og andre voksne, Giv administratorrollen videre, Opsætning = OK. Knappen 'Przekaż rolę administratora i usuń tylko moje konto' har ingen nøgle i source (uverificerbar); komma fjernet så etiketten svarer til pl"
+ },
+ "page_delete.what_deleted_item1": {
+  "decision": "use_naturalness",
+  "reason": "indhold og administrator-overdragelse bevaret"
+ },
+ "tester_email.header_tagline": {
+  "decision": "fix",
+  "text": "familiens udfordringer · version {version}",
+  "reason": "pl 'rodzinne misje' – samme som welcome.tagline"
+ },
+ "tester_email.kids_no_phone_body": {
+  "decision": "use_naturalness",
+  "reason": "sens bevaret; citeret knap 'Skift til barnets konto' matcher"
+ },
+ "tester_email.kids_no_phone_text": {
+  "decision": "use_naturalness",
+  "reason": "som body"
+ },
+ "tester_email.kids_own_phone_body": {
+  "decision": "use_naturalness",
+  "reason": "'på barnets telefon' = pl 'na nim'"
+ },
+ "tester_email.kids_own_phone_text": {
+  "decision": "use_naturalness",
+  "reason": "som body"
+ }
+}

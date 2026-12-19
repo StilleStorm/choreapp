@@ -1,0 +1,62 @@
+{
+ "notify.rejected_title": {
+  "verdict": "change",
+  "proposed": "Misión devuelta: {title}",
+  "reason": "“Para revisar” suena a que alguien más debe revisarla; “devuelta” es el término del glosario y es suave"
+ },
+ "api_err.points_too_high": {
+  "verdict": "change",
+  "proposed": "No puedes dar más puntos que los de la misión.",
+  "reason": "Falta sujeto; “No puede superar” suena incompleto"
+ },
+ "page_privacy.intro_summary": {
+  "verdict": "change",
+  "proposed": "<strong>En resumen:</strong> solo recopilamos lo necesario para que la app funcione en tu familia. Los niños no dan correo electrónico, contraseña ni su nombre real. No hay anuncios, analítica ni seguimiento. No vendemos datos ni los compartimos con nadie, salvo con las empresas que se encargan de la parte técnica de la app.",
+  "reason": "Artículos mezclados en la enumeración; “a nivel técnico” es un uso censurado por la RAE"
+ },
+ "page_privacy.s1_heading": {
+  "verdict": "change",
+  "proposed": "1. Responsable del tratamiento",
+  "reason": "Término RGPD, coherente con el párrafo siguiente"
+ },
+ "page_privacy.s2_p2": {
+  "verdict": "change",
+  "proposed": "El código QR para unirse lo lee el escáner de Google (Google ML Kit / servicios de Google Play) directamente en el teléfono; la app no tiene acceso a la cámara ni a tus fotos.",
+  "reason": "“sus fotos” es ambiguo (¿de la cámara?); “obtiene acceso” es rígido"
+ },
+ "page_privacy.s3_item1": {
+  "verdict": "change",
+  "proposed": "El perfil del niño o la niña lo crea y lo gestiona su madre, padre o tutor legal. El niño o la niña se une con un código QR de un solo uso o con un código de 6 dígitos que le da un adulto; el consentimiento y la supervisión corresponden a la madre, el padre o el tutor legal.",
+  "reason": "“con 6 dígitos” queda cojo; falta “código”"
+ },
+ "page_privacy.s5_p1": {
+  "verdict": "change",
+  "proposed": "No vendemos datos ni los cedemos a otras empresas con fines de marketing. Solo trabajamos con proveedores que se encargan, por encargo nuestro, de la parte técnica de la app:",
+  "reason": "“a nivel técnico” censurado por la RAE; orden más natural"
+ },
+ "page_privacy.s5_p3": {
+  "verdict": "change",
+  "proposed": "La conexión con el servidor está cifrada (HTTPS). Las fotos e imágenes solo son accesibles mediante enlaces firmados válidos durante 48 horas como máximo.",
+  "reason": "“direcciones firmadas” es opaco; “enlaces” es lo habitual"
+ },
+ "page_delete.what_deleted_item1": {
+  "verdict": "change",
+  "proposed": "<strong>Cuenta de un adulto:</strong> correo electrónico, hash de la contraseña, nombre, foto de perfil, sesiones, tokens de notificaciones, códigos de invitación y de cambio de contraseña. Las misiones que creó esa persona se quedan en la familia, sin sus datos, y pasan al administrador (al nuevo, si quien elimina su cuenta le cedió el rol).",
+  "reason": "El paréntesis original es enrevesado y difícil de seguir"
+ },
+ "tester_email.pending_review": {
+  "verdict": "change",
+  "proposed": "Google todavía está revisando esta versión. Ya puedes unirte a las pruebas; si Google Play indica que la app no está disponible, vuelve a intentarlo en unas horas.",
+  "reason": "“vuelve a mirar” suena traducido"
+ },
+ "tester_email.kids_no_phone_body": {
+  "verdict": "change",
+  "proposed": "Usa la app de Google Play en tu teléfono: en Ajustes, elige “Cambiar a cuenta infantil” y dale el teléfono. Para volver a tu cuenta de adulto, desbloquea el teléfono como siempre: con tu huella, PIN o patrón.",
+  "reason": "“igual que el teléfono” es una comparación rota; etiqueta citada sin cambios"
+ },
+ "tester_email.kids_no_phone_text": {
+  "verdict": "change",
+  "proposed": "Si tu hijo o hija no tiene teléfono propio: usa la app de Google Play en tu teléfono. En Ajustes, elige “Cambiar a cuenta infantil” y dale el teléfono. Para volver a tu cuenta de adulto, desbloquea el teléfono como siempre: con tu huella, PIN o patrón.",
+  "reason": "Igual que la versión HTML"
+ }
+}

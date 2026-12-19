@@ -1,0 +1,99 @@
+{
+ "parent_today.reject_button": {
+  "decision": "use_naturalness",
+  "reason": "'Godta inte' ersätter förbjudet 'neka', par med Godta; sens OK"
+ },
+ "parent_today.go_to_settings_button": {
+  "decision": "use_naturalness",
+  "reason": "matchar fliken Alternativ i texten ovan"
+ },
+ "parent_today.late_same_day_hint": {
+  "decision": "use_naturalness",
+  "reason": "villkor och följd bevarade"
+ },
+ "parent_today.less_button": {
+  "decision": "use_naturalness",
+  "reason": "'Za mniej' = godta för färre p; Färre p OK bredvid Godta"
+ },
+ "parent_task.stop_series_confirm": {
+  "decision": "use_naturalness",
+  "reason": "sens bevarad"
+ },
+ "parent_task.stop_button": {
+  "decision": "use_naturalness",
+  "reason": "samma handling (avsluta upprepning)"
+ },
+ "parent_task.end_series_yes_button": {
+  "decision": "use_naturalness",
+  "reason": "sens bevarad"
+ },
+ "parent_task_edit.assign_again_button": {
+  "decision": "use_naturalness",
+  "reason": "'Ge igen' betyder annat; NAT bevarar sens"
+ },
+ "parent_task_edit.template_link": {
+  "decision": "use_naturalness",
+  "reason": "sens bevarad"
+ },
+ "parent_settings.transfer_admin_warning": {
+  "decision": "use_naturalness",
+  "reason": "befogenheter bevarade (inställningar, vuxna, ta bort medlemmar)"
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "decision": "use_naturalness",
+  "reason": "'ta igen' var fel sens; NAT korrekt"
+ },
+ "parent_rewards.section_your_rewards": {
+  "decision": "use_naturalness",
+  "reason": "'od Was' = från familjen, sens OK"
+ },
+ "parent_rewards.one_time_used": {
+  "decision": "use_naturalness",
+  "reason": "sens bevarad"
+ },
+ "parent_rewards.one_time": {
+  "decision": "use_naturalness",
+  "reason": "sens bevarad"
+ },
+ "parent_rewards.kind_one_time": {
+  "decision": "use_naturalness",
+  "reason": "sens bevarad"
+ },
+ "parent_kid.shield_explainer": {
+  "decision": "fix",
+  "text": "Varje gång barnet klarar 7 dagar utan miss får det en sköld (högst 2). Den skyddar bara sviten: uppdraget räknas ändå som försenat, och dagen räknas inte mot klistermärkespaketet.",
+  "reason": "pl 'za każde 7 dni' = upprepad belöning; NAT 'klarar 7 dagar i rad' kunde läsas som engångs och lägger till 'i rad'"
+ },
+ "child_points.shield_rule": {
+  "decision": "fix",
+  "text": "Varje gång du klarar {days} utan miss får du en sköld (högst {max}). Om något går snett räddar skölden din svit, men den dagen tar dig inte närmare paketet.",
+  "reason": "'För varje {days}' ogrammatiskt, men NAT tappar 'för varje' (upprepning); {days} behålls"
+ },
+ "child_album.filter_owned": {
+  "decision": "use_naturalness",
+  "reason": "'Mam' = de jag har; 'Mina' OK"
+ },
+ "child_piggy.inside": {
+  "decision": "use_naturalness",
+  "reason": "samma sens, enhetlig term"
+ },
+ "parent_tasks_new.save_only_button": {
+  "decision": "fix",
+  "text": "Spara bara under Uppdrag",
+  "reason": "pl 'zapisz w menu' (mallen sparas i listan); 'till senare' är något annat och passar inte saved_info"
+ },
+ "child_shop.owned": {
+  "decision": "fix",
+  "text": "Du har ✓",
+  "reason": "pl 'Masz ✓'; 'Din' har fel genus mot ett klistermärke och tappar 'har'"
+ },
+ "child_profile.remove_home": {
+  "decision": "fix",
+  "text": "Ta bort hemmet från appen",
+  "reason": "pl 'z telefonu': bara borttagning från telefonen, inte radering av data; 'Ta bort det här hemmet' kan läsas som radering (max 28)"
+ },
+ "child_shop.tab_stickers": {
+  "decision": "dispute",
+  "reason": "'Klistrisar' avviker från glosariet (klistermärke); 'Klistermärken' = 13 > max 12; arbitern väljer term/bredd"
+ }
+}

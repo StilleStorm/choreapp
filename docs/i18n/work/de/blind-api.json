@@ -1,0 +1,941 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "Du hast {count} Benachrichtigung",
+   "other": "Du hast {count} Benachrichtigungen"
+  },
+  "who": "both",
+  "where": "Push notification title: morning digest of notifications held back during quiet hours",
+  "vars": [
+   "count"
+  ]
+ },
+ "notify.digest_body_more": {
+  "text": "{titles} und mehr",
+  "who": "both",
+  "where": "Push notification body of the digest when more than 3 notifications were held back (with 3 or fewer the body is just the titles)",
+  "vars": [
+   "titles"
+  ]
+ },
+ "notify.task_new_title": {
+  "text": "Neue Mission",
+  "who": "child",
+  "where": "Push notification title: a parent added a mission for the child; body = mission title"
+ },
+ "notify.report_title": {
+  "text": "{name}: geschafft!",
+  "who": "parent",
+  "where": "Push notification title to parents: a child reported a mission as done",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.report_body": {
+  "text": "{title}. Prüfen und bestätigen.",
+  "who": "parent",
+  "where": "Push notification body to parents: submission waiting for approval",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.approved_title": {
+  "text": "Bestätigt! +{points} Pkt.",
+  "who": "child",
+  "where": "Push notification title to the child: a parent approved the mission",
+  "vars": [
+   "points"
+  ]
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · du hast einen neuen Sticker!",
+  "who": "child",
+  "where": "Push notification body after approval when the child got a sticker; without a sticker the body is just the mission title",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_title": {
+  "text": "Noch mal versuchen: {title}",
+  "who": "child",
+  "where": "Push notification title to the child: a parent sent the submission back",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_body_default": {
+  "text": "Deine Eltern möchten, dass du das noch einmal machst.",
+  "who": "child",
+  "where": "Push notification body on rejection when the parent wrote no comment (otherwise the body is the parent's comment)"
+ },
+ "notify.reward_title": {
+  "text": "{name} wählt eine Belohnung",
+  "who": "parent",
+  "where": "Push notification title to parents: a child chose a reward",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} Pkt.). Markiere die Belohnung, wenn du sie übergeben hast.",
+  "who": "parent",
+  "where": "Push notification body to parents: reward waiting to be handed over",
+  "vars": [
+   "reward",
+   "cost"
+  ]
+ },
+ "notify.bonus_title": {
+  "text": "Bonus! +{amount} Pkt.",
+  "who": "child",
+  "where": "Push notification title to the child: a parent gave bonus points",
+  "vars": [
+   "amount"
+  ]
+ },
+ "notify.bonus_body": {
+  "text": "Für: {reason}",
+  "who": "child",
+  "where": "Push notification body of the bonus",
+  "vars": [
+   "reason"
+  ]
+ },
+ "notify.reminder_title": {
+  "text": "Deine Missionen für heute",
+  "who": "child",
+  "where": "Push notification title: daily reminder about unfinished missions (at the family's reminder time)"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Nur noch eine Mission. Du schaffst das!",
+   "other": "Noch {count} Missionen. Du schaffst das!"
+  },
+  "who": "child",
+  "where": "Push notification body of the daily reminder",
+  "vars": [
+   "count"
+  ]
+ },
+ "api_err.date_in_past": {
+  "text": "Für einen vergangenen Tag kannst du keine Mission hinzufügen. Füge sie für heute hinzu.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code date_in_past) when adding a mission with a past date"
+ },
+ "api_err.task_has_history": {
+  "text": "Diese Mission wurde schon geschafft und lässt sich nicht mehr ändern. Aktualisiere die App, um sie noch mal zu vergeben.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code task_has_history) when editing a mission that already has completions (relevant to older app versions)"
+ },
+ "api_err.invite_invalid": {
+  "text": "Der Code funktioniert nicht – vielleicht ist er abgelaufen. Bitte deine Eltern um einen neuen Code und versuch es noch mal.",
+  "who": "child",
+  "where": "Error message (HTTP 404, code invite_invalid) when checking/using an invitation code (QR or 6 digits)"
+ },
+ "api_err.invite_expired": {
+  "text": "Dieser Code ist abgelaufen oder wurde schon benutzt – bitte deine Eltern um einen neuen.",
+  "who": "child",
+  "where": "Error message (HTTP 410, code invite_expired): the invitation code expired or was already used"
+ },
+ "api_err.points_too_high": {
+  "text": "Höchstens so viele Punkte, wie die Mission wert ist.",
+  "who": "parent",
+  "where": "Error message (HTTP 400, code points_too_high): accepting for fewer points with more points than the mission is worth"
+ },
+ "api_err.feature_disabled": {
+  "text": "Eigene Sticker-Päckchen sind in der kostenlosen Version ausgeschaltet. Früher hinzugefügte Päckchen funktionieren weiter.",
+  "who": "parent",
+  "where": "Error message (HTTP 403, code feature_disabled) when trying to add a custom pack/sticker image while the feature is turned off"
+ },
+ "api_err.move_to_today": {
+  "text": "Um eine verspätete Mission anzurechnen, verschiebe sie auf heute.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today) when approving/accepting a mission from a past day"
+ },
+ "api_err.move_to_today_future": {
+  "text": "Um diese Mission anzurechnen, verschiebe sie auf heute.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today_future) when a parent marks done a mission scheduled for a future day"
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Code zum Ändern deines Passworts",
+  "who": "parent",
+  "where": "Password reset email, subject line",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.intro": {
+  "text": "Jemand möchte das Passwort für ein Konto in der App „{app_name}“ ändern (Missionen und Belohnungen für die Familie).",
+  "who": "parent",
+  "where": "Password reset email, first paragraph (text and HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.code_line": {
+  "text": "Dein Code: {code}",
+  "who": "parent",
+  "where": "Password reset email, line with the code (in HTML the code is bold and enlarged)",
+  "vars": [
+   "code"
+  ]
+ },
+ "email_reset.validity": {
+  "text": "Der Code ist 15 Minuten gültig.",
+  "who": "parent",
+  "where": "Password reset email, paragraph about how long the code is valid"
+ },
+ "email_reset.not_you": {
+  "text": "Wenn du das nicht warst, ignoriere diese Nachricht einfach.",
+  "who": "parent",
+  "where": "Password reset email, security paragraph"
+ },
+ "email_reset.reply_footer": {
+  "text": "Antworten auf diese E-Mail gehen direkt an das Studio hinter der App „{app_name}“.",
+  "who": "parent",
+  "where": "Password reset email, footer (grey and smaller in HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "api_label.ledger_bonus": {
+  "text": "Bonus von den Eltern: {note}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: bonus from a parent",
+  "vars": [
+   "note"
+  ]
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Mission",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points for a mission when it has no title (normally the mission title is shown)"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Bonus: alle Sticker gesammelt",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a sticker when the child already has them all"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Bonus für die Serie",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a streak pack"
+ },
+ "api_label.ledger_shop": {
+  "text": "Shop: {item}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: purchase in the shop",
+  "vars": [
+   "item"
+  ]
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "Artikel",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: fallback item name in the shop purchase entry when the item has no name"
+ },
+ "api_label.ledger_reward": {
+  "text": "Belohnung: {reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: chosen reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "Ins Sparschwein",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: deposit into the piggy bank"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "Aus dem Sparschwein",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: withdrawal from the piggy bank"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Sparbonus",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: piggy bank bonus"
+ },
+ "api_label.ledger_refund": {
+  "text": "Punkte zurück: {reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: refund of points for a cancelled reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Symbole für Missionen und Belohnungen (eingebaut)",
+  "who": "parent",
+  "where": "Licences screen: name of the built-in icon pack (first item of the list from GET /licenses)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, MIT-Lizenz",
+  "who": "parent",
+  "where": "Licences screen: attribution of the built-in pack"
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}",
+  "who": "public",
+  "where": "Privacy policy and account deletion pages: browser tab title (<title>)",
+  "vars": [
+   "title",
+   "app_name"
+  ]
+ },
+ "page_privacy.html_title": {
+  "text": "Datenschutzerklärung",
+  "who": "public",
+  "where": "Privacy policy page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_privacy.title": {
+  "text": "Datenschutzerklärung der App „{app_name}“",
+  "who": "public",
+  "where": "Privacy policy page: H1 heading of the page"
+ },
+ "page_privacy.updated": {
+  "text": "Stand: {updated_date}",
+  "who": "public",
+  "where": "Privacy policy page: grey subtitle under the H1",
+  "vars": [
+   "updated_date"
+  ]
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>Kurz gesagt:</strong> Wir erheben nur, was nötig ist, damit die App in der Familie funktioniert. Kinder geben keine E-Mail-Adresse, kein Passwort und keinen echten Namen an. Es gibt keine Werbung, keine Analyse-Tools und kein Tracking. Wir verkaufen keine Daten und geben sie an niemanden weiter – außer an Unternehmen, die die App technisch betreiben.",
+  "who": "public",
+  "where": "Privacy policy page: summary paragraph in a highlighted box"
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Wer für die Daten verantwortlich ist",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s1_p1": {
+  "text": "Verantwortlicher ist {controller}. Kontakt für alle Fragen rund um deine Daten: <a href=\"mailto:{contact_email}\">{contact_email}</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email",
+   "controller"
+  ]
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. Welche Daten wir erheben und wozu",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Daten",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 1"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "Von wem",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 2"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Wozu",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 3"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "E-Mail-Adresse und Passwort (wir speichern nur einen PBKDF2-Hash des Passworts, nie das Passwort selbst)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'data'"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "Erwachsene",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'whose'"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "Anmeldung, Zurücksetzen eines vergessenen Passworts",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'purpose'"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Name der erwachsenen Person, Name der Familie",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'data'"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "Erwachsene",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'whose'"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "Anzeige in der App für die Familienmitglieder",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'purpose'"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Name des Kindes, der in der App gewählt wird (darf ein Spitzname sein; wir bitten darum, keinen Nachnamen einzugeben)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'data'"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "Kinder",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'whose'"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "Anzeige in der App für die Familienmitglieder",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'purpose'"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Profilfoto (freiwillig, wird auf dem Handy auf 256 Pixel verkleinert)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'data'"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "nur Erwachsene",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'whose'"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "Profilbild, für die Familie sichtbar",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'purpose'"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Gewählter Avatar und Rahmen (fertige Bilder aus der App)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'data'"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "alle",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'whose'"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "Profilbild, für die Familie sichtbar",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'purpose'"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Missionen, Meldungen, dass sie geschafft wurden, Bestätigungen, Kommentare der Eltern, Punkte, Sticker, Belohnungen und deren Übergabe",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'data'"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "Familie",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'whose'"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "Betrieb der App",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'purpose'"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Bilder, die Eltern zu eigenen Sticker-Päckchen hinzufügen",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'data'"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "Erwachsene",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'whose'"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "Sticker und Belohnungen in der Familie",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'purpose'"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Einstellungen: Zeitzone, Ruhezeiten, Uhrzeit der Erinnerung, Aussehen der App",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'data'"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "Familie",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'whose'"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "Betrieb der App",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'purpose'"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Token für Push-Benachrichtigungen (Firebase Cloud Messaging) und Versionsnummer der App",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'data'"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "alle",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'whose'"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "Versand von Benachrichtigungen zu Missionen und Belohnungen",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'purpose'"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Sitzungskennung (zufällig; wir speichern nur ihren Hash)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'data'"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "alle",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'whose'"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "angemeldet bleiben",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'purpose'"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "IP-Adresse",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'data'"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "alle",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'whose'"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "Schutz vor dem Erraten von Passwörtern und Codes (Zähler der Versuche werden nach 15–60 Minuten gelöscht) sowie technische Server-Logs (einige Tage)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'purpose'"
+ },
+ "page_privacy.s2_p1": {
+  "text": "Wir erheben keinen Standort, keine Kontakte, keine Telefonnummer, keine Werbe-ID und keine Daten über die Nutzung anderer Apps. Die App enthält keine Werbung und keine Analyse-Tools.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s2_p2": {
+  "text": "Den QR-Code zum Beitreten liest der Scanner von Google (Google ML Kit / Google-Play-Dienste) direkt auf dem Handy; die App erhält keinen Zugriff auf die Kamera oder deren Bilder.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Kinder",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s3_item1": {
+  "text": "Das Profil eines Kindes legt ein Elternteil oder eine erziehungsberechtigte Person an und verwaltet es. Das Kind tritt mit einem einmaligen QR-Code oder 6 Ziffern bei, die es von einer erwachsenen Person bekommt; Einwilligung und Aufsicht liegen bei den Eltern.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item2": {
+  "text": "Von Kindern erheben wir keine E-Mail-Adresse, kein Passwort, keinen Nachnamen, kein Geburtsdatum und keinen Standort. Das Kind wählt nur einen Namen (darf ein Spitzname sein) sowie einen Avatar und einen Rahmen aus fertigen Bildern in der App. Kinder können keine Fotos hinzufügen.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item3": {
+  "text": "Die Daten eines Kindes sieht nur seine Familie in der App. Sie sind nicht öffentlich und gehen an niemanden sonst.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item4": {
+  "text": "Ein Elternteil kann jederzeit den Namen des Kindes ändern oder sein Profil mit allen Daten löschen (Optionen → Kind → Aus der Familie nehmen).",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Rechtsgrundlage (DSGVO)",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Erfüllung eines Vertrags, also die Bereitstellung des Dienstes, den du nutzt (Art. 6 Abs. 1 lit. b DSGVO): Konto, Familie, Missionen, Benachrichtigungen.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item2": {
+  "text": "Berechtigte Interessen (Art. 6 Abs. 1 lit. f DSGVO): Sicherheit, Schutz vor Missbrauch, technische Logs.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item3": {
+  "text": "Die Daten eines Kindes verarbeiten wir auf Wunsch und unter Aufsicht des Elternteils oder der erziehungsberechtigten Person, die sein Profil anlegt.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Wo die Daten liegen und wer sie verarbeitet",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s5_p1": {
+  "text": "Wir verkaufen keine Daten und geben sie nicht zu Werbezwecken an andere Unternehmen weiter. Wir nutzen nur Dienstleister, die die App in unserem Auftrag technisch betreiben:",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: App-Server, Datenbank und Dateien (Cloudflare Workers, D1, R2). Datenbank und Dateien werden in Europa gespeichert (Region Westeuropa). Cloudflare versendet auch die E-Mails mit dem Code zum Ändern des Passworts (Cloudflare Email Sending).",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: Zustellung von Push-Benachrichtigungen aufs Handy. Eine Benachrichtigung enthält einen kurzen Text, z. B. den Titel einer Mission und den Namen einer Person.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit / Google-Play-Dienste</strong>: QR-Code-Scanner, der auf dem Handy läuft.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_p2": {
+  "text": "Verarbeitet ein Dienstleister Daten außerhalb des Europäischen Wirtschaftsraums, geschieht das auf der Grundlage von Standardvertragsklauseln oder eines Angemessenheitsbeschlusses der Europäischen Kommission.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_p3": {
+  "text": "Die Verbindung zum Server ist verschlüsselt (HTTPS). Fotos und Bilder sind nur über signierte Adressen abrufbar, die höchstens 48 Stunden gültig sind.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. Wie lange wir Daten speichern",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Konto- und Familiendaten: solange das Konto besteht. Wird das Konto oder die Familie gelöscht, werden die Daten sofort gelöscht, einschließlich der Fotos.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item2": {
+  "text": "Einladungscodes und Codes zum Ändern des Passworts: 15 Minuten gültig, danach unbrauchbar.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item3": {
+  "text": "Zähler für Anmeldeversuche (mit IP-Adresse oder E-Mail-Adresse): 15 Minuten bis 1 Stunde.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item4": {
+  "text": "Technische Server-Logs bei Cloudflare: einige Tage.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item5": {
+  "text": "Tokens für Benachrichtigungen: bis zur Abmeldung, bis zur Löschung des Kontos oder bis Google den Token ungültig macht.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Konto löschen",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s7_p1": {
+  "text": "Du kannst dein Konto in der App löschen: Optionen → Konto → Konto löschen. Der Admin der Familie kann vorher die Admin-Rolle an eine andere erwachsene Person übergeben und nur das eigene Konto löschen oder die ganze Familie mit allen Daten löschen. Du kannst uns auch von der E-Mail-Adresse deines Kontos an <a href=\"mailto:{contact_email}\">{contact_email}</a> schreiben. Details: <a href=\"/delete-account\">So löschst du dein Konto</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Deine Rechte",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s8_p1": {
+  "text": "Du hast das Recht auf Auskunft über deine Daten, auf Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit sowie das Recht auf Widerspruch. Für ein Kind übt ein Elternteil oder eine erziehungsberechtigte Person diese Rechte in seinem Namen aus. Die meisten Änderungen kannst du selbst in der App vornehmen; in allen anderen Fällen schreib an <a href=\"mailto:{contact_email}\">{contact_email}</a>, wir antworten innerhalb von 30 Tagen.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_p2": {
+  "text": "Du hast außerdem das Recht, Beschwerde bei der polnischen Aufsichtsbehörde einzulegen, dem Präsidenten des Amtes für den Schutz personenbezogener Daten (Prezes Urzędu Ochrony Danych Osobowych, UODO), ul. Stawki 2, 00-193 Warszawa, Polen, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Änderungen",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s9_p1": {
+  "text": "Über wichtige Änderungen dieser Datenschutzerklärung informieren wir in der App. Das Datum der letzten Änderung steht oben auf der Seite.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_delete.html_title": {
+  "text": "Konto löschen",
+  "who": "public",
+  "where": "Account deletion page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_delete.title": {
+  "text": "So löschst du dein Konto in der App „{app_name}“",
+  "who": "public",
+  "where": "Account deletion page: H1 heading of the page"
+ },
+ "page_delete.subtitle": {
+  "text": "App „{app_name}“, {controller}",
+  "who": "public",
+  "where": "Account deletion page: grey subtitle under the H1",
+  "vars": [
+   "controller"
+  ]
+ },
+ "page_delete.in_app_heading": {
+  "text": "In der App (sofort)",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Melde dich als erwachsene Person an.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item2": {
+  "text": "Öffne <strong>Optionen</strong> und scrolle zum Bereich <strong>Konto</strong>.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item3": {
+  "text": "Tippe auf <strong>Konto löschen</strong>.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item4": {
+  "text": "Gib dein Passwort ein und bestätige.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Admin der Familie</strong> (die erwachsene Person, die die Familie angelegt hat, oder die Person, an die diese Rolle übergeben wurde): Gibt es weitere Erwachsene in der Familie, wähle <strong>Admin-Rolle übergeben und nur mein Konto löschen</strong> und bestimme den neuen Admin; die Familie bleibt bestehen. Du kannst auch <strong>Ganze Familie löschen</strong> wählen. Bist du die einzige erwachsene Person, kannst du nur die ganze Familie löschen. Die Rolle lässt sich auch übergeben, ohne das Konto zu löschen: <strong>Optionen → Eltern und weitere Erwachsene → Admin-Rolle übergeben</strong>.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.in_app_p2": {
+  "text": "Das Profil eines Kindes löscht der Admin der Familie: <strong>Optionen → auf das Kind tippen → Aus der Familie nehmen</strong>. Kinder haben kein eigenes Konto mit E-Mail-Adresse.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.by_email_heading": {
+  "text": "Per E-Mail (bis zu 30 Tage)",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "Wenn du keinen Zugriff auf die App hast, schreib von der E-Mail-Adresse, mit der du dich anmeldest, an <a href=\"mailto:{contact_email}?subject=Konto%20l%C3%B6schen\">{contact_email}</a> und bitte darum, dein Konto zu löschen (oder die ganze Familie, wenn du ihr Admin bist). Wir löschen die Daten innerhalb von 30 Tagen und bestätigen das per E-Mail.",
+  "who": "public",
+  "where": "Account deletion page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "Was gelöscht wird",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>Konto einer erwachsenen Person:</strong> E-Mail-Adresse, Passwort-Hash, Name, Profilfoto, Sitzungen, Tokens für Benachrichtigungen, Einladungscodes und Codes zum Ändern des Passworts. Missionen, die diese Person angelegt hat, bleiben in der Familie (dem Admin zugeordnet – auch einem neuen, falls die löschende Person die Rolle übergeben hat), ohne ihre Daten.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Ganze Familie (Admin):</strong> alle Mitglieder und ihre Daten, Missionen, Meldungen, Punkte, Sticker, Belohnungen, eigene Sticker-Päckchen, alle Fotos und Bilder, Einstellungen der Familie.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Profil eines Kindes:</strong> Name, Avatar und Rahmen, Punkte, Sticker, Verlauf von Missionen und Belohnungen, Sitzungen und Tokens für Benachrichtigungen.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "Das Löschen in der App geschieht sofort und ist endgültig. Wir bewahren keine Kopien gelöschter Daten auf. Kurzlebige technische Server-Logs (IP-Adresse, Zeitpunkt der Anfrage) verschwinden nach einigen Tagen von selbst.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Datenschutzerklärung</a>",
+  "who": "public",
+  "where": "Account deletion page: link to the privacy policy at the end of the page"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Konto löschen",
+  "who": "public",
+  "where": "Account deletion page: default email subject in the mailto link (URL-encoded)"
+ },
+ "tester_email.subject": {
+  "text": "Neue Version der App „{app_name}“ ({version}) ist da!",
+  "who": "public",
+  "where": "Email to testers (Google Play): subject line",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.header_tagline": {
+  "text": "für die Familie · Version {version}",
+  "who": "public",
+  "max": 40,
+  "where": "Email to testers (Google Play): HTML header, caption under the app name (small font)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.greeting": {
+  "text": "Hallo!",
+  "who": "public",
+  "where": "Email to testers (Google Play): greeting (HTML and text)"
+ },
+ "tester_email.intro_html": {
+  "text": "Es gibt eine neue Version der App „{app_name}“. Danke, dass ihr sie mit uns testet!",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (HTML)"
+ },
+ "tester_email.intro_text": {
+  "text": "Es gibt eine neue Version der App „{app_name}“ ({version}). Danke, dass ihr sie mit uns testet!",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (text version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.whats_new_heading": {
+  "text": "Was ist neu",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the box listing what is new (with a colon in the text version); list items are release notes from a file"
+ },
+ "tester_email.parents_heading": {
+  "text": "Für Eltern",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for parents (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "Noch nicht beim Test dabei?",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Meldet euch an und installiert die App über Google Play – mit demselben Google-Konto, an das diese E-Mail gegangen ist.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who have not joined yet (HTML)"
+ },
+ "tester_email.parents_join_text": {
+  "text": "Noch nicht beim Test dabei? Hier könnt ihr euch anmelden (mit demselben Google-Konto, an das diese E-Mail gegangen ist):",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the opt-in link (text version; the link is on the next line)"
+ },
+ "tester_email.join_button": {
+  "text": "Beim Test mitmachen",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): orange button, the Google Play opt-in link"
+ },
+ "tester_email.pending_review": {
+  "text": "Google prüft diese Version noch. Ihr könnt dem Test schon jetzt beitreten. Falls Google Play anzeigt, dass die App nicht verfügbar ist, schaut in ein paar Stunden noch mal vorbei.",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note under the button, only when the version is awaiting review (PENDING_REVIEW=1)"
+ },
+ "tester_email.parents_already_heading": {
+  "text": "Schon dabei?",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Aktualisiert die App über Google Play.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who already joined (HTML)"
+ },
+ "tester_email.parents_update_text": {
+  "text": "Schon dabei? Aktualisiert die App über Google Play:",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the store link (text version)"
+ },
+ "tester_email.store_button": {
+  "text": "In Google Play öffnen",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the app's Google Play page"
+ },
+ "tester_email.kids_heading": {
+  "text": "Für Kinder",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for children (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play lässt Kinder (Google-Konten von Minderjährigen) nicht an Tests teilnehmen. Während der Testphase kann euer Kind die App „{app_name}“ auf eine von zwei Arten nutzen:",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph of the children's section (HTML and text)"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Das Kind hat kein eigenes Handy",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Nutzt die App aus Google Play auf dem Handy eines Elternteils: Wählt in den Optionen „Zum Konto des Kindes wechseln“ und gebt dem Kind das Handy. Zurück zum Elternkonto geht es mit Fingerabdruck, PIN oder Muster – genau wie beim Entsperren des Handys.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Das Kind hat kein eigenes Handy: Nutzt die App aus Google Play auf dem Handy eines Elternteils. Wählt in den Optionen „Zum Konto des Kindes wechseln“ und gebt dem Kind das Handy. Zurück zum Elternkonto geht es mit Fingerabdruck, PIN oder Muster – genau wie beim Entsperren des Handys.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph (text version)"
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Das Kind hat ein eigenes Handy",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Installiert die App darauf über diesen Link. Android fragt nach der Erlaubnis, Apps von außerhalb von Google Play zu installieren; weitere Versionen lädt die App danach selbst herunter.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child with their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Das Kind hat ein eigenes Handy: Installiert die App darauf über diesen Link (Android fragt nach der Erlaubnis, Apps von außerhalb von Google Play zu installieren; weitere Versionen lädt die App selbst herunter):",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the APK link (text version)"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Aufs Kinderhandy laden",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the APK file"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "Nach dem offiziellen Start gibt es die App „{app_name}“ bei Google Play auch für Kinderhandys.",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note at the end of the children's section (HTML and text)"
+ },
+ "tester_email.feedback_html": {
+  "text": "Klappt etwas nicht oder habt ihr eine Idee? Antwortet auf diese E-Mail – wir lesen alles.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (HTML)"
+ },
+ "tester_email.feedback_text": {
+  "text": "Klappt etwas nicht oder habt ihr eine Idee? Antwortet einfach auf diese E-Mail.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (text version)"
+ },
+ "tester_email.signoff": {
+  "text": "Liebe Grüße an die ganze Familie!",
+  "who": "public",
+  "where": "Email to testers (Google Play): farewell line before the studio signature (HTML and text)"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "Ihr steht auf der Testerliste der App „{app_name}“. Ihr wollt nicht mehr testen? Antwortet einfach mit „abmelden“.",
+  "who": "public",
+  "where": "Email to testers (Google Play): footer (small grey font, HTML only)"
+ }
+}

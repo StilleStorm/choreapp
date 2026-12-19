@@ -1,0 +1,52 @@
+{
+ "parent_today.less_question": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "parent_task.active_series_heading": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "parent_task.apply_to_series_question": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "parent_settings.transfer_admin_button": {
+  "decision": "use_naturalness",
+  "reason": "propozycja trafniejsza: pl = przekaż ROLĘ (wersja tłumacza 'przekaż administratora' = osobę)"
+ },
+ "parent_settings.support_sub": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "parent_settings.others_edit_by_admin": {
+  "decision": "use_naturalness",
+  "reason": "ta sama zasada uprawnień (admin zmienia profile innych dorosłych); 'だけ' wynika z pl"
+ },
+ "parent_settings.transfer_admin_warning": {
+  "decision": "use_naturalness",
+  "reason": "sens zgodny z pl"
+ },
+ "parent_settings.type_family_name_label": {
+  "decision": "use_naturalness",
+  "reason": "pole potwierdzenia usunięcia rodziny; 確認のため zgodne z kontekstem, zmienna zachowana"
+ },
+ "parent_rewards.delivered_button": {
+  "decision": "use_naturalness",
+  "reason": "przycisk oznaczający wydanie, zgodne z toastem/statusem 渡し済み"
+ },
+ "parent_today.reject_button": {
+  "decision": "fix",
+  "text": "やり直し",
+  "reason": "Przycisk 'Odrzuć' otwiera ten sam panel 'Do poprawki' (openReject → reject_sheet_title = やり直し, toast 'Wróciło do poprawki'). Wersja 受け付けない sugerowała brak odesłania i kłóciła się z panelem; glosariusz reject = やり直し."
+ },
+ "parent_today.less_sheet_title": {
+  "decision": "fix",
+  "text": "減らして受け付ける",
+  "reason": "pl 'Zalicz za mniej' – oryginał ma zaliczenie (受け付ける) i mniej punktów; tłumacz zgubił 'zalicz'. W=10 ≤ 12."
+ }
+}

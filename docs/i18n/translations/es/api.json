@@ -1,0 +1,508 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "Tienes {count} notificación",
+   "many": "Tienes {count} notificaciones",
+   "other": "Tienes {count} notificaciones"
+  }
+ },
+ "notify.digest_body_more": {
+  "text": "{titles} y más"
+ },
+ "notify.task_new_title": {
+  "text": "Misión nueva"
+ },
+ "notify.report_title": {
+  "text": "{name}: ¡lo hice!"
+ },
+ "notify.report_body": {
+  "text": "{title}. Revísala y apruébala."
+ },
+ "notify.approved_title": {
+  "text": "¡Aprobada! +{points} pts"
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · ¡tienes un sticker nuevo!"
+ },
+ "notify.rejected_title": {
+  "text": "Misión devuelta: {title}"
+ },
+ "notify.rejected_body_default": {
+  "text": "Mamá o papá te pide que lo intentes otra vez."
+ },
+ "notify.reward_title": {
+  "text": "{name} elige un premio"
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} pts). Márcalo cuando lo entregues."
+ },
+ "notify.bonus_title": {
+  "text": "¡Puntos extra! +{amount} pts"
+ },
+ "notify.bonus_body": {
+  "text": "Por: {reason}"
+ },
+ "notify.reminder_title": {
+  "text": "Misiones de hoy"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Te queda una misión. ¡Tú puedes!",
+   "many": "Te quedan {count} misiones. ¡Tú puedes!",
+   "other": "Te quedan {count} misiones. ¡Tú puedes!"
+  }
+ },
+ "api_err.date_in_past": {
+  "text": "No se puede añadir una misión en un día pasado. Añádela para hoy."
+ },
+ "api_err.task_has_history": {
+  "text": "Esta misión ya está completada, así que no se puede cambiar. Actualiza la app para asignarla otra vez."
+ },
+ "api_err.invite_invalid": {
+  "text": "El código no funciona, quizá caducó. Pide uno nuevo a mamá o papá y vuelve a intentarlo."
+ },
+ "api_err.invite_expired": {
+  "text": "Este código caducó o ya se usó. Pide uno nuevo a mamá o papá."
+ },
+ "api_err.points_too_high": {
+  "text": "No puedes dar más puntos que los de la misión."
+ },
+ "api_err.feature_disabled": {
+  "text": "Los sobres de stickers propios no están disponibles en la versión gratuita. Los sobres que ya añadiste siguen funcionando."
+ },
+ "api_err.move_to_today": {
+  "text": "Para aceptar una misión atrasada, pásala a hoy."
+ },
+ "api_err.move_to_today_future": {
+  "text": "Para aceptar esta misión, pásala a hoy."
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Código para cambiar la contraseña"
+ },
+ "email_reset.intro": {
+  "text": "Alguien pidió cambiar la contraseña de una cuenta en la app {app_name} (misiones y premios en familia)."
+ },
+ "email_reset.code_line": {
+  "text": "Tu código: {code}"
+ },
+ "email_reset.validity": {
+  "text": "El código es válido durante 15 minutos."
+ },
+ "email_reset.not_you": {
+  "text": "Si no fuiste tú, ignora este mensaje."
+ },
+ "email_reset.reply_footer": {
+  "text": "Las respuestas a este correo llegan al autor de la app {app_name}."
+ },
+ "api_label.ledger_bonus": {
+  "text": "Puntos extra de un adulto: {note}"
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Misión"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Puntos extra: ya tienes todos los stickers"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Puntos extra por tu racha"
+ },
+ "api_label.ledger_shop": {
+  "text": "Tienda: {item}"
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "artículo"
+ },
+ "api_label.ledger_reward": {
+  "text": "Premio: {reward}"
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "A la alcancía"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "De la alcancía"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Extra por ahorrar"
+ },
+ "api_label.ledger_refund": {
+  "text": "Devolución: {reward}"
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Iconos de misiones y premios (incluidos)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, licencia MIT"
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}"
+ },
+ "page_privacy.html_title": {
+  "text": "Política de privacidad"
+ },
+ "page_privacy.title": {
+  "text": "Política de privacidad de la app {app_name}"
+ },
+ "page_privacy.updated": {
+  "text": "Última actualización: {updated_date}"
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>En resumen:</strong> solo recopilamos lo necesario para que la app funcione en tu familia. Los niños no dan correo electrónico, contraseña ni su nombre real. No hay anuncios, analítica ni seguimiento. No vendemos datos ni los compartimos con nadie, salvo con las empresas que se encargan de la parte técnica de la app."
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Responsable del tratamiento"
+ },
+ "page_privacy.s1_p1": {
+  "text": "El responsable del tratamiento es {controller}. Para cualquier asunto relacionado con los datos, escribe a <a href=\"mailto:{contact_email}\">{contact_email}</a>."
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. Qué datos recopilamos y para qué"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Datos"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "De quién"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Para qué"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "Correo electrónico y contraseña (solo guardamos un hash PBKDF2 de la contraseña, nunca la contraseña en sí)"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "adultos"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "inicio de sesión, cambio de una contraseña olvidada"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Nombre del adulto, nombre de la familia"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "adultos"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "mostrarlos en la app a los miembros de la familia"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Nombre del niño o la niña elegido en la app (puede ser un apodo; pedimos que no se escriba el apellido)"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "niños"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "mostrarlo en la app a los miembros de la familia"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Foto de perfil (opcional; el teléfono la reduce a 256 píxeles)"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "solo adultos"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "imagen de perfil visible para la familia"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Avatar y marco elegidos (imágenes predefinidas de la app)"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "todos"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "imagen de perfil visible para la familia"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Misiones, avisos de misión completada, aprobaciones, comentarios de los adultos, puntos, stickers, premios y su entrega"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "familia"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "funcionamiento de la app"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Imágenes que un adulto añade a sus propios sobres de stickers"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "adultos"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "stickers y premios dentro de la familia"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Ajustes: zona horaria, horas de silencio, hora del recordatorio, aspecto de la app"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "familia"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "funcionamiento de la app"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Token de notificaciones push (Firebase Cloud Messaging) y número de versión de la app"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "todos"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "envío de notificaciones sobre misiones y premios"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Identificador de sesión (aleatorio; solo guardamos su hash)"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "todos"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "mantener la sesión iniciada"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "Dirección IP"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "todos"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "protección contra intentos de adivinar contraseñas y códigos (los contadores de intentos se borran a los 15–60 minutos) y registros técnicos del servidor (unos días)"
+ },
+ "page_privacy.s2_p1": {
+  "text": "No recopilamos la ubicación, los contactos, el número de teléfono, el identificador de publicidad ni datos sobre el uso de otras apps. La app no contiene anuncios ni herramientas de analítica."
+ },
+ "page_privacy.s2_p2": {
+  "text": "El código QR para unirse lo lee el escáner de Google (Google ML Kit / servicios de Google Play) directamente en el teléfono; la app no tiene acceso a la cámara ni a las fotos que se hacen con ella."
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Niños"
+ },
+ "page_privacy.s3_item1": {
+  "text": "El perfil del niño o la niña lo crea y lo gestiona su madre, padre o tutor legal. El niño o la niña se une con un código QR de un solo uso o con un código de 6 dígitos que le da un adulto; el consentimiento y la supervisión corresponden a la madre, el padre o el tutor legal."
+ },
+ "page_privacy.s3_item2": {
+  "text": "No recopilamos del niño o la niña ningún correo electrónico, contraseña, apellido, fecha de nacimiento ni ubicación. Solo elige un nombre (puede ser un apodo) y un avatar y un marco entre las imágenes predefinidas de la app. Los niños no pueden subir fotos."
+ },
+ "page_privacy.s3_item3": {
+  "text": "Los datos del niño o la niña solo los ve su familia en la app. No son públicos y no se comunican a nadie más."
+ },
+ "page_privacy.s3_item4": {
+  "text": "La madre, el padre o el tutor legal puede cambiar en cualquier momento el nombre del niño o la niña o eliminar su perfil junto con todos sus datos (Ajustes → niño o niña → Quitar de la familia)."
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Base jurídica (RGPD)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Ejecución de un contrato, es decir, la prestación del servicio que utilizas (art. 6, apartado 1, letra b, del RGPD): cuenta, familia, misiones, notificaciones."
+ },
+ "page_privacy.s4_item2": {
+  "text": "Interés legítimo (art. 6, apartado 1, letra f, del RGPD): seguridad, protección contra abusos, registros técnicos."
+ },
+ "page_privacy.s4_item3": {
+  "text": "Tratamos los datos del niño o la niña a petición y bajo la supervisión de la madre, el padre o el tutor legal que crea su perfil."
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Dónde están los datos y quién los trata"
+ },
+ "page_privacy.s5_p1": {
+  "text": "No vendemos datos ni los cedemos a otras empresas con fines de marketing. Solo trabajamos con proveedores que se encargan, por encargo nuestro, de la parte técnica de la app:"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: servidor de la app, base de datos y archivos (Cloudflare Workers, D1, R2). La base de datos y los archivos se almacenan en Europa (región Europa Occidental). Cloudflare también envía los correos con el código para cambiar la contraseña (Cloudflare Email Sending)."
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: entrega de notificaciones push en el teléfono. La notificación contiene un texto breve, por ejemplo, el título de la misión y el nombre de la persona."
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit / servicios de Google Play</strong>: escáner de códigos QR que funciona en el teléfono."
+ },
+ "page_privacy.s5_p2": {
+  "text": "Si un proveedor trata datos fuera del Espacio Económico Europeo, lo hace sobre la base de cláusulas contractuales tipo o de una decisión de adecuación de la Comisión Europea."
+ },
+ "page_privacy.s5_p3": {
+  "text": "La conexión con el servidor está cifrada (HTTPS). Las fotos e imágenes solo son accesibles mediante enlaces firmados válidos durante 48 horas como máximo."
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. Cuánto tiempo conservamos los datos"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Datos de la cuenta y de la familia: mientras exista la cuenta. Al eliminar la cuenta o la familia, los datos se borran de inmediato, incluidas las fotos."
+ },
+ "page_privacy.s6_item2": {
+  "text": "Códigos de invitación y códigos para cambiar la contraseña: válidos durante 15 minutos; después ya no sirven."
+ },
+ "page_privacy.s6_item3": {
+  "text": "Contadores de intentos de inicio de sesión (con la dirección IP o el correo electrónico): de 15 minutos a 1 hora."
+ },
+ "page_privacy.s6_item4": {
+  "text": "Registros técnicos del servidor en Cloudflare: unos días."
+ },
+ "page_privacy.s6_item5": {
+  "text": "Tokens de notificaciones: hasta que se cierra la sesión, se elimina la cuenta o Google invalida el token."
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Eliminar la cuenta"
+ },
+ "page_privacy.s7_p1": {
+  "text": "Puedes eliminar la cuenta en la app: Ajustes → Cuenta → Eliminar cuenta. El administrador de la familia puede primero ceder el rol de administrador a otro adulto y eliminar solo su propia cuenta, o bien eliminar toda la familia con todos sus datos. También puedes escribir a <a href=\"mailto:{contact_email}\">{contact_email}</a> desde el correo electrónico de la cuenta. Más información: <a href=\"/delete-account\">cómo eliminar la cuenta</a>."
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Tus derechos"
+ },
+ "page_privacy.s8_p1": {
+  "text": "Tienes derecho de acceso a tus datos, de rectificación, de supresión, de limitación del tratamiento, de portabilidad y de oposición. La madre, el padre o el tutor legal ejerce estos derechos en nombre del niño o la niña. La mayoría de los cambios puedes hacerlos tú en la app; para lo demás, escribe a <a href=\"mailto:{contact_email}\">{contact_email}</a> y te responderemos en un plazo de 30 días."
+ },
+ "page_privacy.s8_p2": {
+  "text": "También tienes derecho a presentar una reclamación ante la autoridad de control polaca, el Presidente de la Oficina de Protección de Datos Personales (Prezes Urzędu Ochrony Danych Osobowych, UODO), ul. Stawki 2, 00-193 Varsovia, Polonia, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>."
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Cambios"
+ },
+ "page_privacy.s9_p1": {
+  "text": "Te informaremos en la app de los cambios importantes de esta política. La fecha de la última actualización figura al principio de la página."
+ },
+ "page_delete.html_title": {
+  "text": "Eliminar la cuenta"
+ },
+ "page_delete.title": {
+  "text": "Cómo eliminar tu cuenta de la app {app_name}"
+ },
+ "page_delete.subtitle": {
+  "text": "App {app_name}, {controller}"
+ },
+ "page_delete.in_app_heading": {
+  "text": "En la app (de inmediato)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Inicia sesión como adulto."
+ },
+ "page_delete.in_app_item2": {
+  "text": "Abre <strong>Ajustes</strong> y desplázate hasta la sección <strong>Cuenta</strong>."
+ },
+ "page_delete.in_app_item3": {
+  "text": "Toca <strong>Eliminar cuenta</strong>."
+ },
+ "page_delete.in_app_item4": {
+  "text": "Escribe tu contraseña y confirma."
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Administrador de la familia</strong> (el adulto que la creó o a quien se le cedió ese rol): si quieres irte y que la familia siga, primero cede el rol a otro adulto: <strong>Ajustes → Adultos de la familia → Ceder el rol de admin</strong> (el mismo botón está también en la ventana <strong>Eliminar familia</strong>). Después elimina tu cuenta con el botón <strong>Eliminar cuenta</strong>, al final de Ajustes; la familia se mantiene y las misiones que creaste pasan al nuevo administrador. También puedes eliminar toda la familia de una vez con el botón <strong>Eliminar familia</strong>, al final de Ajustes. Si eres el único adulto, solo puedes eliminar toda la familia."
+ },
+ "page_delete.in_app_p2": {
+  "text": "El perfil de un niño o una niña lo elimina el administrador de la familia: <strong>Ajustes → toca el perfil del niño o la niña → Quitar de la familia</strong>. Los niños no tienen una cuenta propia con correo electrónico."
+ },
+ "page_delete.by_email_heading": {
+  "text": "Por correo electrónico (en un plazo de 30 días)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "Si no tienes acceso a la app, escribe a <a href=\"mailto:{contact_email}?subject=Eliminar%20cuenta\">{contact_email}</a> desde el correo electrónico con el que inicias sesión y pide que eliminemos tu cuenta (o toda la familia, si eres su administrador). Eliminaremos los datos en un plazo de 30 días y te lo confirmaremos por correo electrónico."
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "Qué se elimina"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>Cuenta de un adulto:</strong> correo electrónico, hash de la contraseña, nombre, foto de perfil, sesiones, tokens de notificaciones, códigos de invitación y de cambio de contraseña. Las misiones que creó esa persona se quedan en la familia, sin sus datos, y pasan al administrador (al nuevo, si quien elimina su cuenta le cedió el rol)."
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Toda la familia (administrador):</strong> todos los miembros y sus datos, misiones, avisos de misión completada, puntos, stickers, premios, sobres de stickers propios, todas las fotos e imágenes y los ajustes de la familia."
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Perfil de un niño o una niña:</strong> nombre, avatar y marcos, puntos, stickers, historial de misiones y premios, sesiones y tokens de notificaciones."
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "La eliminación en la app es inmediata e irreversible. No guardamos copias de los datos eliminados. Los registros técnicos temporales del servidor (dirección IP, hora de la solicitud) desaparecen solos al cabo de unos días."
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Política de privacidad</a>"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Eliminar cuenta"
+ },
+ "tester_email.subject": {
+  "text": "¡Ya está aquí la nueva versión de la app {app_name} ({version})!"
+ },
+ "tester_email.header_tagline": {
+  "text": "misiones en familia · versión {version}"
+ },
+ "tester_email.greeting": {
+  "text": "¡Hola!"
+ },
+ "tester_email.intro_html": {
+  "text": "Hay una nueva versión de la app {app_name}. ¡Gracias por probarla con nosotros!"
+ },
+ "tester_email.intro_text": {
+  "text": "Hay una nueva versión de la app {app_name} ({version}). ¡Gracias por probarla con nosotros!"
+ },
+ "tester_email.whats_new_heading": {
+  "text": "Novedades"
+ },
+ "tester_email.parents_heading": {
+  "text": "Para padres"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "¿Todavía no estás en las pruebas?"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Únete e instala la app desde Google Play con la misma cuenta de Google a la que llegó este correo."
+ },
+ "tester_email.parents_join_text": {
+  "text": "¿Todavía no estás en las pruebas? Únete aquí (con la misma cuenta de Google a la que llegó este correo):"
+ },
+ "tester_email.join_button": {
+  "text": "Unirme a las pruebas"
+ },
+ "tester_email.pending_review": {
+  "text": "Google todavía está revisando esta versión. Ya puedes unirte a las pruebas; si Google Play indica que la app no está disponible, vuelve a intentarlo en unas horas."
+ },
+ "tester_email.parents_already_heading": {
+  "text": "¿Ya participas en las pruebas?"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Actualiza la app en Google Play."
+ },
+ "tester_email.parents_update_text": {
+  "text": "¿Ya participas en las pruebas? Actualiza la app en Google Play:"
+ },
+ "tester_email.store_button": {
+  "text": "Abrir en Google Play"
+ },
+ "tester_email.kids_heading": {
+  "text": "Para niños"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play no permite que los niños (cuentas de Google de menores) se unan a las pruebas. Mientras duren las pruebas, tu hijo o hija puede usar la app {app_name} de una de estas dos formas:"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Si tu hijo o hija no tiene teléfono propio"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Usa la app de Google Play en tu teléfono: en Ajustes, elige “Cambiar a cuenta infantil” y dale el teléfono. Para volver a tu cuenta de adulto, desbloquea el teléfono como siempre: con tu huella, PIN o patrón."
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Si tu hijo o hija no tiene teléfono propio: usa la app de Google Play en tu teléfono. En Ajustes, elige “Cambiar a cuenta infantil” y dale el teléfono. Para volver a tu cuenta de adulto, desbloquea el teléfono como siempre: con tu huella, PIN o patrón."
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Si tu hijo o hija tiene teléfono propio"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Instala la app en ese teléfono desde este enlace. Android pedirá permiso para instalar apps de fuera de la tienda; las siguientes versiones la app las descargará sola."
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Si tu hijo o hija tiene teléfono propio: instala la app en ese teléfono desde este enlace (Android pedirá permiso para instalar apps de fuera de la tienda; las siguientes versiones la app las descargará sola):"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Descargar para su teléfono"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "Cuando se lance oficialmente, la app {app_name} también estará disponible en Google Play para los teléfonos de los niños."
+ },
+ "tester_email.feedback_html": {
+  "text": "¿Algo no funciona o tienes una idea? Responde a este correo; lo leemos todo."
+ },
+ "tester_email.feedback_text": {
+  "text": "¿Algo no funciona o tienes una idea? Solo responde a este correo."
+ },
+ "tester_email.signoff": {
+  "text": "¡Un abrazo para toda la familia!"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "Estás en la lista de personas que prueban la app {app_name}. ¿Ya no quieres participar? Responde “baja”."
+ }
+}

@@ -1,0 +1,961 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "other": "お知らせが{count}件あるよ"
+  },
+  "kana": {
+   "other": "おしらせが {count}けん あるよ"
+  },
+  "who": "both",
+  "where": "Push notification title: morning digest of notifications held back during quiet hours",
+  "vars": [
+   "count"
+  ]
+ },
+ "notify.digest_body_more": {
+  "text": "{titles}など",
+  "who": "both",
+  "where": "Push notification body of the digest when more than 3 notifications were held back (with 3 or fewer the body is just the titles)",
+  "vars": [
+   "titles"
+  ]
+ },
+ "notify.task_new_title": {
+  "text": "新しいミッション",
+  "kana": "あたらしい ミッション",
+  "who": "child",
+  "where": "Push notification title: a parent added a mission for the child; body = mission title"
+ },
+ "notify.report_title": {
+  "text": "{name}がミッションをクリアしました",
+  "who": "parent",
+  "where": "Push notification title to parents: a child reported a mission as done",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.report_body": {
+  "text": "{title}。確認して承認してください。",
+  "who": "parent",
+  "where": "Push notification body to parents: submission waiting for approval",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.approved_title": {
+  "text": "OKが出たよ！+{points}ポイント",
+  "kana": "OKが でたよ！+{points}ポイント",
+  "who": "child",
+  "where": "Push notification title to the child: a parent approved the mission",
+  "vars": [
+   "points"
+  ]
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title}・新しいシールをもらったよ！",
+  "kana": "{title}・あたらしい シールを もらったよ！",
+  "who": "child",
+  "where": "Push notification body after approval when the child got a sticker; without a sticker the body is just the mission title",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_title": {
+  "text": "{title}をもう一回やってみよう！",
+  "kana": "{title}を もう いっかい やって みよう！",
+  "who": "child",
+  "where": "Push notification title to the child: a parent sent the submission back",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_body_default": {
+  "text": "おうちの人から：もう一回やってみてね",
+  "kana": "おうちの ひとから：もう いっかい やって みてね",
+  "who": "child",
+  "where": "Push notification body on rejection when the parent wrote no comment (otherwise the body is the parent's comment)"
+ },
+ "notify.reward_title": {
+  "text": "{name}がごほうびを選びました",
+  "who": "parent",
+  "where": "Push notification title to parents: a child chose a reward",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.reward_body": {
+  "text": "{reward}（{cost}ポイント）。渡したら完了にしてください。",
+  "who": "parent",
+  "where": "Push notification body to parents: reward waiting to be handed over",
+  "vars": [
+   "cost",
+   "reward"
+  ]
+ },
+ "notify.bonus_title": {
+  "text": "ボーナス！+{amount}ポイント",
+  "who": "child",
+  "where": "Push notification title to the child: a parent gave bonus points",
+  "vars": [
+   "amount"
+  ]
+ },
+ "notify.bonus_body": {
+  "text": "理由：{reason}",
+  "kana": "りゆう：{reason}",
+  "who": "child",
+  "where": "Push notification body of the bonus",
+  "vars": [
+   "reason"
+  ]
+ },
+ "notify.reminder_title": {
+  "text": "今日のミッション",
+  "kana": "きょうの ミッション",
+  "who": "child",
+  "where": "Push notification title: daily reminder about unfinished missions (at the family's reminder time)"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "other": "ミッションはあと{count}個。きっとできるよ！"
+  },
+  "kana": {
+   "other": "ミッションは あと {count}こ。きっと できるよ！"
+  },
+  "who": "child",
+  "where": "Push notification body of the daily reminder",
+  "vars": [
+   "count"
+  ]
+ },
+ "api_err.date_in_past": {
+  "text": "過去の日付にはミッションを追加できません。今日の日付で追加してください。",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code date_in_past) when adding a mission with a past date"
+ },
+ "api_err.task_has_history": {
+  "text": "このミッションはすでに完了しているため、変更できません。もう一度割り当てるには、アプリを最新版に更新してください。",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code task_has_history) when editing a mission that already has completions (relevant to older app versions)"
+ },
+ "api_err.invite_invalid": {
+  "text": "このコードは使えないよ。期限が切れたのかも。おうちの人に新しいコードをもらって、もう一回ためしてね。",
+  "kana": "この コードは つかえないよ。きげんが きれたのかも。おうちの ひとに あたらしい コードを もらって、もう いっかい ためしてね。",
+  "who": "child",
+  "where": "Error message (HTTP 404, code invite_invalid) when checking/using an invitation code (QR or 6 digits)"
+ },
+ "api_err.invite_expired": {
+  "text": "このコードは期限切れか、もう使われているよ。おうちの人に新しいコードをもらってね。",
+  "kana": "この コードは きげんぎれか、もう つかわれているよ。おうちの ひとに あたらしい コードを もらってね。",
+  "who": "child",
+  "where": "Error message (HTTP 410, code invite_expired): the invitation code expired or was already used"
+ },
+ "api_err.points_too_high": {
+  "text": "ミッションのポイント以下にしてください。",
+  "who": "parent",
+  "where": "Error message (HTTP 400, code points_too_high): accepting for fewer points with more points than the mission is worth"
+ },
+ "api_err.feature_disabled": {
+  "text": "無料版では、自作のシールパックの追加はオフになっています。すでに追加したパックはそのまま使えます。",
+  "who": "parent",
+  "where": "Error message (HTTP 403, code feature_disabled) when trying to add a custom pack/sticker image while the feature is turned off"
+ },
+ "api_err.move_to_today": {
+  "text": "期限を過ぎたミッションを受け付けるには、今日に移動してください。",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today) when approving/accepting a mission from a past day"
+ },
+ "api_err.move_to_today_future": {
+  "text": "このミッションを完了にするには、今日に移動してください。",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today_future) when a parent marks done a mission scheduled for a future day"
+ },
+ "email_reset.subject": {
+  "text": "【{app_name}】パスワード再設定のコード",
+  "who": "parent",
+  "where": "Password reset email, subject line",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.intro": {
+  "text": "「{app_name}」アプリ（家族のミッションとごほうび）のアカウントで、パスワードの再設定がリクエストされました。",
+  "who": "parent",
+  "where": "Password reset email, first paragraph (text and HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.code_line": {
+  "text": "コード：{code}",
+  "who": "parent",
+  "where": "Password reset email, line with the code (in HTML the code is bold and enlarged)",
+  "vars": [
+   "code"
+  ]
+ },
+ "email_reset.validity": {
+  "text": "このコードの有効期限は15分です。",
+  "who": "parent",
+  "where": "Password reset email, paragraph about how long the code is valid"
+ },
+ "email_reset.not_you": {
+  "text": "お心当たりがない場合は、このメールを無視してください。",
+  "who": "parent",
+  "where": "Password reset email, security paragraph"
+ },
+ "email_reset.reply_footer": {
+  "text": "このメールに返信すると、「{app_name}」アプリの開発者に届きます。",
+  "who": "parent",
+  "where": "Password reset email, footer (grey and smaller in HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "api_label.ledger_bonus": {
+  "text": "おうちの人からのボーナス：{note}",
+  "kana": "おうちの ひとからの ボーナス：{note}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: bonus from a parent",
+  "vars": [
+   "note"
+  ]
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "ミッション",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points for a mission when it has no title (normally the mission title is shown)"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "ボーナス：シールを全部集めた",
+  "kana": "ボーナス：シールを ぜんぶ あつめた",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a sticker when the child already has them all"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "連続記録のボーナス",
+  "kana": "れんぞく きろくの ボーナス",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a streak pack"
+ },
+ "api_label.ledger_shop": {
+  "text": "ショップ：{item}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: purchase in the shop",
+  "vars": [
+   "item"
+  ]
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "アイテム",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: fallback item name in the shop purchase entry when the item has no name"
+ },
+ "api_label.ledger_reward": {
+  "text": "ごほうび：{reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: chosen reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "貯金箱に入れた",
+  "kana": "ちょきんばこに いれた",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: deposit into the piggy bank"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "貯金箱から出した",
+  "kana": "ちょきんばこから だした",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: withdrawal from the piggy bank"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "貯金のボーナス",
+  "kana": "ちょきんの ボーナス",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: piggy bank bonus"
+ },
+ "api_label.ledger_refund": {
+  "text": "ポイントがもどった：{reward}",
+  "kana": "ポイントが もどった：{reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: refund of points for a cancelled reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "ミッションとごほうびのアイコン（内蔵）",
+  "who": "parent",
+  "where": "Licences screen: name of the built-in icon pack (first item of the list from GET /licenses)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation（MITライセンス）",
+  "who": "parent",
+  "where": "Licences screen: attribution of the built-in pack"
+ },
+ "page_common.html_title": {
+  "text": "{title}｜{app_name}",
+  "who": "public",
+  "where": "Privacy policy and account deletion pages: browser tab title (<title>)",
+  "vars": [
+   "app_name",
+   "title"
+  ]
+ },
+ "page_privacy.html_title": {
+  "text": "プライバシーポリシー",
+  "who": "public",
+  "where": "Privacy policy page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_privacy.title": {
+  "text": "「{app_name}」アプリのプライバシーポリシー",
+  "who": "public",
+  "where": "Privacy policy page: H1 heading of the page"
+ },
+ "page_privacy.updated": {
+  "text": "最終更新日：{updated_date}",
+  "who": "public",
+  "where": "Privacy policy page: grey subtitle under the H1",
+  "vars": [
+   "updated_date"
+  ]
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>概要：</strong>アプリを家族で使うために必要な情報だけを収集します。子どもがメールアドレス、パスワード、本名を入力することはありません。広告、アクセス解析、トラッキングはありません。情報を販売することはなく、アプリの運営を技術的に支える事業者以外には、誰にも提供しません。",
+  "who": "public",
+  "where": "Privacy policy page: summary paragraph in a highlighted box"
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. 個人情報の管理者",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s1_p1": {
+  "text": "個人情報の管理者は{controller}です。個人情報に関するお問い合わせは、すべて<a href=\"mailto:{contact_email}\">{contact_email}</a>までご連絡ください。",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email",
+   "controller"
+  ]
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. 収集する情報と利用目的",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "情報",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 1"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "対象者",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 2"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "利用目的",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 3"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "メールアドレスとパスワード（パスワードはPBKDF2によるハッシュ値のみを保存し、パスワードそのものは保存しません）",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'data'"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "大人",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'whose'"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "ログイン、パスワードを忘れたときの再設定",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'purpose'"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "大人の名前、家族の名前",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'data'"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "大人",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'whose'"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "アプリ内で家族のメンバーに表示するため",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'purpose'"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "アプリで設定した子どもの名前（ニックネームでも構いません。名字は入力しないようお願いしています）",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'data'"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "子ども",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'whose'"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "アプリ内で家族のメンバーに表示するため",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'purpose'"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "プロフィール写真（任意。スマートフォン上で256ピクセルに縮小）",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'data'"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "大人のみ",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'whose'"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "家族に表示されるプロフィール画像",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'purpose'"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "選んだアバターとフレーム（アプリに用意された画像）",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'data'"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "全員",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'whose'"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "家族に表示されるプロフィール画像",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'purpose'"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "ミッション、完了の報告、承認、保護者のコメント、ポイント、シール、ごほうびとその受け取り",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'data'"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "家族",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'whose'"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "アプリを動作させるため",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'purpose'"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "保護者が自作のシールパックに追加した画像",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'data'"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "大人",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'whose'"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "家族内で使うシールとごほうび",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'purpose'"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "設定：タイムゾーン、通知をオフにする時間帯、リマインダーの時刻、アプリのテーマ",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'data'"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "家族",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'whose'"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "アプリを動作させるため",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'purpose'"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "プッシュ通知用のトークン（Firebase Cloud Messaging）とアプリのバージョン番号",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'data'"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "全員",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'whose'"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "ミッションやごほうびに関する通知の送信",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'purpose'"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "セッションID（ランダムに生成され、ハッシュ値のみを保存）",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'data'"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "全員",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'whose'"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "ログイン状態の維持",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'purpose'"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "IPアドレス",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'data'"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "全員",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'whose'"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "パスワードやコードを推測する攻撃からの保護（試行回数のカウンターは15〜60分でリセット）、サーバーの技術ログ（数日間）",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'purpose'"
+ },
+ "page_privacy.s2_p1": {
+  "text": "位置情報、連絡先、電話番号、広告ID、ほかのアプリの利用状況に関する情報は収集しません。アプリには広告もアクセス解析ツールも含まれていません。",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s2_p2": {
+  "text": "参加用のQRコードは、Googleのスキャナー（Google ML Kit／Google Play開発者サービス）がスマートフォン上で直接読み取ります。アプリがカメラやカメラで撮った写真にアクセスすることはありません。",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. お子さまの情報",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s3_item1": {
+  "text": "お子さまのプロフィールは保護者が作成し、管理します。お子さまは、大人から受け取る1回限りのQRコードまたは6桁のコードで参加します。同意と監督は保護者が行います。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item2": {
+  "text": "お子さまからは、メールアドレス、パスワード、名字、生年月日、位置情報を収集しません。お子さまが選ぶのは、名前（ニックネームでも可）と、アプリに用意された画像の中から選ぶアバターとフレームだけです。お子さまは写真を追加できません。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item3": {
+  "text": "お子さまの情報は、アプリ内でそのお子さまの家族だけが見られます。公開されることはなく、ほかの誰にも提供されません。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item4": {
+  "text": "保護者はいつでも、お子さまの名前を変更したり、すべての情報とともにプロフィールを削除したりできます（「設定」→ お子さまの名前 →「家族から削除」）。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. 法的根拠（EU一般データ保護規則）",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "契約の履行、つまりご利用中のサービスの提供（GDPR第6条第1項(b)）：アカウント、家族、ミッション、通知。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item2": {
+  "text": "正当な利益（GDPR第6条第1項(f)）：セキュリティ、不正利用の防止、技術ログ。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item3": {
+  "text": "お子さまの情報は、お子さまのプロフィールを作成する保護者（法定代理人）の依頼に基づき、その監督のもとで取り扱います。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. 情報の保存場所と取扱いの委託先",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s5_p1": {
+  "text": "情報を販売することはなく、マーケティング目的でほかの企業に提供することもありません。利用しているのは、私たちの委託を受けてアプリの運営を技術的に支える事業者だけです。",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>：アプリのサーバー、データベース、ファイル（Cloudflare Workers、D1、R2）。データベースとファイルはヨーロッパ（西ヨーロッパ地域）に保存されています。パスワード再設定用のコードを記載したメールも、Cloudflareが送信します（Cloudflare Email Sending）。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google（Firebase Cloud Messaging）</strong>：スマートフォンへのプッシュ通知の配信。通知には、ミッション名や人の名前などの短いテキストが含まれます。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit／Google Play開発者サービス</strong>：スマートフォン上で動作するQRコードスキャナー。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_p2": {
+  "text": "事業者が欧州経済領域（EEA）の外で情報を取り扱う場合は、標準契約条項または欧州委員会の十分性認定に基づいて行われます。",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_p3": {
+  "text": "サーバーとの通信は暗号化されています（HTTPS）。写真や画像には、有効期限が最長48時間の署名付きURLからのみアクセスできます。",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. 保存期間",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s6_item1": {
+  "text": "アカウントと家族の情報：アカウントが存在する間。アカウントまたは家族を削除すると、写真を含むすべての情報がすぐに消去されます。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item2": {
+  "text": "招待コードとパスワード再設定コード：有効期限は15分で、その後は使えなくなります。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item3": {
+  "text": "ログイン試行回数のカウンター（IPアドレスまたはメールアドレスと結びついたもの）：15分〜1時間。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item4": {
+  "text": "Cloudflareのサーバーの技術ログ：数日間。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item5": {
+  "text": "通知用のトークン：ログアウト、アカウントの削除、またはGoogleによるトークンの無効化まで。",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. アカウントの削除",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s7_p1": {
+  "text": "アカウントはアプリで削除できます：「設定」→「アカウント」→「アカウントを削除」。家族の管理者は、先に管理者の役割をほかの大人に譲って自分のアカウントだけを削除することも、すべての情報とともに家族全体を削除することもできます。アカウントのメールアドレスから<a href=\"mailto:{contact_email}\">{contact_email}</a>にご連絡いただくこともできます。詳しくは<a href=\"/delete-account\">アカウントの削除方法</a>をご覧ください。",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. 利用者の権利",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s8_p1": {
+  "text": "ご自身の情報について、開示、訂正、削除、取扱いの制限、データポータビリティ、取扱いへの異議を求める権利があります。お子さまについては、保護者がお子さまに代わってこれらの権利を行使します。ほとんどの変更はアプリでご自身で行えます。そのほかのご依頼は<a href=\"mailto:{contact_email}\">{contact_email}</a>までご連絡ください。30日以内にお返事します。",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_p2": {
+  "text": "また、ポーランドの監督機関である個人データ保護局長官（Prezes Urzędu Ochrony Danych Osobowych、UODO。ul. Stawki 2, 00-193 Warszawa, Poland、<a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>）に苦情を申し立てる権利があります。",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. 変更について",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s9_p1": {
+  "text": "本ポリシーに重要な変更がある場合は、アプリ内でお知らせします。最終更新日は、このページの上部に記載しています。",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_delete.html_title": {
+  "text": "アカウントの削除",
+  "who": "public",
+  "where": "Account deletion page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_delete.title": {
+  "text": "「{app_name}」アプリのアカウントを削除する方法",
+  "who": "public",
+  "where": "Account deletion page: H1 heading of the page"
+ },
+ "page_delete.subtitle": {
+  "text": "「{app_name}」アプリ（{controller}）",
+  "who": "public",
+  "where": "Account deletion page: grey subtitle under the H1",
+  "vars": [
+   "controller"
+  ]
+ },
+ "page_delete.in_app_heading": {
+  "text": "アプリで削除する（すぐに反映）",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "大人としてログインします。",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item2": {
+  "text": "<strong>「設定」</strong>を開き、<strong>「アカウント」</strong>までスクロールします。",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item3": {
+  "text": "<strong>「アカウントを削除」</strong>をタップします。",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item4": {
+  "text": "パスワードを入力して確定します。",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>家族の管理者</strong>（家族を作成した大人、またはその役割を譲られた大人）の場合：家族を残して自分だけ抜けたいときは、まず役割をほかの大人に譲ってください。<strong>「設定」→「保護者」→「管理者を譲る」</strong>（同じボタンは<strong>「家族を削除」</strong>の画面にもあります）。そのあと、設定画面のいちばん下にある<strong>「アカウントを削除」</strong>ボタンで自分のアカウントを削除します。家族はそのまま残り、自分が作成したミッションは新しい管理者に引き継がれます。設定画面のいちばん下にある<strong>「家族を削除」</strong>ボタンで、家族全体をすぐに削除することもできます。大人が自分ひとりの場合は、家族全体の削除のみ可能です。",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.in_app_p2": {
+  "text": "お子さまのプロフィールは家族の管理者が削除します：<strong>「設定」→ お子さまをタップ →「家族から削除」</strong>。お子さまには、メールアドレスを使う自分のアカウントはありません。",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.by_email_heading": {
+  "text": "メールで削除を依頼する（30日以内）",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "アプリを利用できない場合は、ログインに使っているメールアドレスから<a href=\"mailto:{contact_email}?subject=%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E5%89%8A%E9%99%A4\">{contact_email}</a>へ、アカウント（家族の管理者の場合は家族全体）の削除をご依頼ください。30日以内に情報を削除し、完了をメールでお知らせします。",
+  "who": "public",
+  "where": "Account deletion page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "削除される情報",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>大人のアカウント：</strong>メールアドレス、パスワードのハッシュ値、名前、プロフィール写真、セッション、通知用のトークン、招待コード、パスワード再設定コード。この人が作成したミッションは、その人の情報を除いて家族に残ります（管理者に割り当てられます。削除する人が役割を譲った場合は、新しい管理者に割り当てられます）。",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>家族全体（管理者）：</strong>すべてのメンバーとその情報、ミッション、完了の報告、ポイント、シール、ごほうび、自作のシールパック、すべての写真と画像、家族の設定。",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>お子さまのプロフィール：</strong>名前、アバターとフレーム、ポイント、シール、ミッションとごほうびの履歴、セッション、通知用のトークン。",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "アプリでの削除はすぐに行われ、元に戻すことはできません。削除した情報のコピーは保存しません。短期間だけ保存されるサーバーの技術ログ（IPアドレス、リクエストの時刻）は、数日後に自動的に消去されます。",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">プライバシーポリシー</a>",
+  "who": "public",
+  "where": "Account deletion page: link to the privacy policy at the end of the page"
+ },
+ "page_delete.mailto_subject": {
+  "text": "アカウントの削除",
+  "who": "public",
+  "where": "Account deletion page: default email subject in the mailto link (URL-encoded)"
+ },
+ "tester_email.subject": {
+  "text": "【{app_name}】新しいバージョン（{version}）を公開しました！",
+  "who": "public",
+  "where": "Email to testers (Google Play): subject line",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.header_tagline": {
+  "text": "家族のミッション · バージョン{version}",
+  "who": "public",
+  "max": 40,
+  "where": "Email to testers (Google Play): HTML header, caption under the app name (small font)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.greeting": {
+  "text": "こんにちは！",
+  "who": "public",
+  "where": "Email to testers (Google Play): greeting (HTML and text)"
+ },
+ "tester_email.intro_html": {
+  "text": "「{app_name}」アプリの新しいバージョンができました。ご家族みなさんで試していただき、ありがとうございます！",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (HTML)"
+ },
+ "tester_email.intro_text": {
+  "text": "「{app_name}」アプリの新しいバージョン（{version}）ができました。ご家族みなさんで試していただき、ありがとうございます！",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (text version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.whats_new_heading": {
+  "text": "今回のアップデート",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the box listing what is new (with a colon in the text version); list items are release notes from a file"
+ },
+ "tester_email.parents_heading": {
+  "text": "保護者の方へ",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for parents (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "まだテストに参加していませんか？",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_join_html": {
+  "text": "このメールが届いたのと同じGoogle アカウントでテストに参加し、Google Playからアプリをインストールしてください。",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who have not joined yet (HTML)"
+ },
+ "tester_email.parents_join_text": {
+  "text": "まだテストに参加していない場合は、こちらから参加してください（このメールが届いたのと同じGoogle アカウントをお使いください）：",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the opt-in link (text version; the link is on the next line)"
+ },
+ "tester_email.join_button": {
+  "text": "テストに参加する",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): orange button, the Google Play opt-in link"
+ },
+ "tester_email.pending_review": {
+  "text": "このバージョンは現在、Googleの審査中です。テストにはすぐに参加できますが、Google Playでアプリを利用できないと表示された場合は、数時間後にもう一度ご確認ください。",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note under the button, only when the version is awaiting review (PENDING_REVIEW=1)"
+ },
+ "tester_email.parents_already_heading": {
+  "text": "すでにテスト中ですか？",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Google Playでアプリをアップデートしてください。",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who already joined (HTML)"
+ },
+ "tester_email.parents_update_text": {
+  "text": "すでにテストに参加している場合は、Google Playでアプリをアップデートしてください：",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the store link (text version)"
+ },
+ "tester_email.store_button": {
+  "text": "Google Playで開く",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the app's Google Play page"
+ },
+ "tester_email.kids_heading": {
+  "text": "お子さまの参加について",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for children (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Playでは、お子さま（未成年のGoogle アカウント）はテストに参加できません。テスト期間中は、次のどちらかの方法でお子さまも「{app_name}」アプリを使えます：",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph of the children's section (HTML and text)"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "お子さまが自分のスマートフォンを持っていない場合",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "保護者のスマートフォンで、Google Playからインストールしたアプリをお使いください。「設定」で「子どもアカウントに切り替え」を選び、スマートフォンをお子さまに渡します。保護者のアカウントに戻るときは、スマートフォン本体と同じように、指紋、PIN、パターンでロックを解除します。",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "お子さまが自分のスマートフォンを持っていない場合：保護者のスマートフォンで、Google Playからインストールしたアプリをお使いください。「設定」で「子どもアカウントに切り替え」を選び、スマートフォンをお子さまに渡します。保護者のアカウントに戻るときは、スマートフォン本体と同じように、指紋、PIN、パターンでロックを解除します。",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph (text version)"
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "お子さまが自分のスマートフォンを持っている場合",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "このリンクから、お子さまのスマートフォンにアプリをインストールしてください。ストア以外からのインストールを許可するかAndroidが確認します。その後のバージョンは、アプリが自動でダウンロードします。",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child with their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "お子さまが自分のスマートフォンを持っている場合：このリンクから、そのスマートフォンにアプリをインストールしてください（ストア以外からのインストールを許可するかAndroidが確認します。その後のバージョンは、アプリが自動でダウンロードします）：",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the APK link (text version)"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "ダウンロード（お子さま用）",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the APK file"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "正式リリース後は、お子さまのスマートフォンでもGoogle Playから「{app_name}」アプリを使えるようになります。",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note at the end of the children's section (HTML and text)"
+ },
+ "tester_email.feedback_html": {
+  "text": "うまく動かないところやアイデアがあれば、このメールに返信してください。すべて目を通しています。",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (HTML)"
+ },
+ "tester_email.feedback_text": {
+  "text": "うまく動かないところやアイデアがあれば、このメールに返信するだけでOKです。",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (text version)"
+ },
+ "tester_email.signoff": {
+  "text": "ご家族のみなさんによろしくお伝えください！",
+  "who": "public",
+  "where": "Email to testers (Google Play): farewell line before the studio signature (HTML and text)"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "このメールは「{app_name}」アプリのテスターの方にお送りしています。テストをやめたい場合は、「配信停止」とご返信ください。",
+  "who": "public",
+  "where": "Email to testers (Google Play): footer (small grey font, HTML only)"
+ }
+}

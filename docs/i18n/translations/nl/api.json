@@ -1,0 +1,506 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "Je hebt {count} melding",
+   "other": "Je hebt {count} meldingen"
+  }
+ },
+ "notify.digest_body_more": {
+  "text": "{titles} en meer"
+ },
+ "notify.task_new_title": {
+  "text": "Nieuwe missie"
+ },
+ "notify.report_title": {
+  "text": "{name}: gelukt!"
+ },
+ "notify.report_body": {
+  "text": "{title}. Bekijk het en keur het goed."
+ },
+ "notify.approved_title": {
+  "text": "Goedgekeurd! +{points} pt"
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · je hebt een nieuwe sticker!"
+ },
+ "notify.rejected_title": {
+  "text": "Probeer het nog eens: {title}"
+ },
+ "notify.rejected_body_default": {
+  "text": "Mama of papa vraagt je om dit nog even te verbeteren."
+ },
+ "notify.reward_title": {
+  "text": "{name} heeft een beloning gekozen"
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} pt). Markeer de beloning als gegeven zodra het zover is."
+ },
+ "notify.bonus_title": {
+  "text": "Bonus! +{amount} pt"
+ },
+ "notify.bonus_body": {
+  "text": "Voor: {reason}"
+ },
+ "notify.reminder_title": {
+  "text": "Je missies voor vandaag"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Nog één missie te gaan. Je kunt het!",
+   "other": "Nog {count} missies te gaan. Je kunt het!"
+  }
+ },
+ "api_err.date_in_past": {
+  "text": "Je kunt geen missie toevoegen voor een dag die voorbij is. Voeg de missie toe voor vandaag."
+ },
+ "api_err.task_has_history": {
+  "text": "Deze missie is al afgerond en kan daarom niet meer worden gewijzigd. Update de app om dezelfde missie opnieuw in te plannen."
+ },
+ "api_err.invite_invalid": {
+  "text": "De code werkt niet – misschien is die verlopen. Vraag een volwassene om een nieuwe code en probeer het opnieuw."
+ },
+ "api_err.invite_expired": {
+  "text": "Deze code is verlopen of al gebruikt – vraag een volwassene om een nieuwe code."
+ },
+ "api_err.points_too_high": {
+  "text": "Je kunt niet meer punten geven dan de missie waard is."
+ },
+ "api_err.feature_disabled": {
+  "text": "Eigen stickerpakjes zijn uitgeschakeld in de gratis versie. Pakjes die je eerder hebt toegevoegd, blijven werken."
+ },
+ "api_err.move_to_today": {
+  "text": "Wil je een gemiste missie accepteren? Verplaats die dan eerst naar vandaag."
+ },
+ "api_err.move_to_today_future": {
+  "text": "Wil je deze missie accepteren? Verplaats die dan eerst naar vandaag."
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Code om je wachtwoord te wijzigen"
+ },
+ "email_reset.intro": {
+  "text": "Iemand heeft gevraagd om het wachtwoord te wijzigen van een account in de app {app_name} (missies en beloningen voor het gezin)."
+ },
+ "email_reset.code_line": {
+  "text": "Je code: {code}"
+ },
+ "email_reset.validity": {
+  "text": "De code is 15 minuten geldig."
+ },
+ "email_reset.not_you": {
+  "text": "Heb jij dit niet gevraagd? Dan kun je dit bericht negeren."
+ },
+ "email_reset.reply_footer": {
+  "text": "Antwoorden op deze e-mail komen terecht bij de maker van de app {app_name}."
+ },
+ "api_label.ledger_bonus": {
+  "text": "Bonus van een ouder: {note}"
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Missie"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Bonus: alle stickers verzameld"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Bonus voor je reeks"
+ },
+ "api_label.ledger_shop": {
+  "text": "Winkel: {item}"
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "item"
+ },
+ "api_label.ledger_reward": {
+  "text": "Beloning: {reward}"
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "Naar spaarvarken"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "Uit spaarvarken"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Spaarbonus"
+ },
+ "api_label.ledger_refund": {
+  "text": "Punten terug: {reward}"
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Pictogrammen voor missies en beloningen (ingebouwd)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, MIT-licentie"
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}"
+ },
+ "page_privacy.html_title": {
+  "text": "Privacybeleid"
+ },
+ "page_privacy.title": {
+  "text": "Privacybeleid van de app {app_name}"
+ },
+ "page_privacy.updated": {
+  "text": "Laatst gewijzigd: {updated_date}"
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>Kort samengevat:</strong> we verzamelen alleen wat nodig is om de app in je gezin te laten werken. Kinderen geven geen e-mailadres, wachtwoord of echte naam op. Er zijn geen advertenties, geen analysetools en geen tracking. We verkopen geen gegevens en delen ze met niemand, behalve met de bedrijven die de app technisch laten werken."
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Wie is verantwoordelijk voor de gegevens"
+ },
+ "page_privacy.s1_p1": {
+  "text": "De verwerkingsverantwoordelijke is {controller}. Contact voor alle vragen over gegevens: <a href=\"mailto:{contact_email}\">{contact_email}</a>."
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. Welke gegevens we verzamelen en waarom"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Gegevens"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "Van wie"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Waarvoor"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "E-mailadres en wachtwoord (we bewaren alleen een PBKDF2-hash van het wachtwoord, nooit het wachtwoord zelf)"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "volwassenen"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "inloggen, een vergeten wachtwoord wijzigen"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Naam van de volwassene, naam van het gezin"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "volwassenen"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "tonen aan de gezinsleden in de app"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Naam van het kind, gekozen in de app (mag een bijnaam zijn; we vragen geen achternaam in te vullen)"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "kinderen"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "tonen aan de gezinsleden in de app"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Profielfoto (optioneel, op de telefoon verkleind tot 256 pixels)"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "alleen volwassenen"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "profielafbeelding die het gezin ziet"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Gekozen avatar en rand (kant-en-klare afbeeldingen uit de app)"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "iedereen"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "profielafbeelding die het gezin ziet"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Missies, meldingen dat ze gelukt zijn, goedkeuringen, opmerkingen van ouders, punten, stickers, beloningen en het ontvangen ervan"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "gezin"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "werking van de app"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Afbeeldingen die een ouder toevoegt aan eigen stickerpakjes"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "volwassenen"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "stickers en beloningen in het gezin"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Instellingen: tijdzone, stille uren, tijdstip van de herinnering, uiterlijk van de app"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "gezin"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "werking van de app"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Token voor pushmeldingen (Firebase Cloud Messaging) en versienummer van de app"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "iedereen"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "meldingen sturen over missies en beloningen"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Sessie-ID (willekeurig; we bewaren alleen een hash ervan)"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "iedereen"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "ingelogd blijven"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "IP-adres"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "iedereen"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "bescherming tegen het raden van wachtwoorden en codes (tellers van pogingen worden na 15–60 minuten gewist) en technische serverlogs (een paar dagen)"
+ },
+ "page_privacy.s2_p1": {
+  "text": "We verzamelen geen locatie, contacten, telefoonnummer, advertentie-ID of gegevens over het gebruik van andere apps. De app bevat geen advertenties en geen analysetools."
+ },
+ "page_privacy.s2_p2": {
+  "text": "De QR-code om mee te doen wordt gescand door de scanner van Google (Google ML Kit / Google Play-services), rechtstreeks op de telefoon; de app zelf krijgt geen toegang tot de camera of tot de beelden."
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Kinderen"
+ },
+ "page_privacy.s3_item1": {
+  "text": "Het profiel van een kind wordt aangemaakt en beheerd door een ouder of voogd. Het kind doet mee via een eenmalige QR-code of code van 6 cijfers van een volwassene; toestemming en toezicht liggen bij de ouder."
+ },
+ "page_privacy.s3_item2": {
+  "text": "Van kinderen verzamelen we geen e-mailadres, wachtwoord, achternaam, geboortedatum of locatie. Een kind kiest alleen een naam (mag een bijnaam zijn) en een avatar en rand uit de kant-en-klare afbeeldingen in de app. Kinderen kunnen geen foto’s toevoegen."
+ },
+ "page_privacy.s3_item3": {
+  "text": "De gegevens van een kind zijn alleen zichtbaar voor het eigen gezin in de app. Ze zijn niet openbaar en gaan naar niemand anders."
+ },
+ "page_privacy.s3_item4": {
+  "text": "Een ouder kan op elk moment de naam van het kind wijzigen of het profiel met alle gegevens verwijderen (Opties → kind → Uit het gezin halen)."
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Rechtsgrond (Algemene verordening gegevensbescherming, AVG)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Uitvoering van een overeenkomst, namelijk het leveren van de dienst die je gebruikt (art. 6, lid 1, onder b, AVG): account, gezin, missies, meldingen."
+ },
+ "page_privacy.s4_item2": {
+  "text": "Gerechtvaardigd belang (art. 6, lid 1, onder f, AVG): beveiliging, bescherming tegen misbruik, technische logs."
+ },
+ "page_privacy.s4_item3": {
+  "text": "Gegevens van een kind verwerken we op verzoek en onder toezicht van de ouder of wettelijke vertegenwoordiger die het profiel van het kind aanmaakt."
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Waar de gegevens staan en wie ze verwerkt"
+ },
+ "page_privacy.s5_p1": {
+  "text": "We verkopen geen gegevens en delen ze niet met andere bedrijven voor marketingdoeleinden. We werken alleen met leveranciers die de app in onze opdracht technisch laten werken:"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: appserver, database en bestanden (Cloudflare Workers, D1, R2). De database en de bestanden worden in Europa opgeslagen (regio West-Europa). Cloudflare verstuurt ook de e-mails met de code om je wachtwoord te wijzigen (Cloudflare Email Sending)."
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: pushmeldingen afleveren op de telefoon. Een melding bevat een korte tekst, bijvoorbeeld de titel van een missie en de naam van een persoon."
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit / Google Play-services</strong>: de QR-codescanner die op de telefoon werkt."
+ },
+ "page_privacy.s5_p2": {
+  "text": "Als een leverancier gegevens buiten de Europese Economische Ruimte verwerkt, gebeurt dat op basis van standaardbepalingen inzake gegevensbescherming (standaardcontractbepalingen) of van een besluit van de Europese Commissie dat er een passend beschermingsniveau is."
+ },
+ "page_privacy.s5_p3": {
+  "text": "De verbinding met de server is versleuteld (HTTPS). Foto’s en afbeeldingen zijn alleen bereikbaar via ondertekende links die maximaal 48 uur geldig zijn."
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. Hoe lang we gegevens bewaren"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Account- en gezinsgegevens: zolang het account bestaat. Als een account of gezin wordt verwijderd, worden de gegevens meteen gewist, ook de foto’s."
+ },
+ "page_privacy.s6_item2": {
+  "text": "Uitnodigingscodes en codes om een wachtwoord te wijzigen: 15 minuten geldig, daarna onbruikbaar."
+ },
+ "page_privacy.s6_item3": {
+  "text": "Tellers van inlogpogingen (met IP-adres of e-mailadres): van 15 minuten tot 1 uur."
+ },
+ "page_privacy.s6_item4": {
+  "text": "Technische serverlogs bij Cloudflare: een paar dagen."
+ },
+ "page_privacy.s6_item5": {
+  "text": "Tokens voor pushmeldingen: tot je uitlogt, je account verwijdert of Google het token ongeldig maakt."
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Account verwijderen"
+ },
+ "page_privacy.s7_p1": {
+  "text": "Je kunt je account in de app verwijderen: Opties → Account → Account verwijderen. De gezinsbeheerder kan eerst de beheerdersrol aan een andere volwassene overdragen en dan alleen het eigen account verwijderen, of het hele gezin met alle gegevens verwijderen. Je kunt ook mailen naar <a href=\"mailto:{contact_email}\">{contact_email}</a> vanaf het e-mailadres van het account. Meer informatie: <a href=\"/delete-account\">zo verwijder je je account</a>."
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Je rechten"
+ },
+ "page_privacy.s8_p1": {
+  "text": "Je hebt recht van inzage in je gegevens, recht op rectificatie en gegevenswissing, recht op beperking van de verwerking, recht op overdraagbaarheid van gegevens en recht van bezwaar. Een ouder of voogd oefent deze rechten uit namens het kind. De meeste wijzigingen kun je zelf in de app doen; voor andere vragen mail je naar <a href=\"mailto:{contact_email}\">{contact_email}</a>, dan antwoorden we binnen 30 dagen."
+ },
+ "page_privacy.s8_p2": {
+  "text": "Je hebt ook het recht om een klacht in te dienen bij de Poolse toezichthoudende autoriteit, de voorzitter van de Dienst voor de bescherming van persoonsgegevens (Prezes Urzędu Ochrony Danych Osobowych, UODO), ul. Stawki 2, 00-193 Warszawa, Polen, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>."
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Wijzigingen"
+ },
+ "page_privacy.s9_p1": {
+  "text": "Over belangrijke wijzigingen in dit beleid informeren we je in de app. De datum van de laatste wijziging staat bovenaan de pagina."
+ },
+ "page_delete.html_title": {
+  "text": "Account verwijderen"
+ },
+ "page_delete.title": {
+  "text": "Zo verwijder je je account in de app {app_name}"
+ },
+ "page_delete.subtitle": {
+  "text": "De app {app_name}, {controller}"
+ },
+ "page_delete.in_app_heading": {
+  "text": "In de app (meteen)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Log in als volwassene."
+ },
+ "page_delete.in_app_item2": {
+  "text": "Open <strong>Opties</strong> en scrol naar het onderdeel <strong>Account</strong>."
+ },
+ "page_delete.in_app_item3": {
+  "text": "Tik op <strong>Account verwijderen</strong>."
+ },
+ "page_delete.in_app_item4": {
+  "text": "Typ je wachtwoord en bevestig."
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Gezinsbeheerder</strong> (de volwassene die het gezin heeft aangemaakt, of degene aan wie die rol is overgedragen): wil je weggaan maar moet het gezin blijven bestaan, draag dan eerst de rol over aan een andere volwassene: <strong>Opties → Volwassenen → Beheerdersrol overdragen</strong> (dezelfde knop staat ook in het venster <strong>Gezin verwijderen</strong>). Verwijder daarna je account met de knop <strong>Account verwijderen</strong> onderaan in Opties; het gezin blijft bestaan en de missies die jij hebt aangemaakt, gaan over naar de nieuwe beheerder. Je kunt ook meteen het hele gezin verwijderen met de knop <strong>Gezin verwijderen</strong> onderaan in Opties. Ben je de enige volwassene, dan kun je alleen het hele gezin verwijderen."
+ },
+ "page_delete.in_app_p2": {
+  "text": "Het profiel van een kind wordt verwijderd door de gezinsbeheerder: <strong>Opties → tik op het kind → Uit het gezin halen</strong>. Kinderen hebben geen eigen account met een e-mailadres."
+ },
+ "page_delete.by_email_heading": {
+  "text": "Per e-mail (binnen 30 dagen)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "Heb je geen toegang tot de app? Mail dan naar <a href=\"mailto:{contact_email}?subject=Account%20verwijderen\">{contact_email}</a> vanaf het e-mailadres waarmee je inlogt en vraag ons je account te verwijderen (of het hele gezin, als je de beheerder bent). We verwijderen de gegevens binnen 30 dagen en bevestigen dat per e-mail."
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "Wat er wordt verwijderd"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>Account van een volwassene:</strong> e-mailadres, wachtwoordhash, naam, profielfoto, sessies, tokens voor pushmeldingen, uitnodigingscodes en codes om het wachtwoord te wijzigen. Missies die deze persoon heeft aangemaakt, blijven in het gezin, zonder gegevens van die persoon: ze gaan naar de beheerder (of naar de nieuwe beheerder als de rol is overgedragen)."
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Het hele gezin (beheerder):</strong> alle leden en hun gegevens, missies, meldingen dat missies gelukt zijn, punten, stickers, beloningen, eigen stickerpakjes, alle foto’s en afbeeldingen, gezinsinstellingen."
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Profiel van een kind:</strong> naam, avatar en randen, punten, stickers, geschiedenis van missies en beloningen, sessies en tokens voor pushmeldingen."
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "Verwijderen in de app gebeurt meteen en kan niet ongedaan worden gemaakt. We bewaren geen kopieën van verwijderde gegevens. Technische serverlogs (IP-adres, tijdstip van het verzoek) worden na een paar dagen automatisch gewist."
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Privacybeleid</a>"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Account verwijderen"
+ },
+ "tester_email.subject": {
+  "text": "Nieuwe versie van de app {app_name} ({version}) staat klaar!"
+ },
+ "tester_email.header_tagline": {
+  "text": "gezinsmissies · versie {version}"
+ },
+ "tester_email.greeting": {
+  "text": "Hoi!"
+ },
+ "tester_email.intro_html": {
+  "text": "Er is een nieuwe versie van de app {app_name}. Bedankt dat jullie meetesten!"
+ },
+ "tester_email.intro_text": {
+  "text": "Er is een nieuwe versie van de app {app_name} ({version}). Bedankt dat jullie meetesten!"
+ },
+ "tester_email.whats_new_heading": {
+  "text": "Wat is er nieuw"
+ },
+ "tester_email.parents_heading": {
+  "text": "Voor ouders"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "Testen jullie nog niet mee?"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Doe mee en installeer de app via Google Play, met hetzelfde Google-account waarop jullie deze e-mail hebben gekregen."
+ },
+ "tester_email.parents_join_text": {
+  "text": "Testen jullie nog niet mee? Doe hier mee (met hetzelfde Google-account waarop jullie deze e-mail hebben gekregen):"
+ },
+ "tester_email.join_button": {
+  "text": "Meedoen met de test"
+ },
+ "tester_email.pending_review": {
+  "text": "Google controleert deze versie nog. Jullie kunnen nu al meedoen met de test; zegt Google Play dat de app niet beschikbaar is, kijk dan over een paar uur nog eens."
+ },
+ "tester_email.parents_already_heading": {
+  "text": "Testen jullie al mee?"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Update de app in Google Play."
+ },
+ "tester_email.parents_update_text": {
+  "text": "Testen jullie al mee? Update de app in Google Play:"
+ },
+ "tester_email.store_button": {
+  "text": "Openen in Google Play"
+ },
+ "tester_email.kids_heading": {
+  "text": "Voor kinderen"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play laat kinderen (Google-accounts van minderjarigen) niet meedoen aan tests. Tijdens de test kan een kind de app {app_name} op twee manieren gebruiken:"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Het kind heeft geen eigen telefoon"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Gebruik de app uit Google Play op de telefoon van een ouder: kies in Opties “Naar het account van je kind” en geef de telefoon aan jullie kind. Terug naar het ouderaccount gaan jullie met vingerafdruk, pincode of patroon, net zoals je de telefoon zelf ontgrendelt."
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Het kind heeft geen eigen telefoon: gebruik de app uit Google Play op de telefoon van een ouder. Kies in Opties “Naar het account van je kind” en geef de telefoon aan jullie kind. Terug naar het ouderaccount gaan jullie met vingerafdruk, pincode of patroon, net zoals je de telefoon zelf ontgrendelt."
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Het kind heeft een eigen telefoon"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Installeer de app daarop via deze link. Android vraagt toestemming om een app van buiten Google Play te installeren; volgende versies downloadt de app daarna zelf."
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Het kind heeft een eigen telefoon: installeer de app daarop via deze link (Android vraagt toestemming om een app van buiten Google Play te installeren; volgende versies downloadt de app zelf):"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Downloaden voor het kind"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "Na de lancering is de app {app_name} in Google Play ook beschikbaar op telefoons van kinderen."
+ },
+ "tester_email.feedback_html": {
+  "text": "Werkt er iets niet of hebben jullie een idee? Beantwoord deze e-mail, we lezen alles."
+ },
+ "tester_email.feedback_text": {
+  "text": "Werkt er iets niet of hebben jullie een idee? Beantwoord gewoon deze e-mail."
+ },
+ "tester_email.signoff": {
+  "text": "Groetjes aan het hele gezin!"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "Jullie staan op de testerslijst van de app {app_name}. Willen jullie niet meer testen? Antwoord dan met “afmelden”."
+ }
+}

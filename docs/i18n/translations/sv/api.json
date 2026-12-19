@@ -1,0 +1,506 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "Du har {count} avisering",
+   "other": "Du har {count} aviseringar"
+  }
+ },
+ "notify.digest_body_more": {
+  "text": "{titles} med flera"
+ },
+ "notify.task_new_title": {
+  "text": "Nytt uppdrag"
+ },
+ "notify.report_title": {
+  "text": "{name}: fixat!"
+ },
+ "notify.report_body": {
+  "text": "{title}. Kolla och godkänn."
+ },
+ "notify.approved_title": {
+  "text": "Godkänt! +{points} p"
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · du har fått ett nytt klistermärke!"
+ },
+ "notify.rejected_title": {
+  "text": "Försök igen: {title}"
+ },
+ "notify.rejected_body_default": {
+  "text": "Mamma eller pappa vill att du försöker en gång till."
+ },
+ "notify.reward_title": {
+  "text": "{name} har valt en belöning"
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} p). Markera den när du har lämnat över den."
+ },
+ "notify.bonus_title": {
+  "text": "Bonus! +{amount} p"
+ },
+ "notify.bonus_body": {
+  "text": "För: {reason}"
+ },
+ "notify.reminder_title": {
+  "text": "Dagens uppdrag"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Du har ett uppdrag kvar. Du fixar det!",
+   "other": "Du har {count} uppdrag kvar. Du fixar det!"
+  }
+ },
+ "api_err.date_in_past": {
+  "text": "Det går inte att lägga till ett uppdrag på en dag som har passerat. Lägg till det i dag."
+ },
+ "api_err.task_has_history": {
+  "text": "Det här uppdraget är redan klart, så det går inte att ändra. Uppdatera appen för att kunna ge det igen."
+ },
+ "api_err.invite_invalid": {
+  "text": "Koden fungerar inte – den kan ha gått ut. Be en vuxen om en ny kod och försök igen."
+ },
+ "api_err.invite_expired": {
+  "text": "Koden har gått ut eller har redan använts – be en vuxen om en ny kod."
+ },
+ "api_err.points_too_high": {
+  "text": "Du kan inte ge fler poäng än uppdraget är värt."
+ },
+ "api_err.feature_disabled": {
+  "text": "Egna klistermärkespaket är avstängda i gratisversionen. Paket som du redan har lagt till fungerar som vanligt."
+ },
+ "api_err.move_to_today": {
+  "text": "Flytta uppdraget till i dag för att kunna godta det efter tidsfristen."
+ },
+ "api_err.move_to_today_future": {
+  "text": "Flytta uppdraget till i dag för att kunna godta det."
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Kod för att byta lösenord"
+ },
+ "email_reset.intro": {
+  "text": "Någon har bett om att få byta lösenord till ett konto i appen {app_name} (uppdrag och belöningar för familjen)."
+ },
+ "email_reset.code_line": {
+  "text": "Din kod: {code}"
+ },
+ "email_reset.validity": {
+  "text": "Koden gäller i 15 minuter."
+ },
+ "email_reset.not_you": {
+  "text": "Om det inte var du kan du strunta i det här mejlet."
+ },
+ "email_reset.reply_footer": {
+  "text": "Den som har skapat appen {app_name} får svaren på det här mejlet."
+ },
+ "api_label.ledger_bonus": {
+  "text": "Bonus från en vuxen: {note}"
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Uppdrag"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Bonus: alla klistermärken samlade"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Bonus för din svit"
+ },
+ "api_label.ledger_shop": {
+  "text": "Butik: {item}"
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "sak"
+ },
+ "api_label.ledger_reward": {
+  "text": "Belöning: {reward}"
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "In i spargrisen"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "Ut ur spargrisen"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Bonus för att du sparar"
+ },
+ "api_label.ledger_refund": {
+  "text": "Poäng tillbaka: {reward}"
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Ikoner för uppdrag och belöningar (inbyggda)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, MIT-licens"
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}"
+ },
+ "page_privacy.html_title": {
+  "text": "Integritetspolicy"
+ },
+ "page_privacy.title": {
+  "text": "Integritetspolicy för appen {app_name}"
+ },
+ "page_privacy.updated": {
+  "text": "Senast ändrad: {updated_date}"
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>Kort sagt:</strong> vi samlar bara in det som behövs för att appen ska fungera i familjen. Barn anger varken e-postadress, lösenord eller sitt riktiga namn. Det finns inga annonser, ingen analys och ingen spårning. Vi säljer inga uppgifter och delar dem inte med någon, utom med de företag som tekniskt driver appen."
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Vem som ansvarar för uppgifterna"
+ },
+ "page_privacy.s1_p1": {
+  "text": "Personuppgiftsansvarig är {controller}. Kontakt i alla frågor om personuppgifter: <a href=\"mailto:{contact_email}\">{contact_email}</a>."
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. Vilka uppgifter vi samlar in och varför"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Uppgifter"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "Vems"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Varför"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "E-postadress och lösenord (vi sparar bara ett PBKDF2-hashvärde av lösenordet, aldrig själva lösenordet)"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "vuxna"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "inloggning, byte av glömt lösenord"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Den vuxnas namn, familjens namn"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "vuxna"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "visas för familjemedlemmarna i appen"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Barnets namn som valts i appen (kan vara ett smeknamn; vi ber er att inte skriva in efternamn)"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "barn"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "visas för familjemedlemmarna i appen"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Profilbild (frivillig, förminskas på telefonen till 256 pixlar)"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "endast vuxna"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "profilbild som familjen ser"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Vald avatar och ram (färdiga bilder från appen)"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "alla"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "profilbild som familjen ser"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Uppdrag, inskickade uppdrag, godkännanden, förälderns kommentarer, poäng, klistermärken, belöningar och utlämnade belöningar"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "familjen"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "för att appen ska fungera"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Bilder som en förälder har lagt till i egna klistermärkespaket"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "vuxna"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "klistermärken och belöningar i familjen"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Inställningar: tidszon, tysta timmar, tid för påminnelse, appens utseende"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "familjen"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "för att appen ska fungera"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Token för pushaviseringar (Firebase Cloud Messaging) och appens versionsnummer"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "alla"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "för att skicka aviseringar om uppdrag och belöningar"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Sessions-id (slumpmässigt, vi sparar bara dess hashvärde)"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "alla"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "för att du ska förbli inloggad"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "IP-adress"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "alla"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "skydd mot försök att gissa lösenord och koder (räknarna för försök nollställs efter 15–60 minuter) samt serverns tekniska loggar (några dagar)"
+ },
+ "page_privacy.s2_p1": {
+  "text": "Vi samlar inte in plats, kontakter, telefonnummer, annonserings-id eller uppgifter om hur du använder andra appar. Appen innehåller inga annonser och inga analysverktyg."
+ },
+ "page_privacy.s2_p2": {
+  "text": "QR-koden för att gå med skannas av Googles kodläsare (Google ML Kit/Google Play-tjänster) direkt på telefonen; appen får ingen åtkomst till kameran eller till bilder från den."
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Barn"
+ },
+ "page_privacy.s3_item1": {
+  "text": "Barnets profil skapas och hanteras av en förälder eller vårdnadshavare. Barnet går med via en QR-kod för engångsbruk eller en 6-siffrig kod från en vuxen; samtycke och tillsyn är förälderns ansvar."
+ },
+ "page_privacy.s3_item2": {
+  "text": "Vi samlar inte in e-postadress, lösenord, efternamn, födelsedatum eller plats från barnet. Barnet väljer bara ett namn (kan vara ett smeknamn) samt en avatar och en ram bland färdiga bilder i appen. Barn kan inte lägga till foton."
+ },
+ "page_privacy.s3_item3": {
+  "text": "Barnets uppgifter syns bara för barnets familj i appen. De är inte offentliga och lämnas inte ut till någon annan."
+ },
+ "page_privacy.s3_item4": {
+  "text": "En förälder kan när som helst ändra barnets namn eller ta bort barnets profil tillsammans med alla uppgifter (Alternativ → barnet → Ta bort från familjen)."
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Rättslig grund (dataskyddsförordningen, GDPR)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Fullgörande av avtal, det vill säga att tillhandahålla tjänsten som du använder (artikel 6.1 b i dataskyddsförordningen): konto, familj, uppdrag, aviseringar."
+ },
+ "page_privacy.s4_item2": {
+  "text": "Berättigat intresse (artikel 6.1 f i dataskyddsförordningen): säkerhet, skydd mot missbruk, tekniska loggar."
+ },
+ "page_privacy.s4_item3": {
+  "text": "Barnets personuppgifter behandlar vi på begäran av och under tillsyn av den förälder eller vårdnadshavare som skapar barnets profil."
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Var uppgifterna finns och vem som behandlar dem"
+ },
+ "page_privacy.s5_p1": {
+  "text": "Vi säljer inga uppgifter och delar dem inte med andra företag i marknadsföringssyfte. Vi anlitar bara leverantörer som tekniskt driver appen på vårt uppdrag:"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: appens server, databas och filer (Cloudflare Workers, D1, R2). Databasen och filerna lagras i Europa (region Västeuropa). Cloudflare skickar också e-post med kod för att byta lösenord (Cloudflare Email Sending)."
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: leverans av pushaviseringar till telefonen. En avisering innehåller en kort text, till exempel uppdragets titel och en persons namn."
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit/Google Play-tjänster</strong>: kodläsare för QR-koder som körs på telefonen."
+ },
+ "page_privacy.s5_p2": {
+  "text": "Om en leverantör behandlar uppgifter utanför Europeiska ekonomiska samarbetsområdet (EES) sker det med stöd av standardavtalsklausuler eller ett beslut av Europeiska kommissionen om adekvat skyddsnivå."
+ },
+ "page_privacy.s5_p3": {
+  "text": "Anslutningen till servern är krypterad (HTTPS). Foton och bilder är bara tillgängliga via signerade adresser som gäller i högst 48 timmar."
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. Hur länge vi sparar uppgifterna"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Konto- och familjeuppgifter: så länge kontot finns. När ett konto eller en familj tas bort raderas uppgifterna direkt, även foton."
+ },
+ "page_privacy.s6_item2": {
+  "text": "Inbjudningskoder och koder för byte av lösenord: gäller i 15 minuter, sedan går de inte att använda."
+ },
+ "page_privacy.s6_item3": {
+  "text": "Räknare för inloggningsförsök (med IP-adress eller e-postadress): från 15 minuter till 1 timme."
+ },
+ "page_privacy.s6_item4": {
+  "text": "Serverns tekniska loggar hos Cloudflare: några dagar."
+ },
+ "page_privacy.s6_item5": {
+  "text": "Token för aviseringar: tills du loggar ut, tar bort kontot eller Google ogiltigförklarar token."
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Ta bort kontot"
+ },
+ "page_privacy.s7_p1": {
+  "text": "Du kan ta bort ditt konto i appen: Alternativ → Konto → Ta bort kontot. Familjens administratör kan först lämna över administratörsrollen till en annan vuxen och bara ta bort sitt eget konto, eller ta bort hela familjen med alla uppgifter. Du kan också mejla <a href=\"mailto:{contact_email}\">{contact_email}</a> från kontots e-postadress. Mer information: <a href=\"/delete-account\">så tar du bort ditt konto</a>."
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Dina rättigheter"
+ },
+ "page_privacy.s8_p1": {
+  "text": "Du har rätt att få tillgång till dina personuppgifter, att få dem rättade eller raderade, att begära begränsning av behandlingen, rätt till dataportabilitet och rätt att invända mot behandlingen. En förälder eller vårdnadshavare utövar dessa rättigheter för barnets räkning. De flesta ändringar kan du göra själv i appen; i andra frågor kan du mejla <a href=\"mailto:{contact_email}\">{contact_email}</a> – vi svarar inom 30 dagar."
+ },
+ "page_privacy.s8_p2": {
+  "text": "Du har också rätt att lämna in ett klagomål till den polska tillsynsmyndigheten för dataskydd, Prezes Urzędu Ochrony Danych Osobowych (UODO), ul. Stawki 2, 00-193 Warszawa, Polen, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>."
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Ändringar"
+ },
+ "page_privacy.s9_p1": {
+  "text": "Vi informerar i appen om viktiga ändringar i den här policyn. Datum för senaste ändring står överst på sidan."
+ },
+ "page_delete.html_title": {
+  "text": "Ta bort konto"
+ },
+ "page_delete.title": {
+  "text": "Så tar du bort ditt konto i appen {app_name}"
+ },
+ "page_delete.subtitle": {
+  "text": "Appen {app_name}, {controller}"
+ },
+ "page_delete.in_app_heading": {
+  "text": "I appen (direkt)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Logga in som vuxen."
+ },
+ "page_delete.in_app_item2": {
+  "text": "Öppna <strong>Alternativ</strong> och scrolla ned till avsnittet <strong>Konto</strong>."
+ },
+ "page_delete.in_app_item3": {
+  "text": "Tryck på <strong>Ta bort kontot</strong>."
+ },
+ "page_delete.in_app_item4": {
+  "text": "Skriv ditt lösenord och bekräfta."
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Familjens administratör</strong> (den vuxna som skapade familjen eller som har fått rollen överlämnad): om du vill gå ur familjen men låta den finnas kvar, lämnar du först över rollen till en annan vuxen: <strong>Alternativ → Föräldrar och andra vuxna → Lämna över administratörsrollen</strong> (samma knapp finns också i fönstret <strong>Ta bort familjen</strong>). Ta sedan bort ditt konto med knappen <strong>Ta bort kontot</strong> längst ned i Alternativ; familjen finns kvar och uppdragen du har skapat går över till den nya administratören. Du kan också ta bort hela familjen direkt med knappen <strong>Ta bort familjen</strong> längst ned i Alternativ. Om du är den enda vuxna kan du bara ta bort hela familjen."
+ },
+ "page_delete.in_app_p2": {
+  "text": "Ett barns profil tas bort av familjens administratör: <strong>Alternativ → tryck på barnet → Ta bort från familjen</strong>. Barn har inget eget konto med e-postadress."
+ },
+ "page_delete.by_email_heading": {
+  "text": "Via e-post (inom 30 dagar)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "Om du inte kommer åt appen kan du mejla <a href=\"mailto:{contact_email}?subject=Ta%20bort%20konto\">{contact_email}</a> från e-postadressen som du loggar in med och be oss ta bort ditt konto (eller hela familjen, om du är dess administratör). Vi raderar uppgifterna inom 30 dagar och bekräftar det via e-post."
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "Vad som tas bort"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>En vuxens konto:</strong> e-postadress, lösenordets hashvärde, namn, profilbild, sessioner, token för aviseringar, inbjudningskoder och koder för byte av lösenord. Uppdrag som personen har skapat finns kvar i familjen (de knyts till administratören, även till en ny om den som tar bort sitt konto har lämnat över rollen), utan personens uppgifter."
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Hela familjen (administratör):</strong> alla medlemmar och deras uppgifter, uppdrag, inskickade uppdrag, poäng, klistermärken, belöningar, egna klistermärkespaket, alla foton och bilder samt familjens inställningar."
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Ett barns profil:</strong> namn, avatar och ramar, poäng, klistermärken, historik över uppdrag och belöningar, sessioner och token för aviseringar."
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "Borttagning i appen sker direkt och kan inte ångras. Vi sparar inga kopior av raderade uppgifter. Serverns kortlivade tekniska loggar (IP-adress, tidpunkt för begäran) försvinner av sig själva efter några dagar."
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Integritetspolicy</a>"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Ta bort konto"
+ },
+ "tester_email.subject": {
+  "text": "En ny version av appen {app_name} ({version}) väntar på er!"
+ },
+ "tester_email.header_tagline": {
+  "text": "familjeuppdrag · version {version}"
+ },
+ "tester_email.greeting": {
+  "text": "Hej!"
+ },
+ "tester_email.intro_html": {
+  "text": "En ny version av appen {app_name} har kommit. Tack för att ni testar den tillsammans med oss!"
+ },
+ "tester_email.intro_text": {
+  "text": "Det finns en ny version av appen {app_name} ({version}). Tack för att ni testar den tillsammans med oss!"
+ },
+ "tester_email.whats_new_heading": {
+  "text": "Nyheter"
+ },
+ "tester_email.parents_heading": {
+  "text": "För föräldrar"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "Är ni inte med i testet än?"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Gå med och installera appen från Google Play med samma Google-konto som det här mejlet skickades till."
+ },
+ "tester_email.parents_join_text": {
+  "text": "Är ni inte med i testet än? Gå med här (med samma Google-konto som det här mejlet skickades till):"
+ },
+ "tester_email.join_button": {
+  "text": "Gå med i testet"
+ },
+ "tester_email.pending_review": {
+  "text": "Google granskar fortfarande den här versionen. Ni kan gå med i testet redan nu – om Google Play visar att appen inte är tillgänglig kan ni titta igen om några timmar."
+ },
+ "tester_email.parents_already_heading": {
+  "text": "Testar ni redan?"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Uppdatera appen i Google Play."
+ },
+ "tester_email.parents_update_text": {
+  "text": "Testar ni redan? Uppdatera appen i Google Play:"
+ },
+ "tester_email.store_button": {
+  "text": "Öppna i Google Play"
+ },
+ "tester_email.kids_heading": {
+  "text": "För barn"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play låter inte barn (Google-konton för minderåriga) gå med i tester. Under testperioden kan barnet använda appen {app_name} på ett av två sätt:"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Barnet har ingen egen telefon"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Använd appen från Google Play på en förälders telefon: välj ”Byt till barnets konto” under Alternativ och ge telefonen till barnet. För att komma tillbaka till förälderns konto låser ni upp med fingeravtryck, pinkod eller mönster, precis som när ni låser upp telefonen."
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Barnet har ingen egen telefon: använd appen från Google Play på en förälders telefon. Välj ”Byt till barnets konto” under Alternativ och ge telefonen till barnet. För att komma tillbaka till förälderns konto låser ni upp med fingeravtryck, pinkod eller mönster, precis som när ni låser upp telefonen."
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Barnet har en egen telefon"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Installera appen på den via den här länken. Android frågar om tillstånd att installera från en källa utanför butiken, och sedan hämtar appen nya versioner själv."
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Barnet har en egen telefon: installera appen på den via den här länken (Android frågar om tillstånd att installera från en källa utanför butiken, sedan hämtar appen nya versioner själv):"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Hämta till barnets telefon"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "Efter lanseringen finns appen {app_name} i Google Play även för barnens telefoner."
+ },
+ "tester_email.feedback_html": {
+  "text": "Är det något som inte fungerar, eller har ni en idé? Svara på det här mejlet – vi läser allt."
+ },
+ "tester_email.feedback_text": {
+  "text": "Är det något som inte fungerar, eller har ni en idé? Svara bara på det här mejlet."
+ },
+ "tester_email.signoff": {
+  "text": "Varma hälsningar till hela familjen!"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "Ni står på testarlistan för appen {app_name} och får därför det här mejlet. Vill ni inte testa längre? Svara ”avregistrera”."
+ }
+}

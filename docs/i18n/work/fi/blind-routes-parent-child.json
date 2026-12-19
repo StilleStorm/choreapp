@@ -1,0 +1,3013 @@
+{
+ "parent_layout.tab_today": {
+  "text": "Tänään",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_week": {
+  "text": "Viikko",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_tasks": {
+  "text": "Tehtävät",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_kids": {
+  "text": "Lapset",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_rewards": {
+  "text": "Palkinnot",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_settings": {
+  "text": "Asetukset",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon (6 tabs, narrow space)"
+ },
+ "child_layout.tab_today": {
+  "text": "Tänään",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_week": {
+  "text": "Viikko",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_points": {
+  "text": "Pisteet",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_shop": {
+  "text": "Kauppa",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_profile": {
+  "text": "Profiili",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "parent_kids.title": {
+  "text": "Lapset",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Children screen, screen heading"
+ },
+ "parent_kids.balance": {
+  "text": "{points} p",
+  "who": "parent",
+  "where": "Child card in the list, points balance (bold number)",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_kids.streak_days": {
+  "plural": {
+   "one": "{count} päivä",
+   "other": "{count} päivää"
+  },
+  "who": "parent",
+  "where": "Child card, next to the flame icon: current streak of consecutive days",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_kids.streak_record": {
+  "text": "ennätys {count}",
+  "who": "parent",
+  "where": "Child card, grey text: longest streak",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_kids.empty": {
+  "text": "Lapsia ei ole vielä lisätty.",
+  "who": "parent",
+  "where": "Children screen, empty state"
+ },
+ "parent_kids.add_child_button": {
+  "text": "Lisää lapsi",
+  "who": "parent",
+  "max": 24,
+  "where": "Children screen, button in the empty state (leads to Settings)"
+ },
+ "parent_tasks.title": {
+  "text": "Tehtävät",
+  "who": "parent",
+  "max": 24,
+  "where": "Missions screen (template menu), heading"
+ },
+ "parent_tasks.new_button": {
+  "text": "Uusi",
+  "who": "parent",
+  "max": 10,
+  "where": "Missions screen, small button with a plus in the header"
+ },
+ "parent_tasks.empty": {
+  "text": "Tehtäviä ei ole vielä.",
+  "who": "parent",
+  "where": "Missions screen, empty state"
+ },
+ "parent_tasks.add_first_button": {
+  "text": "Lisää ensimmäinen tehtävä",
+  "who": "parent",
+  "max": 28,
+  "where": "Missions screen, button in the empty state"
+ },
+ "parent_tasks.row_meta": {
+  "text": "{recurrence} · {badge}",
+  "who": "parent",
+  "where": "Template row in the list, grey caption under the title (for one-time missions only the badge)",
+  "vars": [
+   "recurrence",
+   "badge"
+  ]
+ },
+ "parent_tasks.section_recurring": {
+  "text": "Toistuvat",
+  "who": "parent",
+  "max": 30,
+  "where": "Missions screen, list section title"
+ },
+ "parent_tasks.section_one_off": {
+  "text": "Kertaluonteiset",
+  "who": "parent",
+  "max": 30,
+  "where": "Missions screen, list section title"
+ },
+ "parent_settings_theme.title": {
+  "text": "Sovelluksen ulkoasu",
+  "who": "parent",
+  "max": 28,
+  "where": "Parent's theme picker screen, heading with a back button"
+ },
+ "parent_settings_theme.hint": {
+  "text": "Teeman näet vain sinä – jokaisessa puhelimessa, jolla kirjaudut sisään.",
+  "who": "parent",
+  "where": "Parent's theme picker screen, grey description under the heading"
+ },
+ "parent_settings_theme.apply_button": {
+  "text": "Ota käyttöön",
+  "who": "parent",
+  "max": 16,
+  "where": "Button under each theme preview"
+ },
+ "parent_tasks_new.title": {
+  "text": "Uusi tehtävä",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission template screen, heading"
+ },
+ "parent_tasks_new.submit_button": {
+  "text": "Lisää tehtäväpohja",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission form, main button (then immediately the choice of whom to assign it to)"
+ },
+ "parent_tasks_new.submit_hint": {
+  "text": "Heti sen jälkeen valitset, kenelle ja mille päivälle annat tehtävän.",
+  "who": "parent",
+  "where": "New mission form, hint next to the button"
+ },
+ "parent_tasks_new.save_only_button": {
+  "text": "Tallenna vain pohjaksi",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission form, second button (save without assigning)"
+ },
+ "parent_tasks_assign.title": {
+  "text": "Anna tehtävä",
+  "who": "parent",
+  "max": 28,
+  "where": "Screen for assigning a mission from a template, heading"
+ },
+ "parent_tasks_assign.saved_info": {
+  "text": "Tallennettu Tehtävät-välilehdelle. Valitse nyt, kuka tekee ja milloin.",
+  "who": "parent",
+  "where": "Info box shown after a template is created"
+ },
+ "parent_tasks_assign.submit_button": {
+  "text": "Anna tehtävä",
+  "who": "parent",
+  "max": 16,
+  "where": "Assignment form, main button (assigns the mission)"
+ },
+ "child_themes.title": {
+  "text": "Sovelluksen ulkoasu",
+  "who": "child",
+  "max": 28,
+  "where": "Child's theme screen, heading with a back button"
+ },
+ "child_themes.button_says_heading": {
+  "text": "Painikkeen teksti",
+  "who": "child",
+  "max": 30,
+  "where": "Card for choosing the wording form of the \"done\" button label"
+ },
+ "child_themes.done_masculine": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control: masculine form of the mission-submit button label"
+ },
+ "child_themes.done_feminine": {
+  "text": "Tein sen!",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control: feminine form of the mission-submit button label"
+ },
+ "child_themes.pick_theme_heading": {
+  "text": "Valitse teema",
+  "who": "child",
+  "max": 30,
+  "where": "Child's theme screen, section title above the theme grid"
+ },
+ "child_week.title": {
+  "text": "Viikko",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Week screen, heading"
+ },
+ "child_week.subtitle": {
+  "text": "Mitä tulevina päivinä on tiedossa",
+  "who": "child",
+  "where": "Child's Week screen, subtitle under the heading"
+ },
+ "child_week.day_title": {
+  "text": "{weekday} {date}",
+  "who": "child",
+  "where": "Day header: weekday name in capitals plus the date in grey",
+  "vars": [
+   "weekday",
+   "date"
+  ]
+ },
+ "child_week.free_day": {
+  "text": "Vapaapäivä!",
+  "who": "child",
+  "max": 16,
+  "where": "Empty day in the week (no missions)"
+ },
+ "child_week.due_time": {
+  "text": "ennen {time}",
+  "who": "child",
+  "max": 12,
+  "where": "Mission row, grey text: time by which to do it",
+  "vars": [
+   "time"
+  ]
+ },
+ "child_week.points_badge": {
+  "text": "+{points}",
+  "who": "child",
+  "where": "Mission row, badge with the points value",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.toast_approved": {
+  "text": "{name}: +{points} p{extras}",
+  "who": "parent",
+  "where": "Toast after a submission is approved",
+  "vars": [
+   "name",
+   "points",
+   "extras"
+  ]
+ },
+ "parent_today.toast_extras_joiner": {
+  "text": " ja {list}",
+  "who": "parent",
+  "where": "Toast after approval: connector word before the list of extras (stickers, bonus)",
+  "vars": [
+   "list"
+  ]
+ },
+ "parent_today.toast_extra_stickers": {
+  "plural": {
+   "one": "tarra",
+   "other": "{count} tarraa"
+  },
+  "who": "parent",
+  "where": "Toast after approval, extra: how many stickers the child received",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_today.toast_extra_bonus": {
+  "text": "+{points} p bonusta",
+  "who": "parent",
+  "where": "Toast after approval, extra: bonus points instead of a sticker",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.toast_sent_back": {
+  "text": "Palautettu korjattavaksi.",
+  "who": "parent",
+  "where": "Toast after a mission is sent back for correction"
+ },
+ "parent_today.toast_task_not_found": {
+  "text": "Tehtävää ei löytynyt. Päivitä näkymä.",
+  "who": "parent",
+  "where": "Toast when the mission to be moved cannot be opened"
+ },
+ "parent_today.title": {
+  "text": "Tänään",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Today screen, heading"
+ },
+ "parent_today.section_to_review": {
+  "text": "Tarkistettavat",
+  "who": "parent",
+  "max": 30,
+  "where": "Today screen, title of the submissions section; when there are some, the count is appended in parentheses",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_today.no_approvals": {
+  "text": "Ei mitään tarkistettavaa.",
+  "who": "parent",
+  "where": "Today screen, empty state of the to-review section"
+ },
+ "parent_today.reported_at": {
+  "text": "ilmoitti klo {time}",
+  "who": "parent",
+  "where": "Submission card, grey text under the child's name",
+  "vars": [
+   "time"
+  ]
+ },
+ "parent_today.task_from_day": {
+  "text": " · tehtävän päivä: {day}",
+  "who": "parent",
+  "where": "Submission card, note shown when the mission is from another day",
+  "vars": [
+   "day"
+  ]
+ },
+ "parent_today.late_badge": {
+  "text": "myöhässä",
+  "who": "parent",
+  "max": 14,
+  "where": "Submission card, red badge"
+ },
+ "parent_today.late_other_day_hint": {
+  "text": "Ilmoitettu liian myöhään sille päivälle. Jos haluat kuitata tehtävän myöhässä, siirrä se tähän päivään.",
+  "who": "parent",
+  "where": "Late submission card (after 05:00 the next day), grey text"
+ },
+ "parent_today.reject_button": {
+  "text": "Palauta",
+  "who": "parent",
+  "max": 14,
+  "where": "Late submission card, red button with an X"
+ },
+ "parent_today.move_to_today_button": {
+  "text": "Siirrä tähän päivään",
+  "who": "parent",
+  "max": 20,
+  "where": "Late submission card, main button"
+ },
+ "parent_today.late_same_day_hint": {
+  "text": "Myöhässä, mutta samana päivänä. Kuittaus ei katkaise putkea.",
+  "who": "parent",
+  "where": "Card of a submission late on the same day, grey text"
+ },
+ "parent_today.less_button": {
+  "text": "Vähemmän",
+  "who": "parent",
+  "max": 10,
+  "where": "Late submission card, middle of three buttons (accept for fewer points)"
+ },
+ "parent_today.pass_button": {
+  "text": "Kuittaa",
+  "who": "parent",
+  "max": 10,
+  "where": "Late submission card, green button with a checkmark (three buttons in a row)"
+ },
+ "parent_today.redo_button": {
+  "text": "Palauta",
+  "who": "parent",
+  "max": 16,
+  "where": "Submission card, red button with an X (send back for correction)"
+ },
+ "parent_today.approve_button": {
+  "text": "Hyväksy",
+  "who": "parent",
+  "max": 16,
+  "where": "Submission card, green button with a checkmark"
+ },
+ "parent_today.child_done_count": {
+  "text": "{done}/{total} tehty",
+  "who": "parent",
+  "where": "Today screen, child section header, on the right",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "parent_today.child_no_tasks": {
+  "text": "Ei tehtäviä tänään.",
+  "who": "parent",
+  "where": "Today screen, child's empty mission list"
+ },
+ "parent_today.no_children": {
+  "text": "Lisää lapsi Asetuksissa ja sen jälkeen ensimmäinen tehtävä.",
+  "who": "parent",
+  "where": "Today screen, empty state when there are no children"
+ },
+ "parent_today.go_to_settings_button": {
+  "text": "Siirry asetuksiin",
+  "who": "parent",
+  "max": 24,
+  "where": "Today screen, button in the empty state"
+ },
+ "parent_today.reject_sheet_title": {
+  "text": "Palauta korjattavaksi",
+  "who": "parent",
+  "max": 24,
+  "where": "Slide-up panel for sending back for correction, title"
+ },
+ "parent_today.sheet_task_line": {
+  "text": "{name}: {task}",
+  "who": "parent",
+  "where": "\"Send back\" and \"accept for fewer points\" panels: child's name (bold) and mission title",
+  "vars": [
+   "name",
+   "task"
+  ]
+ },
+ "parent_today.reject_comment_label": {
+  "text": "Mitä pitää korjata? (valinnainen)",
+  "who": "parent",
+  "where": "Send-back panel, label of the text field"
+ },
+ "parent_today.reject_comment_placeholder": {
+  "text": "esim. Sängyn alla on vielä palikoita",
+  "who": "parent",
+  "where": "Send-back panel, placeholder of the comment field (max 300 characters of input)"
+ },
+ "parent_today.reject_submit_button": {
+  "text": "Palauta korjattavaksi",
+  "who": "parent",
+  "max": 28,
+  "where": "Send-back panel, full-width red button"
+ },
+ "parent_today.less_sheet_title": {
+  "text": "Kuittaa vähemmällä",
+  "who": "parent",
+  "max": 24,
+  "where": "Slide-up panel for accepting for fewer points, title"
+ },
+ "parent_today.less_question": {
+  "text": "Montako pistettä? Tehtävän arvo on {points} p.",
+  "who": "parent",
+  "where": "Accept-for-fewer-points panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.less_chip": {
+  "text": "{points} p",
+  "who": "parent",
+  "max": 8,
+  "where": "Accept-for-fewer-points panel, chips for choosing the number of points",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.less_submit_button": {
+  "text": "Kuittaa: {points} p",
+  "who": "parent",
+  "max": 24,
+  "where": "Accept-for-fewer-points panel, green button",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_week.title": {
+  "text": "Viikko",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Week screen, heading"
+ },
+ "parent_week.prev_week_aria": {
+  "text": "Edellinen viikko",
+  "who": "parent",
+  "where": "Week screen, aria-label of the left arrow button"
+ },
+ "parent_week.next_week_aria": {
+  "text": "Seuraava viikko",
+  "who": "parent",
+  "where": "Week screen, aria-label of the right arrow button"
+ },
+ "parent_week.no_children": {
+  "text": "Lisää lapset Asetuksissa, niin näet viikon.",
+  "who": "parent",
+  "where": "Week screen, empty state when there are no children"
+ },
+ "parent_week.cell_aria": {
+  "text": "{name}, {date}: tehty {done}/{total}",
+  "who": "parent",
+  "where": "Week grid, aria-label of a child's day cell (the visible text is done/total)",
+  "vars": [
+   "name",
+   "date",
+   "done",
+   "total"
+  ]
+ },
+ "parent_week.legend_all_done": {
+  "text": "kaikki tehty",
+  "who": "parent",
+  "where": "Legend under the week grid (coloured square plus text)"
+ },
+ "parent_week.legend_waiting": {
+  "text": "odottaa tarkistusta",
+  "who": "parent",
+  "where": "Legend under the week grid"
+ },
+ "parent_week.legend_overdue": {
+  "text": "myöhässä",
+  "who": "parent",
+  "where": "Legend under the week grid"
+ },
+ "parent_week.day_sheet_title": {
+  "text": "{name}: {date}",
+  "who": "parent",
+  "where": "Slide-up panel for a child's day, title",
+  "vars": [
+   "name",
+   "date"
+  ]
+ },
+ "parent_week.day_sheet_empty": {
+  "text": "Ei tehtäviä.",
+  "who": "parent",
+  "where": "Child's day panel, empty list"
+ },
+ "parent_task.fallback_title": {
+  "text": "Tehtävä",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission template screen, heading before the title has loaded"
+ },
+ "parent_task.head_meta": {
+  "text": "{recurrence} · {points} p{due}",
+  "who": "parent",
+  "where": "Template card, grey text under the title",
+  "vars": [
+   "recurrence",
+   "points",
+   "due"
+  ]
+ },
+ "parent_task.due_suffix": {
+  "text": " · klo {time} mennessä",
+  "who": "parent",
+  "where": "Time note in the template/series description",
+  "vars": [
+   "time"
+  ]
+ },
+ "parent_task.assign_button": {
+  "text": "Anna tehtävä",
+  "who": "parent",
+  "max": 16,
+  "where": "Template screen, main button with a plus"
+ },
+ "parent_task.active_series_heading": {
+  "text": "Käynnissä olevat toistot",
+  "who": "parent",
+  "max": 30,
+  "where": "Template screen, section title"
+ },
+ "parent_task.series_meta": {
+  "text": "{recurrence}{due} · {points} p",
+  "who": "parent",
+  "where": "Series card, grey text under the children's names",
+  "vars": [
+   "recurrence",
+   "due",
+   "points"
+  ]
+ },
+ "parent_task.series_assignees": {
+  "text": "{names}",
+  "who": "parent",
+  "where": "Series card, names of the assigned children",
+  "vars": [
+   "names"
+  ]
+ },
+ "parent_task.stop_series_confirm": {
+  "text": "Lopetetaanko toisto huomisesta alkaen? Tämän päivän ja aiemmat tehtävät säilyvät.",
+  "who": "parent",
+  "where": "Series card, confirmation question"
+ },
+ "parent_task.cancel_button": {
+  "text": "Peruuta",
+  "who": "parent",
+  "max": 14,
+  "where": "Template screen, cancel button (confirmations, editing)"
+ },
+ "parent_task.stop_button": {
+  "text": "Lopeta",
+  "who": "parent",
+  "max": 14,
+  "where": "Series card, stop button (and confirmation)"
+ },
+ "parent_task.change_series_button": {
+  "text": "Muuta",
+  "who": "parent",
+  "max": 12,
+  "where": "Series card, small button with a pencil"
+ },
+ "parent_task.apply_to_series_question": {
+  "text": "Muutetaanko myös käynnissä olevat toistot huomisesta alkaen?",
+  "who": "parent",
+  "where": "Confirmation card after editing a template"
+ },
+ "parent_task.apply_to_series_hint": {
+  "text": "Vain muokatut kentät muuttuvat. Tämän päivän tehtävät pysyvät ennallaan.",
+  "who": "parent",
+  "where": "Confirmation card after editing a template, grey text"
+ },
+ "parent_task.apply_yes_button": {
+  "text": "Kyllä, huomisesta",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit confirmation card, main button"
+ },
+ "parent_task.apply_template_only_button": {
+  "text": "Vain tehtäväpohja",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit confirmation card, second button"
+ },
+ "parent_task.edit_template": {
+  "text": "Muokkaa tehtäväpohjaa",
+  "who": "parent",
+  "max": 28,
+  "where": "Template screen: button with a pencil and the title of the edit form section"
+ },
+ "parent_task.save_template_button": {
+  "text": "Tallenna tehtäväpohja",
+  "who": "parent",
+  "max": 28,
+  "where": "Template edit form, main button"
+ },
+ "parent_task.end_series_too_question": {
+  "text": "Lopetetaanko myös toistot huomisesta alkaen?",
+  "who": "parent",
+  "where": "Delete confirmation from the menu when there are active series"
+ },
+ "parent_task.end_series_too_hint": {
+  "text": "Tehtäväpohja poistuu Tehtävät-välilehdeltä. Tämän päivän ja tehdyt tehtävät säilyvät.",
+  "who": "parent",
+  "where": "Delete confirmation from the menu, grey text"
+ },
+ "parent_task.end_series_yes_button": {
+  "text": "Kyllä, lopeta toistot",
+  "who": "parent",
+  "max": 28,
+  "where": "Delete confirmation, red button"
+ },
+ "parent_task.remove_only_button": {
+  "text": "Ei, poista vain pohja",
+  "who": "parent",
+  "max": 28,
+  "where": "Delete confirmation, second button"
+ },
+ "parent_task.remove_confirm": {
+  "text": "Poistetaanko tehtäväpohja? Jo annetut tehtävät jäävät lapsille.",
+  "who": "parent",
+  "where": "Delete confirmation when there are no active series"
+ },
+ "parent_task.remove_button": {
+  "text": "Poista tehtäväpohja",
+  "who": "parent",
+  "max": 24,
+  "where": "Template screen: button with a trash can and the red confirmation button"
+ },
+ "parent_task_edit.title_series": {
+  "text": "Muuta toistoa",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit screen of an assigned mission (recurring), heading"
+ },
+ "parent_task_edit.title_task": {
+  "text": "Muuta tehtävää",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit screen of an assigned mission (one-time), heading"
+ },
+ "parent_task_edit.done_locked_info": {
+  "text": "Tämä tehtävä on jo tehty, joten sitä ei voi muuttaa. Voit antaa sen uudelleen Tehtävät-välilehdeltä.",
+  "who": "parent",
+  "where": "Info box shown when the mission has history"
+ },
+ "parent_task_edit.assign_again_button": {
+  "text": "Anna uudelleen",
+  "who": "parent",
+  "max": 24,
+  "where": "Button under the info box"
+ },
+ "parent_task_edit.save_button": {
+  "text": "Tallenna muutokset",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission edit form, main button"
+ },
+ "parent_task_edit.series_date_hint": {
+  "text": "Muutokset tulevat voimaan huomenna. Tämän päivän tehtävää voit muuttaa Tänään-välilehdellä.",
+  "who": "parent",
+  "where": "Series edit form, hint next to the date"
+ },
+ "parent_task_edit.end_series_confirm": {
+  "text": "Lopetetaanko toisto huomisesta alkaen? Tämän päivän ja aiemmat tehtävät säilyvät.",
+  "who": "parent",
+  "where": "Confirmation card for ending a series"
+ },
+ "parent_task_edit.cancel_button": {
+  "text": "Peruuta",
+  "who": "parent",
+  "max": 14,
+  "where": "Confirmation card, cancel button"
+ },
+ "parent_task_edit.end_series_button": {
+  "text": "Lopeta toisto",
+  "who": "parent",
+  "max": 24,
+  "where": "Button with a trash can and the red confirmation button"
+ },
+ "parent_task_edit.template_link": {
+  "text": "Tehtäväpohja",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button at the bottom of the edit screen leading to the template"
+ },
+ "parent_settings.err_password_too_short": {
+  "text": "Salasanassa on oltava vähintään 8 merkkiä.",
+  "who": "parent",
+  "where": "Change-password panel, error message (red frame)"
+ },
+ "parent_settings.err_passwords_differ": {
+  "text": "Salasanat eivät täsmää.",
+  "who": "parent",
+  "where": "Change-password panel, error message"
+ },
+ "parent_settings.email_changed": {
+  "text": "Sähköpostiosoite vaihdettu.",
+  "who": "parent",
+  "where": "Change-email panel, message after success"
+ },
+ "parent_settings.password_changed": {
+  "text": "Salasana vaihdettu. Muut puhelimet kirjattiin ulos.",
+  "who": "parent",
+  "where": "Change-password panel, message after success"
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "text": "Hiljaisen ajan alku- ja loppuajan on oltava eri.",
+  "who": "parent",
+  "where": "Family settings form, validation error"
+ },
+ "parent_settings.title": {
+  "text": "Asetukset",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Settings screen, heading"
+ },
+ "parent_settings.family_subtitle": {
+  "text": "Perhe: {family_name}",
+  "who": "parent",
+  "where": "Settings screen, subtitle under the heading",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.section_children": {
+  "text": "Lapset",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, section title"
+ },
+ "parent_settings.no_children": {
+  "text": "Lapsia ei ole vielä lisätty.",
+  "who": "parent",
+  "where": "Settings screen, empty list of children"
+ },
+ "parent_settings.add_child": {
+  "text": "Lisää lapsi",
+  "who": "parent",
+  "max": 28,
+  "where": "Settings screen: button with a plus; title of the add-child panel"
+ },
+ "parent_settings.section_adults": {
+  "text": "Vanhemmat ja muut aikuiset",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, title of the adults section"
+ },
+ "parent_settings.you_suffix": {
+  "text": "{name} (sinä)",
+  "who": "parent",
+  "where": "Adults list, own name with a note",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.admin_label": {
+  "text": "Ylläpitäjä",
+  "who": "parent",
+  "max": 16,
+  "where": "Adults list, grey caption under the name (may include an email after a separator)"
+ },
+ "parent_settings.add_adult_button": {
+  "text": "Lisää vanhempi tai muu aikuinen",
+  "who": "parent",
+  "max": 32,
+  "where": "Settings screen, button with a plus under the list of adults"
+ },
+ "parent_settings.transfer_admin": {
+  "text": "Siirrä ylläpitäjän rooli",
+  "who": "parent",
+  "max": 32,
+  "where": "Button with a key (Settings and the removal panel) and the title of the role-transfer panel"
+ },
+ "parent_settings.section_family": {
+  "text": "Perhe ja ilmoitukset",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen (admin only), title of the form section"
+ },
+ "parent_settings.family_name_label": {
+  "text": "Perheen nimi",
+  "who": "parent",
+  "where": "Family form, field label (max 40 characters of input)"
+ },
+ "parent_settings.reminder_label": {
+  "text": "Päivittäinen muistutus tehtävistä",
+  "who": "parent",
+  "where": "Family form, label of the time field"
+ },
+ "parent_settings.reminder_hint": {
+  "text": "Lapset, joilla on tekemättömiä tehtäviä, saavat yhden muistutuksen päivässä.",
+  "who": "parent",
+  "where": "Family form, hint under the time field"
+ },
+ "parent_settings.quiet_hours_label": {
+  "text": "Hiljainen aika",
+  "who": "parent",
+  "where": "Family form, label of the checkbox"
+ },
+ "parent_settings.quiet_from_label": {
+  "text": "Alku",
+  "who": "parent",
+  "max": 8,
+  "where": "Quiet hours, label of the start time field"
+ },
+ "parent_settings.quiet_to_label": {
+  "text": "Loppu",
+  "who": "parent",
+  "max": 8,
+  "where": "Quiet hours, label of the end time field"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "text": "Silloin kukaan ei saa ilmoituksia. Odottamaan jääneet ilmoitukset tulevat aamulla yhtenä koosteena.",
+  "who": "parent",
+  "where": "Quiet hours, grey hint"
+ },
+ "parent_settings.saved_button": {
+  "text": "Tallennettu ✓",
+  "who": "parent",
+  "max": 16,
+  "where": "Family form, button after a successful save"
+ },
+ "parent_settings.save_button": {
+  "text": "Tallenna",
+  "who": "parent",
+  "max": 16,
+  "where": "Save button (family form, member panel, login panel)"
+ },
+ "parent_settings.section_account": {
+  "text": "Tili",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, section title"
+ },
+ "parent_settings.change_email": {
+  "text": "Vaihda sähköposti",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section and title of the change-email panel"
+ },
+ "parent_settings.change_password": {
+  "text": "Vaihda salasana",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section and title of the change-password panel"
+ },
+ "parent_settings.switch_to_child": {
+  "text": "Vaihda lapsen tilille",
+  "who": "parent",
+  "max": 32,
+  "where": "Row in the Account section and title of the switching panel"
+ },
+ "parent_settings.switch_to_child_sub": {
+  "text": "Lapselle, jolla ei ole omaa puhelinta",
+  "who": "parent",
+  "where": "Row for switching to the child's account, grey caption"
+ },
+ "parent_settings.app_look": {
+  "text": "Sovelluksen ulkoasu",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section (the name of the chosen theme appears under it)"
+ },
+ "parent_settings.app_version": {
+  "text": "Sovelluksen versio",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section (self-updating version only)"
+ },
+ "parent_settings.support_sub": {
+  "text": "Sovellus on ilmainen, eikä siinä ole mainoksia",
+  "who": "parent",
+  "where": "Support row (label from lib/support), grey caption"
+ },
+ "parent_settings.about": {
+  "text": "Tietoja sovelluksesta",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section"
+ },
+ "parent_settings.logout": {
+  "text": "Kirjaudu ulos",
+  "who": "parent",
+  "max": 20,
+  "where": "Separate row below the Account section and the red button in the confirmation panel"
+ },
+ "parent_settings.delete_family": {
+  "text": "Poista perhe",
+  "who": "parent",
+  "max": 24,
+  "where": "Red row at the bottom (admin) and the confirm button in the removal panel"
+ },
+ "parent_settings.delete_account": {
+  "text": "Poista tili",
+  "who": "parent",
+  "max": 24,
+  "where": "Red row at the bottom (non-admin), panel title and confirm button"
+ },
+ "parent_settings.add_child_question": {
+  "text": "Onko lapsella oma puhelin tai tabletti?",
+  "who": "parent",
+  "where": "Add-child panel, step 1, grey text"
+ },
+ "parent_settings.has_phone": {
+  "text": "On oma puhelin",
+  "who": "parent",
+  "max": 28,
+  "where": "Add-child panel, step 1, option"
+ },
+ "parent_settings.has_phone_sub": {
+  "text": "Yhdistät sen QR-koodilla tai 6-numeroisella koodilla",
+  "who": "parent",
+  "where": "Option for a child who has their own phone, grey caption"
+ },
+ "parent_settings.no_phone": {
+  "text": "Ei omaa puhelinta",
+  "who": "parent",
+  "max": 28,
+  "where": "Add-child panel, step 1, option"
+ },
+ "parent_settings.no_phone_sub": {
+  "text": "Käyttää sinun puhelintasi",
+  "who": "parent",
+  "where": "Option for a child without a phone, grey caption"
+ },
+ "parent_settings.child_name_label": {
+  "text": "Millä nimellä lasta kutsutaan?",
+  "who": "parent",
+  "where": "Add-child panel, step 2, label of the name field (max 40 characters)"
+ },
+ "parent_settings.nickname_hint": {
+  "text": "Lempinimikin käy. Älä kirjoita sukunimeä.",
+  "who": "parent",
+  "where": "Hint under the child's name field (adding and editing)"
+ },
+ "parent_settings.add_child_no_phone_info": {
+  "text": "Lapsi käyttää sovellusta sinun puhelimessasi (”Vaihda lapsen tilille”). Puhelimen voit lisätä myöhemmin lapsen profiilissa.",
+  "who": "parent",
+  "where": "Add-child panel, step 2, grey text"
+ },
+ "parent_settings.back_button": {
+  "text": "Takaisin",
+  "who": "parent",
+  "max": 14,
+  "where": "Add-child panel, step 2, back button"
+ },
+ "parent_settings.add_button": {
+  "text": "Lisää",
+  "who": "parent",
+  "max": 14,
+  "where": "Add-child panel, step 2, main button"
+ },
+ "parent_settings.child_added": {
+  "text": "{name} on nyt perheessä.",
+  "who": "parent",
+  "where": "Add-child panel, step 3, name in bold",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.child_added_hint": {
+  "text": "{device_status}. Vaihda puhelin lapsen tilille, niin hän näkee omat tehtävänsä.",
+  "who": "parent",
+  "where": "Add-child panel, step 3, grey text",
+  "vars": [
+   "device_status"
+  ]
+ },
+ "parent_settings.switch_now_button": {
+  "text": "Vaihda nyt",
+  "who": "parent",
+  "max": 24,
+  "where": "Add-child panel, step 3, main button"
+ },
+ "parent_settings.close_button": {
+  "text": "Sulje",
+  "who": "parent",
+  "max": 14,
+  "where": "Panel close button (add child, change login)"
+ },
+ "parent_settings.choose_avatar_button": {
+  "text": "Tai valitse avatar",
+  "who": "parent",
+  "max": 24,
+  "where": "Adult's own profile panel, small button under the photo picker"
+ },
+ "parent_settings.name_label_child": {
+  "text": "Nimi",
+  "who": "parent",
+  "max": 16,
+  "where": "Member panel (child), label of the name/nickname field"
+ },
+ "parent_settings.name_label_adult": {
+  "text": "Nimi",
+  "who": "parent",
+  "max": 16,
+  "where": "Member panel (adult), label of the name field"
+ },
+ "parent_settings.others_edit_by_admin": {
+  "text": "Muiden aikuisten profiileja muokkaa perheen ylläpitäjä.",
+  "who": "parent",
+  "where": "Panel of another adult (no permissions), grey text"
+ },
+ "parent_settings.add_device_button": {
+  "text": "Lisää vielä yksi laite",
+  "who": "parent",
+  "max": 28,
+  "where": "Child panel, button with a plus"
+ },
+ "parent_settings.add_device_hint": {
+  "text": "Puhelin tai tabletti. Lapsen muut laitteet pysyvät kirjautuneina.",
+  "who": "parent",
+  "where": "Child panel, grey text under the button"
+ },
+ "parent_settings.move_confirm": {
+  "text": "{name}: kaikki muut laitteet kirjataan ulos (nyt: {devices}). Pisteet, tarrat ja tehtävät säilyvät.",
+  "who": "parent",
+  "where": "Child panel, red warning box before moving to a new phone",
+  "vars": [
+   "name",
+   "devices"
+  ]
+ },
+ "parent_settings.cancel_button": {
+  "text": "Peruuta",
+  "who": "parent",
+  "max": 14,
+  "where": "Cancel button in Settings panels (transfer, removal, admin role, logout, account deletion)"
+ },
+ "parent_settings.move_button": {
+  "text": "Siirrä",
+  "who": "parent",
+  "max": 14,
+  "where": "Child panel, confirm button for the transfer"
+ },
+ "parent_settings.move_to_new_phone": {
+  "text": "Siirrä uuteen puhelimeen",
+  "who": "parent",
+  "max": 28,
+  "where": "Child panel, button with a phone icon"
+ },
+ "parent_settings.move_hint": {
+  "text": "Lapsen pisteet, tarrat ja historia säilyvät. Kaikki muut laitteet kirjataan ulos.",
+  "who": "parent",
+  "where": "Child panel, grey text under the transfer button"
+ },
+ "parent_settings.password_reset_code": {
+  "text": "Salasanan vaihtokoodi",
+  "who": "parent",
+  "max": 28,
+  "where": "Panel of another adult (seen by the admin), button with a key"
+ },
+ "parent_settings.remove_child_confirm": {
+  "text": "{name}: lapsen profiili poistetaan yhdessä pisteiden, tarrojen, tehtävähistorian ja kuvan kanssa. Kaikki laitteet kirjataan ulos. Tätä ei voi perua.",
+  "who": "parent",
+  "where": "Child panel, red box confirming removal",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.remove_adult_confirm": {
+  "text": "{name}: tili poistetaan (sähköposti, salasana, kuva) ja puhelin kirjataan ulos. Tämän henkilön luomat tehtävät siirtyvät sinulle.",
+  "who": "parent",
+  "where": "Adult panel, red box confirming removal",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.remove_from_family": {
+  "text": "Poista perheestä",
+  "who": "parent",
+  "max": 24,
+  "where": "Member panel: button with a trash can and the red confirm button"
+ },
+ "parent_settings.switch_info": {
+  "text": "Lapsi käyttää sovellusta sinun puhelimessasi ja näkee vain omat näkymänsä. Oma tilisi pysyy kirjautuneena. Kun haluat palata, valitse lapsen profiilissa ”Palaa aikuisen tilille” ja avaa puhelimen lukitus (sormenjälki, kasvot, PIN tai kuvio) tai anna salasanasi.",
+  "who": "parent",
+  "where": "Switch-to-child-account panel, grey description above the list of children"
+ },
+ "parent_settings.avatar_sheet_title": {
+  "text": "Avatar",
+  "who": "parent",
+  "max": 20,
+  "where": "Theme avatar picker panel, title"
+ },
+ "parent_settings.no_avatar_button": {
+  "text": "Ei avataria (kuva tai nimikirjaimet)",
+  "who": "parent",
+  "max": 36,
+  "where": "Avatar picker panel, button for the avatar photo"
+ },
+ "parent_settings.new_email_label": {
+  "text": "Uusi sähköpostiosoite",
+  "who": "parent",
+  "where": "Change-email panel, field label"
+ },
+ "parent_settings.new_password_label": {
+  "text": "Uusi salasana",
+  "who": "parent",
+  "where": "Change-password panel, field label"
+ },
+ "parent_settings.new_password_hint": {
+  "text": "Vähintään 8 merkkiä. Muut puhelimet kirjataan ulos.",
+  "who": "parent",
+  "where": "Change-password panel, hint under the field"
+ },
+ "parent_settings.repeat_password_label": {
+  "text": "Toista uusi salasana",
+  "who": "parent",
+  "where": "Change-password panel, field label"
+ },
+ "parent_settings.current_password_label": {
+  "text": "Nykyinen salasana",
+  "who": "parent",
+  "where": "Change-email/password panel, field label"
+ },
+ "parent_settings.new_admin_label": {
+  "text": "Uusi ylläpitäjä",
+  "who": "parent",
+  "where": "Role-transfer panel, label of the dropdown"
+ },
+ "parent_settings.admin_option": {
+  "text": "{name} ({email})",
+  "who": "parent",
+  "where": "Role-transfer panel, dropdown option (email in brackets only if present)",
+  "vars": [
+   "name",
+   "email"
+  ]
+ },
+ "parent_settings.transfer_admin_warning": {
+  "text": "{name} voi jatkossa muuttaa perheen asetuksia, hallita aikuisia ja poistaa jäseniä. Sinusta tulee tavallinen vanhempi, etkä voi perua tätä itse.",
+  "who": "parent",
+  "where": "Role-transfer panel, red warning box",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.this_person": {
+  "text": "Tämä henkilö",
+  "who": "parent",
+  "where": "Name placeholder in the role-transfer warning"
+ },
+ "parent_settings.your_password_label": {
+  "text": "Salasanasi",
+  "who": "parent",
+  "where": "Role-transfer panel, label of the password field"
+ },
+ "parent_settings.transfer_admin_button": {
+  "text": "Siirrä rooli",
+  "who": "parent",
+  "max": 20,
+  "where": "Role-transfer panel, main button"
+ },
+ "parent_settings.logout_sheet_title": {
+  "text": "Kirjaudutaanko ulos?",
+  "who": "parent",
+  "max": 24,
+  "where": "Logout confirmation panel, title"
+ },
+ "parent_settings.logout_info": {
+  "text": "Kun haluat palata, kirjaudu uudelleen sähköpostiosoitteella ja salasanalla. Tehtävät, pisteet ja palkinnot pysyvät ennallaan.",
+  "who": "parent",
+  "where": "Logout confirmation panel, grey text"
+ },
+ "parent_settings.delete_family_sheet_title": {
+  "text": "Poista koko perhe",
+  "who": "parent",
+  "max": 24,
+  "where": "Removal panel (admin), title"
+ },
+ "parent_settings.delete_family_warning": {
+  "text": "Poistat perheen ”{family_name}” ja kaiken sen sisällön: lasten profiilit, tehtävät, pisteet, tarrat, palkinnot, omat tarrapussit ja kuvat sekä kaikkien aikuisten tilit. <strong>Myös oma tilisi poistetaan</strong>, etkä voi enää kirjautua tällä sähköpostiosoitteella. Kaikki puhelimet kirjataan ulos.",
+  "who": "parent",
+  "where": "Family removal panel, red warning box (bold fragment)",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.delete_account_warning": {
+  "text": "Poistat oman tilisi: sähköpostiosoitteen, salasanan, nimen ja kuvan. Perhe ja lapset säilyvät, ja luomasi tehtävät siirtyvät ylläpitäjälle.",
+  "who": "parent",
+  "where": "Account removal panel (non-admin), red warning box"
+ },
+ "parent_settings.cannot_undo": {
+  "text": "Tätä ei voi perua.",
+  "who": "parent",
+  "where": "Removal panel, bold sentence at the end of the warning box"
+ },
+ "parent_settings.leave_only_hint": {
+  "text": "Haluatko vain lähteä ja jättää perheen ennalleen? Siirrä ensin ylläpitäjän rooli toiselle aikuiselle ja poista sitten oma tilisi.",
+  "who": "parent",
+  "where": "Family removal panel (when other adults exist), grey text"
+ },
+ "parent_settings.type_family_name_label": {
+  "text": "Kirjoita perheen nimi: {family_name}",
+  "who": "parent",
+  "where": "Family removal panel, label of the confirmation field",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.password_label": {
+  "text": "Salasana",
+  "who": "parent",
+  "max": 16,
+  "where": "Removal panel, label of the password field"
+ },
+ "parent_rewards.toast_delivered": {
+  "text": "Merkitty annetuksi.",
+  "who": "parent",
+  "where": "Toast after a reward is marked as handed over"
+ },
+ "parent_rewards.toast_cancelled": {
+  "text": "Peruttu. {name} saa takaisin {points} p.",
+  "who": "parent",
+  "where": "Toast after a reward redemption is cancelled",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_rewards.toast_restored_visible": {
+  "text": "{reward} on taas kaupassa.",
+  "who": "parent",
+  "where": "Toast after a used one-time reward is restored (visible)",
+  "vars": [
+   "reward"
+  ]
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "text": "{reward} on taas saatavilla (kun näytät sen kaupassa).",
+  "who": "parent",
+  "where": "Toast after a hidden one-time reward is restored",
+  "vars": [
+   "reward"
+  ]
+ },
+ "parent_rewards.toast_prices_saved": {
+  "text": "Hinnat tallennettu.",
+  "who": "parent",
+  "where": "Toast after shop prices are saved"
+ },
+ "parent_rewards.pack_source_own": {
+  "text": "oma",
+  "who": "parent",
+  "where": "Default source of a private sticker pack (stored, visible e.g. in licences)"
+ },
+ "parent_rewards.title": {
+  "text": "Palkinnot",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Rewards screen, heading"
+ },
+ "parent_rewards.section_to_deliver": {
+  "text": "Annettavat palkinnot",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the reward requests section; when there are some, the count is appended in parentheses",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_rewards.request_meta": {
+  "text": "{name} · {points} p · {date}",
+  "who": "parent",
+  "where": "Reward request card, grey text",
+  "vars": [
+   "name",
+   "points",
+   "date"
+  ]
+ },
+ "parent_rewards.cancel_refund_button": {
+  "text": "Peru ja palauta",
+  "who": "parent",
+  "max": 16,
+  "where": "Request card, red button (cancels and refunds the points)"
+ },
+ "parent_rewards.delivered_button": {
+  "text": "Annettu",
+  "who": "parent",
+  "max": 16,
+  "where": "Request card, green button with a checkmark"
+ },
+ "parent_rewards.no_requests": {
+  "text": "Kukaan ei odota palkintoa.",
+  "who": "parent",
+  "where": "Empty state of the section of rewards to hand over"
+ },
+ "parent_rewards.section_your_rewards": {
+  "text": "Omat palkinnot",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the parents' rewards section"
+ },
+ "parent_rewards.add_button": {
+  "text": "Lisää",
+  "who": "parent",
+  "max": 10,
+  "where": "Small button with a plus next to the rewards section title"
+ },
+ "parent_rewards.one_time_used": {
+  "text": "kertapalkinto · käytetty",
+  "who": "parent",
+  "where": "Reward row, grey caption"
+ },
+ "parent_rewards.one_time": {
+  "text": "kertapalkinto",
+  "who": "parent",
+  "where": "Reward row, grey caption"
+ },
+ "parent_rewards.savers": {
+  "text": "säästöpossussa: {names}",
+  "who": "parent",
+  "where": "Reward row, grey caption: who is saving up for it",
+  "vars": [
+   "names"
+  ]
+ },
+ "parent_rewards.hidden_badge": {
+  "text": "piilotettu",
+  "who": "parent",
+  "max": 10,
+  "where": "Reward row, badge for a reward not visible in the shop"
+ },
+ "parent_rewards.cost_badge": {
+  "text": "{points} p",
+  "who": "parent",
+  "where": "Reward row, badge with the cost",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_rewards.restore_button": {
+  "text": "Tuo takaisin",
+  "who": "parent",
+  "max": 12,
+  "where": "Row of a used one-time reward, small button"
+ },
+ "parent_rewards.empty": {
+  "text": "Lapset eivät näe palkintohyllyä ennen kuin lisäät ensimmäisen palkinnon.",
+  "who": "parent",
+  "where": "Empty state of the rewards list"
+ },
+ "parent_rewards.section_recent": {
+  "text": "Viimeksi",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the recent redemptions section"
+ },
+ "parent_rewards.recent_row": {
+  "text": "{name}: {reward}",
+  "who": "parent",
+  "where": "Recent redemption row",
+  "vars": [
+   "name",
+   "reward"
+  ]
+ },
+ "parent_rewards.status_delivered": {
+  "text": "annettu",
+  "who": "parent",
+  "max": 12,
+  "where": "Status badge of a recent redemption"
+ },
+ "parent_rewards.status_cancelled": {
+  "text": "peruttu",
+  "who": "parent",
+  "max": 12,
+  "where": "Status badge of a recent redemption"
+ },
+ "parent_rewards.section_prices": {
+  "text": "Hinnat kaupassa (tarrat, avatarit, kehykset)",
+  "who": "parent",
+  "where": "Title of the item price form section"
+ },
+ "parent_rewards.price_common": {
+  "text": "Tavallinen",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label (common rarity)"
+ },
+ "parent_rewards.price_rare": {
+  "text": "Harvinainen",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label"
+ },
+ "parent_rewards.price_legendary": {
+  "text": "Legenda",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label"
+ },
+ "parent_rewards.save_prices_button": {
+  "text": "Tallenna hinnat",
+  "who": "parent",
+  "max": 16,
+  "where": "Price form, button"
+ },
+ "parent_rewards.section_packs": {
+  "text": "Tarrapussit",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the sticker packs section"
+ },
+ "parent_rewards.custom_pack": {
+  "text": "Oma tarrapussi",
+  "who": "parent",
+  "max": 20,
+  "where": "Small button with a plus (when custom packs are enabled) and the title of the pack-creation panel"
+ },
+ "parent_rewards.pack_meta": {
+  "text": "{count} kpl · {license}{built_in}",
+  "who": "parent",
+  "where": "Pack row, grey caption",
+  "vars": [
+   "count",
+   "license",
+   "built_in"
+  ]
+ },
+ "parent_rewards.license_private": {
+  "text": "yksityinen",
+  "who": "parent",
+  "where": "Pack row, licence of a private pack"
+ },
+ "parent_rewards.built_in_suffix": {
+  "text": " · sisäänrakennettu",
+  "who": "parent",
+  "where": "Pack row, note for a built-in pack"
+ },
+ "parent_rewards.pack_enabled_aria": {
+  "text": "Käytössä",
+  "who": "parent",
+  "where": "aria-label of the toggle that enables a pack"
+ },
+ "parent_rewards.licenses_link": {
+  "text": "Kuvien lisenssit",
+  "who": "parent",
+  "max": 20,
+  "where": "Small link-style button under the pack list"
+ },
+ "parent_rewards.edit_reward_title": {
+  "text": "Muokkaa palkintoa",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward edit panel, title"
+ },
+ "parent_rewards.new_reward_title": {
+  "text": "Uusi palkinto",
+  "who": "parent",
+  "max": 24,
+  "where": "New reward panel, title"
+ },
+ "parent_rewards.name_label": {
+  "text": "Nimi",
+  "who": "parent",
+  "max": 16,
+  "where": "Name field label (reward panel and pack panel)"
+ },
+ "parent_rewards.reward_name_placeholder": {
+  "text": "esim. Tunti pelikonsolilla",
+  "who": "parent",
+  "where": "Reward panel, placeholder of the name field"
+ },
+ "parent_rewards.cost_label": {
+  "text": "Hinta pisteinä",
+  "who": "parent",
+  "where": "Reward panel, field label"
+ },
+ "parent_rewards.cost_hint": {
+  "text": "Päivän tehtävistä kertyy yleensä noin 30 pistettä.",
+  "who": "parent",
+  "where": "Reward panel, hint under the cost field"
+ },
+ "parent_rewards.kind_label": {
+  "text": "Palkinnon tyyppi",
+  "who": "parent",
+  "where": "Reward panel, toggle label"
+ },
+ "parent_rewards.kind_permanent": {
+  "text": "Pysyvä",
+  "who": "parent",
+  "max": 14,
+  "where": "Reward panel, segmented control option"
+ },
+ "parent_rewards.kind_one_time": {
+  "text": "Kertapalkinto",
+  "who": "parent",
+  "max": 14,
+  "where": "Reward panel, segmented control option"
+ },
+ "parent_rewards.one_time_hint": {
+  "text": "Poistuu kaupasta, kun joku lapsista valitsee sen (esim. elokuvissa käynti). Palaa kauppaan, jos perut valinnan ja palautat pisteet.",
+  "who": "parent",
+  "where": "Reward panel, hint for a one-time reward"
+ },
+ "parent_rewards.permanent_hint": {
+  "text": "Lapsi voi ostaa sen monta kertaa, esim. 2 € tablettiaikaa 100 pisteellä.",
+  "who": "parent",
+  "where": "Reward panel, hint for a permanent reward"
+ },
+ "parent_rewards.visible_in_shop": {
+  "text": "Näkyy kaupassa",
+  "who": "parent",
+  "where": "Reward panel, checkbox label"
+ },
+ "parent_rewards.savers_warning_delete": {
+  "text": "{savers_note} Jos poistat sen, säästöpossua ei voi rikkoa tämän palkinnon kohdalla. Säästetyt pisteet eivät katoa: lapsi valitsee uuden tavoitteen tai ottaa pisteet pois.",
+  "who": "parent",
+  "where": "Reward panel, yellow warning box before deleting a reward someone is saving up for",
+  "vars": [
+   "savers_note"
+  ]
+ },
+ "parent_rewards.savers_warning_hide": {
+  "text": "{savers_note} Jos piilotat sen, säästöpossua ei voi rikkoa tämän palkinnon kohdalla. Säästetyt pisteet eivät katoa: lapsi valitsee uuden tavoitteen tai ottaa pisteet pois.",
+  "who": "parent",
+  "where": "Reward panel, yellow warning box when hiding a reward someone is saving up for",
+  "vars": [
+   "savers_note"
+  ]
+ },
+ "parent_rewards.save_button": {
+  "text": "Tallenna",
+  "who": "parent",
+  "max": 16,
+  "where": "Reward panel, main button"
+ },
+ "parent_rewards.delete_anyway_button": {
+  "text": "Poista silti",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward panel, delete button after the warning"
+ },
+ "parent_rewards.delete_reward_button": {
+  "text": "Poista palkinto",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward panel, red text button"
+ },
+ "parent_rewards.pack_name_placeholder": {
+  "text": "esim. Iidan piirustukset",
+  "who": "parent",
+  "where": "Custom pack panel, placeholder of the name field"
+ },
+ "parent_rewards.license_label": {
+  "text": "Lisenssi",
+  "who": "parent",
+  "where": "Custom pack panel, label of the dropdown"
+ },
+ "parent_rewards.license_opt_private": {
+  "text": "Yksityinen (omat piirustukset, valokuvat)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_cc0": {
+  "text": "CC0 (vapaasti käytettävissä)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_cc_by": {
+  "text": "CC BY 4.0 (tekijätiedot mainittava)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_other": {
+  "text": "Muu",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option (the other options are an untranslated licence name)"
+ },
+ "parent_rewards.source_label": {
+  "text": "Lähde (linkki)",
+  "who": "parent",
+  "where": "Custom pack panel, field label"
+ },
+ "parent_rewards.attribution_label": {
+  "text": "Tekijätiedot",
+  "who": "parent",
+  "where": "Custom pack panel, field label"
+ },
+ "parent_rewards.create_pack_button": {
+  "text": "Luo ja lisää kuvia",
+  "who": "parent",
+  "max": 28,
+  "where": "Custom pack panel, main button"
+ },
+ "parent_pack.err_pick_images": {
+  "text": "Valitse kuvat.",
+  "who": "parent",
+  "where": "Image upload form, validation error"
+ },
+ "parent_pack.err_album_name": {
+  "text": "Kirjoita albumin nimi.",
+  "who": "parent",
+  "where": "Image upload form, validation error"
+ },
+ "parent_pack.upload_progress": {
+  "text": "Lähetetään {current}/{total}…",
+  "who": "parent",
+  "where": "Image upload form, upload progress",
+  "vars": [
+   "current",
+   "total"
+  ]
+ },
+ "parent_pack.default_sticker_name": {
+  "text": "Tarra",
+  "who": "parent",
+  "max": 20,
+  "where": "Default sticker name when the file name is empty (stored and visible)"
+ },
+ "parent_pack.upload_file_error": {
+  "text": "{file}: {error}",
+  "who": "parent",
+  "where": "Image upload form, error for a specific file",
+  "vars": [
+   "file",
+   "error"
+  ]
+ },
+ "parent_pack.upload_done": {
+  "text": "Lisätty {done}/{total}.",
+  "who": "parent",
+  "where": "Image upload form, summary after upload",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "parent_pack.fallback_title": {
+  "text": "Tarrapussi",
+  "who": "parent",
+  "max": 28,
+  "where": "Sticker pack screen, heading before the name has loaded"
+ },
+ "parent_pack.info_line": {
+  "text": "Lisenssi: {license} · lähde: {source}{attribution}{built_in}",
+  "who": "parent",
+  "where": "Pack screen, grey description under the heading",
+  "vars": [
+   "license",
+   "source",
+   "attribution",
+   "built_in"
+  ]
+ },
+ "parent_pack.license_private": {
+  "text": "yksityinen",
+  "who": "parent",
+  "where": "Pack screen, name of the private licence"
+ },
+ "parent_pack.built_in_suffix": {
+  "text": " · sisäänrakennettu tarrapussi (voit vain ottaa sen käyttöön tai poistaa käytöstä)",
+  "who": "parent",
+  "where": "Pack screen, note for a built-in pack"
+ },
+ "parent_pack.add_images_heading": {
+  "text": "Lisää kuvia",
+  "who": "parent",
+  "max": 28,
+  "where": "Pack screen, heading of the form card"
+ },
+ "parent_pack.album_label": {
+  "text": "Albumi",
+  "who": "parent",
+  "max": 16,
+  "where": "Album name field label (form and edit panel)"
+ },
+ "parent_pack.album_placeholder": {
+  "text": "esim. Lemmikit",
+  "who": "parent",
+  "where": "Image upload form, placeholder of the album field"
+ },
+ "parent_pack.kind_label": {
+  "text": "Tyyppi",
+  "who": "parent",
+  "max": 16,
+  "where": "Image upload form, label of the dropdown"
+ },
+ "parent_pack.kind_stickers": {
+  "text": "Tarrat",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.kind_avatars": {
+  "text": "Avatarit",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.kind_frames": {
+  "text": "Kehykset",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.rarity_label": {
+  "text": "Harvinaisuus",
+  "who": "parent",
+  "max": 16,
+  "where": "Image upload form, toggle label (options from lib/rarity RARITY_LABEL)"
+ },
+ "parent_pack.availability_label": {
+  "text": "Mistä niitä voi saada",
+  "who": "parent",
+  "where": "Image upload form, dropdown label (stickers only)"
+ },
+ "parent_pack.avail_drop": {
+  "text": "Vain tarrapusseista",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option (form and edit panel)"
+ },
+ "parent_pack.avail_shop": {
+  "text": "Vain kaupasta",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option"
+ },
+ "parent_pack.avail_both": {
+  "text": "Tarrapussit ja kauppa",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option"
+ },
+ "parent_pack.upload_hint": {
+  "text": "Kuvat enintään 512 kt: PNG, WebP, JPG tai SVG. Tiedoston nimestä tulee tarran nimi.",
+  "who": "parent",
+  "where": "Image upload form, grey hint"
+ },
+ "parent_pack.send_button": {
+  "text": "Lähetä",
+  "who": "parent",
+  "max": 14,
+  "where": "Image upload form, button"
+ },
+ "parent_pack.item_meta_drop": {
+  "text": "{kind} · vain tarrapussista",
+  "who": "parent",
+  "where": "Item tile, grey caption (available only from the draw)",
+  "vars": [
+   "kind"
+  ]
+ },
+ "parent_pack.item_meta_price": {
+  "text": "{kind} · {price} p",
+  "who": "parent",
+  "where": "Item tile, grey caption with the price",
+  "vars": [
+   "kind",
+   "price"
+  ]
+ },
+ "parent_pack.empty": {
+  "text": "Tämä tarrapussi on tyhjä.",
+  "who": "parent",
+  "where": "Pack screen, empty state"
+ },
+ "parent_pack.edit_sheet_title": {
+  "text": "Muokkaa",
+  "who": "parent",
+  "max": 20,
+  "where": "Item edit panel, title"
+ },
+ "parent_pack.name_label": {
+  "text": "Nimi",
+  "who": "parent",
+  "max": 16,
+  "where": "Item edit panel, field label"
+ },
+ "parent_pack.save_button": {
+  "text": "Tallenna",
+  "who": "parent",
+  "max": 16,
+  "where": "Item edit panel, main button"
+ },
+ "parent_pack.remove_button": {
+  "text": "Poista tarrapussista",
+  "who": "parent",
+  "max": 24,
+  "where": "Item edit panel, red text button"
+ },
+ "parent_kid.err_bonus_amount": {
+  "text": "Kirjoita pistemäärä väliltä 1–{max}.",
+  "who": "parent",
+  "where": "Give-points panel, validation error",
+  "vars": [
+   "max"
+  ]
+ },
+ "parent_kid.err_bonus_reason": {
+  "text": "Kirjoita, mistä pisteet annetaan.",
+  "who": "parent",
+  "where": "Give-points panel, validation error"
+ },
+ "parent_kid.toast_bonus": {
+  "text": "{name}: +{points} p",
+  "who": "parent",
+  "where": "Toast after bonus points are awarded",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_kid.status_approved": {
+  "text": "Tehty",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, green status badge"
+ },
+ "parent_kid.status_reported": {
+  "text": "Tarkistettavana",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission history, yellow status badge"
+ },
+ "parent_kid.status_rejected": {
+  "text": "Palautettu",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, red status badge"
+ },
+ "parent_kid.status_missed": {
+  "text": "Tekemättä",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, red status badge"
+ },
+ "parent_kid.status_closed": {
+  "text": "Sisaruksen tekemä",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission history, grey badge (a shared mission was done by a sibling)"
+ },
+ "parent_kid.fallback_title": {
+  "text": "Lapsi",
+  "who": "parent",
+  "max": 20,
+  "where": "Child details screen, heading before the name has loaded; also used instead of the name in the bonus hint"
+ },
+ "parent_kid.stat_balance": {
+  "text": "saldo",
+  "who": "parent",
+  "max": 14,
+  "where": "Child stats card, caption under a number"
+ },
+ "parent_kid.stat_earned_total": {
+  "text": "ansaittu yhteensä",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_streak": {
+  "text": "putki (päivää)",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_longest": {
+  "text": "pisin putki",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number (longest streak)"
+ },
+ "parent_kid.stat_on_time_value": {
+  "text": "{percent} %",
+  "who": "parent",
+  "where": "Stats card, percentage of missions done on time (a dash when there is no data)",
+  "vars": [
+   "percent"
+  ]
+ },
+ "parent_kid.stat_on_time": {
+  "text": "ajallaan (30 pv)",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_stickers": {
+  "text": "tarrat",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under the owned/total figure"
+ },
+ "parent_kid.shield_saved_on": {
+  "text": "Kilpi pelasti putken: {dates}.",
+  "who": "parent",
+  "where": "Stats card, info about shields (grey text)",
+  "vars": [
+   "dates"
+  ]
+ },
+ "parent_kid.shield_not_used": {
+  "text": "Kilpeä ei ole vielä käytetty.",
+  "who": "parent",
+  "where": "Stats card, info about shields"
+ },
+ "parent_kid.shield_explainer": {
+  "text": "Lapsi saa kilven aina 7 onnistuneen päivän putken jälkeen (enintään 2). Kilpi suojaa vain putken: tehtävä jää myöhässä olevaksi, eikä sitä päivää lasketa tarrapussiin.",
+  "who": "parent",
+  "where": "Stats card, shield explanation (one of the two sentences above)"
+ },
+ "parent_kid.give_points": {
+  "text": "Anna pisteitä",
+  "who": "parent",
+  "max": 20,
+  "where": "Button with a plus on the child screen and the panel title"
+ },
+ "parent_kid.tab_tasks": {
+  "text": "Tehtävät (30 pv)",
+  "who": "parent",
+  "max": 18,
+  "where": "Segmented control (tabs) of the history"
+ },
+ "parent_kid.tab_points": {
+  "text": "Pisteet",
+  "who": "parent",
+  "max": 18,
+  "where": "Segmented control (tabs) of the history"
+ },
+ "parent_kid.shield_badge": {
+  "text": "Kilpi pelasti putken",
+  "who": "parent",
+  "max": 26,
+  "where": "Mission history, badge with a shield next to the date"
+ },
+ "parent_kid.reported_late": {
+  "text": "ilmoitettu myöhässä",
+  "who": "parent",
+  "where": "Mission history, grey caption under the title"
+ },
+ "parent_kid.history_empty": {
+  "text": "Ei historiaa viimeisiltä 30 päivältä.",
+  "who": "parent",
+  "where": "Missions tab, empty state"
+ },
+ "parent_kid.ledger_empty": {
+  "text": "Ei merkintöjä.",
+  "who": "parent",
+  "where": "Points tab, empty state"
+ },
+ "parent_kid.bonus_amount_label": {
+  "text": "Montako pistettä?",
+  "who": "parent",
+  "where": "Give-points panel, field label (chips for quick amounts and a number field)"
+ },
+ "parent_kid.bonus_amount_placeholder": {
+  "text": "tai kirjoita määrä",
+  "who": "parent",
+  "max": 20,
+  "where": "Give-points panel, placeholder of the number field"
+ },
+ "parent_kid.bonus_amount_hint": {
+  "text": "1–{max}. Pisteitä voi vain lisätä.",
+  "who": "parent",
+  "where": "Give-points panel, hint",
+  "vars": [
+   "max"
+  ]
+ },
+ "parent_kid.bonus_reason_label": {
+  "text": "Mistä?",
+  "who": "parent",
+  "where": "Give-points panel, label of the reason field"
+ },
+ "parent_kid.bonus_reason_placeholder": {
+  "text": "esim. mummon auttaminen",
+  "who": "parent",
+  "where": "Give-points panel, placeholder of the reason field"
+ },
+ "parent_kid.bonus_reason_hint": {
+  "text": "{name} näkee tämän pistehistoriassa.",
+  "who": "parent",
+  "where": "Give-points panel, hint under the reason field",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_kid.next_button": {
+  "text": "Seuraava",
+  "who": "parent",
+  "max": 14,
+  "where": "Give-points panel, button that moves to the confirmation step"
+ },
+ "parent_kid.bonus_summary": {
+  "text": "{name} saa +{points} p",
+  "who": "parent",
+  "where": "Give-points panel, summary (large text, name and points in bold)",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_kid.bonus_summary_reason": {
+  "text": "Syy: {reason}",
+  "who": "parent",
+  "where": "Give-points panel, summary: the reason",
+  "vars": [
+   "reason"
+  ]
+ },
+ "parent_kid.bonus_confirm_button": {
+  "text": "Kyllä, anna +{points} p",
+  "who": "parent",
+  "max": 24,
+  "where": "Give-points panel, green confirm button",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_kid.bonus_back_button": {
+  "text": "Palaa ja korjaa",
+  "who": "parent",
+  "max": 24,
+  "where": "Give-points panel, button back to the form"
+ },
+ "child_points.title": {
+  "text": "Pisteet",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Points screen, heading"
+ },
+ "child_points.balance_you_have": {
+  "text": "Sinulla on",
+  "who": "child",
+  "max": 12,
+  "where": "Balance card, small caption above the large number"
+ },
+ "child_points.balance_unit": {
+  "plural": {
+   "one": "piste",
+   "other": "pistettä"
+  },
+  "who": "child",
+  "max": 20,
+  "where": "Balance card, caption under the large points number (the number itself is separate, in a larger font)",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_points.to_shop_button": {
+  "text": "Kauppaan",
+  "who": "child",
+  "max": 16,
+  "where": "Balance card, button with a shop icon"
+ },
+ "child_points.streak_days_in_row": {
+  "plural": {
+   "one": "päivä putkeen",
+   "other": "päivää putkeen"
+  },
+  "who": "child",
+  "max": 18,
+  "where": "Streak tile, caption under the number of days (flame)",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_points.longest_streak": {
+  "text": "pisin putki",
+  "who": "child",
+  "max": 18,
+  "where": "Trophy tile, caption under the number"
+ },
+ "child_points.next_pack_title": {
+  "text": "Tarrapussiin vielä {days}",
+  "who": "child",
+  "where": "Next-pack card, bold heading",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.next_pack_progress_legendary": {
+  "text": "Vielä {days} putkeen, niin saat 3 tarraa, joista yksi on legendaarinen!",
+  "who": "child",
+  "where": "Next-pack card, grey text (pack with a legendary sticker)",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.next_pack_progress_rare": {
+  "text": "Vielä {days} putkeen, niin saat 3 tarraa, joista yksi on harvinainen!",
+  "who": "child",
+  "where": "Next-pack card, grey text (pack with a rare sticker)",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.streak_rule": {
+  "text": "Putki kasvaa, kun teet kaikki päivän tehtävät ajallaan.",
+  "who": "child",
+  "where": "Next-pack card, grey text"
+ },
+ "child_points.shield_rule": {
+  "text": "Aina kun onnistut {days} putkeen, saat kilven (enintään {max}). Jos jokin menee pieleen, kilpi pelastaa putken, mutta se päivä ei vie lähemmäs tarrapussia.",
+  "who": "child",
+  "where": "Next-pack card, grey text about shields",
+  "vars": [
+   "days",
+   "max"
+  ]
+ },
+ "child_points.history_heading": {
+  "text": "Historia",
+  "who": "child",
+  "max": 30,
+  "where": "Points screen, title of the points history section"
+ },
+ "child_points.history_empty": {
+  "text": "Täällä näkyvät ansaitsemasi pisteet.",
+  "who": "child",
+  "where": "Points screen, empty history"
+ },
+ "child_today.toast_queued": {
+  "text": "Tallennettu! Lähetän sen, kun netti palaa.",
+  "who": "child",
+  "where": "Toast after a mission is submitted while offline"
+ },
+ "child_today.toast_reported": {
+  "text": "Hienoa! Odottaa tarkistusta.",
+  "who": "child",
+  "where": "Toast after a mission is submitted"
+ },
+ "child_today.profile_aria": {
+  "text": "Oma profiili",
+  "who": "child",
+  "where": "aria-label of the avatar in the header (link to the profile)"
+ },
+ "child_today.greeting": {
+  "text": "Hei, {name}!",
+  "who": "child",
+  "where": "Child's Today screen, large greeting in the header",
+  "vars": [
+   "name"
+  ]
+ },
+ "child_today.offline_info": {
+  "text": "Ei nettiyhteyttä. ”Tein sen!” tallennetaan tähän puhelimeen ja lähetetään myöhemmin.",
+  "who": "child",
+  "where": "Info box shown when offline"
+ },
+ "child_today.progress_aria": {
+  "text": "Tehty {done}/{total}",
+  "who": "child",
+  "where": "aria-label of the day progress bar",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "child_today.progress_label": {
+  "text": "{done}/{total}",
+  "who": "child",
+  "max": 10,
+  "where": "Text next to the day progress bar",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "child_today.section_overdue": {
+  "text": "Myöhässä",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, red section title"
+ },
+ "child_today.section_catch_up": {
+  "text": "Aiemmilta päiviltä",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, title of the section of missions added later for a past day"
+ },
+ "child_today.section_today": {
+  "text": "Tänään",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, section title"
+ },
+ "child_today.empty": {
+  "text": "Tänään ei ole tehtäviä. Vapaapäivä!",
+  "who": "child",
+  "where": "Child's Today screen, empty state with a party icon"
+ },
+ "child_shop.redeemed_one_parent": {
+  "text": "Valittu! Aikuinen sai ilmoituksen.",
+  "who": "child",
+  "where": "Reward purchase panel, green message after choosing (one parent in the family)"
+ },
+ "child_shop.redeemed_parents": {
+  "text": "Valittu! Vanhempasi saivat ilmoituksen.",
+  "who": "child",
+  "where": "Reward purchase panel, green message after choosing (several parents)"
+ },
+ "child_shop.bought_item": {
+  "text": "Nyt se on sinun! Ota se käyttöön Profiilissa.",
+  "who": "child",
+  "where": "Avatar/frame purchase panel, green message after buying"
+ },
+ "child_shop.title": {
+  "text": "Kauppa",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Shop screen, heading (balance with a star next to it)"
+ },
+ "child_shop.section_pending": {
+  "text": "Odottavat palkinnot",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, title of the section of chosen rewards waiting for a parent"
+ },
+ "child_shop.pending_badge": {
+  "text": "odottaa",
+  "who": "child",
+  "max": 10,
+  "where": "Row of a waiting reward, yellow badge"
+ },
+ "child_shop.section_rewards": {
+  "text": "Palkinnot vanhemmilta",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, section title"
+ },
+ "child_shop.one_time_badge": {
+  "text": "kertapalkinto",
+  "who": "child",
+  "max": 14,
+  "where": "Reward tile, badge"
+ },
+ "child_shop.price": {
+  "text": "{points} p",
+  "who": "child",
+  "max": 8,
+  "where": "Price on a reward/item tile",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_shop.section_digital": {
+  "text": "Digitaaliset aarteet",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, title of the section of stickers/avatars/frames"
+ },
+ "child_shop.tab_stickers": {
+  "text": "Tarrat",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.tab_avatars": {
+  "text": "Avatarit",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.tab_frames": {
+  "text": "Kehykset",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.item_aria": {
+  "plural": {
+   "one": "{name}, {count} piste",
+   "other": "{name}, {count} pistettä"
+  },
+  "who": "child",
+  "where": "aria-label of an item tile in the shop",
+  "vars": [
+   "name",
+   "count"
+  ]
+ },
+ "child_shop.owned": {
+  "text": "Sinulla ✓",
+  "who": "child",
+  "max": 10,
+  "where": "Tile of an owned item, shown instead of the price"
+ },
+ "child_shop.show_all": {
+  "text": "Näytä kaikki ({count})",
+  "who": "child",
+  "max": 24,
+  "where": "Small button under the album, expands the list",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_shop.empty": {
+  "text": "Täällä ei ole nyt mitään.",
+  "who": "child",
+  "where": "Empty state of a shop tab"
+ },
+ "child_shop.sheet_reward_title": {
+  "text": "Palkinto",
+  "who": "child",
+  "max": 20,
+  "where": "Reward purchase confirmation panel, title (for items: the item kind from lib/rarity KIND_LABEL)"
+ },
+ "child_shop.one_time_info": {
+  "text": "Kertapalkinto: katoaa kaupasta, kun valitset sen.",
+  "who": "child",
+  "where": "One-time reward panel, grey text"
+ },
+ "child_shop.super_button": {
+  "text": "Mahtavaa!",
+  "who": "child",
+  "max": 14,
+  "where": "Purchase panel after success, close button"
+ },
+ "child_shop.cost_line": {
+  "text": "Hinta: {cost} p · sinulla on {balance}",
+  "who": "child",
+  "where": "Purchase panel, line with the cost (cost in bold) and the balance",
+  "vars": [
+   "cost",
+   "balance"
+  ]
+ },
+ "child_shop.missing_points": {
+  "plural": {
+   "one": "Sinulta puuttuu vielä {count} piste. Tee vielä muutama tehtävä!",
+   "other": "Sinulta puuttuu vielä {count} pistettä. Tee vielä muutama tehtävä!"
+  },
+  "who": "child",
+  "where": "Purchase panel, grey text when points are missing",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_shop.choose_button": {
+  "text": "Valitsen!",
+  "who": "child",
+  "max": 16,
+  "where": "Purchase panel for a parents' reward, main button (also disabled when points are missing)"
+ },
+ "child_shop.buy_button": {
+  "text": "Ostan!",
+  "who": "child",
+  "max": 16,
+  "where": "Purchase panel for a digital item, main button (also disabled when points are missing)"
+ },
+ "child_shop.to_piggy_button": {
+  "text": "Säästöpossuun",
+  "who": "child",
+  "max": 20,
+  "where": "Purchase panel, button with a piggy bank icon, when it is already the piggy bank goal"
+ },
+ "child_shop.save_in_piggy_button": {
+  "text": "Säästä säästöpossuun",
+  "who": "child",
+  "max": 24,
+  "where": "Purchase panel, button with a piggy bank icon (sets the piggy bank goal)"
+ },
+ "child_shop.replace_goal": {
+  "text": "Korvaa säästöpossun nykyisen tavoitteen: {goal}.",
+  "who": "child",
+  "where": "Purchase panel, grey text when the piggy bank has a different goal",
+  "vars": [
+   "goal"
+  ]
+ },
+ "child_shop.replace_goal_overflow": {
+  "text": "Säästöpossu täyttyy, ja {points} p palaa sinulle.",
+  "who": "child",
+  "where": "Purchase panel, note when the saved points exceed the new goal",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_shop.replace_goal_keep": {
+  "text": "Säästetyt pisteet säilyvät.",
+  "who": "child",
+  "where": "Purchase panel, note when the saved points fit within the new goal"
+ },
+ "child_piggy.title": {
+  "text": "Säästöpossu",
+  "who": "child",
+  "max": 24,
+  "where": "Piggy bank screen, heading with a back button (balance with a star next to it)"
+ },
+ "child_piggy.inside": {
+  "text": "Sisällä: {points} p",
+  "who": "child",
+  "where": "Under the piggy bank image, how many points are in it (bold number)",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.intro_title": {
+  "text": "Mihin säästät?",
+  "who": "child",
+  "max": 30,
+  "where": "Introduction card (no goal), heading"
+ },
+ "child_piggy.intro_text": {
+  "text": "Valitse palkinto vanhemmilta tai tarra, avatar tai kehys kaupasta ja laita pisteitä säästöpossuun. Kun koko summa on koossa, rikot possun ja saat sen, mihin säästit, ja lisäksi <strong>10 % bonusta</strong>!",
+  "who": "child",
+  "where": "Introduction card, description of the rules"
+ },
+ "child_piggy.min_goal": {
+  "text": "Tavoitteen hinnan on oltava vähintään {points} p.",
+  "who": "child",
+  "where": "Introduction card, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.choose_goal": {
+  "text": "Valitse tavoite",
+  "who": "child",
+  "max": 20,
+  "where": "Button in the introduction card and the title of the goal picker panel"
+ },
+ "child_piggy.goal_label": {
+  "text": "Tavoite",
+  "who": "child",
+  "max": 10,
+  "where": "Goal card, small caption above the goal name"
+ },
+ "child_piggy.points_value": {
+  "text": "{points} p",
+  "who": "child",
+  "max": 8,
+  "where": "Cost of the goal on the goal card and in the goal list",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.goal_gone_warning": {
+  "text": "Tätä palkintoa ei ole enää kaupassa. Pisteesi ({points} p) ovat tallessa: valitse uusi tavoite tai ota pisteet pois.",
+  "who": "child",
+  "where": "Goal card, yellow box when the goal has disappeared from the shop",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.choose_new_goal_button": {
+  "text": "Valitse uusi tavoite",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card (goal gone), main button"
+ },
+ "child_piggy.take_points_button": {
+  "text": "Ota pisteet pois",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card (goal gone), button"
+ },
+ "child_piggy.progress_nums": {
+  "text": "{saved}/{cost} p",
+  "who": "child",
+  "where": "Goal card, under the progress bar",
+  "vars": [
+   "saved",
+   "cost"
+  ]
+ },
+ "child_piggy.ready": {
+  "text": "Koossa! Riko säästöpossu: tavoite on sinun, ja lisäksi saat <strong>+{bonus} p bonusta</strong>.",
+  "who": "child",
+  "where": "Goal card after the full amount is saved",
+  "vars": [
+   "bonus"
+  ]
+ },
+ "child_piggy.smash_button": {
+  "text": "🔨 Riko säästöpossu!",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card after saving is complete, large button with a hammer"
+ },
+ "child_piggy.missing_explainer": {
+  "plural": {
+   "one": "Vielä puuttuu {count} piste. Kultainen kolikko syttyy aina, kun neljännes tavoitteesta on koossa. Bonus +{bonus} p odottaa, kunnes rikot possun. Jos otat pisteitä pois, kolikot sammuvat.",
+   "other": "Vielä puuttuu {count} pistettä. Kultainen kolikko syttyy aina, kun neljännes tavoitteesta on koossa. Bonus +{bonus} p odottaa, kunnes rikot possun. Jos otat pisteitä pois, kolikot sammuvat."
+  },
+  "who": "child",
+  "where": "Goal card, grey text under the progress bar",
+  "vars": [
+   "count",
+   "bonus"
+  ]
+ },
+ "child_piggy.put_in_button": {
+  "text": "Laita sisään",
+  "who": "child",
+  "max": 12,
+  "where": "Goal card, main button (half width)"
+ },
+ "child_piggy.take_out_button": {
+  "text": "Ota pois",
+  "who": "child",
+  "max": 12,
+  "where": "Goal card, second button (half width)"
+ },
+ "child_piggy.no_balance_hint": {
+  "text": "Tee tehtäviä, niin saat pisteitä säästöpossuun.",
+  "who": "child",
+  "where": "Goal card, grey text when the balance is zero"
+ },
+ "child_piggy.take_out_points_button": {
+  "text": "Ota pisteet pois",
+  "who": "child",
+  "max": 20,
+  "where": "Goal card after saving is complete, small button"
+ },
+ "child_piggy.change_goal_button": {
+  "text": "Vaihda tavoite",
+  "who": "child",
+  "max": 20,
+  "where": "Goal card, small button"
+ },
+ "child_piggy.goal_change_keeps_points": {
+  "text": "Säästöpossun pisteet ({points}) säilyvät, kun vaihdat tavoitetta. Jos uusi tavoite maksaa vähemmän, loput palaavat sinulle.",
+  "who": "child",
+  "where": "Goal picker panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.no_goals": {
+  "text": "Palkintoa, joka maksaa vähintään {points} p, ei ole vielä lisätty. Pyydä aikuista lisäämään sellainen!",
+  "who": "child",
+  "where": "Goal picker panel, empty state",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.goal_current": {
+  "text": "nyt",
+  "who": "child",
+  "max": 8,
+  "where": "Goal list, shown instead of the price for the current goal"
+ },
+ "child_piggy.pick_sticker_button": {
+  "text": "Tai valitse tarra, avatar tai kehys",
+  "who": "child",
+  "max": 40,
+  "where": "Goal picker panel, button leading to the albums in the shop"
+ },
+ "child_piggy.put_in_title": {
+  "text": "Laita säästöpossuun",
+  "who": "child",
+  "max": 24,
+  "where": "Add-points-to-piggy-bank panel, title"
+ },
+ "child_piggy.take_out_title": {
+  "text": "Ota säästöpossusta",
+  "who": "child",
+  "max": 24,
+  "where": "Take-points-out panel, title"
+ },
+ "child_piggy.put_in_info": {
+  "text": "Sinulla on {balance} p · tavoitteesta puuttuu {missing} p",
+  "who": "child",
+  "where": "Add panel, grey text",
+  "vars": [
+   "balance",
+   "missing"
+  ]
+ },
+ "child_piggy.take_out_info": {
+  "text": "Säästöpossussa: {points} p. Pois otetut pisteet palaavat sinulle, ja bonus pienenee.",
+  "who": "child",
+  "where": "Take-out panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.amount_all": {
+  "text": "Kaikki ({points})",
+  "who": "child",
+  "max": 16,
+  "where": "Amount chip: the maximum amount (the other chips are plain numbers)",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.put_in_submit": {
+  "text": "Laitan {points} p",
+  "who": "child",
+  "max": 20,
+  "where": "Add panel, main button",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_out_submit": {
+  "text": "Otan {points} p",
+  "who": "child",
+  "max": 20,
+  "where": "Take-out panel, main button",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_all_title": {
+  "text": "Otatko pisteet pois?",
+  "who": "child",
+  "max": 24,
+  "where": "Take-all-points panel, title"
+ },
+ "child_piggy.take_all_info": {
+  "text": "Kaikki {points} p palaavat sinulle ilman bonusta. Sen jälkeen voit valita uuden tavoitteen.",
+  "who": "child",
+  "where": "Take-points panel, text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_all_button": {
+  "text": "Otan pisteet",
+  "who": "child",
+  "max": 24,
+  "where": "Take-points panel, main button"
+ },
+ "child_profile.change_look_aria": {
+  "text": "Muuta ulkoasua",
+  "who": "child",
+  "where": "aria-label of the large avatar in the profile (opens the avatar and frame picker)"
+ },
+ "child_profile.favorite_album_label": {
+  "text": "Lempialbumi ",
+  "who": "child",
+  "where": "Label passed to the favourite-album cover next to the avatar (AlbumBook label)"
+ },
+ "child_profile.name_button": {
+  "text": "Nimi",
+  "who": "child",
+  "max": 12,
+  "where": "Small button with a pencil under the name; title of the rename panel"
+ },
+ "child_profile.avatar_frame": {
+  "text": "Avatar ja kehys",
+  "who": "child",
+  "max": 20,
+  "where": "Small button under the name and the title of the appearance panel"
+ },
+ "child_profile.app_look_button": {
+  "text": "Sovelluksen ulkoasu",
+  "who": "child",
+  "max": 24,
+  "where": "Small button with a palette (leads to themes)"
+ },
+ "child_profile.my_collection": {
+  "text": "Kokoelmani",
+  "who": "child",
+  "max": 30,
+  "where": "Title of the sticker collection section"
+ },
+ "child_profile.collection_count": {
+  "text": "{owned}/{total}",
+  "who": "child",
+  "max": 12,
+  "where": "Badge next to the collection title",
+  "vars": [
+   "owned",
+   "total"
+  ]
+ },
+ "child_profile.homes_heading": {
+  "text": "Kodit",
+  "who": "child",
+  "max": 30,
+  "where": "Title of the section of homes (families) on this phone"
+ },
+ "child_profile.home_active": {
+  "text": "Nyt täällä",
+  "who": "child",
+  "where": "Home row, grey caption (active home), followed by a separator and the name"
+ },
+ "child_profile.home_switching": {
+  "text": "Vaihdetaan…",
+  "who": "child",
+  "where": "Home row, grey caption while switching"
+ },
+ "child_profile.home_tap_to_switch": {
+  "text": "Vaihda napauttamalla",
+  "who": "child",
+  "where": "Home row, grey caption (inactive home)"
+ },
+ "child_profile.remove_home": {
+  "text": "Poista koti puhelimesta",
+  "who": "child",
+  "max": 28,
+  "where": "aria-label of the trash icon in the home row and the title of the confirmation panel"
+ },
+ "child_profile.add_home_button": {
+  "text": "Lisää uusi koti",
+  "who": "child",
+  "max": 28,
+  "where": "Button with a plus under the list of homes"
+ },
+ "child_profile.add_home_hint": {
+  "text": "Esim. isän tai isovanhempien koti. Pyydä sen kodin aikuiselta QR-koodi tai 6-numeroinen koodi.",
+  "who": "child",
+  "where": "Grey text under the add-home button"
+ },
+ "child_profile.about_link": {
+  "text": "Tietoja",
+  "who": "child",
+  "max": 20,
+  "where": "Small link-style button at the bottom of the profile"
+ },
+ "child_profile.your_name_label": {
+  "text": "Nimesi",
+  "who": "child",
+  "where": "Rename panel, field label (max 40 characters)"
+ },
+ "child_profile.nickname_hint": {
+  "text": "Lempinimikin käy. Älä kirjoita sukunimeä.",
+  "who": "child",
+  "where": "Rename panel, hint"
+ },
+ "child_profile.save_button": {
+  "text": "Tallenna",
+  "who": "child",
+  "max": 16,
+  "where": "Rename panel, button"
+ },
+ "child_profile.leave_home_text": {
+  "text": "Tämä puhelin ei enää näytä tätä kotia: {home}.",
+  "who": "child",
+  "where": "Remove-home panel, text (name in bold)",
+  "vars": [
+   "home"
+  ]
+ },
+ "child_profile.leave_home_info": {
+  "text": "Pisteet ja tarrat säilyvät siinä kodissa. Jos haluat palata, tarvitset uuden koodin sen kodin aikuiselta.",
+  "who": "child",
+  "where": "Remove-home panel, grey text"
+ },
+ "child_profile.cancel_button": {
+  "text": "Peruuta",
+  "who": "child",
+  "max": 14,
+  "where": "Remove-home panel, button"
+ },
+ "child_profile.remove_button": {
+  "text": "Poista",
+  "who": "child",
+  "max": 14,
+  "where": "Remove-home panel, red button"
+ },
+ "child_profile.my_avatars": {
+  "text": "Omat avatarit",
+  "who": "child",
+  "max": 30,
+  "where": "Appearance panel, section title"
+ },
+ "child_profile.default_avatar": {
+  "text": "Oletus",
+  "who": "child",
+  "max": 12,
+  "where": "Appearance panel, caption under the default avatar (initials)"
+ },
+ "child_profile.more_avatars_hint": {
+  "text": "Lisää avatareja voit ostaa Kaupasta.",
+  "who": "child",
+  "where": "Appearance panel, grey text when no avatars have been bought"
+ },
+ "child_profile.frame_heading": {
+  "text": "Kehys",
+  "who": "child",
+  "max": 30,
+  "where": "Appearance panel, section title"
+ },
+ "child_profile.no_frame": {
+  "text": "ei kehystä",
+  "who": "child",
+  "max": 10,
+  "where": "Appearance panel, the \"no frame\" tile"
+ },
+ "child_profile.frame_name_prefix": {
+  "text": "Kehys: ",
+  "who": "child",
+  "where": "Prefix of a frame name that is stripped on display (item names start with the word for frame and a colon)"
+ },
+ "child_profile.frames_hint": {
+  "text": "Kehyksiä voit ostaa Kaupasta.",
+  "who": "child",
+  "where": "Appearance panel, grey text when no frames have been bought"
+ },
+ "child_album.new_badge": {
+  "text": "Uusi!",
+  "who": "child",
+  "max": 8,
+  "where": "Badge on a freshly obtained sticker in an album slot"
+ },
+ "child_album.missing_slot_aria": {
+  "text": "Tarra {number}: ei vielä sinulla",
+  "who": "child",
+  "where": "aria-label of an empty slot (silhouette of a missing sticker)",
+  "vars": [
+   "number"
+  ]
+ },
+ "child_album.unknown_name": {
+  "text": "???",
+  "who": "child",
+  "where": "Caption under a missing sticker instead of the name"
+ },
+ "child_album.all_owned": {
+  "text": "Sinulla on jo kaikki tarrat!",
+  "who": "child",
+  "where": "Album page with the missing-stickers filter, when nothing is missing"
+ },
+ "child_album.nothing_here": {
+  "text": "Täällä ei ole vielä mitään.",
+  "who": "child",
+  "where": "Empty album page (e.g. the owned-stickers filter with no stickers)"
+ },
+ "child_album.fallback_title": {
+  "text": "Albumi",
+  "who": "child",
+  "max": 24,
+  "where": "Album screen heading before the name has loaded"
+ },
+ "child_album.favorite_on_aria": {
+  "text": "Lempialbumini",
+  "who": "child",
+  "where": "aria-label of the star in the header (the album is a favourite)"
+ },
+ "child_album.favorite_off_aria": {
+  "text": "Merkitse lempialbumiksi",
+  "who": "child",
+  "where": "aria-label of the star in the header (the album is not a favourite)"
+ },
+ "child_album.progress": {
+  "text": "{owned}/{total}",
+  "who": "child",
+  "max": 12,
+  "where": "Above the album book, bold, next to the progress bar (followed by text from lib/album toGoText)",
+  "vars": [
+   "owned",
+   "total"
+  ]
+ },
+ "child_album.filter_aria": {
+  "text": "Näytä",
+  "who": "child",
+  "where": "aria-label of the album filter group"
+ },
+ "child_album.filter_all": {
+  "text": "Kaikki",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter"
+ },
+ "child_album.filter_owned": {
+  "text": "Omat",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter (owned stickers)"
+ },
+ "child_album.filter_missing": {
+  "text": "Puuttuvat",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter (missing stickers)"
+ },
+ "child_album.page_aria": {
+  "text": "Sivu {page}",
+  "who": "child",
+  "where": "aria-label of the album page area and of the navigation dots",
+  "vars": [
+   "page"
+  ]
+ },
+ "child_album.pager_aria": {
+  "text": "Albumin sivut",
+  "who": "child",
+  "where": "aria-label of the page navigation under the album"
+ },
+ "child_album.prev_page_aria": {
+  "text": "Edellinen sivu",
+  "who": "child",
+  "where": "aria-label of the left arrow"
+ },
+ "child_album.page_of": {
+  "text": "Sivu {page}/{total}",
+  "who": "child",
+  "max": 20,
+  "where": "Text between the page navigation arrows (aria-live)",
+  "vars": [
+   "page",
+   "total"
+  ]
+ },
+ "child_album.next_page_aria": {
+  "text": "Seuraava sivu",
+  "who": "child",
+  "where": "aria-label of the right arrow"
+ },
+ "child_album.hint": {
+  "text": "Puuttuvia tarroja saa tehtävistä, ja osan voit ostaa Kaupasta.",
+  "who": "child",
+  "where": "Grey text under the album"
+ },
+ "child_album.open_cover_aria": {
+  "text": "Avaa albumi {album}, {owned}/{total}",
+  "who": "child",
+  "where": "aria-label of the closed album cover (the button that opens it)",
+  "vars": [
+   "album",
+   "owned",
+   "total"
+  ]
+ },
+ "child_album.cover_kicker": {
+  "text": "Tarra-albumi",
+  "who": "child",
+  "max": 20,
+  "where": "Album cover, small caption above the window"
+ },
+ "child_album.cover_hint": {
+  "text": "Avaa napauttamalla",
+  "who": "child",
+  "max": 24,
+  "where": "Album cover, caption with an arrow at the bottom"
+ }
+}

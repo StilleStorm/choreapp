@@ -1,0 +1,1493 @@
+{
+ "parent_layout.tab_today": {
+  "text": "今日",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_week": {
+  "text": "今週",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_tasks": {
+  "text": "ミッション",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_kids": {
+  "text": "子ども",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_rewards": {
+  "text": "ごほうび",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_settings": {
+  "text": "設定",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon (6 tabs, narrow space)"
+ },
+ "child_layout.tab_today": {
+  "text": "今日",
+  "kana": "きょう",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_week": {
+  "text": "今週",
+  "kana": "こんしゅう",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_points": {
+  "text": "ポイント",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_shop": {
+  "text": "ショップ",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_profile": {
+  "text": "マイページ",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "parent_kids.title": {
+  "text": "子ども",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Children screen, screen heading"
+ },
+ "parent_kids.balance": {
+  "text": "{points}ポイント",
+  "who": "parent",
+  "where": "Child card in the list, points balance (bold number)",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_kids.streak_days": {
+  "plural": {
+   "other": "{count}日連続"
+  },
+  "who": "parent",
+  "where": "Child card, next to the flame icon: current streak of consecutive days",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_kids.streak_record": {
+  "text": "最高{count}日",
+  "who": "parent",
+  "where": "Child card, grey text: longest streak",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_kids.empty": {
+  "text": "まだ子どもがいません。",
+  "who": "parent",
+  "where": "Children screen, empty state"
+ },
+ "parent_kids.add_child_button": {
+  "text": "子どもを追加",
+  "who": "parent",
+  "max": 24,
+  "where": "Children screen, button in the empty state (leads to Settings)"
+ },
+ "parent_tasks.title": {
+  "text": "ミッション",
+  "who": "parent",
+  "max": 24,
+  "where": "Missions screen (template menu), heading"
+ },
+ "parent_tasks.new_button": {
+  "text": "新規",
+  "who": "parent",
+  "max": 10,
+  "where": "Missions screen, small button with a plus in the header"
+ },
+ "parent_tasks.empty": {
+  "text": "まだミッションがありません。",
+  "who": "parent",
+  "where": "Missions screen, empty state"
+ },
+ "parent_tasks.add_first_button": {
+  "text": "最初のミッションを追加",
+  "who": "parent",
+  "max": 28,
+  "where": "Missions screen, button in the empty state"
+ },
+ "parent_tasks.row_meta": {
+  "text": "{recurrence}・{badge}",
+  "who": "parent",
+  "where": "Template row in the list, grey caption under the title (for one-time missions only the badge)",
+  "vars": [
+   "badge",
+   "recurrence"
+  ]
+ },
+ "parent_tasks.section_recurring": {
+  "text": "繰り返し",
+  "who": "parent",
+  "max": 30,
+  "where": "Missions screen, list section title"
+ },
+ "parent_tasks.section_one_off": {
+  "text": "1回だけ",
+  "who": "parent",
+  "max": 30,
+  "where": "Missions screen, list section title"
+ },
+ "parent_settings_theme.title": {
+  "text": "アプリの見た目",
+  "who": "parent",
+  "max": 28,
+  "where": "Parent's theme picker screen, heading with a back button"
+ },
+ "parent_settings_theme.hint": {
+  "text": "テーマは自分の画面にだけ反映され、ログインしたすべてのスマホで同じになります。",
+  "who": "parent",
+  "where": "Parent's theme picker screen, grey description under the heading"
+ },
+ "parent_settings_theme.apply_button": {
+  "text": "適用する",
+  "who": "parent",
+  "max": 16,
+  "where": "Button under each theme preview"
+ },
+ "parent_tasks_new.title": {
+  "text": "新しいミッション",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission template screen, heading"
+ },
+ "parent_tasks_new.submit_button": {
+  "text": "テンプレートを追加",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission form, main button (then immediately the choice of whom to assign it to)"
+ },
+ "parent_tasks_new.submit_hint": {
+  "text": "このあと、だれにいつ出すかを選びます。",
+  "who": "parent",
+  "where": "New mission form, hint next to the button"
+ },
+ "parent_tasks_new.save_only_button": {
+  "text": "保存だけする",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission form, second button (save without assigning)"
+ },
+ "parent_tasks_assign.title": {
+  "text": "ミッションを出す",
+  "who": "parent",
+  "max": 28,
+  "where": "Screen for assigning a mission from a template, heading"
+ },
+ "parent_tasks_assign.saved_info": {
+  "text": "テンプレートに保存しました。次に、だれにいつ出すかを選んでください。",
+  "who": "parent",
+  "where": "Info box shown after a template is created"
+ },
+ "parent_tasks_assign.submit_button": {
+  "text": "ミッションを出す",
+  "who": "parent",
+  "max": 16,
+  "where": "Assignment form, main button (assigns the mission)"
+ },
+ "child_themes.title": {
+  "text": "アプリの見た目",
+  "kana": "アプリの みため",
+  "who": "child",
+  "max": 28,
+  "where": "Child's theme screen, heading with a back button"
+ },
+ "child_themes.button_says_heading": {
+  "text": "ボタンの言葉",
+  "kana": "ボタンの ことば",
+  "who": "child",
+  "max": 30,
+  "where": "Card for choosing the wording form of the \"done\" button label"
+ },
+ "child_themes.done_masculine": {
+  "text": "できた！",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control: masculine form of the mission-submit button label"
+ },
+ "child_themes.done_feminine": {
+  "text": "できた！",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control: feminine form of the mission-submit button label"
+ },
+ "child_themes.pick_theme_heading": {
+  "text": "テーマを選ぼう",
+  "kana": "テーマを えらぼう",
+  "who": "child",
+  "max": 30,
+  "where": "Child's theme screen, section title above the theme grid"
+ },
+ "child_week.title": {
+  "text": "今週",
+  "kana": "こんしゅう",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Week screen, heading"
+ },
+ "child_week.subtitle": {
+  "text": "この先のミッション",
+  "kana": "この さきの ミッション",
+  "who": "child",
+  "where": "Child's Week screen, subtitle under the heading"
+ },
+ "child_week.day_title": {
+  "text": "{date}（{weekday}）",
+  "who": "child",
+  "where": "Day header: weekday name in capitals plus the date in grey",
+  "vars": [
+   "date",
+   "weekday"
+  ]
+ },
+ "child_week.free_day": {
+  "text": "お休みの日！",
+  "kana": "おやすみの ひ！",
+  "who": "child",
+  "max": 16,
+  "where": "Empty day in the week (no missions)"
+ },
+ "child_week.due_time": {
+  "text": "{time}まで",
+  "who": "child",
+  "max": 12,
+  "where": "Mission row, grey text: time by which to do it",
+  "vars": [
+   "time"
+  ]
+ },
+ "child_week.points_badge": {
+  "text": "+{points}",
+  "who": "child",
+  "where": "Mission row, badge with the points value",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.toast_approved": {
+  "text": "{name}：+{points}ポイント{extras}",
+  "who": "parent",
+  "where": "Toast after a submission is approved",
+  "vars": [
+   "extras",
+   "name",
+   "points"
+  ]
+ },
+ "parent_today.toast_extras_joiner": {
+  "text": "、{list}",
+  "who": "parent",
+  "where": "Toast after approval: connector word before the list of extras (stickers, bonus)",
+  "vars": [
+   "list"
+  ]
+ },
+ "parent_today.toast_extra_stickers": {
+  "plural": {
+   "other": "シール{count}枚"
+  },
+  "who": "parent",
+  "where": "Toast after approval, extra: how many stickers the child received",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_today.toast_extra_bonus": {
+  "text": "ボーナス+{points}ポイント",
+  "who": "parent",
+  "where": "Toast after approval, extra: bonus points instead of a sticker",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.toast_sent_back": {
+  "text": "やり直しにしました",
+  "who": "parent",
+  "where": "Toast after a mission is sent back for correction"
+ },
+ "parent_today.toast_task_not_found": {
+  "text": "このミッションが見つかりません。画面を更新してください。",
+  "who": "parent",
+  "where": "Toast when the mission to be moved cannot be opened"
+ },
+ "parent_today.title": {
+  "text": "今日",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Today screen, heading"
+ },
+ "parent_today.section_to_review": {
+  "text": "承認待ち",
+  "who": "parent",
+  "max": 30,
+  "where": "Today screen, title of the submissions section; when there are some, the count is appended in parentheses",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_today.no_approvals": {
+  "text": "承認待ちのミッションはありません。",
+  "who": "parent",
+  "where": "Today screen, empty state of the to-review section"
+ },
+ "parent_today.reported_at": {
+  "text": "{time}に報告",
+  "who": "parent",
+  "where": "Submission card, grey text under the child's name",
+  "vars": [
+   "time"
+  ]
+ },
+ "parent_today.task_from_day": {
+  "text": "・{day}のミッション",
+  "who": "parent",
+  "where": "Submission card, note shown when the mission is from another day",
+  "vars": [
+   "day"
+  ]
+ },
+ "parent_today.late_badge": {
+  "text": "期限後",
+  "who": "parent",
+  "max": 14,
+  "where": "Submission card, red badge"
+ },
+ "parent_today.late_other_day_hint": {
+  "text": "その日の期限を過ぎてから報告されました。期限後として受け付けるには、今日に移してください。",
+  "who": "parent",
+  "where": "Late submission card (after 05:00 the next day), grey text"
+ },
+ "parent_today.reject_button": {
+  "text": "受け付けない",
+  "who": "parent",
+  "max": 14,
+  "where": "Late submission card, red button with an X"
+ },
+ "parent_today.move_to_today_button": {
+  "text": "今日に移す",
+  "who": "parent",
+  "max": 20,
+  "where": "Late submission card, main button"
+ },
+ "parent_today.late_same_day_hint": {
+  "text": "期限は過ぎましたが、同じ日のうちの報告です。受け付けても連続記録は途切れません。",
+  "who": "parent",
+  "where": "Card of a submission late on the same day, grey text"
+ },
+ "parent_today.less_button": {
+  "text": "ptを減らす",
+  "who": "parent",
+  "max": 10,
+  "where": "Late submission card, middle of three buttons (accept for fewer points)"
+ },
+ "parent_today.pass_button": {
+  "text": "受け付ける",
+  "who": "parent",
+  "max": 10,
+  "where": "Late submission card, green button with a checkmark (three buttons in a row)"
+ },
+ "parent_today.redo_button": {
+  "text": "やり直し",
+  "who": "parent",
+  "max": 16,
+  "where": "Submission card, red button with an X (send back for correction)"
+ },
+ "parent_today.approve_button": {
+  "text": "承認する",
+  "who": "parent",
+  "max": 16,
+  "where": "Submission card, green button with a checkmark"
+ },
+ "parent_today.child_done_count": {
+  "text": "{total}個中{done}個完了",
+  "who": "parent",
+  "where": "Today screen, child section header, on the right",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "parent_today.child_no_tasks": {
+  "text": "今日のミッションはありません。",
+  "who": "parent",
+  "where": "Today screen, child's empty mission list"
+ },
+ "parent_today.no_children": {
+  "text": "設定で子どもを追加して、最初のミッションを出しましょう。",
+  "who": "parent",
+  "where": "Today screen, empty state when there are no children"
+ },
+ "parent_today.go_to_settings_button": {
+  "text": "設定を開く",
+  "who": "parent",
+  "max": 24,
+  "where": "Today screen, button in the empty state"
+ },
+ "parent_today.reject_sheet_title": {
+  "text": "やり直し",
+  "who": "parent",
+  "max": 24,
+  "where": "Slide-up panel for sending back for correction, title"
+ },
+ "parent_today.sheet_task_line": {
+  "text": "{name}：{task}",
+  "who": "parent",
+  "where": "\"Send back\" and \"accept for fewer points\" panels: child's name (bold) and mission title",
+  "vars": [
+   "name",
+   "task"
+  ]
+ },
+ "parent_today.reject_comment_label": {
+  "text": "やり直してほしいところ（任意）",
+  "who": "parent",
+  "where": "Send-back panel, label of the text field"
+ },
+ "parent_today.reject_comment_placeholder": {
+  "text": "例：ベッドの下にまだブロックがあるよ",
+  "who": "parent",
+  "where": "Send-back panel, placeholder of the comment field (max 300 characters of input)"
+ },
+ "parent_today.reject_submit_button": {
+  "text": "やり直しにする",
+  "who": "parent",
+  "max": 28,
+  "where": "Send-back panel, full-width red button"
+ },
+ "parent_today.less_sheet_title": {
+  "text": "ポイントを減らす",
+  "who": "parent",
+  "max": 24,
+  "where": "Slide-up panel for accepting for fewer points, title"
+ },
+ "parent_today.less_question": {
+  "text": "何ポイントにしますか？このミッションは{points}ポイントです。",
+  "who": "parent",
+  "where": "Accept-for-fewer-points panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.less_chip": {
+  "text": "{points}pt",
+  "who": "parent",
+  "max": 8,
+  "where": "Accept-for-fewer-points panel, chips for choosing the number of points",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.less_submit_button": {
+  "text": "{points}ptで受け付ける",
+  "who": "parent",
+  "max": 24,
+  "where": "Accept-for-fewer-points panel, green button",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_week.title": {
+  "text": "今週",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Week screen, heading"
+ },
+ "parent_week.prev_week_aria": {
+  "text": "前の週",
+  "who": "parent",
+  "where": "Week screen, aria-label of the left arrow button"
+ },
+ "parent_week.next_week_aria": {
+  "text": "次の週",
+  "who": "parent",
+  "where": "Week screen, aria-label of the right arrow button"
+ },
+ "parent_week.no_children": {
+  "text": "週の予定を見るには、設定で子どもを追加してください。",
+  "who": "parent",
+  "where": "Week screen, empty state when there are no children"
+ },
+ "parent_week.cell_aria": {
+  "text": "{name}、{date}：{total}個中{done}個完了",
+  "who": "parent",
+  "where": "Week grid, aria-label of a child's day cell (the visible text is done/total)",
+  "vars": [
+   "date",
+   "done",
+   "name",
+   "total"
+  ]
+ },
+ "parent_week.legend_all_done": {
+  "text": "すべて完了",
+  "who": "parent",
+  "where": "Legend under the week grid (coloured square plus text)"
+ },
+ "parent_week.legend_waiting": {
+  "text": "承認待ち",
+  "who": "parent",
+  "where": "Legend under the week grid"
+ },
+ "parent_week.legend_overdue": {
+  "text": "期限切れ",
+  "who": "parent",
+  "where": "Legend under the week grid"
+ },
+ "parent_week.day_sheet_title": {
+  "text": "{name}：{date}",
+  "who": "parent",
+  "where": "Slide-up panel for a child's day, title",
+  "vars": [
+   "date",
+   "name"
+  ]
+ },
+ "parent_week.day_sheet_empty": {
+  "text": "ミッションはありません。",
+  "who": "parent",
+  "where": "Child's day panel, empty list"
+ },
+ "parent_task.fallback_title": {
+  "text": "ミッション",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission template screen, heading before the title has loaded"
+ },
+ "parent_task.head_meta": {
+  "text": "{recurrence}・{points}ポイント{due}",
+  "who": "parent",
+  "where": "Template card, grey text under the title",
+  "vars": [
+   "due",
+   "points",
+   "recurrence"
+  ]
+ },
+ "parent_task.due_suffix": {
+  "text": "・{time}まで",
+  "who": "parent",
+  "where": "Time note in the template/series description",
+  "vars": [
+   "time"
+  ]
+ },
+ "parent_task.assign_button": {
+  "text": "ミッションを出す",
+  "who": "parent",
+  "max": 16,
+  "where": "Template screen, main button with a plus"
+ },
+ "parent_task.active_series_heading": {
+  "text": "実行中の繰り返し",
+  "who": "parent",
+  "max": 30,
+  "where": "Template screen, section title"
+ },
+ "parent_task.series_meta": {
+  "text": "{recurrence}{due}・{points}ポイント",
+  "who": "parent",
+  "where": "Series card, grey text under the children's names",
+  "vars": [
+   "due",
+   "points",
+   "recurrence"
+  ]
+ },
+ "parent_task.series_assignees": {
+  "text": "{names}",
+  "who": "parent",
+  "where": "Series card, names of the assigned children",
+  "vars": [
+   "names"
+  ]
+ },
+ "parent_task.stop_series_confirm": {
+  "text": "明日からこの繰り返しを止めますか？今日までのミッションはそのまま残ります。",
+  "who": "parent",
+  "where": "Series card, confirmation question"
+ },
+ "parent_task.cancel_button": {
+  "text": "キャンセル",
+  "who": "parent",
+  "max": 14,
+  "where": "Template screen, cancel button (confirmations, editing)"
+ },
+ "parent_task.stop_button": {
+  "text": "止める",
+  "who": "parent",
+  "max": 14,
+  "where": "Series card, stop button (and confirmation)"
+ },
+ "parent_task.change_series_button": {
+  "text": "変更",
+  "who": "parent",
+  "max": 12,
+  "where": "Series card, small button with a pencil"
+ },
+ "parent_task.apply_to_series_question": {
+  "text": "実行中の繰り返しも明日から変更しますか？",
+  "who": "parent",
+  "where": "Confirmation card after editing a template"
+ },
+ "parent_task.apply_to_series_hint": {
+  "text": "変更した項目だけが反映されます。今日のミッションは変わりません。",
+  "who": "parent",
+  "where": "Confirmation card after editing a template, grey text"
+ },
+ "parent_task.apply_yes_button": {
+  "text": "はい、明日から",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit confirmation card, main button"
+ },
+ "parent_task.apply_template_only_button": {
+  "text": "テンプレートだけ",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit confirmation card, second button"
+ },
+ "parent_task.edit_template": {
+  "text": "テンプレートを編集",
+  "who": "parent",
+  "max": 28,
+  "where": "Template screen: button with a pencil and the title of the edit form section"
+ },
+ "parent_task.save_template_button": {
+  "text": "テンプレートを保存",
+  "who": "parent",
+  "max": 28,
+  "where": "Template edit form, main button"
+ },
+ "parent_task.end_series_too_question": {
+  "text": "繰り返しも今日で終了しますか？",
+  "who": "parent",
+  "where": "Delete confirmation from the menu when there are active series"
+ },
+ "parent_task.end_series_too_hint": {
+  "text": "このミッションは一覧から消えます。今日のミッションと完了したミッションは残ります。",
+  "who": "parent",
+  "where": "Delete confirmation from the menu, grey text"
+ },
+ "parent_task.end_series_yes_button": {
+  "text": "はい、繰り返しも終了",
+  "who": "parent",
+  "max": 28,
+  "where": "Delete confirmation, red button"
+ },
+ "parent_task.remove_only_button": {
+  "text": "いいえ、一覧から削除だけ",
+  "who": "parent",
+  "max": 28,
+  "where": "Delete confirmation, second button"
+ },
+ "parent_task.remove_confirm": {
+  "text": "一覧から削除しますか？子どもに出したミッションはそのまま残ります。",
+  "who": "parent",
+  "where": "Delete confirmation when there are no active series"
+ },
+ "parent_task.remove_button": {
+  "text": "一覧から削除",
+  "who": "parent",
+  "max": 24,
+  "where": "Template screen: button with a trash can and the red confirmation button"
+ },
+ "parent_task_edit.title_series": {
+  "text": "繰り返しを変更",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit screen of an assigned mission (recurring), heading"
+ },
+ "parent_task_edit.title_task": {
+  "text": "ミッションを変更",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit screen of an assigned mission (one-time), heading"
+ },
+ "parent_task_edit.done_locked_info": {
+  "text": "このミッションは完了済みのため変更できません。一覧からもう一度出すことができます。",
+  "who": "parent",
+  "where": "Info box shown when the mission has history"
+ },
+ "parent_task_edit.assign_again_button": {
+  "text": "もう一度出す",
+  "who": "parent",
+  "max": 24,
+  "where": "Button under the info box"
+ },
+ "parent_task_edit.save_button": {
+  "text": "変更を保存",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission edit form, main button"
+ },
+ "parent_task_edit.series_date_hint": {
+  "text": "変更は明日から反映されます。今日のミッションは「今日」タブで変更できます。",
+  "who": "parent",
+  "where": "Series edit form, hint next to the date"
+ },
+ "parent_task_edit.end_series_confirm": {
+  "text": "この繰り返しを今日で終了しますか？今日までのミッションはそのまま残ります。",
+  "who": "parent",
+  "where": "Confirmation card for ending a series"
+ },
+ "parent_task_edit.cancel_button": {
+  "text": "キャンセル",
+  "who": "parent",
+  "max": 14,
+  "where": "Confirmation card, cancel button"
+ },
+ "parent_task_edit.end_series_button": {
+  "text": "繰り返しを終了",
+  "who": "parent",
+  "max": 24,
+  "where": "Button with a trash can and the red confirmation button"
+ },
+ "parent_task_edit.template_link": {
+  "text": "一覧のテンプレートを見る",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button at the bottom of the edit screen leading to the template"
+ },
+ "parent_settings.err_password_too_short": {
+  "text": "パスワードは8文字以上にしてください。",
+  "who": "parent",
+  "where": "Change-password panel, error message (red frame)"
+ },
+ "parent_settings.err_passwords_differ": {
+  "text": "パスワードが一致しません。",
+  "who": "parent",
+  "where": "Change-password panel, error message"
+ },
+ "parent_settings.email_changed": {
+  "text": "メールアドレスを変更しました。",
+  "who": "parent",
+  "where": "Change-email panel, message after success"
+ },
+ "parent_settings.password_changed": {
+  "text": "パスワードを変更しました。ほかのスマホはログアウトされました。",
+  "who": "parent",
+  "where": "Change-password panel, message after success"
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "text": "通知オフの開始時刻と終了時刻を別にしてください。",
+  "who": "parent",
+  "where": "Family settings form, validation error"
+ },
+ "parent_settings.title": {
+  "text": "設定",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Settings screen, heading"
+ },
+ "parent_settings.family_subtitle": {
+  "text": "家族：{family_name}",
+  "who": "parent",
+  "where": "Settings screen, subtitle under the heading",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.section_children": {
+  "text": "子ども",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, section title"
+ },
+ "parent_settings.no_children": {
+  "text": "まだ子どもがいません。",
+  "who": "parent",
+  "where": "Settings screen, empty list of children"
+ },
+ "parent_settings.add_child": {
+  "text": "子どもを追加",
+  "who": "parent",
+  "max": 28,
+  "where": "Settings screen: button with a plus; title of the add-child panel"
+ },
+ "parent_settings.section_adults": {
+  "text": "保護者",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, title of the adults section"
+ },
+ "parent_settings.you_suffix": {
+  "text": "{name}（自分）",
+  "who": "parent",
+  "where": "Adults list, own name with a note",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.admin_label": {
+  "text": "管理者",
+  "who": "parent",
+  "max": 16,
+  "where": "Adults list, grey caption under the name (may include an email after a separator)"
+ },
+ "parent_settings.add_adult_button": {
+  "text": "保護者を追加",
+  "who": "parent",
+  "max": 32,
+  "where": "Settings screen, button with a plus under the list of adults"
+ },
+ "parent_settings.transfer_admin": {
+  "text": "管理者の役割を渡す",
+  "who": "parent",
+  "max": 32,
+  "where": "Button with a key (Settings and the removal panel) and the title of the role-transfer panel"
+ },
+ "parent_settings.section_family": {
+  "text": "家族と通知",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen (admin only), title of the form section"
+ },
+ "parent_settings.family_name_label": {
+  "text": "家族の名前",
+  "who": "parent",
+  "where": "Family form, field label (max 40 characters of input)"
+ },
+ "parent_settings.reminder_label": {
+  "text": "ミッションのお知らせ（毎日）",
+  "who": "parent",
+  "where": "Family form, label of the time field"
+ },
+ "parent_settings.reminder_hint": {
+  "text": "終わっていないミッションがある子どもに、1日1回お知らせが届きます。",
+  "who": "parent",
+  "where": "Family form, hint under the time field"
+ },
+ "parent_settings.quiet_hours_label": {
+  "text": "通知オフの時間",
+  "who": "parent",
+  "where": "Family form, label of the checkbox"
+ },
+ "parent_settings.quiet_from_label": {
+  "text": "開始",
+  "who": "parent",
+  "max": 8,
+  "where": "Quiet hours, label of the start time field"
+ },
+ "parent_settings.quiet_to_label": {
+  "text": "終了",
+  "who": "parent",
+  "max": 8,
+  "where": "Quiet hours, label of the end time field"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "text": "この時間帯は、だれにも通知が届きません。止めていた通知は、朝にまとめて1件で届きます。",
+  "who": "parent",
+  "where": "Quiet hours, grey hint"
+ },
+ "parent_settings.saved_button": {
+  "text": "保存しました✓",
+  "who": "parent",
+  "max": 16,
+  "where": "Family form, button after a successful save"
+ },
+ "parent_settings.save_button": {
+  "text": "保存",
+  "who": "parent",
+  "max": 16,
+  "where": "Save button (family form, member panel, login panel)"
+ },
+ "parent_settings.section_account": {
+  "text": "アカウント",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, section title"
+ },
+ "parent_settings.change_email": {
+  "text": "メールアドレスを変更",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section and title of the change-email panel"
+ },
+ "parent_settings.change_password": {
+  "text": "パスワードを変更",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section and title of the change-password panel"
+ },
+ "parent_settings.switch_to_child": {
+  "text": "子どものアカウントに切り替え",
+  "who": "parent",
+  "max": 32,
+  "where": "Row in the Account section and title of the switching panel"
+ },
+ "parent_settings.switch_to_child_sub": {
+  "text": "自分のスマホがない子ども向け",
+  "who": "parent",
+  "where": "Row for switching to the child's account, grey caption"
+ },
+ "parent_settings.app_look": {
+  "text": "アプリの見た目",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section (the name of the chosen theme appears under it)"
+ },
+ "parent_settings.app_version": {
+  "text": "アプリのバージョン",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section (self-updating version only)"
+ },
+ "parent_settings.support_sub": {
+  "text": "無料で、広告はありません",
+  "who": "parent",
+  "where": "Support row (label from lib/support), grey caption"
+ },
+ "parent_settings.about": {
+  "text": "このアプリについて",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section"
+ },
+ "parent_settings.logout": {
+  "text": "ログアウト",
+  "who": "parent",
+  "max": 20,
+  "where": "Separate row below the Account section and the red button in the confirmation panel"
+ },
+ "parent_settings.delete_family": {
+  "text": "家族を削除",
+  "who": "parent",
+  "max": 24,
+  "where": "Red row at the bottom (admin) and the confirm button in the removal panel"
+ },
+ "parent_settings.delete_account": {
+  "text": "アカウントを削除",
+  "who": "parent",
+  "max": 24,
+  "where": "Red row at the bottom (non-admin), panel title and confirm button"
+ },
+ "parent_settings.add_child_question": {
+  "text": "子ども専用のスマホやタブレットはありますか？",
+  "who": "parent",
+  "where": "Add-child panel, step 1, grey text"
+ },
+ "parent_settings.has_phone": {
+  "text": "自分のスマホがある",
+  "who": "parent",
+  "max": 28,
+  "where": "Add-child panel, step 1, option"
+ },
+ "parent_settings.has_phone_sub": {
+  "text": "QRコードか6桁のコードでつなぎます",
+  "who": "parent",
+  "where": "Option for a child who has their own phone, grey caption"
+ },
+ "parent_settings.no_phone": {
+  "text": "スマホがない",
+  "who": "parent",
+  "max": 28,
+  "where": "Add-child panel, step 1, option"
+ },
+ "parent_settings.no_phone_sub": {
+  "text": "このスマホを使います",
+  "who": "parent",
+  "where": "Option for a child without a phone, grey caption"
+ },
+ "parent_settings.child_name_label": {
+  "text": "子どもの呼び名",
+  "who": "parent",
+  "where": "Add-child panel, step 2, label of the name field (max 40 characters)"
+ },
+ "parent_settings.nickname_hint": {
+  "text": "ニックネームでもかまいません。名字は入れないでください。",
+  "who": "parent",
+  "where": "Hint under the child's name field (adding and editing)"
+ },
+ "parent_settings.add_child_no_phone_info": {
+  "text": "子どもはこのスマホでアプリを使います（「子どものアカウントに切り替え」）。スマホはあとから子どものプロフィールで追加できます。",
+  "who": "parent",
+  "where": "Add-child panel, step 2, grey text"
+ },
+ "parent_settings.back_button": {
+  "text": "戻る",
+  "who": "parent",
+  "max": 14,
+  "where": "Add-child panel, step 2, back button"
+ },
+ "parent_settings.add_button": {
+  "text": "追加",
+  "who": "parent",
+  "max": 14,
+  "where": "Add-child panel, step 2, main button"
+ },
+ "parent_settings.child_added": {
+  "text": "{name}が家族に加わりました。",
+  "who": "parent",
+  "where": "Add-child panel, step 3, name in bold",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.child_added_hint": {
+  "text": "{device_status}。子どもが自分のミッションを見られるように、スマホを子どものアカウントに切り替えてください。",
+  "who": "parent",
+  "where": "Add-child panel, step 3, grey text",
+  "vars": [
+   "device_status"
+  ]
+ },
+ "parent_settings.switch_now_button": {
+  "text": "今すぐ切り替える",
+  "who": "parent",
+  "max": 24,
+  "where": "Add-child panel, step 3, main button"
+ },
+ "parent_settings.close_button": {
+  "text": "閉じる",
+  "who": "parent",
+  "max": 14,
+  "where": "Panel close button (add child, change login)"
+ },
+ "parent_settings.choose_avatar_button": {
+  "text": "またはアバターを選ぶ",
+  "who": "parent",
+  "max": 24,
+  "where": "Adult's own profile panel, small button under the photo picker"
+ },
+ "parent_settings.name_label_child": {
+  "text": "呼び名",
+  "who": "parent",
+  "max": 16,
+  "where": "Member panel (child), label of the name/nickname field"
+ },
+ "parent_settings.name_label_adult": {
+  "text": "名前",
+  "who": "parent",
+  "max": 16,
+  "where": "Member panel (adult), label of the name field"
+ },
+ "parent_settings.others_edit_by_admin": {
+  "text": "ほかの大人のプロフィールは、家族の管理者が変更します。",
+  "who": "parent",
+  "where": "Panel of another adult (no permissions), grey text"
+ },
+ "parent_settings.add_device_button": {
+  "text": "デバイスをもう1台追加",
+  "who": "parent",
+  "max": 28,
+  "where": "Child panel, button with a plus"
+ },
+ "parent_settings.add_device_hint": {
+  "text": "スマホかタブレットを追加できます。子どものほかのデバイスはログインしたままです。",
+  "who": "parent",
+  "where": "Child panel, grey text under the button"
+ },
+ "parent_settings.move_confirm": {
+  "text": "{name}：ほかのデバイスはすべてログアウトされます（現在：{devices}）。ポイント・シール・ミッションはそのまま残ります。",
+  "who": "parent",
+  "where": "Child panel, red warning box before moving to a new phone",
+  "vars": [
+   "devices",
+   "name"
+  ]
+ },
+ "parent_settings.cancel_button": {
+  "text": "キャンセル",
+  "who": "parent",
+  "max": 14,
+  "where": "Cancel button in Settings panels (transfer, removal, admin role, logout, account deletion)"
+ },
+ "parent_settings.move_button": {
+  "text": "移行する",
+  "who": "parent",
+  "max": 14,
+  "where": "Child panel, confirm button for the transfer"
+ },
+ "parent_settings.move_to_new_phone": {
+  "text": "新しいスマホに移行",
+  "who": "parent",
+  "max": 28,
+  "where": "Child panel, button with a phone icon"
+ },
+ "parent_settings.move_hint": {
+  "text": "ポイント・シール・履歴は引き継がれます。ほかのデバイスはすべてログアウトされます。",
+  "who": "parent",
+  "where": "Child panel, grey text under the transfer button"
+ },
+ "parent_settings.password_reset_code": {
+  "text": "パスワード再設定コード",
+  "who": "parent",
+  "max": 28,
+  "where": "Panel of another adult (seen by the admin), button with a key"
+ },
+ "parent_settings.remove_child_confirm": {
+  "text": "{name}のプロフィールを、ポイント・シール・ミッションの履歴・写真とあわせて削除します。すべてのデバイスがログアウトされます。この操作は取り消せません。",
+  "who": "parent",
+  "where": "Child panel, red box confirming removal",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.remove_adult_confirm": {
+  "text": "{name}のアカウント（メールアドレス・パスワード・写真）を削除し、スマホをログアウトします。この人が作ったミッションは自分に引き継がれます。",
+  "who": "parent",
+  "where": "Adult panel, red box confirming removal",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.remove_from_family": {
+  "text": "家族から削除",
+  "who": "parent",
+  "max": 24,
+  "where": "Member panel: button with a trash can and the red confirm button"
+ },
+ "parent_settings.switch_info": {
+  "text": "子どもはこのスマホでアプリを使い、自分の画面だけを見ることができます。保護者のアカウントはログインしたままです。戻るには、子どものプロフィールで「おうちの人にもどる」を選び、スマホのロックを解除（指紋・顔・PIN・パターン）するか、パスワードを入力してください。",
+  "who": "parent",
+  "where": "Switch-to-child-account panel, grey description above the list of children"
+ },
+ "parent_settings.avatar_sheet_title": {
+  "text": "アバター",
+  "who": "parent",
+  "max": 20,
+  "where": "Theme avatar picker panel, title"
+ },
+ "parent_settings.no_avatar_button": {
+  "text": "アバターなし（写真かイニシャル）",
+  "who": "parent",
+  "max": 36,
+  "where": "Avatar picker panel, button for the avatar photo"
+ },
+ "parent_settings.new_email_label": {
+  "text": "新しいメールアドレス",
+  "who": "parent",
+  "where": "Change-email panel, field label"
+ },
+ "parent_settings.new_password_label": {
+  "text": "新しいパスワード",
+  "who": "parent",
+  "where": "Change-password panel, field label"
+ },
+ "parent_settings.new_password_hint": {
+  "text": "8文字以上。ほかのスマホはログアウトされます。",
+  "who": "parent",
+  "where": "Change-password panel, hint under the field"
+ },
+ "parent_settings.repeat_password_label": {
+  "text": "新しいパスワード（確認）",
+  "who": "parent",
+  "where": "Change-password panel, field label"
+ },
+ "parent_settings.current_password_label": {
+  "text": "現在のパスワード",
+  "who": "parent",
+  "where": "Change-email/password panel, field label"
+ },
+ "parent_settings.new_admin_label": {
+  "text": "新しい管理者",
+  "who": "parent",
+  "where": "Role-transfer panel, label of the dropdown"
+ },
+ "parent_settings.admin_option": {
+  "text": "{name}（{email}）",
+  "who": "parent",
+  "where": "Role-transfer panel, dropdown option (email in brackets only if present)",
+  "vars": [
+   "email",
+   "name"
+  ]
+ },
+ "parent_settings.transfer_admin_warning": {
+  "text": "{name}が家族の設定の変更、大人の管理、メンバーの削除を行うようになります。自分は一般の保護者になり、自分では元に戻せません。",
+  "who": "parent",
+  "where": "Role-transfer panel, red warning box",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.this_person": {
+  "text": "この人",
+  "who": "parent",
+  "where": "Name placeholder in the role-transfer warning"
+ },
+ "parent_settings.your_password_label": {
+  "text": "自分のパスワード",
+  "who": "parent",
+  "where": "Role-transfer panel, label of the password field"
+ },
+ "parent_settings.transfer_admin_button": {
+  "text": "管理者を渡す",
+  "who": "parent",
+  "max": 20,
+  "where": "Role-transfer panel, main button"
+ },
+ "parent_settings.logout_sheet_title": {
+  "text": "ログアウトしますか？",
+  "who": "parent",
+  "max": 24,
+  "where": "Logout confirmation panel, title"
+ },
+ "parent_settings.logout_info": {
+  "text": "また使うときは、メールアドレスとパスワードでログインします。ミッション・ポイント・ごほうびはそのまま残ります。",
+  "who": "parent",
+  "where": "Logout confirmation panel, grey text"
+ },
+ "parent_settings.delete_family_sheet_title": {
+  "text": "家族をすべて削除",
+  "who": "parent",
+  "max": 24,
+  "where": "Removal panel (admin), title"
+ },
+ "parent_settings.delete_family_warning": {
+  "text": "家族「{family_name}」と、その中のすべてを削除します：子どものプロフィール、ミッション、ポイント、シール、ごほうび、オリジナルのパックと写真、すべての大人のアカウント。<strong>自分のアカウントも削除され</strong>、このメールアドレスではログインできなくなります。すべてのスマホがログアウトされます。",
+  "who": "parent",
+  "where": "Family removal panel, red warning box (bold fragment)",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.delete_account_warning": {
+  "text": "自分のアカウント（メールアドレス・パスワード・名前・写真）を削除します。家族と子どもはそのまま残り、自分が作ったミッションは管理者に引き継がれます。",
+  "who": "parent",
+  "where": "Account removal panel (non-admin), red warning box"
+ },
+ "parent_settings.cannot_undo": {
+  "text": "この操作は取り消せません。",
+  "who": "parent",
+  "where": "Removal panel, bold sentence at the end of the warning box"
+ },
+ "parent_settings.leave_only_hint": {
+  "text": "家族は残して、自分だけ抜けたいですか？先にほかの大人に管理者の役割を渡してから、自分のアカウントを削除してください。",
+  "who": "parent",
+  "where": "Family removal panel (when other adults exist), grey text"
+ },
+ "parent_settings.type_family_name_label": {
+  "text": "家族の名前を入力してください：{family_name}",
+  "who": "parent",
+  "where": "Family removal panel, label of the confirmation field",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.password_label": {
+  "text": "パスワード",
+  "who": "parent",
+  "max": 16,
+  "where": "Removal panel, label of the password field"
+ },
+ "parent_rewards.toast_delivered": {
+  "text": "渡し済みにしました",
+  "who": "parent",
+  "where": "Toast after a reward is marked as handed over"
+ },
+ "parent_rewards.toast_cancelled": {
+  "text": "キャンセルしました。{name}に{points}ポイントを返しました",
+  "who": "parent",
+  "where": "Toast after a reward redemption is cancelled",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_rewards.toast_restored_visible": {
+  "text": "{reward}をショップに戻しました",
+  "who": "parent",
+  "where": "Toast after a used one-time reward is restored (visible)",
+  "vars": [
+   "reward"
+  ]
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "text": "{reward}をまた交換できるようにしました（ショップに表示すると選べます）",
+  "who": "parent",
+  "where": "Toast after a hidden one-time reward is restored",
+  "vars": [
+   "reward"
+  ]
+ },
+ "parent_rewards.toast_prices_saved": {
+  "text": "価格を保存しました",
+  "who": "parent",
+  "where": "Toast after shop prices are saved"
+ },
+ "parent_rewards.pack_source_own": {
+  "text": "オリジナル",
+  "who": "parent",
+  "where": "Default source of a private sticker pack (stored, visible e.g. in licences)"
+ },
+ "parent_rewards.title": {
+  "text": "ごほうび",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Rewards screen, heading"
+ },
+ "parent_rewards.section_to_deliver": {
+  "text": "お渡し待ち",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the reward requests section; when there are some, the count is appended in parentheses",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_rewards.request_meta": {
+  "text": "{name}・{points}ポイント・{date}",
+  "who": "parent",
+  "where": "Reward request card, grey text",
+  "vars": [
+   "date",
+   "name",
+   "points"
+  ]
+ },
+ "parent_rewards.cancel_refund_button": {
+  "text": "取り消して返す",
+  "who": "parent",
+  "max": 16,
+  "where": "Request card, red button (cancels and refunds the points)"
+ },
+ "parent_rewards.delivered_button": {
+  "text": "渡した",
+  "who": "parent",
+  "max": 16,
+  "where": "Request card, green button with a checkmark"
+ },
+ "parent_rewards.no_requests": {
+  "text": "お渡し待ちのごほうびはありません。",
+  "who": "parent",
+  "where": "Empty state of the section of rewards to hand over"
+ },
+ "parent_rewards.section_your_rewards": {
+  "text": "家族のごほうび",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the parents' rewards section"
+ },
+ "parent_rewards.add_button": {
+  "text": "追加",
+  "who": "parent",
+  "max": 10,
+  "where": "Small button with a plus next to the rewards section title"
+ },
+ "parent_rewards.one_time_used": {
+  "text": "1回限り・使用済み",
+  "who": "parent",
+  "where": "Reward row, grey caption"
+ },
+ "parent_rewards.one_time": {
+  "text": "1回限り",
+  "who": "parent",
+  "where": "Reward row, grey caption"
+ },
+ "parent_rewards.savers": {
+  "text": "貯金中：{names}",
+  "who": "parent",
+  "where": "Reward row, grey caption: who is saving up for it",
+  "vars": [
+   "names"
+  ]
+ },
+ "parent_rewards.hidden_badge": {
+  "text": "非表示",
+  "who": "parent",
+  "max": 10,
+  "where": "Reward row, badge for a reward not visible in the shop"
+ },
+ "parent_rewards.cost_badge": {
+  "text": "{points}ポイント",
+  "who": "parent",
+  "where": "Reward row, badge with the cost",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_rewards.restore_button": {
+  "text": "戻す",
+  "who": "parent",
+  "max": 12,
+  "where": "Row of a used one-time reward, small button"
+ },
+ "parent_rewards.empty": {
+  "text": "最初のごほうびを追加するまで、子どもの画面にごほうびのコーナーは表示されません。",
+  "who": "parent",
+  "where": "Empty state of the rewards list"
+ },
+ "parent_rewards.section_recent": {
+  "text": "最近の交換",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the recent redemptions section"
+ },
+ "parent_rewards.recent_row": {
+  "text": "{name}：{reward}",
+  "who": "parent",
+  "where": "Recent redemption row",
+  "vars": [
+   "name",
+   "reward"
+  ]
+ },
+ "parent_rewards.status_delivered": {
+  "text": "渡し済み",
+  "who": "parent",
+  "max": 12,
+  "where": "Status badge of a recent redemption"
+ },
+ "parent_rewards.status_cancelled": {
+  "text": "取り消し済み",
+  "who": "parent",
+  "max": 12,
+  "where": "Status badge of a recent redemption"
+ },
+ "parent_rewards.section_prices": {
+  "text": "ショップの価格（シール・アバター・フレーム）",
+  "who": "parent",
+  "where": "Title of the item price form section"
+ },
+ "parent_rewards.price_common": {
+  "text": "ノーマル",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label (common rarity)"
+ },
+ "parent_rewards.price_rare": {
+  "text": "レア",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label"
+ },
+ "parent_rewards.price_legendary": {
+  "text": "レジェンド",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label"
+ },
+ "parent_rewards.save_prices_button": {
+  "text": "価格を保存",
+  "who": "parent",
+  "max": 16,
+  "where": "Price form, button"
+ }
+}

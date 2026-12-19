@@ -1,0 +1,3722 @@
+{
+ "app.name": {
+  "pl": "Zadania",
+  "who": "both",
+  "where": "Nazwa aplikacji: ikona na ekranie głównym Androida, tytuł aktywności, <title> WebView, duży nagłówek na ekranie powitalnym i na ekranie O aplikacji",
+  "where_en": "App name: Android home screen icon, activity title, WebView title, large heading on the welcome screen and the About screen",
+  "max": 12,
+  "file": "apps/mobile/android/app/src/main/res/values/strings.xml:3; apps/mobile/android/app/src/main/res/values/strings.xml:4; apps/mobile/capacitor.config.ts:5; apps/mobile/src/routes/+layout.svelte:49; apps/mobile/src/routes/welcome/+page.svelte:30; apps/mobile/src/routes/about/+page.svelte:24",
+  "note": "Nazwa własna; pod ikoną launchera Androida mieści się ok. 12 znaków. strings.xml (app_name, title_activity_main) to zasób Androida, tłumaczony przez values-<lang>/strings.xml, nie przez messages JSON."
+ },
+ "welcome.tagline": {
+  "pl": "rodzinne misje",
+  "who": "both",
+  "where": "Ekran powitalny, podtytuł pod nazwą aplikacji (małymi literami)",
+  "where_en": "Welcome screen, subtitle under the app name (lowercase)",
+  "file": "apps/mobile/src/routes/welcome/+page.svelte:31"
+ },
+ "welcome.swapped_logged_out": {
+  "pl": "Konto dziecka na tym telefonie zostało wylogowane.",
+  "who": "both",
+  "where": "Ekran powitalny na telefonie rodzica pożyczonym dziecku, gdy sesja dziecka się skończyła; tekst nad przyciskiem powrotu do rodzica",
+  "where_en": "Welcome screen on a parent's phone lent to a child, when the child's session has ended; text above the return-to-parent button",
+  "file": "apps/mobile/src/routes/welcome/+page.svelte:37"
+ },
+ "welcome.kids_lead": {
+  "pl": "<b>Dla dzieci.</b> Odhaczaj swoje zadania, zbieraj punkty i naklejki.",
+  "who": "child",
+  "where": "Ekran powitalny, akapit nad pomarańczowym przyciskiem dla dzieci; początek pogrubiony",
+  "where_en": "Welcome screen, paragraph above the orange button for children; the beginning is bold",
+  "file": "apps/mobile/src/routes/welcome/+page.svelte:42",
+  "note": "Znaczniki <b></b> zachować; w kodzie twarde spacje (&nbsp;) po „i”."
+ },
+ "welcome.kid_button": {
+  "pl": "Mam kod od rodzica",
+  "who": "child",
+  "where": "Ekran powitalny, duży pomarańczowy przycisk z ikoną QR dla dziecka",
+  "where_en": "Welcome screen, large orange button with a QR icon for the child",
+  "max": 24,
+  "file": "apps/mobile/src/routes/welcome/+page.svelte:44",
+  "note": "Ten sam tekst cytowany na ekranie logowania (login.reset_hint) — trzymać spójnie."
+ },
+ "welcome.parents_lead": {
+  "pl": "<b>Dla rodziców.</b> Ustalasz zadania i nagrody, a potem tylko zatwierdzasz.",
+  "who": "parent",
+  "where": "Ekran powitalny, akapit nad przyciskami dla rodziców; początek pogrubiony",
+  "where_en": "Welcome screen, paragraph above the buttons for parents; the beginning is bold",
+  "file": "apps/mobile/src/routes/welcome/+page.svelte:49",
+  "note": "Znaczniki <b></b> zachować; w kodzie twarde spacje (&nbsp;)."
+ },
+ "welcome.parent_login_button": {
+  "pl": "Zaloguj się jako rodzic",
+  "who": "parent",
+  "where": "Ekran powitalny, biały przycisk logowania rodzica",
+  "where_en": "Welcome screen, white parent login button",
+  "max": 28,
+  "file": "apps/mobile/src/routes/welcome/+page.svelte:50"
+ },
+ "welcome.second_parent_button": {
+  "pl": "Drugi rodzic? Mam kod",
+  "who": "parent",
+  "where": "Ekran powitalny, przycisk z przerywaną ramką i ikoną QR (dołączenie drugiego rodzica)",
+  "where_en": "Welcome screen, dashed-border button with a QR icon (joining as a second parent)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/welcome/+page.svelte:52"
+ },
+ "welcome.new_family_button": {
+  "pl": "Załóż nową rodzinę",
+  "who": "parent",
+  "where": "Ekran powitalny, przycisk-link pod spodem",
+  "where_en": "Welcome screen, link-style button below",
+  "max": 28,
+  "file": "apps/mobile/src/routes/welcome/+page.svelte:54"
+ },
+ "auth.email_label": {
+  "pl": "E-mail",
+  "who": "parent",
+  "where": "Etykieta pola e-mail w formularzach logowania, rejestracji, dołączania rodzica i resetu hasła",
+  "where_en": "Label of the email field in the login, registration, parent join and password reset forms",
+  "max": 20,
+  "file": "apps/mobile/src/routes/login/+page.svelte:39; apps/mobile/src/routes/register/+page.svelte:60; apps/mobile/src/routes/join/+page.svelte:186; apps/mobile/src/routes/forgot/+page.svelte:71"
+ },
+ "auth.password_label": {
+  "pl": "Hasło",
+  "who": "parent",
+  "where": "Etykieta pola hasła (logowanie, rejestracja, dołączanie rodzica)",
+  "where_en": "Label of the password field (login, registration, parent join)",
+  "max": 20,
+  "file": "apps/mobile/src/routes/login/+page.svelte:43; apps/mobile/src/routes/register/+page.svelte:64; apps/mobile/src/routes/join/+page.svelte:190"
+ },
+ "auth.password_hint": {
+  "pl": "Co najmniej 8 znaków.",
+  "who": "parent",
+  "where": "Podpowiedź pod polem nowego hasła",
+  "where_en": "Hint under the new password field",
+  "file": "apps/mobile/src/routes/register/+page.svelte:66; apps/mobile/src/routes/join/+page.svelte:192; apps/mobile/src/routes/forgot/+page.svelte:95"
+ },
+ "auth.repeat_password_label": {
+  "pl": "Powtórz hasło",
+  "who": "parent",
+  "where": "Etykieta pola powtórzenia hasła (rejestracja, dołączanie rodzica)",
+  "where_en": "Label of the repeat-password field (registration, parent join)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/register/+page.svelte:69; apps/mobile/src/routes/join/+page.svelte:195"
+ },
+ "auth.new_password_label": {
+  "pl": "Nowe hasło",
+  "who": "parent",
+  "where": "Etykieta pola nowego hasła (reset kodem z e-maila lub kodem od administratora)",
+  "where_en": "Label of the new password field (reset with an emailed code or a code from the admin)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/join/+page.svelte:208; apps/mobile/src/routes/forgot/+page.svelte:93"
+ },
+ "auth.repeat_new_password_label": {
+  "pl": "Powtórz nowe hasło",
+  "who": "parent",
+  "where": "Etykieta pola powtórzenia nowego hasła",
+  "where_en": "Label of the repeat new password field",
+  "max": 24,
+  "file": "apps/mobile/src/routes/join/+page.svelte:212; apps/mobile/src/routes/forgot/+page.svelte:98"
+ },
+ "auth.your_name_label": {
+  "pl": "Twoje imię",
+  "who": "parent",
+  "where": "Etykieta pola imienia rodzica (rejestracja, dołączanie jako rodzic)",
+  "where_en": "Label of the parent's name field (registration, joining as a parent)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/register/+page.svelte:56; apps/mobile/src/routes/join/+page.svelte:182"
+ },
+ "auth.password_too_short": {
+  "pl": "Hasło musi mieć co najmniej 8 znaków.",
+  "who": "parent",
+  "where": "Czerwony komunikat błędu nad przyciskiem formularza",
+  "where_en": "Red error message above the form button",
+  "file": "apps/mobile/src/routes/register/+page.svelte:26; apps/mobile/src/routes/join/+page.svelte:97; apps/mobile/src/routes/forgot/+page.svelte:44"
+ },
+ "auth.passwords_differ": {
+  "pl": "Hasła nie są takie same.",
+  "who": "parent",
+  "where": "Czerwony komunikat błędu nad przyciskiem formularza",
+  "where_en": "Red error message above the form button",
+  "file": "apps/mobile/src/routes/register/+page.svelte:30; apps/mobile/src/routes/join/+page.svelte:101; apps/mobile/src/routes/forgot/+page.svelte:48"
+ },
+ "auth.code_six_digits": {
+  "pl": "Kod ma 6 cyfr.",
+  "who": "both",
+  "where": "Czerwony komunikat błędu po wpisaniu kodu o złej długości",
+  "where_en": "Red error message after entering a code of the wrong length",
+  "file": "apps/mobile/src/routes/join/+page.svelte:83; apps/mobile/src/routes/forgot/+page.svelte:40"
+ },
+ "auth.code_input_aria": {
+  "pl": "Kod z 6 cyfr",
+  "who": "both",
+  "where": "aria-label dużego pola na 6-cyfrowy kod (czytnik ekranu)",
+  "where_en": "aria-label of the large 6-digit code field (screen reader)",
+  "file": "apps/mobile/src/routes/join/+page.svelte:155; apps/mobile/src/routes/forgot/+page.svelte:90"
+ },
+ "login.title": {
+  "pl": "Logowanie rodzica",
+  "who": "parent",
+  "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
+  "where_en": "Login screen heading (bar with a back button)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/login/+page.svelte:36"
+ },
+ "login.submit": {
+  "pl": "Zaloguj się",
+  "who": "parent",
+  "where": "Główny przycisk formularza logowania",
+  "where_en": "Main button of the login form",
+  "max": 24,
+  "file": "apps/mobile/src/routes/login/+page.svelte:47"
+ },
+ "login.forgot_button": {
+  "pl": "Nie pamiętam hasła",
+  "who": "parent",
+  "where": "Przycisk-link pod formularzem logowania",
+  "where_en": "Link-style button under the login form",
+  "max": 28,
+  "file": "apps/mobile/src/routes/login/+page.svelte:49"
+ },
+ "login.reset_hint": {
+  "pl": "Kod do zmiany hasła przyjdzie e-mailem. Możesz też poprosić administratora rodziny o kod resetu w Ustawieniach i wybrać „Mam kod od rodzica”.",
+  "who": "parent",
+  "where": "Mały szary tekst pod przyciskami logowania",
+  "where_en": "Small grey text under the login buttons",
+  "file": "apps/mobile/src/routes/login/+page.svelte:51",
+  "note": "„Mam kod od rodzica” = welcome.kid_button, „Ustawienia” = nazwa zakładki rodzica — tłumaczyć tak samo."
+ },
+ "register.title": {
+  "pl": "Nowa rodzina",
+  "who": "parent",
+  "where": "Nagłówek ekranu rejestracji",
+  "where_en": "Registration screen heading",
+  "max": 28,
+  "file": "apps/mobile/src/routes/register/+page.svelte:48"
+ },
+ "register.intro": {
+  "pl": "Zakładasz rodzinę jako pierwszy rodzic. Drugiego rodzica i dzieci zaprosisz kodem QR.",
+  "who": "parent",
+  "where": "Szary akapit nad formularzem rejestracji",
+  "where_en": "Grey paragraph above the registration form",
+  "file": "apps/mobile/src/routes/register/+page.svelte:49"
+ },
+ "register.family_name_label": {
+  "pl": "Nazwa rodziny",
+  "who": "parent",
+  "where": "Etykieta pola nazwy rodziny",
+  "where_en": "Label of the family name field",
+  "max": 24,
+  "file": "apps/mobile/src/routes/register/+page.svelte:52"
+ },
+ "register.family_name_placeholder": {
+  "pl": "np. Kowalscy",
+  "who": "parent",
+  "where": "Placeholder pola nazwy rodziny",
+  "where_en": "Placeholder of the family name field",
+  "file": "apps/mobile/src/routes/register/+page.svelte:53",
+  "note": "Przykładowe polskie nazwisko w liczbie mnogiej; w innym języku dać typowe nazwisko rodziny."
+ },
+ "register.parent_name_placeholder": {
+  "pl": "np. Mama",
+  "who": "parent",
+  "where": "Placeholder pola imienia rodzica",
+  "where_en": "Placeholder of the parent's name field",
+  "file": "apps/mobile/src/routes/register/+page.svelte:57",
+  "note": "Słowa „Mama”/„Tata” są rozpoznawane w kodzie (fmt.parent_acc_*), patrz PRZEBUDOWA tam."
+ },
+ "register.submit": {
+  "pl": "Załóż rodzinę",
+  "who": "parent",
+  "where": "Główny przycisk formularza rejestracji",
+  "where_en": "Main button of the registration form",
+  "max": 24,
+  "file": "apps/mobile/src/routes/register/+page.svelte:73"
+ },
+ "register.privacy_consent": {
+  "pl": "Zakładając rodzinę, potwierdzasz, że znasz <link>politykę prywatności</link>.",
+  "who": "parent",
+  "where": "Mały szary tekst pod przyciskiem rejestracji; fragment jest linkiem do polityki prywatności",
+  "where_en": "Small grey text under the registration button; a fragment is a link to the privacy policy",
+  "file": "apps/mobile/src/routes/register/+page.svelte:75",
+  "note": "<link></link> = link <a> do strony polityki; w kodzie tekst linku jest w bierniku."
+ },
+ "join.too_many_attempts": {
+  "pl": "Za dużo prób wpisania kodu. Odczekaj 15 minut i spróbuj jeszcze raz.",
+  "who": "both",
+  "where": "Czerwony komunikat błędu po zbyt wielu złych kodach",
+  "where_en": "Red error message after too many wrong codes",
+  "file": "apps/mobile/src/routes/join/+page.svelte:43"
+ },
+ "join.not_invite_code": {
+  "pl": "To nie jest kod zaproszenia.",
+  "who": "both",
+  "where": "Komunikat błędu po zeskanowaniu obcego kodu QR",
+  "where_en": "Error message after scanning a foreign QR code",
+  "file": "apps/mobile/src/routes/join/+page.svelte:67"
+ },
+ "join.scanner_installing": {
+  "pl": "Telefon pobiera skaner kodów. Spróbuj ponownie za chwilę albo wpisz 6 cyfr.",
+  "who": "both",
+  "where": "Komunikat błędu, gdy Google dopiero instaluje moduł skanera",
+  "where_en": "Error message when Google is still installing the scanner module",
+  "file": "apps/mobile/src/routes/join/+page.svelte:74"
+ },
+ "join.scanner_failed": {
+  "pl": "Nie udało się uruchomić skanera. Wpisz 6 cyfr z ekranu rodzica.",
+  "who": "both",
+  "where": "Komunikat błędu, gdy skaner QR się nie uruchomił",
+  "where_en": "Error message when the QR scanner failed to start",
+  "file": "apps/mobile/src/routes/join/+page.svelte:75"
+ },
+ "join.title_reset": {
+  "pl": "Nowe hasło",
+  "who": "parent",
+  "where": "Nagłówek ekranu dołączania po wpisaniu kodu resetu hasła",
+  "where_en": "Join screen heading after entering a password reset code",
+  "max": 28,
+  "file": "apps/mobile/src/routes/join/+page.svelte:130"
+ },
+ "join.title_welcome": {
+  "pl": "Witaj!",
+  "who": "both",
+  "where": "Nagłówek ekranu dołączania po wpisaniu poprawnego kodu zaproszenia",
+  "where_en": "Join screen heading after entering a valid invitation code",
+  "max": 28,
+  "file": "apps/mobile/src/routes/join/+page.svelte:130"
+ },
+ "join.title_add_home": {
+  "pl": "Dodaj kolejny dom",
+  "who": "child",
+  "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
+  "where_en": "Screen heading when a logged-in child adds another home (e.g. at the other parent's)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/join/+page.svelte:130"
+ },
+ "join.title_as_parent": {
+  "pl": "Dołącz jako rodzic",
+  "who": "parent",
+  "where": "Nagłówek ekranu dołączania drugiego rodzica",
+  "where_en": "Heading of the screen for joining as a second parent",
+  "max": 28,
+  "file": "apps/mobile/src/routes/join/+page.svelte:130"
+ },
+ "join.title_default": {
+  "pl": "Dołącz do rodziny",
+  "who": "child",
+  "where": "Nagłówek ekranu dołączania dziecka",
+  "where_en": "Heading of the screen for a child joining",
+  "max": 28,
+  "file": "apps/mobile/src/routes/join/+page.svelte:130"
+ },
+ "join.intro_add_home": {
+  "pl": "Dodajesz kolejny dom. Poproś dorosłego z tamtego domu o kod: Ustawienia → Dodaj dziecko. Twój obecny dom zostaje na telefonie.",
+  "who": "child",
+  "where": "Szary akapit nad polem kodu (dziecko dodaje dom)",
+  "where_en": "Grey paragraph above the code field (child adding a home)",
+  "file": "apps/mobile/src/routes/join/+page.svelte:134",
+  "note": "„Ustawienia → Dodaj dziecko” to nazwy zakładki i przycisku rodzica — tłumaczyć identycznie."
+ },
+ "join.intro_as_parent": {
+  "pl": "Poproś dorosłego, który już jest w rodzinie, o kod: Ustawienia → Dodaj rodzica lub opiekuna. Pokaże kod QR i 6 cyfr. Po wpisaniu kodu założysz swoje konto (e-mail i hasło).",
+  "who": "parent",
+  "where": "Szary akapit nad polem kodu (drugi rodzic)",
+  "where_en": "Grey paragraph above the code field (second parent)",
+  "file": "apps/mobile/src/routes/join/+page.svelte:136",
+  "note": "„Ustawienia → Dodaj rodzica lub opiekuna” — nazwy elementów UI rodzica, tłumaczyć identycznie."
+ },
+ "join.intro_child": {
+  "pl": "Rodzic pokazuje kod QR i 6 cyfr w swojej aplikacji: Ustawienia → Dodaj dziecko.",
+  "who": "child",
+  "where": "Szary akapit nad polem kodu (dziecko)",
+  "where_en": "Grey paragraph above the code field (child)",
+  "file": "apps/mobile/src/routes/join/+page.svelte:138"
+ },
+ "join.scan_button": {
+  "pl": "Zeskanuj kod QR",
+  "who": "both",
+  "where": "Duży przycisk z ikoną QR (tylko w aplikacji Android)",
+  "where_en": "Large button with a QR icon (Android app only)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/join/+page.svelte:142"
+ },
+ "join.or_type_code": {
+  "pl": "albo wpisz kod",
+  "who": "both",
+  "where": "Mały wyśrodkowany tekst między przyciskiem skanowania a polem kodu",
+  "where_en": "Small centred text between the scan button and the code field",
+  "file": "apps/mobile/src/routes/join/+page.svelte:144"
+ },
+ "join.code_placeholder": {
+  "pl": "000 000",
+  "who": "both",
+  "where": "Placeholder pola 6-cyfrowego kodu",
+  "where_en": "Placeholder of the 6-digit code field",
+  "file": "apps/mobile/src/routes/join/+page.svelte:153; apps/mobile/src/routes/forgot/+page.svelte:88",
+  "note": "Format cyfr, raczej bez tłumaczenia."
+ },
+ "join.next_button": {
+  "pl": "Dalej",
+  "who": "both",
+  "where": "Przycisk pod polem kodu",
+  "where_en": "Button under the code field",
+  "max": 16,
+  "file": "apps/mobile/src/routes/join/+page.svelte:157"
+ },
+ "join.family_label": {
+  "pl": "Rodzina",
+  "who": "both",
+  "where": "Mały szary podpis nad nazwą rodziny na karcie po wpisaniu kodu",
+  "where_en": "Small grey caption above the family name on the card shown after entering a code",
+  "max": 16,
+  "file": "apps/mobile/src/routes/join/+page.svelte:161"
+ },
+ "join.already_here_warning": {
+  "pl": "Ten telefon jest już w domu „{family_name}”. Dołączenie utworzy tam nowy, pusty profil. Żeby zachować punkty, poproś rodzica o kod z Twojego profilu w Ustawieniach: „Dodaj kolejne urządzenie”.",
+  "vars": {
+   "family_name": "nazwa rodziny wpisana przez rodzica"
+  },
+  "who": "child",
+  "where": "Czerwona ramka ostrzeżenia, gdy telefon jest już w tej rodzinie",
+  "where_en": "Red warning box when this phone is already in that family",
+  "file": "apps/mobile/src/routes/join/+page.svelte:166",
+  "note": "„Dodaj kolejne urządzenie” to przycisk w ustawieniach rodzica — tłumaczyć identycznie."
+ },
+ "join.child_name_label": {
+  "pl": "Jak mam Cię nazywać?",
+  "who": "child",
+  "where": "Etykieta pola imienia dziecka",
+  "where_en": "Label of the child's name field",
+  "max": 28,
+  "file": "apps/mobile/src/routes/join/+page.svelte:174"
+ },
+ "join.child_name_hint": {
+  "pl": "Może być pseudonim. Nie wpisuj nazwiska.",
+  "who": "child",
+  "where": "Mała podpowiedź pod polem imienia dziecka",
+  "where_en": "Small hint under the child's name field",
+  "file": "apps/mobile/src/routes/join/+page.svelte:176"
+ },
+ "join.avatar_later": {
+  "pl": "Awatar i ramkę wybierzesz potem w Profilu.",
+  "who": "child",
+  "where": "Mały szary tekst pod polem imienia dziecka",
+  "where_en": "Small grey text under the child's name field",
+  "file": "apps/mobile/src/routes/join/+page.svelte:178",
+  "note": "„Profil” = nazwa zakładki dziecka."
+ },
+ "join.parent_intro": {
+  "pl": "Dołączasz jako rodzic. Będziesz logować się e-mailem i hasłem.",
+  "who": "parent",
+  "where": "Szary akapit nad formularzem drugiego rodzica",
+  "where_en": "Grey paragraph above the second parent's form",
+  "file": "apps/mobile/src/routes/join/+page.svelte:180"
+ },
+ "join.reconnect_intro": {
+  "pl": "Cześć, <b>{name}</b>! To urządzenie zostanie połączone z Twoim profilem. Punkty i naklejki zostają.",
+  "vars": {
+   "name": "imię dziecka (mianownik)"
+  },
+  "who": "child",
+  "where": "Akapit po wpisaniu kodu ponownego połączenia urządzenia (imię pogrubione)",
+  "where_en": "Paragraph after entering a device reconnect code (name in bold)",
+  "file": "apps/mobile/src/routes/join/+page.svelte:199"
+ },
+ "join.reconnect_add_device": {
+  "pl": "Twoje pozostałe urządzenia zostaną zalogowane.",
+  "who": "child",
+  "where": "Mały szary tekst pod powitaniem (dodanie kolejnego urządzenia)",
+  "where_en": "Small grey text under the greeting (adding another device)",
+  "file": "apps/mobile/src/routes/join/+page.svelte:201"
+ },
+ "join.reconnect_replace_device": {
+  "pl": "Twoje pozostałe urządzenia zostaną wylogowane.",
+  "who": "child",
+  "where": "Mały szary tekst pod powitaniem (przeniesienie na nowe urządzenie)",
+  "where_en": "Small grey text under the greeting (moving to a new device)",
+  "file": "apps/mobile/src/routes/join/+page.svelte:203"
+ },
+ "join.reset_intro": {
+  "pl": "Ustaw nowe hasło dla: <b>{name}</b>.",
+  "vars": {
+   "name": "imię rodzica (mianownik)"
+  },
+  "who": "parent",
+  "where": "Akapit nad polami nowego hasła (kod resetu od administratora)",
+  "where_en": "Paragraph above the new password fields (reset code from the admin)",
+  "file": "apps/mobile/src/routes/join/+page.svelte:206"
+ },
+ "join.submit_reset": {
+  "pl": "Zapisz hasło",
+  "who": "parent",
+  "where": "Główny przycisk formularza (reset hasła)",
+  "where_en": "Main button of the form (password reset)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/join/+page.svelte:218"
+ },
+ "join.submit_reconnect": {
+  "pl": "Połącz urządzenie",
+  "who": "child",
+  "where": "Główny przycisk formularza (ponowne połączenie urządzenia)",
+  "where_en": "Main button of the form (reconnecting a device)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/join/+page.svelte:218"
+ },
+ "join.submit_join": {
+  "pl": "Dołącz",
+  "who": "both",
+  "where": "Główny przycisk formularza (dołączenie do rodziny)",
+  "where_en": "Main button of the form (joining a family)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/join/+page.svelte:218"
+ },
+ "forgot.title": {
+  "pl": "Nie pamiętam hasła",
+  "who": "parent",
+  "where": "Nagłówek ekranu resetu hasła",
+  "where_en": "Password reset screen heading",
+  "max": 28,
+  "file": "apps/mobile/src/routes/forgot/+page.svelte:65"
+ },
+ "forgot.intro": {
+  "pl": "Podaj e-mail, którym logujesz się do aplikacji. Wyślemy na niego kod do zmiany hasła.",
+  "who": "parent",
+  "where": "Szary akapit nad polem e-mail",
+  "where_en": "Grey paragraph above the email field",
+  "file": "apps/mobile/src/routes/forgot/+page.svelte:68"
+ },
+ "forgot.send_code": {
+  "pl": "Wyślij kod",
+  "who": "parent",
+  "where": "Główny przycisk (krok 1)",
+  "where_en": "Main button (step 1)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/forgot/+page.svelte:75"
+ },
+ "forgot.code_sent": {
+  "pl": "Jeśli <b>{email}</b> ma konto, za chwilę przyjdzie na niego 6-cyfrowy kod. Kod jest ważny 15 minut.",
+  "vars": {
+   "email": "adres e-mail wpisany przez rodzica"
+  },
+  "who": "parent",
+  "where": "Akapit na górze kroku 2 (adres pogrubiony)",
+  "where_en": "Paragraph at the top of step 2 (the address is bold)",
+  "file": "apps/mobile/src/routes/forgot/+page.svelte:79"
+ },
+ "forgot.submit": {
+  "pl": "Zmień hasło i zaloguj",
+  "who": "parent",
+  "where": "Główny przycisk (krok 2)",
+  "where_en": "Main button (step 2)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/forgot/+page.svelte:102"
+ },
+ "forgot.resend": {
+  "pl": "Wyślij kod ponownie",
+  "who": "parent",
+  "where": "Przycisk-link pod formularzem (krok 2)",
+  "where_en": "Link-style button under the form (step 2)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/forgot/+page.svelte:104"
+ },
+ "forgot.sender_hint": {
+  "pl": "Kod przyjdzie z adresu {sender_email}. Sprawdź też spam.",
+  "vars": {
+   "sender_email": "noreply@stillestormstudio.com (wpisany na sztywno)"
+  },
+  "who": "parent",
+  "where": "Mały szary tekst na dole ekranu",
+  "where_en": "Small grey text at the bottom of the screen",
+  "file": "apps/mobile/src/routes/forgot/+page.svelte:107"
+ },
+ "about.title": {
+  "pl": "O aplikacji",
+  "who": "both",
+  "where": "Nagłówek ekranu O aplikacji",
+  "where_en": "About screen heading",
+  "max": 28,
+  "file": "apps/mobile/src/routes/about/+page.svelte:21"
+ },
+ "about.version": {
+  "pl": "Wersja {version}",
+  "vars": {
+   "version": "numer wersji, np. 1.0.26"
+  },
+  "who": "both",
+  "where": "Mały szary tekst pod nazwą aplikacji",
+  "where_en": "Small grey text under the app name",
+  "file": "apps/mobile/src/routes/about/+page.svelte:25"
+ },
+ "about.made_by": {
+  "pl": "Stworzone przez {studio}",
+  "vars": {
+   "studio": "Stille Storm Studio (nazwa własna, bez tłumaczenia)"
+  },
+  "who": "both",
+  "where": "Linia na karcie O aplikacji; u rodzica nazwa studia jest linkiem do strony, u dziecka zwykłym tekstem",
+  "where_en": "Line on the About card; for parents the studio name is a link to its website, for children plain text",
+  "file": "apps/mobile/src/routes/about/+page.svelte:27; apps/mobile/src/routes/about/+page.svelte:33"
+ },
+ "about.contact": {
+  "pl": "Kontakt: {email}",
+  "vars": {
+   "email": "hello@stillestormstudio.com"
+  },
+  "who": "parent",
+  "where": "Linia z adresem e-mail (link mailto)",
+  "where_en": "Line with an email address (mailto link)",
+  "file": "apps/mobile/src/routes/about/+page.svelte:28"
+ },
+ "about.support_prompt": {
+  "pl": "Podoba Ci się? {support_link}",
+  "vars": {
+   "support_link": "tekst support.label jako link"
+  },
+  "who": "parent",
+  "where": "Linia z linkiem do wsparcia twórcy (tylko rodzic)",
+  "where_en": "Line with a link to support the creator (parent only)",
+  "file": "apps/mobile/src/routes/about/+page.svelte:30"
+ },
+ "about.privacy_note": {
+  "pl": "Aplikacja nie zbiera danych dzieci poza nazwą wybraną w aplikacji.",
+  "who": "both",
+  "where": "Mały szary tekst na dole karty",
+  "where_en": "Small grey text at the bottom of the card",
+  "file": "apps/mobile/src/routes/about/+page.svelte:35"
+ },
+ "about.licenses_row": {
+  "pl": "Licencje i autorzy grafik",
+  "who": "both",
+  "where": "Wiersz listy prowadzący do ekranu licencji",
+  "where_en": "List row leading to the licences screen",
+  "max": 32,
+  "file": "apps/mobile/src/routes/about/+page.svelte:41"
+ },
+ "about.privacy_row": {
+  "pl": "Polityka prywatności",
+  "who": "parent",
+  "where": "Wiersz listy z linkiem do polityki prywatności (tylko rodzic)",
+  "where_en": "List row with a link to the privacy policy (parent only)",
+  "max": 32,
+  "file": "apps/mobile/src/routes/about/+page.svelte:48"
+ },
+ "licenses.title": {
+  "pl": "Licencje grafik",
+  "who": "both",
+  "where": "Nagłówek ekranu licencji",
+  "where_en": "Licences screen heading",
+  "max": 28,
+  "file": "apps/mobile/src/routes/licenses/+page.svelte:19"
+ },
+ "licenses.intro": {
+  "pl": "Wszystkie grafiki w aplikacji pochodzą ze źródeł, które pozwalają ich używać, albo są naszymi własnymi grafikami. Część naklejek, awatarów i ramek to oryginalne ilustracje wygenerowane z pomocą AI dla Stille Storm Studio: nie przedstawiają postaci ani znaków z istniejących bajek, gier czy filmów. Oto skąd są:",
+  "who": "both",
+  "where": "Mały szary akapit nad listą licencji",
+  "where_en": "Small grey paragraph above the list of licences",
+  "file": "apps/mobile/src/routes/licenses/+page.svelte:21",
+  "note": "Tekst o charakterze prawnym — tłumaczyć wiernie."
+ },
+ "licenses.license_line": {
+  "pl": "Licencja: {license}",
+  "vars": {
+   "license": "nazwa licencji z serwera (np. CC BY 4.0) albo licenses.private"
+  },
+  "who": "both",
+  "where": "Mała linia w wierszu paczki grafik",
+  "where_en": "Small line in a graphics pack row",
+  "file": "apps/mobile/src/routes/licenses/+page.svelte:30"
+ },
+ "licenses.private": {
+  "pl": "prywatna (własne grafiki)",
+  "who": "both",
+  "where": "Wartość {license}, gdy grafiki są własne studia",
+  "where_en": "Value of the licence placeholder when the artwork is the studio's own",
+  "file": "apps/mobile/src/routes/licenses/+page.svelte:30"
+ },
+ "update.title": {
+  "pl": "Aktualizacja",
+  "who": "both",
+  "where": "Nagłówek ekranu aktualizacji",
+  "where_en": "Update screen heading",
+  "max": 28,
+  "file": "apps/mobile/src/routes/update/+page.svelte:74"
+ },
+ "update.installed_version": {
+  "pl": "Zainstalowana wersja: <b>{version}</b>",
+  "vars": {
+   "version": "numer wersji"
+  },
+  "who": "both",
+  "where": "Pierwsza linia karty aktualizacji",
+  "where_en": "First line of the update card",
+  "file": "apps/mobile/src/routes/update/+page.svelte:76"
+ },
+ "update.play_only": {
+  "pl": "Aktualizacje przychodzą ze sklepu Google Play.",
+  "who": "both",
+  "where": "Szary tekst w wersji z Google Play",
+  "where_en": "Grey text in the Google Play version",
+  "file": "apps/mobile/src/routes/update/+page.svelte:78"
+ },
+ "update.latest_version": {
+  "pl": "Najnowsza wersja: <b>{version}</b>",
+  "vars": {
+   "version": "numer wersji"
+  },
+  "who": "both",
+  "where": "Linia karty aktualizacji (wersja z GitHuba)",
+  "where_en": "Update card line (GitHub version)",
+  "file": "apps/mobile/src/routes/update/+page.svelte:80"
+ },
+ "update.retry": {
+  "pl": "Spróbuj ponownie",
+  "who": "both",
+  "where": "Główny przycisk po błędzie pobierania",
+  "where_en": "Main button after a download error",
+  "max": 24,
+  "file": "apps/mobile/src/routes/update/+page.svelte:85"
+ },
+ "update.download_install": {
+  "pl": "Pobierz i zainstaluj",
+  "who": "both",
+  "where": "Główny przycisk pobrania aktualizacji",
+  "where_en": "Main button for downloading the update",
+  "max": 24,
+  "file": "apps/mobile/src/routes/update/+page.svelte:85"
+ },
+ "update.explain_with_size": {
+  "pl": "Aplikacja sama pobierze nową wersję ({size}) i otworzy instalator. Twoje punkty i naklejki zostają.",
+  "vars": {
+   "size": "rozmiar, np. „12,3 MB” (update.size_mb)"
+  },
+  "who": "both",
+  "where": "Mały szary tekst pod przyciskiem pobrania, gdy znany rozmiar pliku",
+  "where_en": "Small grey text under the download button when the file size is known",
+  "file": "apps/mobile/src/routes/update/+page.svelte:87"
+ },
+ "update.explain": {
+  "pl": "Aplikacja sama pobierze nową wersję i otworzy instalator. Twoje punkty i naklejki zostają.",
+  "who": "both",
+  "where": "Jak wyżej, gdy rozmiar nieznany",
+  "where_en": "Same as above, when the size is unknown",
+  "file": "apps/mobile/src/routes/update/+page.svelte:87"
+ },
+ "update.size_mb": {
+  "pl": "{size} MB",
+  "vars": {
+   "size": "liczba z jednym miejscem po przecinku"
+  },
+  "who": "both",
+  "where": "Rozmiar pliku w MB (przecinek dziesiętny)",
+  "where_en": "File size in MB (decimal comma)",
+  "file": "apps/mobile/src/routes/update/+page.svelte:32",
+  "note": "PRZEBUDOWA: zastąpić Intl.NumberFormat (przecinek dziesiętny wpisany na sztywno przez replace(\".\", \",\"))"
+ },
+ "update.downloading": {
+  "pl": "Pobieranie… {percent}%",
+  "vars": {
+   "percent": "procent 0-100"
+  },
+  "who": "both",
+  "where": "Tekst nad paskiem postępu",
+  "where_en": "Text above the progress bar",
+  "file": "apps/mobile/src/routes/update/+page.svelte:91"
+ },
+ "update.progress_of": {
+  "pl": "{done} z {total}",
+  "vars": {
+   "done": "pobrane (update.size_mb)",
+   "total": "całość (update.size_mb)"
+  },
+  "who": "both",
+  "where": "Mały szary tekst pod paskiem postępu, np. „3,1 MB z 12,3 MB”",
+  "where_en": "Small grey text under the progress bar, showing downloaded and total size",
+  "file": "apps/mobile/src/routes/update/+page.svelte:95"
+ },
+ "update.permission_title": {
+  "pl": "Jeszcze jedna zgoda",
+  "who": "both",
+  "where": "Pogrubiony nagłówek kroku zgody na instalację",
+  "where_en": "Bold heading of the install-permission step",
+  "file": "apps/mobile/src/routes/update/+page.svelte:97"
+ },
+ "update.permission_body": {
+  "pl": "Telefon pyta, czy ta aplikacja może instalować swoje aktualizacje. Otworzymy ustawienia: włącz <b>„Zezwalaj z tego źródła”</b> i wróć tutaj (strzałką wstecz).",
+  "who": "both",
+  "where": "Akapit instrukcji zgody na instalację",
+  "where_en": "Paragraph with instructions for the install permission",
+  "file": "apps/mobile/src/routes/update/+page.svelte:99",
+  "note": "„Zezwalaj z tego źródła” to nazwa przełącznika w ustawieniach Androida — użyć oficjalnej nazwy z Androida w danym języku."
+ },
+ "update.ask_parent": {
+  "pl": "Jeśli nie wiesz, jak to zrobić, poproś rodzica.",
+  "who": "child",
+  "where": "Mały szary tekst (tylko dziecko)",
+  "where_en": "Small grey text (child only)",
+  "file": "apps/mobile/src/routes/update/+page.svelte:102"
+ },
+ "update.open_settings": {
+  "pl": "Otwórz ustawienia",
+  "who": "both",
+  "where": "Główny przycisk otwierający ustawienia Androida",
+  "where_en": "Main button that opens the Android settings",
+  "max": 24,
+  "file": "apps/mobile/src/routes/update/+page.svelte:103"
+ },
+ "update.already_enabled": {
+  "pl": "Już włączone, instaluj",
+  "who": "both",
+  "where": "Drugi przycisk (ghost) w kroku zgody",
+  "where_en": "Second (ghost) button in the permission step",
+  "max": 28,
+  "file": "apps/mobile/src/routes/update/+page.svelte:104"
+ },
+ "update.ready": {
+  "pl": "Pobrane i sprawdzone.",
+  "who": "both",
+  "where": "Zielony tekst po pobraniu",
+  "where_en": "Green text after the download",
+  "file": "apps/mobile/src/routes/update/+page.svelte:106"
+ },
+ "update.ready_hint": {
+  "pl": "W okienku telefonu wybierz „Zainstaluj” (lub „Aktualizuj”).",
+  "who": "both",
+  "where": "Mały szary tekst; cytuje przyciski systemowego instalatora Androida",
+  "where_en": "Small grey text; refers to the buttons of the Android system installer",
+  "file": "apps/mobile/src/routes/update/+page.svelte:107",
+  "note": "„Zainstaluj”/„Aktualizuj” to przyciski instalatora Androida — użyć oficjalnych nazw w danym języku."
+ },
+ "update.install": {
+  "pl": "Zainstaluj",
+  "who": "both",
+  "where": "Główny przycisk ponownego otwarcia instalatora",
+  "where_en": "Main button to reopen the installer",
+  "max": 24,
+  "file": "apps/mobile/src/routes/update/+page.svelte:108"
+ },
+ "update.up_to_date": {
+  "pl": "Masz najnowszą wersję.",
+  "who": "both",
+  "where": "Zielony tekst, gdy brak aktualizacji",
+  "where_en": "Green text when there is no update",
+  "file": "apps/mobile/src/routes/update/+page.svelte:111"
+ },
+ "update.no_info": {
+  "pl": "Brak informacji o nowszej wersji.",
+  "who": "both",
+  "where": "Szary tekst, gdy serwer nie zwrócił wydania",
+  "where_en": "Grey text when the server returned no release",
+  "file": "apps/mobile/src/routes/update/+page.svelte:114"
+ },
+ "err.network": {
+  "pl": "Brak połączenia z internetem. Spróbuj za chwilę.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „network”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"network\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:5"
+ },
+ "err.server_error": {
+  "pl": "Coś poszło nie tak po naszej stronie. Spróbuj ponownie.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „server_error”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"server_error\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:6"
+ },
+ "err.unauthorized": {
+  "pl": "Sesja wygasła. Zaloguj się ponownie.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „unauthorized”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"unauthorized\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:7"
+ },
+ "err.forbidden": {
+  "pl": "Nie masz do tego uprawnień.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „forbidden”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"forbidden\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:8"
+ },
+ "err.parent_only": {
+  "pl": "To może zrobić tylko rodzic.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „parent_only”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"parent_only\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:9"
+ },
+ "err.child_only": {
+  "pl": "To może zrobić tylko dziecko.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „child_only”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"child_only\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:10"
+ },
+ "err.not_found": {
+  "pl": "Nie znaleziono.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „not_found”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"not_found\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:11"
+ },
+ "err.invalid_input": {
+  "pl": "Sprawdź, czy wszystkie pola są poprawnie wypełnione.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „invalid_input”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"invalid_input\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:12"
+ },
+ "err.invalid_json": {
+  "pl": "Niepoprawne dane.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „invalid_json”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"invalid_json\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:13"
+ },
+ "err.too_many_attempts": {
+  "pl": "Za dużo prób. Odczekaj kwadrans i spróbuj ponownie.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „too_many_attempts”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"too_many_attempts\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:14"
+ },
+ "err.invalid_credentials": {
+  "pl": "Nieprawidłowy e-mail lub hasło.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „invalid_credentials”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"invalid_credentials\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:15"
+ },
+ "err.email_taken": {
+  "pl": "Ten e-mail jest już używany.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „email_taken”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"email_taken\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:16"
+ },
+ "err.wrong_password": {
+  "pl": "Obecne hasło jest nieprawidłowe.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „wrong_password”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"wrong_password\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:17"
+ },
+ "err.reset_code_invalid": {
+  "pl": "Kod jest nieprawidłowy, wygasł albo został już użyty. Poproś o nowy kod.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „reset_code_invalid”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"reset_code_invalid\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:18"
+ },
+ "err.invite_invalid": {
+  "pl": "Kod nie działa — mógł wygasnąć. Poproś rodzica o nowy kod i spróbuj jeszcze raz.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „invite_invalid”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"invite_invalid\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:19"
+ },
+ "err.invite_expired": {
+  "pl": "Ten kod wygasł albo został już użyty — poproś rodzica o nowy kod.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „invite_expired”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"invite_expired\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:20"
+ },
+ "err.name_required": {
+  "pl": "Wpisz imię lub nazwę.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „name_required”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"name_required\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:21"
+ },
+ "err.email_password_required": {
+  "pl": "Wpisz e-mail i hasło.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „email_password_required”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"email_password_required\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:22"
+ },
+ "err.password_required": {
+  "pl": "Wpisz nowe hasło.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „password_required”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"password_required\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:23"
+ },
+ "err.token_or_code": {
+  "pl": "Zeskanuj kod QR albo wpisz 6 cyfr.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „token_or_code”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"token_or_code\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:24"
+ },
+ "err.role_mismatch": {
+  "pl": "Nie można utworzyć takiego zaproszenia.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „role_mismatch”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"role_mismatch\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:25"
+ },
+ "err.member_not_found": {
+  "pl": "Nie znaleziono tej osoby.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „member_not_found”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"member_not_found\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:26"
+ },
+ "err.last_parent": {
+  "pl": "W rodzinie musi zostać co najmniej jeden rodzic.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „last_parent”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"last_parent\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:27"
+ },
+ "err.admin_only": {
+  "pl": "To może zrobić tylko administrator rodziny.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „admin_only”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"admin_only\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:28"
+ },
+ "err.admin_cannot_be_removed": {
+  "pl": "Administratora rodziny nie można usunąć.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „admin_cannot_be_removed”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"admin_cannot_be_removed\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:29"
+ },
+ "err.admin_must_delete_family": {
+  "pl": "Administrator najpierw przekazuje rolę innemu dorosłemu albo usuwa całą rodzinę.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „admin_must_delete_family”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"admin_must_delete_family\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:30"
+ },
+ "err.admin_must_be_adult": {
+  "pl": "Administratorem może zostać tylko dorosły z rodziny.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „admin_must_be_adult”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"admin_must_be_adult\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:31"
+ },
+ "err.already_admin": {
+  "pl": "Ta osoba jest już administratorem.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „already_admin”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"already_admin\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:32"
+ },
+ "err.child_photo_not_allowed": {
+  "pl": "Dzieci wybierają awatar zamiast zdjęcia.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „child_photo_not_allowed”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"child_photo_not_allowed\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:33"
+ },
+ "err.unsupported_image_type": {
+  "pl": "Ten format zdjęcia nie jest obsługiwany.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „unsupported_image_type”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"unsupported_image_type\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:34"
+ },
+ "err.empty_image": {
+  "pl": "Zdjęcie jest puste.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „empty_image”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"empty_image\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:35"
+ },
+ "err.image_too_large": {
+  "pl": "Zdjęcie jest za duże.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „image_too_large”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"image_too_large\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:36"
+ },
+ "err.item_not_owned": {
+  "pl": "Tego jeszcze nie masz w kolekcji.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „item_not_owned”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"item_not_owned\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:37"
+ },
+ "err.album_not_found": {
+  "pl": "Tego albumu już nie ma.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „album_not_found”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"album_not_found\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:38"
+ },
+ "err.bad_signature": {
+  "pl": "Link do pliku wygasł.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „bad_signature”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"bad_signature\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:39"
+ },
+ "err.invalid_recurrence": {
+  "pl": "Sprawdź ustawienia powtarzania.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „invalid_recurrence”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"invalid_recurrence\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:41"
+ },
+ "err.assignee_not_child": {
+  "pl": "Zadania można przypisać tylko dzieciom z rodziny.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „assignee_not_child”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"assignee_not_child\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:42"
+ },
+ "err.task_not_found": {
+  "pl": "To zadanie już nie istnieje.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „task_not_found”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"task_not_found\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:43"
+ },
+ "err.task_has_history": {
+  "pl": "To zadanie jest już zrobione, więc nie można go zmienić. Możesz zlecić je ponownie na nowy dzień.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „task_has_history”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"task_has_history\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:44"
+ },
+ "err.task_ended": {
+  "pl": "To zadanie już się zakończyło.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „task_ended”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"task_ended\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:45"
+ },
+ "err.not_one_off": {
+  "pl": "Ponownie można zlecić tylko zadanie jednorazowe.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „not_one_off”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"not_one_off\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:46"
+ },
+ "err.occurrence_not_found": {
+  "pl": "To zadanie już nie istnieje.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „occurrence_not_found”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"occurrence_not_found\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:47"
+ },
+ "err.template_not_found": {
+  "pl": "Tego zadania nie ma już w menu.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „template_not_found”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"template_not_found\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:48"
+ },
+ "err.not_recurring": {
+  "pl": "To nie jest zadanie powtarzające się.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „not_recurring”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"not_recurring\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:49"
+ },
+ "err.past_day": {
+  "pl": "Minionego dnia nie można już zmienić. Wybierz dzisiejszy albo późniejszy.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „past_day”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"past_day\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:50"
+ },
+ "err.not_assigned": {
+  "pl": "To zadanie nie jest przypisane do Ciebie.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „not_assigned”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"not_assigned\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:51"
+ },
+ "err.not_reportable": {
+  "pl": "Tego zadania nie można teraz zgłosić.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „not_reportable”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"not_reportable\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:52"
+ },
+ "err.future_task": {
+  "pl": "To zadanie jest na inny dzień. Zgłosić można tylko dzisiejsze i zaległe.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „future_task”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"future_task\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:53"
+ },
+ "err.already_reported": {
+  "pl": "To zadanie jest już zgłoszone.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „already_reported”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"already_reported\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:54"
+ },
+ "err.move_to_today": {
+  "pl": "Żeby zaliczyć zadanie po terminie, przenieś je na dziś.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „move_to_today”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"move_to_today\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:55"
+ },
+ "err.move_to_today_future": {
+  "pl": "Żeby zaliczyć to zadanie, przenieś je na dziś.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „move_to_today_future”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"move_to_today_future\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:56"
+ },
+ "err.date_in_past": {
+  "pl": "Nie można dodać zadania na miniony dzień. Dodaj je na dziś.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „date_in_past”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"date_in_past\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:57"
+ },
+ "err.points_too_high": {
+  "pl": "Nie więcej niż punkty zadania.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „points_too_high”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"points_too_high\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:58"
+ },
+ "err.already_done": {
+  "pl": "To zadanie jest już zrobione.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „already_done”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"already_done\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:59"
+ },
+ "err.not_pending": {
+  "pl": "To zgłoszenie zostało już sprawdzone.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „not_pending”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"not_pending\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:60"
+ },
+ "err.insufficient_points": {
+  "pl": "Za mało punktów.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „insufficient_points”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"insufficient_points\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:62"
+ },
+ "err.already_owned": {
+  "pl": "To już masz w kolekcji.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „already_owned”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"already_owned\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:63"
+ },
+ "err.not_for_sale": {
+  "pl": "Tego nie da się kupić.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „not_for_sale”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"not_for_sale\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:64"
+ },
+ "err.reward_inactive": {
+  "pl": "Ta nagroda jest teraz niedostępna.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „reward_inactive”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"reward_inactive\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:65"
+ },
+ "err.goal_not_found": {
+  "pl": "Nie ma takiej nagrody.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „goal_not_found”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"goal_not_found\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:67"
+ },
+ "err.goal_unavailable": {
+  "pl": "Tej nagrody nie ma już w sklepie. Wybierz nowy cel albo zabierz punkty.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „goal_unavailable”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"goal_unavailable\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:68"
+ },
+ "err.goal_too_small": {
+  "pl": "Cel skarbonki musi kosztować co najmniej 30 punktów.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „goal_too_small”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"goal_too_small\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:69"
+ },
+ "err.no_goal": {
+  "pl": "Najpierw wybierz cel skarbonki.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „no_goal”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"no_goal\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:70"
+ },
+ "err.piggy_full": {
+  "pl": "Tyle się nie zmieści: skarbonka ma już prawie cały cel.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „piggy_full”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"piggy_full\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:71"
+ },
+ "err.not_enough_saved": {
+  "pl": "W skarbonce nie ma tylu punktów.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „not_enough_saved”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"not_enough_saved\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:72"
+ },
+ "err.goal_not_reached": {
+  "pl": "Jeszcze nie uzbierane. Dorzuć trochę punktów!",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „goal_not_reached”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"goal_not_reached\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:73"
+ },
+ "err.piggy_changed": {
+  "pl": "Skarbonka się zmieniła. Spróbuj jeszcze raz.",
+  "who": "child",
+  "where": "Komunikat błędu API (kod „piggy_changed”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"piggy_changed\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:74"
+ },
+ "err.pack_builtin": {
+  "pl": "Wbudowanej paczki nie można edytować, można ją tylko wyłączyć.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „pack_builtin”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"pack_builtin\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:75"
+ },
+ "err.feature_disabled": {
+  "pl": "Ta funkcja jest wyłączona w darmowej wersji.",
+  "who": "parent",
+  "where": "Komunikat błędu API (kod „feature_disabled”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"feature_disabled\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:76"
+ },
+ "err.conflict": {
+  "pl": "To już zostało zapisane.",
+  "who": "both",
+  "where": "Komunikat błędu API (kod „conflict”) w czerwonej ramce lub toaście",
+  "where_en": "API error message (code \"conflict\") in a red box or toast",
+  "file": "apps/mobile/src/lib/messages.ts:77"
+ },
+ "err.generic": {
+  "pl": "Wystąpił błąd.",
+  "who": "both",
+  "where": "Komunikat błędu API o nieznanym kodzie (gdy serwer nie podał treści)",
+  "where_en": "API error message with an unknown code (when the server gave no text)",
+  "file": "apps/mobile/src/lib/messages.ts:81"
+ },
+ "err.unexpected": {
+  "pl": "Wystąpił nieoczekiwany błąd.",
+  "who": "both",
+  "where": "Komunikat błędu niezwiązanego z API",
+  "where_en": "Error message not related to the API",
+  "file": "apps/mobile/src/lib/messages.ts:83"
+ },
+ "updater_err.network": {
+  "pl": "Nie udało się pobrać aktualizacji. Sprawdź internet i spróbuj ponownie.",
+  "who": "both",
+  "where": "Błąd pobierania/instalacji aktualizacji (kod natywny „network”), czerwona ramka na ekranie aktualizacji",
+  "where_en": "Update download/install error (native code \"network\"), red box on the update screen",
+  "file": "apps/mobile/src/lib/updater.ts:24"
+ },
+ "updater_err.size_mismatch": {
+  "pl": "Pobrany plik jest niepełny. Spróbuj ponownie.",
+  "who": "both",
+  "where": "Błąd pobierania/instalacji aktualizacji (kod natywny „size_mismatch”), czerwona ramka na ekranie aktualizacji",
+  "where_en": "Update download/install error (native code \"size_mismatch\"), red box on the update screen",
+  "file": "apps/mobile/src/lib/updater.ts:25"
+ },
+ "updater_err.checksum_mismatch": {
+  "pl": "Pobrany plik jest uszkodzony. Spróbuj ponownie.",
+  "who": "both",
+  "where": "Błąd pobierania/instalacji aktualizacji (kod natywny „checksum_mismatch”), czerwona ramka na ekranie aktualizacji",
+  "where_en": "Update download/install error (native code \"checksum_mismatch\"), red box on the update screen",
+  "file": "apps/mobile/src/lib/updater.ts:26"
+ },
+ "updater_err.wrong_package": {
+  "pl": "Pobrany plik nie jest aktualizacją tej aplikacji.",
+  "who": "both",
+  "where": "Błąd pobierania/instalacji aktualizacji (kod natywny „wrong_package”), czerwona ramka na ekranie aktualizacji",
+  "where_en": "Update download/install error (native code \"wrong_package\"), red box on the update screen",
+  "file": "apps/mobile/src/lib/updater.ts:27"
+ },
+ "updater_err.install_failed": {
+  "pl": "Nie udało się otworzyć instalatora. Spróbuj ponownie.",
+  "who": "both",
+  "where": "Błąd pobierania/instalacji aktualizacji (kod natywny „install_failed”), czerwona ramka na ekranie aktualizacji",
+  "where_en": "Update download/install error (native code \"install_failed\"), red box on the update screen",
+  "file": "apps/mobile/src/lib/updater.ts:28"
+ },
+ "updater_err.no_file": {
+  "pl": "Najpierw pobierz aktualizację.",
+  "who": "both",
+  "where": "Błąd pobierania/instalacji aktualizacji (kod natywny „no_file”), czerwona ramka na ekranie aktualizacji",
+  "where_en": "Update download/install error (native code \"no_file\"), red box on the update screen",
+  "file": "apps/mobile/src/lib/updater.ts:29"
+ },
+ "updater_err.busy": {
+  "pl": "Aktualizacja już się pobiera.",
+  "who": "both",
+  "where": "Błąd pobierania/instalacji aktualizacji (kod natywny „busy”), czerwona ramka na ekranie aktualizacji",
+  "where_en": "Update download/install error (native code \"busy\"), red box on the update screen",
+  "file": "apps/mobile/src/lib/updater.ts:30"
+ },
+ "updater_err.unknown": {
+  "pl": "Coś poszło nie tak z aktualizacją. Spróbuj ponownie.",
+  "who": "both",
+  "where": "Błąd aktualizacji o nieznanym kodzie",
+  "where_en": "Update error with an unknown code",
+  "file": "apps/mobile/src/lib/updater.ts:36"
+ },
+ "fmt.month_genitive_01": {
+  "pl": "stycznia",
+  "who": "both",
+  "where": "Nazwa miesiąca 1 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 1 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_02": {
+  "pl": "lutego",
+  "who": "both",
+  "where": "Nazwa miesiąca 2 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 2 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_03": {
+  "pl": "marca",
+  "who": "both",
+  "where": "Nazwa miesiąca 3 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 3 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_04": {
+  "pl": "kwietnia",
+  "who": "both",
+  "where": "Nazwa miesiąca 4 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 4 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_05": {
+  "pl": "maja",
+  "who": "both",
+  "where": "Nazwa miesiąca 5 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 5 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_06": {
+  "pl": "czerwca",
+  "who": "both",
+  "where": "Nazwa miesiąca 6 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 6 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_07": {
+  "pl": "lipca",
+  "who": "both",
+  "where": "Nazwa miesiąca 7 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 7 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_08": {
+  "pl": "sierpnia",
+  "who": "both",
+  "where": "Nazwa miesiąca 8 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 8 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_09": {
+  "pl": "września",
+  "who": "both",
+  "where": "Nazwa miesiąca 9 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 9 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_10": {
+  "pl": "października",
+  "who": "both",
+  "where": "Nazwa miesiąca 10 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 10 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_11": {
+  "pl": "listopada",
+  "who": "both",
+  "where": "Nazwa miesiąca 11 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 11 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.month_genitive_12": {
+  "pl": "grudnia",
+  "who": "both",
+  "where": "Nazwa miesiąca 12 w dopełniaczu, w datach typu „24 listopada”",
+  "where_en": "Name of month 12 in the genitive case, used in dates written as day plus month name",
+  "file": "apps/mobile/src/lib/format.ts:4",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_1": {
+  "pl": "poniedziałek",
+  "who": "both",
+  "where": "Pełna nazwa dnia tygodnia (ISO 1), małą literą",
+  "where_en": "Full weekday name (ISO 1, Monday), lowercase",
+  "file": "apps/mobile/src/lib/format.ts:5",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_2": {
+  "pl": "wtorek",
+  "who": "both",
+  "where": "Pełna nazwa dnia tygodnia (ISO 2), małą literą",
+  "where_en": "Full weekday name (ISO 2, Tuesday), lowercase",
+  "file": "apps/mobile/src/lib/format.ts:5",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_3": {
+  "pl": "środa",
+  "who": "both",
+  "where": "Pełna nazwa dnia tygodnia (ISO 3), małą literą",
+  "where_en": "Full weekday name (ISO 3, Wednesday), lowercase",
+  "file": "apps/mobile/src/lib/format.ts:5",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_4": {
+  "pl": "czwartek",
+  "who": "both",
+  "where": "Pełna nazwa dnia tygodnia (ISO 4), małą literą",
+  "where_en": "Full weekday name (ISO 4, Thursday), lowercase",
+  "file": "apps/mobile/src/lib/format.ts:5",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_5": {
+  "pl": "piątek",
+  "who": "both",
+  "where": "Pełna nazwa dnia tygodnia (ISO 5), małą literą",
+  "where_en": "Full weekday name (ISO 5, Friday), lowercase",
+  "file": "apps/mobile/src/lib/format.ts:5",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_6": {
+  "pl": "sobota",
+  "who": "both",
+  "where": "Pełna nazwa dnia tygodnia (ISO 6), małą literą",
+  "where_en": "Full weekday name (ISO 6, Saturday), lowercase",
+  "file": "apps/mobile/src/lib/format.ts:5",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_7": {
+  "pl": "niedziela",
+  "who": "both",
+  "where": "Pełna nazwa dnia tygodnia (ISO 7), małą literą",
+  "where_en": "Full weekday name (ISO 7, Sunday), lowercase",
+  "file": "apps/mobile/src/lib/format.ts:5",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_short_1": {
+  "pl": "pon",
+  "who": "both",
+  "where": "Skrót dnia tygodnia (ISO 1) np. w kalendarzu/chipach",
+  "where_en": "Weekday abbreviation (ISO 1, Monday), e.g. in the calendar/chips",
+  "max": 4,
+  "file": "apps/mobile/src/lib/format.ts:6",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_short_2": {
+  "pl": "wt",
+  "who": "both",
+  "where": "Skrót dnia tygodnia (ISO 2) np. w kalendarzu/chipach",
+  "where_en": "Weekday abbreviation (ISO 2, Tuesday), e.g. in the calendar/chips",
+  "max": 4,
+  "file": "apps/mobile/src/lib/format.ts:6",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_short_3": {
+  "pl": "śr",
+  "who": "both",
+  "where": "Skrót dnia tygodnia (ISO 3) np. w kalendarzu/chipach",
+  "where_en": "Weekday abbreviation (ISO 3, Wednesday), e.g. in the calendar/chips",
+  "max": 4,
+  "file": "apps/mobile/src/lib/format.ts:6",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_short_4": {
+  "pl": "czw",
+  "who": "both",
+  "where": "Skrót dnia tygodnia (ISO 4) np. w kalendarzu/chipach",
+  "where_en": "Weekday abbreviation (ISO 4, Thursday), e.g. in the calendar/chips",
+  "max": 4,
+  "file": "apps/mobile/src/lib/format.ts:6",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_short_5": {
+  "pl": "pt",
+  "who": "both",
+  "where": "Skrót dnia tygodnia (ISO 5) np. w kalendarzu/chipach",
+  "where_en": "Weekday abbreviation (ISO 5, Friday), e.g. in the calendar/chips",
+  "max": 4,
+  "file": "apps/mobile/src/lib/format.ts:6",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_short_6": {
+  "pl": "sob",
+  "who": "both",
+  "where": "Skrót dnia tygodnia (ISO 6) np. w kalendarzu/chipach",
+  "where_en": "Weekday abbreviation (ISO 6, Saturday), e.g. in the calendar/chips",
+  "max": 4,
+  "file": "apps/mobile/src/lib/format.ts:6",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.weekday_short_7": {
+  "pl": "nd",
+  "who": "both",
+  "where": "Skrót dnia tygodnia (ISO 7) np. w kalendarzu/chipach",
+  "where_en": "Weekday abbreviation (ISO 7, Sunday), e.g. in the calendar/chips",
+  "max": 4,
+  "file": "apps/mobile/src/lib/format.ts:6",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.day_month": {
+  "pl": "{day} {month}",
+  "vars": {
+   "day": "dzień miesiąca",
+   "month": "fmt.month_genitive_*"
+  },
+  "who": "both",
+  "where": "Data „24 listopada” (dayMonth)",
+  "where_en": "Date format: day number plus month name (dayMonth)",
+  "file": "apps/mobile/src/lib/format.ts:19",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.long_date": {
+  "pl": "{weekday}, {day_month}",
+  "vars": {
+   "weekday": "fmt.weekday_*",
+   "day_month": "fmt.day_month"
+  },
+  "who": "both",
+  "where": "Data „Wtorek, 24 listopada” (longDate), pierwsza litera wielka przez capitalize()",
+  "where_en": "Long date format: weekday, day number and month name (longDate), first letter capitalised via capitalize()",
+  "file": "apps/mobile/src/lib/format.ts:24",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "fmt.parent_acc_mama": {
+  "pl": "mamę",
+  "pl_suggested": "rodzic",
+  "who": "child",
+  "where": "Biernik do zdania „czeka na …” (komponenty), gdy jedyny rodzic nazywa się Mama/Mamusia",
+  "where_en": "Accusative form for the \"waiting for ...\" sentence (components), when the only parent is called by a mother-type name",
+  "file": "apps/mobile/src/lib/format.ts:37",
+  "note": "PRZEBUDOWA: odmiana imienia (parentAccusative zgaduje mamę/tatę po wpisanym imieniu). Zdanie z „czeka na” jest w komponentach."
+ },
+ "fmt.parent_acc_tata": {
+  "pl": "tatę",
+  "pl_suggested": "rodzic",
+  "who": "child",
+  "where": "Biernik do „czeka na …”, gdy jedyny rodzic nazywa się Tata/Tatuś",
+  "where_en": "Accusative form for \"waiting for ...\", when the only parent is called by a father-type name",
+  "file": "apps/mobile/src/lib/format.ts:38",
+  "note": "PRZEBUDOWA: odmiana imienia"
+ },
+ "fmt.parent_acc_both": {
+  "pl": "mamę/tatę",
+  "pl_suggested": "rodzic",
+  "who": "child",
+  "where": "Biernik do „czeka na …”, gdy są i Mama, i Tata",
+  "where_en": "Accusative form for \"waiting for ...\", when both a mother and a father exist",
+  "file": "apps/mobile/src/lib/format.ts:36",
+  "note": "PRZEBUDOWA: odmiana imienia"
+ },
+ "fmt.parent_acc_generic": {
+  "pl": "rodzica",
+  "who": "child",
+  "where": "Biernik do „czeka na …” w pozostałych przypadkach",
+  "where_en": "Accusative form for \"waiting for ...\" in all other cases",
+  "file": "apps/mobile/src/lib/format.ts:39",
+  "note": "PRZEBUDOWA: odmiana imienia; wystarczy jeden neutralny wariant w zdaniu, np. „Czeka na zatwierdzenie”."
+ },
+ "fmt.today": {
+  "pl": "dziś",
+  "who": "both",
+  "where": "Względna data na karcie zadania (relativeDay), małą literą",
+  "where_en": "Relative date on a mission card (relativeDay), lowercase",
+  "max": 12,
+  "file": "apps/mobile/src/lib/format.ts:45",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (Intl.RelativeTimeFormat, numeric: \"auto\")"
+ },
+ "fmt.tomorrow": {
+  "pl": "jutro",
+  "who": "both",
+  "where": "Względna data na karcie zadania",
+  "where_en": "Relative date on a mission card",
+  "max": 12,
+  "file": "apps/mobile/src/lib/format.ts:46",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (Intl.RelativeTimeFormat)"
+ },
+ "fmt.yesterday": {
+  "pl": "wczoraj",
+  "who": "both",
+  "where": "Względna data na karcie zadania",
+  "where_en": "Relative date on a mission card",
+  "max": 12,
+  "file": "apps/mobile/src/lib/format.ts:47",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (Intl.RelativeTimeFormat)"
+ },
+ "fmt.days_ago": {
+  "plural": {
+   "one": "{count} dzień temu",
+   "few": "{count} dni temu",
+   "many": "{count} dni temu"
+  },
+  "vars": {
+   "count": "liczba dni wstecz (≥2)"
+  },
+  "who": "both",
+  "where": "Względna data na karcie zadania (zaległe ≥2 dni)",
+  "where_en": "Relative date on a mission card (overdue by 2 or more days)",
+  "file": "apps/mobile/src/lib/format.ts:48",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (Intl.RelativeTimeFormat); plural()"
+ },
+ "fmt.points": {
+  "plural": {
+   "one": "{count} punkt",
+   "few": "{count} punkty",
+   "many": "{count} punktów"
+  },
+  "vars": {
+   "count": "liczba punktów"
+  },
+  "who": "both",
+  "where": "Liczba punktów w wielu miejscach (points())",
+  "where_en": "Number of points, used in many places (points())",
+  "file": "apps/mobile/src/lib/format.ts:68",
+  "note": "plural()"
+ },
+ "fmt.devices": {
+  "plural": {
+   "one": "{count} urządzenie",
+   "few": "{count} urządzenia",
+   "many": "{count} urządzeń"
+  },
+  "vars": {
+   "count": "liczba urządzeń"
+  },
+  "who": "parent",
+  "where": "Status urządzeń dziecka w Ustawieniach rodzica (devices())",
+  "where_en": "Status of a child's devices in parent's Settings (devices())",
+  "file": "apps/mobile/src/lib/format.ts:73",
+  "note": "plural()"
+ },
+ "fmt.no_device": {
+  "pl": "Bez telefonu",
+  "who": "parent",
+  "where": "Status dziecka bez urządzenia w Ustawieniach rodzica (deviceStatus)",
+  "where_en": "Status of a child without a device in parent's Settings (deviceStatus)",
+  "max": 20,
+  "file": "apps/mobile/src/lib/format.ts:78"
+ },
+ "fmt.streak_hint": {
+  "plural": {
+   "one": "Dzisiaj zostało jeszcze {count} zadanie. Zrób je, a seria urośnie!",
+   "few": "Dzisiaj zostały jeszcze {count} zadania. Zrób je, a seria urośnie!",
+   "many": "Dzisiaj zostało jeszcze {count} zadań. Zrób je, a seria urośnie!"
+  },
+  "vars": {
+   "count": "liczba pozostałych zadań (≥1)"
+  },
+  "who": "child",
+  "where": "Tekst pod licznikiem serii, gdy dziś zostały zadania (streakHint)",
+  "where_en": "Text under the streak counter when missions remain today (streakHint)",
+  "file": "apps/mobile/src/lib/format.ts:88; apps/mobile/src/lib/format.ts:89",
+  "note": "plural() użyty dwa razy (czasownik + rzeczownik) — złożone w jedno zdanie"
+ },
+ "fmt.days": {
+  "plural": {
+   "one": "{count} dzień",
+   "few": "{count} dni",
+   "many": "{count} dni"
+  },
+  "vars": {
+   "count": "liczba dni"
+  },
+  "who": "both",
+  "where": "Liczba dni, np. długość serii (days())",
+  "where_en": "Number of days, e.g. streak length (days())",
+  "file": "apps/mobile/src/lib/format.ts:93",
+  "note": "plural()"
+ },
+ "templates.name_list": {
+  "pl": "{names_but_last} i {last_name}",
+  "vars": {
+   "names_but_last": "imiona połączone „, ”",
+   "last_name": "ostatnie imię"
+  },
+  "who": "parent",
+  "where": "Lista imion dzieci „Ola, Zosia i Kuba” (nameList) w statusach menu zadań i skarbonki",
+  "where_en": "List of children's names joined with a conjunction (nameList), in the statuses of the missions menu and the piggy bank",
+  "file": "apps/mobile/src/lib/templates.ts:13",
+  "note": "PRZEBUDOWA: łączenie listy imion spójnikiem (zastąpić Intl.ListFormat)"
+ },
+ "templates.badge_running": {
+  "pl": "Trwa: {names}",
+  "vars": {
+   "names": "lista imion (templates.name_list)"
+  },
+  "who": "parent",
+  "where": "Krótki status pod pozycją menu zadań: zadanie powtarzające się trwa dla dzieci",
+  "where_en": "Short status under a missions menu item: the recurring mission is running for the children",
+  "file": "apps/mobile/src/lib/templates.ts:21",
+  "note": "PRZEBUDOWA: łączenie listy imion spójnikiem (zastąpić Intl.ListFormat)"
+ },
+ "templates.badge_assigned_names": {
+  "pl": "Zlecone na {when}: {names}",
+  "vars": {
+   "when": "templates.when_today / when_tomorrow / data fmt.day_month",
+   "names": "lista imion (templates.name_list)"
+  },
+  "who": "parent",
+  "where": "Status pod pozycją menu: zlecone na dzień dla dzieci",
+  "where_en": "Status under a menu item: assigned for a day to the children",
+  "file": "apps/mobile/src/lib/templates.ts:27",
+  "note": "PRZEBUDOWA: łączenie listy imion spójnikiem (zastąpić Intl.ListFormat)"
+ },
+ "templates.badge_assigned": {
+  "pl": "Zlecone na {when}",
+  "vars": {
+   "when": "templates.when_today / when_tomorrow / data fmt.day_month"
+  },
+  "who": "parent",
+  "where": "Status pod pozycją menu: zlecone na dzień (bez imion)",
+  "where_en": "Status under a menu item: assigned for a day (without names)",
+  "file": "apps/mobile/src/lib/templates.ts:27"
+ },
+ "templates.when_today": {
+  "pl": "dziś",
+  "who": "parent",
+  "where": "Wartość {when} w „Zlecone na …”",
+  "where_en": "Value of the date placeholder in the assigned-for-a-day status",
+  "file": "apps/mobile/src/lib/templates.ts:26",
+  "note": "Ten sam tekst co fmt.today, ale inny kontekst (po przyimku „na”); PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "templates.when_tomorrow": {
+  "pl": "jutro",
+  "who": "parent",
+  "where": "Wartość {when} w „Zlecone na …”",
+  "where_en": "Value of the date placeholder in the assigned-for-a-day status",
+  "file": "apps/mobile/src/lib/templates.ts:26",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "templates.badge_not_assigned": {
+  "pl": "Nie zlecone",
+  "who": "parent",
+  "where": "Status pod powtarzającą się pozycją menu, która nie trwa",
+  "where_en": "Status under a recurring menu item that is not running",
+  "max": 24,
+  "file": "apps/mobile/src/lib/templates.ts:29"
+ },
+ "templates.badge_last": {
+  "pl": "Ostatnio {date}",
+  "vars": {
+   "date": "data fmt.day_month"
+  },
+  "who": "parent",
+  "where": "Status pod jednorazową pozycją menu zleconą w przeszłości",
+  "where_en": "Status under a one-time menu item that was assigned in the past",
+  "file": "apps/mobile/src/lib/templates.ts:30",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+ },
+ "templates.badge_never": {
+  "pl": "Jeszcze nie zlecone",
+  "who": "parent",
+  "where": "Status pod pozycją menu nigdy nie zleconą",
+  "where_en": "Status under a menu item that was never assigned",
+  "max": 24,
+  "file": "apps/mobile/src/lib/templates.ts:31"
+ },
+ "push.channel_name": {
+  "pl": "Zadania i nagrody",
+  "who": "both",
+  "where": "Nazwa kanału powiadomień w ustawieniach systemu Android",
+  "where_en": "Name of the notification channel in Android system settings",
+  "max": 40,
+  "file": "apps/mobile/src/lib/push.ts:40"
+ },
+ "push.channel_description": {
+  "pl": "Nowe zadania, zatwierdzenia, przypomnienia",
+  "who": "both",
+  "where": "Opis kanału powiadomień w ustawieniach systemu Android",
+  "where_en": "Description of the notification channel in Android system settings",
+  "file": "apps/mobile/src/lib/push.ts:41"
+ },
+ "push.fallback_title": {
+  "pl": "Powiadomienie",
+  "who": "both",
+  "where": "Tytuł banera w aplikacji, gdy powiadomienie push nie ma tytułu",
+  "where_en": "Title of the in-app banner when a push notification has no title",
+  "max": 30,
+  "file": "apps/mobile/src/lib/push.ts:61"
+ },
+ "update_notice.title": {
+  "pl": "Nowa wersja aplikacji",
+  "who": "both",
+  "where": "Tytuł banera w aplikacji o dostępnej aktualizacji",
+  "where_en": "Title of the in-app banner about an available update",
+  "max": 30,
+  "file": "apps/mobile/src/lib/update.svelte.ts:37"
+ },
+ "update_notice.body": {
+  "pl": "Wersja {version} czeka. Dotknij, żeby pobrać.",
+  "vars": {
+   "version": "numer nowej wersji"
+  },
+  "who": "both",
+  "where": "Treść banera o aktualizacji (dotknięcie otwiera ekran aktualizacji)",
+  "where_en": "Body of the update banner (tapping opens the update screen)",
+  "file": "apps/mobile/src/lib/update.svelte.ts:37"
+ },
+ "pack_reason.first_task": {
+  "pl": "Za pierwsze zadanie dnia!",
+  "who": "child",
+  "where": "Podpis przy otwieraniu paczki naklejek: za co ją dostało",
+  "where_en": "Caption when opening a sticker pack: what it was earned for",
+  "file": "apps/mobile/src/lib/packGroups.ts:44"
+ },
+ "pack_reason.bonus_task": {
+  "pl": "Bonus za zadanie!",
+  "who": "child",
+  "where": "Podpis przy otwieraniu paczki naklejek",
+  "where_en": "Caption when opening a sticker pack",
+  "file": "apps/mobile/src/lib/packGroups.ts:45"
+ },
+ "pack_reason.streak_days": {
+  "pl": "Paczka za serię {days} dni!",
+  "vars": {
+   "days": "długość serii w dniach"
+  },
+  "who": "child",
+  "where": "Podpis przy otwieraniu paczki za serię",
+  "where_en": "Caption when opening a pack earned for a streak",
+  "file": "apps/mobile/src/lib/packGroups.ts:46",
+  "note": "W kodzie „dni” bez plural(): seria ma zawsze ≥2 dni; w innych językach może wymagać formy plural."
+ },
+ "pack_reason.streak": {
+  "pl": "Paczka za serię!",
+  "who": "child",
+  "where": "Podpis paczki za serię bez liczby dni",
+  "where_en": "Caption of a streak pack without the number of days",
+  "file": "apps/mobile/src/lib/packGroups.ts:46"
+ },
+ "pack_reason.shop": {
+  "pl": "Kupione w sklepie",
+  "who": "child",
+  "where": "Podpis paczki kupionej w sklepie",
+  "where_en": "Caption of a pack bought in the shop",
+  "file": "apps/mobile/src/lib/packGroups.ts:47"
+ },
+ "pack_reason.piggy": {
+  "pl": "Ze skarbonki!",
+  "who": "child",
+  "where": "Podpis paczki ze skarbonki",
+  "where_en": "Caption of a pack from the piggy bank",
+  "file": "apps/mobile/src/lib/packGroups.ts:48"
+ },
+ "piggy.saver_item": {
+  "pl": "{name} ({saved}/{cost} pkt)",
+  "vars": {
+   "name": "imię dziecka",
+   "saved": "punkty w skarbonce",
+   "cost": "cena nagrody"
+  },
+  "who": "parent",
+  "where": "Element listy dzieci oszczędzających na nagrodę (w piggy.savers_note)",
+  "where_en": "Item in the list of children saving up for a reward (in piggy.savers_note)",
+  "file": "apps/mobile/src/lib/piggy.ts:62",
+  "note": "„pkt” = skrót od punktów"
+ },
+ "piggy.savers_note": {
+  "plural": {
+   "one": "{names} zbiera na tę nagrodę w skarbonce.",
+   "few": "{names} zbierają na tę nagrodę w skarbonkach.",
+   "many": "{names} zbierają na tę nagrodę w skarbonkach."
+  },
+  "vars": {
+   "count": "liczba oszczędzających dzieci",
+   "names": "lista piggy.saver_item połączona templates.name_list"
+  },
+  "who": "parent",
+  "where": "Ostrzeżenie rodzica przy edycji nagrody, na którą dzieci oszczędzają",
+  "where_en": "Parent's warning when editing a reward that children are saving up for",
+  "file": "apps/mobile/src/lib/piggy.ts:63",
+  "note": "W kodzie ternary 1 vs więcej (nie plural()). PRZEBUDOWA: łączenie listy imion spójnikiem (zastąpić Intl.ListFormat)"
+ },
+ "album.complete": {
+  "pl": "Komplet!",
+  "who": "child",
+  "where": "Tekst pod paskiem postępu albumu, gdy zebrane wszystko",
+  "where_en": "Text under the album progress bar when everything is collected",
+  "max": 20,
+  "file": "apps/mobile/src/lib/album.ts:83"
+ },
+ "album.to_go": {
+  "pl": "Jeszcze {count} do kompletu!",
+  "vars": {
+   "count": "ile naklejek brakuje"
+  },
+  "who": "child",
+  "where": "Tekst pod paskiem postępu albumu",
+  "where_en": "Text under the album progress bar",
+  "file": "apps/mobile/src/lib/album.ts:84",
+  "note": "Po polsku bez odmiany rzeczownika; w innych językach może wymagać plural."
+ },
+ "rarity.common": {
+  "pl": "Zwykła",
+  "who": "child",
+  "where": "Etykieta rzadkości naklejki/awatara/ramki (chip)",
+  "where_en": "Rarity label of a sticker/avatar/frame (chip)",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:3",
+  "note": "Rodzaj żeński (zgoda z „naklejka/ramka”)."
+ },
+ "rarity.rare": {
+  "pl": "Rzadka",
+  "who": "child",
+  "where": "Etykieta rzadkości naklejki/awatara/ramki (chip)",
+  "where_en": "Rarity label of a sticker/avatar/frame (chip)",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:3",
+  "note": "Rodzaj żeński (zgoda z „naklejka/ramka”)."
+ },
+ "rarity.legendary": {
+  "pl": "Legendarna",
+  "who": "child",
+  "where": "Etykieta rzadkości naklejki/awatara/ramki (chip)",
+  "where_en": "Rarity label of a sticker/avatar/frame (chip)",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:3",
+  "note": "Rodzaj żeński (zgoda z „naklejka/ramka”)."
+ },
+ "item_kind.sticker": {
+  "pl": "Naklejka",
+  "who": "child",
+  "where": "Etykieta rodzaju przedmiotu kolekcji",
+  "where_en": "Label of a collection item kind",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:4"
+ },
+ "item_kind.avatar": {
+  "pl": "Awatar",
+  "who": "child",
+  "where": "Etykieta rodzaju przedmiotu kolekcji",
+  "where_en": "Label of a collection item kind",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:4"
+ },
+ "item_kind.frame": {
+  "pl": "Ramka",
+  "who": "child",
+  "where": "Etykieta rodzaju przedmiotu kolekcji",
+  "where_en": "Label of a collection item kind",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:4"
+ },
+ "pending.busy_label": {
+  "pl": "Chwileczkę…",
+  "who": "both",
+  "where": "Ukryty tekst dla czytnika ekranu w przycisku i przy ładowaniu (kaczka zamiast etykiety)",
+  "where_en": "Hidden screen-reader text while a button is sending or something is loading (a spinning duck instead of the label)",
+  "file": "apps/mobile/src/lib/pending.ts:10"
+ },
+ "support.label": {
+  "pl": "Wesprzyj twórcę (Suppi)",
+  "who": "parent",
+  "where": "Tekst linku do napiwku dla twórcy (O aplikacji, Ustawienia rodzica)",
+  "where_en": "Text of the tip link for the creator (About, parent's Settings)",
+  "file": "apps/mobile/src/lib/support.ts:9",
+  "note": "Wersja pl: Suppi. Inne języki: Buy Me a Coffee (decyzja Pjotera 15.12.2026) – etykieta w stylu „Postaw autorowi kawę”, bez nazwy Suppi; adres URL tylko w kodzie (support.ts), poda Pjoter – NIE wpisywać adresu w tekst."
+ },
+ "unlock.reason": {
+  "pl": "Wróć do konta rodzica",
+  "who": "parent",
+  "where": "Systemowe okno odblokowania (odcisk/twarz/PIN) przy powrocie rodzica z trybu dziecka: opis",
+  "where_en": "System unlock dialog (fingerprint/face/PIN) when a parent returns from child mode: description",
+  "file": "apps/mobile/src/lib/unlock.ts:17"
+ },
+ "unlock.cancel": {
+  "pl": "Anuluj",
+  "who": "parent",
+  "where": "Przycisk anulowania w systemowym oknie odblokowania",
+  "where_en": "Cancel button in the system unlock dialog",
+  "max": 16,
+  "file": "apps/mobile/src/lib/unlock.ts:18"
+ },
+ "unlock.android_title": {
+  "pl": "Wróć do rodzica",
+  "who": "parent",
+  "where": "Tytuł systemowego okna biometrii Androida",
+  "where_en": "Title of the Android system biometric dialog",
+  "max": 32,
+  "file": "apps/mobile/src/lib/unlock.ts:20"
+ },
+ "unlock.android_subtitle": {
+  "pl": "Odblokuj tak jak telefon",
+  "who": "parent",
+  "where": "Podtytuł systemowego okna biometrii Androida",
+  "where_en": "Subtitle of the Android system biometric dialog",
+  "max": 40,
+  "file": "apps/mobile/src/lib/unlock.ts:21"
+ },
+ "done_label.m": {
+  "pl": "Zrobiłem!",
+  "who": "child",
+  "where": "Duży przycisk „zrobione” na karcie zadania dziecka (forma męska, domyślna)",
+  "where_en": "Large \"done\" button on the child's mission card (masculine form, default)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/doneLabel.svelte.ts:26",
+  "note": "Forma wybierana przez dziecko (Zrobiłem/Zrobiłam). Motywy z własnym tekstem (theme.*.done_label) mają pierwszeństwo, chyba że to „Zrobiłam!/Zrobiłem!”."
+ },
+ "done_label.f": {
+  "pl": "Zrobiłam!",
+  "who": "child",
+  "where": "Duży przycisk „zrobione” (forma żeńska)",
+  "where_en": "Large \"done\" button (feminine form)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/doneLabel.svelte.ts:26",
+  "note": "Kod rozpoznaje tę formę regexem /^zrobił(am|em)!?$/i — przy przebudowie zastąpić flagą."
+ },
+ "task_icon.group_home": {
+  "pl": "Dom",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_kitchen": {
+  "pl": "Kuchnia",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_hygiene": {
+  "pl": "Higiena",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_clothes": {
+  "pl": "Ubrania",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_school": {
+  "pl": "Szkoła",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_hobbies": {
+  "pl": "Pasje",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_sport": {
+  "pl": "Ruch",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_pets": {
+  "pl": "Zwierzaki",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_nature": {
+  "pl": "Natura",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_other": {
+  "pl": "Inne",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_rewards": {
+  "pl": "Nagrody",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.broom": {
+  "pl": "Zamiatanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „broom” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"broom\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:12"
+ },
+ "task_icon.bucket": {
+  "pl": "Mycie podłogi",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bucket” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"bucket\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:13"
+ },
+ "task_icon.sponge": {
+  "pl": "Zmywanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „sponge” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"sponge\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:14"
+ },
+ "task_icon.plate": {
+  "pl": "Nakrycie stołu",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „plate” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"plate\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:15"
+ },
+ "task_icon.bed": {
+  "pl": "Ścielenie łóżka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bed” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"bed\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:16"
+ },
+ "task_icon.basket": {
+  "pl": "Pranie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „basket” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"basket\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:17"
+ },
+ "task_icon.trash": {
+  "pl": "Śmieci",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „trash” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"trash\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:18"
+ },
+ "task_icon.recycle": {
+  "pl": "Segregacja",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „recycle” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"recycle\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:19"
+ },
+ "task_icon.window": {
+  "pl": "Okna",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „window” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"window\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:20"
+ },
+ "task_icon.couch": {
+  "pl": "Salon",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „couch” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"couch\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:21"
+ },
+ "task_icon.toilet": {
+  "pl": "Łazienka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „toilet” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"toilet\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:22"
+ },
+ "task_icon.paper": {
+  "pl": "Papier",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „paper” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"paper\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:23"
+ },
+ "task_icon.toolbox": {
+  "pl": "Majsterkowanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „toolbox” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:24"
+ },
+ "task_icon.house": {
+  "pl": "Dom",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „house” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:25"
+ },
+ "task_icon.cart": {
+  "pl": "Zakupy",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „cart” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:26"
+ },
+ "task_icon.package": {
+  "pl": "Porządki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „package” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:27"
+ },
+ "task_icon.teddy": {
+  "pl": "Zabawki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „teddy” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:28"
+ },
+ "task_icon.puzzle": {
+  "pl": "Układanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „puzzle” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:29"
+ },
+ "task_icon.cooking": {
+  "pl": "Gotowanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „cooking” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:30"
+ },
+ "task_icon.pot": {
+  "pl": "Obiad",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „pot” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:31"
+ },
+ "task_icon.bread": {
+  "pl": "Śniadanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bread” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:32"
+ },
+ "task_icon.salad": {
+  "pl": "Warzywa",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „salad” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:33"
+ },
+ "task_icon.apple": {
+  "pl": "Owoce",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „apple” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:34"
+ },
+ "task_icon.carrot": {
+  "pl": "Marchewka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „carrot” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:35"
+ },
+ "task_icon.milk": {
+  "pl": "Picie wody",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „milk” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:36"
+ },
+ "task_icon.tea": {
+  "pl": "Herbata",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „tea” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:37"
+ },
+ "task_icon.knife": {
+  "pl": "Krojenie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „knife” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:38"
+ },
+ "task_icon.toothbrush": {
+  "pl": "Mycie zębów",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „toothbrush” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:39"
+ },
+ "task_icon.tooth": {
+  "pl": "Zęby",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „tooth” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:40"
+ },
+ "task_icon.shower": {
+  "pl": "Prysznic",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „shower” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:41"
+ },
+ "task_icon.bath": {
+  "pl": "Kąpiel",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bath” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:42"
+ },
+ "task_icon.soap": {
+  "pl": "Mycie rąk",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „soap” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:43"
+ },
+ "task_icon.lotion": {
+  "pl": "Krem",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „lotion” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:44"
+ },
+ "task_icon.pill": {
+  "pl": "Lekarstwo",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „pill” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:45"
+ },
+ "task_icon.tshirt": {
+  "pl": "Ubranie się",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „tshirt” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:46"
+ },
+ "task_icon.socks": {
+  "pl": "Skarpetki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „socks” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:47"
+ },
+ "task_icon.jeans": {
+  "pl": "Spodnie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „jeans” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:48"
+ },
+ "task_icon.coat": {
+  "pl": "Kurtka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „coat” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:49"
+ },
+ "task_icon.sneaker": {
+  "pl": "Buty",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „sneaker” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:50"
+ },
+ "task_icon.cap": {
+  "pl": "Czapka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „cap” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:51"
+ },
+ "task_icon.books": {
+  "pl": "Lekcje",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „books” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:52"
+ },
+ "task_icon.book": {
+  "pl": "Czytanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „book” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:53"
+ },
+ "task_icon.pencil": {
+  "pl": "Pisanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „pencil” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:54"
+ },
+ "task_icon.notebook": {
+  "pl": "Zeszyt",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „notebook” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:55"
+ },
+ "task_icon.backpack": {
+  "pl": "Plecak",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „backpack” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:56"
+ },
+ "task_icon.abacus": {
+  "pl": "Matematyka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „abacus” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:57"
+ },
+ "task_icon.ruler": {
+  "pl": "Linijka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „ruler” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:58"
+ },
+ "task_icon.globe": {
+  "pl": "Geografia",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „globe” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:59"
+ },
+ "task_icon.testtube": {
+  "pl": "Eksperyment",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „testtube” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:60"
+ },
+ "task_icon.laptop": {
+  "pl": "Komputer",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „laptop” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:61"
+ },
+ "task_icon.memo": {
+  "pl": "Notatki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „memo” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:62"
+ },
+ "task_icon.palette": {
+  "pl": "Rysowanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „palette” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:63"
+ },
+ "task_icon.crayon": {
+  "pl": "Kolorowanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „crayon” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:64"
+ },
+ "task_icon.paintbrush": {
+  "pl": "Malowanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „paintbrush” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:65"
+ },
+ "task_icon.scissors": {
+  "pl": "Wycinanki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „scissors” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:66"
+ },
+ "task_icon.piano": {
+  "pl": "Pianino",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „piano” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:67"
+ },
+ "task_icon.guitar": {
+  "pl": "Gitara",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „guitar” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:68"
+ },
+ "task_icon.violin": {
+  "pl": "Skrzypce",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „violin” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:69"
+ },
+ "task_icon.drum": {
+  "pl": "Bębny",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „drum” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:70"
+ },
+ "task_icon.microphone": {
+  "pl": "Śpiew",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „microphone” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:71"
+ },
+ "task_icon.chess": {
+  "pl": "Szachy",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „chess” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:72"
+ },
+ "task_icon.yarn": {
+  "pl": "Robótki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „yarn” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:73"
+ },
+ "task_icon.soccer": {
+  "pl": "Piłka nożna",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „soccer” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:74"
+ },
+ "task_icon.basketball": {
+  "pl": "Koszykówka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „basketball” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:75"
+ },
+ "task_icon.bicycle": {
+  "pl": "Rower",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bicycle” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:76"
+ },
+ "task_icon.skate": {
+  "pl": "Łyżwy",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „skate” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:77"
+ },
+ "task_icon.kite": {
+  "pl": "Na dworze",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „kite” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:78"
+ },
+ "task_icon.goggles": {
+  "pl": "Basen",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „goggles” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:79"
+ },
+ "task_icon.hike": {
+  "pl": "Spacer",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „hike” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:80"
+ },
+ "task_icon.dog": {
+  "pl": "Pies",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „dog” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:81"
+ },
+ "task_icon.cat": {
+  "pl": "Kot",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „cat” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:82"
+ },
+ "task_icon.hamster": {
+  "pl": "Chomik",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „hamster” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:83"
+ },
+ "task_icon.rabbit": {
+  "pl": "Królik",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „rabbit” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:84"
+ },
+ "task_icon.fish": {
+  "pl": "Rybki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „fish” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:85"
+ },
+ "task_icon.bird": {
+  "pl": "Ptaszek",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bird” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:86"
+ },
+ "task_icon.bone": {
+  "pl": "Karmienie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bone” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:87"
+ },
+ "task_icon.paws": {
+  "pl": "Wyprowadzanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „paws” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:88"
+ },
+ "task_icon.plant": {
+  "pl": "Kwiatki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „plant” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:89"
+ },
+ "task_icon.seedling": {
+  "pl": "Ogród",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „seedling” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:90"
+ },
+ "task_icon.leaves": {
+  "pl": "Liście",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „leaves” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:91"
+ },
+ "task_icon.snow": {
+  "pl": "Odśnieżanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „snow” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:92"
+ },
+ "task_icon.droplet": {
+  "pl": "Podlewanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „droplet” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:93"
+ },
+ "task_icon.tree": {
+  "pl": "Las",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „tree” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:94"
+ },
+ "task_icon.alarm": {
+  "pl": "Pobudka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „alarm” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:95"
+ },
+ "task_icon.hourglass": {
+  "pl": "Czas",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „hourglass” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:96"
+ },
+ "task_icon.bulb": {
+  "pl": "Pomysł",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bulb” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:97"
+ },
+ "task_icon.gift": {
+  "pl": "Prezent",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „gift” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:98"
+ },
+ "task_icon.hug": {
+  "pl": "Pomoc",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „hug” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:99"
+ },
+ "task_icon.phone": {
+  "pl": "Telefon",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „phone” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:100"
+ },
+ "task_icon.star": {
+  "pl": "Gwiazdka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „star” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:101"
+ },
+ "task_icon.sparkles": {
+  "pl": "Coś fajnego",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „sparkles” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:102"
+ },
+ "task_icon.party": {
+  "pl": "Impreza",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „party” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:103"
+ },
+ "task_icon.rocket": {
+  "pl": "Wyzwanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „rocket” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:104"
+ },
+ "task_icon.game": {
+  "pl": "Granie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „game” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:105"
+ },
+ "task_icon.icecream": {
+  "pl": "Lody",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „icecream” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:106"
+ },
+ "task_icon.pizza": {
+  "pl": "Pizza",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „pizza” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:107"
+ },
+ "task_icon.movie": {
+  "pl": "Film",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „movie” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:108"
+ },
+ "task_icon.popcorn": {
+  "pl": "Kino",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „popcorn” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:109"
+ },
+ "task_icon.ticket": {
+  "pl": "Wyjście",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „ticket” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:110"
+ },
+ "task_icon.money": {
+  "pl": "Kieszonkowe",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „money” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:111"
+ },
+ "task_icon.coin": {
+  "pl": "Moneta",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „coin” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:112"
+ },
+ "task_icon.mobile": {
+  "pl": "Telefon",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „mobile” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:113"
+ },
+ "task_icon.tv": {
+  "pl": "Bajka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „tv” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:114"
+ },
+ "task_icon.balloon": {
+  "pl": "Atrakcja",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „balloon” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:115"
+ },
+ "task_icon.donut": {
+  "pl": "Słodycz",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „donut” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:116"
+ },
+ "task_icon.candy": {
+  "pl": "Cukierek",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „candy” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:117"
+ },
+ "task_icon.rollercoaster": {
+  "pl": "Wesołe miasteczko",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „rollercoaster” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:118"
+ },
+ "task_icon.camping": {
+  "pl": "Biwak",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „camping” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:119"
+ },
+ "task_icon.toy": {
+  "pl": "Zabawka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „toy” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:120"
+ },
+ "task_icon.bookgift": {
+  "pl": "Książka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bookgift” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:121"
+ },
+ "task_icon.burger": {
+  "pl": "Burger",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „burger” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:122"
+ },
+ "task_icon.bubbletea": {
+  "pl": "Bubble tea",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bubbletea” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:123"
+ },
+ "task_icon.crown": {
+  "pl": "Wybór obiadu",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „crown” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:124"
+ },
+ "task_icon.latenight": {
+  "pl": "Późniejsze spanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „latenight” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:125"
+ },
+ "task_icon.dogwalk": {
+  "pl": "Spacer z psem",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „dogwalk” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:126"
+ },
+ "task_icon.art": {
+  "pl": "Zajęcia plastyczne",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „art” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:127"
+ },
+ "task_icon.ferris": {
+  "pl": "Wycieczka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „ferris” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:128"
+ },
+ "task_icon.music": {
+  "pl": "Muzyka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „music” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:129"
+ },
+ "task_icon.match": {
+  "pl": "Mecz",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „match” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:130"
+ },
+ "theme.kawaii.title": {
+  "pl": "Pastelowe kawaii",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:14",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.kawaii.done_label": {
+  "pl": "Zrobiłam!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie kawaii",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:25",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.manga.title": {
+  "pl": "Manga shonen",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:30",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.manga.done_label": {
+  "pl": "Zrobione!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie manga",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:41",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.pixel.title": {
+  "pl": "Pikselowe RPG",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:46",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.pixel.done_label": {
+  "pl": "ZROBIONE",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie pixel",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:57",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.neon.title": {
+  "pl": "Neonowy mecha",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:62",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.neon.done_label": {
+  "pl": "WYKONANO",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie neon",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:73",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.forest.title": {
+  "pl": "Przytulny las",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:78",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.forest.done_label": {
+  "pl": "Zrobione",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie forest",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:89",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.magical.title": {
+  "pl": "Czarodziejka (magical girl)",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:94",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.magical.done_label": {
+  "pl": "Gotowe!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie magical",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:105",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.shoujo.title": {
+  "pl": "Manga shoujo",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:110",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.shoujo.done_label": {
+  "pl": "Zrobione",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie shoujo",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:121",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.notebook.title": {
+  "pl": "Szkolny zeszyt",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:126",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.notebook.done_label": {
+  "pl": "Zrobione!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie notebook",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:137",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.guild.title": {
+  "pl": "Gildia isekai",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:142",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.guild.done_label": {
+  "pl": "Wykonano",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie guild",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:153",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.ink.title": {
+  "pl": "Ninja i tusz",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:158",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.ink.done_label": {
+  "pl": "Wykonane",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie ink",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:169",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.retro90.title": {
+  "pl": "Retro anime lat 90.",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:174",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.retro90.done_label": {
+  "pl": "Gotowe!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie retro90",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:185",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.space.title": {
+  "pl": "Kosmiczna opera",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:190",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.space.done_label": {
+  "pl": "Wykonano",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie space",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:201",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.sport.title": {
+  "pl": "Sportowe anime",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:206",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.sport.done_label": {
+  "pl": "Zaliczone!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie sport",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:217",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.monsters.title": {
+  "pl": "Potworki do kolekcji",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:222",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.monsters.done_label": {
+  "pl": "Nakarm!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie monsters",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:233",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.ghosts.title": {
+  "pl": "Straszne, ale słodkie duszki",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:238",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.ghosts.done_label": {
+  "pl": "Przegonione!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie ghosts",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:249",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.idols.title": {
+  "pl": "Idolki na scenie",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:254",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.idols.done_label": {
+  "pl": "Zagrane!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie idols",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:265",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.lanterns.title": {
+  "pl": "Festiwal lampionów",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:270",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.lanterns.done_label": {
+  "pl": "Zapal!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie lanterns",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:281",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.waves.title": {
+  "pl": "Fale i drzeworyt",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:286",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.waves.done_label": {
+  "pl": "Zrobione",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie waves",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:297",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.detective.title": {
+  "pl": "Mała detektyw",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:302",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.detective.done_label": {
+  "pl": "ROZWIĄZANE",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie detective",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:313",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.bento.title": {
+  "pl": "Kawiarenka i bento",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:318",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.bento.done_label": {
+  "pl": "Podane!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie bento",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:329",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.ducks.title": {
+  "pl": "Kaczki i gęsi",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:334",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.ducks.done_label": {
+  "pl": "Kwak!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie ducks",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:345",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.capybara.title": {
+  "pl": "Kapibara na luzie",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:350",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.capybara.done_label": {
+  "pl": "Zrobione",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie capybara",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:361",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.axolotl.title": {
+  "pl": "Aksolotl i żabki",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:366",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.axolotl.done_label": {
+  "pl": "Chlup!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie axolotl",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:377",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.comic.title": {
+  "pl": "Komiks pop-art",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:382",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.comic.done_label": {
+  "pl": "BAM!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie comic",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:393",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.minimal.title": {
+  "pl": "Minimal dla nastolatka",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:398",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.minimal.done_label": {
+  "pl": "Zrobione",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie minimal",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:409",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.neutral.title": {
+  "pl": "Domyślny",
+  "who": "parent",
+  "where": "Nazwa domyślnego motywu dorosłych na liście motywów",
+  "where_en": "Name of the default adults' theme in the theme list",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/pickable.ts:7"
+ },
+ "theme.neutral.done_label": {
+  "pl": "Zatwierdź",
+  "who": "parent",
+  "where": "Tekst przycisku w domyślnym motywie dorosłych",
+  "where_en": "Button text in the default adults' theme",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/pickable.ts:18"
+ },
+ "core.weekday_short_1": {
+  "pl": "pon",
+  "who": "parent",
+  "where": "Skrót dnia tygodnia (ISO 1) w opisie powtarzania „Co tydzień: pon, śr”",
+  "where_en": "Weekday abbreviation in the recurrence description of a weekly mission (days listed with commas)",
+  "max": 5,
+  "file": "packages/core/src/recurrence.ts:188",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (weekday: \"short\"). Niedziela = „niedz”, a w fmt.weekday_short_7 = „nd” — niespójność."
+ },
+ "core.weekday_short_2": {
+  "pl": "wt",
+  "who": "parent",
+  "where": "Skrót dnia tygodnia (ISO 2) w opisie powtarzania „Co tydzień: pon, śr”",
+  "where_en": "Weekday abbreviation in the recurrence description of a weekly mission (days listed with commas)",
+  "max": 5,
+  "file": "packages/core/src/recurrence.ts:188",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (weekday: \"short\"). Niedziela = „niedz”, a w fmt.weekday_short_7 = „nd” — niespójność."
+ },
+ "core.weekday_short_3": {
+  "pl": "śr",
+  "who": "parent",
+  "where": "Skrót dnia tygodnia (ISO 3) w opisie powtarzania „Co tydzień: pon, śr”",
+  "where_en": "Weekday abbreviation in the recurrence description of a weekly mission (days listed with commas)",
+  "max": 5,
+  "file": "packages/core/src/recurrence.ts:188",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (weekday: \"short\"). Niedziela = „niedz”, a w fmt.weekday_short_7 = „nd” — niespójność."
+ },
+ "core.weekday_short_4": {
+  "pl": "czw",
+  "who": "parent",
+  "where": "Skrót dnia tygodnia (ISO 4) w opisie powtarzania „Co tydzień: pon, śr”",
+  "where_en": "Weekday abbreviation in the recurrence description of a weekly mission (days listed with commas)",
+  "max": 5,
+  "file": "packages/core/src/recurrence.ts:188",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (weekday: \"short\"). Niedziela = „niedz”, a w fmt.weekday_short_7 = „nd” — niespójność."
+ },
+ "core.weekday_short_5": {
+  "pl": "pt",
+  "who": "parent",
+  "where": "Skrót dnia tygodnia (ISO 5) w opisie powtarzania „Co tydzień: pon, śr”",
+  "where_en": "Weekday abbreviation in the recurrence description of a weekly mission (days listed with commas)",
+  "max": 5,
+  "file": "packages/core/src/recurrence.ts:188",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (weekday: \"short\"). Niedziela = „niedz”, a w fmt.weekday_short_7 = „nd” — niespójność."
+ },
+ "core.weekday_short_6": {
+  "pl": "sob",
+  "who": "parent",
+  "where": "Skrót dnia tygodnia (ISO 6) w opisie powtarzania „Co tydzień: pon, śr”",
+  "where_en": "Weekday abbreviation in the recurrence description of a weekly mission (days listed with commas)",
+  "max": 5,
+  "file": "packages/core/src/recurrence.ts:188",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (weekday: \"short\"). Niedziela = „niedz”, a w fmt.weekday_short_7 = „nd” — niespójność."
+ },
+ "core.weekday_short_7": {
+  "pl": "niedz",
+  "who": "parent",
+  "where": "Skrót dnia tygodnia (ISO 7) w opisie powtarzania „Co tydzień: pon, śr”",
+  "where_en": "Weekday abbreviation in the recurrence description of a weekly mission (days listed with commas)",
+  "max": 5,
+  "file": "packages/core/src/recurrence.ts:188",
+  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat (weekday: \"short\"). Niedziela = „niedz”, a w fmt.weekday_short_7 = „nd” — niespójność."
+ },
+ "core.recurrence_once": {
+  "pl": "Jednorazowo",
+  "who": "parent",
+  "where": "Opis powtarzania na liście zadań rodzica (describeRecurrence)",
+  "where_en": "Recurrence description in the parent's mission list (describeRecurrence)",
+  "max": 24,
+  "file": "packages/core/src/recurrence.ts:191"
+ },
+ "core.recurrence_daily": {
+  "pl": "Codziennie",
+  "who": "parent",
+  "where": "Opis powtarzania: codziennie (także tygodniowe z 7 dniami)",
+  "where_en": "Recurrence description: every day (also weekly with all 7 days)",
+  "max": 24,
+  "file": "packages/core/src/recurrence.ts:193; packages/core/src/recurrence.ts:196"
+ },
+ "core.recurrence_weekly": {
+  "pl": "Co tydzień: {days}",
+  "vars": {
+   "days": "skróty dni core.weekday_short_* połączone „, ”"
+  },
+  "who": "parent",
+  "where": "Opis powtarzania: wybrane dni tygodnia",
+  "where_en": "Recurrence description: selected weekdays",
+  "file": "packages/core/src/recurrence.ts:196"
+ },
+ "core.recurrence_every_n_weeks": {
+  "pl": "Co {interval} tyg.: {days}",
+  "vars": {
+   "interval": "liczba tygodni (2-12)",
+   "days": "skróty dni połączone „, ”"
+  },
+  "who": "parent",
+  "where": "Opis powtarzania: co N tygodni w wybrane dni",
+  "where_en": "Recurrence description: every N weeks on selected weekdays",
+  "file": "packages/core/src/recurrence.ts:197",
+  "note": "Skrót „tyg.” omija odmianę; w innych językach może wymagać plural."
+ },
+ "core.recurrence_monthly_late": {
+  "pl": "Co miesiąc, {day}. (lub ostatni dzień)",
+  "vars": {
+   "day": "dzień miesiąca (29-31)"
+  },
+  "who": "parent",
+  "where": "Opis powtarzania miesięcznego dla dni 29-31",
+  "where_en": "Monthly recurrence description for days 29-31",
+  "file": "packages/core/src/recurrence.ts:200",
+  "note": "„{day}.” = liczebnik porządkowy z kropką (polski zapis)."
+ },
+ "core.recurrence_monthly": {
+  "pl": "Co miesiąc, {day}.",
+  "vars": {
+   "day": "dzień miesiąca (1-28)"
+  },
+  "who": "parent",
+  "where": "Opis powtarzania miesięcznego",
+  "where_en": "Monthly recurrence description",
+  "file": "packages/core/src/recurrence.ts:200",
+  "note": "„{day}.” = liczebnik porządkowy z kropką."
+ }
+}

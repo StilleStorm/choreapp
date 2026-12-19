@@ -1,0 +1,4521 @@
+{
+ "_info": "Terminy obowiązkowe. Klucz = id terminu. 'pl' = źródło, '<kod>' = termin w języku, '<kod>_avoid' = słowa zakazane, 'note' = kontekst. Języki dopisuje redaktor po każdej fali (status: 'pilot' = wstępny, do potwierdzenia przeglądem). Japoński: 'ja' = zapis 漢字, 'ja_kana' = zapis かな (gdy inny), 'ja_child' = słowo używane w tekstach dziecka (gdy inne).",
+ "task": {
+  "pl": "zadanie",
+  "note": "to, co dziecko robi w aplikacji; neutralne, zabawowe, NIE obowiązek domowy",
+  "en": "mission",
+  "en_avoid": [
+   "chore",
+   "duty",
+   "task (jako główny termin)"
+  ],
+  "en_status": "approved",
+  "de": "Mission",
+  "de_status": "approved",
+  "de_avoid": [
+   "Aufgabe (als Hauptbegriff)",
+   "Pflicht",
+   "Hausarbeit",
+   "Auftrag",
+   "Job"
+  ],
+  "note_de": "Hauptbegriff wie der App-Name; Plural Missionen",
+  "uk": "місія",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "завдання (jako główny termin)",
+   "обов’язок",
+   "домашні справи"
+  ],
+  "note_uk": "główny termin = місія, spójnie z nazwą «Місії»; „завдання” tylko technicznie w tekstach rodzica, gdy „місія” brzmi sztucznie; nigdy „домашнє завдання”",
+  "es": "misión",
+  "es_status": "approved",
+  "es_avoid": [
+   "tarea",
+   "tarea del hogar",
+   "quehacer",
+   "obligación",
+   "deber",
+   "labor",
+   "oficio"
+  ],
+  "note_es": "główny termin jak nazwa aplikacji «Misiones»; l.mn. misiones; „completar/cumplir una misión”; „tarea” = praca domowa (LA) i obowiązki – nigdy",
+  "fr": "mission",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "tâche (comme terme principal)",
+   "corvée",
+   "tâche ménagère",
+   "devoir",
+   "travail",
+   "boulot"
+  ],
+  "note_fr": "terme principal, comme le nom du store « Mes missions » ; « réussir / terminer une mission »",
+  "sv": "uppdrag",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "uppgift (som huvudterm)",
+   "syssla",
+   "jobb",
+   "göromål",
+   "plikt"
+  ],
+  "note_sv": "huvudterm som appnamnet; ett uppdrag, uppdraget, uppdrag (pl. = sing.), uppdragen",
+  "da": "udfordring",
+  "da_status": "approved",
+  "da_avoid": [
+   "opgave (som hovedbegreb)",
+   "pligt",
+   "tjans",
+   "mission",
+   "job"
+  ],
+  "note_da": "hovedbegreb som appnavnet; en udfordring, udfordringen, udfordringer; 'mission' lyder religiøst på dansk",
+  "nb": "oppdrag",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "oppgave (som hovedterm)",
+   "gjøremål",
+   "plikt",
+   "jobb",
+   "lekse"
+  ],
+  "note_nb": "hovedterm, som appnavnet; et oppdrag, flere oppdrag, oppdraget; «fullføre/klare et oppdrag»",
+  "fi": "tehtävä",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "missio",
+   "kotityö",
+   "askare",
+   "velvollisuus",
+   "kotitehtävä",
+   "läksy",
+   "homma",
+   "duuni"
+  ],
+  "note_fi": "päätermi jak nazwa aplikacji „Tehtävät”; l.mn. tehtävät; „tehdä tehtävä”, „suorittaa” tylko u rodzica; nigdy „kotitehtävä” (= praca domowa ze szkoły albo obowiązki)",
+  "cs": "úkol",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "povinnost",
+   "domácí úkol",
+   "domácí práce",
+   "zadání",
+   "úloha",
+   "práce"
+  ],
+  "note_cs": "główny termin jak nazwa aplikacji «Úkoly»; l.mn. úkoly, dop. úkolů; „splnit úkol”; nigdy z „domácí” (szkoła); w tekstach dziecka przeplatać z „mise”",
+  "lt": "užduotis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "pareiga",
+   "darbas (jako główny termin)",
+   "namų darbai",
+   "namų ruošos darbai",
+   "prievolė"
+  ],
+  "note_lt": "główny termin, spójnie z nazwą «Užduotys»; ż.: užduotis, užduotys, užduočių; „atlikti užduotį”; w lt neutralne i growe (kasdienės užduotys), NIE obowiązek; nigdy „namų užduotis”",
+  "sk": "úloha",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "povinnosť",
+   "domáca úloha",
+   "zadanie (pl kalka; sk = zadanie/brief)",
+   "práca",
+   "robota",
+   "úkol (čeština)"
+  ],
+  "note_sk": "hlavný termín ako pl „zadanie“, zhodný s názvom aplikácie Úlohy; „úloha“ nikdy v spojení „domáca úloha“ (= školská); hravo, nie povinnosť",
+  "nl": "missie",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "taak (als hoofdterm)",
+   "klusje",
+   "klus",
+   "karwei",
+   "corvee",
+   "plicht",
+   "opdracht (als hoofdterm)"
+  ],
+  "note_nl": "hoofdterm zoals de appnaam Missies; de missie, missies; ‘een missie doen/afmaken’; ‘taak’ klinkt naar school en plicht",
+  "it": "missione",
+  "it_status": "approved",
+  "it_avoid": [
+   "compito",
+   "compiti",
+   "faccenda",
+   "faccende domestiche",
+   "lavori di casa",
+   "mansione",
+   "incombenza",
+   "dovere",
+   "obbligo",
+   "incarico (come termine principale)",
+   "attività (come termine principale)",
+   "lavoro"
+  ],
+  "note_it": "termine principale come nel nome dello store «Missioni e figurine»; femminile: la missione, le missioni; «completare una missione»; MAI «compito/compiti» (= compiti di scuola) né «faccende»",
+  "pt": "missão",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "tarefa",
+   "tarefa doméstica",
+   "afazer",
+   "obrigação",
+   "dever",
+   "trabalho de casa",
+   "lição de casa",
+   "serviço de casa"
+  ],
+  "note_pt": "termo principal, como o nome «Missões»; pl. missões; „completar/cumprir uma missão”; „tarefa” = trabalho de casa da escola (BR) e obrigações – nunca",
+  "ja": "ミッション",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "タスク",
+   "家事",
+   "お手伝い（jako termin）",
+   "おてつだい（jako termin）",
+   "仕事",
+   "宿題",
+   "課題",
+   "任務",
+   "用事",
+   "当番",
+   "やること（jako termin）",
+   "クエスト"
+  ],
+  "note_ja": "główny termin, identyczny we wszystkich trybach (katakana, brak kanji); wykonanie: 「クリア」 (dziecko: 「ミッション クリア！」), rodzic w statusach także 「完了」; licznik: {count}個 / kana {count}こ (rodzic może 「{count}件」); おてつだい tylko opisowo w sklepie – patrz karta"
+ },
+ "mission": {
+  "pl": "misja",
+  "note": "synonim zadania w tonie zabawy",
+  "en": "mission",
+  "en_status": "approved",
+  "de": "Mission",
+  "de_status": "approved",
+  "note_de": "identisch mit task",
+  "uk": "місія",
+  "uk_status": "approved",
+  "note_uk": "місія, місії, місій; „виконати місію”",
+  "es": "misión",
+  "es_status": "approved",
+  "note_es": "identycznie jak task; rodzaj żeński: „misión nueva”, „misión aprobada”",
+  "fr": "mission",
+  "fr_status": "approved",
+  "note_fr": "identique à task ; pluriel missions",
+  "sv": "uppdrag",
+  "sv_status": "approved",
+  "note_sv": "identiskt med task",
+  "da": "udfordring",
+  "da_status": "approved",
+  "da_avoid": [
+   "mission",
+   "opgave"
+  ],
+  "note_da": "identisk med task",
+  "nb": "oppdrag",
+  "nb_status": "approved",
+  "note_nb": "samme som task; ingen egen form",
+  "fi": "tehtävä",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "missio"
+  ],
+  "note_fi": "identycznie jak task; „missio” brzmi religijnie/korporacyjnie; zabawowy ton daje kontekst („seikkailu” tylko w nazwie sklepu)",
+  "cs": "mise",
+  "cs_status": "approved",
+  "note_cs": "zabawowy synonim; ż., l.mn. „mise”, bier. „misi”, dop. l.mn. „misí”; „splnit misi”",
+  "lt": "misija",
+  "lt_status": "approved",
+  "note_lt": "synonim w tonie zabawy (nagłówki, sklep: „šeimos misijos”); misija, misijos, misijų; główny termin w UI to „užduotis”",
+  "sk": "misia",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "poslanie",
+   "mise (čeština)"
+  ],
+  "note_sk": "hravé synonymum úlohy (obchod: „Úlohy – rodinné misie“); mn. č. misie, gen. misií",
+  "nl": "missie",
+  "nl_status": "approved",
+  "note_nl": "identiek aan task",
+  "it": "missione",
+  "it_status": "approved",
+  "it_avoid": [
+   "compito",
+   "incarico"
+  ],
+  "note_it": "identico a task; femminile: «nuova missione», «missione approvata»; tono di gioco dato dal contesto (sfida, impresa solo come variante nei testi bambino)",
+  "pt": "missão",
+  "pt_status": "approved",
+  "note_pt": "idêntico a task; feminino: „missão nova”, „missão aprovada”",
+  "ja": "ミッション",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "任務",
+   "課題",
+   "クエスト（jako termin）"
+  ],
+  "note_ja": "identyczne z task (jak it); ton zabawy daje kontekst: 「ミッション クリア！」, 「新しいミッション」/ kana 「あたらしい ミッション」"
+ },
+ "done_button": {
+  "pl": "Zrobiłem! / Zrobiłam!",
+  "note": "duży przycisk dziecka po wykonaniu; okrzyk dumy; w pl dwie formy rodzaju",
+  "en": "I did it!",
+  "en_status": "approved",
+  "de": "Geschafft!",
+  "de_status": "approved",
+  "de_avoid": [
+   "Erledigt!",
+   "Gemacht!",
+   "Fertig!"
+  ],
+  "note_de": "eine Form ohne Genus; Stolz-Ausruf; 'erledigt' klingt nach Pflichten",
+  "uk": "Я зробив! / Я зробила!",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "Зробив! (bez zaimka)",
+   "Виконано!"
+  ],
+  "note_uk": "dwie formy rodzaju jak w pl; bez znanego rodzaju: „Готово!”",
+  "es": "¡Lo hice!",
+  "es_status": "approved",
+  "es_avoid": [
+   "¡Hecho!",
+   "¡Terminé!",
+   "¡Listo!",
+   "¡Lo he hecho!"
+  ],
+  "note_es": "jedna forma bez rodzaju; okrzyk dumy; max 12; „¡Lo he hecho!” tylko ES i za długie",
+  "fr": "Ça y est !",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "J’ai fini !",
+   "C’est fait !",
+   "Terminé !",
+   "J’ai fait !"
+  ],
+  "note_fr": "une seule forme sans genre ; cri de fierté ; même texte que le nom de l’appli (comme en « I did it! ») ; U+202F avant « ! »",
+  "sv": "Fixat!",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "Klart!",
+   "Gjort!",
+   "Färdig!",
+   "Jag har gjort!"
+  ],
+  "note_sv": "en form utan genus; stolthetsutrop; max 12 (”Jag klarade det!” 16 för långt); ”Klart!” låter som avbockad syssla",
+  "da": "Klaret!",
+  "da_status": "approved",
+  "da_avoid": [
+   "Udført!",
+   "Færdig!",
+   "Jeg har gjort det!",
+   "Gjort!"
+  ],
+  "note_da": "én form uden køn; stolt udråb; 'udført' lyder som pligter",
+  "nb": "Klarte det!",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "Jeg gjorde det!",
+   "Gjort!",
+   "Ferdig!",
+   "Jeg klarte det! (15 > max 12)"
+  ],
+  "note_nb": "én kjønnsnøytral form; stolthetsrop; max 12 (11 tegn)",
+  "fi": "Tein sen!",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "Tehty!",
+   "Valmis!",
+   "Suoritettu!",
+   "Hoidettu!",
+   "Minä tein sen!"
+  ],
+  "note_fi": "jedna forma bez rodzaju (fi nie ma rodzaju) – przełącznik Zrobiłem/Zrobiłam zbędny; okrzyk dumy; „Tehty/Valmis” brzmią jak odhaczanie listy",
+  "cs": "Mám hotovo!",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "Udělal jsem!",
+   "Udělala jsem!",
+   "Hotovo!",
+   "Splněno!",
+   "Zvládl jsem to!"
+  ],
+  "note_cs": "jedna forma bez rodzaju (11 znaków, max 12); okrzyk dumy dziecka; przełącznik rodzaju zbędny",
+  "lt": "Padariau!",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "Atlikta! (w przycisku dziecka – urzędowe)",
+   "Aš padariau/padariusi (forma z rodzajem)"
+  ],
+  "note_lt": "jedna forma – czas przeszły 1. os. nie ma rodzaju; przełącznik Zrobiłem/Zrobiłam zbędny",
+  "sk": "Mám hotovo!",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "Urobil som!",
+   "Spravil som!",
+   "Hotovo! (bez hrdosti)",
+   "Zrobil som (pl kalka)"
+  ],
+  "note_sk": "jedna forma bez rodu (11 zn., max 12); hrdý detský výkrik; prepínač rodu zbytočný; „Urobil som to!“ (14) sa nezmestí a je rodový",
+  "nl": "Gelukt!",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "Klaar!",
+   "Gedaan!",
+   "Ik heb het gedaan!",
+   "Afgevinkt"
+  ],
+  "note_nl": "één vorm zonder geslacht; trotse uitroep (7 tekens); ‘Klaar!’ klinkt als afgevinkte klus, ‘Gedaan!’ in BE ook ‘afgelopen’",
+  "it": "Fatto!",
+  "it_status": "approved",
+  "it_avoid": [
+   "Ho fatto!",
+   "Finito!",
+   "Completato!",
+   "Eseguito!",
+   "Fatta!",
+   "L’ho fatto!"
+  ],
+  "note_it": "una sola forma senza genere, grido di orgoglio; stesso testo del nome dell’app (come en «I Did It!»); max 12 (6 car.); nei temi con max 14 accettabile «Ce l’ho fatta!» (14); il selettore Zrobiłem/Zrobiłam non serve",
+  "pt": "Consegui!",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "Feito!",
+   "Pronto!",
+   "Concluído!",
+   "Terminei!",
+   "Fiz!",
+   "Já está!"
+  ],
+  "note_pt": "uma só forma sem género, igual em PT e BR (9 car., max 12); grito de orgulho; seletor Zrobiłem/Zrobiłam desnecessário",
+  "ja": "できた！",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "完了",
+   "完了しました",
+   "できました！",
+   "終わった！",
+   "おわった！",
+   "やった！（na przycisku）",
+   "クリア",
+   "ぼく できた",
+   "わたし できた"
+  ],
+  "note_ja": "okrzyk dziecka na dużym przycisku: „udało się, zrobiłem/am to sam/a”; bez płci, bez kanji (pole kana zbędne); W=4,0 (max 12 → ≤6); w motywach z max 14 dopuszczalne 「できたよ！」; cytowane jako 「できた！」をおしてね; zgodne z rekomendowaną nazwą aplikacji (propozycja)"
+ },
+ "approve": {
+  "pl": "zatwierdzić",
+  "note": "rodzic potwierdza wykonanie",
+  "en": "approve",
+  "en_status": "approved",
+  "de": "bestätigen",
+  "de_status": "approved",
+  "de_avoid": [
+   "genehmigen",
+   "akzeptieren",
+   "freigeben"
+  ],
+  "note_de": "Button: Bestätigen; bewusst anders als pass_late",
+  "uk": "підтвердити",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "затвердити",
+   "схвалити (jako przycisk)"
+  ],
+  "note_uk": "przycisk „Підтвердити”; stan „Підтверджено”; CELOWO inne niż pass_late",
+  "es": "aprobar",
+  "es_status": "approved",
+  "es_avoid": [
+   "confirmar",
+   "validar",
+   "autorizar",
+   "aceptar"
+  ],
+  "note_es": "przycisk „Aprobar”, stan „Aprobada”; CELOWO inne niż pass_late",
+  "fr": "valider",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "approuver",
+   "autoriser",
+   "accepter (réservé à pass_late)",
+   "confirmer"
+  ],
+  "note_fr": "bouton « Valider », état « Validé » ; VOLONTAIREMENT différent de pass_late",
+  "sv": "godkänna",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "bekräfta",
+   "acceptera",
+   "godta (= pass_late)"
+  ],
+  "note_sv": "knapp: Godkänn; status: Godkänt; medvetet annat än pass_late",
+  "da": "godkende",
+  "da_status": "approved",
+  "da_avoid": [
+   "acceptere",
+   "tillade",
+   "bekræfte"
+  ],
+  "note_da": "knap: Godkend; bevidst anderledes end pass_late",
+  "nb": "godkjenne",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "godta (reservert for pass_late)",
+   "bekrefte",
+   "akseptere"
+  ],
+  "note_nb": "knapp «Godkjenn», status «Godkjent»; BEVISST ulikt pass_late",
+  "fi": "hyväksyä",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "vahvistaa (jako przycisk)",
+   "kuitata (zarezerwowane dla pass_late)",
+   "sallia"
+  ],
+  "note_fi": "przycisk „Hyväksy”, stan „Hyväksytty”; CELOWO inne niż pass_late",
+  "cs": "schválit",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "potvrdit",
+   "zatvrdit",
+   "odsouhlasit"
+  ],
+  "note_cs": "przycisk „Schválit”, status „Schváleno”; CELOWO inne niż pass_late (uznat)",
+  "lt": "patvirtinti",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "užtvirtinti",
+   "aprobuoti",
+   "įskaityti (to pass_late)"
+  ],
+  "note_lt": "przycisk „Patvirtinti”, stan „Patvirtinta”; CELOWO inne niż pass_late",
+  "sk": "schváliť",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zatvrdiť (neexistuje, pl zatwierdzić)",
+   "akceptovať",
+   "odsúhlasiť",
+   "potvrdiť (pre tento význam)"
+  ],
+  "note_sk": "tlačidlo „Schváliť“, stav „Schválené“; ako Google Family Link sk; ZÁMERNE iné než pass_late",
+  "nl": "goedkeuren",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "bevestigen",
+   "accepteren (= pass_late)",
+   "valideren"
+  ],
+  "note_nl": "knop: Goedkeuren; status: Goedgekeurd; bewust anders dan pass_late",
+  "it": "approvare",
+  "it_status": "approved",
+  "it_avoid": [
+   "confermare",
+   "accettare (riservato a pass_late)",
+   "convalidare",
+   "autorizzare",
+   "validare"
+  ],
+  "note_it": "pulsante «Approva», stato «Approvata» (accordo con missione); VOLUTAMENTE diverso da pass_late",
+  "pt": "aprovar",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "confirmar",
+   "validar",
+   "autorizar",
+   "aceitar (= pass_late)"
+  ],
+  "note_pt": "botão „Aprovar”, estado „Aprovada”; PROPOSITADAMENTE diferente de pass_late",
+  "ja": "承認する",
+  "ja_status": "pilot",
+  "ja_child": "OK",
+  "ja_avoid": [
+   "確認する",
+   "OKする（u rodzica）",
+   "許可する",
+   "受け付ける（= pass_late）",
+   "認証"
+  ],
+  "note_ja": "tylko rodzic (承/認 = 6. klasa, brzmi urzędowo dla dziecka): przycisk 「承認する」/「承認」, stan 「承認済み」, toast 「承認しました」; dziecko widzi 「OK！」/「OKが出たよ！」 (kana 「OKが でたよ！」); CELOWO inne niż pass_late"
+ },
+ "reject": {
+  "pl": "odrzucić / do poprawki",
+  "note": "rodzic odsyła zadanie; łagodnie, bez karania",
+  "en": "send back",
+  "en_status": "approved",
+  "de": "zurückschicken",
+  "de_status": "approved",
+  "de_avoid": [
+   "ablehnen",
+   "zurückweisen",
+   "abweisen"
+  ],
+  "note_de": "sanft, ohne Strafe; Button: Zurückschicken; Kind sieht z. B. 'Noch mal versuchen'",
+  "uk": "повернути",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "відхилити",
+   "відмовити",
+   "забракувати"
+  ],
+  "note_uk": "łagodnie: „Повернути”, „Спробуй ще раз”; bez karania",
+  "es": "devolver",
+  "es_status": "approved",
+  "es_avoid": [
+   "rechazar",
+   "denegar",
+   "suspender"
+  ],
+  "note_es": "łagodnie, bez karania: przycisk „Devolver”, stan „Devuelta”; dziecko widzi „Inténtalo otra vez”",
+  "fr": "renvoyer",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "refuser",
+   "rejeter",
+   "décliner",
+   "échouer"
+  ],
+  "note_fr": "doux, sans punition ; bouton « Renvoyer » ; l’enfant voit « À refaire », « Encore un petit effort ! »",
+  "sv": "skicka tillbaka",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "avvisa",
+   "neka",
+   "underkänna",
+   "avslå"
+  ],
+  "note_sv": "mjukt, utan straff; knapp: Skicka tillbaka; barnet ser t.ex. ”Försök igen”",
+  "da": "sende tilbage",
+  "da_status": "approved",
+  "da_avoid": [
+   "afvise",
+   "afslå",
+   "underkende"
+  ],
+  "note_da": "blidt, uden straf; knap: Send tilbage; barnet ser fx 'Prøv igen'",
+  "nb": "sende tilbake",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "avvise",
+   "nekte",
+   "underkjenne",
+   "stryke"
+  ],
+  "note_nb": "mildt, uten straff; knapp «Send tilbake», status «Sendt tilbake» (13 ≤ 14); barnet ser «Prøv igjen»",
+  "fi": "palauttaa",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "hylätä",
+   "torjua",
+   "evätä",
+   "hylätty"
+  ],
+  "note_fi": "łagodnie, bez karania: przycisk „Palauta”, stan „Palautettu”; dziecko widzi „Yritä vielä kerran”",
+  "cs": "vrátit",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "zamítnout",
+   "odmítnout",
+   "zrušit"
+  ],
+  "note_cs": "łagodnie: przycisk „Vrátit”, status „Vráceno”; dziecko widzi „Zkus to ještě jednou”",
+  "lt": "grąžinti",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "atmesti",
+   "atsisakyti",
+   "nubausti"
+  ],
+  "note_lt": "łagodnie: „Grąžinti”, dziecko: „Pabandyk dar kartą”; status „Grąžinta”",
+  "sk": "vrátiť",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zamietnuť",
+   "odmietnuť",
+   "odrzuciť (pl)"
+  ],
+  "note_sk": "jemne, bez trestu: tlačidlo „Vrátiť“, stav „Vrátené“; dieťa vidí „Skús to ešte raz“",
+  "nl": "terugsturen",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "afwijzen",
+   "weigeren",
+   "afkeuren",
+   "verwerpen"
+  ],
+  "note_nl": "mild, zonder straf; knop: Terugsturen; status: Teruggestuurd; kind ziet bv. ‘Probeer het nog eens’",
+  "it": "rimandare indietro",
+  "it_status": "approved",
+  "it_avoid": [
+   "rifiutare",
+   "respingere",
+   "bocciare",
+   "scartare",
+   "rigettare",
+   "rimanda (da solo: = rinviare)"
+  ],
+  "note_it": "dolce, senza punizione: pulsante (max 14) «Fai rifare», stato «Da rifare», invio «Rimanda indietro»; il bambino vede «Riprova!», «Ancora uno sforzo!»; «bocciare» = bocciatura a scuola",
+  "pt": "devolver",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "rejeitar",
+   "recusar",
+   "reprovar",
+   "chumbar"
+  ],
+  "note_pt": "suave, sem castigo: botão „Devolver”, estado „Devolvida”; a criança vê „Vamos tentar outra vez?”",
+  "ja": "やり直し",
+  "ja_status": "pilot",
+  "ja_kana": "やりなおし",
+  "ja_avoid": [
+   "却下",
+   "拒否",
+   "不合格",
+   "ダメ",
+   "差し戻し",
+   "やり直させる",
+   "やりなおしさせる"
+  ],
+  "note_ja": "łagodnie, bez karania: przycisk rodzica 「やり直し」, stan 「やり直し」, wysyłka 「やり直しにする」; dziecko: text 「もう一回やってみよう！」 / kana 「もう いっかい やって みよう！」"
+ },
+ "points": {
+  "pl": "punkty",
+  "note": "waluta w aplikacji, nie pieniądze",
+  "en": "points",
+  "en_status": "approved",
+  "note_en": "skrót: pts",
+  "de": "Punkte",
+  "de_status": "approved",
+  "de_avoid": [
+   "Münzen",
+   "Geld"
+  ],
+  "note_de": "Singular Punkt; Abkürzung Pkt. ('50 Pkt.'); keine echte Währung",
+  "uk": "бали",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "очки",
+   "поінти",
+   "пойнти"
+  ],
+  "note_uk": "бал/бали/балів/бала; „заробити бали”; skrót przy ciasnym max: „бал.”",
+  "es": "puntos",
+  "es_status": "approved",
+  "es_avoid": [
+   "monedas",
+   "dinero",
+   "ptos."
+  ],
+  "note_es": "punto/puntos; skrót „pts” („50 pts”); „ganar puntos”; to nie pieniądze",
+  "fr": "points",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "pièces",
+   "jetons",
+   "argent",
+   "crédits"
+  ],
+  "note_fr": "point/points ; abréviation « pts » sans point final, espace insécable (« 50 pts ») ; « gagner des points », pas « collecter » ; aucune vraie monnaie",
+  "sv": "poäng",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "mynt",
+   "pengar",
+   "pts"
+  ],
+  "note_sv": "en poäng, flera poäng (samma form); förkortning ”p” (”50 p”); ingen riktig valuta",
+  "da": "point",
+  "da_status": "approved",
+  "da_avoid": [
+   "points",
+   "mønter",
+   "penge",
+   "pt."
+  ],
+  "note_da": "et point, flere point (uændret i flertal); forkortelse 'p' kun i chips med max 8; ingen rigtig valuta",
+  "nb": "poeng",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "mynter",
+   "penger",
+   "kreditter",
+   "pkt",
+   "pts"
+  ],
+  "note_nb": "samme form i entall og flertall (1 poeng, 50 poeng); helst fullt ord; «p» bare når max tvinger; «tjene/få poeng»; aldri ekte penger",
+  "fi": "pisteet",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kolikot",
+   "raha",
+   "pojot",
+   "pist."
+  ],
+  "note_fi": "piste / pisteet; po liczbie > 1 partitivus l.poj.: „20 pistettä”; skrót w ciasnym miejscu „p” („50 p”, bez kropki, twarda spacja); „ansaita / kerätä pisteitä”; to nie pieniądze",
+  "cs": "body",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "punkty",
+   "pointy",
+   "skóre",
+   "bodíky"
+  ],
+  "note_cs": "1 bod / 2 body / 1,5 bodu / 5 bodů; skrót „b.” tylko przy ciasnym max",
+  "lt": "taškai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "punktai",
+   "očkai",
+   "balai (= oceny szkolne)"
+  ],
+  "note_lt": "taškas/taškai/taško/taškų; „uždirbti taškų” (dopełniacz cząstkowy); skrót „tšk.”",
+  "sk": "body",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "pointy",
+   "mince",
+   "peniaze",
+   "punkty (pl)"
+  ],
+  "note_sk": "jedn. č. bod; skratka „b.“ („50 b.“); one 1 bod, few 2–4 body, other 0/5+ bodov, many (desatinné) bodu; nie skutočné peniaze; „získavať body“, nie „zbierať body“ všade",
+  "nl": "punten",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "muntjes",
+   "geld",
+   "credits",
+   "pnt"
+  ],
+  "note_nl": "1 punt, 2 punten; afkorting ‘pt’ zonder punt (‘50 pt’); geen echte munt",
+  "it": "punti",
+  "it_status": "approved",
+  "it_avoid": [
+   "monete",
+   "soldi",
+   "crediti",
+   "gettoni",
+   "pti",
+   "p.ti"
+  ],
+  "note_it": "punto/punti; abbreviazione «pt» invariabile senza punto, spazio unificatore («50 pt»); «guadagnare punti» (non «raccogliere»: raccolta punti = supermercato); non è denaro vero",
+  "pt": "pontos",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "moedas",
+   "dinheiro",
+   "ptos."
+  ],
+  "note_pt": "ponto/pontos; abreviatura „pts” („50 pts”); „ganhar pontos”; não é dinheiro",
+  "ja": "ポイント",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "点（= oceny szkolne）",
+   "コイン",
+   "お金",
+   "ポイ",
+   "pts",
+   "P（samo）"
+  ],
+  "note_ja": "licznik wbudowany: {count}ポイント; ciasne chipy/ceny: 「{points}pt」 (półszerokie, bez kropki i spacji, jak 楽天ポイント); czasownik 「ためる」 (nie 集める), 「ゲット」 w tekstach dziecka; to nie są prawdziwe pieniądze"
+ },
+ "sticker": {
+  "pl": "naklejka",
+  "en": "sticker",
+  "en_status": "approved",
+  "de": "Sticker",
+  "de_status": "approved",
+  "de_avoid": [
+   "Aufkleber (als Hauptbegriff)",
+   "Pickerl",
+   "Klebebild",
+   "Stickerchen"
+  ],
+  "note_de": "der Sticker, Plural die Sticker",
+  "uk": "наліпка",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "наклейка",
+   "стікер"
+  ],
+  "note_uk": "наліпка, наліпки, наліпок; rodzaj żeński (zgodność z rzadkością)",
+  "es": "sticker",
+  "es_status": "approved",
+  "es_avoid": [
+   "pegatina",
+   "calcomanía",
+   "estampa",
+   "cromo",
+   "figurita",
+   "lámina",
+   "estampita"
+  ],
+  "note_es": "rodzaj męski: el sticker, los stickers (jak WhatsApp ES/LA); jedyne słowo rozumiane w ES i LA – pozostałe są regionalne",
+  "fr": "autocollant",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "sticker",
+   "gommette",
+   "collant",
+   "vignette",
+   "image"
+  ],
+  "note_fr": "l’autocollant (masc.) ; compris en FR, BE, CH et QC ; « sticker » = anglicisme, « collant » = québécois, « gommette » = maternelle",
+  "sv": "klistermärke",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "sticker (som huvudterm)",
+   "dekal",
+   "etikett",
+   "bild"
+  ],
+  "note_sv": "ett klistermärke, klistermärken; sammansättningar med -es-: klistermärkesalbum, klistermärkespaket (aldrig särskrivning)",
+  "da": "klistermærke",
+  "da_status": "approved",
+  "da_avoid": [
+   "sticker (som hovedbegreb)",
+   "mærkat",
+   "klistermærkerne små"
+  ],
+  "note_da": "et klistermærke, klistermærker (intetkøn: 'et sjældent klistermærke'); som i WhatsApp DA",
+  "nb": "klistremerke",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "sticker",
+   "stickers",
+   "klistermerke",
+   "klistermærke (da)",
+   "klistermärke (sv)",
+   "bilde"
+  ],
+  "note_nb": "et klistremerke, flere klistremerker; sammensetninger: klistremerkealbum, klistremerkepakke; segmentknapp max 12 → «Merker» hvis max ikke økes",
+  "fi": "tarra",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "sticker",
+   "stikkeri",
+   "kiiltokuva",
+   "liimakuva",
+   "tarranen"
+  ],
+  "note_fi": "tarra, tarrat, tarroja; „kiiltokuva” to inny przedmiot (błyszczące obrazki), „stikkeri” = anglicyzm",
+  "cs": "samolepka",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "nálepka",
+   "štítek",
+   "nálepečka"
+  ],
+  "note_cs": "jak albumy Panini cs („album na samolepky”); ż.: 1 samolepka / 2 samolepky / 5 samolepek",
+  "lt": "lipdukas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "naklejka",
+   "stikeris",
+   "lipdukėlis"
+  ],
+  "note_lt": "m.: lipdukas, lipdukai, lipduko, lipdukų; „lipdukų albumas”; rzadkość w r. męskim",
+  "sk": "nálepka",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "samolepka (ako hlavný termín)",
+   "štiker",
+   "nalepovačka",
+   "naklejka (pl)"
+  ],
+  "note_sk": "ako albumy Panini v SR; mn. č. nálepky, gen. nálepiek; „nálepka“ je spisovná sk, nie bohemizmus",
+  "nl": "sticker",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "plaatje (NL)",
+   "prentje (BE)",
+   "plakker",
+   "klever",
+   "etiket"
+  ],
+  "note_nl": "de sticker, stickers; gedeeld NL/BE; samenstellingen aaneen: stickeralbum, stickerpakje",
+  "it": "figurina",
+  "it_status": "approved",
+  "it_avoid": [
+   "sticker",
+   "adesivo (come termine principale)",
+   "etichetta",
+   "figurinina",
+   "stickers"
+  ],
+  "note_it": "come le figurine Panini e il nome dello store «Missioni e figurine»; femminile: la figurina, le figurine; «attaccare la figurina nell’album»; doppioni = «doppioni»",
+  "pt": "sticker",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "figurinha",
+   "cromo",
+   "autocolante",
+   "adesivo",
+   "selo",
+   "estampa"
+  ],
+  "note_pt": "masculino: o sticker, os stickers; único termo entendido igual em PT e BR (figurinha/adesivo = BR, cromo/autocolante = PT)",
+  "ja": "シール",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "ステッカー",
+   "スタンプ",
+   "ワッペン",
+   "カード"
+  ],
+  "note_ja": "jak japońska シール帳 kultura dzieci; licznik: {count}枚 / kana {count}まい (枚 = 6. klasa – OK w wariancie 漢字); 「シールを集める」 OK; NIE myl z シールド (dlatego shield = たて)"
+ },
+ "album": {
+  "pl": "album",
+  "note": "album na naklejki (książka z kartkami)",
+  "en": "album",
+  "en_status": "approved",
+  "de": "Album",
+  "de_status": "approved",
+  "de_avoid": [
+   "Heft",
+   "Buch"
+  ],
+  "note_de": "Stickeralbum (zusammengeschrieben); Plural Alben",
+  "uk": "альбом",
+  "uk_status": "approved",
+  "note_uk": "альбом для наліпок",
+  "es": "álbum",
+  "es_status": "approved",
+  "es_avoid": [
+   "cuaderno",
+   "libro"
+  ],
+  "note_es": "álbum de stickers; l.mn. álbumes; akcent także w ÁLBUM",
+  "fr": "album",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "cahier",
+   "livre",
+   "classeur"
+  ],
+  "note_fr": "album d’autocollants ; pluriel albums",
+  "sv": "album",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "bok",
+   "häfte"
+  ],
+  "note_sv": "klistermärkesalbum (ihopskrivet); ett album, flera album",
+  "da": "album",
+  "da_status": "approved",
+  "da_avoid": [
+   "hæfte",
+   "bog"
+  ],
+  "note_da": "klistermærkealbum (i ét ord); et album, flere albummer/album",
+  "nb": "album",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "bok",
+   "perm",
+   "hefte"
+  ],
+  "note_nb": "klistremerkealbum; et album, flere album, albumet",
+  "fi": "albumi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kirja",
+   "vihko",
+   "kansio"
+  ],
+  "note_fi": "tarra-albumi (z łącznikiem: a-a); l.mn. albumit",
+  "cs": "album",
+  "cs_status": "approved",
+  "note_cs": "„album na samolepky”; nijakie: to album, v albu",
+  "lt": "albumas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "albumas lipdukų (szyk pl)"
+  ],
+  "note_lt": "„lipdukų albumas” – dopełniacz przed rzeczownikiem",
+  "sk": "album",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zošit",
+   "kniha"
+  ],
+  "note_sk": "album na nálepky; mn. č. albumy; v albume",
+  "nl": "album",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "boek",
+   "schrift",
+   "plakboek"
+  ],
+  "note_nl": "stickeralbum (aaneen); het album, albums",
+  "it": "album",
+  "it_status": "approved",
+  "it_avoid": [
+   "quaderno",
+   "libro",
+   "raccoglitore"
+  ],
+  "note_it": "«album delle figurine»; maschile, invariabile al plurale («3 album»)",
+  "pt": "álbum",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "caderneta",
+   "livro",
+   "caderno"
+  ],
+  "note_pt": "álbum de stickers; pl. álbuns",
+  "ja": "シール帳",
+  "ja_status": "pilot",
+  "ja_kana": "シールちょう",
+  "ja_avoid": [
+   "アルバム（jako termin）",
+   "ブック",
+   "台紙",
+   "コレクションブック"
+  ],
+  "note_ja": "książka na naklejki (シール帳 – popularne słowo dzieci); 帳 = 3. klasa; nazwy albumów z katalogu: 『…』 w zdaniu, sama nazwa bez cudzysłowu; licznik 冊 rzadko potrzebny (lepiej przebudować)"
+ },
+ "pack": {
+  "pl": "paczka / booster",
+  "note": "paczka losowych naklejek do otwarcia",
+  "en": "pack",
+  "en_status": "approved",
+  "de": "Päckchen",
+  "de_status": "approved",
+  "de_avoid": [
+   "Tüte",
+   "Booster",
+   "Paket",
+   "Sackerl"
+  ],
+  "note_de": "Stickerpäckchen; überall in DE/AT/CH verständlich; Tüte/Sackerl regional, Booster = Sammelkarten-Jargon",
+  "uk": "пакунок",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "пачка",
+   "пак",
+   "бустер",
+   "пакет"
+  ],
+  "note_uk": "пакунок наліпок; „Відкрий пакунок!”; pl „paczka” ≠ uk „пачка”",
+  "es": "sobre",
+  "es_status": "approved",
+  "es_avoid": [
+   "paquete",
+   "pack",
+   "booster",
+   "sobrecito"
+  ],
+  "note_es": "sobre de stickers (jak sobres de cromos/figuritas – ES i LA); „¡Abre tu sobre!”",
+  "fr": "pochette",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "paquet",
+   "booster",
+   "pack",
+   "sachet",
+   "colis"
+  ],
+  "note_fr": "comme les pochettes Panini ; « pochette d’autocollants », « Ouvre ta pochette ! » ; récompense de série, jamais achetée",
+  "sv": "paket",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "booster",
+   "påse",
+   "kuvert",
+   "låda"
+  ],
+  "note_sv": "ett paket, paketet; klistermärkespaket; fås för svit, köps aldrig för pengar",
+  "da": "pakke",
+  "da_status": "approved",
+  "da_avoid": [
+   "booster",
+   "pose",
+   "pakket"
+  ],
+  "note_da": "klistermærkepakke, bonuspakke; 'åbn pakken'",
+  "nb": "pakke",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "booster",
+   "pose",
+   "eske",
+   "pakk"
+  ],
+  "note_nb": "klistremerkepakke; «Åpne pakken din!»; belønning for rekke, aldri kjøpt",
+  "fi": "tarrapussi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "paketti",
+   "booster",
+   "pakkaus",
+   "pussukka",
+   "boosteri"
+  ],
+  "note_fi": "jak saszetki Panini („tarrapussi”); w kontekście tarr krótko „pussi”; „Avaa tarrapussi!”; nagroda za putki, nigdy kupowana",
+  "cs": "balíček",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "packa",
+   "balík",
+   "booster",
+   "paczka"
+  ],
+  "note_cs": "„balíček samolepek”; „packa” = łapa (fałszywy przyjaciel), „balík” = przesyłka",
+  "lt": "pakelis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "paketas",
+   "pakas",
+   "pačka",
+   "busteris"
+  ],
+  "note_lt": "„lipdukų pakelis” (jak Panini lt); „Atidaryk pakelį!”; pakeliai to nagroda za serię, nie zakup",
+  "sk": "balíček",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "balík (= poštová zásielka)",
+   "booster",
+   "pačka (neexistuje)",
+   "vrecko"
+  ],
+  "note_sk": "balíček nálepiek na otvorenie; „Otvor balíček!“; je to odmena za sériu, nie nákup",
+  "nl": "pakje",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "booster",
+   "zakje",
+   "pakket",
+   "doos"
+  ],
+  "note_nl": "het pakje, pakjes (zoals Panini in NL en BE); stickerpakje; krijg je voor een reeks, nooit te koop voor geld",
+  "it": "bustina",
+  "it_status": "approved",
+  "it_avoid": [
+   "pacchetto",
+   "pacco",
+   "busta",
+   "booster",
+   "confezione",
+   "bustinella"
+  ],
+  "note_it": "come le bustine Panini: «bustina di figurine», «Apri la bustina!»; premio per la serie, mai comprata con soldi",
+  "pt": "pacote",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "saqueta",
+   "pacotinho",
+   "embalagem",
+   "booster",
+   "pack"
+  ],
+  "note_pt": "pacote de stickers; „Vamos abrir o pacote!”; pacotes ganham-se com a sequência, não se compram",
+  "ja": "パック",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "ガチャ",
+   "ガチャガチャ",
+   "くじ",
+   "ブースター",
+   "福袋",
+   "袋"
+  ],
+  "note_ja": "paczka losowych naklejek jak パック kart kolekcjonerskich; pełniej 「シールパック」; 「パックを あける！」 (text: 「パックをあける！」 / 「パックを開ける」 rodzic); nagroda za serię, nigdy za pieniądze; licznik {count}個 / {count}こ; NIGDY ガチャ (skojarzenie z płatnym losowaniem)"
+ },
+ "piggy_bank": {
+  "pl": "skarbonka",
+  "note": "oszczędzanie punktów na cel; rozbija się na końcu",
+  "en": "piggy bank",
+  "en_status": "approved",
+  "de": "Sparschwein",
+  "de_status": "approved",
+  "de_avoid": [
+   "Spardose",
+   "Sparkonto"
+  ],
+  "note_de": "am Ende 'knacken' oder 'öffnen', nicht 'schlachten'",
+  "uk": "скарбничка",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "копилка",
+   "копілка"
+  ],
+  "note_uk": "„покласти у скарбничку”, „розбити скарбничку”",
+  "es": "alcancía",
+  "es_status": "approved",
+  "es_avoid": [
+   "hucha",
+   "chanchito",
+   "cochinito",
+   "marranito",
+   "cerdito",
+   "cuenta de ahorro"
+  ],
+  "note_es": "neutralne (hucha = ES, reszta regionalne LA); „guardar en la alcancía”; na końcu „romper/abrir la alcancía”",
+  "fr": "tirelire",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "cochon",
+   "caisse",
+   "compte épargne"
+  ],
+  "note_fr": "« mettre dans la tirelire », à la fin « casser la tirelire » (expression naturelle) ou « ouvrir »",
+  "sv": "spargris",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "sparbössa",
+   "kassaskrin"
+  ],
+  "note_sv": "spara poäng mot ett mål; ”öppna spargrisen”, ”ta ut” poäng; ”slå sönder” bara i lekfull ton",
+  "da": "sparegris",
+  "da_status": "approved",
+  "da_avoid": [
+   "sparebøsse",
+   "sparekonto",
+   "opsparing"
+  ],
+  "note_da": "'læg i sparegrisen'; til sidst 'tøm sparegrisen' eller 'åbn sparegrisen', ikke 'knus'",
+  "nb": "sparegris",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "sparebøsse",
+   "sparekonto",
+   "bank"
+  ],
+  "note_nb": "«legge i sparegrisen»; til slutt «tømme/åpne sparegrisen» («knuse» bare i lek)",
+  "fi": "säästöpossu",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "säästölipas",
+   "lipas",
+   "säästötili",
+   "possu (samo, poza tekstem dziecka)"
+  ],
+  "note_fi": "„laita säästöpossuun”, na końcu „rikkoa säästöpossu” (naturalny idiom) albo „avata”",
+  "cs": "pokladnička",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "kasička",
+   "prasátko",
+   "skarbonka"
+  ],
+  "note_cs": "ogólnoczeskie; „rozbít pokladničku”; „prasátko”/„kasička” potoczne/regionalne",
+  "lt": "taupyklė",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "kopilka",
+   "kiaulė (sama)"
+  ],
+  "note_lt": "„įdėti į taupyklę”, „sudaužyti taupyklę” / łagodniej „atidaryti taupyklę”",
+  "sk": "pokladnička",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "kasička (čeština)",
+   "prasiatko (ako termín)",
+   "šporkasa",
+   "skarbonka (pl)"
+  ],
+  "note_sk": "sporenie bodov na cieľ; na konci „rozbiť pokladničku“ (hravo) alebo „otvoriť pokladničku“",
+  "nl": "spaarvarken",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "spaarpot (als hoofdterm)",
+   "spaarrekening",
+   "kluis"
+  ],
+  "note_nl": "punten sparen voor een doel; ‘sparen voor …’, punten ‘opnemen’; ‘spaarvarken openen’, ‘kapotslaan’ alleen speels",
+  "it": "salvadanaio",
+  "it_status": "approved",
+  "it_avoid": [
+   "porcellino (da solo)",
+   "conto risparmio",
+   "cassa",
+   "cassaforte",
+   "salvadanaietto"
+  ],
+  "note_it": "«mettere nel salvadanaio»; alla fine «rompere il salvadanaio» (idioma naturale, tono di gioco) oppure «aprire il salvadanaio»",
+  "pt": "cofrinho",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "mealheiro",
+   "porquinho",
+   "poupança (como termo)",
+   "conta poupança"
+  ],
+  "note_pt": "neutro (mealheiro = só PT); „guardar no cofrinho”; no fim „abrir o cofrinho” (também „quebrar” em tom de brincadeira)",
+  "ja": "貯金箱",
+  "ja_status": "pilot",
+  "ja_kana": "ちょきんばこ",
+  "ja_avoid": [
+   "ブタの貯金箱",
+   "豚",
+   "ちょ金箱（交ぜ書き）",
+   "金庫",
+   "バンク"
+  ],
+  "note_ja": "oszczędzanie punktów na cel (wszystkie kanji z 教育漢字: 貯5, 金1, 箱3); rozbicie na końcu: 「貯金箱をわる」 / kana 「ちょきんばこを わる」 (割る = 6. klasa, ale czasownik prościej kaną: 「わる」 w obu wariantach); 「ポイントを入れる」/「出す」"
+ },
+ "reward": {
+  "pl": "nagroda",
+  "note": "nagroda ustalona przez rodzinę, kupowana za punkty",
+  "en": "reward",
+  "en_status": "approved",
+  "de": "Belohnung",
+  "de_status": "approved",
+  "de_avoid": [
+   "Preis",
+   "Prämie (außer Platznot)",
+   "Gewinn"
+  ],
+  "note_de": "Plural Belohnungen (11 Zeichen – Tab max 10 prüfen)",
+  "uk": "нагорода",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "винагорода",
+   "приз (jako termin)"
+  ],
+  "note_uk": "винагорода = wynagrodzenie (pieniądze)",
+  "es": "premio",
+  "es_status": "approved",
+  "es_avoid": [
+   "recompensa (jako termin – za długie na zakładkę)",
+   "galardón",
+   "regalo (jako termin)",
+   "remuneración"
+  ],
+  "note_es": "zakładka „Premios” (7, max 10); premio ustalany przez rodzinę, kupowany za punkty",
+  "fr": "récompense",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "prix (ambigu : prix = cena)",
+   "cadeau (sauf onglet)",
+   "lot",
+   "gain"
+  ],
+  "note_fr": "récompense choisie par la famille, payée en points ; « Récompenses » = 11 car. → onglet (max 10) « Cadeaux »",
+  "sv": "belöning",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "pris",
+   "premie",
+   "present"
+  ],
+  "note_sv": "belöningar som familjen bestämmer, köps för poäng; flik: Belöningar (10)",
+  "da": "belønning",
+  "da_status": "approved",
+  "da_avoid": [
+   "præmie (som hovedbegreb)",
+   "gave",
+   "pris"
+  ],
+  "note_da": "aftalt i familien, købes for point; fanen (max 10) hedder dog 'Præmier'",
+  "nb": "premie",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "belønning (som hovedterm)",
+   "gave",
+   "pris",
+   "bonus"
+  ],
+  "note_nb": "familiens egne premier, kjøpt for poeng; fane «Premier» (7)",
+  "fi": "palkinto",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "palkka",
+   "palkkio",
+   "lahja (jako termin)",
+   "voitto",
+   "palkinnokas"
+  ],
+  "note_fi": "palkka = pensja, palkkio = wynagrodzenie (pieniądze); zakładka „Palkinnot” (9 ≤ 10)",
+  "cs": "odměna",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "náhrada",
+   "cena"
+  ],
+  "note_cs": "zakładka „Odměny”; „náhrada” = odszkodowanie (fałszywy przyjaciel)",
+  "lt": "prizas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "atlygis",
+   "atlyginimas",
+   "premija"
+  ],
+  "note_lt": "zakładka i nagłówek „Prizai”; w dłuższych/prawnych tekstach dopuszczalne „apdovanojimas”; atlygis = wynagrodzenie (pieniądze)",
+  "sk": "odmena",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "náhrada (= odškodnenie, pl nagroda!)",
+   "cena (= výhra v súťaži)",
+   "prémia"
+  ],
+  "note_sk": "odmena dohodnutá v rodine, za body; záložka „Odmeny“ (6)",
+  "nl": "beloning",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "prijs",
+   "premie",
+   "cadeau",
+   "traktatie"
+  ],
+  "note_nl": "beloningen die het gezin zelf kiest, te koop voor punten; tab: Beloningen (10)",
+  "it": "premio",
+  "it_status": "approved",
+  "it_avoid": [
+   "ricompensa (come termine – più lungo e solenne)",
+   "regalo (come termine)",
+   "compenso",
+   "retribuzione",
+   "paghetta",
+   "gratifica"
+  ],
+  "note_it": "premio deciso in famiglia, si prende con i punti; plurale premi; scheda «Premi» (5); paghetta = soldi veri",
+  "pt": "recompensa",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "prémio",
+   "prêmio",
+   "presente (como termo)",
+   "prenda",
+   "galardão"
+  ],
+  "note_pt": "termo e títulos „Recompensas”; separador (max 10) = „Mimos” (Recompensas 11 car.; prémio/prêmio com acento diferente); comprada com pontos",
+  "ja": "ごほうび",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "ご褒美",
+   "報酬",
+   "賞品",
+   "リワード",
+   "景品",
+   "プレゼント（jako termin）"
+  ],
+  "note_ja": "zawsze kaną – także u rodzica (褒 poza 教育漢字 i sztywne w kanji); nagroda ustalona przez rodzinę, „kupowana” za punkty: 「ごほうびと交換」/ kana 「ごほうびと こうかん」; licznik {count}個 / {count}こ"
+ },
+ "shop": {
+  "pl": "sklep / sklepik",
+  "note": "wymiana punktów na nagrody i naklejki; bez prawdziwych pieniędzy",
+  "en": "shop",
+  "en_status": "approved",
+  "de": "Shop",
+  "de_status": "approved",
+  "de_avoid": [
+   "Laden",
+   "Geschäft",
+   "Kaufladen",
+   "Store",
+   "Lädchen"
+  ],
+  "note_de": "nur Punkte, nie echtes Geld",
+  "uk": "крамниця",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "лавка",
+   "магазинчик",
+   "шоп"
+  ],
+  "note_uk": "zakładka „Крамниця” (9 zn.); bez prawdziwych pieniędzy",
+  "es": "tienda",
+  "es_status": "approved",
+  "es_avoid": [
+   "tiendita",
+   "almacén",
+   "bodega",
+   "store",
+   "shop"
+  ],
+  "note_es": "zakładka „Tienda”; tylko za punkty, nigdy za prawdziwe pieniądze",
+  "fr": "boutique",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "magasin",
+   "commerce",
+   "store",
+   "shop",
+   "petite boutique"
+  ],
+  "note_fr": "onglet « Boutique » (8) ; uniquement des points, jamais de vrai argent",
+  "sv": "butik",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "affär",
+   "lilla butiken",
+   "kiosk"
+  ],
+  "note_sv": "byt poäng mot belöningar och klistermärken; aldrig riktiga pengar",
+  "da": "butik",
+  "da_status": "approved",
+  "da_avoid": [
+   "shop",
+   "forretning",
+   "købmand"
+  ],
+  "note_da": "veksle point til belønninger og klistermærker; aldrig rigtige penge; 'vælg', ikke 'køb' hvor muligt",
+  "nb": "butikk",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "sjappe",
+   "kiosk",
+   "handel",
+   "shop"
+  ],
+  "note_nb": "bytte poeng mot premier og klistremerker; aldri ekte penger; «velge», ikke «kjøpe» i butikktekster der mulig",
+  "fi": "kauppa",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "puoti",
+   "kauppanen",
+   "shoppi",
+   "myymälä",
+   "kioski"
+  ],
+  "note_fi": "zakładka „Kauppa” (6); tylko za punkty, nigdy za prawdziwe pieniądze",
+  "cs": "obchod",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "sklep",
+   "obchůdek",
+   "krámek"
+  ],
+  "note_cs": "„sklep” = piwnica! zawsze „za body, nikdy za peníze”",
+  "lt": "parduotuvė",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "magazinas",
+   "šopas",
+   "krautuvėlė",
+   "parduotuvėlė"
+  ],
+  "note_lt": "zakładka „Parduotuvė” (10 zn. = max); zawsze za taškai, nigdy za pieniądze („pirkti už taškus” OK u dziecka, w sklepie „iškeisti į taškus”)",
+  "sk": "obchod",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "sklep (sk = pivnica!)",
+   "obchodík",
+   "predajňa",
+   "e-shop"
+  ],
+  "note_sk": "výmena bodov za odmeny a nálepky; nikdy za skutočné peniaze; záložka „Obchod“; v obchode sa „vymieňa za body“, nie „kupuje“ (v detskom texte „kúpiť za body“ je OK)",
+  "nl": "winkel",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "winkeltje",
+   "shop",
+   "markt",
+   "kiosk"
+  ],
+  "note_nl": "punten inruilen voor beloningen en stickers; nooit echt geld",
+  "it": "negozio",
+  "it_status": "approved",
+  "it_avoid": [
+   "shop",
+   "store",
+   "negozietto",
+   "bottega",
+   "emporio",
+   "market"
+  ],
+  "note_it": "scheda «Negozio» (7); solo punti, mai soldi veri; nei testi negozio «scegliere / prendere con i punti», «comprare con i punti» OK nei testi bambino",
+  "pt": "loja",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "lojinha",
+   "store",
+   "shop",
+   "mercado"
+  ],
+  "note_pt": "separador „Loja”; só com pontos, nunca com dinheiro de verdade",
+  "ja": "ショップ",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "ストア（= sklep z aplikacjami）",
+   "売店",
+   "お店（jako zakładka）",
+   "マーケット",
+   "購入（w tekstach dziecka）"
+  ],
+  "note_ja": "wymiana punktów na nagrody i naklejki, bez prawdziwych pieniędzy; zakładka 「ショップ」 (W=4); czasownik dla dziecka 「交換する」/「こうかんする」 albo 「ゲット」, nie 「買う」 tam, gdzie mogłoby sugerować pieniądze (w sklepie Google: „ポイントで交換、お金は使いません”)"
+ },
+ "streak": {
+  "pl": "seria",
+  "note": "dni z rzędu z wykonanymi zadaniami",
+  "en": "streak",
+  "en_status": "approved",
+  "de": "Serie",
+  "de_status": "approved",
+  "de_avoid": [
+   "Streak",
+   "Strähne",
+   "Wiederholung"
+  ],
+  "note_de": "Tage in Folge; wie Duolingo DE ('Serie', 'Serienschutz'); NICHT für schedule",
+  "uk": "серія",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "стрік",
+   "стрик",
+   "підряд"
+  ],
+  "note_uk": "„серія 7 днів поспіль”; nigdy dla powtarzania zadania (schedule)",
+  "es": "racha",
+  "es_status": "approved",
+  "es_avoid": [
+   "serie",
+   "streak",
+   "seguidilla"
+  ],
+  "note_es": "dni z rzędu, jak Duolingo ES („racha de 7 días”); NIGDY dla schedule",
+  "fr": "série",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "streak",
+   "suite",
+   "répétition",
+   "enchaînement"
+  ],
+  "note_fr": "jours d’affilée, comme Duolingo FR (« série de 7 jours », « 7 jours d’affilée ») ; JAMAIS pour schedule",
+  "sv": "svit",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "serie",
+   "streak",
+   "rad (ensamt)"
+  ],
+  "note_sv": "dagar i rad med klarade uppdrag; i barntexter gärna med ”dagar i rad” (”Din svit: 7 dagar i rad!”); INTE schedule",
+  "da": "serie",
+  "da_status": "approved",
+  "da_avoid": [
+   "streak",
+   "stime",
+   "stribe",
+   "gentagelse"
+  ],
+  "note_da": "dage i træk: 'en serie på 7 dage', '7 dage i træk'; ALDRIG for schedule",
+  "nb": "rekke",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "serie",
+   "streak",
+   "strike",
+   "stripe"
+  ],
+  "note_nb": "dager på rad; «7 dager på rad», «rekken din»; IKKE schedule",
+  "fi": "putki",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "streak",
+   "sarja",
+   "jakso",
+   "peräkkäisyys"
+  ],
+  "note_fi": "dni z rzędu: „7 päivän putki”, „putki katkesi”, „päivää putkeen”; NIGDY dla schedule",
+  "cs": "série",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "řada (jako termin)",
+   "opakování"
+  ],
+  "note_cs": "dni z rzędu: „7 dní v řadě”, „tvoje série”; NIGDY dla powtarzania (schedule)",
+  "lt": "serija",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "streakas",
+   "ruožas",
+   "kartojimas (to schedule)"
+  ],
+  "note_lt": "„7 dienų serija”, „7 dienos iš eilės”; nigdy dla powtarzania zadania",
+  "sk": "séria",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "pruh",
+   "streak",
+   "reťaz"
+  ],
+  "note_sk": "dni za sebou so splnenými úlohami: „séria 7 dní za sebou“; NIKDY pre opakovanie úlohy",
+  "nl": "reeks",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "serie",
+   "streak",
+   "herhaling (= schedule)"
+  ],
+  "note_nl": "dagen op rij (zoals Duolingo nl ‘je reeks’); bij kinderen met ‘dagen op rij’: ‘Je reeks: 7 dagen op rij!’",
+  "it": "serie",
+  "it_status": "approved",
+  "it_avoid": [
+   "streak",
+   "striscia",
+   "sequenza",
+   "ripetizione (= schedule)"
+  ],
+  "note_it": "giorni di fila, come Duolingo IT: «una serie di 7 giorni», «7 giorni di fila», «la tua serie»; femminile invariabile; MAI per schedule",
+  "pt": "sequência",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "série",
+   "streak",
+   "ofensiva",
+   "combo"
+  ],
+  "note_pt": "dias seguidos („sequência de 7 dias”, „7 dias seguidos”); NUNCA para schedule",
+  "ja": "連続記録",
+  "ja_status": "pilot",
+  "ja_kana": "れんぞく きろく",
+  "ja_avoid": [
+   "ストリーク",
+   "コンボ",
+   "繰り返し（= schedule）",
+   "シリーズ"
+  ],
+  "note_ja": "dni z rzędu, jak Duolingo JP: pełnie 「連続記録」, krótko 「{count}日連続」 (kana 「{count}日 れんぞく」 – 日 zostaje kanji po liczbie); 連4, 続4, 記2, 録4; NIGDY dla schedule"
+ },
+ "bonus": {
+  "pl": "bonus / premia",
+  "en": "bonus",
+  "en_status": "approved",
+  "de": "Bonus",
+  "de_status": "approved",
+  "de_avoid": [
+   "Prämie",
+   "Extra"
+  ],
+  "note_de": "Plural Boni vermeiden – 'Bonuspunkte' o. Ä.",
+  "uk": "бонус",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "премія"
+  ],
+  "note_uk": "премія = premia pracownicza",
+  "es": "puntos extra",
+  "es_status": "approved",
+  "es_avoid": [
+   "bono",
+   "prima",
+   "premio (= reward)"
+  ],
+  "note_es": "„+{points} pts extra”; „bonus” dopuszczalne w ciasnym chipie; bono = kupon, prima = premia pracownicza / kuzynka",
+  "fr": "bonus",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "prime",
+   "extra",
+   "supplément"
+  ],
+  "note_fr": "invariable (« des bonus », « +5 pts de bonus ») ; prime = prime salariale",
+  "sv": "bonus",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "premie"
+  ],
+  "note_sv": "en bonus, bonusen, bonusar",
+  "da": "bonus",
+  "da_status": "approved",
+  "da_avoid": [
+   "præmie"
+  ],
+  "note_da": "en bonus, bonusser; 'bonuspoint'",
+  "nb": "bonus",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "premie (= reward)",
+   "ekstra (som substantiv)"
+  ],
+  "note_nb": "bonusen, bonuser; «bonuspoeng»",
+  "fi": "bonus",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "palkkio",
+   "lisäpalkkio",
+   "ekstra"
+  ],
+  "note_fi": "bonus, bonukset; „+5 bonuspistettä”; złożenia razem: bonuspisteet",
+  "cs": "bonus",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "prémie"
+  ],
+  "note_cs": "„bonusové body”, „bonus za sérii”",
+  "lt": "papildomi taškai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "bonusas",
+   "premija (= premia pracownicza, pieniądze)"
+  ],
+  "note_lt": "jako rzeczownik bez „taškai”: „priedas”; „+5 papildomi taškai”",
+  "sk": "bonus",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "prémia (= mzdová)",
+   "premia (pl)"
+  ],
+  "note_sk": "mn. č. bonusy",
+  "nl": "bonus",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "premie",
+   "extraatje"
+  ],
+  "note_nl": "de bonus, bonussen; ‘+{points} pt bonus’",
+  "it": "bonus",
+  "it_status": "approved",
+  "it_avoid": [
+   "premio (= reward)",
+   "gratifica",
+   "extra (come sostantivo)",
+   "premio produzione"
+  ],
+  "note_it": "maschile invariabile: «un bonus», «i bonus», «+5 punti bonus»",
+  "pt": "extra",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "bónus",
+   "bônus",
+   "bonificação",
+   "prémio (= reward)",
+   "gratificação"
+  ],
+  "note_pt": "substantivo: „um extra de {points} pts”, chip „+{points} pts extra”; bónus/bônus com acento diferente em PT e BR",
+  "ja": "ボーナス",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "特典",
+   "おまけ（jako termin）",
+   "プレミアム"
+  ],
+  "note_ja": "「ボーナス +{points}ポイント」; rodzic: 「ボーナスを あげる」 → text 「ボーナスをあげる」"
+ },
+ "theme": {
+  "pl": "motyw",
+  "note": "wygląd aplikacji (25 do wyboru)",
+  "en": "theme",
+  "en_status": "approved",
+  "de": "Design",
+  "de_status": "approved",
+  "de_avoid": [
+   "Motiv",
+   "Thema",
+   "Theme",
+   "Skin"
+  ],
+  "note_de": "wie Android DE ('Dunkles Design'); 25 Designs",
+  "uk": "тема",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "мотив",
+   "скін"
+  ],
+  "note_uk": "тема оформлення; 25 тем",
+  "es": "tema",
+  "es_status": "approved",
+  "es_avoid": [
+   "motivo",
+   "skin",
+   "aspecto (jako termin)"
+  ],
+  "note_es": "jak Android es („Tema oscuro”); 25 temas",
+  "fr": "thème",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "motif",
+   "skin",
+   "apparence (comme terme)"
+  ],
+  "note_fr": "comme Android FR (« Thème sombre ») ; 25 thèmes",
+  "sv": "tema",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "motiv",
+   "skal",
+   "design"
+  ],
+  "note_sv": "appens utseende (25 att välja); ett tema, teman; ”Mörkt tema” som i Android",
+  "da": "tema",
+  "da_status": "approved",
+  "da_avoid": [
+   "motiv",
+   "design",
+   "skin"
+  ],
+  "note_da": "et tema; som Android DA ('Mørkt tema'); 25 temaer",
+  "nb": "tema",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "motiv",
+   "utseende",
+   "skin",
+   "drakt"
+  ],
+  "note_nb": "som Android nb («Mørkt tema»); et tema, flere temaer",
+  "fi": "teema",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "motiivi",
+   "skini",
+   "nahka",
+   "ulkoasu (jako termin)"
+  ],
+  "note_fi": "jak Android FI („Tumma teema”); 25 teemaa",
+  "cs": "motiv",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "téma",
+   "vzhled (jako termin)"
+  ],
+  "note_cs": "jak Android cs („Tmavý motiv”); „téma” = temat rozmowy",
+  "lt": "tema",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "motyvas",
+   "stilius"
+  ],
+  "note_lt": "jak Android lt („Tamsioji tema”); 25 temos → „25 temos” (few)",
+  "sk": "motív",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "téma (ako termín)",
+   "skin",
+   "vzhľad (ako termín)"
+  ],
+  "note_sk": "ako Android sk („Tmavý motív“); v sk to NIE JE kalka; 25 motívov; nadpis obrazovky môže byť „Vzhľad aplikácie“",
+  "nl": "thema",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "motief",
+   "skin",
+   "stijl"
+  ],
+  "note_nl": "uiterlijk van de app (25 keuzes); het thema, thema’s; ‘Donker thema’ zoals Android",
+  "it": "tema",
+  "it_status": "approved",
+  "it_avoid": [
+   "motivo",
+   "skin",
+   "aspetto (come termine)",
+   "stile",
+   "argomento"
+  ],
+  "note_it": "come Android IT («Tema scuro»); maschile: il tema, i temi; «25 temi»",
+  "pt": "tema",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "motivo",
+   "skin",
+   "visual (como termo)"
+  ],
+  "note_pt": "como Android („Tema escuro”); 25 temas",
+  "ja": "テーマ",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "着せかえ",
+   "スキン",
+   "デザイン（jako termin）",
+   "モチーフ"
+  ],
+  "note_ja": "wygląd aplikacji, jak Android JP 「テーマ」; 「25種類のテーマ」 (rodzic) / dziecko 「テーマを えらぼう」"
+ },
+ "avatar": {
+  "pl": "awatar",
+  "en": "avatar",
+  "en_status": "approved",
+  "de": "Avatar",
+  "de_status": "approved",
+  "de_avoid": [
+   "Profilbild (außer im Sinne Foto)"
+  ],
+  "note_de": "der Avatar",
+  "uk": "аватар",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "аватарка (w tekstach formalnych)"
+  ],
+  "note_uk": "rodzaj męski: звичайний/рідкісний аватар",
+  "es": "avatar",
+  "es_status": "approved",
+  "es_avoid": [
+   "foto de perfil (poza sensem zdjęcia)",
+   "ávatar"
+  ],
+  "note_es": "rodzaj męski: avatar común/raro",
+  "fr": "avatar",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "photo de profil (sauf vraie photo)",
+   "personnage"
+  ],
+  "note_fr": "l’avatar (masc.) : avatar commun / rare / légendaire",
+  "sv": "avatar",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "profilbild (om figuren)",
+   "gubbe"
+  ],
+  "note_sv": "en avatar, avatarer",
+  "da": "avatar",
+  "da_status": "approved",
+  "da_avoid": [
+   "profilbillede (medmindre det er et foto)"
+  ],
+  "note_da": "en avatar, avatarer",
+  "nb": "avatar",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "profilbilde (bare om bilde)",
+   "figur"
+  ],
+  "note_nb": "avataren, avatarer",
+  "fi": "avatar",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "profiilikuva (poza prawdziwym zdjęciem)",
+   "avataari"
+  ],
+  "note_fi": "avatar, avatarit, avataria; w tekście dziecka dopuszczalne „hahmo”, gdy zdanie tego wymaga",
+  "cs": "avatar",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "profilovka"
+  ],
+  "note_cs": "m., l.mn. avatary",
+  "lt": "avataras",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "avatarka"
+  ],
+  "note_lt": "r. męski: paprastas/retas avataras",
+  "sk": "avatar",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "avatár",
+   "awatar (pl)",
+   "obrázok profilu"
+  ],
+  "note_sk": "mn. č. avatary",
+  "nl": "avatar",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "profielfoto",
+   "poppetje"
+  ],
+  "note_nl": "de avatar, avatars",
+  "it": "avatar",
+  "it_status": "approved",
+  "it_avoid": [
+   "immagine del profilo (salvo foto vera)",
+   "personaggio",
+   "avatara"
+  ],
+  "note_it": "maschile invariabile: «un avatar comune / raro / leggendario», «2 avatar»",
+  "pt": "avatar",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "foto de perfil (fora do sentido de foto)"
+  ],
+  "note_pt": "masculino: avatar comum/raro",
+  "ja": "アバター",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "キャラ（jako termin）",
+   "アイコン（= ikona zadania）",
+   "プロフィール画像"
+  ],
+  "note_ja": "licznik {count}個 / {count}こ; 「アバターを かえる」"
+ },
+ "frame": {
+  "pl": "ramka",
+  "note": "ozdobna ramka wokół awatara",
+  "en": "frame",
+  "en_status": "approved",
+  "de": "Rahmen",
+  "de_status": "approved",
+  "de_avoid": [
+   "Umrandung",
+   "Bilderrahmen"
+  ],
+  "note_de": "Avatar-Rahmen",
+  "uk": "рамка",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "обрамлення"
+  ],
+  "note_uk": "рамка для аватара; rodzaj żeński",
+  "es": "marco",
+  "es_status": "approved",
+  "es_avoid": [
+   "borde",
+   "orla"
+  ],
+  "note_es": "marco del avatar; rodzaj męski",
+  "fr": "cadre",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "bordure",
+   "contour",
+   "encadrement"
+  ],
+  "note_fr": "cadre d’avatar (masc.)",
+  "sv": "ram",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "kant",
+   "bård"
+  ],
+  "note_sv": "dekorativ ram runt avataren; en ram, ramar; i katalogen prefix ”Ram: …”",
+  "da": "ramme",
+  "da_status": "approved",
+  "da_avoid": [
+   "kant",
+   "indfatning"
+  ],
+  "note_da": "en ramme om avataren; i kataloget præfiks 'Ramme: '",
+  "nb": "ramme",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "kant",
+   "border"
+  ],
+  "note_nb": "pyntet ramme rundt avataren; i katalog «Ramme: …»",
+  "fi": "kehys",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "reunus",
+   "raami",
+   "taulunkehys"
+  ],
+  "note_fi": "avatarin kehys; l.mn. kehykset, partitivus kehyksiä",
+  "cs": "rámeček",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "rám",
+   "okraj"
+  ],
+  "note_cs": "m.; ozdobny rámeček kolem avataru",
+  "lt": "rėmelis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "ramka",
+   "ramkė",
+   "rėmas (za duże – rama obrazu)"
+  ],
+  "note_lt": "„avataro rėmelis”; r. męski",
+  "sk": "rámček",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "rám",
+   "ramka (pl)",
+   "okraj"
+  ],
+  "note_sk": "ozdobný rámček okolo avatara; mn. č. rámčeky",
+  "nl": "rand",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "lijst (NL)",
+   "kader (BE)",
+   "frame"
+  ],
+  "note_nl": "versierde rand om de avatar; ‘lijst’ en ‘kader’ verschillen NL/BE, ‘rand’ is gedeeld; in de catalogus ‘Rand: …’",
+  "it": "cornice",
+  "it_status": "approved",
+  "it_avoid": [
+   "bordo",
+   "riquadro",
+   "telaio",
+   "frame"
+  ],
+  "note_it": "cornice dell’avatar; femminile: la cornice, le cornici; nel catalogo prefisso «Cornice: » (max 28)",
+  "pt": "moldura",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "borda",
+   "contorno",
+   "quadro"
+  ],
+  "note_pt": "moldura do avatar; FEMININO: „moldura rara”, „moldura lendária”",
+  "ja": "フレーム",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "枠",
+   "わく",
+   "額縁",
+   "ふち"
+  ],
+  "note_ja": "ozdobna ramka wokół awatara (枠 poza 教育漢字 → フレーム); nazwy w katalogu z prefiksem 「フレーム：…」 (dwukropek pełnej szerokości)"
+ },
+ "rarity_common": {
+  "pl": "zwykła",
+  "en": "common",
+  "en_status": "approved",
+  "de": "gewöhnlich",
+  "de_status": "approved",
+  "de_avoid": [
+   "normal",
+   "häufig",
+   "standard"
+  ],
+  "note_de": "wie in Spielen: gewöhnlich / selten / legendär; Adjektiv an Genus anpassen (gewöhnlicher Sticker)",
+  "uk": "звичайна",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "проста",
+   "звичайненька"
+  ],
+  "note_uk": "zgodność rodzaju z rzeczownikiem (звичайний аватар)",
+  "es": "común",
+  "es_status": "approved",
+  "es_avoid": [
+   "normal",
+   "básico",
+   "corriente"
+  ],
+  "note_es": "jak w grach: común / raro / legendario; sticker, avatar, marco są męskie: „sticker común”, l.mn. „comunes”",
+  "fr": "commun",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "ordinaire",
+   "normal",
+   "banal",
+   "standard"
+  ],
+  "note_fr": "comme dans les jeux : commun / rare / légendaire ; accord : autocollant commun, pochette commune ; adjectif APRÈS le nom",
+  "sv": "vanlig",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "vardaglig",
+   "simpel"
+  ],
+  "note_sv": "kongruens: vanligt klistermärke, vanliga",
+  "da": "almindelig",
+  "da_status": "approved",
+  "da_avoid": [
+   "normal",
+   "simpel",
+   "vanlig"
+  ],
+  "note_da": "bøjes: 'almindeligt' ved intetkøn (klistermærke)",
+  "nb": "vanlig",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "alminnelig",
+   "vanlige (feil kjønn)"
+  ],
+  "note_nb": "vanlig/vanlig/vanlige – bøyes etter substantivet",
+  "fi": "tavallinen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "normaali",
+   "yleinen",
+   "perus"
+  ],
+  "note_fi": "jak w grach: tavallinen / harvinainen / legendaarinen; bez rodzaju, tylko przypadek i liczba („tavallisia tarroja”)",
+  "cs": "běžná",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "zvyklá",
+   "obyčejná"
+  ],
+  "note_cs": "zgoda rodzaju: samolepka běžná, avatar/rámeček běžný; „zvyklá” = przyzwyczajona",
+  "lt": "paprastas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "dažnas",
+   "eilinis"
+  ],
+  "note_lt": "zgodność rodzaju: paprastas lipdukas/avataras/rėmelis (m.), paprasta užduotis (ż.)",
+  "sk": "bežná",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "obyčajná",
+   "zwykła (pl)",
+   "normálna"
+  ],
+  "note_sk": "zhoda v rode: nálepka bežná (ž.), avatar bežný (m.), rámček bežný (m.)",
+  "nl": "gewoon",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "normaal",
+   "standaard",
+   "algemeen"
+  ],
+  "note_nl": "chip: Gewoon; verbogen: een gewone sticker, een gewoon pakje",
+  "it": "comune",
+  "it_status": "approved",
+  "it_avoid": [
+   "normale",
+   "ordinario",
+   "base",
+   "semplice"
+  ],
+  "note_it": "come nei giochi: comune / raro / leggendario; aggettivo DOPO il nome; «comune» invariabile per genere, plurale «comuni»",
+  "pt": "comum",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "normal",
+   "básico",
+   "vulgar"
+  ],
+  "note_pt": "como nos jogos: comum / raro / lendário; concorda: „sticker comum”, pl. „comuns”",
+  "ja": "ノーマル",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "ふつう",
+   "普通",
+   "コモン",
+   "N（samo）"
+  ],
+  "note_ja": "konwencja japońskich gier: ノーマル／レア／レジェンド; bez kanji (普 poza 教育漢字), bez rodzaju; chip i cena tak samo"
+ },
+ "rarity_rare": {
+  "pl": "rzadka",
+  "en": "rare",
+  "en_status": "approved",
+  "de": "selten",
+  "de_status": "approved",
+  "de_avoid": [
+   "rar"
+  ],
+  "note_de": "seltener Sticker",
+  "uk": "рідкісна",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "рідка"
+  ],
+  "note_uk": "рідкий = płynny/rzadki w sensie gęstości; zgodność rodzaju",
+  "es": "raro",
+  "es_status": "approved",
+  "es_avoid": [
+   "escaso",
+   "poco común (jako etykieta)"
+  ],
+  "note_es": "„sticker raro”, „avatar raro”; zgodność rodzaju/liczby",
+  "fr": "rare",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "peu commun"
+  ],
+  "note_fr": "autocollant rare (après le nom ; « un rare autocollant » = un des rares)",
+  "sv": "sällsynt",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "ovanlig",
+   "rar"
+  ],
+  "note_sv": "sällsynt klistermärke, sällsynta",
+  "da": "sjælden",
+  "da_status": "approved",
+  "da_avoid": [
+   "rar"
+  ],
+  "note_da": "bøjes: 'sjældent' ved intetkøn; 'sjældne' i flertal",
+  "nb": "sjelden",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "rar (= merkelig!)",
+   "uvanlig"
+  ],
+  "note_nb": "sjelden/sjeldent/sjeldne",
+  "fi": "harvinainen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "harva",
+   "epätavallinen"
+  ],
+  "note_fi": "„harvinainen tarra”, „harvinaisia tarroja”",
+  "cs": "vzácná",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "řídká"
+  ],
+  "note_cs": "zgoda rodzaju: vzácná/vzácný; „řídká” = rozwodniona (fałszywy przyjaciel)",
+  "lt": "retas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "retenybė (jako przymiotnik)"
+  ],
+  "note_lt": "zgodność rodzaju: retas lipdukas, reta (ż.)",
+  "sk": "vzácna",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "riedka (sk riedky = redší, vodnatý! pl rzadka)",
+   "zriedkavá"
+  ],
+  "note_sk": "zhoda v rode: vzácna nálepka, vzácny avatar, vzácny rámček",
+  "nl": "zeldzaam",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "raar (= vreemd!)",
+   "bijzonder"
+  ],
+  "note_nl": "chip: Zeldzaam; verbogen: een zeldzame sticker; let op valse vriend ‘raar’",
+  "it": "raro",
+  "it_status": "approved",
+  "it_avoid": [
+   "speciale",
+   "insolito",
+   "prezioso"
+  ],
+  "note_it": "accordo: figurina rara, avatar raro, cornice rara, figurine rare; sempre DOPO il nome («una rara figurina» = poco frequente)",
+  "pt": "raro",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "escasso",
+   "pouco comum (como etiqueta)"
+  ],
+  "note_pt": "„sticker raro”, „moldura rara”; concordância de género/número",
+  "ja": "レア",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "めずらしい（jako chip）",
+   "珍しい",
+   "R（samo）",
+   "スーパーレア（chyba że osobna kategoria）"
+  ],
+  "note_ja": "「レア」 W=2; 「レアシール」 bez spacji"
+ },
+ "rarity_legendary": {
+  "pl": "legendarna",
+  "en": "legendary",
+  "en_status": "approved",
+  "de": "legendär",
+  "de_status": "approved",
+  "de_avoid": [
+   "episch",
+   "sagenhaft"
+  ],
+  "note_de": "legendärer Sticker",
+  "uk": "легендарна",
+  "uk_status": "approved",
+  "note_uk": "zgodność rodzaju",
+  "es": "legendario",
+  "es_status": "approved",
+  "es_avoid": [
+   "épico",
+   "mítico"
+  ],
+  "note_es": "„sticker legendario”; zgodność rodzaju/liczby",
+  "fr": "légendaire",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "épique",
+   "mythique"
+  ],
+  "note_fr": "autocollant légendaire",
+  "sv": "legendarisk",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "episk",
+   "mytisk"
+  ],
+  "note_sv": "legendariskt klistermärke, legendariska",
+  "da": "legendarisk",
+  "da_status": "approved",
+  "da_avoid": [
+   "episk"
+  ],
+  "note_da": "uændret i intetkøn; 'legendariske' i flertal",
+  "nb": "legendarisk",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "legendær"
+  ],
+  "note_nb": "legendarisk/legendarisk/legendariske",
+  "fi": "legendaarinen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "eeppinen",
+   "myyttinen",
+   "tarunomainen"
+  ],
+  "note_fi": "„legendaarinen tarra” (13 znaków – sprawdzać max w chipach)",
+  "cs": "legendární",
+  "cs_status": "approved",
+  "note_cs": "nieodmienne co do rodzaju (legendární samolepka/avatar)",
+  "lt": "legendinis",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "legendarinis"
+  ],
+  "note_lt": "zgodność rodzaju: legendinis lipdukas, legendinė (ż.)",
+  "sk": "legendárna",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "legendová"
+  ],
+  "note_sk": "zhoda v rode: legendárna nálepka, legendárny avatar/rámček",
+  "nl": "legendarisch",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "episch",
+   "mythisch"
+  ],
+  "note_nl": "chip: Legendarisch; verbogen: een legendarische sticker",
+  "it": "leggendario",
+  "it_status": "approved",
+  "it_avoid": [
+   "epico",
+   "mitico",
+   "leggendaria (senza accordo)"
+  ],
+  "note_it": "accordo: figurina leggendaria, avatar leggendario; dopo il nome",
+  "pt": "lendário",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "épico",
+   "mítico"
+  ],
+  "note_pt": "„sticker lendário”, „moldura lendária”",
+  "ja": "レジェンド",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "伝説",
+   "でんせつ",
+   "レジェンダリー",
+   "LR",
+   "SSR"
+  ],
+  "note_ja": "「レジェンド」 W=5 – sprawdzić max chipów (max 12 → ≤6 ✓); bez 伝説 (説 OK w 教育漢字, ale gry używają レジェンド)"
+ },
+ "family": {
+  "pl": "rodzina",
+  "en": "family",
+  "en_status": "approved",
+  "de": "Familie",
+  "de_status": "approved",
+  "note_de": "'Name der Familie', nie 'Familienname' (= Nachname)",
+  "uk": "родина",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "фамілія"
+  ],
+  "note_uk": "przymiotnik: сімейний (jak w «Сімейні місії»); „сім’я” też poprawne; фамілія = nazwisko; „назва родини” = nazwa w aplikacji",
+  "es": "familia",
+  "es_status": "approved",
+  "es_avoid": [
+   "apellido",
+   "clan"
+  ],
+  "note_es": "„nombre de la familia” = nazwa w aplikacji; apellido = nazwisko",
+  "fr": "famille",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "foyer",
+   "ménage",
+   "nom de famille (= nazwisko)"
+  ],
+  "note_fr": "« nom de la famille », « nom de votre famille » – jamais « nom de famille » (= nom patronymique) ; adjectif « familial » ou « en famille »",
+  "sv": "familj",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "släkt",
+   "hushåll"
+  ],
+  "note_sv": "en familj, familjen",
+  "da": "familie",
+  "da_status": "approved",
+  "note_da": "'familiens navn' – aldrig 'familienavn' (= efternavn)",
+  "nb": "familie",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "hushold",
+   "husstand"
+  ],
+  "note_nb": "familien; «familiens navn» (ikke «familienavn» = etternavn)",
+  "fi": "perhe",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "suku",
+   "sukunimi (= nazwisko)",
+   "kotitalous"
+  ],
+  "note_fi": "„perheen nimi” = nazwa rodziny w aplikacji; sukunimi = nazwisko; przymiotnik „perheen …” albo złożenie „perhe-”",
+  "cs": "rodina",
+  "cs_status": "approved",
+  "note_cs": "„název rodiny” (nie „rodinné jméno” = nazwisko)",
+  "lt": "šeima",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "pavardė (= nazwisko)",
+   "giminė (= ród, krewni)"
+  ],
+  "note_lt": "„šeimos pavadinimas” = nazwa rodziny w aplikacji; przymiotnikowo dopełniacz: „šeimos misijos”",
+  "sk": "rodina",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "famílie",
+   "domácnosť"
+  ],
+  "note_sk": "„tvoja rodina“; názov rodiny = „názov rodiny“, nie „priezvisko“",
+  "nl": "gezin",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "familie",
+   "huishouden"
+  ],
+  "note_nl": "het gezin = ouders en kinderen; ‘familie’ is de bredere familie (valse vriend); ‘naam van het gezin’, nooit ‘familienaam’ (= achternaam)",
+  "it": "famiglia",
+  "it_status": "approved",
+  "it_avoid": [
+   "nucleo familiare",
+   "cognome (= nazwisko!)",
+   "casato",
+   "famigliola"
+  ],
+  "note_it": "«nome della famiglia» = nome nell’app, MAI «cognome»; aggettivo: «in famiglia», «della famiglia» («familiare» = parente / conosciuto – ambiguo)",
+  "pt": "família",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "apelido",
+   "sobrenome",
+   "clã"
+  ],
+  "note_pt": "„nome da família” = nome na app; „apelido” = sobrenome (PT) / alcunha (BR) – nunca",
+  "ja": "家族",
+  "ja_status": "pilot",
+  "ja_kana": "かぞく",
+  "ja_avoid": [
+   "ファミリー（jako termin）",
+   "一家",
+   "世帯（poza tekstami prawnymi）"
+  ],
+  "note_ja": "家2, 族3; 「家族の名前」 (nazwa rodziny), 「家族：{family_name}」 – nie doklejać 家 do zmiennej; w sklepie 「家族で」"
+ },
+ "home": {
+  "pl": "dom",
+  "note": "dziecko może należeć do kilku domów (u mamy i u taty)",
+  "en": "home",
+  "en_status": "approved",
+  "de": "Zuhause",
+  "de_status": "approved",
+  "de_avoid": [
+   "Haushalt",
+   "Heim",
+   "Haus",
+   "Wohnung"
+  ],
+  "note_de": "das Zuhause, Plural unverändert ('zwei Zuhause'); Kind: 'bei Mama', 'bei Papa'; 'Haushalt' klingt nach Hausarbeit",
+  "uk": "дім",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "хата",
+   "квартира"
+  ],
+  "note_uk": "„у мами”, „у тата”, „два доми”; dziecko może mieć kilka domów",
+  "es": "casa",
+  "es_status": "approved",
+  "es_avoid": [
+   "hogar (jako termin)",
+   "piso",
+   "departamento",
+   "vivienda"
+  ],
+  "note_es": "„en casa de mamá”, „en casa de papá”, „dos casas”; hogar kojarzy się z „tareas del hogar”",
+  "fr": "maison",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "foyer",
+   "ménage",
+   "domicile (sauf textes juridiques)",
+   "logement"
+  ],
+  "note_fr": "l’enfant peut avoir plusieurs maisons : « chez maman », « chez papa », « deux maisons »",
+  "sv": "hem",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "hushåll",
+   "bostad",
+   "hemma (som substantiv)"
+  ],
+  "note_sv": "barnet kan höra till flera hem: ”hos mamma och hos pappa”; i butiken neutralt ”två hem”",
+  "da": "hjem",
+  "da_status": "approved",
+  "da_avoid": [
+   "hus",
+   "bolig"
+  ],
+  "note_da": "barnet kan høre til flere hjem: 'hos mor og hos far'; i butikken neutralt 'to hjem'",
+  "nb": "hjem",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "heim (nynorsk-preg)",
+   "hus",
+   "husstand",
+   "hjemmet (for formelt)"
+  ],
+  "note_nb": "barnet kan høre til flere hjem; «hos mamma», «hos pappa»; butikk: «familier med to hjem»",
+  "fi": "koti",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "talous",
+   "kotitalous",
+   "talo",
+   "asunto"
+  ],
+  "note_fi": "dziecko może mieć kilka domów: „äidin luona”, „isän luona”, „kaksi kotia”; „talous/kotitalous” kojarzy się z pracami domowymi",
+  "cs": "domov",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "dům",
+   "domácnost"
+  ],
+  "note_cs": "dziecko może mieć kilka domovů: „u mámy”, „u táty”, „dva domovy”; „dům” = budynek, „domácnost” kojarzy się z pracami domowymi",
+  "lt": "namai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "namas (= budynek)"
+  ],
+  "note_lt": "pluralia tantum: namai, namų; „pas mamą”, „pas tėtį”; dziecko może mieć kilka domów – w sklepie „dviejuose namuose”",
+  "sk": "domov",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "dom (= budova)",
+   "domácnosť (zvádza k „práce v domácnosti“)"
+  ],
+  "note_sk": "dieťa môže mať viac domovov: „u mamy“, „u ocka/otca“, „dva domovy“; v obchode neutrálne „pre rodiny s dvoma domovmi“",
+  "nl": "thuis",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "huishouden",
+   "woning"
+  ],
+  "note_nl": "een kind kan meerdere thuizen hebben (bij mama en bij papa); in de winkeltekst ‘gezinnen met twee thuizen’",
+  "it": "casa",
+  "it_status": "approved",
+  "it_avoid": [
+   "focolare",
+   "abitazione",
+   "domicilio",
+   "nucleo"
+  ],
+  "note_it": "il bambino può avere più case: «da mamma», «da papà», «due case»; nello store neutro «famiglie che vivono in due case»",
+  "pt": "casa",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "lar (como termo)",
+   "apartamento",
+   "andar",
+   "moradia"
+  ],
+  "note_pt": "„na casa da mãe”, „na casa do pai”, „duas casas”; „lar” lembra tarefas domésticas",
+  "ja": "おうち",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "家庭",
+   "ハウス",
+   "世帯",
+   "住所"
+  ],
+  "note_ja": "dziecko może należeć do kilku domów: 「ママのおうち／パパのおうち」 (kana 「ママの おうち」); ciepłe 「おうち」 we wszystkich trybach dziecka i w etykietach rodzica związanych z domami; w zdaniach rodzica dopuszczalne 「家」 (いえ): 「2つの家で暮らす家族」"
+ },
+ "parent": {
+  "pl": "rodzic",
+  "en": "parent",
+  "en_status": "approved",
+  "de": "Elternteil / Eltern",
+  "de_status": "approved",
+  "de_avoid": [
+   "Erziehungsberechtigter (außer Rechtstexte)"
+  ],
+  "note_de": "'Elternteil' nur in Einstellungen/Rechtstexten; sonst 'Eltern', im Kindertext 'Mama oder Papa', 'deine Eltern'",
+  "uk": "батьки",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "батько (jako ogólny rodzic)",
+   "родитель",
+   "предок"
+  ],
+  "note_uk": "uk nie ma neutralnej l.poj.: батько = ojciec; w l.poj. obejść: „дорослий”, „мама чи тато”; prawnie „один із батьків”; „для батьків”, „батьківський”",
+  "es": "padre o madre / padres",
+  "es_status": "approved",
+  "es_avoid": [
+   "progenitor",
+   "tutor (poza tekstami prawnymi)",
+   "papás (regionalne LA)"
+  ],
+  "note_es": "l.poj. bez neutralnej formy: do dziecka „mamá o papá”, w ustawieniach „madre o padre” lub „adulto”; l.mn. „padres”; prawnie „madre, padre o tutor legal”",
+  "fr": "parent",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "parent·e",
+   "tuteur (sauf textes juridiques)",
+   "géniteur"
+  ],
+  "note_fr": "masc. épicène ; dans les textes enfant : « papa ou maman », « tes parents » ; juridique : « titulaire de l’autorité parentale » si nécessaire",
+  "sv": "förälder",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "målsman",
+   "vårdnadshavare (utom juridiska texter)"
+  ],
+  "note_sv": "en förälder, föräldrar; till barnet hellre ”mamma eller pappa”",
+  "da": "forælder / forældre",
+  "da_status": "approved",
+  "da_avoid": [
+   "mor/far i formelle tekster"
+  ],
+  "note_da": "i børnetekster hellere 'mor eller far'; 'forælder' i indstillinger og juridiske tekster",
+  "nb": "forelder",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "mor/far (i barnetekster)",
+   "foresatt (bare i juridiske tekster)"
+  ],
+  "note_nb": "en forelder, foreldre, foreldrene; til barnet heller «mamma eller pappa»",
+  "fi": "vanhempi / vanhemmat",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "huoltaja (poza tekstami prawnymi)",
+   "holhooja",
+   "faija",
+   "mutsi"
+  ],
+  "note_fi": "„vanhempi” = też „starszy” – w l.poj. gdy dwuznaczne, pisać „äiti tai isä” albo „aikuinen”; l.mn. „vanhemmat”, „vanhemmille”; prawnie „huoltaja”",
+  "cs": "rodič / rodiče",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "otec (jako ogólny rodič)",
+   "rodičovský"
+  ],
+  "note_cs": "do dziecka „máma nebo táta”, „rodiče”; „rodič” l.poj. w tekstach rodzica i prawnych",
+  "lt": "tėvai",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "tėvas (= ojciec)",
+   "gimdytojas",
+   "papa"
+  ],
+  "note_lt": "lt nie ma neutralnej l.poj.; w l.poj. obejść: „suaugęs”, „mama ar tėtis”; prawnie „vienas iš tėvų”, „tėvai (globėjai)”; rola w UI: „Tėvai”",
+  "sk": "rodič",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "rodzic (pl)",
+   "starší",
+   "fotr"
+  ],
+  "note_sk": "mn. č. rodičia; pre dieťa radšej „mama alebo ocko“, „rodičia“; „rodič“ v nastaveniach a právnych textoch",
+  "nl": "ouder",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "vader/moeder als algemene term",
+   "verzorger"
+  ],
+  "note_nl": "in instellingen en juridische teksten; in kindteksten liever ‘mama of papa’",
+  "it": "genitore",
+  "it_status": "approved",
+  "it_avoid": [
+   "parente (= krewny!)",
+   "tutore (salvo testi legali)",
+   "babbo"
+  ],
+  "note_it": "maschile epiceno; nei testi bambino «mamma o papà», «i tuoi genitori»; legale «genitore o tutore», «chi esercita la responsabilità genitoriale»; «parente» = krewny, falso amico",
+  "pt": "pai ou mãe / pais",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "progenitor",
+   "responsável",
+   "encarregado de educação",
+   "tutor (fora de textos legais)"
+  ],
+  "note_pt": "sing. sem forma neutra: à criança „a mãe ou o pai”, nas definições „pai ou mãe” ou „adulto”; pl. „pais”; legal: „titular das responsabilidades parentais”",
+  "ja": "保護者",
+  "ja_status": "pilot",
+  "ja_kana": "おうちの ひと",
+  "ja_child": "おうちの人",
+  "ja_avoid": [
+   "親（w tekstach dziecka）",
+   "両親（gdy chodzi o jednego）",
+   "ペアレント",
+   "父母",
+   "お母さん（jako ogólny termin）"
+  ],
+  "note_ja": "rodzic/prawo: 保護者 (prawnie 法定代理人 – tylko w polityce); DO DZIECKA: 「おうちの人」 (kana 「おうちの ひと」) albo 「ママかパパ」 – standard japońskich materiałów szkolnych, bez płci i roli; przycisk dziecka „Mam kod od rodzica”: 「おうちの人のコード」 (propozycja)"
+ },
+ "adult": {
+  "pl": "dorosły",
+  "note": "dorosły członek rodziny (nie tylko rodzic)",
+  "en": "adult",
+  "en_status": "approved",
+  "note_en": "w tekstach do dziecka: grown-up",
+  "de": "Erwachsene",
+  "de_status": "approved",
+  "de_avoid": [
+   "Erziehungsberechtigte",
+   "Großer"
+  ],
+  "note_de": "möglichst Plural 'Erwachsene' (genderneutral); im Kindertext auch 'Mama, Papa oder andere Erwachsene'",
+  "uk": "дорослий",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "взрослий",
+   "старший (jako termin)"
+  ],
+  "note_uk": "do dziecka: „дорослі”, „хтось із дорослих” (brak rozróżnienia adult/grown-up)",
+  "es": "adulto",
+  "es_status": "approved",
+  "es_avoid": [
+   "persona mayor",
+   "los grandes",
+   "mayor de edad (poza prawnymi)"
+  ],
+  "note_es": "do dziecka (grown-up): „un adulto”, „alguien mayor de tu familia”, „mamá, papá u otro adulto”; „persona mayor” = senior!",
+  "fr": "adulte",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "grande personne",
+   "grand",
+   "majeur"
+  ],
+  "note_fr": "épicène ; aussi dans les textes enfant (« Demande à un adulte ») – pas de distinction adult/grown-up en fr",
+  "sv": "vuxen",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "äldre",
+   "storfolk"
+  ],
+  "note_sv": "en vuxen, vuxna; naturligt även i barntexter (grown-up = samma ord på svenska)",
+  "da": "voksen",
+  "da_status": "approved",
+  "da_avoid": [
+   "myndig person"
+  ],
+  "note_da": "samme ord for adult og grown-up; barn: 'en voksen', 'de voksne derhjemme'; forælder: 'voksne i familien'",
+  "nb": "voksen",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "adult",
+   "myndig person"
+  ],
+  "note_nb": "«en voksen», «de voksne i familien»; naturlig også til barn – ingen egen grown-up-form",
+  "fi": "aikuinen",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "täysi-ikäinen (poza prawnymi)",
+   "iso ihminen",
+   "isot"
+  ],
+  "note_fi": "też w tekstach do dziecka („Pyydä aikuista auttamaan”) – fi nie rozróżnia adult/grown-up",
+  "cs": "dospělý",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "dorostenec",
+   "starší"
+  ],
+  "note_cs": "do dziecka „někdo dospělý”, „dospělí v rodině”; cs nie ma rozróżnienia adult/grown-up",
+  "lt": "suaugęs",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "didelis žmogus"
+  ],
+  "note_lt": "do dziecka: „suaugusieji”, „kas nors iš suaugusiųjų”; brak rozróżnienia adult/grown-up; „šeimos suaugusieji” w ustawieniach",
+  "sk": "dospelý",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "starší (= senior)",
+   "veľký"
+  ],
+  "note_sk": "sk nerozlišuje adult/grown-up; v detských textoch „niekto dospelý“, „dospelí“, „mama alebo ocko“",
+  "nl": "volwassene",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "ouder (als je alle volwassenen bedoelt)"
+  ],
+  "note_nl": "in kindteksten warmer: ‘mama of papa’, ‘een volwassene’, ‘grote mensen’ (NL en BE)",
+  "it": "adulto",
+  "it_status": "approved",
+  "it_avoid": [
+   "maggiorenne",
+   "persona grande",
+   "anziano"
+  ],
+  "note_it": "parent/legale: «adulto»; nei testi bambino (grown-up): «un grande» («Chiedi a un grande», «i grandi di casa») o «mamma o papà» – distinzione adult/grown-up mantenuta",
+  "pt": "adulto",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "pessoa adulta",
+   "os mais velhos",
+   "os grandes",
+   "maior de idade (fora de textos legais)"
+  ],
+  "note_pt": "à criança (grown-up): „um adulto da família”, „a mãe, o pai ou outro adulto”",
+  "ja": "大人",
+  "ja_status": "pilot",
+  "ja_kana": "おとな",
+  "ja_avoid": [
+   "成人",
+   "アダルト",
+   "おとなの方"
+  ],
+  "note_ja": "dorosły członek rodziny (nie tylko rodzic); dziecko: text 「大人」 (大1, 人1; czytanie おとな – jednoznaczne) / kana 「おとな」, często lepiej 「おうちの人」; rodzic: 「保護者やほかの大人」"
+ },
+ "child": {
+  "pl": "dziecko",
+  "en": "child / kid",
+  "note_en": "'kid' w tekstach do dziecka i swobodnych; 'child' w ustawieniach i prawnych",
+  "en_status": "approved",
+  "de": "Kind",
+  "de_status": "approved",
+  "de_avoid": [
+   "Kid",
+   "Nachwuchs",
+   "Sprössling"
+  ],
+  "note_de": "Plural Kinder",
+  "uk": "дитина",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "ребьонок",
+   "дитинка (poza tekstami ciepłymi)"
+  ],
+  "note_uk": "l.mn. діти; zakładka „Діти”",
+  "es": "niño / niña",
+  "es_status": "approved",
+  "es_avoid": [
+   "crío",
+   "chaval",
+   "peque",
+   "chamaco",
+   "pibe",
+   "chico",
+   "niñ@",
+   "niñxs",
+   "niñes"
+  ],
+  "note_es": "l.mn. „niños” (męski generyczny OK); zakładka „Niños”; bez form inkluzywnych z @/x/e; „hijo/hija” gdy mowa o relacji",
+  "fr": "enfant",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "gamin",
+   "gosse",
+   "môme",
+   "kid",
+   "bambin"
+  ],
+  "note_fr": "épicène (un/une enfant) ; pluriel enfants ; onglet « Enfants »",
+  "sv": "barn",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "unge",
+   "kid",
+   "ungdom"
+  ],
+  "note_sv": "ett barn, barnen",
+  "da": "barn",
+  "da_status": "approved",
+  "da_avoid": [
+   "unge",
+   "knægt",
+   "pige/dreng (generisk)"
+  ],
+  "note_da": "et barn, børn, 'dit barn' (ikke norsk 'barnet ditt')",
+  "nb": "barn",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "unge",
+   "kid",
+   "gutt/jente (generisk)"
+  ],
+  "note_nb": "et barn, flere barn, barnet; «barnets telefon»",
+  "fi": "lapsi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kersa",
+   "skidi",
+   "muksu",
+   "penska",
+   "kakara",
+   "lapsonen"
+  ],
+  "note_fi": "l.mn. lapset; zakładka „Lapset” (6)",
+  "cs": "dítě / děti",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "dítko",
+   "děcko",
+   "decko"
+  ],
+  "note_cs": "nijakie; neutralnie, bez „chlapec/holka”, gdy rodzaj nieznany",
+  "lt": "vaikas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "vaikelis (infantylne)",
+   "mažylis"
+  ],
+  "note_lt": "l.mn. vaikai; zakładka „Vaikai”",
+  "sk": "dieťa",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "decko",
+   "děcko (čeština)",
+   "dzieci (pl)"
+  ],
+  "note_sk": "mn. č. deti; prídavné meno „detský“ („detský účet“)",
+  "nl": "kind",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "jongere",
+   "minderjarige (behalve juridisch)",
+   "kleuter"
+  ],
+  "note_nl": "het kind, kinderen; tegen ouders ook ‘je kind’",
+  "it": "bambino",
+  "it_status": "approved",
+  "it_avoid": [
+   "minore (salvo testi legali)",
+   "bimbo",
+   "pargolo",
+   "ragazzino",
+   "figlio (salvo relazione)"
+  ],
+  "note_it": "plurale «bambini» (maschile generico OK); scheda «Bambini» (7); «figlio/figlia» quando si parla della relazione; «minore» solo nei testi legali; niente forme con asterisco/schwa",
+  "pt": "criança",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "miúdo",
+   "garoto",
+   "guri",
+   "moleque",
+   "puto",
+   "menin@",
+   "criançx"
+  ],
+  "note_pt": "pl. „crianças” (feminino para ambos os sexos – sem problema de género); separador „Crianças”; „filho/filha” só na relação",
+  "ja": "子ども",
+  "ja_status": "pilot",
+  "ja_kana": "こども",
+  "ja_avoid": [
+   "子供（mieszamy nie – jedna pisownia）",
+   "キッズ（w UI）",
+   "ガキ",
+   "お子さま（tylko public/mail: dopuszczalne grzecznie）",
+   "児童"
+  ],
+  "note_ja": "pisownia 子ども (jak こども家庭庁, materiały szkolne); w polityce prywatności i mailach do rodzica grzecznie 「お子さま」; licznik {count}人 (kanji zostaje też w kana)"
+ },
+ "today": {
+  "pl": "Dziś",
+  "note": "główny ekran z listą na dziś",
+  "en": "Today",
+  "en_status": "approved",
+  "de": "Heute",
+  "de_status": "approved",
+  "de_avoid": [
+   "Tagesübersicht"
+  ],
+  "note_de": "Tab/Hauptbildschirm",
+  "uk": "Сьогодні",
+  "uk_status": "approved",
+  "note_uk": "zakładka i ekran główny",
+  "es": "Hoy",
+  "es_status": "approved",
+  "es_avoid": [
+   "Hoy día",
+   "Resumen del día"
+  ],
+  "note_es": "zakładka i ekran główny",
+  "fr": "Aujourd’hui",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "Auj.",
+   "Ce jour",
+   "Tableau de bord"
+  ],
+  "note_fr": "onglet et écran principal ; 11 car. > max 10 de l’onglet → à décider : relever max à 11, sinon « Jour » (paire avec « Semaine ») ; apostrophe U+2019",
+  "sv": "I dag",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "Idag (i flikar/rubriker)",
+   "Nu"
+  ],
+  "note_sv": "huvudskärmen; Språkrådet och finlandssvensk norm rekommenderar ”i dag”; mitt i mening: ”i dag”",
+  "da": "I dag",
+  "da_status": "approved",
+  "da_avoid": [
+   "Idag",
+   "Dagen"
+  ],
+  "note_da": "to ord; fanen 'I dag'",
+  "nb": "I dag",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "Idag",
+   "Dagens"
+  ],
+  "note_nb": "fane og skjerm; to ord, stor I bare først i etikett",
+  "fi": "Tänään",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "Tämä päivä",
+   "Päivän yhteenveto",
+   "Tänäinen"
+  ],
+  "note_fi": "zakładka i ekran główny (6)",
+  "cs": "Dnes",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "Dneska",
+   "Dnešek"
+  ],
+  "note_cs": "zakładka i nagłówek głównego ekranu",
+  "lt": "Šiandien",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "Šiandiena",
+   "Dabar"
+  ],
+  "note_lt": "zakładka i ekran główny (8 zn.)",
+  "sk": "Dnes",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "Dneska",
+   "Dnešok",
+   "Dziś (pl)"
+  ],
+  "note_sk": "záložka a hlavná obrazovka",
+  "nl": "Vandaag",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "Heden",
+   "Nu"
+  ],
+  "note_nl": "hoofdscherm en tab; ‘Vandaag’ (7)",
+  "it": "Oggi",
+  "it_status": "approved",
+  "it_avoid": [
+   "Odierno",
+   "Giorno",
+   "Bacheca"
+  ],
+  "note_it": "scheda e schermata principale (4 car.)",
+  "pt": "Hoje",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "Hoje em dia",
+   "Resumo do dia"
+  ],
+  "note_pt": "separador e ecrã principal",
+  "ja": "今日",
+  "ja_status": "pilot",
+  "ja_kana": "きょう",
+  "ja_avoid": [
+   "本日（w UI）",
+   "こんにち",
+   "トゥデイ"
+  ],
+  "note_ja": "zakładka/ekran 「今日」 (W=2), kana 「きょう」 (W=3); 今2, 日1; czytanie zawsze きょう"
+ },
+ "invite_code": {
+  "pl": "kod",
+  "note": "jednorazowy kod dołączenia dziecka/urządzenia (6 cyfr) lub kod QR",
+  "en": "code",
+  "en_status": "approved",
+  "de": "Code",
+  "de_status": "approved",
+  "de_avoid": [
+   "PIN",
+   "Passwort",
+   "Einladungscode (außer Platz reicht und Klarheit nötig)"
+  ],
+  "note_de": "6-stelliger Code oder QR-Code",
+  "uk": "код",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "пароль",
+   "інвайт"
+  ],
+  "note_uk": "6-cyfrowy kod albo QR-код",
+  "es": "código",
+  "es_status": "approved",
+  "es_avoid": [
+   "PIN",
+   "contraseña",
+   "clave"
+  ],
+  "note_es": "código de 6 dígitos albo código QR; clave = hasło w części LA",
+  "fr": "code",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "PIN",
+   "mot de passe",
+   "code d’invitation (sauf si clarté nécessaire)"
+  ],
+  "note_fr": "« code à 6 chiffres » ou « code QR »",
+  "sv": "kod",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "inbjudningskod (i korta etiketter)",
+   "pinkod",
+   "lösenord"
+  ],
+  "note_sv": "engångskod (6 siffror) eller QR-kod; ”6-siffrig kod” formellt, ”6 siffror” för barn",
+  "da": "kode",
+  "da_status": "approved",
+  "da_avoid": [
+   "pinkode",
+   "adgangskode"
+  ],
+  "note_da": "6-cifret kode eller QR-kode; barnets knap: 'Kode fra mor eller far'",
+  "nb": "kode",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "passord",
+   "pin (om invitasjonskode)"
+  ],
+  "note_nb": "«6-sifret kode», «QR-kode»; knapp «Kode fra en voksen»",
+  "fi": "koodi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "PIN",
+   "salasana",
+   "tunnus",
+   "kutsukoodi (poza potrzebą jasności)"
+  ],
+  "note_fi": "„6-numeroinen koodi” albo „QR-koodi” (z łącznikiem)",
+  "cs": "kód",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "kod",
+   "heslo"
+  ],
+  "note_cs": "„6místný kód” (rodzic), „6 číslic” (dziecko); „QR kód”",
+  "lt": "kodas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "kodas nuo … (kalka „od”)"
+  ],
+  "note_lt": "„6 skaitmenų kodas”, „QR kodas”; „Turiu kodą iš tėvų”",
+  "sk": "kód",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "kod (pl)",
+   "heslo"
+  ],
+  "note_sk": "jednorazový 6-ciferný kód alebo QR kód (bez spojovníka: „QR kód“)",
+  "nl": "code",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "pincode",
+   "wachtwoord",
+   "sleutel"
+  ],
+  "note_nl": "eenmalige code (6 cijfers) of QR-code; ‘6-cijferige code’ formeel, ‘6 cijfers’ voor kinderen",
+  "it": "codice",
+  "it_status": "approved",
+  "it_avoid": [
+   "password",
+   "PIN",
+   "chiave",
+   "token"
+  ],
+  "note_it": "«codice di 6 cifre» o «codice QR»; pulsante bambino «Codice di mamma o papà»",
+  "pt": "código",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "PIN",
+   "senha",
+   "palavra-passe"
+  ],
+  "note_pt": "código de 6 dígitos ou código QR",
+  "ja": "コード",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "パスワード",
+   "PIN",
+   "暗証番号",
+   "招待状",
+   "キー"
+  ],
+  "note_ja": "jednorazowy kod: 「6けたのコード」 (dziecko; 桁 poza 教育漢字), 「6桁のコード」 (rodzic), 「QRコード」; przycisk dziecka 「おうちの人のコード」"
+ },
+ "device": {
+  "pl": "urządzenie",
+  "en": "device",
+  "en_status": "approved",
+  "de": "Gerät",
+  "de_status": "approved",
+  "de_avoid": [
+   "Device",
+   "Apparat"
+  ],
+  "note_de": "im Kindertext auch 'Handy'/'Tablet'",
+  "uk": "пристрій",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "девайс",
+   "устройство"
+  ],
+  "note_uk": "телефон w tekstach do dziecka",
+  "es": "dispositivo",
+  "es_status": "approved",
+  "es_avoid": [
+   "móvil",
+   "celular",
+   "ordenador",
+   "computadora",
+   "aparato",
+   "device"
+  ],
+  "note_es": "do dziecka „teléfono” / „tableta”; móvil/celular/ordenador/computadora regionalne",
+  "fr": "appareil",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "device",
+   "dispositif",
+   "machine"
+  ],
+  "note_fr": "dans les textes enfant : « téléphone », « tablette » (jamais portable/cellulaire/natel)",
+  "sv": "enhet",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "apparat",
+   "manick"
+  ],
+  "note_sv": "i föräldertexter; till barnet ”telefon” eller ”surfplatta”",
+  "da": "enhed",
+  "da_status": "approved",
+  "da_avoid": [
+   "apparat",
+   "telefon (generisk)"
+  ],
+  "note_da": "'telefon/mobil' kun når det reelt er en telefon",
+  "nb": "enhet",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "apparat",
+   "dings",
+   "device"
+  ],
+  "note_nb": "i foreldretekster; til barnet «telefon» eller «nettbrett»",
+  "fi": "laite",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "vehje",
+   "masiina",
+   "device",
+   "kapine"
+  ],
+  "note_fi": "w tekstach do dziecka „puhelin”, „tabletti”; „kännykkä” tylko w tekstach dziecka, nie formalnie",
+  "cs": "zařízení",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "přístroj",
+   "aparát"
+  ],
+  "note_cs": "w tekstach rodzica; do dziecka „telefon” / „tablet”",
+  "lt": "įrenginys",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "prietaisas (= sprzęt AGD)",
+   "aparatas",
+   "devaisas"
+  ],
+  "note_lt": "w tekstach do dziecka „telefonas”",
+  "sk": "zariadenie",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "prístroj",
+   "aparát",
+   "urządzenie (pl)"
+  ],
+  "note_sk": "v textoch pre rodiča; dieťaťu „telefón“ alebo „tablet“",
+  "nl": "apparaat",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "toestel (BE)",
+   "device",
+   "gsm (BE)",
+   "mobieltje (NL)"
+  ],
+  "note_nl": "voor ouders; tegen kinderen ‘telefoon’ of ‘tablet’",
+  "it": "dispositivo",
+  "it_status": "approved",
+  "it_avoid": [
+   "device",
+   "apparecchio",
+   "cellulare",
+   "telefonino",
+   "natel",
+   "smartphone (nei testi bambino)"
+  ],
+  "note_it": "nei testi bambino «telefono», «tablet» (maschile invariabile)",
+  "pt": "dispositivo",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "telemóvel",
+   "celular",
+   "aparelho",
+   "device"
+  ],
+  "note_pt": "à criança „telefone” / „tablet”; telemóvel (PT) e celular (BR) regionais",
+  "ja": "デバイス",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "装置",
+   "機器",
+   "端末（jako termin; dopuszczalne w tekstach prawnych）",
+   "ガジェット"
+  ],
+  "note_ja": "jak Google JP 「デバイス」; dziecko: konkretnie 「スマホ」/「タブレット」 (np. 「このスマホ」); licznik {count}台 (rodzic)"
+ },
+ "profile": {
+  "pl": "profil",
+  "en": "profile",
+  "en_status": "approved",
+  "de": "Profil",
+  "de_status": "approved",
+  "de_avoid": [
+   "Konto (anderer Begriff)"
+  ],
+  "uk": "профіль",
+  "uk_status": "approved",
+  "note_uk": "rodzaj męski",
+  "es": "perfil",
+  "es_status": "approved",
+  "es_avoid": [
+   "cuenta (inny termin)"
+  ],
+  "note_es": "rodzaj męski",
+  "fr": "profil",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "compte (autre notion)"
+  ],
+  "note_fr": "le profil (masc.)",
+  "sv": "profil",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "konto (om profilen)"
+  ],
+  "note_sv": "en profil, profilen",
+  "da": "profil",
+  "da_status": "approved",
+  "note_da": "en profil",
+  "nb": "profil",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "konto (annet begrep)"
+  ],
+  "note_nb": "profilen",
+  "fi": "profiili",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "tili (inny termin – konto)"
+  ],
+  "note_fi": "profiili, profiilit",
+  "cs": "profil",
+  "cs_status": "approved",
+  "lt": "profilis",
+  "lt_status": "approved",
+  "note_lt": "r. męski: „tavo profilis”",
+  "sk": "profil",
+  "sk_status": "approved",
+  "note_sk": "mn. č. profily",
+  "nl": "profiel",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "account (= ander begrip)"
+  ],
+  "note_nl": "het profiel, profielen",
+  "it": "profilo",
+  "it_status": "approved",
+  "it_avoid": [
+   "account (per il profilo bambino)",
+   "scheda"
+  ],
+  "note_it": "maschile: il profilo; «account» solo per l’account del genitore",
+  "pt": "perfil",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "conta (outro termo)"
+  ],
+  "note_pt": "masculino",
+  "ja": "プロフィール",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "プロファイル",
+   "個人ページ"
+  ],
+  "note_ja": "「プロフィール」 W=6 – w zakładkach dziecka (max 10 → ≤5) użyć 「マイページ」; w nagłówkach i tekstach 「プロフィール」"
+ },
+ "collection": {
+  "pl": "kolekcja",
+  "en": "collection",
+  "en_status": "approved",
+  "de": "Sammlung",
+  "de_status": "approved",
+  "de_avoid": [
+   "Kollektion"
+  ],
+  "uk": "колекція",
+  "uk_status": "approved",
+  "note_uk": "„моя колекція”",
+  "es": "colección",
+  "es_status": "approved",
+  "es_avoid": [
+   "colecta"
+  ],
+  "note_es": "„mi colección”",
+  "fr": "collection",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "recueil"
+  ],
+  "note_fr": "« ma collection » ; verbe « collectionner »",
+  "sv": "samling",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "kollektion"
+  ],
+  "note_sv": "en samling, samlingen",
+  "da": "samling",
+  "da_status": "approved",
+  "da_avoid": [
+   "kollektion"
+  ],
+  "note_da": "'din samling'",
+  "nb": "samling",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "kolleksjon"
+  ],
+  "note_nb": "«samlingen din»",
+  "fi": "kokoelma",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "kollektio",
+   "keräily (jako rzeczownik)"
+  ],
+  "note_fi": "„oma kokoelma”, „kokoelmasi”; czasownik „kerätä”",
+  "cs": "sbírka",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "kolekce"
+  ],
+  "note_cs": "„sbírka samolepek”; „kolekce” = kolekcja mody",
+  "lt": "kolekcija",
+  "lt_status": "approved",
+  "note_lt": "„mano kolekcija”",
+  "sk": "zbierka",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "kolekcia (pri nálepkách)",
+   "kolekcja (pl)"
+  ],
+  "note_sk": "„tvoja zbierka nálepiek“ – tak hovoria zberatelia v SR",
+  "nl": "verzameling",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "collectie"
+  ],
+  "note_nl": "de verzameling stickers; ‘collectie’ klinkt naar mode/museum",
+  "it": "collezione",
+  "it_status": "approved",
+  "it_avoid": [
+   "raccolta",
+   "collezioncina"
+  ],
+  "note_it": "«la mia collezione»; verbo «collezionare»",
+  "pt": "coleção",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "colecção",
+   "colecta",
+   "coleta"
+  ],
+  "note_pt": "„a coleção” (AO90, igual em PT e BR)",
+  "ja": "コレクション",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "収集",
+   "しゅうしゅう",
+   "アーカイブ"
+  ],
+  "note_ja": "「シールの コレクション」 (kana) / 「シールのコレクション」; postęp 「{owned}／{total}」"
+ },
+ "pass_late": {
+  "pl": "zaliczyć / Zalicz",
+  "note": "przyjęcie zgłoszenia po terminie – CELOWO inne słowo niż zatwierdzić",
+  "en": "accept",
+  "en_status": "approved",
+  "de": "anrechnen",
+  "de_status": "approved",
+  "de_avoid": [
+   "bestätigen",
+   "zählen",
+   "bestehen",
+   "gelten lassen"
+  ],
+  "note_de": "verspätete Meldung annehmen – BEWUSST anders als approve; Button: Anrechnen, 'Für {points} Pkt. anrechnen'",
+  "uk": "зарахувати",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "підтвердити",
+   "прийняти"
+  ],
+  "note_uk": "przyjęcie zgłoszenia po terminie; „Зарахувати”, „Зараховано!”; CELOWO inne niż approve",
+  "es": "aceptar",
+  "es_status": "approved",
+  "es_avoid": [
+   "aprobar",
+   "validar",
+   "contar",
+   "pasar"
+  ],
+  "note_es": "zgłoszenie po terminie: „Aceptar”, „Aceptar por {points} pts”, „¡Aceptada!”; CELOWO inne niż approve",
+  "fr": "accepter",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "valider (réservé à approve)",
+   "compter",
+   "passer",
+   "approuver"
+  ],
+  "note_fr": "accepter une déclaration en retard – VOLONTAIREMENT différent de approve ; bouton « Accepter », « Accepter pour {points} pts »",
+  "sv": "godta",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "godkänna (= approve)",
+   "acceptera",
+   "räkna"
+  ],
+  "note_sv": "godta en inlämning efter tidsfristen; knapp: ”Godta för {points} p”; MEDVETET annat ord än approve",
+  "da": "tælle med",
+  "da_status": "approved",
+  "da_avoid": [
+   "godkende",
+   "acceptere",
+   "bestå"
+  ],
+  "note_da": "for sent indsendt: knap 'Tæl med' ('Tæl med for {points} point'); BEVIDST anderledes end approve",
+  "nb": "godta",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "godkjenne (reservert for approve)",
+   "bestått",
+   "telle med",
+   "godskrive"
+  ],
+  "note_nb": "godta innsending etter fristen: «Godta for {points} poeng», «Godtatt!»; BEVISST annet ord enn approve",
+  "fi": "kuitata",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "hyväksyä (zarezerwowane dla approve)",
+   "laskea",
+   "päästää läpi",
+   "vahvistaa"
+  ],
+  "note_fi": "przyjęcie zgłoszenia po terminie: przycisk „Kuittaa” (7), „Kuittaa tehdyksi”, stan „Kuitattu!”; CELOWO inne niż approve",
+  "cs": "uznat",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "započítat",
+   "zaplatit",
+   "přijmout",
+   "schválit"
+  ],
+  "note_cs": "przyjęcie po terminie: „Uznat”, „Uznat za {points} b.”, „Uznáno!”; CELOWO inne niż approve (schválit)",
+  "lt": "įskaityti",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "užskaityti",
+   "patvirtinti (to approve)",
+   "zaliczyti"
+  ],
+  "note_lt": "przyjęcie zgłoszenia po terminie; „Įskaityti už 20 tšk.”, „Įskaityta!”; CELOWO inne niż approve",
+  "sk": "uznať",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "zaliczyť (neexistuje)",
+   "započítať (ok inde, nie ako tlačidlo)",
+   "schváliť (to je approve)",
+   "akceptovať"
+  ],
+  "note_sk": "prijatie úlohy po termíne – ZÁMERNE iné slovo než schváliť: tlačidlo „Uznať za {points} b.“, stav „Uznané!“",
+  "nl": "accepteren",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "goedkeuren (= approve)",
+   "goedrekenen",
+   "meetellen"
+  ],
+  "note_nl": "te laat ingediende missie toch aannemen; BEWUST ander woord dan goedkeuren; knop ‘Accepteren voor {points} pt’, status ‘Geaccepteerd’",
+  "it": "accettare",
+  "it_status": "approved",
+  "it_avoid": [
+   "approvare (riservato a approve)",
+   "convalidare",
+   "promuovere",
+   "far passare",
+   "contare"
+  ],
+  "note_it": "consegna in ritardo: pulsante «Accetta» (7, max 10), «Accetta per {points} pt», «Accettata!»; VOLUTAMENTE diverso da approve",
+  "pt": "aceitar",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "aprovar",
+   "validar",
+   "contar (como botão)",
+   "passar"
+  ],
+  "note_pt": "pedido fora de prazo: „Aceitar”, „Aceitar por {points} pts”; PROPOSITADAMENTE diferente de approve; particípio difere (PT aceite / BR aceita) – nos estados evitar o particípio",
+  "ja": "受け付ける",
+  "ja_status": "pilot",
+  "ja_kana": "うけつける",
+  "ja_avoid": [
+   "承認する（= approve）",
+   "OKにする",
+   "合格",
+   "許す"
+  ],
+  "note_ja": "przyjęcie zgłoszenia po terminie – CELOWO inne niż approve: przycisk 「受け付ける」 (W=5, max 10 ✓), 「{points}ptで受け付ける」, stan 「受付済み」; tylko rodzic; dziecko widzi 「OK！」 / 「おくれても OK！」"
+ },
+ "template_list": {
+  "pl": "menu (lista szablonów misji)",
+  "note": "zakładka rodzica z szablonami",
+  "en": "Missions (tab)",
+  "en_avoid": [
+   "menu"
+  ],
+  "en_status": "approved",
+  "de": "Missionen",
+  "de_status": "approved",
+  "de_avoid": [
+   "Menü",
+   "Vorlagen (als Tab-Name)",
+   "Katalog"
+  ],
+  "note_de": "Eltern-Tab mit Missionsvorlagen",
+  "uk": "Місії (zakładka)",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "меню"
+  ],
+  "note_uk": "zakładka rodzica z szablonami misji",
+  "es": "Misiones (pestaña)",
+  "es_status": "approved",
+  "es_avoid": [
+   "menú",
+   "catálogo",
+   "plantillas (jako nazwa zakładki)"
+  ],
+  "note_es": "zakładka rodzica z szablonami misji",
+  "fr": "Missions",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "Menu",
+   "Modèles (comme nom d’onglet)",
+   "Catalogue",
+   "Liste"
+  ],
+  "note_fr": "onglet parent avec les modèles de missions (8 car.)",
+  "sv": "Uppdrag",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "Meny",
+   "Mallar",
+   "Lista"
+  ],
+  "note_sv": "förälderns flik med uppdragsmallar",
+  "da": "Udfordringer (fane)",
+  "da_status": "approved",
+  "da_avoid": [
+   "menu",
+   "skabeloner",
+   "liste"
+  ],
+  "note_da": "forælderens fane med skabeloner; 12 tegn > max 10 – redaktør: hæv max til 12, ellers 'Opgaver' som eneste undtagelse",
+  "nb": "Oppdrag",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "Meny",
+   "Maler",
+   "Liste"
+  ],
+  "note_nb": "foreldrefanen med oppdragsmaler; samme ord som appnavnet",
+  "fi": "Tehtävät (välilehti)",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "Valikko",
+   "Pohjat (jako nazwa zakładki)",
+   "Luettelo",
+   "Katalogi"
+  ],
+  "note_fi": "zakładka rodzica z szablonami tehtävien (8); szablon = „tehtäväpohja”, „pohja”",
+  "cs": "Úkoly (zakładka)",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "Menu",
+   "Šablony"
+  ],
+  "note_cs": "zakładka rodzica z szablonami; to samo słowo co nazwa aplikacji",
+  "lt": "Užduotys (zakładka)",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "Meniu",
+   "Šablonai (jako zakładka)"
+  ],
+  "note_lt": "zakładka rodzica z szablonami (8 zn.); „šablonas” dopuszczalne w opisach",
+  "sk": "Úlohy (záložka)",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "menu",
+   "ponuka",
+   "šablóny (ako názov záložky)"
+  ],
+  "note_sk": "záložka rodiča so šablónami úloh; „Uložiť len do zoznamu“ namiesto „do menu“",
+  "nl": "Missies",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "Menu",
+   "Sjablonen",
+   "Lijst"
+  ],
+  "note_nl": "tab van de ouder met missiesjablonen; zelfde woord als appnaam – in tekst ‘de tab Missies’",
+  "it": "Missioni",
+  "it_status": "approved",
+  "it_avoid": [
+   "Menu",
+   "Modelli (come nome scheda)",
+   "Catalogo",
+   "Lista",
+   "Compiti"
+  ],
+  "note_it": "scheda genitore con i modelli di missioni (8 car.); «modello» per il singolo schema",
+  "pt": "Missões (separador)",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "menu",
+   "catálogo",
+   "modelos (como nome do separador)"
+  ],
+  "note_pt": "separador dos pais com modelos de missões",
+  "ja": "ミッション",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "メニュー",
+   "テンプレート一覧（jako zakładka）",
+   "カタログ",
+   "リスト"
+  ],
+  "note_ja": "zakładka rodzica z szablonami (W=5); pojedynczy szablon 「テンプレート」; 「テンプレートから追加」"
+ },
+ "schedule": {
+  "pl": "seria (powtarzanie zadania)",
+  "note": "cykliczne przypisanie zadania – NIE streak",
+  "en": "schedule",
+  "en_status": "approved",
+  "de": "Wiederholung",
+  "de_status": "approved",
+  "de_avoid": [
+   "Serie",
+   "Zeitplan (als Hauptbegriff)",
+   "Plan"
+  ],
+  "note_de": "wiederkehrende Zuweisung; 'Wiederholung beenden', 'aktive Wiederholungen' – NICHT streak",
+  "uk": "розклад",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "серія",
+   "графік (do dziecka)"
+  ],
+  "note_uk": "powtarzanie misji; „Змінити розклад (з завтра)”; NIE streak",
+  "es": "repetición",
+  "es_status": "approved",
+  "es_avoid": [
+   "serie",
+   "racha",
+   "calendario (jako główny termin)",
+   "horario"
+  ],
+  "note_es": "cykliczne przypisanie: „Dejar de repetir”, „repeticiones activas”, „Cambiar la repetición (desde mañana)”; NIE streak",
+  "fr": "répétition",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "série",
+   "planning",
+   "périodicité",
+   "programme"
+  ],
+  "note_fr": "attribution récurrente ; « Arrêter la répétition », « répétitions en cours », « se répète chaque lundi » ; « récurrence » acceptable dans les réglages ; JAMAIS streak",
+  "sv": "upprepning",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "serie",
+   "schema",
+   "svit"
+  ],
+  "note_sv": "återkommande uppdrag; ”Sluta upprepa”, ”Upprepas varje måndag”; INTE streak",
+  "da": "gentagelse",
+  "da_status": "approved",
+  "da_avoid": [
+   "serie",
+   "plan",
+   "skema"
+  ],
+  "note_da": "tilbagevendende udfordring ('gentages hver mandag', 'Stop gentagelsen'); IKKE streak",
+  "nb": "gjentakelse",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "serie",
+   "rekke (= streak)",
+   "plan"
+  ],
+  "note_nb": "oppdrag som gjentas; «Gjentas hver uke», «Stopp gjentakelsen»; IKKE streak",
+  "fi": "toisto",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "putki",
+   "sarja (jako termin)",
+   "aikataulu (jako główny termin)",
+   "jakso"
+  ],
+  "note_fi": "cykliczne przypisanie: „Lopeta toisto”, „toistuva tehtävä”, „toistuu maanantaisin”, „Muuta toistoa (huomisesta)”; NIGDY streak",
+  "cs": "opakování",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "série",
+   "rozvrh"
+  ],
+  "note_cs": "cykliczne przypisanie: „Opakovat každý den”, „Zrušit opakování”; NIGDY „série”",
+  "lt": "kartojimas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "serija",
+   "tvarkaraštis (= rozkład jazdy/lekcji)"
+  ],
+  "note_lt": "powtarzanie zadania; „Keisti kartojimą (nuo rytojaus)”, „Baigti kartojimą”; NIE streak",
+  "sk": "opakovanie",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "séria (to je streak)",
+   "rozvrh",
+   "harmonogram"
+  ],
+  "note_sk": "cyklické zadanie úlohy: „Zrušiť opakovanie“, „opakuje sa každý pondelok“",
+  "nl": "herhaling",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "reeks (= streak)",
+   "serie",
+   "rooster",
+   "schema"
+  ],
+  "note_nl": "terugkerende missie; ‘Herhaling stoppen’, ‘elke week herhalen’; NOOIT ‘reeks’",
+  "it": "ripetizione",
+  "it_status": "approved",
+  "it_avoid": [
+   "serie (= streak)",
+   "ripetizioni (plurale da solo: = lezioni private!)",
+   "ricorrenza (= anniversario/festa)",
+   "programmazione",
+   "turno"
+  ],
+  "note_it": "assegnazione ricorrente: preferire il verbo – «si ripete ogni lunedì», «Smetti di ripetere», «Cambia la ripetizione (da domani)»; evitare il plurale «ripetizioni» da solo («missioni che si ripetono»); MAI streak",
+  "pt": "repetição",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "série",
+   "sequência",
+   "calendário (como termo principal)",
+   "horário"
+  ],
+  "note_pt": "atribuição cíclica: „Parar de repetir”, „repetições ativas”, „Mudar a repetição (a partir de amanhã)”; NÃO streak",
+  "ja": "繰り返し",
+  "ja_status": "pilot",
+  "ja_kana": "くりかえし",
+  "ja_child": "くり返し",
+  "ja_avoid": [
+   "連続（= streak）",
+   "スケジュール（jako termin）",
+   "シリーズ",
+   "定期便"
+  ],
+  "note_ja": "cykliczne przypisanie misji; rodzic: 「繰り返し」 (常用), 「毎週月曜に繰り返す」, 「繰り返しをやめる」; dziecko wariant 漢字: 「くり返し」 (繰 poza 教育漢字 – utrwalony zapis mieszany), kana 「くりかえし」; NIGDY streak"
+ },
+ "shield": {
+  "pl": "tarcza",
+  "en": "shield",
+  "en_status": "approved",
+  "de": "Schild",
+  "de_status": "approved",
+  "de_avoid": [
+   "Schutz",
+   "Schutzschild (außer Platz reicht)"
+  ],
+  "note_de": "der Schild (maskulin! das Schild = Verkehrsschild)",
+  "uk": "щит",
+  "uk_status": "approved",
+  "uk_avoid": [
+   "щиток"
+  ],
+  "note_uk": "щиток = tablica elektryczna/ochraniacz; „Щит урятував твою серію!”",
+  "es": "escudo",
+  "es_status": "approved",
+  "es_avoid": [
+   "protector (jako termin)",
+   "protección"
+  ],
+  "note_es": "„¡El escudo salvó tu racha!”",
+  "fr": "bouclier",
+  "fr_status": "approved",
+  "fr_avoid": [
+   "protection",
+   "écu",
+   "gel de série"
+  ],
+  "note_fr": "« Le bouclier a sauvé ta série ! » (masc.)",
+  "sv": "sköld",
+  "sv_status": "approved",
+  "sv_avoid": [
+   "skydd",
+   "försvar"
+  ],
+  "note_sv": "räddar sviten en dag; ”Skölden räddade din svit!”",
+  "da": "skjold",
+  "da_status": "approved",
+  "da_avoid": [
+   "beskyttelse"
+  ],
+  "note_da": "et skjold; 'Skjoldet reddede din serie!'",
+  "nb": "skjold",
+  "nb_status": "approved",
+  "nb_avoid": [
+   "vern",
+   "beskyttelse"
+  ],
+  "note_nb": "skjoldet; «Skjoldet reddet rekken din!»",
+  "fi": "kilpi",
+  "fi_status": "approved",
+  "fi_avoid": [
+   "suoja (jako termin)",
+   "suojus",
+   "suojakilpi (poza wolnym miejscem)"
+  ],
+  "note_fi": "„Kilpi pelasti putkesi!”; kilpi, kilven, kilpiä",
+  "cs": "štít",
+  "cs_status": "approved",
+  "cs_avoid": [
+   "ochrana"
+  ],
+  "note_cs": "„Štít zachránil tvoji sérii!”",
+  "lt": "skydas",
+  "lt_status": "approved",
+  "lt_avoid": [
+   "skydelis (= panel, „valdymo skydelis”)"
+  ],
+  "note_lt": "„Skydas išgelbėjo tavo seriją!”",
+  "sk": "štít",
+  "sk_status": "approved",
+  "sk_avoid": [
+   "ochrana",
+   "tarcza (pl)"
+  ],
+  "note_sk": "„Štít zachránil tvoju sériu!“",
+  "nl": "schild",
+  "nl_status": "approved",
+  "nl_avoid": [
+   "bescherming",
+   "joker"
+  ],
+  "note_nl": "het schild; ‘Het schild heeft je reeks gered!’",
+  "it": "scudo",
+  "it_status": "approved",
+  "it_avoid": [
+   "protezione",
+   "corazza",
+   "salvagente"
+  ],
+  "note_it": "maschile: «Lo scudo ha salvato la tua serie!»",
+  "pt": "escudo",
+  "pt_status": "approved",
+  "pt_avoid": [
+   "proteção (como termo)",
+   "protetor"
+  ],
+  "note_pt": "„O escudo salvou a sequência!”",
+  "ja": "たて",
+  "ja_status": "pilot",
+  "ja_avoid": [
+   "シールド（myli się z シール）",
+   "盾（w tekstach dziecka）",
+   "バリア",
+   "ガード",
+   "まもり"
+  ],
+  "note_ja": "chroni serię: 「たてが連続記録を守ったよ！」 / kana 「たてが れんぞく きろくを まもったよ！」; dziecko zawsze kaną (盾 poza 教育漢字); rodzic: 「盾」 dopuszczalne, ale spójniej też 「たて」"
+ },
+ "_forbidden": {
+  "en": [
+   "\\bchores?\\b",
+   "\\bduty\\b",
+   "\\bduties\\b",
+   "\\bhousework\\b"
+  ],
+  "de": [
+   "\\bpflichten?\\b",
+   "haushaltspflicht",
+   "\\bhausarbeit(en)?\\b",
+   "haushaltsarbeit",
+   "haushaltsaufgabe",
+   "hausaufgabe",
+   "\\bämtli",
+   "\\bhausdienst",
+   "\\bputzplan",
+   "\\bhaushaltsdienst"
+  ],
+  "uk": [
+   "обов['’ʼ]яз(ок|ку|ком|ки|ків|кам|ками|ках)\\b",
+   "домашн\\w*\\s+(справ|робот|обов|завдан)\\w*",
+   "хатн\\w*\\s+(справ|робот)\\w*",
+   "по\\s+господарству",
+   "\\bнаклейк\\w*",
+   "\\bкоп[иі]лк\\w*",
+   "\\bочк(и|ів|ами|ам|ах)\\b",
+   "\\bподряд\\b",
+   "\\bребьон\\w*"
+  ],
+  "es": [
+   "\\btareas?\\s+(del\\s+hogar|dom[eé]sticas?|de\\s+(la\\s+)?casa)\\b",
+   "\\bquehaceres?\\b",
+   "\\blabores?\\b",
+   "\\boficios?\\s+(de\\s+la\\s+casa|del\\s+hogar|dom[eé]sticos?)\\b",
+   "\\bhacer\\s+(los|tus|sus)\\s+oficios\\b",
+   "\\bfaenas?\\b",
+   "\\bobligaciones\\s+(dom[eé]sticas|del\\s+hogar|de\\s+(la\\s+)?casa)\\b",
+   "\\bdeberes\\b",
+   "\\btrabajos?\\s+dom[eé]sticos?\\b",
+   "\\bmandados?\\b",
+   "\\bvosotr[oa]s\\b",
+   "\\bpegatinas?\\b",
+   "\\bcalcoman[ií]as?\\b",
+   "\\bhuchas?\\b",
+   "\\bordenador(es)?\\b",
+   "\\bcog(er|e|es|en|é|í|iste|ió|imos|ido|ida)\\b",
+   "\\bniñ(@|x|e)s?(?!\\w)"
+  ],
+  "fr": [
+   "\\bcorvées?\\b",
+   "\\btâches?\\s+(ménagères?|domestiques?)\\b",
+   "\\btravaux\\s+(ménagers|domestiques)\\b",
+   "\\btravail\\s+(ménager|domestique)\\b",
+   "\\bfaire\\s+le\\s+ménage\\b",
+   "\\bdevoirs\\b",
+   "\\bobligations?\\b(?!\\s+l[ée]gales?)",
+   "\\bstickers?\\b",
+   "\\bstreaks?\\b",
+   "\\bboosters?\\b"
+  ],
+  "sv": [
+   "syssl(a|an|or|orna)\\b",
+   "hush[åa]llsarbet",
+   "\\bhemarbet",
+   "hush[åa]llsuppgift",
+   "\\bhemuppgift",
+   "\\bplikt(en|er|erna)?\\b",
+   "l[äa]x(a|an|or|orna|hj[äa]lp)\\b",
+   "\\bg[öo]rom[åa]l",
+   "\\bm[åa]sten(a)?\\b",
+   "st[äa]dschema",
+   "st[äa]dlist"
+  ],
+  "da": [
+   "\\bpligt(en|er|erne)?\\b",
+   "\\bhuslig(e)?\\s+(pligt|opgave|gøremål|arbejde)\\w*",
+   "\\bhusarbejde\\w*",
+   "\\bhusholdnings(opgave|arbejde|pligt)\\w*",
+   "\\btjans(e|en|er|erne)?\\b",
+   "\\blektie(r|rne)?\\b",
+   "\\brengøringsplan\\w*",
+   "\\bpoints\\b(?!\\})",
+   "\\bstreaks?\\b",
+   "\\bboosters?\\b"
+  ],
+  "nb": [
+   "\\bgjøremål",
+   "\\bhusarbeid",
+   "\\bhusstell",
+   "\\bhus(holdnings)?oppgave",
+   "\\bhjemmeoppgave",
+   "\\barbeidsoppgave",
+   "\\bhusplikt",
+   "\\bplikt(er|ene|en)?\\b",
+   "\\blekse(r|ne|n)?\\b",
+   "\\bstreaks?\\b",
+   "\\bstickers?\\b",
+   "\\bboosters?\\b",
+   "\\bklisterm[æä]rk",
+   "\\bopgave",
+   "\\buppdrag",
+   "\\bindstilling",
+   "\\binställning",
+   "\\b(mig|dig|hvad|efter|och|inte|också)\\b",
+   "\\b(ikkje|kva|berre|eg)\\b"
+  ],
+  "fi": [
+   "\\bkotit(yö|ö)\\w*",
+   "\\btaloust(yö|ö)\\w*",
+   "askare\\w*",
+   "velvollisuu\\w*",
+   "velvollisuuk\\w*",
+   "kotitehtäv\\w*",
+   "\\bläksy\\w*",
+   "kotihomm\\w*",
+   "siivousvuor\\w*",
+   "\\bduun\\w*",
+   "\\bmissio\\w*",
+   "\\bsti(ck|kk)er\\w*",
+   "\\bstreak\\w*",
+   "\\bboosteri?\\w*"
+  ],
+  "cs": [
+   "(?<!právní )(?<!právních )(?<!zákonné )(?<!zákonných )(?<!zákonnou )(?<!právní )\\bpovinnost\\w*",
+   "\\bdomác\\w*\\s+(úkol|pr[aá]c|povinnost)\\w*",
+   "\\bpr[aá]c\\w*\\s+(v\\s+domácnosti|kolem\\s+domu|okolo\\s+domu)\\b",
+   "\\bpomoc\\w*\\s+v\\s+domácnosti\\b",
+   "\\búkolníč\\w*",
+   "\\bmak(at|ám|áš|á|áme|áte|ají)\\b",
+   "\\bdřin\\w*",
+   "\\bsklep\\w*",
+   "\\bpunkt\\w*",
+   "\\bkont(o|a|u|em|ech)\\b",
+   "\\bšuk\\w*",
+   "\\bnálep\\w*",
+   "\\bzadání\\b"
+  ],
+  "lt": [
+   "\\bpareig(a|os|ai|ą|oje|ų|oms|omis|ose)\\b",
+   "(?<!teisinė )(?<!teisinės )(?<!teisinę )(?<!teisine )(?<!teisinei )(?<!teisinėje )\\bprievol\\w*",
+   "\\bnamų\\s+(ruoš|darb|ūkio\\s+darb|užduot)\\w*",
+   "\\bbuities\\s+darb\\w*",
+   "\\bruošos\\s+darb\\w*",
+   "\\bnaklejk\\w*",
+   "\\bkopilk\\w*",
+   "\\bočk(ai|ų|us|ams)\\b",
+   "\\bmagazin\\w*",
+   "\\bužskait\\w*",
+   "\\bpilnai\\b",
+   "\\bsekant(is|i|į|ys|ieji|ą)\\b",
+   "\\bstiker\\w*",
+   "\\bbonus\\w*",
+   "\\bakaunt\\w*",
+   "\\baplikacij\\w*",
+   "\\bprisilogin\\w*|\\bužsilogin\\w*|\\batsilogin\\w*"
+  ],
+  "sk": [
+   "(?<!zákonnej )(?<!zákonná )(?<!zákonnú )(?<!zákonných )(?<!zmluvnej )\\bpovinnos\\w*",
+   "\\bdomác\\w*\\s+(práce|prác|úloh|povinnos|robot|činnos)\\w*",
+   "\\b(práce|prác\\w*|úloh\\w*|robot\\w*|povinnos\\w*)\\s+(v|okolo|po)\\s+(domácnost|dom)\\w*",
+   "\\bupratovacie\\s+úloh\\w*",
+   "\\bzadani[eaou]\\w*",
+   "\\btlačítk\\w*",
+   "\\bkasičk\\w*",
+   "\\bzdarma\\b",
+   "\\bnaviac\\b",
+   "\\bjedná\\s+sa\\b",
+   "\\bužívateľ\\w*",
+   "\\bdoporuč\\w*",
+   "\\bohľadne\\b",
+   "\\bkľud\\w*",
+   "\\bbehom\\b",
+   "\\bzrovna\\b",
+   "\\bsklep\\w*",
+   "\\bšuk\\w*",
+   "\\briedk\\w*\\s+(nálep|avatar|rámč)\\w*",
+   "\\bdane\\s+osobn\\w*"
+  ],
+  "nl": [
+   "\\bklus(je|jes|sen)?\\b",
+   "klusjes",
+   "\\bkarwei",
+   "\\bcorvee",
+   "huishoudelijk(e)? (werk|taken|klus)",
+   "huishoud(taak|taken|klus)",
+   "\\bplicht(en)?\\b",
+   "\\bverplichting",
+   "\\bhuiswerk",
+   "\\bta(ak|ken|akje|akjes)\\b",
+   "poetsschema",
+   "schoonmaakrooster",
+   "taakverdeling",
+   "\\bfamilienaam"
+  ],
+  "it": [
+   "\\bfaccend[ae]\\b",
+   "\\blavori\\s+(domestici|di\\s+casa)\\b",
+   "\\blavoretti\\s+(domestici|di\\s+casa)\\b",
+   "\\bpulizie\\s+(di\\s+casa|domestiche)\\b",
+   "\\bmansion[ei]\\b",
+   "\\bincombenz[ae]\\b",
+   "\\bcompit[oi]\\b(?!\\s+di\\s+interesse)",
+   "\\bdoveri\\b",
+   "\\b(il|un|del|al|dal|nel|sul)\\s+dovere\\b",
+   "\\bobblig(o|hi)\\b(?!\\s+legal[ei])",
+   "\\bstickers?\\b",
+   "\\bstreaks?\\b",
+   "\\bboosters?\\b"
+  ],
+  "pt": [
+   "\\btarefas?\\b",
+   "\\bafazeres?\\b",
+   "\\blidas?\\s+(da|de)\\s+casa\\b",
+   "\\btrabalhos?\\s+de\\s+casa\\b",
+   "\\bTPCs?\\b",
+   "\\bli[çc](ão|ões)\\s+de\\s+casa\\b",
+   "\\bdeveres?\\s+de\\s+casa\\b",
+   "\\bobriga[çc](ão|ões)\\s+(dom[ée]sticas?|de\\s+casa)\\b",
+   "\\bservi[çc]os?\\s+(de\\s+casa|dom[ée]sticos?)\\b",
+   "\\bfaxinas?\\b",
+   "\\btelem[óo]ve(l|is)\\b",
+   "\\bcelular(es)?\\b",
+   "\\bmealheiros?\\b",
+   "\\bfigurinhas?\\b",
+   "\\bcromos?\\b",
+   "\\bautocolantes?\\b",
+   "\\bmam[ãa]e\\b",
+   "\\bpapai\\b",
+   "\\bmamã\\b",
+   "\\bpapá\\b",
+   "\\bapelidos?\\b",
+   "\\butilizador(es|as?)?\\b",
+   "\\busu[áa]ri[oa]s?\\b",
+   "\\baplicativos?\\b",
+   "\\bpr[éê]mios?\\b",
+   "\\bb[óô]nus\\b",
+   "\\bvoc[êe]\\b",
+   "\\b(o|a)\\s+senhora?\\b",
+   "\\b(teu|tua|teus|tuas)\\b",
+   "\\b(colec|ac|direc|selec|protec|correc)ção\\b",
+   "\\bóptim[oa]s?\\b",
+   "\\brapariga\\b",
+   "\\bputos?\\b",
+   "\\bbichas?\\b"
+  ],
+  "ja": [
+   "家事",
+   "雑用",
+   "(?<!法的)(?<!法令上の)義務",
+   "ぎむ",
+   "仕事",
+   "しごと",
+   "宿題",
+   "しゅくだい",
+   "ざつよう",
+   "用事",
+   "ようじ",
+   "当番",
+   "とうばん",
+   "ノルマ",
+   "任務",
+   "課題",
+   "タスク",
+   "手伝わせ",
+   "てつだわせ",
+   "しなさい",
+   "ステッカー",
+   "ストリーク",
+   "ブースター",
+   "リワード",
+   "ガチャ",
+   "あなた",
+   "貴方",
+   "シールド"
+  ]
+ }
+}

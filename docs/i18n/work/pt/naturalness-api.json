@@ -1,0 +1,47 @@
+{
+ "notify.digest_body_more": {
+  "verdict": "change",
+  "proposed": "{titles} e outras",
+  "reason": "«e mais» fica pendurado; «e outras» (notificações) natural"
+ },
+ "api_err.task_has_history": {
+  "verdict": "change",
+  "proposed": "Esta missão já foi cumprida, por isso não pode ser alterada. Para dar a missão de novo, atualize para a versão mais recente.",
+  "reason": "«para… para» repetido; ordem mais natural"
+ },
+ "api_err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Não pode dar mais pontos do que a missão vale.",
+  "reason": "frase elíptica pouco clara; igual a err.points_too_high"
+ },
+ "email_reset.not_you": {
+  "verdict": "change",
+  "proposed": "Se não fez este pedido, ignore esta mensagem.",
+  "reason": "«Se não foi quem fez o pedido» é pesado"
+ },
+ "page_privacy.s3_item1": {
+  "verdict": "change",
+  "proposed": "O perfil da criança é criado e gerido pelos pais ou pelo responsável legal. A criança entra com um código QR de uso único ou com um código de 6 dígitos dado por um adulto; o consentimento e a supervisão cabem aos pais.",
+  "reason": "«com 6 dígitos dados» incompleto"
+ },
+ "page_privacy.s6_item1": {
+  "verdict": "change",
+  "proposed": "Dados da conta e da família: enquanto a conta existir. Quando a conta ou a família é apagada, os dados são apagados de imediato, incluindo as fotos.",
+  "reason": "termo do cartão: apagar (não «eliminar»)"
+ },
+ "page_delete.what_deleted_item1": {
+  "verdict": "change",
+  "proposed": "<strong>Conta de adulto:</strong> e-mail, hash da senha, nome, foto de perfil, sessões, tokens de notificação, códigos de convite e de mudança de senha. As missões criadas por essa pessoa continuam na família, sem os dados dela: passam para o administrador (ou para o novo administrador, se quem apaga a conta passou a função).",
+  "reason": "parêntese confuso («também ao novo, se…»)"
+ },
+ "tester_email.intro_html": {
+  "verdict": "change",
+  "proposed": "Há uma nova versão de {app_name}. Obrigado por testarem!",
+  "reason": "«participar nos» (PT) vs «dos» (BR); forma neutra"
+ },
+ "tester_email.intro_text": {
+  "verdict": "change",
+  "proposed": "Há uma nova versão de {app_name} ({version}). Obrigado por testarem!",
+  "reason": "idem intro_html"
+ }
+}

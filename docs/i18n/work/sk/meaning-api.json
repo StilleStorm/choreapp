@@ -1,0 +1,31 @@
+{
+ "api_err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany (doplnione tylko orzeczenie)."
+ },
+ "page_privacy.s3_item1": {
+  "decision": "use_naturalness",
+  "reason": "Sens i obietnica (zgoda i nadzór po stronie rodzica) zachowane."
+ },
+ "page_delete.in_app_item2": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany."
+ },
+ "page_delete.in_app_p1": {
+  "decision": "fix",
+  "text": "<strong>Správca rodiny</strong> (dospelý, ktorý rodinu založil, alebo ten, komu bola táto rola odovzdaná): ak sú v rodine ďalší dospelí, vyberte <strong>Odovzdať rolu správcu</strong>, určte nového správcu a potom ťuknite na <strong>Odstrániť účet</strong>; rodina zostane. Môžete tiež vybrať <strong>Odstrániť celú rodinu</strong>. Ak ste jediný dospelý, môžete odstrániť len celú rodinu. Rolu môžete odovzdať aj bez odstránenia účtu: <strong>Nastavenia → Rodičia a opatrovníci → Odovzdať rolu správcu</strong>.",
+  "reason": "Kod aplikacji (settings/+page.svelte 715-760): przycisku „Przekaż rolę administratora i usuń tylko moje konto” NIE MA; jest „Przekaż rolę administratora”, potem „Usuń konto”. Obietnica (rola przekazana, usuwane tylko własne konto, rodzina zostaje) zachowana; cytowane nazwy = aplikacja. Błąd jest w polskim źródle (api.json page_delete.in_app_p1 + pages.ts:130 + decisions.md:28) – redaktor powinien poprawić pl."
+ },
+ "page_delete.what_deleted_p1": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany (nezvratné, logi znikają po kilku dniach)."
+ },
+ "tester_email.kids_no_phone_body": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany."
+ },
+ "tester_email.kids_no_phone_text": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany."
+ }
+}

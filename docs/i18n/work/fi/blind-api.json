@@ -1,0 +1,941 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "one": "Sinulla on {count} ilmoitus",
+   "other": "Sinulla on {count} ilmoitusta"
+  },
+  "who": "both",
+  "where": "Push notification title: morning digest of notifications held back during quiet hours",
+  "vars": [
+   "count"
+  ]
+ },
+ "notify.digest_body_more": {
+  "text": "{titles} ja muita",
+  "who": "both",
+  "where": "Push notification body of the digest when more than 3 notifications were held back (with 3 or fewer the body is just the titles)",
+  "vars": [
+   "titles"
+  ]
+ },
+ "notify.task_new_title": {
+  "text": "Uusi tehtävä",
+  "who": "child",
+  "where": "Push notification title: a parent added a mission for the child; body = mission title"
+ },
+ "notify.report_title": {
+  "text": "{name} teki tehtävän!",
+  "who": "parent",
+  "where": "Push notification title to parents: a child reported a mission as done",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.report_body": {
+  "text": "{title}. Tarkista ja hyväksy.",
+  "who": "parent",
+  "where": "Push notification body to parents: submission waiting for approval",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.approved_title": {
+  "text": "Hyväksytty! +{points} p",
+  "who": "child",
+  "where": "Push notification title to the child: a parent approved the mission",
+  "vars": [
+   "points"
+  ]
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · sait uuden tarran!",
+  "who": "child",
+  "where": "Push notification body after approval when the child got a sticker; without a sticker the body is just the mission title",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_title": {
+  "text": "Palautettu: {title}",
+  "who": "child",
+  "where": "Push notification title to the child: a parent sent the submission back",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_body_default": {
+  "text": "Aikuinen pyytää korjaamaan tämän. Yritä vielä kerran!",
+  "who": "child",
+  "where": "Push notification body on rejection when the parent wrote no comment (otherwise the body is the parent's comment)"
+ },
+ "notify.reward_title": {
+  "text": "{name} valitsi palkinnon",
+  "who": "parent",
+  "where": "Push notification title to parents: a child chose a reward",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} p). Merkitse, kun olet antanut sen.",
+  "who": "parent",
+  "where": "Push notification body to parents: reward waiting to be handed over",
+  "vars": [
+   "reward",
+   "cost"
+  ]
+ },
+ "notify.bonus_title": {
+  "text": "Bonus! +{amount} p",
+  "who": "child",
+  "where": "Push notification title to the child: a parent gave bonus points",
+  "vars": [
+   "amount"
+  ]
+ },
+ "notify.bonus_body": {
+  "text": "Syy: {reason}",
+  "who": "child",
+  "where": "Push notification body of the bonus",
+  "vars": [
+   "reason"
+  ]
+ },
+ "notify.reminder_title": {
+  "text": "Tämän päivän tehtävät",
+  "who": "child",
+  "where": "Push notification title: daily reminder about unfinished missions (at the family's reminder time)"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "one": "Yksi tehtävä jäljellä. Pystyt siihen!",
+   "other": "{count} tehtävää jäljellä. Pystyt siihen!"
+  },
+  "who": "child",
+  "where": "Push notification body of the daily reminder",
+  "vars": [
+   "count"
+  ]
+ },
+ "api_err.date_in_past": {
+  "text": "Tehtävää ei voi lisätä menneelle päivälle. Lisää se tälle päivälle.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code date_in_past) when adding a mission with a past date"
+ },
+ "api_err.task_has_history": {
+  "text": "Tämä tehtävä on jo tehty, joten sitä ei voi muuttaa. Päivitä sovellus, niin voit antaa sen uudelleen.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code task_has_history) when editing a mission that already has completions (relevant to older app versions)"
+ },
+ "api_err.invite_invalid": {
+  "text": "Koodi ei toimi – se on ehkä vanhentunut. Pyydä aikuiselta uusi koodi ja yritä uudelleen.",
+  "who": "child",
+  "where": "Error message (HTTP 404, code invite_invalid) when checking/using an invitation code (QR or 6 digits)"
+ },
+ "api_err.invite_expired": {
+  "text": "Tämä koodi on vanhentunut tai jo käytetty – pyydä aikuiselta uusi koodi.",
+  "who": "child",
+  "where": "Error message (HTTP 410, code invite_expired): the invitation code expired or was already used"
+ },
+ "api_err.points_too_high": {
+  "text": "Enintään tehtävän pistemäärä.",
+  "who": "parent",
+  "where": "Error message (HTTP 400, code points_too_high): accepting for fewer points with more points than the mission is worth"
+ },
+ "api_err.feature_disabled": {
+  "text": "Omat tarrapussit eivät ole käytössä ilmaisversiossa. Aiemmin lisätyt tarrapussit toimivat edelleen.",
+  "who": "parent",
+  "where": "Error message (HTTP 403, code feature_disabled) when trying to add a custom pack/sticker image while the feature is turned off"
+ },
+ "api_err.move_to_today": {
+  "text": "Jos haluat kuitata myöhästyneen tehtävän, siirrä se tälle päivälle.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today) when approving/accepting a mission from a past day"
+ },
+ "api_err.move_to_today_future": {
+  "text": "Jos haluat kuitata tämän tehtävän, siirrä se tälle päivälle.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today_future) when a parent marks done a mission scheduled for a future day"
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Salasanan vaihtokoodi",
+  "who": "parent",
+  "where": "Password reset email, subject line",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.intro": {
+  "text": "Joku pyysi salasanan vaihtoa tilille {app_name}-sovelluksessa (perheen tehtävät ja palkinnot).",
+  "who": "parent",
+  "where": "Password reset email, first paragraph (text and HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.code_line": {
+  "text": "Koodisi: {code}",
+  "who": "parent",
+  "where": "Password reset email, line with the code (in HTML the code is bold and enlarged)",
+  "vars": [
+   "code"
+  ]
+ },
+ "email_reset.validity": {
+  "text": "Koodi on voimassa 15 minuuttia.",
+  "who": "parent",
+  "where": "Password reset email, paragraph about how long the code is valid"
+ },
+ "email_reset.not_you": {
+  "text": "Jos et pyytänyt tätä, voit jättää viestin huomiotta.",
+  "who": "parent",
+  "where": "Password reset email, security paragraph"
+ },
+ "email_reset.reply_footer": {
+  "text": "Vastaukset tähän viestiin menevät {app_name}-sovelluksen tekijälle.",
+  "who": "parent",
+  "where": "Password reset email, footer (grey and smaller in HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "api_label.ledger_bonus": {
+  "text": "Bonus aikuiselta: {note}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: bonus from a parent",
+  "vars": [
+   "note"
+  ]
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Tehtävä",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points for a mission when it has no title (normally the mission title is shown)"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Bonus: kaikki tarrat kerätty",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a sticker when the child already has them all"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Putkibonus",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a streak pack"
+ },
+ "api_label.ledger_shop": {
+  "text": "Kauppa: {item}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: purchase in the shop",
+  "vars": [
+   "item"
+  ]
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "esine",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: fallback item name in the shop purchase entry when the item has no name"
+ },
+ "api_label.ledger_reward": {
+  "text": "Palkinto: {reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: chosen reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "Säästöpossuun",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: deposit into the piggy bank"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "Säästöpossusta",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: withdrawal from the piggy bank"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Säästöbonus",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: piggy bank bonus"
+ },
+ "api_label.ledger_refund": {
+  "text": "Hyvitys: {reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: refund of points for a cancelled reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Tehtävien ja palkintojen kuvakkeet (sisäänrakennetut)",
+  "who": "parent",
+  "where": "Licences screen: name of the built-in icon pack (first item of the list from GET /licenses)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, MIT-lisenssi",
+  "who": "parent",
+  "where": "Licences screen: attribution of the built-in pack"
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}",
+  "who": "public",
+  "where": "Privacy policy and account deletion pages: browser tab title (<title>)",
+  "vars": [
+   "title",
+   "app_name"
+  ]
+ },
+ "page_privacy.html_title": {
+  "text": "Tietosuojaseloste",
+  "who": "public",
+  "where": "Privacy policy page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_privacy.title": {
+  "text": "{app_name}-sovelluksen tietosuojaseloste",
+  "who": "public",
+  "where": "Privacy policy page: H1 heading of the page"
+ },
+ "page_privacy.updated": {
+  "text": "Päivitetty viimeksi: {updated_date}",
+  "who": "public",
+  "where": "Privacy policy page: grey subtitle under the H1",
+  "vars": [
+   "updated_date"
+  ]
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>Lyhyesti:</strong> keräämme vain sen, mitä sovellus tarvitsee toimiakseen perheessä. Lapset eivät anna sähköpostiosoitetta, salasanaa eivätkä oikeaa nimeään. Ei mainoksia, analytiikkaa eikä seurantaa. Emme myy tietoja emmekä luovuta niitä kenellekään muulle kuin yrityksille, jotka huolehtivat sovelluksen teknisestä toiminnasta.",
+  "who": "public",
+  "where": "Privacy policy page: summary paragraph in a highlighted box"
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Kuka vastaa tiedoista",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s1_p1": {
+  "text": "Rekisterinpitäjä on {controller}. Yhteys kaikissa tietosuojaa koskevissa asioissa: <a href=\"mailto:{contact_email}\">{contact_email}</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email",
+   "controller"
+  ]
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. Mitä tietoja keräämme ja miksi",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Tiedot",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 1"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "Kenen",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 2"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Tarkoitus",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 3"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "Sähköpostiosoite ja salasana (tallennamme vain salasanan PBKDF2-tiivisteen, emme koskaan itse salasanaa)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'data'"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "aikuiset",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'whose'"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "kirjautuminen, unohtuneen salasanan vaihtaminen",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'purpose'"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Aikuisen nimi, perheen nimi",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'data'"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "aikuiset",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'whose'"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "näyttäminen perheenjäsenille sovelluksessa",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'purpose'"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Sovelluksessa valittu lapsen nimi (voi olla lempinimi; pyydämme, ettei sukunimeä kirjoiteta)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'data'"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "lapset",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'whose'"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "näyttäminen perheenjäsenille sovelluksessa",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'purpose'"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Profiilikuva (vapaaehtoinen, pienennetään puhelimessa 256 pikseliin)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'data'"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "vain aikuiset",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'whose'"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "perheelle näkyvä profiilikuva",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'purpose'"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Valittu avatar ja kehys (sovelluksen valmiita kuvia)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'data'"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "kaikki",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'whose'"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "perheelle näkyvä profiilikuva",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'purpose'"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Tehtävät, ilmoitukset niiden tekemisestä, hyväksynnät, vanhemman kommentit, pisteet, tarrat, palkinnot ja niiden luovutus",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'data'"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "perhe",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'whose'"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "sovelluksen toiminta",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'purpose'"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Kuvat, joita vanhempi on lisännyt omiin tarrapusseihin",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'data'"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "aikuiset",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'whose'"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "tarrat ja palkinnot perheessä",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'purpose'"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Asetukset: aikavyöhyke, hiljaiset tunnit, muistutuksen kellonaika, sovelluksen ulkoasu",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'data'"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "perhe",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'whose'"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "sovelluksen toiminta",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'purpose'"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Push-ilmoitusten tunniste (Firebase Cloud Messaging) ja sovelluksen versionumero",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'data'"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "kaikki",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'whose'"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "ilmoitusten lähettäminen tehtävistä ja palkinnoista",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'purpose'"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Istuntotunniste (satunnainen, tallennamme vain sen tiivisteen)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'data'"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "kaikki",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'whose'"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "kirjautuneena pysyminen",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'purpose'"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "IP-osoite",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'data'"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "kaikki",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'whose'"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "suojaus salasanojen ja koodien arvailulta (yrityslaskurit nollataan 15–60 minuutin kuluttua) sekä palvelimen tekniset lokit (muutama päivä)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'purpose'"
+ },
+ "page_privacy.s2_p1": {
+  "text": "Emme kerää sijaintia, yhteystietoja, puhelinnumeroa, mainostunnistetta emmekä tietoja muiden sovellusten käytöstä. Sovelluksessa ei ole mainoksia eikä analytiikkatyökaluja.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s2_p2": {
+  "text": "Liittymiseen käytettävän QR-koodin lukee Googlen koodinlukija (Google ML Kit / Google Play -palvelut) suoraan puhelimessa; sovellus ei saa pääsyä kameraan eikä sillä otettuihin kuviin.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Lapset",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s3_item1": {
+  "text": "Lapsen profiilin luo ja sitä hallinnoi vanhempi tai huoltaja. Lapsi liittyy aikuiselta saadulla kertakäyttöisellä QR-koodilla tai 6 numerolla; suostumus ja valvonta kuuluvat vanhemmalle.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item2": {
+  "text": "Lapselta emme kerää sähköpostiosoitetta, salasanaa, sukunimeä, syntymäaikaa emmekä sijaintia. Lapsi valitsee vain nimen (voi olla lempinimi) sekä avatarin ja kehyksen sovelluksen valmiista kuvista. Lapset eivät voi lisätä valokuvia.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item3": {
+  "text": "Lapsen tiedot näkee vain hänen perheensä sovelluksessa. Ne eivät ole julkisia eivätkä päädy kenellekään muulle.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item4": {
+  "text": "Vanhempi voi milloin tahansa muuttaa lapsen nimen tai poistaa hänen profiilinsa kaikkine tietoineen (Asetukset → lapsi → Poista perheestä).",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Käsittelyn oikeusperuste (yleinen tietosuoja-asetus)",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Sopimuksen täytäntöönpano eli käyttämäsi palvelun tarjoaminen (yleisen tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta): tili, perhe, tehtävät, ilmoitukset.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item2": {
+  "text": "Oikeutettu etu (yleisen tietosuoja-asetuksen 6 artiklan 1 kohdan f alakohta): tietoturva, väärinkäytösten estäminen, tekniset lokit.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item3": {
+  "text": "Lapsen tietoja käsittelemme hänen profiilinsa luoneen vanhemman tai laillisen huoltajan pyynnöstä ja valvonnassa.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Missä tiedot ovat ja kuka niitä käsittelee",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s5_p1": {
+  "text": "Emme myy tietoja emmekä luovuta niitä muille yrityksille markkinointitarkoituksiin. Käytämme vain palveluntarjoajia, jotka huolehtivat sovelluksen teknisestä toiminnasta toimeksiannostamme:",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: sovelluksen palvelin, tietokanta ja tiedostot (Cloudflare Workers, D1, R2). Tietokanta ja tiedostot säilytetään Euroopassa (Länsi-Euroopan alue). Cloudflare lähettää myös salasanan vaihtokoodin sisältävät sähköpostit (Cloudflare Email Sending).",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: push-ilmoitusten toimittaminen puhelimeen. Ilmoitus sisältää lyhyen tekstin, esimerkiksi tehtävän nimen ja henkilön nimen.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit / Google Play -palvelut</strong>: puhelimessa toimiva QR-koodinlukija.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_p2": {
+  "text": "Jos palveluntarjoaja käsittelee tietoja Euroopan talousalueen ulkopuolella, käsittely perustuu vakiomuotoisiin tietosuojalausekkeisiin tai Euroopan komission tietosuojan riittävyyttä koskevaan päätökseen.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_p3": {
+  "text": "Yhteys palvelimeen on salattu (HTTPS). Valokuvat ja kuvat ovat saatavilla vain allekirjoitettujen osoitteiden kautta, jotka ovat voimassa enintään 48 tuntia.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. Kuinka kauan säilytämme tietoja",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Tilin ja perheen tiedot: niin kauan kuin tili on olemassa. Kun tili tai perhe poistetaan, tiedot poistetaan heti, myös valokuvat.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item2": {
+  "text": "Kutsukoodit ja salasanan vaihtokoodit: voimassa 15 minuuttia, sen jälkeen käyttökelvottomia.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item3": {
+  "text": "Kirjautumisyritysten laskurit (IP-osoitteen tai sähköpostiosoitteen kanssa): 15 minuutista 1 tuntiin.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item4": {
+  "text": "Palvelimen tekniset lokit Cloudflarella: muutama päivä.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item5": {
+  "text": "Ilmoitustunnisteet: uloskirjautumiseen tai tilin poistamiseen asti tai kunnes Google mitätöi tunnisteen.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Tilin poistaminen",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s7_p1": {
+  "text": "Tilin voi poistaa sovelluksessa: Asetukset → Tili → Poista tili. Perheen ylläpitäjä voi ensin siirtää ylläpitäjän roolin toiselle aikuiselle ja poistaa vain oman tilinsä tai poistaa koko perheen kaikkine tietoineen. Voit myös kirjoittaa osoitteeseen <a href=\"mailto:{contact_email}\">{contact_email}</a> tilin sähköpostiosoitteesta. Lisätietoja: <a href=\"/delete-account\">näin poistat tilin</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Oikeutesi",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s8_p1": {
+  "text": "Sinulla on oikeus saada pääsy tietoihisi sekä oikeus tietojen oikaisemiseen ja poistamiseen, käsittelyn rajoittamiseen, tietojen siirtämiseen järjestelmästä toiseen ja käsittelyn vastustamiseen. Vanhempi tai huoltaja käyttää näitä oikeuksia lapsen puolesta. Useimmat muutokset voit tehdä itse sovelluksessa; muissa asioissa kirjoita osoitteeseen <a href=\"mailto:{contact_email}\">{contact_email}</a>, niin vastaamme 30 päivän kuluessa.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_p2": {
+  "text": "Sinulla on myös oikeus tehdä valitus Puolan valvontaviranomaiselle, henkilötietojen suojasta vastaavan viraston puheenjohtajalle (Prezes Urzędu Ochrony Danych Osobowych, UODO), ul. Stawki 2, 00-193 Varsova, Puola, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Muutokset",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s9_p1": {
+  "text": "Kerromme tämän selosteen tärkeistä muutoksista sovelluksessa. Viimeisimmän muutoksen päivämäärä on sivun yläosassa.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_delete.html_title": {
+  "text": "Tilin poistaminen",
+  "who": "public",
+  "where": "Account deletion page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_delete.title": {
+  "text": "Näin poistat tilin {app_name}-sovelluksessa",
+  "who": "public",
+  "where": "Account deletion page: H1 heading of the page"
+ },
+ "page_delete.subtitle": {
+  "text": "{app_name}-sovellus, {controller}",
+  "who": "public",
+  "where": "Account deletion page: grey subtitle under the H1",
+  "vars": [
+   "controller"
+  ]
+ },
+ "page_delete.in_app_heading": {
+  "text": "Sovelluksessa (heti)",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Kirjaudu sisään aikuisena.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item2": {
+  "text": "Avaa <strong>Asetukset</strong> ja vieritä kohtaan <strong>Tili</strong>.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item3": {
+  "text": "Napauta <strong>Poista tili</strong>.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item4": {
+  "text": "Kirjoita salasanasi ja vahvista.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Perheen ylläpitäjä</strong> (aikuinen, joka loi perheen, tai aikuinen, jolle rooli on siirretty): jos perheessä on muita aikuisia, valitse <strong>Siirrä ylläpitäjän rooli ja poista vain oma tilini</strong> ja valitse uusi ylläpitäjä; perhe säilyy. Voit myös valita <strong>Poista koko perhe</strong>. Jos olet ainoa aikuinen, voit poistaa vain koko perheen. Roolin voi siirtää myös poistamatta tiliä: <strong>Asetukset → Vanhemmat ja muut aikuiset → Siirrä ylläpitäjän rooli</strong>.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.in_app_p2": {
+  "text": "Lapsen profiilin poistaa perheen ylläpitäjä: <strong>Asetukset → napauta lasta → Poista perheestä</strong>. Lapsilla ei ole omaa tiliä sähköpostiosoitteella.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.by_email_heading": {
+  "text": "Sähköpostilla (30 päivän kuluessa)",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "Jos et pääse sovellukseen, kirjoita osoitteeseen <a href=\"mailto:{contact_email}?subject=Tilin%20poistaminen\">{contact_email}</a> siitä sähköpostiosoitteesta, jolla kirjaudut, ja pyydä poistamaan tilisi (tai koko perhe, jos olet sen ylläpitäjä). Poistamme tiedot 30 päivän kuluessa ja vahvistamme sen sähköpostilla.",
+  "who": "public",
+  "where": "Account deletion page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "Mitä poistetaan",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>Aikuisen tili:</strong> sähköpostiosoite, salasanan tiiviste, nimi, profiilikuva, istunnot, ilmoitustunnisteet, kutsukoodit ja salasanan vaihtokoodit. Tämän henkilön luomat tehtävät jäävät perheeseen (ne siirtyvät ylläpitäjälle, myös uudelle, jos poistaja siirsi roolin) ilman hänen tietojaan.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Koko perhe (ylläpitäjä):</strong> kaikki jäsenet ja heidän tietonsa, tehtävät, ilmoitukset tehdyistä tehtävistä, pisteet, tarrat, palkinnot, omat tarrapussit, kaikki valokuvat ja kuvat, perheen asetukset.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Lapsen profiili:</strong> nimi, avatar ja kehykset, pisteet, tarrat, tehtävä- ja palkintohistoria, istunnot ja ilmoitustunnisteet.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "Poistaminen sovelluksessa tapahtuu heti, eikä sitä voi perua. Emme säilytä kopioita poistetuista tiedoista. Palvelimen lyhytaikaiset tekniset lokit (IP-osoite, pyynnön aika) häviävät itsestään muutamassa päivässä.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Tietosuojaseloste</a>",
+  "who": "public",
+  "where": "Account deletion page: link to the privacy policy at the end of the page"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Tilin poistaminen",
+  "who": "public",
+  "where": "Account deletion page: default email subject in the mailto link (URL-encoded)"
+ },
+ "tester_email.subject": {
+  "text": "{app_name}-sovelluksen uusi versio ({version}) odottaa!",
+  "who": "public",
+  "where": "Email to testers (Google Play): subject line",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.header_tagline": {
+  "text": "perheen seikkailut · versio {version}",
+  "who": "public",
+  "max": 40,
+  "where": "Email to testers (Google Play): HTML header, caption under the app name (small font)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.greeting": {
+  "text": "Hei!",
+  "who": "public",
+  "where": "Email to testers (Google Play): greeting (HTML and text)"
+ },
+ "tester_email.intro_html": {
+  "text": "{app_name}-sovelluksesta on uusi versio. Kiitos, että testaatte sitä kanssamme!",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (HTML)"
+ },
+ "tester_email.intro_text": {
+  "text": "{app_name}-sovelluksesta on uusi versio ({version}). Kiitos, että testaatte sitä kanssamme!",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (text version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.whats_new_heading": {
+  "text": "Mitä uutta",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the box listing what is new (with a colon in the text version); list items are release notes from a file"
+ },
+ "tester_email.parents_heading": {
+  "text": "Vanhemmille",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for parents (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "Ettekö ole vielä mukana testeissä?",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Liittykää ja asentakaa sovellus Google Playsta samalla Google-tilillä, johon tämä viesti tuli.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who have not joined yet (HTML)"
+ },
+ "tester_email.parents_join_text": {
+  "text": "Ettekö ole vielä mukana testeissä? Liittykää tästä (samalla Google-tilillä, johon tämä viesti tuli):",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the opt-in link (text version; the link is on the next line)"
+ },
+ "tester_email.join_button": {
+  "text": "Liity testaajaksi",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): orange button, the Google Play opt-in link"
+ },
+ "tester_email.pending_review": {
+  "text": "Google tarkistaa vielä tätä versiota. Testeihin voi liittyä jo nyt, ja jos Google Play näyttää, ettei sovellus ole saatavilla, katsokaa uudelleen muutaman tunnin päästä.",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note under the button, only when the version is awaiting review (PENDING_REVIEW=1)"
+ },
+ "tester_email.parents_already_heading": {
+  "text": "Testaatteko jo?",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Päivittäkää sovellus Google Playssa.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who already joined (HTML)"
+ },
+ "tester_email.parents_update_text": {
+  "text": "Testaatteko jo? Päivittäkää sovellus Google Playssa:",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the store link (text version)"
+ },
+ "tester_email.store_button": {
+  "text": "Avaa Google Playssa",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the app's Google Play page"
+ },
+ "tester_email.kids_heading": {
+  "text": "Lapsille",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for children (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play ei salli lasten (alaikäisten Google-tilien) liittyä testeihin. Testien ajan lapsi voi käyttää {app_name}-sovellusta kahdella tavalla:",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph of the children's section (HTML and text)"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Lapsella ei ole omaa puhelinta",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Käyttäkää Google Playsta asennettua sovellusta vanhemman puhelimessa: valitkaa Asetuksista ”Vaihda lapsen tilille” ja antakaa puhelin lapselle. Paluu vanhemman tilille avataan sormenjäljellä, PIN-koodilla tai kuviolla, samalla tavalla kuin puhelimen lukitus.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Lapsella ei ole omaa puhelinta: käyttäkää Google Playsta asennettua sovellusta vanhemman puhelimessa. Valitkaa Asetuksista ”Vaihda lapsen tilille” ja antakaa puhelin lapselle. Paluu vanhemman tilille avataan sormenjäljellä, PIN-koodilla tai kuviolla, samalla tavalla kuin puhelimen lukitus.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph (text version)"
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Lapsella on oma puhelin",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Asentakaa sovellus siihen tämän linkin kautta. Android kysyy lupaa asentaa sovellus kaupan ulkopuolelta, ja jatkossa sovellus lataa uudet versiot itse.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child with their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Lapsella on oma puhelin: asentakaa sovellus siihen tämän linkin kautta (Android kysyy lupaa asentaa sovellus kaupan ulkopuolelta, uudet versiot sovellus lataa itse):",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the APK link (text version)"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Lataa lapsen puhelimeen",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the APK file"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "Julkaisun jälkeen {app_name}-sovellus on saatavilla Google Playssa myös lasten puhelimiin.",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note at the end of the children's section (HTML and text)"
+ },
+ "tester_email.feedback_html": {
+  "text": "Eikö jokin toimi, tai onko teillä idea? Vastatkaa tähän viestiin – luemme kaiken.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (HTML)"
+ },
+ "tester_email.feedback_text": {
+  "text": "Eikö jokin toimi, tai onko teillä idea? Vastatkaa vain tähän viestiin.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (text version)"
+ },
+ "tester_email.signoff": {
+  "text": "Lämpimät terveiset koko perheelle!",
+  "who": "public",
+  "where": "Email to testers (Google Play): farewell line before the studio signature (HTML and text)"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "Olette {app_name}-sovelluksen testaajalistalla. Ettekö halua enää testata? Vastatkaa ”peruuta”.",
+  "who": "public",
+  "where": "Email to testers (Google Play): footer (small grey font, HTML only)"
+ }
+}

@@ -1,0 +1,67 @@
+{
+  "parent_today.toast_task_not_found": {
+    "verdict": "change",
+    "proposed": "Não foi possível abrir esta missão. Atualize e tente de novo.",
+    "reason": "“encontramos/encontrámos” difere PT/BR; o contexto é “não foi possível abrir”."
+  },
+  "parent_settings.child_added_hint": {
+    "verdict": "change",
+    "proposed": "{device_status}. Passe para a conta da criança para ela poder ver as missões.",
+    "reason": "“Passe o telefone para a conta” = entregar o telefone; alinhar com “Passar para a conta da criança”."
+  },
+  "parent_settings.no_phone_sub": {
+    "verdict": "change",
+    "proposed": "Vai usar este telefone",
+    "reason": "Depois de “a criança”, “o seu telefone” lê-se como o telefone da criança."
+  },
+  "parent_settings.add_child_no_phone_info": {
+    "verdict": "change",
+    "proposed": "A criança vai usar este telefone (“Passar para a conta da criança”). Pode adicionar um telefone mais tarde, no perfil da criança.",
+    "reason": "Ambiguidade de “o seu telefone” (da criança ou do adulto)."
+  },
+  "parent_settings.switch_info": {
+    "verdict": "change",
+    "proposed": "A criança usa este telefone e só vê a parte dela. A sua conta continua aberta. Para voltar, toque em “Passar à mãe ou ao pai” no perfil da criança e desbloqueie o telefone (impressão digital, rosto, PIN ou padrão) ou escreva a sua senha.",
+    "reason": "Mesma ambiguidade de “o seu telefone” logo após “a criança”."
+  },
+  "parent_settings.delete_family_warning": {
+    "verdict": "change",
+    "proposed": "Vai apagar a família “{family_name}” com tudo o que ela contém: perfis das crianças, missões, pontos, stickers, recompensas, pacotes próprios e fotos, e também as contas de todos os adultos. <strong>A sua conta também vai ser apagada</strong> e não vai poder entrar de novo com este e-mail. Todos os telefones saem da conta.",
+    "reason": "“e tudo o que tem” é ambíguo (o que a família tem ou o que o pai tem)."
+  },
+  "parent_rewards.toast_cancelled": {
+    "verdict": "change",
+    "proposed": "Cancelada. {name} recebe de volta {points} pts.",
+    "reason": "Concordância com recompensa (como “Marcada como entregue” e o estado “cancelada”)."
+  },
+  "parent_rewards.toast_restored_hidden": {
+    "verdict": "change",
+    "proposed": "{reward} está disponível de novo. Para aparecer na loja, marque “Visível na loja”.",
+    "reason": "“quando a mostrar” – clítico e frase pouco clara; usar o nome real da opção."
+  },
+  "parent_rewards.empty": {
+    "verdict": "change",
+    "proposed": "As crianças só veem a prateleira de recompensas depois de adicionar a primeira recompensa.",
+    "reason": "Ambíguo: parecia que as crianças adicionam."
+  },
+  "parent_pack.upload_progress": {
+    "verdict": "change",
+    "proposed": "Imagem {current} de {total}…",
+    "reason": "“Envio 3 de 10” soa truncado; sem gerúndio."
+  },
+  "child_points.shield_rule": {
+    "verdict": "change",
+    "proposed": "A cada {days} sem falhas, vem um escudo novo (no máximo {max}). Se algo falhar, o escudo salva a sequência, mas esse dia não conta para o pacote.",
+    "reason": "“não aproxima o pacote” é calco; e alinha com o texto do pai (“não conta para o pacote”)."
+  },
+  "child_shop.owned": {
+    "verdict": "change",
+    "proposed": "Já tenho ✓",
+    "reason": "Voz da criança em vez de 3.ª pessoa “seu” (cartão); coerente com o filtro “Tenho”."
+  },
+  "child_piggy.ready": {
+    "verdict": "change",
+    "proposed": "Completo! Vamos quebrar o cofrinho: a meta é sua e ainda vem <strong>um extra de +{bonus} pts</strong>.",
+    "reason": "Concordância: “vem +{bonus} pts” (singular com plural)."
+  }
+}

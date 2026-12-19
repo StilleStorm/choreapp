@@ -1,0 +1,24 @@
+{
+ "webview.update_webview": {
+  "pl": "Zaktualizuj Android System WebView w Sklepie Google Play, żeby uruchomić aplikację",
+  "who": "both",
+  "where": "Strona awaryjna, gdy WebView na telefonie jest za stary (przed załadowaniem aplikacji; nie ma dostępu do ustawień języka – wybór według języka systemu)",
+  "where_en": "Fallback page shown when the phone's WebView is too old (before the app loads; no access to language settings, so the language follows the system)",
+  "file": "apps/mobile/static/webview.html"
+ },
+ "webview.open_failed": {
+  "pl": "Nie udało się otworzyć aplikacji.",
+  "who": "both",
+  "where": "Strona awaryjna, nagłówek błędu",
+  "where_en": "Fallback page, error heading",
+  "file": "apps/mobile/static/webview.html"
+ },
+ "webview.retry": {
+  "pl": "Spróbuj ponownie",
+  "who": "both",
+  "where": "Strona awaryjna, przycisk",
+  "where_en": "Fallback page, button",
+  "max": 20,
+  "file": "apps/mobile/static/webview.html"
+ }
+}

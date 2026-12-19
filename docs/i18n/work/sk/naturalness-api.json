@@ -1,0 +1,37 @@
+{
+ "api_err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Môžete dať najviac toľko bodov, koľko má úloha.",
+  "reason": "Holý fragment znie ako chybová hláška stroja; doplnené sloveso (vy). Rovnako v err.points_too_high."
+ },
+ "page_privacy.s3_item1": {
+  "verdict": "change",
+  "proposed": "Profil dieťaťa zakladá a spravuje rodič alebo opatrovník. Dieťa sa pripojí jednorazovým QR kódom alebo 6 číslicami od dospelého; súhlas dáva a dohľad vykonáva rodič.",
+  "reason": "„súhlas a dohľad patria rodičovi“ je kalk; po slovensky súhlas sa dáva, dohľad sa vykonáva."
+ },
+ "page_delete.in_app_item2": {
+  "verdict": "change",
+  "proposed": "Otvorte <strong>Nastavenia</strong> a prejdite nadol do sekcie <strong>Účet</strong>.",
+  "reason": "„posuňte sa do sekcie“ neprirodzené; v návodoch „prejdite (nadol) do“."
+ },
+ "page_delete.in_app_p1": {
+  "verdict": "change",
+  "proposed": "<strong>Správca rodiny</strong> (dospelý, ktorý rodinu založil, alebo ten, komu bola táto rola odovzdaná): ak sú v rodine ďalší dospelí, vyberte <strong>Odovzdať rolu správcu</strong>, určte nového správcu a potom odstráňte len svoj účet; rodina zostane. Môžete tiež vybrať <strong>Odstrániť celú rodinu</strong>. Ak ste jediný dospelý, môžete odstrániť len celú rodinu. Rolu môžete odovzdať aj bez odstránenia účtu: <strong>Nastavenia → Rodičia a opatrovníci → Odovzdať rolu správcu</strong>.",
+  "reason": "Tlačidlo „Odovzdať rolu správcu a odstrániť len môj účet“ v aplikácii neexistuje (je tam „Odovzdať rolu správcu“, potom „Odstrániť účet“ – pozri leave_only_hint); citované menovky musia sedieť s aplikáciou. Redaktor: overiť aj v zdroji."
+ },
+ "page_delete.what_deleted_p1": {
+  "verdict": "change",
+  "proposed": "Odstránenie v aplikácii je okamžité a nezvratné. Kópie odstránených údajov neuchovávame. Krátkodobé technické logy servera (IP adresa, čas požiadavky) sa samy vymažú po niekoľkých dňoch.",
+  "reason": "„nevratný“ je bohemizmus (sk = nevratná fľaša); spisovne „nezvratný“. „samy zmiznú“ → „sa samy vymažú“."
+ },
+ "tester_email.kids_no_phone_body": {
+  "verdict": "change",
+  "proposed": "Použite aplikáciu z Google Play v telefóne rodiča: v Nastaveniach vyberte „Prepnúť na účet dieťaťa“ a podajte telefón dieťaťu. Do účtu rodiča sa vrátite odtlačkom prsta, PIN kódom alebo vzorom – rovnako, ako odomykáte telefón.",
+  "reason": "„Návrat … odomknete“ je strojená nominálna väzba; sloveso je prirodzenejšie."
+ },
+ "tester_email.kids_no_phone_text": {
+  "verdict": "change",
+  "proposed": "Dieťa nemá vlastný telefón: použite aplikáciu z Google Play v telefóne rodiča. V Nastaveniach vyberte „Prepnúť na účet dieťaťa“ a podajte telefón dieťaťu. Do účtu rodiča sa vrátite odtlačkom prsta, PIN kódom alebo vzorom – rovnako, ako odomykáte telefón.",
+  "reason": "Ako kids_no_phone_body."
+ }
+}

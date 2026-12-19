@@ -1,0 +1,63 @@
+{
+ "forgot.code_sent": {
+  "decision": "use_naturalness",
+  "reason": "sens e promessa (15 min, 6 cifre) invariati"
+ },
+ "update.play_only": {
+  "decision": "use_naturalness",
+  "reason": "sens invariato"
+ },
+ "err.invalid_credentials": {
+  "decision": "use_naturalness",
+  "reason": "sens invariato"
+ },
+ "err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "sens invariato: tetto = punti della missione"
+ },
+ "task_icon.balloon": {
+  "decision": "use_naturalness",
+  "reason": "Attrazione/Divertimento: sens vicino, nessun termine perso"
+ },
+ "theme.space.title": {
+  "decision": "use_naturalness",
+  "reason": "nome di tema, sens accettabile"
+ },
+ "theme.forest.title": {
+  "decision": "use_naturalness",
+  "reason": "nome di tema, sens accettabile"
+ },
+ "theme.magical.done_label": {
+  "decision": "use_naturalness",
+  "reason": "onomatopea, sens invariato"
+ },
+ "theme.lanterns.done_label": {
+  "decision": "dispute",
+  "reason": "pl «Zapal!» è imperativo (azione del bambino); «Accesa!» è stato e cambia la funzione; «Accendi!» tradotto suona un po' come ordine: sens vs naturalezza"
+ },
+ "err.move_to_today": {
+  "decision": "fix",
+  "text": "Per accettare una missione in ritardo, prima spostala a oggi.",
+  "reason": "«Zalicz» = Accetta (distinzione voluta, come api_err.move_to_today e il pulsante «Accetta»); «segnare» confonde con «segna come fatta»"
+ },
+ "err.move_to_today_future": {
+  "decision": "fix",
+  "text": "Per accettare questa missione, prima spostala a oggi.",
+  "reason": "«Zalicz» = Accetta, come api_err.move_to_today_future"
+ },
+ "task_icon.paws": {
+  "decision": "fix",
+  "text": "Portare a spasso",
+  "reason": "«Portare fuori» da solo si legge come portare fuori la spazzatura (c'è già «Spazzatura»); pl = uscita col cane"
+ },
+ "task_icon.crown": {
+  "decision": "fix",
+  "text": "Scegli il pranzo",
+  "reason": "«obiad» è tradotto «Pranzo» in task_icon.pot; «cena» incoerente (pasto diverso)"
+ },
+ "theme.monsters.done_label": {
+  "decision": "fix",
+  "text": "Sfamali!",
+  "reason": "pl «Nakarm!» è imperativo (nutri i mostri); «Pappa pronta!» è un annuncio e cambia il senso"
+ }
+}

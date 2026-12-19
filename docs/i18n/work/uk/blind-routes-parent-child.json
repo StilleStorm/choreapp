@@ -1,0 +1,3027 @@
+{
+ "parent_layout.tab_today": {
+  "text": "Сьогодні",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_week": {
+  "text": "Тиждень",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_tasks": {
+  "text": "Місії",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_kids": {
+  "text": "Діти",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_rewards": {
+  "text": "Нагороди",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon"
+ },
+ "parent_layout.tab_settings": {
+  "text": "Параметри",
+  "who": "parent",
+  "max": 10,
+  "where": "Parent's bottom tab bar, label under the icon (6 tabs, narrow space)"
+ },
+ "child_layout.tab_today": {
+  "text": "Сьогодні",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_week": {
+  "text": "Тиждень",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_points": {
+  "text": "Бали",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_shop": {
+  "text": "Крамниця",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "child_layout.tab_profile": {
+  "text": "Профіль",
+  "who": "child",
+  "max": 10,
+  "where": "Child's bottom tab bar, label under the icon"
+ },
+ "parent_kids.title": {
+  "text": "Діти",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Children screen, screen heading"
+ },
+ "parent_kids.balance": {
+  "text": "{points} бал.",
+  "who": "parent",
+  "where": "Child card in the list, points balance (bold number)",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_kids.streak_days": {
+  "plural": {
+   "one": "{count} день",
+   "few": "{count} дні",
+   "many": "{count} днів",
+   "other": "{count} дня"
+  },
+  "who": "parent",
+  "where": "Child card, next to the flame icon: current streak of consecutive days",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_kids.streak_record": {
+  "text": "рекорд {count}",
+  "who": "parent",
+  "where": "Child card, grey text: longest streak",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_kids.empty": {
+  "text": "Тут ще немає дітей.",
+  "who": "parent",
+  "where": "Children screen, empty state"
+ },
+ "parent_kids.add_child_button": {
+  "text": "Додати дитину",
+  "who": "parent",
+  "max": 24,
+  "where": "Children screen, button in the empty state (leads to Settings)"
+ },
+ "parent_tasks.title": {
+  "text": "Місії",
+  "who": "parent",
+  "max": 24,
+  "where": "Missions screen (template menu), heading"
+ },
+ "parent_tasks.new_button": {
+  "text": "Нова",
+  "who": "parent",
+  "max": 10,
+  "where": "Missions screen, small button with a plus in the header"
+ },
+ "parent_tasks.empty": {
+  "text": "Ще немає жодної місії.",
+  "who": "parent",
+  "where": "Missions screen, empty state"
+ },
+ "parent_tasks.add_first_button": {
+  "text": "Додати першу місію",
+  "who": "parent",
+  "max": 28,
+  "where": "Missions screen, button in the empty state"
+ },
+ "parent_tasks.row_meta": {
+  "text": "{recurrence} · {badge}",
+  "who": "parent",
+  "where": "Template row in the list, grey caption under the title (for one-time missions only the badge)",
+  "vars": [
+   "recurrence",
+   "badge"
+  ]
+ },
+ "parent_tasks.section_recurring": {
+  "text": "Повторювані",
+  "who": "parent",
+  "max": 30,
+  "where": "Missions screen, list section title"
+ },
+ "parent_tasks.section_one_off": {
+  "text": "Одноразові",
+  "who": "parent",
+  "max": 30,
+  "where": "Missions screen, list section title"
+ },
+ "parent_settings_theme.title": {
+  "text": "Вигляд застосунку",
+  "who": "parent",
+  "max": 28,
+  "where": "Parent's theme picker screen, heading with a back button"
+ },
+ "parent_settings_theme.hint": {
+  "text": "Цю тему бачите лише ви — на кожному телефоні, де ви ввійдете.",
+  "who": "parent",
+  "where": "Parent's theme picker screen, grey description under the heading"
+ },
+ "parent_settings_theme.apply_button": {
+  "text": "Застосувати",
+  "who": "parent",
+  "max": 16,
+  "where": "Button under each theme preview"
+ },
+ "parent_tasks_new.title": {
+  "text": "Нова місія",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission template screen, heading"
+ },
+ "parent_tasks_new.submit_button": {
+  "text": "Додати шаблон",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission form, main button (then immediately the choice of whom to assign it to)"
+ },
+ "parent_tasks_new.submit_hint": {
+  "text": "Одразу після цього ви оберете, кому й на коли її доручити.",
+  "who": "parent",
+  "where": "New mission form, hint next to the button"
+ },
+ "parent_tasks_new.save_only_button": {
+  "text": "Лише зберегти",
+  "who": "parent",
+  "max": 28,
+  "where": "New mission form, second button (save without assigning)"
+ },
+ "parent_tasks_assign.title": {
+  "text": "Доручити місію",
+  "who": "parent",
+  "max": 28,
+  "where": "Screen for assigning a mission from a template, heading"
+ },
+ "parent_tasks_assign.saved_info": {
+  "text": "Збережено у вкладці «Місії». Тепер оберіть, хто й коли.",
+  "who": "parent",
+  "where": "Info box shown after a template is created"
+ },
+ "parent_tasks_assign.submit_button": {
+  "text": "Доручити",
+  "who": "parent",
+  "max": 16,
+  "where": "Assignment form, main button (assigns the mission)"
+ },
+ "child_themes.title": {
+  "text": "Моя тема",
+  "who": "child",
+  "max": 28,
+  "where": "Child's theme screen, heading with a back button"
+ },
+ "child_themes.button_says_heading": {
+  "text": "Напис на кнопці",
+  "who": "child",
+  "max": 30,
+  "where": "Card for choosing the wording form of the \"done\" button label"
+ },
+ "child_themes.done_masculine": {
+  "text": "Я зробив!",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control: masculine form of the mission-submit button label"
+ },
+ "child_themes.done_feminine": {
+  "text": "Я зробила!",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control: feminine form of the mission-submit button label"
+ },
+ "child_themes.pick_theme_heading": {
+  "text": "Обери тему",
+  "who": "child",
+  "max": 30,
+  "where": "Child's theme screen, section title above the theme grid"
+ },
+ "child_week.title": {
+  "text": "Тиждень",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Week screen, heading"
+ },
+ "child_week.subtitle": {
+  "text": "Що чекає найближчими днями",
+  "who": "child",
+  "where": "Child's Week screen, subtitle under the heading"
+ },
+ "child_week.day_title": {
+  "text": "{weekday} {date}",
+  "who": "child",
+  "where": "Day header: weekday name in capitals plus the date in grey",
+  "vars": [
+   "weekday",
+   "date"
+  ]
+ },
+ "child_week.free_day": {
+  "text": "Вільний день!",
+  "who": "child",
+  "max": 16,
+  "where": "Empty day in the week (no missions)"
+ },
+ "child_week.due_time": {
+  "text": "до {time}",
+  "who": "child",
+  "max": 12,
+  "where": "Mission row, grey text: time by which to do it",
+  "vars": [
+   "time"
+  ]
+ },
+ "child_week.points_badge": {
+  "text": "+{points}",
+  "who": "child",
+  "where": "Mission row, badge with the points value",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.toast_approved": {
+  "text": "{name}: +{points} бал.{extras}",
+  "who": "parent",
+  "where": "Toast after a submission is approved",
+  "vars": [
+   "name",
+   "points",
+   "extras"
+  ]
+ },
+ "parent_today.toast_extras_joiner": {
+  "text": " і {list}",
+  "who": "parent",
+  "where": "Toast after approval: connector word before the list of extras (stickers, bonus)",
+  "vars": [
+   "list"
+  ]
+ },
+ "parent_today.toast_extra_stickers": {
+  "plural": {
+   "one": "{count} наліпка",
+   "few": "{count} наліпки",
+   "many": "{count} наліпок",
+   "other": "{count} наліпки"
+  },
+  "who": "parent",
+  "where": "Toast after approval, extra: how many stickers the child received",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_today.toast_extra_bonus": {
+  "text": "+{points} бал. бонусу",
+  "who": "parent",
+  "where": "Toast after approval, extra: bonus points instead of a sticker",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.toast_sent_back": {
+  "text": "Повернуто на виправлення.",
+  "who": "parent",
+  "where": "Toast after a mission is sent back for correction"
+ },
+ "parent_today.toast_task_not_found": {
+  "text": "Не вдалося знайти цю місію. Оновіть екран.",
+  "who": "parent",
+  "where": "Toast when the mission to be moved cannot be opened"
+ },
+ "parent_today.title": {
+  "text": "Сьогодні",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Today screen, heading"
+ },
+ "parent_today.section_to_review": {
+  "text": "На перевірку",
+  "who": "parent",
+  "max": 30,
+  "where": "Today screen, title of the submissions section; when there are some, the count is appended in parentheses",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_today.no_approvals": {
+  "text": "Нічого не чекає на перевірку.",
+  "who": "parent",
+  "where": "Today screen, empty state of the to-review section"
+ },
+ "parent_today.reported_at": {
+  "text": "надіслано о {time}",
+  "who": "parent",
+  "where": "Submission card, grey text under the child's name",
+  "vars": [
+   "time"
+  ]
+ },
+ "parent_today.task_from_day": {
+  "text": " · місія за {day}",
+  "who": "parent",
+  "where": "Submission card, note shown when the mission is from another day",
+  "vars": [
+   "day"
+  ]
+ },
+ "parent_today.late_badge": {
+  "text": "із запізненням",
+  "who": "parent",
+  "max": 14,
+  "where": "Submission card, red badge"
+ },
+ "parent_today.late_other_day_hint": {
+  "text": "Надіслано надто пізно для того дня. Щоб зарахувати місію із запізненням, перенесіть її на сьогодні.",
+  "who": "parent",
+  "where": "Late submission card (after 05:00 the next day), grey text"
+ },
+ "parent_today.reject_button": {
+  "text": "Повернути",
+  "who": "parent",
+  "max": 14,
+  "where": "Late submission card, red button with an X"
+ },
+ "parent_today.move_to_today_button": {
+  "text": "На сьогодні",
+  "who": "parent",
+  "max": 20,
+  "where": "Late submission card, main button"
+ },
+ "parent_today.late_same_day_hint": {
+  "text": "Із запізненням, але того ж дня. Якщо зарахувати, серія не перерветься.",
+  "who": "parent",
+  "where": "Card of a submission late on the same day, grey text"
+ },
+ "parent_today.less_button": {
+  "text": "Частково",
+  "who": "parent",
+  "max": 10,
+  "where": "Late submission card, middle of three buttons (accept for fewer points)"
+ },
+ "parent_today.pass_button": {
+  "text": "Зарахувати",
+  "who": "parent",
+  "max": 10,
+  "where": "Late submission card, green button with a checkmark (three buttons in a row)"
+ },
+ "parent_today.redo_button": {
+  "text": "Повернути",
+  "who": "parent",
+  "max": 16,
+  "where": "Submission card, red button with an X (send back for correction)"
+ },
+ "parent_today.approve_button": {
+  "text": "Підтвердити",
+  "who": "parent",
+  "max": 16,
+  "where": "Submission card, green button with a checkmark"
+ },
+ "parent_today.child_done_count": {
+  "text": "{done} з {total} виконано",
+  "who": "parent",
+  "where": "Today screen, child section header, on the right",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "parent_today.child_no_tasks": {
+  "text": "На сьогодні місій немає.",
+  "who": "parent",
+  "where": "Today screen, child's empty mission list"
+ },
+ "parent_today.no_children": {
+  "text": "Додайте дитину в Параметрах, а потім — першу місію.",
+  "who": "parent",
+  "where": "Today screen, empty state when there are no children"
+ },
+ "parent_today.go_to_settings_button": {
+  "text": "Відкрити параметри",
+  "who": "parent",
+  "max": 24,
+  "where": "Today screen, button in the empty state"
+ },
+ "parent_today.reject_sheet_title": {
+  "text": "Повернути на виправлення",
+  "who": "parent",
+  "max": 24,
+  "where": "Slide-up panel for sending back for correction, title"
+ },
+ "parent_today.sheet_task_line": {
+  "text": "{name}: {task}",
+  "who": "parent",
+  "where": "\"Send back\" and \"accept for fewer points\" panels: child's name (bold) and mission title",
+  "vars": [
+   "name",
+   "task"
+  ]
+ },
+ "parent_today.reject_comment_label": {
+  "text": "Що виправити? (за бажанням)",
+  "who": "parent",
+  "where": "Send-back panel, label of the text field"
+ },
+ "parent_today.reject_comment_placeholder": {
+  "text": "Наприклад: під ліжком ще лишилися кубики",
+  "who": "parent",
+  "where": "Send-back panel, placeholder of the comment field (max 300 characters of input)"
+ },
+ "parent_today.reject_submit_button": {
+  "text": "Повернути на виправлення",
+  "who": "parent",
+  "max": 28,
+  "where": "Send-back panel, full-width red button"
+ },
+ "parent_today.less_sheet_title": {
+  "text": "Зарахувати частково",
+  "who": "parent",
+  "max": 24,
+  "where": "Slide-up panel for accepting for fewer points, title"
+ },
+ "parent_today.less_question": {
+  "text": "Скільки балів дати? Повністю ця місія дає {points} бал.",
+  "who": "parent",
+  "where": "Accept-for-fewer-points panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.less_chip": {
+  "text": "{points} бал.",
+  "who": "parent",
+  "max": 8,
+  "where": "Accept-for-fewer-points panel, chips for choosing the number of points",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_today.less_submit_button": {
+  "text": "Зарахувати: {points} бал.",
+  "who": "parent",
+  "max": 24,
+  "where": "Accept-for-fewer-points panel, green button",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_week.title": {
+  "text": "Тиждень",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Week screen, heading"
+ },
+ "parent_week.prev_week_aria": {
+  "text": "Попередній тиждень",
+  "who": "parent",
+  "where": "Week screen, aria-label of the left arrow button"
+ },
+ "parent_week.next_week_aria": {
+  "text": "Наступний тиждень",
+  "who": "parent",
+  "where": "Week screen, aria-label of the right arrow button"
+ },
+ "parent_week.no_children": {
+  "text": "Додайте дітей у Параметрах, щоб побачити їхній тиждень.",
+  "who": "parent",
+  "where": "Week screen, empty state when there are no children"
+ },
+ "parent_week.cell_aria": {
+  "text": "{name}, {date}: виконано {done} з {total}",
+  "who": "parent",
+  "where": "Week grid, aria-label of a child's day cell (the visible text is done/total)",
+  "vars": [
+   "name",
+   "date",
+   "done",
+   "total"
+  ]
+ },
+ "parent_week.legend_all_done": {
+  "text": "усе виконано",
+  "who": "parent",
+  "where": "Legend under the week grid (coloured square plus text)"
+ },
+ "parent_week.legend_waiting": {
+  "text": "чекає на перевірку",
+  "who": "parent",
+  "where": "Legend under the week grid"
+ },
+ "parent_week.legend_overdue": {
+  "text": "прострочено",
+  "who": "parent",
+  "where": "Legend under the week grid"
+ },
+ "parent_week.day_sheet_title": {
+  "text": "{name}: {date}",
+  "who": "parent",
+  "where": "Slide-up panel for a child's day, title",
+  "vars": [
+   "name",
+   "date"
+  ]
+ },
+ "parent_week.day_sheet_empty": {
+  "text": "Місій немає.",
+  "who": "parent",
+  "where": "Child's day panel, empty list"
+ },
+ "parent_task.fallback_title": {
+  "text": "Місія",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission template screen, heading before the title has loaded"
+ },
+ "parent_task.head_meta": {
+  "text": "{recurrence} · {points} бал.{due}",
+  "who": "parent",
+  "where": "Template card, grey text under the title",
+  "vars": [
+   "recurrence",
+   "points",
+   "due"
+  ]
+ },
+ "parent_task.due_suffix": {
+  "text": " · до {time}",
+  "who": "parent",
+  "where": "Time note in the template/series description",
+  "vars": [
+   "time"
+  ]
+ },
+ "parent_task.assign_button": {
+  "text": "Доручити",
+  "who": "parent",
+  "max": 16,
+  "where": "Template screen, main button with a plus"
+ },
+ "parent_task.active_series_heading": {
+  "text": "Активні розклади",
+  "who": "parent",
+  "max": 30,
+  "where": "Template screen, section title"
+ },
+ "parent_task.series_meta": {
+  "text": "{recurrence}{due} · {points} бал.",
+  "who": "parent",
+  "where": "Series card, grey text under the children's names",
+  "vars": [
+   "recurrence",
+   "due",
+   "points"
+  ]
+ },
+ "parent_task.series_assignees": {
+  "text": "{names}",
+  "who": "parent",
+  "where": "Series card, names of the assigned children",
+  "vars": [
+   "names"
+  ]
+ },
+ "parent_task.stop_series_confirm": {
+  "text": "Зупинити цей розклад із завтрашнього дня? Сьогоднішні й попередні місії залишаться.",
+  "who": "parent",
+  "where": "Series card, confirmation question"
+ },
+ "parent_task.cancel_button": {
+  "text": "Скасувати",
+  "who": "parent",
+  "max": 14,
+  "where": "Template screen, cancel button (confirmations, editing)"
+ },
+ "parent_task.stop_button": {
+  "text": "Зупинити",
+  "who": "parent",
+  "max": 14,
+  "where": "Series card, stop button (and confirmation)"
+ },
+ "parent_task.change_series_button": {
+  "text": "Змінити",
+  "who": "parent",
+  "max": 12,
+  "where": "Series card, small button with a pencil"
+ },
+ "parent_task.apply_to_series_question": {
+  "text": "Змінити й активні розклади із завтрашнього дня?",
+  "who": "parent",
+  "where": "Confirmation card after editing a template"
+ },
+ "parent_task.apply_to_series_hint": {
+  "text": "Зміняться лише поля, які ви виправили. Сьогоднішні місії залишаться без змін.",
+  "who": "parent",
+  "where": "Confirmation card after editing a template, grey text"
+ },
+ "parent_task.apply_yes_button": {
+  "text": "Так, із завтра",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit confirmation card, main button"
+ },
+ "parent_task.apply_template_only_button": {
+  "text": "Лише шаблон",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit confirmation card, second button"
+ },
+ "parent_task.edit_template": {
+  "text": "Редагувати шаблон",
+  "who": "parent",
+  "max": 28,
+  "where": "Template screen: button with a pencil and the title of the edit form section"
+ },
+ "parent_task.save_template_button": {
+  "text": "Зберегти шаблон",
+  "who": "parent",
+  "max": 28,
+  "where": "Template edit form, main button"
+ },
+ "parent_task.end_series_too_question": {
+  "text": "Завершити й розклади із завтрашнього дня?",
+  "who": "parent",
+  "where": "Delete confirmation from the menu when there are active series"
+ },
+ "parent_task.end_series_too_hint": {
+  "text": "Місія зникне з вкладки «Місії». Сьогоднішні й виконані місії залишаться.",
+  "who": "parent",
+  "where": "Delete confirmation from the menu, grey text"
+ },
+ "parent_task.end_series_yes_button": {
+  "text": "Так, завершити розклади",
+  "who": "parent",
+  "max": 28,
+  "where": "Delete confirmation, red button"
+ },
+ "parent_task.remove_only_button": {
+  "text": "Ні, лише прибрати шаблон",
+  "who": "parent",
+  "max": 28,
+  "where": "Delete confirmation, second button"
+ },
+ "parent_task.remove_confirm": {
+  "text": "Прибрати з «Місій»? Уже доручені місії залишаться в дітей.",
+  "who": "parent",
+  "where": "Delete confirmation when there are no active series"
+ },
+ "parent_task.remove_button": {
+  "text": "Прибрати з «Місій»",
+  "who": "parent",
+  "max": 24,
+  "where": "Template screen: button with a trash can and the red confirmation button"
+ },
+ "parent_task_edit.title_series": {
+  "text": "Змінити розклад",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit screen of an assigned mission (recurring), heading"
+ },
+ "parent_task_edit.title_task": {
+  "text": "Змінити місію",
+  "who": "parent",
+  "max": 28,
+  "where": "Edit screen of an assigned mission (one-time), heading"
+ },
+ "parent_task_edit.done_locked_info": {
+  "text": "Цю місію вже виконано, тому її не можна змінити. Ви можете доручити її ще раз із вкладки «Місії».",
+  "who": "parent",
+  "where": "Info box shown when the mission has history"
+ },
+ "parent_task_edit.assign_again_button": {
+  "text": "Доручити ще раз",
+  "who": "parent",
+  "max": 24,
+  "where": "Button under the info box"
+ },
+ "parent_task_edit.save_button": {
+  "text": "Зберегти зміни",
+  "who": "parent",
+  "max": 24,
+  "where": "Mission edit form, main button"
+ },
+ "parent_task_edit.series_date_hint": {
+  "text": "Зміни діятимуть із завтрашнього дня. Сьогоднішню місію можна змінити у вкладці «Сьогодні».",
+  "who": "parent",
+  "where": "Series edit form, hint next to the date"
+ },
+ "parent_task_edit.end_series_confirm": {
+  "text": "Завершити розклад із завтрашнього дня? Сьогоднішні й попередні місії залишаться.",
+  "who": "parent",
+  "where": "Confirmation card for ending a series"
+ },
+ "parent_task_edit.cancel_button": {
+  "text": "Скасувати",
+  "who": "parent",
+  "max": 14,
+  "where": "Confirmation card, cancel button"
+ },
+ "parent_task_edit.end_series_button": {
+  "text": "Завершити розклад",
+  "who": "parent",
+  "max": 24,
+  "where": "Button with a trash can and the red confirmation button"
+ },
+ "parent_task_edit.template_link": {
+  "text": "Шаблон у «Місіях»",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button at the bottom of the edit screen leading to the template"
+ },
+ "parent_settings.err_password_too_short": {
+  "text": "Пароль має містити щонайменше 8 символів.",
+  "who": "parent",
+  "where": "Change-password panel, error message (red frame)"
+ },
+ "parent_settings.err_passwords_differ": {
+  "text": "Паролі не збігаються.",
+  "who": "parent",
+  "where": "Change-password panel, error message"
+ },
+ "parent_settings.email_changed": {
+  "text": "Електронну пошту змінено.",
+  "who": "parent",
+  "where": "Change-email panel, message after success"
+ },
+ "parent_settings.password_changed": {
+  "text": "Пароль змінено. На інших телефонах виконано вихід з акаунта.",
+  "who": "parent",
+  "where": "Change-password panel, message after success"
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "text": "Тихі години мають починатися й закінчуватися в різний час.",
+  "who": "parent",
+  "where": "Family settings form, validation error"
+ },
+ "parent_settings.title": {
+  "text": "Параметри",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Settings screen, heading"
+ },
+ "parent_settings.family_subtitle": {
+  "text": "Родина {family_name}",
+  "who": "parent",
+  "where": "Settings screen, subtitle under the heading",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.section_children": {
+  "text": "Діти",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, section title"
+ },
+ "parent_settings.no_children": {
+  "text": "Тут ще немає дітей.",
+  "who": "parent",
+  "where": "Settings screen, empty list of children"
+ },
+ "parent_settings.add_child": {
+  "text": "Додати дитину",
+  "who": "parent",
+  "max": 28,
+  "where": "Settings screen: button with a plus; title of the add-child panel"
+ },
+ "parent_settings.section_adults": {
+  "text": "Батьки та опікуни",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, title of the adults section"
+ },
+ "parent_settings.you_suffix": {
+  "text": "{name} (ви)",
+  "who": "parent",
+  "where": "Adults list, own name with a note",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.admin_label": {
+  "text": "Адміністратор",
+  "who": "parent",
+  "max": 16,
+  "where": "Adults list, grey caption under the name (may include an email after a separator)"
+ },
+ "parent_settings.add_adult_button": {
+  "text": "Додати дорослого",
+  "who": "parent",
+  "max": 32,
+  "where": "Settings screen, button with a plus under the list of adults"
+ },
+ "parent_settings.transfer_admin": {
+  "text": "Передати роль адміністратора",
+  "who": "parent",
+  "max": 32,
+  "where": "Button with a key (Settings and the removal panel) and the title of the role-transfer panel"
+ },
+ "parent_settings.section_family": {
+  "text": "Родина й сповіщення",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen (admin only), title of the form section"
+ },
+ "parent_settings.family_name_label": {
+  "text": "Назва родини",
+  "who": "parent",
+  "where": "Family form, field label (max 40 characters of input)"
+ },
+ "parent_settings.reminder_label": {
+  "text": "Щоденне нагадування про місії",
+  "who": "parent",
+  "where": "Family form, label of the time field"
+ },
+ "parent_settings.reminder_hint": {
+  "text": "Діти з невиконаними місіями отримають одне нагадування на день.",
+  "who": "parent",
+  "where": "Family form, hint under the time field"
+ },
+ "parent_settings.quiet_hours_label": {
+  "text": "Тихі години",
+  "who": "parent",
+  "where": "Family form, label of the checkbox"
+ },
+ "parent_settings.quiet_from_label": {
+  "text": "З",
+  "who": "parent",
+  "max": 8,
+  "where": "Quiet hours, label of the start time field"
+ },
+ "parent_settings.quiet_to_label": {
+  "text": "До",
+  "who": "parent",
+  "max": 8,
+  "where": "Quiet hours, label of the end time field"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "text": "У ці години сповіщення не надходять. Відкладені прийдуть уранці одним повідомленням.",
+  "who": "parent",
+  "where": "Quiet hours, grey hint"
+ },
+ "parent_settings.saved_button": {
+  "text": "Збережено ✓",
+  "who": "parent",
+  "max": 16,
+  "where": "Family form, button after a successful save"
+ },
+ "parent_settings.save_button": {
+  "text": "Зберегти",
+  "who": "parent",
+  "max": 16,
+  "where": "Save button (family form, member panel, login panel)"
+ },
+ "parent_settings.section_account": {
+  "text": "Акаунт",
+  "who": "parent",
+  "max": 30,
+  "where": "Settings screen, section title"
+ },
+ "parent_settings.change_email": {
+  "text": "Змінити електронну пошту",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section and title of the change-email panel"
+ },
+ "parent_settings.change_password": {
+  "text": "Змінити пароль",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section and title of the change-password panel"
+ },
+ "parent_settings.switch_to_child": {
+  "text": "Перемкнути на акаунт дитини",
+  "who": "parent",
+  "max": 32,
+  "where": "Row in the Account section and title of the switching panel"
+ },
+ "parent_settings.switch_to_child_sub": {
+  "text": "Для дитини без власного телефону",
+  "who": "parent",
+  "where": "Row for switching to the child's account, grey caption"
+ },
+ "parent_settings.app_look": {
+  "text": "Вигляд застосунку",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section (the name of the chosen theme appears under it)"
+ },
+ "parent_settings.app_version": {
+  "text": "Версія застосунку",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section (self-updating version only)"
+ },
+ "parent_settings.support_sub": {
+  "text": "Застосунок безкоштовний і без реклами",
+  "who": "parent",
+  "where": "Support row (label from lib/support), grey caption"
+ },
+ "parent_settings.about": {
+  "text": "Про застосунок",
+  "who": "parent",
+  "max": 28,
+  "where": "Row in the Account section"
+ },
+ "parent_settings.logout": {
+  "text": "Вийти",
+  "who": "parent",
+  "max": 20,
+  "where": "Separate row below the Account section and the red button in the confirmation panel"
+ },
+ "parent_settings.delete_family": {
+  "text": "Видалити родину",
+  "who": "parent",
+  "max": 24,
+  "where": "Red row at the bottom (admin) and the confirm button in the removal panel"
+ },
+ "parent_settings.delete_account": {
+  "text": "Видалити акаунт",
+  "who": "parent",
+  "max": 24,
+  "where": "Red row at the bottom (non-admin), panel title and confirm button"
+ },
+ "parent_settings.add_child_question": {
+  "text": "У дитини є свій телефон чи планшет?",
+  "who": "parent",
+  "where": "Add-child panel, step 1, grey text"
+ },
+ "parent_settings.has_phone": {
+  "text": "Має свій телефон",
+  "who": "parent",
+  "max": 28,
+  "where": "Add-child panel, step 1, option"
+ },
+ "parent_settings.has_phone_sub": {
+  "text": "Під’єднаєте його QR-кодом або кодом із 6 цифр",
+  "who": "parent",
+  "where": "Option for a child who has their own phone, grey caption"
+ },
+ "parent_settings.no_phone": {
+  "text": "Не має телефону",
+  "who": "parent",
+  "max": 28,
+  "where": "Add-child panel, step 1, option"
+ },
+ "parent_settings.no_phone_sub": {
+  "text": "Користуватиметься вашим телефоном",
+  "who": "parent",
+  "where": "Option for a child without a phone, grey caption"
+ },
+ "parent_settings.child_name_label": {
+  "text": "Як називати дитину?",
+  "who": "parent",
+  "where": "Add-child panel, step 2, label of the name field (max 40 characters)"
+ },
+ "parent_settings.nickname_hint": {
+  "text": "Можна псевдонім. Не вписуйте прізвище.",
+  "who": "parent",
+  "where": "Hint under the child's name field (adding and editing)"
+ },
+ "parent_settings.add_child_no_phone_info": {
+  "text": "Дитина користуватиметься застосунком на вашому телефоні («Перемкнути на акаунт дитини»). Телефон дитини можна додати пізніше в її профілі.",
+  "who": "parent",
+  "where": "Add-child panel, step 2, grey text"
+ },
+ "parent_settings.back_button": {
+  "text": "Назад",
+  "who": "parent",
+  "max": 14,
+  "where": "Add-child panel, step 2, back button"
+ },
+ "parent_settings.add_button": {
+  "text": "Додати",
+  "who": "parent",
+  "max": 14,
+  "where": "Add-child panel, step 2, main button"
+ },
+ "parent_settings.child_added": {
+  "text": "{name} — тепер у родині.",
+  "who": "parent",
+  "where": "Add-child panel, step 3, name in bold",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.child_added_hint": {
+  "text": "{device_status}. Перемкніть телефон на акаунт дитини, щоб вона побачила свої місії.",
+  "who": "parent",
+  "where": "Add-child panel, step 3, grey text",
+  "vars": [
+   "device_status"
+  ]
+ },
+ "parent_settings.switch_now_button": {
+  "text": "Перемкнути зараз",
+  "who": "parent",
+  "max": 24,
+  "where": "Add-child panel, step 3, main button"
+ },
+ "parent_settings.close_button": {
+  "text": "Закрити",
+  "who": "parent",
+  "max": 14,
+  "where": "Panel close button (add child, change login)"
+ },
+ "parent_settings.choose_avatar_button": {
+  "text": "Або обрати аватар",
+  "who": "parent",
+  "max": 24,
+  "where": "Adult's own profile panel, small button under the photo picker"
+ },
+ "parent_settings.name_label_child": {
+  "text": "Ім’я",
+  "who": "parent",
+  "max": 16,
+  "where": "Member panel (child), label of the name/nickname field"
+ },
+ "parent_settings.name_label_adult": {
+  "text": "Ім’я",
+  "who": "parent",
+  "max": 16,
+  "where": "Member panel (adult), label of the name field"
+ },
+ "parent_settings.others_edit_by_admin": {
+  "text": "Профілі інших дорослих змінює адміністратор родини.",
+  "who": "parent",
+  "where": "Panel of another adult (no permissions), grey text"
+ },
+ "parent_settings.add_device_button": {
+  "text": "Додати ще один пристрій",
+  "who": "parent",
+  "max": 28,
+  "where": "Child panel, button with a plus"
+ },
+ "parent_settings.add_device_hint": {
+  "text": "Телефон або планшет. Інші пристрої дитини залишаться в акаунті.",
+  "who": "parent",
+  "where": "Child panel, grey text under the button"
+ },
+ "parent_settings.move_confirm": {
+  "text": "{name}: на всіх інших пристроях буде виконано вихід (зараз: {devices}). Бали, наліпки й місії залишаться.",
+  "who": "parent",
+  "where": "Child panel, red warning box before moving to a new phone",
+  "vars": [
+   "name",
+   "devices"
+  ]
+ },
+ "parent_settings.cancel_button": {
+  "text": "Скасувати",
+  "who": "parent",
+  "max": 14,
+  "where": "Cancel button in Settings panels (transfer, removal, admin role, logout, account deletion)"
+ },
+ "parent_settings.move_button": {
+  "text": "Перенести",
+  "who": "parent",
+  "max": 14,
+  "where": "Child panel, confirm button for the transfer"
+ },
+ "parent_settings.move_to_new_phone": {
+  "text": "Перенести на новий телефон",
+  "who": "parent",
+  "max": 28,
+  "where": "Child panel, button with a phone icon"
+ },
+ "parent_settings.move_hint": {
+  "text": "Дитина збереже бали, наліпки й історію. На всіх інших пристроях буде виконано вихід.",
+  "who": "parent",
+  "where": "Child panel, grey text under the transfer button"
+ },
+ "parent_settings.password_reset_code": {
+  "text": "Код для зміни пароля",
+  "who": "parent",
+  "max": 28,
+  "where": "Panel of another adult (seen by the admin), button with a key"
+ },
+ "parent_settings.remove_child_confirm": {
+  "text": "Профіль дитини {name} буде видалено разом із балами, наліпками, історією місій і фото. На всіх пристроях буде виконано вихід. Цю дію не можна скасувати.",
+  "who": "parent",
+  "where": "Child panel, red box confirming removal",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.remove_adult_confirm": {
+  "text": "{name}: акаунт буде видалено (e-mail, пароль, фото), а на телефоні буде виконано вихід. Місії, створені цією людиною, перейдуть до вас.",
+  "who": "parent",
+  "where": "Adult panel, red box confirming removal",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.remove_from_family": {
+  "text": "Видалити з родини",
+  "who": "parent",
+  "max": 24,
+  "where": "Member panel: button with a trash can and the red confirm button"
+ },
+ "parent_settings.switch_info": {
+  "text": "Дитина користується застосунком на вашому телефоні й бачить лише свої екрани. Ви залишаєтеся в акаунті. Щоб повернутися, у профілі дитини виберіть «Назад до дорослого» і розблокуйте телефон (відбиток пальця, обличчя, PIN-код або графічний ключ) чи введіть свій пароль.",
+  "who": "parent",
+  "where": "Switch-to-child-account panel, grey description above the list of children"
+ },
+ "parent_settings.avatar_sheet_title": {
+  "text": "Аватар",
+  "who": "parent",
+  "max": 20,
+  "where": "Theme avatar picker panel, title"
+ },
+ "parent_settings.no_avatar_button": {
+  "text": "Без аватара (фото чи ініціали)",
+  "who": "parent",
+  "max": 36,
+  "where": "Avatar picker panel, button for the avatar photo"
+ },
+ "parent_settings.new_email_label": {
+  "text": "Нова електронна адреса",
+  "who": "parent",
+  "where": "Change-email panel, field label"
+ },
+ "parent_settings.new_password_label": {
+  "text": "Новий пароль",
+  "who": "parent",
+  "where": "Change-password panel, field label"
+ },
+ "parent_settings.new_password_hint": {
+  "text": "Щонайменше 8 символів. На інших телефонах буде виконано вихід.",
+  "who": "parent",
+  "where": "Change-password panel, hint under the field"
+ },
+ "parent_settings.repeat_password_label": {
+  "text": "Повторіть новий пароль",
+  "who": "parent",
+  "where": "Change-password panel, field label"
+ },
+ "parent_settings.current_password_label": {
+  "text": "Поточний пароль",
+  "who": "parent",
+  "where": "Change-email/password panel, field label"
+ },
+ "parent_settings.new_admin_label": {
+  "text": "Новий адміністратор",
+  "who": "parent",
+  "where": "Role-transfer panel, label of the dropdown"
+ },
+ "parent_settings.admin_option": {
+  "text": "{name} ({email})",
+  "who": "parent",
+  "where": "Role-transfer panel, dropdown option (email in brackets only if present)",
+  "vars": [
+   "name",
+   "email"
+  ]
+ },
+ "parent_settings.transfer_admin_warning": {
+  "text": "{name} зможе змінювати параметри родини, керувати дорослими й видаляти учасників. Ваша роль стане звичайною, і самостійно скасувати це ви не зможете.",
+  "who": "parent",
+  "where": "Role-transfer panel, red warning box",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_settings.this_person": {
+  "text": "Ця людина",
+  "who": "parent",
+  "where": "Name placeholder in the role-transfer warning"
+ },
+ "parent_settings.your_password_label": {
+  "text": "Ваш пароль",
+  "who": "parent",
+  "where": "Role-transfer panel, label of the password field"
+ },
+ "parent_settings.transfer_admin_button": {
+  "text": "Передати роль",
+  "who": "parent",
+  "max": 20,
+  "where": "Role-transfer panel, main button"
+ },
+ "parent_settings.logout_sheet_title": {
+  "text": "Вийти з акаунта?",
+  "who": "parent",
+  "max": 24,
+  "where": "Logout confirmation panel, title"
+ },
+ "parent_settings.logout_info": {
+  "text": "Щоб повернутися, увійдіть знову з електронною поштою й паролем. Місії, бали й нагороди залишаться без змін.",
+  "who": "parent",
+  "where": "Logout confirmation panel, grey text"
+ },
+ "parent_settings.delete_family_sheet_title": {
+  "text": "Видалити всю родину",
+  "who": "parent",
+  "max": 24,
+  "where": "Removal panel (admin), title"
+ },
+ "parent_settings.delete_family_warning": {
+  "text": "Ви видалите родину «{family_name}» і все, що в ній є: профілі дітей, місії, бали, наліпки, нагороди, власні пакунки й фото, а також акаунти всіх дорослих. <strong>Ваш акаунт теж буде видалено</strong>, і ви більше не зможете ввійти з цією електронною поштою. На всіх телефонах буде виконано вихід.",
+  "who": "parent",
+  "where": "Family removal panel, red warning box (bold fragment)",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.delete_account_warning": {
+  "text": "Ви видалите свій акаунт: e-mail, пароль, ім’я й фото. Родина й діти залишаться, а створені вами місії перейдуть до адміністратора.",
+  "who": "parent",
+  "where": "Account removal panel (non-admin), red warning box"
+ },
+ "parent_settings.cannot_undo": {
+  "text": "Цю дію не можна скасувати.",
+  "who": "parent",
+  "where": "Removal panel, bold sentence at the end of the warning box"
+ },
+ "parent_settings.leave_only_hint": {
+  "text": "Хочете лише вийти з родини, а саму родину залишити? Спершу передайте роль адміністратора іншому дорослому, а потім видаліть свій акаунт.",
+  "who": "parent",
+  "where": "Family removal panel (when other adults exist), grey text"
+ },
+ "parent_settings.type_family_name_label": {
+  "text": "Введіть назву родини: {family_name}",
+  "who": "parent",
+  "where": "Family removal panel, label of the confirmation field",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "parent_settings.password_label": {
+  "text": "Пароль",
+  "who": "parent",
+  "max": 16,
+  "where": "Removal panel, label of the password field"
+ },
+ "parent_rewards.toast_delivered": {
+  "text": "Нагороду позначено як видану.",
+  "who": "parent",
+  "where": "Toast after a reward is marked as handed over"
+ },
+ "parent_rewards.toast_cancelled": {
+  "text": "Скасовано. {name} отримує назад {points} бал.",
+  "who": "parent",
+  "where": "Toast after a reward redemption is cancelled",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_rewards.toast_restored_visible": {
+  "text": "«{reward}» знову в крамниці.",
+  "who": "parent",
+  "where": "Toast after a used one-time reward is restored (visible)",
+  "vars": [
+   "reward"
+  ]
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "text": "«{reward}» знову можна взяти (коли покажете нагороду в крамниці).",
+  "who": "parent",
+  "where": "Toast after a hidden one-time reward is restored",
+  "vars": [
+   "reward"
+  ]
+ },
+ "parent_rewards.toast_prices_saved": {
+  "text": "Ціни збережено.",
+  "who": "parent",
+  "where": "Toast after shop prices are saved"
+ },
+ "parent_rewards.pack_source_own": {
+  "text": "власний",
+  "who": "parent",
+  "where": "Default source of a private sticker pack (stored, visible e.g. in licences)"
+ },
+ "parent_rewards.title": {
+  "text": "Нагороди",
+  "who": "parent",
+  "max": 24,
+  "where": "Parent's Rewards screen, heading"
+ },
+ "parent_rewards.section_to_deliver": {
+  "text": "Треба видати",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the reward requests section; when there are some, the count is appended in parentheses",
+  "vars": [
+   "count"
+  ]
+ },
+ "parent_rewards.request_meta": {
+  "text": "{name} · {points} бал. · {date}",
+  "who": "parent",
+  "where": "Reward request card, grey text",
+  "vars": [
+   "name",
+   "points",
+   "date"
+  ]
+ },
+ "parent_rewards.cancel_refund_button": {
+  "text": "Повернути бали",
+  "who": "parent",
+  "max": 16,
+  "where": "Request card, red button (cancels and refunds the points)"
+ },
+ "parent_rewards.delivered_button": {
+  "text": "Видано",
+  "who": "parent",
+  "max": 16,
+  "where": "Request card, green button with a checkmark"
+ },
+ "parent_rewards.no_requests": {
+  "text": "Ніхто не чекає на нагороду.",
+  "who": "parent",
+  "where": "Empty state of the section of rewards to hand over"
+ },
+ "parent_rewards.section_your_rewards": {
+  "text": "Нагороди від вас",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the parents' rewards section"
+ },
+ "parent_rewards.add_button": {
+  "text": "Додати",
+  "who": "parent",
+  "max": 10,
+  "where": "Small button with a plus next to the rewards section title"
+ },
+ "parent_rewards.one_time_used": {
+  "text": "одноразова · використана",
+  "who": "parent",
+  "where": "Reward row, grey caption"
+ },
+ "parent_rewards.one_time": {
+  "text": "одноразова",
+  "who": "parent",
+  "where": "Reward row, grey caption"
+ },
+ "parent_rewards.savers": {
+  "text": "у скарбничці: {names}",
+  "who": "parent",
+  "where": "Reward row, grey caption: who is saving up for it",
+  "vars": [
+   "names"
+  ]
+ },
+ "parent_rewards.hidden_badge": {
+  "text": "прихована",
+  "who": "parent",
+  "max": 10,
+  "where": "Reward row, badge for a reward not visible in the shop"
+ },
+ "parent_rewards.cost_badge": {
+  "text": "{points} бал.",
+  "who": "parent",
+  "where": "Reward row, badge with the cost",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_rewards.restore_button": {
+  "text": "Відновити",
+  "who": "parent",
+  "max": 12,
+  "where": "Row of a used one-time reward, small button"
+ },
+ "parent_rewards.empty": {
+  "text": "Полиця з нагородами прихована від дітей, доки ви не додасте першу нагороду.",
+  "who": "parent",
+  "where": "Empty state of the rewards list"
+ },
+ "parent_rewards.section_recent": {
+  "text": "Нещодавно",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the recent redemptions section"
+ },
+ "parent_rewards.recent_row": {
+  "text": "{name}: {reward}",
+  "who": "parent",
+  "where": "Recent redemption row",
+  "vars": [
+   "name",
+   "reward"
+  ]
+ },
+ "parent_rewards.status_delivered": {
+  "text": "видана",
+  "who": "parent",
+  "max": 12,
+  "where": "Status badge of a recent redemption"
+ },
+ "parent_rewards.status_cancelled": {
+  "text": "скасована",
+  "who": "parent",
+  "max": 12,
+  "where": "Status badge of a recent redemption"
+ },
+ "parent_rewards.section_prices": {
+  "text": "Ціни в крамниці (наліпки, аватари, рамки)",
+  "who": "parent",
+  "where": "Title of the item price form section"
+ },
+ "parent_rewards.price_common": {
+  "text": "Звичайна",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label (common rarity)"
+ },
+ "parent_rewards.price_rare": {
+  "text": "Рідкісна",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label"
+ },
+ "parent_rewards.price_legendary": {
+  "text": "Легендарна",
+  "who": "parent",
+  "max": 12,
+  "where": "Price form, field label"
+ },
+ "parent_rewards.save_prices_button": {
+  "text": "Зберегти ціни",
+  "who": "parent",
+  "max": 16,
+  "where": "Price form, button"
+ },
+ "parent_rewards.section_packs": {
+  "text": "Пакунки наліпок",
+  "who": "parent",
+  "max": 30,
+  "where": "Title of the sticker packs section"
+ },
+ "parent_rewards.custom_pack": {
+  "text": "Власний пакунок",
+  "who": "parent",
+  "max": 20,
+  "where": "Small button with a plus (when custom packs are enabled) and the title of the pack-creation panel"
+ },
+ "parent_rewards.pack_meta": {
+  "text": "{count} шт. · {license}{built_in}",
+  "who": "parent",
+  "where": "Pack row, grey caption",
+  "vars": [
+   "count",
+   "license",
+   "built_in"
+  ]
+ },
+ "parent_rewards.license_private": {
+  "text": "приватна",
+  "who": "parent",
+  "where": "Pack row, licence of a private pack"
+ },
+ "parent_rewards.built_in_suffix": {
+  "text": " · вбудований",
+  "who": "parent",
+  "where": "Pack row, note for a built-in pack"
+ },
+ "parent_rewards.pack_enabled_aria": {
+  "text": "Увімкнено",
+  "who": "parent",
+  "where": "aria-label of the toggle that enables a pack"
+ },
+ "parent_rewards.licenses_link": {
+  "text": "Ліцензії зображень",
+  "who": "parent",
+  "max": 20,
+  "where": "Small link-style button under the pack list"
+ },
+ "parent_rewards.edit_reward_title": {
+  "text": "Редагувати нагороду",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward edit panel, title"
+ },
+ "parent_rewards.new_reward_title": {
+  "text": "Нова нагорода",
+  "who": "parent",
+  "max": 24,
+  "where": "New reward panel, title"
+ },
+ "parent_rewards.name_label": {
+  "text": "Назва",
+  "who": "parent",
+  "max": 16,
+  "where": "Name field label (reward panel and pack panel)"
+ },
+ "parent_rewards.reward_name_placeholder": {
+  "text": "Наприклад: година на приставці",
+  "who": "parent",
+  "where": "Reward panel, placeholder of the name field"
+ },
+ "parent_rewards.cost_label": {
+  "text": "Ціна в балах",
+  "who": "parent",
+  "where": "Reward panel, field label"
+ },
+ "parent_rewards.cost_hint": {
+  "text": "За день місій зазвичай виходить близько 30 балів.",
+  "who": "parent",
+  "where": "Reward panel, hint under the cost field"
+ },
+ "parent_rewards.kind_label": {
+  "text": "Тип нагороди",
+  "who": "parent",
+  "where": "Reward panel, toggle label"
+ },
+ "parent_rewards.kind_permanent": {
+  "text": "Постійна",
+  "who": "parent",
+  "max": 14,
+  "where": "Reward panel, segmented control option"
+ },
+ "parent_rewards.kind_one_time": {
+  "text": "Одноразова",
+  "who": "parent",
+  "max": 14,
+  "where": "Reward panel, segmented control option"
+ },
+ "parent_rewards.one_time_hint": {
+  "text": "Зникає з крамниці, щойно хтось із дітей її обере (наприклад, похід у кіно). Повертається, якщо ви скасуєте й повернете бали.",
+  "who": "parent",
+  "where": "Reward panel, hint for a one-time reward"
+ },
+ "parent_rewards.permanent_hint": {
+  "text": "Дитина може купувати її багато разів, наприклад 100 грн на гру для планшета за 100 балів.",
+  "who": "parent",
+  "where": "Reward panel, hint for a permanent reward"
+ },
+ "parent_rewards.visible_in_shop": {
+  "text": "Видима в крамниці",
+  "who": "parent",
+  "where": "Reward panel, checkbox label"
+ },
+ "parent_rewards.savers_warning_delete": {
+  "text": "{savers_note} Якщо ви її видалите, розбити скарбничку для цієї нагороди вже не вийде. Зібрані бали не пропадуть: дитина обере нову ціль або забере їх.",
+  "who": "parent",
+  "where": "Reward panel, yellow warning box before deleting a reward someone is saving up for",
+  "vars": [
+   "savers_note"
+  ]
+ },
+ "parent_rewards.savers_warning_hide": {
+  "text": "{savers_note} Якщо ви її приховаєте, розбити скарбничку для цієї нагороди вже не вийде. Зібрані бали не пропадуть: дитина обере нову ціль або забере їх.",
+  "who": "parent",
+  "where": "Reward panel, yellow warning box when hiding a reward someone is saving up for",
+  "vars": [
+   "savers_note"
+  ]
+ },
+ "parent_rewards.save_button": {
+  "text": "Зберегти",
+  "who": "parent",
+  "max": 16,
+  "where": "Reward panel, main button"
+ },
+ "parent_rewards.delete_anyway_button": {
+  "text": "Усе одно видалити",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward panel, delete button after the warning"
+ },
+ "parent_rewards.delete_reward_button": {
+  "text": "Видалити нагороду",
+  "who": "parent",
+  "max": 24,
+  "where": "Reward panel, red text button"
+ },
+ "parent_rewards.pack_name_placeholder": {
+  "text": "Наприклад: Малюнки Олі",
+  "who": "parent",
+  "where": "Custom pack panel, placeholder of the name field"
+ },
+ "parent_rewards.license_label": {
+  "text": "Ліцензія",
+  "who": "parent",
+  "where": "Custom pack panel, label of the dropdown"
+ },
+ "parent_rewards.license_opt_private": {
+  "text": "Приватна (власні малюнки, фото)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_cc0": {
+  "text": "CC0 (суспільне надбання)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_cc_by": {
+  "text": "CC BY 4.0 (потрібно вказати автора)",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option"
+ },
+ "parent_rewards.license_opt_other": {
+  "text": "Інша",
+  "who": "parent",
+  "where": "Custom pack panel, licence dropdown option (the other options are an untranslated licence name)"
+ },
+ "parent_rewards.source_label": {
+  "text": "Джерело (посилання)",
+  "who": "parent",
+  "where": "Custom pack panel, field label"
+ },
+ "parent_rewards.attribution_label": {
+  "text": "Підпис автора",
+  "who": "parent",
+  "where": "Custom pack panel, field label"
+ },
+ "parent_rewards.create_pack_button": {
+  "text": "Створити й додати картинки",
+  "who": "parent",
+  "max": 28,
+  "where": "Custom pack panel, main button"
+ },
+ "parent_pack.err_pick_images": {
+  "text": "Виберіть картинки.",
+  "who": "parent",
+  "where": "Image upload form, validation error"
+ },
+ "parent_pack.err_album_name": {
+  "text": "Введіть назву альбому.",
+  "who": "parent",
+  "where": "Image upload form, validation error"
+ },
+ "parent_pack.upload_progress": {
+  "text": "Надсилання {current} з {total}…",
+  "who": "parent",
+  "where": "Image upload form, upload progress",
+  "vars": [
+   "current",
+   "total"
+  ]
+ },
+ "parent_pack.default_sticker_name": {
+  "text": "Наліпка",
+  "who": "parent",
+  "max": 20,
+  "where": "Default sticker name when the file name is empty (stored and visible)"
+ },
+ "parent_pack.upload_file_error": {
+  "text": "{file}: {error}",
+  "who": "parent",
+  "where": "Image upload form, error for a specific file",
+  "vars": [
+   "file",
+   "error"
+  ]
+ },
+ "parent_pack.upload_done": {
+  "text": "Додано {done} з {total}.",
+  "who": "parent",
+  "where": "Image upload form, summary after upload",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "parent_pack.fallback_title": {
+  "text": "Пакунок",
+  "who": "parent",
+  "max": 28,
+  "where": "Sticker pack screen, heading before the name has loaded"
+ },
+ "parent_pack.info_line": {
+  "text": "Ліцензія: {license} · джерело: {source}{attribution}{built_in}",
+  "who": "parent",
+  "where": "Pack screen, grey description under the heading",
+  "vars": [
+   "license",
+   "source",
+   "attribution",
+   "built_in"
+  ]
+ },
+ "parent_pack.license_private": {
+  "text": "приватна",
+  "who": "parent",
+  "where": "Pack screen, name of the private licence"
+ },
+ "parent_pack.built_in_suffix": {
+  "text": " · вбудований пакунок (його можна лише ввімкнути чи вимкнути)",
+  "who": "parent",
+  "where": "Pack screen, note for a built-in pack"
+ },
+ "parent_pack.add_images_heading": {
+  "text": "Додати картинки",
+  "who": "parent",
+  "max": 28,
+  "where": "Pack screen, heading of the form card"
+ },
+ "parent_pack.album_label": {
+  "text": "Альбом",
+  "who": "parent",
+  "max": 16,
+  "where": "Album name field label (form and edit panel)"
+ },
+ "parent_pack.album_placeholder": {
+  "text": "Наприклад: Домашні улюбленці",
+  "who": "parent",
+  "where": "Image upload form, placeholder of the album field"
+ },
+ "parent_pack.kind_label": {
+  "text": "Тип",
+  "who": "parent",
+  "max": 16,
+  "where": "Image upload form, label of the dropdown"
+ },
+ "parent_pack.kind_stickers": {
+  "text": "Наліпки",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.kind_avatars": {
+  "text": "Аватари",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.kind_frames": {
+  "text": "Рамки",
+  "who": "parent",
+  "max": 16,
+  "where": "Item type list, option"
+ },
+ "parent_pack.rarity_label": {
+  "text": "Рідкісність",
+  "who": "parent",
+  "max": 16,
+  "where": "Image upload form, toggle label (options from lib/rarity RARITY_LABEL)"
+ },
+ "parent_pack.availability_label": {
+  "text": "Як їх можна отримати",
+  "who": "parent",
+  "where": "Image upload form, dropdown label (stickers only)"
+ },
+ "parent_pack.avail_drop": {
+  "text": "Лише випадково",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option (form and edit panel)"
+ },
+ "parent_pack.avail_shop": {
+  "text": "Лише в крамниці",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option"
+ },
+ "parent_pack.avail_both": {
+  "text": "Випадково й у крамниці",
+  "who": "parent",
+  "max": 24,
+  "where": "Availability list, option"
+ },
+ "parent_pack.upload_hint": {
+  "text": "Картинки до 512 КБ: PNG, WebP, JPG або SVG. Назва файлу стане назвою наліпки.",
+  "who": "parent",
+  "where": "Image upload form, grey hint"
+ },
+ "parent_pack.send_button": {
+  "text": "Надіслати",
+  "who": "parent",
+  "max": 14,
+  "where": "Image upload form, button"
+ },
+ "parent_pack.item_meta_drop": {
+  "text": "{kind} · випадково",
+  "who": "parent",
+  "where": "Item tile, grey caption (available only from the draw)",
+  "vars": [
+   "kind"
+  ]
+ },
+ "parent_pack.item_meta_price": {
+  "text": "{kind} · {price} бал.",
+  "who": "parent",
+  "where": "Item tile, grey caption with the price",
+  "vars": [
+   "kind",
+   "price"
+  ]
+ },
+ "parent_pack.empty": {
+  "text": "Цей пакунок порожній.",
+  "who": "parent",
+  "where": "Pack screen, empty state"
+ },
+ "parent_pack.edit_sheet_title": {
+  "text": "Редагувати",
+  "who": "parent",
+  "max": 20,
+  "where": "Item edit panel, title"
+ },
+ "parent_pack.name_label": {
+  "text": "Назва",
+  "who": "parent",
+  "max": 16,
+  "where": "Item edit panel, field label"
+ },
+ "parent_pack.save_button": {
+  "text": "Зберегти",
+  "who": "parent",
+  "max": 16,
+  "where": "Item edit panel, main button"
+ },
+ "parent_pack.remove_button": {
+  "text": "Прибрати з пакунка",
+  "who": "parent",
+  "max": 24,
+  "where": "Item edit panel, red text button"
+ },
+ "parent_kid.err_bonus_amount": {
+  "text": "Введіть кількість балів від 1 до {max}.",
+  "who": "parent",
+  "where": "Give-points panel, validation error",
+  "vars": [
+   "max"
+  ]
+ },
+ "parent_kid.err_bonus_reason": {
+  "text": "Напишіть, за що ці бали.",
+  "who": "parent",
+  "where": "Give-points panel, validation error"
+ },
+ "parent_kid.toast_bonus": {
+  "text": "{name}: +{points} бал.",
+  "who": "parent",
+  "where": "Toast after bonus points are awarded",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_kid.status_approved": {
+  "text": "Виконано",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, green status badge"
+ },
+ "parent_kid.status_reported": {
+  "text": "На перевірці",
+  "who": "parent",
+  "max": 16,
+  "where": "Mission history, yellow status badge"
+ },
+ "parent_kid.status_rejected": {
+  "text": "Повернуто",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, red status badge"
+ },
+ "parent_kid.status_missed": {
+  "text": "Не виконано",
+  "who": "parent",
+  "max": 14,
+  "where": "Mission history, red status badge"
+ },
+ "parent_kid.status_closed": {
+  "text": "Виконано братом чи сестрою",
+  "who": "parent",
+  "max": 28,
+  "where": "Mission history, grey badge (a shared mission was done by a sibling)"
+ },
+ "parent_kid.fallback_title": {
+  "text": "Дитина",
+  "who": "parent",
+  "max": 20,
+  "where": "Child details screen, heading before the name has loaded; also used instead of the name in the bonus hint"
+ },
+ "parent_kid.stat_balance": {
+  "text": "баланс",
+  "who": "parent",
+  "max": 14,
+  "where": "Child stats card, caption under a number"
+ },
+ "parent_kid.stat_earned_total": {
+  "text": "зароблено загалом",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_streak": {
+  "text": "серія (днів)",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_longest": {
+  "text": "найдовша",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number (longest streak)"
+ },
+ "parent_kid.stat_on_time_value": {
+  "text": "{percent}%",
+  "who": "parent",
+  "where": "Stats card, percentage of missions done on time (a dash when there is no data)",
+  "vars": [
+   "percent"
+  ]
+ },
+ "parent_kid.stat_on_time": {
+  "text": "вчасно (30 днів)",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under a number"
+ },
+ "parent_kid.stat_stickers": {
+  "text": "наліпки",
+  "who": "parent",
+  "max": 18,
+  "where": "Stats card, caption under the owned/total figure"
+ },
+ "parent_kid.shield_saved_on": {
+  "text": "Щит урятував серію: {dates}.",
+  "who": "parent",
+  "where": "Stats card, info about shields (grey text)",
+  "vars": [
+   "dates"
+  ]
+ },
+ "parent_kid.shield_not_used": {
+  "text": "Щит ще не використовувався.",
+  "who": "parent",
+  "where": "Stats card, info about shields"
+ },
+ "parent_kid.shield_explainer": {
+  "text": "За кожні 7 днів без пропусків дитина отримує щит (щонайбільше 2). Він захищає лише серію: місія лишається простроченою, а цей день не зараховується до пакунка наліпок.",
+  "who": "parent",
+  "where": "Stats card, shield explanation (one of the two sentences above)"
+ },
+ "parent_kid.give_points": {
+  "text": "Дати бали",
+  "who": "parent",
+  "max": 20,
+  "where": "Button with a plus on the child screen and the panel title"
+ },
+ "parent_kid.tab_tasks": {
+  "text": "Місії (30 днів)",
+  "who": "parent",
+  "max": 18,
+  "where": "Segmented control (tabs) of the history"
+ },
+ "parent_kid.tab_points": {
+  "text": "Бали",
+  "who": "parent",
+  "max": 18,
+  "where": "Segmented control (tabs) of the history"
+ },
+ "parent_kid.shield_badge": {
+  "text": "Щит урятував серію",
+  "who": "parent",
+  "max": 26,
+  "where": "Mission history, badge with a shield next to the date"
+ },
+ "parent_kid.reported_late": {
+  "text": "надіслано із запізненням",
+  "who": "parent",
+  "where": "Mission history, grey caption under the title"
+ },
+ "parent_kid.history_empty": {
+  "text": "За останні 30 днів історії немає.",
+  "who": "parent",
+  "where": "Missions tab, empty state"
+ },
+ "parent_kid.ledger_empty": {
+  "text": "Записів немає.",
+  "who": "parent",
+  "where": "Points tab, empty state"
+ },
+ "parent_kid.bonus_amount_label": {
+  "text": "Скільки балів?",
+  "who": "parent",
+  "where": "Give-points panel, field label (chips for quick amounts and a number field)"
+ },
+ "parent_kid.bonus_amount_placeholder": {
+  "text": "або введіть число",
+  "who": "parent",
+  "max": 20,
+  "where": "Give-points panel, placeholder of the number field"
+ },
+ "parent_kid.bonus_amount_hint": {
+  "text": "Від 1 до {max}. Бали можна лише додати.",
+  "who": "parent",
+  "where": "Give-points panel, hint",
+  "vars": [
+   "max"
+  ]
+ },
+ "parent_kid.bonus_reason_label": {
+  "text": "За що?",
+  "who": "parent",
+  "where": "Give-points panel, label of the reason field"
+ },
+ "parent_kid.bonus_reason_placeholder": {
+  "text": "Наприклад: допомога бабусі",
+  "who": "parent",
+  "where": "Give-points panel, placeholder of the reason field"
+ },
+ "parent_kid.bonus_reason_hint": {
+  "text": "{name} побачить це в історії балів.",
+  "who": "parent",
+  "where": "Give-points panel, hint under the reason field",
+  "vars": [
+   "name"
+  ]
+ },
+ "parent_kid.next_button": {
+  "text": "Далі",
+  "who": "parent",
+  "max": 14,
+  "where": "Give-points panel, button that moves to the confirmation step"
+ },
+ "parent_kid.bonus_summary": {
+  "text": "{name} отримає +{points} бал.",
+  "who": "parent",
+  "where": "Give-points panel, summary (large text, name and points in bold)",
+  "vars": [
+   "name",
+   "points"
+  ]
+ },
+ "parent_kid.bonus_summary_reason": {
+  "text": "за: {reason}",
+  "who": "parent",
+  "where": "Give-points panel, summary: the reason",
+  "vars": [
+   "reason"
+  ]
+ },
+ "parent_kid.bonus_confirm_button": {
+  "text": "Так, дати +{points} бал.",
+  "who": "parent",
+  "max": 24,
+  "where": "Give-points panel, green confirm button",
+  "vars": [
+   "points"
+  ]
+ },
+ "parent_kid.bonus_back_button": {
+  "text": "Повернутися й виправити",
+  "who": "parent",
+  "max": 24,
+  "where": "Give-points panel, button back to the form"
+ },
+ "child_points.title": {
+  "text": "Бали",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Points screen, heading"
+ },
+ "child_points.balance_you_have": {
+  "text": "У тебе є",
+  "who": "child",
+  "max": 12,
+  "where": "Balance card, small caption above the large number"
+ },
+ "child_points.balance_unit": {
+  "plural": {
+   "one": "бал",
+   "few": "бали",
+   "many": "балів",
+   "other": "бала"
+  },
+  "who": "child",
+  "max": 20,
+  "where": "Balance card, caption under the large points number (the number itself is separate, in a larger font)",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_points.to_shop_button": {
+  "text": "До крамниці",
+  "who": "child",
+  "max": 16,
+  "where": "Balance card, button with a shop icon"
+ },
+ "child_points.streak_days_in_row": {
+  "plural": {
+   "one": "день поспіль",
+   "few": "дні поспіль",
+   "many": "днів поспіль",
+   "other": "дня поспіль"
+  },
+  "who": "child",
+  "max": 18,
+  "where": "Streak tile, caption under the number of days (flame)",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_points.longest_streak": {
+  "text": "найдовша серія",
+  "who": "child",
+  "max": 18,
+  "where": "Trophy tile, caption under the number"
+ },
+ "child_points.next_pack_title": {
+  "text": "Пакунок наліпок за {days}",
+  "who": "child",
+  "where": "Next-pack card, bold heading",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.next_pack_progress_legendary": {
+  "text": "Ще {days} без пропусків — і ти отримаєш 3 наліпки, серед них одну легендарну!",
+  "who": "child",
+  "where": "Next-pack card, grey text (pack with a legendary sticker)",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.next_pack_progress_rare": {
+  "text": "Ще {days} без пропусків — і ти отримаєш 3 наліпки, серед них одну рідкісну!",
+  "who": "child",
+  "where": "Next-pack card, grey text (pack with a rare sticker)",
+  "vars": [
+   "days"
+  ]
+ },
+ "child_points.streak_rule": {
+  "text": "Серія росте, коли ти вчасно виконуєш усі місії дня.",
+  "who": "child",
+  "where": "Next-pack card, grey text"
+ },
+ "child_points.shield_rule": {
+  "text": "За кожні {days} без пропусків ти отримуєш щит (щонайбільше {max}). Якщо щось не вдасться, щит урятує серію, але цей день не наблизить пакунок.",
+  "who": "child",
+  "where": "Next-pack card, grey text about shields",
+  "vars": [
+   "days",
+   "max"
+  ]
+ },
+ "child_points.history_heading": {
+  "text": "Історія",
+  "who": "child",
+  "max": 30,
+  "where": "Points screen, title of the points history section"
+ },
+ "child_points.history_empty": {
+  "text": "Тут з’являться зароблені бали.",
+  "who": "child",
+  "where": "Points screen, empty history"
+ },
+ "child_today.toast_queued": {
+  "text": "Збережено! Надішлю, щойно з’явиться інтернет.",
+  "who": "child",
+  "where": "Toast after a mission is submitted while offline"
+ },
+ "child_today.toast_reported": {
+  "text": "Супер! Чекає на перевірку.",
+  "who": "child",
+  "where": "Toast after a mission is submitted"
+ },
+ "child_today.profile_aria": {
+  "text": "Мій профіль",
+  "who": "child",
+  "where": "aria-label of the avatar in the header (link to the profile)"
+ },
+ "child_today.greeting": {
+  "text": "Привіт, {name}!",
+  "who": "child",
+  "where": "Child's Today screen, large greeting in the header",
+  "vars": [
+   "name"
+  ]
+ },
+ "child_today.offline_info": {
+  "text": "Немає інтернету. Виконані місії збережуться на телефоні й надішлються пізніше.",
+  "who": "child",
+  "where": "Info box shown when offline"
+ },
+ "child_today.progress_aria": {
+  "text": "Виконано {done} з {total}",
+  "who": "child",
+  "where": "aria-label of the day progress bar",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "child_today.progress_label": {
+  "text": "{done} з {total}",
+  "who": "child",
+  "max": 10,
+  "where": "Text next to the day progress bar",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "child_today.section_overdue": {
+  "text": "Прострочені",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, red section title"
+ },
+ "child_today.section_catch_up": {
+  "text": "З попередніх днів",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, title of the section of missions added later for a past day"
+ },
+ "child_today.section_today": {
+  "text": "На сьогодні",
+  "who": "child",
+  "max": 30,
+  "where": "Child's Today screen, section title"
+ },
+ "child_today.empty": {
+  "text": "На сьогодні місій немає. Вільний день!",
+  "who": "child",
+  "where": "Child's Today screen, empty state with a party icon"
+ },
+ "child_shop.redeemed_one_parent": {
+  "text": "Обрано! Дорослому вже надіслано сповіщення.",
+  "who": "child",
+  "where": "Reward purchase panel, green message after choosing (one parent in the family)"
+ },
+ "child_shop.redeemed_parents": {
+  "text": "Обрано! Дорослим уже надіслано сповіщення.",
+  "who": "child",
+  "where": "Reward purchase panel, green message after choosing (several parents)"
+ },
+ "child_shop.bought_item": {
+  "text": "Це твоє! Знайдеш у Профілі.",
+  "who": "child",
+  "where": "Avatar/frame purchase panel, green message after buying"
+ },
+ "child_shop.title": {
+  "text": "Крамниця",
+  "who": "child",
+  "max": 24,
+  "where": "Child's Shop screen, heading (balance with a star next to it)"
+ },
+ "child_shop.section_pending": {
+  "text": "Чекають на видачу",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, title of the section of chosen rewards waiting for a parent"
+ },
+ "child_shop.pending_badge": {
+  "text": "чекає",
+  "who": "child",
+  "max": 10,
+  "where": "Row of a waiting reward, yellow badge"
+ },
+ "child_shop.section_rewards": {
+  "text": "Нагороди від дорослих",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, section title"
+ },
+ "child_shop.one_time_badge": {
+  "text": "одноразова",
+  "who": "child",
+  "max": 14,
+  "where": "Reward tile, badge"
+ },
+ "child_shop.price": {
+  "text": "{points} бал.",
+  "who": "child",
+  "max": 8,
+  "where": "Price on a reward/item tile",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_shop.section_digital": {
+  "text": "Цифрові речі",
+  "who": "child",
+  "max": 30,
+  "where": "Shop screen, title of the section of stickers/avatars/frames"
+ },
+ "child_shop.tab_stickers": {
+  "text": "Наліпки",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.tab_avatars": {
+  "text": "Аватари",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.tab_frames": {
+  "text": "Рамки",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control in the shop"
+ },
+ "child_shop.item_aria": {
+  "plural": {
+   "one": "{name}, {count} бал",
+   "few": "{name}, {count} бали",
+   "many": "{name}, {count} балів",
+   "other": "{name}, {count} бала"
+  },
+  "who": "child",
+  "where": "aria-label of an item tile in the shop",
+  "vars": [
+   "name",
+   "count"
+  ]
+ },
+ "child_shop.owned": {
+  "text": "Твоє ✓",
+  "who": "child",
+  "max": 10,
+  "where": "Tile of an owned item, shown instead of the price"
+ },
+ "child_shop.show_all": {
+  "text": "Показати всі ({count})",
+  "who": "child",
+  "max": 24,
+  "where": "Small button under the album, expands the list",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_shop.empty": {
+  "text": "Тут поки нічого немає.",
+  "who": "child",
+  "where": "Empty state of a shop tab"
+ },
+ "child_shop.sheet_reward_title": {
+  "text": "Нагорода",
+  "who": "child",
+  "max": 20,
+  "where": "Reward purchase confirmation panel, title (for items: the item kind from lib/rarity KIND_LABEL)"
+ },
+ "child_shop.one_time_info": {
+  "text": "Одноразова: після вибору зникне з крамниці.",
+  "who": "child",
+  "where": "One-time reward panel, grey text"
+ },
+ "child_shop.super_button": {
+  "text": "Супер!",
+  "who": "child",
+  "max": 14,
+  "where": "Purchase panel after success, close button"
+ },
+ "child_shop.cost_line": {
+  "text": "Ціна: {cost} бал. · у тебе {balance}",
+  "who": "child",
+  "where": "Purchase panel, line with the cost (cost in bold) and the balance",
+  "vars": [
+   "cost",
+   "balance"
+  ]
+ },
+ "child_shop.missing_points": {
+  "plural": {
+   "one": "Тобі бракує {count} бала. Виконай ще кілька місій!",
+   "few": "Тобі бракує {count} балів. Виконай ще кілька місій!",
+   "many": "Тобі бракує {count} балів. Виконай ще кілька місій!",
+   "other": "Тобі бракує {count} бала. Виконай ще кілька місій!"
+  },
+  "who": "child",
+  "where": "Purchase panel, grey text when points are missing",
+  "vars": [
+   "count"
+  ]
+ },
+ "child_shop.choose_button": {
+  "text": "Обираю!",
+  "who": "child",
+  "max": 16,
+  "where": "Purchase panel for a parents' reward, main button (also disabled when points are missing)"
+ },
+ "child_shop.buy_button": {
+  "text": "Купую!",
+  "who": "child",
+  "max": 16,
+  "where": "Purchase panel for a digital item, main button (also disabled when points are missing)"
+ },
+ "child_shop.to_piggy_button": {
+  "text": "У скарбничку",
+  "who": "child",
+  "max": 20,
+  "where": "Purchase panel, button with a piggy bank icon, when it is already the piggy bank goal"
+ },
+ "child_shop.save_in_piggy_button": {
+  "text": "Збирати в скарбничку",
+  "who": "child",
+  "max": 24,
+  "where": "Purchase panel, button with a piggy bank icon (sets the piggy bank goal)"
+ },
+ "child_shop.replace_goal": {
+  "text": "Це замінить теперішню ціль скарбнички: {goal}.",
+  "who": "child",
+  "where": "Purchase panel, grey text when the piggy bank has a different goal",
+  "vars": [
+   "goal"
+  ]
+ },
+ "child_shop.replace_goal_overflow": {
+  "text": "Скарбничка буде повна, а {points} бал. повернуться тобі.",
+  "who": "child",
+  "where": "Purchase panel, note when the saved points exceed the new goal",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_shop.replace_goal_keep": {
+  "text": "Зібрані бали залишаться.",
+  "who": "child",
+  "where": "Purchase panel, note when the saved points fit within the new goal"
+ },
+ "child_piggy.title": {
+  "text": "Скарбничка",
+  "who": "child",
+  "max": 24,
+  "where": "Piggy bank screen, heading with a back button (balance with a star next to it)"
+ },
+ "child_piggy.inside": {
+  "text": "Усередині: {points} бал.",
+  "who": "child",
+  "where": "Under the piggy bank image, how many points are in it (bold number)",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.intro_title": {
+  "text": "На що збираєш?",
+  "who": "child",
+  "max": 30,
+  "where": "Introduction card (no goal), heading"
+ },
+ "child_piggy.intro_text": {
+  "text": "Обери нагороду від дорослих або наліпку, аватар чи рамку з крамниці й кидай у скарбничку бали. Коли збереш усю суму, розіб’єш скарбничку, отримаєш те, на що збираєш, і ще <strong>бонус 10%</strong>!",
+  "who": "child",
+  "where": "Introduction card, description of the rules"
+ },
+ "child_piggy.min_goal": {
+  "text": "Ціль має коштувати щонайменше {points} бал.",
+  "who": "child",
+  "where": "Introduction card, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.choose_goal": {
+  "text": "Обери ціль",
+  "who": "child",
+  "max": 20,
+  "where": "Button in the introduction card and the title of the goal picker panel"
+ },
+ "child_piggy.goal_label": {
+  "text": "Ціль",
+  "who": "child",
+  "max": 10,
+  "where": "Goal card, small caption above the goal name"
+ },
+ "child_piggy.points_value": {
+  "text": "{points} бал.",
+  "who": "child",
+  "max": 8,
+  "where": "Cost of the goal on the goal card and in the goal list",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.goal_gone_warning": {
+  "text": "Цієї нагороди вже немає в крамниці. Твої {points} бал. у безпеці: обери нову ціль або забери бали.",
+  "who": "child",
+  "where": "Goal card, yellow box when the goal has disappeared from the shop",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.choose_new_goal_button": {
+  "text": "Обери нову ціль",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card (goal gone), main button"
+ },
+ "child_piggy.take_points_button": {
+  "text": "Забрати бали",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card (goal gone), button"
+ },
+ "child_piggy.progress_nums": {
+  "text": "{saved} / {cost} бал.",
+  "who": "child",
+  "where": "Goal card, under the progress bar",
+  "vars": [
+   "saved",
+   "cost"
+  ]
+ },
+ "child_piggy.ready": {
+  "text": "Зібрано! Розбий скарбничку: ціль буде твоя, а ще <strong>+{bonus} бал. бонусу</strong>.",
+  "who": "child",
+  "where": "Goal card after the full amount is saved",
+  "vars": [
+   "bonus"
+  ]
+ },
+ "child_piggy.smash_button": {
+  "text": "🔨 Розбий скарбничку!",
+  "who": "child",
+  "max": 24,
+  "where": "Goal card after saving is complete, large button with a hammer"
+ },
+ "child_piggy.missing_explainer": {
+  "plural": {
+   "one": "Бракує {count} бала. За кожну чверть шляху до цілі засвічується золота монетка. Бонус +{bonus} бал. чекає, доки ти розіб’єш скарбничку; якщо забереш бали, монетки згаснуть.",
+   "few": "Бракує {count} балів. За кожну чверть шляху до цілі засвічується золота монетка. Бонус +{bonus} бал. чекає, доки ти розіб’єш скарбничку; якщо забереш бали, монетки згаснуть.",
+   "many": "Бракує {count} балів. За кожну чверть шляху до цілі засвічується золота монетка. Бонус +{bonus} бал. чекає, доки ти розіб’єш скарбничку; якщо забереш бали, монетки згаснуть.",
+   "other": "Бракує {count} бала. За кожну чверть шляху до цілі засвічується золота монетка. Бонус +{bonus} бал. чекає, доки ти розіб’єш скарбничку; якщо забереш бали, монетки згаснуть."
+  },
+  "who": "child",
+  "where": "Goal card, grey text under the progress bar",
+  "vars": [
+   "count",
+   "bonus"
+  ]
+ },
+ "child_piggy.put_in_button": {
+  "text": "Покласти",
+  "who": "child",
+  "max": 12,
+  "where": "Goal card, main button (half width)"
+ },
+ "child_piggy.take_out_button": {
+  "text": "Забрати",
+  "who": "child",
+  "max": 12,
+  "where": "Goal card, second button (half width)"
+ },
+ "child_piggy.no_balance_hint": {
+  "text": "Виконуй місії, щоб мати бали для скарбнички.",
+  "who": "child",
+  "where": "Goal card, grey text when the balance is zero"
+ },
+ "child_piggy.take_out_points_button": {
+  "text": "Забрати бали",
+  "who": "child",
+  "max": 20,
+  "where": "Goal card after saving is complete, small button"
+ },
+ "child_piggy.change_goal_button": {
+  "text": "Змінити ціль",
+  "who": "child",
+  "max": 20,
+  "where": "Goal card, small button"
+ },
+ "child_piggy.goal_change_keeps_points": {
+  "text": "Бали в скарбничці ({points}) залишаться, якщо зміниш ціль. Якщо нова ціль дешевша, решта повернеться тобі.",
+  "who": "child",
+  "where": "Goal picker panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.no_goals": {
+  "text": "Дорослі ще не додали нагороди щонайменше за {points} бал. Попроси їх про нагороду!",
+  "who": "child",
+  "where": "Goal picker panel, empty state",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.goal_current": {
+  "text": "зараз",
+  "who": "child",
+  "max": 8,
+  "where": "Goal list, shown instead of the price for the current goal"
+ },
+ "child_piggy.pick_sticker_button": {
+  "text": "Або обери наліпку, аватар чи рамку",
+  "who": "child",
+  "max": 40,
+  "where": "Goal picker panel, button leading to the albums in the shop"
+ },
+ "child_piggy.put_in_title": {
+  "text": "Покласти в скарбничку",
+  "who": "child",
+  "max": 24,
+  "where": "Add-points-to-piggy-bank panel, title"
+ },
+ "child_piggy.take_out_title": {
+  "text": "Забрати зі скарбнички",
+  "who": "child",
+  "max": 24,
+  "where": "Take-points-out panel, title"
+ },
+ "child_piggy.put_in_info": {
+  "text": "У тебе {balance} бал. · до цілі бракує {missing} бал.",
+  "who": "child",
+  "where": "Add panel, grey text",
+  "vars": [
+   "balance",
+   "missing"
+  ]
+ },
+ "child_piggy.take_out_info": {
+  "text": "У скарбничці: {points} бал. Забрані бали повернуться тобі, а бонус зменшиться.",
+  "who": "child",
+  "where": "Take-out panel, grey text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.amount_all": {
+  "text": "Усе ({points})",
+  "who": "child",
+  "max": 16,
+  "where": "Amount chip: the maximum amount (the other chips are plain numbers)",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.put_in_submit": {
+  "text": "Кладу {points} бал.",
+  "who": "child",
+  "max": 20,
+  "where": "Add panel, main button",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_out_submit": {
+  "text": "Забираю {points} бал.",
+  "who": "child",
+  "max": 20,
+  "where": "Take-out panel, main button",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_all_title": {
+  "text": "Забрати бали?",
+  "who": "child",
+  "max": 24,
+  "where": "Take-all-points panel, title"
+ },
+ "child_piggy.take_all_info": {
+  "text": "Усі {points} бал. повернуться тобі, без бонусу. Потім зможеш обрати нову ціль.",
+  "who": "child",
+  "where": "Take-points panel, text",
+  "vars": [
+   "points"
+  ]
+ },
+ "child_piggy.take_all_button": {
+  "text": "Забираю бали",
+  "who": "child",
+  "max": 24,
+  "where": "Take-points panel, main button"
+ },
+ "child_profile.change_look_aria": {
+  "text": "Змінити вигляд",
+  "who": "child",
+  "where": "aria-label of the large avatar in the profile (opens the avatar and frame picker)"
+ },
+ "child_profile.favorite_album_label": {
+  "text": "Улюблений альбом ",
+  "who": "child",
+  "where": "Label passed to the favourite-album cover next to the avatar (AlbumBook label)"
+ },
+ "child_profile.name_button": {
+  "text": "Ім’я",
+  "who": "child",
+  "max": 12,
+  "where": "Small button with a pencil under the name; title of the rename panel"
+ },
+ "child_profile.avatar_frame": {
+  "text": "Аватар і рамка",
+  "who": "child",
+  "max": 20,
+  "where": "Small button under the name and the title of the appearance panel"
+ },
+ "child_profile.app_look_button": {
+  "text": "Вигляд застосунку",
+  "who": "child",
+  "max": 24,
+  "where": "Small button with a palette (leads to themes)"
+ },
+ "child_profile.my_collection": {
+  "text": "Моя колекція",
+  "who": "child",
+  "max": 30,
+  "where": "Title of the sticker collection section"
+ },
+ "child_profile.collection_count": {
+  "text": "{owned} з {total}",
+  "who": "child",
+  "max": 12,
+  "where": "Badge next to the collection title",
+  "vars": [
+   "owned",
+   "total"
+  ]
+ },
+ "child_profile.homes_heading": {
+  "text": "Мої доми",
+  "who": "child",
+  "max": 30,
+  "where": "Title of the section of homes (families) on this phone"
+ },
+ "child_profile.home_active": {
+  "text": "Ти зараз тут",
+  "who": "child",
+  "where": "Home row, grey caption (active home), followed by a separator and the name"
+ },
+ "child_profile.home_switching": {
+  "text": "Перемикання…",
+  "who": "child",
+  "where": "Home row, grey caption while switching"
+ },
+ "child_profile.home_tap_to_switch": {
+  "text": "Торкнися, щоб перемкнути",
+  "who": "child",
+  "where": "Home row, grey caption (inactive home)"
+ },
+ "child_profile.remove_home": {
+  "text": "Прибрати цей дім з телефону",
+  "who": "child",
+  "max": 28,
+  "where": "aria-label of the trash icon in the home row and the title of the confirmation panel"
+ },
+ "child_profile.add_home_button": {
+  "text": "Додати ще один дім",
+  "who": "child",
+  "max": 28,
+  "where": "Button with a plus under the list of homes"
+ },
+ "child_profile.add_home_hint": {
+  "text": "Наприклад, дім тата або бабусі й дідуся. Попроси когось із дорослих із того дому QR-код або 6 цифр.",
+  "who": "child",
+  "where": "Grey text under the add-home button"
+ },
+ "child_profile.about_link": {
+  "text": "Про застосунок",
+  "who": "child",
+  "max": 20,
+  "where": "Small link-style button at the bottom of the profile"
+ },
+ "child_profile.your_name_label": {
+  "text": "Твоє ім’я",
+  "who": "child",
+  "where": "Rename panel, field label (max 40 characters)"
+ },
+ "child_profile.nickname_hint": {
+  "text": "Можна псевдонім. Не пиши прізвище.",
+  "who": "child",
+  "where": "Rename panel, hint"
+ },
+ "child_profile.save_button": {
+  "text": "Зберегти",
+  "who": "child",
+  "max": 16,
+  "where": "Rename panel, button"
+ },
+ "child_profile.leave_home_text": {
+  "text": "Цей телефон більше не показуватиме дім «{home}».",
+  "who": "child",
+  "where": "Remove-home panel, text (name in bold)",
+  "vars": [
+   "home"
+  ]
+ },
+ "child_profile.leave_home_info": {
+  "text": "Бали й наліпки в цьому домі залишаться. Щоб повернутися, знадобиться новий код від дорослого з цього дому.",
+  "who": "child",
+  "where": "Remove-home panel, grey text"
+ },
+ "child_profile.cancel_button": {
+  "text": "Скасувати",
+  "who": "child",
+  "max": 14,
+  "where": "Remove-home panel, button"
+ },
+ "child_profile.remove_button": {
+  "text": "Прибрати",
+  "who": "child",
+  "max": 14,
+  "where": "Remove-home panel, red button"
+ },
+ "child_profile.my_avatars": {
+  "text": "Мої аватари",
+  "who": "child",
+  "max": 30,
+  "where": "Appearance panel, section title"
+ },
+ "child_profile.default_avatar": {
+  "text": "Стандартний",
+  "who": "child",
+  "max": 12,
+  "where": "Appearance panel, caption under the default avatar (initials)"
+ },
+ "child_profile.more_avatars_hint": {
+  "text": "Більше аватарів можна купити в Крамниці.",
+  "who": "child",
+  "where": "Appearance panel, grey text when no avatars have been bought"
+ },
+ "child_profile.frame_heading": {
+  "text": "Рамка",
+  "who": "child",
+  "max": 30,
+  "where": "Appearance panel, section title"
+ },
+ "child_profile.no_frame": {
+  "text": "без рамки",
+  "who": "child",
+  "max": 10,
+  "where": "Appearance panel, the \"no frame\" tile"
+ },
+ "child_profile.frame_name_prefix": {
+  "text": "Рамка: ",
+  "who": "child",
+  "where": "Prefix of a frame name that is stripped on display (item names start with the word for frame and a colon)"
+ },
+ "child_profile.frames_hint": {
+  "text": "Рамки можна купити в Крамниці.",
+  "who": "child",
+  "where": "Appearance panel, grey text when no frames have been bought"
+ },
+ "child_album.new_badge": {
+  "text": "Нова!",
+  "who": "child",
+  "max": 8,
+  "where": "Badge on a freshly obtained sticker in an album slot"
+ },
+ "child_album.missing_slot_aria": {
+  "text": "Наліпка {number}: у тебе її ще немає",
+  "who": "child",
+  "where": "aria-label of an empty slot (silhouette of a missing sticker)",
+  "vars": [
+   "number"
+  ]
+ },
+ "child_album.unknown_name": {
+  "text": "???",
+  "who": "child",
+  "where": "Caption under a missing sticker instead of the name"
+ },
+ "child_album.all_owned": {
+  "text": "У тебе вже всі наліпки!",
+  "who": "child",
+  "where": "Album page with the missing-stickers filter, when nothing is missing"
+ },
+ "child_album.nothing_here": {
+  "text": "Тут поки нічого немає.",
+  "who": "child",
+  "where": "Empty album page (e.g. the owned-stickers filter with no stickers)"
+ },
+ "child_album.fallback_title": {
+  "text": "Альбом",
+  "who": "child",
+  "max": 24,
+  "where": "Album screen heading before the name has loaded"
+ },
+ "child_album.favorite_on_aria": {
+  "text": "Мій улюблений альбом",
+  "who": "child",
+  "where": "aria-label of the star in the header (the album is a favourite)"
+ },
+ "child_album.favorite_off_aria": {
+  "text": "Зробити улюбленим альбомом",
+  "who": "child",
+  "where": "aria-label of the star in the header (the album is not a favourite)"
+ },
+ "child_album.progress": {
+  "text": "{owned} з {total}",
+  "who": "child",
+  "max": 12,
+  "where": "Above the album book, bold, next to the progress bar (followed by text from lib/album toGoText)",
+  "vars": [
+   "owned",
+   "total"
+  ]
+ },
+ "child_album.filter_aria": {
+  "text": "Показати",
+  "who": "child",
+  "where": "aria-label of the album filter group"
+ },
+ "child_album.filter_all": {
+  "text": "Усі",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter"
+ },
+ "child_album.filter_owned": {
+  "text": "Мої",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter (owned stickers)"
+ },
+ "child_album.filter_missing": {
+  "text": "Бракує",
+  "who": "child",
+  "max": 12,
+  "where": "Segmented control of the album filter (missing stickers)"
+ },
+ "child_album.page_aria": {
+  "text": "Сторінка {page}",
+  "who": "child",
+  "where": "aria-label of the album page area and of the navigation dots",
+  "vars": [
+   "page"
+  ]
+ },
+ "child_album.pager_aria": {
+  "text": "Сторінки альбому",
+  "who": "child",
+  "where": "aria-label of the page navigation under the album"
+ },
+ "child_album.prev_page_aria": {
+  "text": "Попередня сторінка",
+  "who": "child",
+  "where": "aria-label of the left arrow"
+ },
+ "child_album.page_of": {
+  "text": "Сторінка {page} з {total}",
+  "who": "child",
+  "max": 20,
+  "where": "Text between the page navigation arrows (aria-live)",
+  "vars": [
+   "page",
+   "total"
+  ]
+ },
+ "child_album.next_page_aria": {
+  "text": "Наступна сторінка",
+  "who": "child",
+  "where": "aria-label of the right arrow"
+ },
+ "child_album.hint": {
+  "text": "Наліпки, яких бракує, випадають за місії, а деякі можна купити в Крамниці.",
+  "who": "child",
+  "where": "Grey text under the album"
+ },
+ "child_album.open_cover_aria": {
+  "text": "Відкрити альбом «{album}», {owned} з {total}",
+  "who": "child",
+  "where": "aria-label of the closed album cover (the button that opens it)",
+  "vars": [
+   "album",
+   "owned",
+   "total"
+  ]
+ },
+ "child_album.cover_kicker": {
+  "text": "Альбом наліпок",
+  "who": "child",
+  "max": 20,
+  "where": "Album cover, small caption above the window"
+ },
+ "child_album.cover_hint": {
+  "text": "Торкнися, щоб відкрити",
+  "who": "child",
+  "max": 24,
+  "where": "Album cover, caption with an arrow at the bottom"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "join.intro_child": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "join.already_here_warning": {
+  "decision": "fix",
+  "reason": "« un adulte » à la place du parent; garder papa ou maman",
+  "text": "Ce téléphone est déjà dans la maison « {family_name} ». Si tu la rejoins, un nouveau profil vide sera créé. Pour garder tes points, demande à papa ou maman le code de ton profil dans Paramètres : « Ajouter un autre appareil »."
+ },
+ "join.child_name_label": {
+  "decision": "keep_translator",
+  "reason": "pl = quel nom veux-tu que j’utilise; « Comment tu t’appelles ? » invite au vrai nom (cf. hint pseudonyme)"
+ },
+ "join.too_many_attempts": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.too_many_attempts": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.invite_invalid": {
+  "decision": "fix",
+  "reason": "garder le parent",
+  "text": "Le code ne marche pas – il a peut-être expiré. Demande un nouveau code à papa ou maman et réessaie."
+ },
+ "err.invite_expired": {
+  "decision": "fix",
+  "reason": "garder le parent",
+  "text": "Ce code a expiré ou a déjà servi – demande un nouveau code à papa ou maman."
+ },
+ "err.network": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.server_error": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.unauthorized": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.forbidden": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.invalid_input": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.admin_must_delete_family": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.template_not_found": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.past_day": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.date_in_past": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "forgot.code_sent": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "forgot.sender_hint": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "update.explain_with_size": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "update.explain": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "update.permission_body": {
+  "decision": "fix",
+  "reason": "structure NAT OK; le libellé Android FR est « Autoriser depuis cette source »",
+  "text": "Le téléphone demande si cette appli peut installer ses mises à jour. Dans les paramètres qui vont s’ouvrir, activer <b>« Autoriser depuis cette source »</b>, puis revenir ici (flèche retour)."
+ },
+ "update.ready_hint": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "update.up_to_date": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "updater_err.network": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "unlock.android_subtitle": {
+  "decision": "fix",
+  "reason": "NAT « comme d’habitude » perd « tak jak telefon »",
+  "text": "Comme pour votre téléphone"
+ },
+ "updater_err.size_mismatch": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "updater_err.checksum_mismatch": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "updater_err.install_failed": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "updater_err.no_file": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "updater_err.unknown": {
+  "decision": "use_naturalness",
+  "reason": "sens identique"
+ },
+ "join.title_add_home": {
+  "decision": "fix",
+  "reason": "« kolejny » = une autre",
+  "text": "Ajouter une autre maison"
+ },
+ "about.privacy_note": {
+  "decision": "fix",
+  "reason": "pl « nazwą » (peut être un surnom), pas « prénom »",
+  "text": "L’appli ne collecte aucune donnée sur les enfants, à part le nom choisi dans l’appli."
+ },
+ "licenses.intro": {
+  "decision": "fix",
+  "reason": "pl « wygenerowane » (générées par IA), pas « créées » – honnêteté",
+  "text": "Toutes les images de l’appli proviennent de sources qui en autorisent l’utilisation, ou sont nos propres créations. Une partie des autocollants, avatars et cadres sont des illustrations originales générées avec l’aide de l’IA pour Stille Storm Studio : elles ne représentent aucun personnage ni aucune marque de dessins animés, de jeux ou de films existants. Voici leur provenance :"
+ },
+ "task_icon.paper": {
+  "decision": "fix",
+  "reason": "« Papiers » = papiers d’identité/paperasse; icône = papier",
+  "text": "Papier"
+ },
+ "task_icon.cap": {
+  "decision": "fix",
+  "reason": "icône = casquette (visière), « bonnet » est un autre objet",
+  "text": "Casquette"
+ },
+ "task_icon.donut": {
+  "decision": "fix",
+  "reason": "« Douceur » = gentillesse; pl = friandise",
+  "text": "Gourmandise"
+ },
+ "task_icon.balloon": {
+  "decision": "fix",
+  "reason": "pl « Atrakcja »; « Surprise » change le sens",
+  "text": "Attraction"
+ }
+}

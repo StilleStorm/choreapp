@@ -1,0 +1,375 @@
+{
+ "terms": {
+  "task": {
+   "t": "missione",
+   "avoid": [
+    "compito",
+    "compiti",
+    "faccenda",
+    "faccende domestiche",
+    "lavori di casa",
+    "mansione",
+    "incombenza",
+    "dovere",
+    "obbligo",
+    "incarico (come termine principale)",
+    "attività (come termine principale)",
+    "lavoro"
+   ],
+   "note": "termine principale come nel nome dello store «Missioni e figurine»; femminile: la missione, le missioni; «completare una missione»; MAI «compito/compiti» (= compiti di scuola) né «faccende»"
+  },
+  "mission": {
+   "t": "missione",
+   "avoid": [
+    "compito",
+    "incarico"
+   ],
+   "note": "identico a task; femminile: «nuova missione», «missione approvata»; tono di gioco dato dal contesto (sfida, impresa solo come variante nei testi bambino)"
+  },
+  "done_button": {
+   "t": "Fatto!",
+   "avoid": [
+    "Ho fatto!",
+    "Finito!",
+    "Completato!",
+    "Eseguito!",
+    "Fatta!",
+    "L’ho fatto!"
+   ],
+   "note": "una sola forma senza genere, grido di orgoglio; stesso testo del nome dell’app (come en «I Did It!»); max 12 (6 car.); nei temi con max 14 accettabile «Ce l’ho fatta!» (14); il selettore Zrobiłem/Zrobiłam non serve"
+  },
+  "approve": {
+   "t": "approvare",
+   "avoid": [
+    "confermare",
+    "accettare (riservato a pass_late)",
+    "convalidare",
+    "autorizzare",
+    "validare"
+   ],
+   "note": "pulsante «Approva», stato «Approvata» (accordo con missione); VOLUTAMENTE diverso da pass_late"
+  },
+  "reject": {
+   "t": "rimandare indietro",
+   "avoid": [
+    "rifiutare",
+    "respingere",
+    "bocciare",
+    "scartare",
+    "rigettare",
+    "rimanda (da solo: = rinviare)"
+   ],
+   "note": "dolce, senza punizione: pulsante (max 14) «Fai rifare», stato «Da rifare», invio «Rimanda indietro»; il bambino vede «Riprova!», «Ancora uno sforzo!»; «bocciare» = bocciatura a scuola"
+  },
+  "points": {
+   "t": "punti",
+   "avoid": [
+    "monete",
+    "soldi",
+    "crediti",
+    "gettoni",
+    "pti",
+    "p.ti"
+   ],
+   "note": "punto/punti; abbreviazione «pt» invariabile senza punto, spazio unificatore («50 pt»); «guadagnare punti» (non «raccogliere»: raccolta punti = supermercato); non è denaro vero"
+  },
+  "sticker": {
+   "t": "figurina",
+   "avoid": [
+    "sticker",
+    "adesivo (come termine principale)",
+    "etichetta",
+    "figurinina",
+    "stickers"
+   ],
+   "note": "come le figurine Panini e il nome dello store «Missioni e figurine»; femminile: la figurina, le figurine; «attaccare la figurina nell’album»; doppioni = «doppioni»"
+  },
+  "album": {
+   "t": "album",
+   "avoid": [
+    "quaderno",
+    "libro",
+    "raccoglitore"
+   ],
+   "note": "«album delle figurine»; maschile, invariabile al plurale («3 album»)"
+  },
+  "pack": {
+   "t": "bustina",
+   "avoid": [
+    "pacchetto",
+    "pacco",
+    "busta",
+    "booster",
+    "confezione",
+    "bustinella"
+   ],
+   "note": "come le bustine Panini: «bustina di figurine», «Apri la bustina!»; premio per la serie, mai comprata con soldi"
+  },
+  "piggy_bank": {
+   "t": "salvadanaio",
+   "avoid": [
+    "porcellino (da solo)",
+    "conto risparmio",
+    "cassa",
+    "cassaforte",
+    "salvadanaietto"
+   ],
+   "note": "«mettere nel salvadanaio»; alla fine «rompere il salvadanaio» (idioma naturale, tono di gioco) oppure «aprire il salvadanaio»"
+  },
+  "reward": {
+   "t": "premio",
+   "avoid": [
+    "ricompensa (come termine – più lungo e solenne)",
+    "regalo (come termine)",
+    "compenso",
+    "retribuzione",
+    "paghetta",
+    "gratifica"
+   ],
+   "note": "premio deciso in famiglia, si prende con i punti; plurale premi; scheda «Premi» (5); paghetta = soldi veri"
+  },
+  "shop": {
+   "t": "negozio",
+   "avoid": [
+    "shop",
+    "store",
+    "negozietto",
+    "bottega",
+    "emporio",
+    "market"
+   ],
+   "note": "scheda «Negozio» (7); solo punti, mai soldi veri; nei testi negozio «scegliere / prendere con i punti», «comprare con i punti» OK nei testi bambino"
+  },
+  "streak": {
+   "t": "serie",
+   "avoid": [
+    "streak",
+    "striscia",
+    "sequenza",
+    "ripetizione (= schedule)"
+   ],
+   "note": "giorni di fila, come Duolingo IT: «una serie di 7 giorni», «7 giorni di fila», «la tua serie»; femminile invariabile; MAI per schedule"
+  },
+  "bonus": {
+   "t": "bonus",
+   "avoid": [
+    "premio (= reward)",
+    "gratifica",
+    "extra (come sostantivo)",
+    "premio produzione"
+   ],
+   "note": "maschile invariabile: «un bonus», «i bonus», «+5 punti bonus»"
+  },
+  "theme": {
+   "t": "tema",
+   "avoid": [
+    "motivo",
+    "skin",
+    "aspetto (come termine)",
+    "stile",
+    "argomento"
+   ],
+   "note": "come Android IT («Tema scuro»); maschile: il tema, i temi; «25 temi»"
+  },
+  "avatar": {
+   "t": "avatar",
+   "avoid": [
+    "immagine del profilo (salvo foto vera)",
+    "personaggio",
+    "avatara"
+   ],
+   "note": "maschile invariabile: «un avatar comune / raro / leggendario», «2 avatar»"
+  },
+  "frame": {
+   "t": "cornice",
+   "avoid": [
+    "bordo",
+    "riquadro",
+    "telaio",
+    "frame"
+   ],
+   "note": "cornice dell’avatar; femminile: la cornice, le cornici; nel catalogo prefisso «Cornice: » (max 28)"
+  },
+  "rarity_common": {
+   "t": "comune",
+   "avoid": [
+    "normale",
+    "ordinario",
+    "base",
+    "semplice"
+   ],
+   "note": "come nei giochi: comune / raro / leggendario; aggettivo DOPO il nome; «comune» invariabile per genere, plurale «comuni»"
+  },
+  "rarity_rare": {
+   "t": "raro",
+   "avoid": [
+    "speciale",
+    "insolito",
+    "prezioso"
+   ],
+   "note": "accordo: figurina rara, avatar raro, cornice rara, figurine rare; sempre DOPO il nome («una rara figurina» = poco frequente)"
+  },
+  "rarity_legendary": {
+   "t": "leggendario",
+   "avoid": [
+    "epico",
+    "mitico",
+    "leggendaria (senza accordo)"
+   ],
+   "note": "accordo: figurina leggendaria, avatar leggendario; dopo il nome"
+  },
+  "family": {
+   "t": "famiglia",
+   "avoid": [
+    "nucleo familiare",
+    "cognome (= nazwisko!)",
+    "casato",
+    "famigliola"
+   ],
+   "note": "«nome della famiglia» = nome nell’app, MAI «cognome»; aggettivo: «in famiglia», «della famiglia» («familiare» = parente / conosciuto – ambiguo)"
+  },
+  "home": {
+   "t": "casa",
+   "avoid": [
+    "focolare",
+    "abitazione",
+    "domicilio",
+    "nucleo"
+   ],
+   "note": "il bambino può avere più case: «da mamma», «da papà», «due case»; nello store neutro «famiglie che vivono in due case»"
+  },
+  "parent": {
+   "t": "genitore",
+   "avoid": [
+    "parente (= krewny!)",
+    "tutore (salvo testi legali)",
+    "babbo"
+   ],
+   "note": "maschile epiceno; nei testi bambino «mamma o papà», «i tuoi genitori»; legale «genitore o tutore», «chi esercita la responsabilità genitoriale»; «parente» = krewny, falso amico"
+  },
+  "adult": {
+   "t": "adulto",
+   "avoid": [
+    "maggiorenne",
+    "persona grande",
+    "anziano"
+   ],
+   "note": "parent/legale: «adulto»; nei testi bambino (grown-up): «un grande» («Chiedi a un grande», «i grandi di casa») o «mamma o papà» – distinzione adult/grown-up mantenuta"
+  },
+  "child": {
+   "t": "bambino",
+   "avoid": [
+    "minore (salvo testi legali)",
+    "bimbo",
+    "pargolo",
+    "ragazzino",
+    "figlio (salvo relazione)"
+   ],
+   "note": "plurale «bambini» (maschile generico OK); scheda «Bambini» (7); «figlio/figlia» quando si parla della relazione; «minore» solo nei testi legali; niente forme con asterisco/schwa"
+  },
+  "today": {
+   "t": "Oggi",
+   "avoid": [
+    "Odierno",
+    "Giorno",
+    "Bacheca"
+   ],
+   "note": "scheda e schermata principale (4 car.)"
+  },
+  "invite_code": {
+   "t": "codice",
+   "avoid": [
+    "password",
+    "PIN",
+    "chiave",
+    "token"
+   ],
+   "note": "«codice di 6 cifre» o «codice QR»; pulsante bambino «Codice di mamma o papà»"
+  },
+  "device": {
+   "t": "dispositivo",
+   "avoid": [
+    "device",
+    "apparecchio",
+    "cellulare",
+    "telefonino",
+    "natel",
+    "smartphone (nei testi bambino)"
+   ],
+   "note": "nei testi bambino «telefono», «tablet» (maschile invariabile)"
+  },
+  "profile": {
+   "t": "profilo",
+   "avoid": [
+    "account (per il profilo bambino)",
+    "scheda"
+   ],
+   "note": "maschile: il profilo; «account» solo per l’account del genitore"
+  },
+  "collection": {
+   "t": "collezione",
+   "avoid": [
+    "raccolta",
+    "collezioncina"
+   ],
+   "note": "«la mia collezione»; verbo «collezionare»"
+  },
+  "pass_late": {
+   "t": "accettare",
+   "avoid": [
+    "approvare (riservato a approve)",
+    "convalidare",
+    "promuovere",
+    "far passare",
+    "contare"
+   ],
+   "note": "consegna in ritardo: pulsante «Accetta» (7, max 10), «Accetta per {points} pt», «Accettata!»; VOLUTAMENTE diverso da approve"
+  },
+  "template_list": {
+   "t": "Missioni",
+   "avoid": [
+    "Menu",
+    "Modelli (come nome scheda)",
+    "Catalogo",
+    "Lista",
+    "Compiti"
+   ],
+   "note": "scheda genitore con i modelli di missioni (8 car.); «modello» per il singolo schema"
+  },
+  "schedule": {
+   "t": "ripetizione",
+   "avoid": [
+    "serie (= streak)",
+    "ripetizioni (plurale da solo: = lezioni private!)",
+    "ricorrenza (= anniversario/festa)",
+    "programmazione",
+    "turno"
+   ],
+   "note": "assegnazione ricorrente: preferire il verbo – «si ripete ogni lunedì», «Smetti di ripetere», «Cambia la ripetizione (da domani)»; evitare il plurale «ripetizioni» da solo («missioni che si ripetono»); MAI streak"
+  },
+  "shield": {
+   "t": "scudo",
+   "avoid": [
+    "protezione",
+    "corazza",
+    "salvagente"
+   ],
+   "note": "maschile: «Lo scudo ha salvato la tua serie!»"
+  }
+ },
+ "forbidden": [
+  "\\bfaccend[ae]\\b",
+  "\\blavori\\s+(domestici|di\\s+casa)\\b",
+  "\\blavoretti\\s+(domestici|di\\s+casa)\\b",
+  "\\bpulizie\\s+(di\\s+casa|domestiche)\\b",
+  "\\bmansion[ei]\\b",
+  "\\bincombenz[ae]\\b",
+  "\\bcompit[oi]\\b(?!\\s+di\\s+interesse)",
+  "\\bdoveri\\b",
+  "\\b(il|un|del|al|dal|nel|sul)\\s+dovere\\b",
+  "\\bobblig(o|hi)\\b(?!\\s+legal[ei])",
+  "\\bstickers?\\b",
+  "\\bstreaks?\\b",
+  "\\bboosters?\\b"
+ ]
+}

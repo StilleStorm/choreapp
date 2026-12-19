@@ -1,0 +1,1291 @@
+{
+ "app.name": {
+  "text": "できた！",
+  "who": "both",
+  "max": 12,
+  "where": "App name: Android home screen icon, activity title, WebView title, large heading on the welcome screen and the About screen"
+ },
+ "welcome.tagline": {
+  "text": "家族のミッション",
+  "kana": "かぞくの ミッション",
+  "who": "both",
+  "where": "Welcome screen, subtitle under the app name (lowercase)"
+ },
+ "welcome.swapped_logged_out": {
+  "text": "このスマホの子どもアカウントはログアウトしたよ。",
+  "kana": "この スマホの こどもアカウントは ログアウトしたよ。",
+  "who": "both",
+  "where": "Welcome screen on a parent's phone lent to a child, when the child's session has ended; text above the return-to-parent button"
+ },
+ "welcome.kids_lead": {
+  "text": "<b>子ども：</b>ミッションをクリアして、ポイントとシールをゲットしよう！",
+  "kana": "<b>こども：</b>ミッションを クリアして、ポイントと シールを ゲットしよう！",
+  "who": "child",
+  "where": "Welcome screen, paragraph above the orange button for children; the beginning is bold"
+ },
+ "welcome.kid_button": {
+  "text": "おうちの人のコード",
+  "kana": "おうちの ひとの コード",
+  "who": "child",
+  "max": 24,
+  "where": "Welcome screen, large orange button with a QR icon for the child"
+ },
+ "welcome.parents_lead": {
+  "text": "<b>保護者の方へ。</b>ミッションとごほうびを決めたら、あとは承認するだけです。",
+  "who": "parent",
+  "where": "Welcome screen, paragraph above the buttons for parents; the beginning is bold"
+ },
+ "welcome.parent_login_button": {
+  "text": "保護者としてログイン",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, white parent login button"
+ },
+ "welcome.second_parent_button": {
+  "text": "2人目の保護者：コードで参加",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, dashed-border button with a QR icon (joining as a second parent)"
+ },
+ "welcome.new_family_button": {
+  "text": "家族を新規作成",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, link-style button below"
+ },
+ "auth.email_label": {
+  "text": "メールアドレス",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the email field in the login, registration, parent join and password reset forms"
+ },
+ "auth.password_label": {
+  "text": "パスワード",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the password field (login, registration, parent join)"
+ },
+ "auth.password_hint": {
+  "text": "8文字以上で入力してください。",
+  "who": "parent",
+  "where": "Hint under the new password field"
+ },
+ "auth.repeat_password_label": {
+  "text": "パスワード（確認）",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat-password field (registration, parent join)"
+ },
+ "auth.new_password_label": {
+  "text": "新しいパスワード",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the new password field (reset with an emailed code or a code from the admin)"
+ },
+ "auth.repeat_new_password_label": {
+  "text": "新しいパスワード（確認）",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat new password field"
+ },
+ "auth.your_name_label": {
+  "text": "お名前",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the parent's name field (registration, joining as a parent)"
+ },
+ "auth.password_too_short": {
+  "text": "パスワードは8文字以上にしてください。",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.passwords_differ": {
+  "text": "パスワードが一致しません。",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.code_six_digits": {
+  "text": "コードは6けたの数字だよ。",
+  "kana": "コードは 6けたの すうじだよ。",
+  "who": "both",
+  "where": "Red error message after entering a code of the wrong length"
+ },
+ "auth.code_input_aria": {
+  "text": "6けたのコード",
+  "kana": "6けたの コード",
+  "who": "both",
+  "where": "aria-label of the large 6-digit code field (screen reader)"
+ },
+ "login.title": {
+  "text": "保護者のログイン",
+  "who": "parent",
+  "max": 28,
+  "where": "Login screen heading (bar with a back button)"
+ },
+ "login.submit": {
+  "text": "ログイン",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the login form"
+ },
+ "login.forgot_button": {
+  "text": "パスワードを忘れた場合",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the login form"
+ },
+ "login.reset_hint": {
+  "text": "パスワード変更用のコードがメールで届きます。家族の管理者に「設定」でパスワード再設定コードを出してもらい、「おうちの人のコード」を選ぶこともできます。",
+  "who": "parent",
+  "where": "Small grey text under the login buttons"
+ },
+ "register.title": {
+  "text": "新しい家族",
+  "who": "parent",
+  "max": 28,
+  "where": "Registration screen heading"
+ },
+ "register.intro": {
+  "text": "最初の保護者として家族を作成します。2人目の保護者と子どもは、QRコードで招待できます。",
+  "who": "parent",
+  "where": "Grey paragraph above the registration form"
+ },
+ "register.family_name_label": {
+  "text": "家族の名前",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the family name field"
+ },
+ "register.family_name_placeholder": {
+  "text": "例：田中家",
+  "who": "parent",
+  "where": "Placeholder of the family name field"
+ },
+ "register.parent_name_placeholder": {
+  "text": "例：ママ",
+  "who": "parent",
+  "where": "Placeholder of the parent's name field"
+ },
+ "register.submit": {
+  "text": "家族を作成",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the registration form"
+ },
+ "register.privacy_consent": {
+  "text": "家族を作成することで、<link>プライバシーポリシー</link>の内容を確認したものとします。",
+  "who": "parent",
+  "where": "Small grey text under the registration button; a fragment is a link to the privacy policy"
+ },
+ "join.too_many_attempts": {
+  "text": "コードを何回もまちがえたよ。15分まってから、もう一回やってみてね。",
+  "kana": "コードを なんかいも まちがえたよ。15分 まってから、もう いっかい やってみてね。",
+  "who": "both",
+  "where": "Red error message after too many wrong codes"
+ },
+ "join.not_invite_code": {
+  "text": "これは家族に入るコードじゃないよ。",
+  "kana": "これは かぞくに はいる コードじゃないよ。",
+  "who": "both",
+  "where": "Error message after scanning a foreign QR code"
+ },
+ "join.scanner_installing": {
+  "text": "スマホがQRコードを読む準備をしているよ。少しまってもう一回やってみるか、6けたの数字を入れてね。",
+  "kana": "スマホが QRコードを よむ じゅんびを しているよ。すこし まって もう いっかい やってみるか、6けたの すうじを いれてね。",
+  "who": "both",
+  "where": "Error message when Google is still installing the scanner module"
+ },
+ "join.scanner_failed": {
+  "text": "QRコードの読み取りをはじめられなかったよ。おうちの人の画面に出ている6けたの数字を入れてね。",
+  "kana": "QRコードの よみとりを はじめられなかったよ。おうちの ひとの がめんに でている 6けたの すうじを いれてね。",
+  "who": "both",
+  "where": "Error message when the QR scanner failed to start"
+ },
+ "join.title_reset": {
+  "text": "新しいパスワード",
+  "who": "parent",
+  "max": 28,
+  "where": "Join screen heading after entering a password reset code"
+ },
+ "join.title_welcome": {
+  "text": "ようこそ！",
+  "who": "both",
+  "max": 28,
+  "where": "Join screen heading after entering a valid invitation code"
+ },
+ "join.title_add_home": {
+  "text": "ほかのおうちを追加",
+  "kana": "ほかの おうちを ついか",
+  "who": "child",
+  "max": 28,
+  "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's)"
+ },
+ "join.title_as_parent": {
+  "text": "保護者として参加",
+  "who": "parent",
+  "max": 28,
+  "where": "Heading of the screen for joining as a second parent"
+ },
+ "join.title_default": {
+  "text": "家族に参加しよう！",
+  "kana": "かぞくに さんかしよう！",
+  "who": "child",
+  "max": 28,
+  "where": "Heading of the screen for a child joining"
+ },
+ "join.intro_add_home": {
+  "text": "ほかのおうちを追加するよ。そのおうちの大人に、「設定」→「子どもを追加」でコードを出してもらってね。今のおうちも、このスマホにのこるよ。",
+  "kana": "ほかの おうちを ついかするよ。その おうちの おとなに、「せってい」→「こどもを ついか」で コードを だしてもらってね。いまの おうちも、この スマホに のこるよ。",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child adding a home)"
+ },
+ "join.intro_as_parent": {
+  "text": "すでに家族に参加している大人に、「設定」→「保護者を追加」でコードを表示してもらってください。QRコードと6桁の数字が表示されます。コードを入力したら、ご自身のアカウント（メールアドレスとパスワード）を作成します。",
+  "who": "parent",
+  "where": "Grey paragraph above the code field (second parent)"
+ },
+ "join.intro_child": {
+  "text": "おうちの人が、アプリの「設定」→「子どもを追加」で、QRコードと6けたの数字を見せてくれるよ。",
+  "kana": "おうちの ひとが、アプリの 「せってい」→「こどもを ついか」で、QRコードと 6けたの すうじを みせてくれるよ。",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child)"
+ },
+ "join.scan_button": {
+  "text": "QRコードを読み取る",
+  "kana": "QRコードを よみとる",
+  "who": "both",
+  "max": 24,
+  "where": "Large button with a QR icon (Android app only)"
+ },
+ "join.or_type_code": {
+  "text": "またはコードを入れてね",
+  "kana": "または コードを いれてね",
+  "who": "both",
+  "where": "Small centred text between the scan button and the code field"
+ },
+ "join.code_placeholder": {
+  "text": "000 000",
+  "who": "both",
+  "where": "Placeholder of the 6-digit code field"
+ },
+ "join.next_button": {
+  "text": "次へ",
+  "kana": "つぎへ",
+  "who": "both",
+  "max": 16,
+  "where": "Button under the code field"
+ },
+ "join.family_label": {
+  "text": "家族",
+  "kana": "かぞく",
+  "who": "both",
+  "max": 16,
+  "where": "Small grey caption above the family name on the card shown after entering a code"
+ },
+ "join.already_here_warning": {
+  "text": "このスマホは、もう「{family_name}」に入っているよ。ここで参加すると、ポイント0の新しいプロフィールができちゃうよ。ポイントをのこしたいときは、おうちの人に「設定」の自分のプロフィールから「デバイスをもう1台追加」のコードを出してもらってね。",
+  "kana": "この スマホは、もう 「{family_name}」に はいっているよ。ここで さんかすると、ポイント0の あたらしい プロフィールが できちゃうよ。ポイントを のこしたい ときは、おうちの ひとに 「せってい」の じぶんの プロフィールから 「デバイスを もう 1だい ついか」の コードを だしてもらってね。",
+  "who": "child",
+  "where": "Red warning box when this phone is already in that family",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "join.child_name_label": {
+  "text": "なんてよべばいい？",
+  "kana": "なんて よべば いい？",
+  "who": "child",
+  "max": 28,
+  "where": "Label of the child's name field"
+ },
+ "join.child_name_hint": {
+  "text": "ニックネームでもいいよ。名字は入れないでね。",
+  "kana": "ニックネームでも いいよ。みょうじは いれないでね。",
+  "who": "child",
+  "where": "Small hint under the child's name field"
+ },
+ "join.avatar_later": {
+  "text": "アバターとフレームは、あとで「マイページ」でえらべるよ。",
+  "kana": "アバターと フレームは、あとで 「マイページ」で えらべるよ。",
+  "who": "child",
+  "where": "Small grey text under the child's name field"
+ },
+ "join.parent_intro": {
+  "text": "保護者として参加します。ログインにはメールアドレスとパスワードを使います。",
+  "who": "parent",
+  "where": "Grey paragraph above the second parent's form"
+ },
+ "join.reconnect_intro": {
+  "text": "こんにちは、<b>{name}</b>！このスマホを、自分のプロフィールにつなぐよ。ポイントとシールはそのままだよ。",
+  "kana": "こんにちは、<b>{name}</b>！この スマホを、じぶんの プロフィールに つなぐよ。ポイントと シールは そのままだよ。",
+  "who": "child",
+  "where": "Paragraph after entering a device reconnect code (name in bold)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.reconnect_add_device": {
+  "text": "ほかのスマホやタブレットも、ログインしたままだよ。",
+  "kana": "ほかの スマホや タブレットも、ログインした ままだよ。",
+  "who": "child",
+  "where": "Small grey text under the greeting (adding another device)"
+ },
+ "join.reconnect_replace_device": {
+  "text": "ほかのスマホやタブレットは、ログアウトされるよ。",
+  "kana": "ほかの スマホや タブレットは、ログアウトされるよ。",
+  "who": "child",
+  "where": "Small grey text under the greeting (moving to a new device)"
+ },
+ "join.reset_intro": {
+  "text": "<b>{name}</b>の新しいパスワードを設定してください。",
+  "who": "parent",
+  "where": "Paragraph above the new password fields (reset code from the admin)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.submit_reset": {
+  "text": "パスワードを保存",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the form (password reset)"
+ },
+ "join.submit_reconnect": {
+  "text": "スマホをつなぐ",
+  "kana": "スマホを つなぐ",
+  "who": "child",
+  "max": 24,
+  "where": "Main button of the form (reconnecting a device)"
+ },
+ "join.submit_join": {
+  "text": "参加する",
+  "kana": "さんかする",
+  "who": "both",
+  "max": 24,
+  "where": "Main button of the form (joining a family)"
+ },
+ "forgot.title": {
+  "text": "パスワードの再設定",
+  "who": "parent",
+  "max": 28,
+  "where": "Password reset screen heading"
+ },
+ "forgot.intro": {
+  "text": "アプリへのログインに使っているメールアドレスを入力してください。パスワード変更用のコードをお送りします。",
+  "who": "parent",
+  "where": "Grey paragraph above the email field"
+ },
+ "forgot.send_code": {
+  "text": "コードを送信",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button (step 1)"
+ },
+ "forgot.code_sent": {
+  "text": "<b>{email}</b>のアカウントがある場合は、6桁のコードがまもなく届きます。コードの有効期限は15分です。",
+  "who": "parent",
+  "where": "Paragraph at the top of step 2 (the address is bold)",
+  "vars": [
+   "email"
+  ]
+ },
+ "forgot.submit": {
+  "text": "パスワードを変更してログイン",
+  "who": "parent",
+  "max": 28,
+  "where": "Main button (step 2)"
+ },
+ "forgot.resend": {
+  "text": "コードを再送信",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the form (step 2)"
+ },
+ "forgot.sender_hint": {
+  "text": "コードは{sender_email}から届きます。迷惑メールフォルダもご確認ください。",
+  "who": "parent",
+  "where": "Small grey text at the bottom of the screen",
+  "vars": [
+   "sender_email"
+  ]
+ },
+ "about.title": {
+  "text": "このアプリについて",
+  "kana": "この アプリに ついて",
+  "who": "both",
+  "max": 28,
+  "where": "About screen heading"
+ },
+ "about.version": {
+  "text": "バージョン{version}",
+  "who": "both",
+  "where": "Small grey text under the app name",
+  "vars": [
+   "version"
+  ]
+ },
+ "about.made_by": {
+  "text": "制作：{studio}",
+  "kana": "せいさく：{studio}",
+  "who": "both",
+  "where": "Line on the About card; for parents the studio name is a link to its website, for children plain text",
+  "vars": [
+   "studio"
+  ]
+ },
+ "about.contact": {
+  "text": "お問い合わせ：{email}",
+  "who": "parent",
+  "where": "Line with an email address (mailto link)",
+  "vars": [
+   "email"
+  ]
+ },
+ "about.support_prompt": {
+  "text": "気に入っていただけたら、{support_link}",
+  "who": "parent",
+  "where": "Line with a link to support the creator (parent only)",
+  "vars": [
+   "support_link"
+  ]
+ },
+ "about.privacy_note": {
+  "text": "このアプリは、アプリで決めた名前のほかには、子どもの情報を集めていないよ。",
+  "kana": "この アプリは、アプリで きめた なまえの ほかには、こどもの じょうほうを あつめていないよ。",
+  "who": "both",
+  "where": "Small grey text at the bottom of the card"
+ },
+ "about.licenses_row": {
+  "text": "ライセンスとイラストの作者",
+  "kana": "ライセンスと イラストの さくしゃ",
+  "who": "both",
+  "max": 32,
+  "where": "List row leading to the licences screen"
+ },
+ "about.privacy_row": {
+  "text": "プライバシーポリシー",
+  "who": "parent",
+  "max": 32,
+  "where": "List row with a link to the privacy policy (parent only)"
+ },
+ "licenses.title": {
+  "text": "イラストのライセンス",
+  "kana": "イラストの ライセンス",
+  "who": "both",
+  "max": 28,
+  "where": "Licences screen heading"
+ },
+ "licenses.intro": {
+  "text": "アプリのイラストはすべて、使ってよいと許可された素材か、わたしたちが自分で作ったものだよ。シール・アバター・フレームの一部は、Stille Storm StudioのためにAIを使って作ったオリジナルのイラストで、いまあるアニメ・ゲーム・映画のキャラクターやマークをえがいたものではないよ。出どころは下のとおり：",
+  "kana": "アプリの イラストは すべて、つかって よいと きょかされた そざいか、わたしたちが じぶんで つくった ものだよ。シール・アバター・フレームの いちぶは、Stille Storm Studioの ために AIを つかって つくった オリジナルの イラストで、いま ある アニメ・ゲーム・えいがの キャラクターや マークを えがいた ものでは ないよ。でどころは したの とおり：",
+  "who": "both",
+  "where": "Small grey paragraph above the list of licences"
+ },
+ "licenses.license_line": {
+  "text": "ライセンス：{license}",
+  "who": "both",
+  "where": "Small line in a graphics pack row",
+  "vars": [
+   "license"
+  ]
+ },
+ "licenses.private": {
+  "text": "独自ライセンス（自作のイラスト）",
+  "kana": "どくじライセンス（じさくの イラスト）",
+  "who": "both",
+  "where": "Value of the licence placeholder when the artwork is the studio's own"
+ },
+ "update.title": {
+  "text": "アップデート",
+  "who": "both",
+  "max": 28,
+  "where": "Update screen heading"
+ },
+ "update.installed_version": {
+  "text": "今のバージョン：<b>{version}</b>",
+  "kana": "いまの バージョン：<b>{version}</b>",
+  "who": "both",
+  "where": "First line of the update card",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.play_only": {
+  "text": "アップデートはGoogle Play ストアから届くよ。",
+  "kana": "アップデートは Google Play ストアから とどくよ。",
+  "who": "both",
+  "where": "Grey text in the Google Play version"
+ },
+ "update.latest_version": {
+  "text": "最新のバージョン：<b>{version}</b>",
+  "kana": "さいしんの バージョン：<b>{version}</b>",
+  "who": "both",
+  "where": "Update card line (GitHub version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.retry": {
+  "text": "もう一回ためす",
+  "kana": "もう いっかい ためす",
+  "who": "both",
+  "max": 24,
+  "where": "Main button after a download error"
+ },
+ "update.download_install": {
+  "text": "アップデートする",
+  "who": "both",
+  "max": 24,
+  "where": "Main button for downloading the update"
+ },
+ "update.explain_with_size": {
+  "text": "アプリが自動で新しいバージョン（{size}）をダウンロードして、インストール画面を開くよ。ポイントとシールはそのままだよ。",
+  "kana": "アプリが じどうで あたらしい バージョン（{size}）を ダウンロードして、インストールがめんを ひらくよ。ポイントと シールは そのままだよ。",
+  "who": "both",
+  "where": "Small grey text under the download button when the file size is known",
+  "vars": [
+   "size"
+  ]
+ },
+ "update.explain": {
+  "text": "アプリが自動で新しいバージョンをダウンロードして、インストール画面を開くよ。ポイントとシールはそのままだよ。",
+  "kana": "アプリが じどうで あたらしい バージョンを ダウンロードして、インストールがめんを ひらくよ。ポイントと シールは そのままだよ。",
+  "who": "both",
+  "where": "Same as above, when the size is unknown"
+ },
+ "update.downloading": {
+  "text": "ダウンロード中…{percent}%",
+  "kana": "ダウンロードちゅう…{percent}%",
+  "who": "both",
+  "where": "Text above the progress bar",
+  "vars": [
+   "percent"
+  ]
+ },
+ "update.progress_of": {
+  "text": "{done}／{total}",
+  "who": "both",
+  "where": "Small grey text under the progress bar, showing downloaded and total size",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "update.permission_title": {
+  "text": "あと1つ、許可が必要だよ",
+  "kana": "あと 1つ、きょかが ひつようだよ",
+  "who": "both",
+  "where": "Bold heading of the install-permission step"
+ },
+ "update.permission_body": {
+  "text": "スマホが、このアプリがアップデートをインストールしてもいいか聞いてくるよ。設定を開くから、<b>「この提供元のアプリを許可」</b>をオンにして、もどるボタンでここにもどってきてね。",
+  "kana": "スマホが、この アプリが アップデートを インストールしても いいか きいてくるよ。せっていを ひらくから、<b>「この ていきょうもとの アプリを きょか」</b>を オンに して、もどる ボタンで ここに もどってきてね。",
+  "who": "both",
+  "where": "Paragraph with instructions for the install permission"
+ },
+ "update.ask_parent": {
+  "text": "やり方がわからないときは、おうちの人に聞いてね。",
+  "kana": "やりかたが わからない ときは、おうちの ひとに きいてね。",
+  "who": "child",
+  "where": "Small grey text (child only)"
+ },
+ "update.open_settings": {
+  "text": "設定を開く",
+  "kana": "せっていを ひらく",
+  "who": "both",
+  "max": 24,
+  "where": "Main button that opens the Android settings"
+ },
+ "update.already_enabled": {
+  "text": "オンにしたからインストール",
+  "kana": "オンにしたから インストール",
+  "who": "both",
+  "max": 28,
+  "where": "Second (ghost) button in the permission step"
+ },
+ "update.ready": {
+  "text": "ダウンロードとチェックが終わったよ。",
+  "kana": "ダウンロードと チェックが おわったよ。",
+  "who": "both",
+  "where": "Green text after the download"
+ },
+ "update.ready_hint": {
+  "text": "スマホに出てくる画面で「インストール」（または「こうしん」）をおしてね。",
+  "kana": "スマホに でてくる がめんで 「インストール」（または 「こうしん」）を おしてね。",
+  "who": "both",
+  "where": "Small grey text; refers to the buttons of the Android system installer"
+ },
+ "update.install": {
+  "text": "インストール",
+  "who": "both",
+  "max": 24,
+  "where": "Main button to reopen the installer"
+ },
+ "update.up_to_date": {
+  "text": "最新のバージョンだよ。",
+  "kana": "さいしんの バージョンだよ。",
+  "who": "both",
+  "where": "Green text when there is no update"
+ },
+ "update.no_info": {
+  "text": "新しいバージョンの情報はないよ。",
+  "kana": "あたらしい バージョンの じょうほうは ないよ。",
+  "who": "both",
+  "where": "Grey text when the server returned no release"
+ },
+ "err.network": {
+  "text": "ネットにつながっていないよ。少ししてからもう一回やってみてね。",
+  "kana": "ネットに つながっていないよ。すこし してから もう いっかい やってみてね。",
+  "who": "both",
+  "where": "API error message (code \"network\") in a red box or toast"
+ },
+ "err.server_error": {
+  "text": "サーバーで問題が起きたよ。もう一回やってみてね。",
+  "kana": "サーバーで もんだいが おきたよ。もう いっかい やってみてね。",
+  "who": "both",
+  "where": "API error message (code \"server_error\") in a red box or toast"
+ },
+ "err.unauthorized": {
+  "text": "ログインの期限が切れたよ。もう一回ログインしてね。",
+  "kana": "ログインの きげんが きれたよ。もう いっかい ログインしてね。",
+  "who": "both",
+  "where": "API error message (code \"unauthorized\") in a red box or toast"
+ },
+ "err.forbidden": {
+  "text": "これをする権限がないよ。",
+  "kana": "これを する けんげんが ないよ。",
+  "who": "both",
+  "where": "API error message (code \"forbidden\") in a red box or toast"
+ },
+ "err.parent_only": {
+  "text": "保護者だけができる操作です。",
+  "who": "parent",
+  "where": "API error message (code \"parent_only\") in a red box or toast"
+ },
+ "err.child_only": {
+  "text": "子どもだけができる操作です。",
+  "who": "parent",
+  "where": "API error message (code \"child_only\") in a red box or toast"
+ },
+ "err.not_found": {
+  "text": "見つからないよ。",
+  "kana": "みつからないよ。",
+  "who": "both",
+  "where": "API error message (code \"not_found\") in a red box or toast"
+ },
+ "err.invalid_input": {
+  "text": "入力にまちがいがないか、たしかめてね。",
+  "kana": "にゅうりょくに まちがいが ないか、たしかめてね。",
+  "who": "both",
+  "where": "API error message (code \"invalid_input\") in a red box or toast"
+ },
+ "err.invalid_json": {
+  "text": "データが正しくないよ。",
+  "kana": "データが ただしくないよ。",
+  "who": "both",
+  "where": "API error message (code \"invalid_json\") in a red box or toast"
+ },
+ "err.too_many_attempts": {
+  "text": "回数が多すぎたよ。15分まってから、もう一回やってみてね。",
+  "kana": "かいすうが おおすぎたよ。15分 まってから、もう いっかい やってみてね。",
+  "who": "both",
+  "where": "API error message (code \"too_many_attempts\") in a red box or toast"
+ },
+ "err.invalid_credentials": {
+  "text": "メールアドレスまたはパスワードが正しくありません。",
+  "who": "parent",
+  "where": "API error message (code \"invalid_credentials\") in a red box or toast"
+ },
+ "err.email_taken": {
+  "text": "このメールアドレスはすでに使われています。",
+  "who": "parent",
+  "where": "API error message (code \"email_taken\") in a red box or toast"
+ },
+ "err.wrong_password": {
+  "text": "現在のパスワードが正しくありません。",
+  "who": "parent",
+  "where": "API error message (code \"wrong_password\") in a red box or toast"
+ },
+ "err.reset_code_invalid": {
+  "text": "コードが正しくないか、有効期限が切れているか、すでに使われています。新しいコードをリクエストしてください。",
+  "who": "parent",
+  "where": "API error message (code \"reset_code_invalid\") in a red box or toast"
+ },
+ "err.invite_invalid": {
+  "text": "コードが使えないよ。期限が切れたのかも。おうちの人に新しいコードを出してもらって、もう一回やってみてね。",
+  "kana": "コードが つかえないよ。きげんが きれたのかも。おうちの ひとに あたらしい コードを だしてもらって、もう いっかい やってみてね。",
+  "who": "both",
+  "where": "API error message (code \"invite_invalid\") in a red box or toast"
+ },
+ "err.invite_expired": {
+  "text": "このコードは期限が切れたか、もう使われているよ。おうちの人に新しいコードを出してもらってね。",
+  "kana": "この コードは きげんが きれたか、もう つかわれているよ。おうちの ひとに あたらしい コードを だしてもらってね。",
+  "who": "both",
+  "where": "API error message (code \"invite_expired\") in a red box or toast"
+ },
+ "err.name_required": {
+  "text": "名前を入れてね。",
+  "kana": "なまえを いれてね。",
+  "who": "both",
+  "where": "API error message (code \"name_required\") in a red box or toast"
+ },
+ "err.email_password_required": {
+  "text": "メールアドレスとパスワードを入力してください。",
+  "who": "parent",
+  "where": "API error message (code \"email_password_required\") in a red box or toast"
+ },
+ "err.password_required": {
+  "text": "新しいパスワードを入力してください。",
+  "who": "parent",
+  "where": "API error message (code \"password_required\") in a red box or toast"
+ },
+ "err.token_or_code": {
+  "text": "QRコードを読み取るか、6けたの数字を入れてね。",
+  "kana": "QRコードを よみとるか、6けたの すうじを いれてね。",
+  "who": "both",
+  "where": "API error message (code \"token_or_code\") in a red box or toast"
+ },
+ "err.role_mismatch": {
+  "text": "この招待は作成できません。",
+  "who": "parent",
+  "where": "API error message (code \"role_mismatch\") in a red box or toast"
+ },
+ "err.member_not_found": {
+  "text": "このメンバーが見つかりません。",
+  "who": "parent",
+  "where": "API error message (code \"member_not_found\") in a red box or toast"
+ },
+ "err.last_parent": {
+  "text": "家族には保護者が1人以上必要です。",
+  "who": "parent",
+  "where": "API error message (code \"last_parent\") in a red box or toast"
+ },
+ "err.admin_only": {
+  "text": "この操作は家族の管理者だけが行えます。",
+  "who": "parent",
+  "where": "API error message (code \"admin_only\") in a red box or toast"
+ },
+ "err.admin_cannot_be_removed": {
+  "text": "家族の管理者は削除できません。",
+  "who": "parent",
+  "where": "API error message (code \"admin_cannot_be_removed\") in a red box or toast"
+ },
+ "err.admin_must_delete_family": {
+  "text": "管理者は、先にほかの大人に管理者の役割を渡すか、家族全体を削除してください。",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_delete_family\") in a red box or toast"
+ },
+ "err.admin_must_be_adult": {
+  "text": "管理者になれるのは、家族の大人だけです。",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_be_adult\") in a red box or toast"
+ },
+ "err.already_admin": {
+  "text": "この人はすでに管理者です。",
+  "who": "parent",
+  "where": "API error message (code \"already_admin\") in a red box or toast"
+ },
+ "err.child_photo_not_allowed": {
+  "text": "写真のかわりに、アバターをえらんでね。",
+  "kana": "しゃしんの かわりに、アバターを えらんでね。",
+  "who": "child",
+  "where": "API error message (code \"child_photo_not_allowed\") in a red box or toast"
+ },
+ "err.unsupported_image_type": {
+  "text": "この写真の形式は使えないよ。",
+  "kana": "この しゃしんの けいしきは つかえないよ。",
+  "who": "both",
+  "where": "API error message (code \"unsupported_image_type\") in a red box or toast"
+ },
+ "err.empty_image": {
+  "text": "写真がからっぽだよ。",
+  "kana": "しゃしんが からっぽだよ。",
+  "who": "both",
+  "where": "API error message (code \"empty_image\") in a red box or toast"
+ },
+ "err.image_too_large": {
+  "text": "写真が大きすぎるよ。",
+  "kana": "しゃしんが おおきすぎるよ。",
+  "who": "both",
+  "where": "API error message (code \"image_too_large\") in a red box or toast"
+ },
+ "err.item_not_owned": {
+  "text": "これはまだコレクションにないよ。",
+  "kana": "これは まだ コレクションに ないよ。",
+  "who": "child",
+  "where": "API error message (code \"item_not_owned\") in a red box or toast"
+ },
+ "err.album_not_found": {
+  "text": "このシール帳は、もうないよ。",
+  "kana": "この シールちょうは、もう ないよ。",
+  "who": "child",
+  "where": "API error message (code \"album_not_found\") in a red box or toast"
+ },
+ "err.bad_signature": {
+  "text": "ファイルのリンクの期限が切れたよ。",
+  "kana": "ファイルの リンクの きげんが きれたよ。",
+  "who": "both",
+  "where": "API error message (code \"bad_signature\") in a red box or toast"
+ },
+ "err.invalid_recurrence": {
+  "text": "繰り返しの設定を確認してください。",
+  "who": "parent",
+  "where": "API error message (code \"invalid_recurrence\") in a red box or toast"
+ },
+ "err.assignee_not_child": {
+  "text": "ミッションは家族の子どもにだけ出せます。",
+  "who": "parent",
+  "where": "API error message (code \"assignee_not_child\") in a red box or toast"
+ },
+ "err.task_not_found": {
+  "text": "このミッションは、もうないよ。",
+  "kana": "この ミッションは、もう ないよ。",
+  "who": "both",
+  "where": "API error message (code \"task_not_found\") in a red box or toast"
+ },
+ "err.task_has_history": {
+  "text": "このミッションはクリア済みのため、変更できません。別の日にもう一度出すことはできます。",
+  "who": "parent",
+  "where": "API error message (code \"task_has_history\") in a red box or toast"
+ },
+ "err.task_ended": {
+  "text": "このミッションはすでに終了しています。",
+  "who": "parent",
+  "where": "API error message (code \"task_ended\") in a red box or toast"
+ },
+ "err.not_one_off": {
+  "text": "もう一度出せるのは、1回だけのミッションです。",
+  "who": "parent",
+  "where": "API error message (code \"not_one_off\") in a red box or toast"
+ },
+ "err.occurrence_not_found": {
+  "text": "このミッションは、もうないよ。",
+  "kana": "この ミッションは、もう ないよ。",
+  "who": "both",
+  "where": "API error message (code \"occurrence_not_found\") in a red box or toast"
+ },
+ "err.template_not_found": {
+  "text": "このテンプレートはもうありません。",
+  "who": "parent",
+  "where": "API error message (code \"template_not_found\") in a red box or toast"
+ },
+ "err.not_recurring": {
+  "text": "繰り返しのミッションではありません。",
+  "who": "parent",
+  "where": "API error message (code \"not_recurring\") in a red box or toast"
+ },
+ "err.past_day": {
+  "text": "過ぎた日は変更できません。今日以降の日を選んでください。",
+  "who": "parent",
+  "where": "API error message (code \"past_day\") in a red box or toast"
+ },
+ "err.not_assigned": {
+  "text": "このミッションは、自分のミッションじゃないよ。",
+  "kana": "この ミッションは、じぶんの ミッションじゃないよ。",
+  "who": "child",
+  "where": "API error message (code \"not_assigned\") in a red box or toast"
+ },
+ "err.not_reportable": {
+  "text": "このミッションは、今は「できた！」にできないよ。",
+  "kana": "この ミッションは、いまは 「できた！」に できないよ。",
+  "who": "child",
+  "where": "API error message (code \"not_reportable\") in a red box or toast"
+ },
+ "err.future_task": {
+  "text": "このミッションはべつの日のだよ。「できた！」にできるのは、今日のと、前の日にのこったミッションだけだよ。",
+  "kana": "この ミッションは べつの ひのだよ。「できた！」に できるのは、きょうのと、まえの ひに のこった ミッションだけだよ。",
+  "who": "child",
+  "where": "API error message (code \"future_task\") in a red box or toast"
+ },
+ "err.already_reported": {
+  "text": "このミッションは、もう「できた！」をおしてあるよ。",
+  "kana": "この ミッションは、もう 「できた！」を おしてあるよ。",
+  "who": "child",
+  "where": "API error message (code \"already_reported\") in a red box or toast"
+ },
+ "err.move_to_today": {
+  "text": "おくれたミッションをクリアするには、今日にうつしてね。",
+  "kana": "おくれた ミッションを クリアするには、きょうに うつしてね。",
+  "who": "child",
+  "where": "API error message (code \"move_to_today\") in a red box or toast"
+ },
+ "err.move_to_today_future": {
+  "text": "このミッションをクリアするには、今日にうつしてね。",
+  "kana": "この ミッションを クリアするには、きょうに うつしてね。",
+  "who": "child",
+  "where": "API error message (code \"move_to_today_future\") in a red box or toast"
+ },
+ "err.date_in_past": {
+  "text": "過ぎた日にはミッションを追加できません。今日に追加してください。",
+  "who": "parent",
+  "where": "API error message (code \"date_in_past\") in a red box or toast"
+ },
+ "err.points_too_high": {
+  "text": "ミッションのポイント以下にしてください。",
+  "who": "parent",
+  "where": "API error message (code \"points_too_high\") in a red box or toast"
+ },
+ "err.already_done": {
+  "text": "このミッションは、もうクリア済みだよ。",
+  "kana": "この ミッションは、もう クリアずみだよ。",
+  "who": "both",
+  "where": "API error message (code \"already_done\") in a red box or toast"
+ },
+ "err.not_pending": {
+  "text": "このミッションはすでに確認済みです。",
+  "who": "parent",
+  "where": "API error message (code \"not_pending\") in a red box or toast"
+ },
+ "err.insufficient_points": {
+  "text": "ポイントが足りないよ。",
+  "kana": "ポイントが たりないよ。",
+  "who": "child",
+  "where": "API error message (code \"insufficient_points\") in a red box or toast"
+ },
+ "err.already_owned": {
+  "text": "これはもうコレクションにあるよ。",
+  "kana": "これは もう コレクションに あるよ。",
+  "who": "child",
+  "where": "API error message (code \"already_owned\") in a red box or toast"
+ },
+ "err.not_for_sale": {
+  "text": "これはこうかんできないよ。",
+  "kana": "これは こうかんできないよ。",
+  "who": "child",
+  "where": "API error message (code \"not_for_sale\") in a red box or toast"
+ },
+ "err.reward_inactive": {
+  "text": "このごほうびは、今はえらべないよ。",
+  "kana": "この ごほうびは、いまは えらべないよ。",
+  "who": "child",
+  "where": "API error message (code \"reward_inactive\") in a red box or toast"
+ },
+ "err.goal_not_found": {
+  "text": "そのごほうびは見つからないよ。",
+  "kana": "その ごほうびは みつからないよ。",
+  "who": "child",
+  "where": "API error message (code \"goal_not_found\") in a red box or toast"
+ },
+ "err.goal_unavailable": {
+  "text": "このごほうびは、もうショップにないよ。新しい目標をえらぶか、貯金箱からポイントを出してね。",
+  "kana": "この ごほうびは、もう ショップに ないよ。あたらしい もくひょうを えらぶか、ちょきんばこから ポイントを だしてね。",
+  "who": "child",
+  "where": "API error message (code \"goal_unavailable\") in a red box or toast"
+ },
+ "err.goal_too_small": {
+  "text": "貯金箱の目標は、30ポイント以上のごほうびにしてね。",
+  "kana": "ちょきんばこの もくひょうは、30ポイントいじょうの ごほうびに してね。",
+  "who": "child",
+  "where": "API error message (code \"goal_too_small\") in a red box or toast"
+ },
+ "err.no_goal": {
+  "text": "まず貯金箱の目標をえらんでね。",
+  "kana": "まず ちょきんばこの もくひょうを えらんでね。",
+  "who": "child",
+  "where": "API error message (code \"no_goal\") in a red box or toast"
+ },
+ "err.piggy_full": {
+  "text": "そんなに入らないよ。貯金箱は、もう目標にほとんどとどいているよ。",
+  "kana": "そんなに はいらないよ。ちょきんばこは、もう もくひょうに ほとんど とどいているよ。",
+  "who": "child",
+  "where": "API error message (code \"piggy_full\") in a red box or toast"
+ },
+ "err.not_enough_saved": {
+  "text": "貯金箱に、そんなにポイントはないよ。",
+  "kana": "ちょきんばこに、そんなに ポイントは ないよ。",
+  "who": "child",
+  "where": "API error message (code \"not_enough_saved\") in a red box or toast"
+ },
+ "err.goal_not_reached": {
+  "text": "まだたまっていないよ。もう少しポイントを入れよう！",
+  "kana": "まだ たまっていないよ。もう すこし ポイントを いれよう！",
+  "who": "child",
+  "where": "API error message (code \"goal_not_reached\") in a red box or toast"
+ },
+ "err.piggy_changed": {
+  "text": "貯金箱が変わったよ。もう一回やってみてね。",
+  "kana": "ちょきんばこが かわったよ。もう いっかい やってみてね。",
+  "who": "child",
+  "where": "API error message (code \"piggy_changed\") in a red box or toast"
+ },
+ "err.pack_builtin": {
+  "text": "最初から入っているパックは編集できません。オフにすることはできます。",
+  "who": "parent",
+  "where": "API error message (code \"pack_builtin\") in a red box or toast"
+ },
+ "err.feature_disabled": {
+  "text": "この機能は無料版では使えません。",
+  "who": "parent",
+  "where": "API error message (code \"feature_disabled\") in a red box or toast"
+ },
+ "err.conflict": {
+  "text": "これはもう保存されているよ。",
+  "kana": "これは もう ほぞんされているよ。",
+  "who": "both",
+  "where": "API error message (code \"conflict\") in a red box or toast"
+ },
+ "err.generic": {
+  "text": "うまくいかなかったよ。",
+  "kana": "うまく いかなかったよ。",
+  "who": "both",
+  "where": "API error message with an unknown code (when the server gave no text)"
+ },
+ "err.unexpected": {
+  "text": "思わぬエラーが起きたよ。",
+  "kana": "おもわぬ エラーが おきたよ。",
+  "who": "both",
+  "where": "Error message not related to the API"
+ },
+ "updater_err.network": {
+  "text": "アップデートをダウンロードできなかったよ。ネットにつながっているか見て、もう一回やってみてね。",
+  "kana": "アップデートを ダウンロードできなかったよ。ネットに つながっているか みて、もう いっかい やってみてね。",
+  "who": "both",
+  "where": "Update download/install error (native code \"network\"), red box on the update screen"
+ },
+ "updater_err.size_mismatch": {
+  "text": "ダウンロードしたファイルが、とちゅうで切れているよ。もう一回やってみてね。",
+  "kana": "ダウンロードした ファイルが、とちゅうで きれているよ。もう いっかい やってみてね。",
+  "who": "both",
+  "where": "Update download/install error (native code \"size_mismatch\"), red box on the update screen"
+ },
+ "updater_err.checksum_mismatch": {
+  "text": "ダウンロードしたファイルがこわれているよ。もう一回やってみてね。",
+  "kana": "ダウンロードした ファイルが こわれているよ。もう いっかい やってみてね。",
+  "who": "both",
+  "where": "Update download/install error (native code \"checksum_mismatch\"), red box on the update screen"
+ },
+ "updater_err.wrong_package": {
+  "text": "ダウンロードしたファイルは、このアプリのアップデートじゃないよ。",
+  "kana": "ダウンロードした ファイルは、この アプリの アップデートじゃないよ。",
+  "who": "both",
+  "where": "Update download/install error (native code \"wrong_package\"), red box on the update screen"
+ },
+ "updater_err.install_failed": {
+  "text": "インストール画面を開けなかったよ。もう一回やってみてね。",
+  "kana": "インストールがめんを ひらけなかったよ。もう いっかい やってみてね。",
+  "who": "both",
+  "where": "Update download/install error (native code \"install_failed\"), red box on the update screen"
+ },
+ "updater_err.no_file": {
+  "text": "先にアップデートをダウンロードしてね。",
+  "kana": "さきに アップデートを ダウンロードしてね。",
+  "who": "both",
+  "where": "Update download/install error (native code \"no_file\"), red box on the update screen"
+ },
+ "updater_err.busy": {
+  "text": "アップデートは、もうダウンロード中だよ。",
+  "kana": "アップデートは、もう ダウンロードちゅうだよ。",
+  "who": "both",
+  "where": "Update download/install error (native code \"busy\"), red box on the update screen"
+ },
+ "updater_err.unknown": {
+  "text": "アップデートでうまくいかないことがあったよ。もう一回やってみてね。",
+  "kana": "アップデートで うまく いかない ことが あったよ。もう いっかい やってみてね。",
+  "who": "both",
+  "where": "Update error with an unknown code"
+ },
+ "fmt.parent_acc_mama": {
+  "text": "おうちの人",
+  "kana": "おうちの ひと",
+  "who": "child",
+  "where": "Accusative form for the \"waiting for ...\" sentence (components), when the only parent is called by a mother-type name"
+ },
+ "fmt.parent_acc_tata": {
+  "text": "おうちの人",
+  "kana": "おうちの ひと",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when the only parent is called by a father-type name"
+ },
+ "fmt.parent_acc_both": {
+  "text": "おうちの人",
+  "kana": "おうちの ひと",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when both a mother and a father exist"
+ },
+ "fmt.parent_acc_generic": {
+  "text": "おうちの人",
+  "kana": "おうちの ひと",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\" in all other cases"
+ },
+ "fmt.points": {
+  "plural": {
+   "other": "{count}ポイント"
+  },
+  "who": "both",
+  "where": "Number of points, used in many places (points())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.devices": {
+  "plural": {
+   "other": "{count}台のデバイス"
+  },
+  "who": "parent",
+  "where": "Status of a child's devices in parent's Settings (devices())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.no_device": {
+  "text": "デバイスなし",
+  "who": "parent",
+  "max": 20,
+  "where": "Status of a child without a device in parent's Settings (deviceStatus)"
+ },
+ "fmt.streak_hint": {
+  "plural": {
+   "other": "今日のミッションはあと{count}個。クリアすれば連続記録がのびるよ！"
+  },
+  "kana": {
+   "other": "きょうの ミッションは あと {count}こ。クリアすれば れんぞく きろくが のびるよ！"
+  },
+  "who": "child",
+  "where": "Text under the streak counter when missions remain today (streakHint)",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.days": {
+  "plural": {
+   "other": "{count}日"
+  },
+  "who": "both",
+  "where": "Number of days, e.g. streak length (days())",
+  "vars": [
+   "count"
+  ]
+ },
+ "templates.name_list": {
+  "text": "{names_but_last}、{last_name}",
+  "who": "parent",
+  "where": "List of children's names joined with a conjunction (nameList), in the statuses of the missions menu and the piggy bank",
+  "vars": [
+   "last_name",
+   "names_but_last"
+  ]
+ },
+ "templates.badge_running": {
+  "text": "繰り返し中：{names}",
+  "who": "parent",
+  "where": "Short status under a missions menu item: the recurring mission is running for the children",
+  "vars": [
+   "names"
+  ]
+ },
+ "templates.badge_assigned_names": {
+  "text": "{when}に出しました：{names}",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day to the children",
+  "vars": [
+   "names",
+   "when"
+  ]
+ },
+ "templates.badge_assigned": {
+  "text": "{when}に出しました",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day (without names)",
+  "vars": [
+   "when"
+  ]
+ },
+ "templates.badge_not_assigned": {
+  "text": "出していません",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a recurring menu item that is not running"
+ },
+ "templates.badge_never": {
+  "text": "まだ出していません",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a menu item that was never assigned"
+ },
+ "push.channel_name": {
+  "text": "ミッションとごほうび",
+  "kana": "ミッションと ごほうび",
+  "who": "both",
+  "max": 40,
+  "where": "Name of the notification channel in Android system settings"
+ },
+ "push.channel_description": {
+  "text": "新しいミッション・OKのお知らせ・リマインダー",
+  "kana": "あたらしい ミッション・OKの おしらせ・リマインダー",
+  "who": "both",
+  "where": "Description of the notification channel in Android system settings"
+ },
+ "push.fallback_title": {
+  "text": "お知らせ",
+  "kana": "おしらせ",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner when a push notification has no title"
+ },
+ "update_notice.title": {
+  "text": "新しいバージョンがあるよ",
+  "kana": "あたらしい バージョンが あるよ",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner about an available update"
+ },
+ "update_notice.body": {
+  "text": "バージョン{version}が出たよ。ここをおしてダウンロードしてね。",
+  "kana": "バージョン{version}が でたよ。ここを おして ダウンロードしてね。",
+  "who": "both",
+  "where": "Body of the update banner (tapping opens the update screen)",
+  "vars": [
+   "version"
+  ]
+ },
+ "pack_reason.first_task": {
+  "text": "今日はじめてのミッションクリア！",
+  "kana": "きょう はじめての ミッション クリア！",
+  "who": "child",
+  "where": "Caption when opening a sticker pack: what it was earned for"
+ },
+ "pack_reason.bonus_task": {
+  "text": "ミッションのボーナス！",
+  "kana": "ミッションの ボーナス！",
+  "who": "child",
+  "where": "Caption when opening a sticker pack"
+ },
+ "pack_reason.streak_days": {
+  "text": "{days}日連続でパックゲット！",
+  "kana": "{days}日 れんぞくで パック ゲット！",
+  "who": "child",
+  "where": "Caption when opening a pack earned for a streak",
+  "vars": [
+   "days"
+  ]
+ },
+ "pack_reason.streak": {
+  "text": "連続記録でパックゲット！",
+  "kana": "れんぞく きろくで パック ゲット！",
+  "who": "child",
+  "where": "Caption of a streak pack without the number of days"
+ },
+ "pack_reason.shop": {
+  "text": "ショップでこうかん",
+  "kana": "ショップで こうかん",
+  "who": "child",
+  "where": "Caption of a pack bought in the shop"
+ },
+ "pack_reason.piggy": {
+  "text": "貯金箱から！",
+  "kana": "ちょきんばこから！",
+  "who": "child",
+  "where": "Caption of a pack from the piggy bank"
+ },
+ "piggy.saver_item": {
+  "text": "{name}（{saved}／{cost}pt）",
+  "who": "parent",
+  "where": "Item in the list of children saving up for a reward (in piggy.savers_note)",
+  "vars": [
+   "cost",
+   "name",
+   "saved"
+  ]
+ }
+}

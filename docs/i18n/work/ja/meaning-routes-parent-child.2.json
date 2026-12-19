@@ -1,0 +1,69 @@
+{
+ "parent_rewards.one_time_hint": {
+  "decision": "use_naturalness",
+  "reason": "„któreś dziecko” = 子どものだれか"
+ },
+ "parent_rewards.savers_warning_delete": {
+  "decision": "use_naturalness",
+  "reason": "sens zachowany; „zabierze” = 取り出せます"
+ },
+ "parent_rewards.savers_warning_hide": {
+  "decision": "use_naturalness",
+  "reason": "jak delete"
+ },
+ "parent_rewards.pack_name_placeholder": {
+  "decision": "use_naturalness",
+  "reason": "tylko przykład; imię zamiast dwuznacznego はな"
+ },
+ "parent_pack.upload_progress": {
+  "decision": "use_naturalness",
+  "reason": "licznik w nawiasie, sens ten sam"
+ },
+ "parent_pack.upload_done": {
+  "decision": "use_naturalness",
+  "reason": "画像→枚, sens ten sam"
+ },
+ "parent_kid.err_bonus_amount": {
+  "decision": "use_naturalness",
+  "reason": "zakres 1〜{max}, {max} zachowane"
+ },
+ "parent_kid.err_bonus_reason": {
+  "decision": "use_naturalness",
+  "reason": "etykieta pola to 「理由」, sens wystarczający"
+ },
+ "parent_kid.status_approved": {
+  "decision": "use_naturalness",
+  "reason": "承認済み = karta (stan po zatwierdzeniu); klucz status_approved"
+ },
+ "parent_kid.shield_saved_on": {
+  "decision": "use_naturalness",
+  "reason": "盾 u rodzica wg karty"
+ },
+ "parent_kid.shield_not_used": {
+  "decision": "use_naturalness",
+  "reason": "盾 u rodzica wg karty"
+ },
+ "parent_kid.shield_explainer": {
+  "decision": "use_naturalness",
+  "reason": "盾 u rodzica wg karty"
+ },
+ "parent_kid.shield_badge": {
+  "decision": "use_naturalness",
+  "reason": "盾 u rodzica wg karty; W=10 ≤ 13"
+ },
+ "parent_kid.bonus_amount_placeholder": {
+  "decision": "use_naturalness",
+  "reason": "sens ten sam; W=9 ≤ 10"
+ },
+ "parent_rewards.permanent_hint": {
+  "decision": "fix",
+  "text": "何度でも交換できます（例：100ptで、タブレットで使えるおこづかい300円分）。",
+  "reason": "pl: „10 zł na tablet” = kwota na tablet; propozycja naturalności gubi „tablet”, wersja tłumacza jest niejasna; 300円 wg karty"
+ },
+ "child_points.longest_streak": {
+  "decision": "fix",
+  "text": "最長記録",
+  "kana": "さいちょう きろく",
+  "reason": "pl „najdłuższa seria”: 最高記録 = „najlepszy wynik”; spójnie z parent_kid.stat_longest (最長記録)"
+ }
+}

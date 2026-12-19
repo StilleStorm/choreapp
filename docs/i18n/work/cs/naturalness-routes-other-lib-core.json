@@ -1,0 +1,77 @@
+{
+ "welcome.swapped_logged_out": {
+  "verdict": "change",
+  "proposed": "Dětský účet byl v tomto telefonu odhlášen.",
+  "reason": "karta: „v telefonu“, nie „na telefonu“ (kalka z pl)"
+ },
+ "login.reset_hint": {
+  "verdict": "change",
+  "proposed": "Kód pro změnu hesla vám přijde e-mailem. Kód může vytvořit i správce rodiny v Nastavení – pak zvolte „Mám kód od rodičů“.",
+  "reason": "dwuznaczny szyk („kód … v Nastavení“); w Nastavení przycisk to „Kód pro změnu hesla“, nie „obnovení“"
+ },
+ "join.reconnect_intro": {
+  "verdict": "change",
+  "proposed": "Ahoj! Toto zařízení se propojí s tvým profilem (<b>{name}</b>). Body i samolepky ti zůstanou.",
+  "reason": "„Ahoj, {name}!“ wymaga wołacza, zmienna daje mianownik (karta: Wołacz)"
+ },
+ "forgot.submit": {
+  "verdict": "change",
+  "proposed": "Změnit heslo a přihlásit se",
+  "reason": "„přihlásit“ bez „se“ = zalogować kogoś; 27 znaków"
+ },
+ "licenses.intro": {
+  "verdict": "change",
+  "proposed": "Všechny obrázky v aplikaci pocházejí ze zdrojů, které jejich použití povolují, nebo jsou naše vlastní. Část samolepek, avatarů a rámečků tvoří originální ilustrace vytvořené s pomocí AI pro Stille Storm Studio: nezobrazují postavy ani značky z existujících pohádek, her či filmů. Odkud pocházejí:",
+  "reason": "zgoda: „Část … jsou“ → „Část … tvoří“"
+ },
+ "update.already_enabled": {
+  "verdict": "change",
+  "proposed": "Už je zapnuto – instalovat",
+  "reason": "„Už zapnuto, instalovat“ telegraficzne"
+ },
+ "err.unauthorized": {
+  "verdict": "change",
+  "proposed": "Přihlášení vypršelo. Je potřeba se znovu přihlásit.",
+  "reason": "who: both – bezosobowo zamiast vy"
+ },
+ "err.reset_code_invalid": {
+  "verdict": "change",
+  "proposed": "Kód je neplatný, vypršel nebo už byl použit. Vyžádejte si nový.",
+  "reason": "bez przecinka przed „nebo“ w wyliczeniu"
+ },
+ "err.not_reportable": {
+  "verdict": "change",
+  "proposed": "Tenhle úkol teď nejde označit jako hotový.",
+  "reason": "„odevzdat úkol“ = oddać pracę domową (szkoła); nigdzie indziej w UI"
+ },
+ "err.future_task": {
+  "verdict": "change",
+  "proposed": "Tenhle úkol je na jiný den. „Mám hotovo!“ jde jen u dnešních a zmeškaných úkolů.",
+  "reason": "j.w. – bez szkolnego „odevzdat“"
+ },
+ "err.already_reported": {
+  "verdict": "change",
+  "proposed": "U tohohle úkolu už máš hotovo.",
+  "reason": "j.w. – bez szkolnego „odevzdaný“"
+ },
+ "err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Můžete dát nejvýš tolik bodů, kolik má úkol.",
+  "reason": "niejasne/zły szyk; spójnie z api_err.points_too_high"
+ },
+ "err.piggy_full": {
+  "verdict": "change",
+  "proposed": "Tolik se tam nevejde – do cíle už chybí jen pár bodů.",
+  "reason": "„pokladnička má skoro celý cíl“ nienaturalne"
+ },
+ "update_notice.body": {
+  "verdict": "change",
+  "proposed": "Je tu verze {version}. Klepni a stáhni ji.",
+  "reason": "who: both – vy → ty"
+ },
+ "pending.busy_label": {
+  "verdict": "change",
+  "proposed": "Odesílá se…",
+  "reason": "who: both – „Čekejte“ (vy); bezosobowo"
+ }
+}

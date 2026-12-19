@@ -1,0 +1,57 @@
+{
+ "parent_settings_theme.hint": {
+  "verdict": "change",
+  "proposed": "Temaet ditt vises bare for deg, på alle telefoner der du er logget inn.",
+  "reason": "awkward word order and comma in «Bare du ser temaet ditt, på …»"
+ },
+ "parent_settings.switch_info": {
+  "verdict": "change",
+  "proposed": "Barnet bruker appen på telefonen din og ser bare sine egne skjermer. Kontoen din forblir logget inn. For å gå tilbake velger du «Tilbake til de voksne» i profilen til barnet og låser opp telefonen (fingeravtrykk, ansikt, PIN eller mønster) eller skriver inn passordet ditt.",
+  "reason": "quotes the button; keep it matching the proposed parent_return.button"
+ },
+ "parent_settings.transfer_admin_warning": {
+  "verdict": "change",
+  "proposed": "{name} kan da endre familiens innstillinger, administrere de voksne og fjerne medlemmer. Du blir en vanlig forelder og kan ikke angre dette selv.",
+  "reason": "«kommer til å endre» means «will (definitely) change», not «will be able to»"
+ },
+ "parent_settings.leave_only_hint": {
+  "verdict": "change",
+  "proposed": "Vil du bare forlate familien uten å slette den? Gi først administratorrollen til en annen voksen, og slett så kontoen din.",
+  "reason": "«gå ut» reads as «go outside»"
+ },
+ "parent_kid.shield_explainer": {
+  "verdict": "change",
+  "proposed": "Hver gang barnet har 7 dager på rad, får det et skjold (høyst 2). Skjoldet beskytter bare rekken: oppdraget står fortsatt som over fristen, og dagen teller ikke mot neste klistremerkepakke.",
+  "reason": "«uten glipp» is unidiomatic and redundant after «på rad»"
+ },
+ "child_shop.redeemed_one_parent": {
+  "verdict": "change",
+  "proposed": "Valgt! Mamma eller pappa har fått beskjed.",
+  "reason": "«Forelderen din» is stiff for a child; the card says mamma/pappa"
+ },
+ "child_shop.redeemed_parents": {
+  "verdict": "change",
+  "proposed": "Valgt! De voksne har fått beskjed.",
+  "reason": "natural for a child; same wording as piggy_break.parent_notified"
+ },
+ "child_piggy.no_goals": {
+  "verdict": "change",
+  "proposed": "De voksne har ikke lagt til noen premie som koster minst {points} poeng ennå. Spør dem om en premie!",
+  "reason": "«premie til minst X poeng» is clumsy"
+ },
+ "child_profile.more_avatars_hint": {
+  "verdict": "change",
+  "proposed": "Flere avatarer finner du under Butikk.",
+  "reason": "tab references use «under X» everywhere else («under Profil», «under Oppsett»)"
+ },
+ "child_profile.frames_hint": {
+  "verdict": "change",
+  "proposed": "Rammer finner du under Butikk.",
+  "reason": "same as more_avatars_hint: consistent tab reference"
+ },
+ "child_album.hint": {
+  "verdict": "change",
+  "proposed": "Klistremerkene du mangler, får du for oppdrag, og noen finner du også under Butikk.",
+  "reason": "same tab-reference consistency"
+ }
+}

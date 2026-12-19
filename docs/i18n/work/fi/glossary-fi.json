@@ -1,0 +1,349 @@
+{
+ "terms": {
+  "task": {
+   "t": "tehtävä",
+   "avoid": [
+    "missio",
+    "kotityö",
+    "askare",
+    "velvollisuus",
+    "kotitehtävä",
+    "läksy",
+    "homma",
+    "duuni"
+   ],
+   "note": "päätermi jak nazwa aplikacji „Tehtävät”; l.mn. tehtävät; „tehdä tehtävä”, „suorittaa” tylko u rodzica; nigdy „kotitehtävä” (= praca domowa ze szkoły albo obowiązki)"
+  },
+  "mission": {
+   "t": "tehtävä",
+   "avoid": [
+    "missio"
+   ],
+   "note": "identycznie jak task; „missio” brzmi religijnie/korporacyjnie; zabawowy ton daje kontekst („seikkailu” tylko w nazwie sklepu)"
+  },
+  "done_button": {
+   "t": "Tein sen!",
+   "avoid": [
+    "Tehty!",
+    "Valmis!",
+    "Suoritettu!",
+    "Hoidettu!",
+    "Minä tein sen!"
+   ],
+   "note": "jedna forma bez rodzaju (fi nie ma rodzaju) – przełącznik Zrobiłem/Zrobiłam zbędny; okrzyk dumy; „Tehty/Valmis” brzmią jak odhaczanie listy"
+  },
+  "approve": {
+   "t": "hyväksyä",
+   "avoid": [
+    "vahvistaa (jako przycisk)",
+    "kuitata (zarezerwowane dla pass_late)",
+    "sallia"
+   ],
+   "note": "przycisk „Hyväksy”, stan „Hyväksytty”; CELOWO inne niż pass_late"
+  },
+  "reject": {
+   "t": "palauttaa",
+   "avoid": [
+    "hylätä",
+    "torjua",
+    "evätä",
+    "hylätty"
+   ],
+   "note": "łagodnie, bez karania: przycisk „Palauta”, stan „Palautettu”; dziecko widzi „Yritä vielä kerran”"
+  },
+  "points": {
+   "t": "pisteet",
+   "avoid": [
+    "kolikot",
+    "raha",
+    "pojot",
+    "pist."
+   ],
+   "note": "piste / pisteet; po liczbie > 1 partitivus l.poj.: „20 pistettä”; skrót w ciasnym miejscu „p” („50 p”, bez kropki, twarda spacja); „ansaita / kerätä pisteitä”; to nie pieniądze"
+  },
+  "sticker": {
+   "t": "tarra",
+   "avoid": [
+    "sticker",
+    "stikkeri",
+    "kiiltokuva",
+    "liimakuva",
+    "tarranen"
+   ],
+   "note": "tarra, tarrat, tarroja; „kiiltokuva” to inny przedmiot (błyszczące obrazki), „stikkeri” = anglicyzm"
+  },
+  "album": {
+   "t": "albumi",
+   "avoid": [
+    "kirja",
+    "vihko",
+    "kansio"
+   ],
+   "note": "tarra-albumi (z łącznikiem: a-a); l.mn. albumit"
+  },
+  "pack": {
+   "t": "tarrapussi",
+   "avoid": [
+    "paketti",
+    "booster",
+    "pakkaus",
+    "pussukka",
+    "boosteri"
+   ],
+   "note": "jak saszetki Panini („tarrapussi”); w kontekście tarr krótko „pussi”; „Avaa tarrapussi!”; nagroda za putki, nigdy kupowana"
+  },
+  "piggy_bank": {
+   "t": "säästöpossu",
+   "avoid": [
+    "säästölipas",
+    "lipas",
+    "säästötili",
+    "possu (samo, poza tekstem dziecka)"
+   ],
+   "note": "„laita säästöpossuun”, na końcu „rikkoa säästöpossu” (naturalny idiom) albo „avata”"
+  },
+  "reward": {
+   "t": "palkinto",
+   "avoid": [
+    "palkka",
+    "palkkio",
+    "lahja (jako termin)",
+    "voitto",
+    "palkinnokas"
+   ],
+   "note": "palkka = pensja, palkkio = wynagrodzenie (pieniądze); zakładka „Palkinnot” (9 ≤ 10)"
+  },
+  "shop": {
+   "t": "kauppa",
+   "avoid": [
+    "puoti",
+    "kauppanen",
+    "shoppi",
+    "myymälä",
+    "kioski"
+   ],
+   "note": "zakładka „Kauppa” (6); tylko za punkty, nigdy za prawdziwe pieniądze"
+  },
+  "streak": {
+   "t": "putki",
+   "avoid": [
+    "streak",
+    "sarja",
+    "jakso",
+    "peräkkäisyys"
+   ],
+   "note": "dni z rzędu: „7 päivän putki”, „putki katkesi”, „päivää putkeen”; NIGDY dla schedule"
+  },
+  "bonus": {
+   "t": "bonus",
+   "avoid": [
+    "palkkio",
+    "lisäpalkkio",
+    "ekstra"
+   ],
+   "note": "bonus, bonukset; „+5 bonuspistettä”; złożenia razem: bonuspisteet"
+  },
+  "theme": {
+   "t": "teema",
+   "avoid": [
+    "motiivi",
+    "skini",
+    "nahka",
+    "ulkoasu (jako termin)"
+   ],
+   "note": "jak Android FI („Tumma teema”); 25 teemaa"
+  },
+  "avatar": {
+   "t": "avatar",
+   "avoid": [
+    "profiilikuva (poza prawdziwym zdjęciem)",
+    "avataari"
+   ],
+   "note": "avatar, avatarit, avataria; w tekście dziecka dopuszczalne „hahmo”, gdy zdanie tego wymaga"
+  },
+  "frame": {
+   "t": "kehys",
+   "avoid": [
+    "reunus",
+    "raami",
+    "taulunkehys"
+   ],
+   "note": "avatarin kehys; l.mn. kehykset, partitivus kehyksiä"
+  },
+  "rarity_common": {
+   "t": "tavallinen",
+   "avoid": [
+    "normaali",
+    "yleinen",
+    "perus"
+   ],
+   "note": "jak w grach: tavallinen / harvinainen / legendaarinen; bez rodzaju, tylko przypadek i liczba („tavallisia tarroja”)"
+  },
+  "rarity_rare": {
+   "t": "harvinainen",
+   "avoid": [
+    "harva",
+    "epätavallinen"
+   ],
+   "note": "„harvinainen tarra”, „harvinaisia tarroja”"
+  },
+  "rarity_legendary": {
+   "t": "legendaarinen",
+   "avoid": [
+    "eeppinen",
+    "myyttinen",
+    "tarunomainen"
+   ],
+   "note": "„legendaarinen tarra” (13 znaków – sprawdzać max w chipach)"
+  },
+  "family": {
+   "t": "perhe",
+   "avoid": [
+    "suku",
+    "sukunimi (= nazwisko)",
+    "kotitalous"
+   ],
+   "note": "„perheen nimi” = nazwa rodziny w aplikacji; sukunimi = nazwisko; przymiotnik „perheen …” albo złożenie „perhe-”"
+  },
+  "home": {
+   "t": "koti",
+   "avoid": [
+    "talous",
+    "kotitalous",
+    "talo",
+    "asunto"
+   ],
+   "note": "dziecko może mieć kilka domów: „äidin luona”, „isän luona”, „kaksi kotia”; „talous/kotitalous” kojarzy się z pracami domowymi"
+  },
+  "parent": {
+   "t": "vanhempi / vanhemmat",
+   "avoid": [
+    "huoltaja (poza tekstami prawnymi)",
+    "holhooja",
+    "faija",
+    "mutsi"
+   ],
+   "note": "„vanhempi” = też „starszy” – w l.poj. gdy dwuznaczne, pisać „äiti tai isä” albo „aikuinen”; l.mn. „vanhemmat”, „vanhemmille”; prawnie „huoltaja”"
+  },
+  "adult": {
+   "t": "aikuinen",
+   "avoid": [
+    "täysi-ikäinen (poza prawnymi)",
+    "iso ihminen",
+    "isot"
+   ],
+   "note": "też w tekstach do dziecka („Pyydä aikuista auttamaan”) – fi nie rozróżnia adult/grown-up"
+  },
+  "child": {
+   "t": "lapsi",
+   "avoid": [
+    "kersa",
+    "skidi",
+    "muksu",
+    "penska",
+    "kakara",
+    "lapsonen"
+   ],
+   "note": "l.mn. lapset; zakładka „Lapset” (6)"
+  },
+  "today": {
+   "t": "Tänään",
+   "avoid": [
+    "Tämä päivä",
+    "Päivän yhteenveto",
+    "Tänäinen"
+   ],
+   "note": "zakładka i ekran główny (6)"
+  },
+  "invite_code": {
+   "t": "koodi",
+   "avoid": [
+    "PIN",
+    "salasana",
+    "tunnus",
+    "kutsukoodi (poza potrzebą jasności)"
+   ],
+   "note": "„6-numeroinen koodi” albo „QR-koodi” (z łącznikiem)"
+  },
+  "device": {
+   "t": "laite",
+   "avoid": [
+    "vehje",
+    "masiina",
+    "device",
+    "kapine"
+   ],
+   "note": "w tekstach do dziecka „puhelin”, „tabletti”; „kännykkä” tylko w tekstach dziecka, nie formalnie"
+  },
+  "profile": {
+   "t": "profiili",
+   "avoid": [
+    "tili (inny termin – konto)"
+   ],
+   "note": "profiili, profiilit"
+  },
+  "collection": {
+   "t": "kokoelma",
+   "avoid": [
+    "kollektio",
+    "keräily (jako rzeczownik)"
+   ],
+   "note": "„oma kokoelma”, „kokoelmasi”; czasownik „kerätä”"
+  },
+  "pass_late": {
+   "t": "kuitata",
+   "avoid": [
+    "hyväksyä (zarezerwowane dla approve)",
+    "laskea",
+    "päästää läpi",
+    "vahvistaa"
+   ],
+   "note": "przyjęcie zgłoszenia po terminie: przycisk „Kuittaa” (7), „Kuittaa tehdyksi”, stan „Kuitattu!”; CELOWO inne niż approve"
+  },
+  "template_list": {
+   "t": "Tehtävät (välilehti)",
+   "avoid": [
+    "Valikko",
+    "Pohjat (jako nazwa zakładki)",
+    "Luettelo",
+    "Katalogi"
+   ],
+   "note": "zakładka rodzica z szablonami tehtävien (8); szablon = „tehtäväpohja”, „pohja”"
+  },
+  "schedule": {
+   "t": "toisto",
+   "avoid": [
+    "putki",
+    "sarja (jako termin)",
+    "aikataulu (jako główny termin)",
+    "jakso"
+   ],
+   "note": "cykliczne przypisanie: „Lopeta toisto”, „toistuva tehtävä”, „toistuu maanantaisin”, „Muuta toistoa (huomisesta)”; NIGDY streak"
+  },
+  "shield": {
+   "t": "kilpi",
+   "avoid": [
+    "suoja (jako termin)",
+    "suojus",
+    "suojakilpi (poza wolnym miejscem)"
+   ],
+   "note": "„Kilpi pelasti putkesi!”; kilpi, kilven, kilpiä"
+  }
+ },
+ "forbidden": [
+  "\\bkotit(yö|ö)\\w*",
+  "\\btaloust(yö|ö)\\w*",
+  "askare\\w*",
+  "velvollisuu\\w*",
+  "velvollisuuk\\w*",
+  "kotitehtäv\\w*",
+  "\\bläksy\\w*",
+  "kotihomm\\w*",
+  "siivousvuor\\w*",
+  "\\bduun\\w*",
+  "\\bmissio\\w*",
+  "\\bsti(ck|kk)er\\w*",
+  "\\bstreak\\w*",
+  "\\bboosteri?\\w*"
+ ]
+}

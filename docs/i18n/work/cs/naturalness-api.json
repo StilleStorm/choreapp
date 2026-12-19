@@ -1,0 +1,42 @@
+{
+ "notify.digest_title": {
+  "verdict": "change",
+  "proposed": {
+   "one": "{count} nové oznámení",
+   "few": "{count} nová oznámení",
+   "many": "{count} nového oznámení",
+   "other": "{count} nových oznámení"
+  },
+  "reason": "who: both – „Máte“ (vy) čte i dítě; bezosobně, s odmianą przymiotnika"
+ },
+ "notify.bonus_body": {
+  "verdict": "change",
+  "proposed": "Za co: {reason}",
+  "reason": "„Za:“ z dvojtečkou nie brzmi po czesku"
+ },
+ "api_err.points_too_high": {
+  "verdict": "change",
+  "proposed": "Můžete dát nejvýš tolik bodů, kolik má úkol.",
+  "reason": "eliptyczne „Nejvýš tolik, kolik bodů má úkol“ – niejasne, zły szyk"
+ },
+ "page_privacy.s2_table_header_2": {
+  "verdict": "change",
+  "proposed": "Koho se týkají",
+  "reason": "samo „Čí“ jako nagłówek kolumny brzmi urwanie"
+ },
+ "page_privacy.s5_item1": {
+  "verdict": "change",
+  "proposed": "<strong>Cloudflare, Inc.</strong>: server aplikace, databáze a soubory (Cloudflare Workers, D1, R2). Databáze a soubory jsou uloženy v Evropě (region západní Evropa). Cloudflare také odesílá e-maily s kódem pro změnu hesla (Cloudflare Email Sending).",
+  "reason": "„západní Evropa“ małą literą (region geograficzny)"
+ },
+ "page_delete.in_app_p1": {
+  "verdict": "change",
+  "proposed": "<strong>Správce rodiny</strong> (dospělý, který rodinu založil, nebo ten, komu byla tato role předána): pokud jsou v rodině další dospělí, zvolte <strong>Předat roli správce a smazat jen můj účet</strong> a vyberte nového správce; rodina zůstane. Můžete také zvolit <strong>Smazat celou rodinu</strong>. Pokud v rodině není jiný dospělý, můžete smazat jen celou rodinu. Roli lze předat i bez smazání účtu: <strong>Nastavení → Rodiče a další dospělí → Předat roli správce</strong>.",
+  "reason": "„jste jediný“ rodzajowe (rodzic może być kobietą); etykiety w <strong> bez zmian"
+ },
+ "page_delete.what_deleted_item1": {
+  "verdict": "change",
+  "proposed": "<strong>Účet dospělého:</strong> e-mail, otisk hesla, jméno, profilová fotka, relace, tokeny oznámení, kódy pozvánek a kódy pro změnu hesla. Úkoly, které tato osoba vytvořila, zůstanou v rodině (přejdou na správce rodiny – případně na nového, pokud mazající osoba roli předala), bez jejích údajů.",
+  "reason": "niezgrabny nawias „přiřazené správci, i novému“; spójnie z UI „přejdou na správce“"
+ }
+}

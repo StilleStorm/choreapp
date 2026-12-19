@@ -1,0 +1,306 @@
+{
+ "terms": {
+  "task": {
+   "t": "uppdrag",
+   "avoid": [
+    "uppgift (som huvudterm)",
+    "syssla",
+    "jobb",
+    "göromål",
+    "plikt"
+   ],
+   "note": "huvudterm som appnamnet; ett uppdrag, uppdraget, uppdrag (pl. = sing.), uppdragen"
+  },
+  "mission": {
+   "t": "uppdrag",
+   "avoid": [],
+   "note": "identiskt med task"
+  },
+  "done_button": {
+   "t": "Fixat!",
+   "avoid": [
+    "Klart!",
+    "Gjort!",
+    "Färdig!",
+    "Jag har gjort!"
+   ],
+   "note": "en form utan genus; stolthetsutrop; max 12 (”Jag klarade det!” 16 för långt); ”Klart!” låter som avbockad syssla"
+  },
+  "approve": {
+   "t": "godkänna",
+   "avoid": [
+    "bekräfta",
+    "acceptera",
+    "godta (= pass_late)"
+   ],
+   "note": "knapp: Godkänn; status: Godkänt; medvetet annat än pass_late"
+  },
+  "reject": {
+   "t": "skicka tillbaka",
+   "avoid": [
+    "avvisa",
+    "neka",
+    "underkänna",
+    "avslå"
+   ],
+   "note": "mjukt, utan straff; knapp: Skicka tillbaka; barnet ser t.ex. ”Försök igen”"
+  },
+  "points": {
+   "t": "poäng",
+   "avoid": [
+    "mynt",
+    "pengar",
+    "pts"
+   ],
+   "note": "en poäng, flera poäng (samma form); förkortning ”p” (”50 p”); ingen riktig valuta"
+  },
+  "sticker": {
+   "t": "klistermärke",
+   "avoid": [
+    "sticker (som huvudterm)",
+    "dekal",
+    "etikett",
+    "bild"
+   ],
+   "note": "ett klistermärke, klistermärken; sammansättningar med -es-: klistermärkesalbum, klistermärkespaket (aldrig särskrivning)"
+  },
+  "album": {
+   "t": "album",
+   "avoid": [
+    "bok",
+    "häfte"
+   ],
+   "note": "klistermärkesalbum (ihopskrivet); ett album, flera album"
+  },
+  "pack": {
+   "t": "paket",
+   "avoid": [
+    "booster",
+    "påse",
+    "kuvert",
+    "låda"
+   ],
+   "note": "ett paket, paketet; klistermärkespaket; fås för svit, köps aldrig för pengar"
+  },
+  "piggy_bank": {
+   "t": "spargris",
+   "avoid": [
+    "sparbössa",
+    "kassaskrin"
+   ],
+   "note": "spara poäng mot ett mål; ”öppna spargrisen”, ”ta ut” poäng; ”slå sönder” bara i lekfull ton"
+  },
+  "reward": {
+   "t": "belöning",
+   "avoid": [
+    "pris",
+    "premie",
+    "present"
+   ],
+   "note": "belöningar som familjen bestämmer, köps för poäng; flik: Belöningar (10)"
+  },
+  "shop": {
+   "t": "butik",
+   "avoid": [
+    "affär",
+    "lilla butiken",
+    "kiosk"
+   ],
+   "note": "byt poäng mot belöningar och klistermärken; aldrig riktiga pengar"
+  },
+  "streak": {
+   "t": "svit",
+   "avoid": [
+    "serie",
+    "streak",
+    "rad (ensamt)"
+   ],
+   "note": "dagar i rad med klarade uppdrag; i barntexter gärna med ”dagar i rad” (”Din svit: 7 dagar i rad!”); INTE schedule"
+  },
+  "bonus": {
+   "t": "bonus",
+   "avoid": [
+    "premie"
+   ],
+   "note": "en bonus, bonusen, bonusar"
+  },
+  "theme": {
+   "t": "tema",
+   "avoid": [
+    "motiv",
+    "skal",
+    "design"
+   ],
+   "note": "appens utseende (25 att välja); ett tema, teman; ”Mörkt tema” som i Android"
+  },
+  "avatar": {
+   "t": "avatar",
+   "avoid": [
+    "profilbild (om figuren)",
+    "gubbe"
+   ],
+   "note": "en avatar, avatarer"
+  },
+  "frame": {
+   "t": "ram",
+   "avoid": [
+    "kant",
+    "bård"
+   ],
+   "note": "dekorativ ram runt avataren; en ram, ramar; i katalogen prefix ”Ram: …”"
+  },
+  "rarity_common": {
+   "t": "vanlig",
+   "avoid": [
+    "vardaglig",
+    "simpel"
+   ],
+   "note": "kongruens: vanligt klistermärke, vanliga"
+  },
+  "rarity_rare": {
+   "t": "sällsynt",
+   "avoid": [
+    "ovanlig",
+    "rar"
+   ],
+   "note": "sällsynt klistermärke, sällsynta"
+  },
+  "rarity_legendary": {
+   "t": "legendarisk",
+   "avoid": [
+    "episk",
+    "mytisk"
+   ],
+   "note": "legendariskt klistermärke, legendariska"
+  },
+  "family": {
+   "t": "familj",
+   "avoid": [
+    "släkt",
+    "hushåll"
+   ],
+   "note": "en familj, familjen"
+  },
+  "home": {
+   "t": "hem",
+   "avoid": [
+    "hushåll",
+    "bostad",
+    "hemma (som substantiv)"
+   ],
+   "note": "barnet kan höra till flera hem: ”hos mamma och hos pappa”; i butiken neutralt ”två hem”"
+  },
+  "parent": {
+   "t": "förälder",
+   "avoid": [
+    "målsman",
+    "vårdnadshavare (utom juridiska texter)"
+   ],
+   "note": "en förälder, föräldrar; till barnet hellre ”mamma eller pappa”"
+  },
+  "adult": {
+   "t": "vuxen",
+   "avoid": [
+    "äldre",
+    "storfolk"
+   ],
+   "note": "en vuxen, vuxna; naturligt även i barntexter (grown-up = samma ord på svenska)"
+  },
+  "child": {
+   "t": "barn",
+   "avoid": [
+    "unge",
+    "kid",
+    "ungdom"
+   ],
+   "note": "ett barn, barnen"
+  },
+  "today": {
+   "t": "I dag",
+   "avoid": [
+    "Idag (i flikar/rubriker)",
+    "Nu"
+   ],
+   "note": "huvudskärmen; Språkrådet och finlandssvensk norm rekommenderar ”i dag”; mitt i mening: ”i dag”"
+  },
+  "invite_code": {
+   "t": "kod",
+   "avoid": [
+    "inbjudningskod (i korta etiketter)",
+    "pinkod",
+    "lösenord"
+   ],
+   "note": "engångskod (6 siffror) eller QR-kod; ”6-siffrig kod” formellt, ”6 siffror” för barn"
+  },
+  "device": {
+   "t": "enhet",
+   "avoid": [
+    "apparat",
+    "manick"
+   ],
+   "note": "i föräldertexter; till barnet ”telefon” eller ”surfplatta”"
+  },
+  "profile": {
+   "t": "profil",
+   "avoid": [
+    "konto (om profilen)"
+   ],
+   "note": "en profil, profilen"
+  },
+  "collection": {
+   "t": "samling",
+   "avoid": [
+    "kollektion"
+   ],
+   "note": "en samling, samlingen"
+  },
+  "pass_late": {
+   "t": "godta",
+   "avoid": [
+    "godkänna (= approve)",
+    "acceptera",
+    "räkna"
+   ],
+   "note": "godta en inlämning efter tidsfristen; knapp: ”Godta för {points} p”; MEDVETET annat ord än approve"
+  },
+  "template_list": {
+   "t": "Uppdrag",
+   "avoid": [
+    "Meny",
+    "Mallar",
+    "Lista"
+   ],
+   "note": "förälderns flik med uppdragsmallar"
+  },
+  "schedule": {
+   "t": "upprepning",
+   "avoid": [
+    "serie",
+    "schema",
+    "svit"
+   ],
+   "note": "återkommande uppdrag; ”Sluta upprepa”, ”Upprepas varje måndag”; INTE streak"
+  },
+  "shield": {
+   "t": "sköld",
+   "avoid": [
+    "skydd",
+    "försvar"
+   ],
+   "note": "räddar sviten en dag; ”Skölden räddade din svit!”"
+  }
+ },
+ "forbidden": [
+  "syssl(a|an|or|orna)\\b",
+  "hush[åa]llsarbet",
+  "\\bhemarbet",
+  "hush[åa]llsuppgift",
+  "\\bhemuppgift",
+  "\\bplikt(en|er|erna)?\\b",
+  "l[äa]x(a|an|or|orna|hj[äa]lp)\\b",
+  "\\bg[öo]rom[åa]l",
+  "\\bm[åa]sten(a)?\\b",
+  "st[äa]dschema",
+  "st[äa]dlist"
+ ]
+}

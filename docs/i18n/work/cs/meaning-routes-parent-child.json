@@ -1,0 +1,98 @@
+{
+ "parent_today.late_other_day_hint": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_week.no_children": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_task.stop_series_confirm": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_task.stop_button": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_task.end_series_too_question": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_task.remove_confirm": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_settings.logout_info": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_rewards.savers": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_rewards.cost_hint": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_pack.built_in_suffix": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_kid.err_bonus_reason": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_points.streak_rule": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_piggy.no_goals": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_profile.home_active": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_profile.leave_home_info": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "child_album.pager_aria": {
+  "decision": "use_naturalness",
+  "reason": "meaning kept"
+ },
+ "parent_settings.transfer_admin_warning": {
+  "decision": "fix",
+  "text": "{name} bude měnit nastavení rodiny, spravovat dospělé a odebírat členy. Stanete se běžným rodičem a bez nového správce už tuto změnu nevrátíte.",
+  "reason": "pl „nie cofniesz tego sam“ = cannot undo alone (new admin could); naturalness version says irreversible. No gendered „sám/sami“ either."
+ },
+ "parent_week.legend_overdue": {
+  "decision": "fix",
+  "text": "po termínu",
+  "reason": "pl „zaległe“ = overdue; „nesplněno“ loses that and clashes with state_badge.overdue „Po termínu“"
+ },
+ "child_profile.favorite_album_label": {
+  "decision": "fix",
+  "text": "Oblíbené album ",
+  "reason": "pl has trailing space; label and album name are concatenated without a separator (album_book.aria_label), so cs gave „…albumPes“. Trailing space must be preserved"
+ },
+ "child_profile.frame_name_prefix": {
+  "decision": "fix",
+  "text": "Rámeček: ",
+  "reason": "pl has trailing space; cs catalog frame names start „Rámeček: “, prefix needs the space to be stripped"
+ }
+}
