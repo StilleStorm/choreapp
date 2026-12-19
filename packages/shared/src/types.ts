@@ -473,6 +473,8 @@ export interface LicenseDto {
   source: string;
   license: string;
   attribution: string | null;
+  /** Japanese: the attribution in kana, when it differs (a child who reads kana or furigana also opens this screen). */
+  attributionKana?: string;
 }
 
 export interface AppReleaseDto {

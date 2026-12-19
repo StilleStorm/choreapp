@@ -244,6 +244,11 @@ function builtInAttribution(locale: string, stored: string | null): string | nul
   return stored.replace(`(${tr(SOURCE_LOCALE, 'api_label.licenses_dicebear_remix')})`, `(${tr(locale, 'api_label.licenses_dicebear_remix')})`);
 }
 
+/** `attributionKana` only when the kana spelling differs from the standard one. */
+function kanaTwin(text: string | null, kana: string | null): { attributionKana?: string } {
+  return kana !== null && kana !== text ? { attributionKana: kana } : {};
+}
+
 export const shop = new Hono<AppBindings>()
   // -------------------------------------------------------------------------
   // Shop
@@ -751,6 +756,8 @@ export const shop = new Hono<AppBindings>()
           source: p.source,
           license: p.license,
           attribution: p.id.startsWith('builtin-') ? builtInAttribution(locale, p.attribution) : p.attribution,
+          // The translated part of a built-in attribution has kanji in Japanese ("DiceBearを改変"): its kana twin for a child.
+          ...(locale === 'ja' && p.id.startsWith('builtin-') ? kanaTwin(builtInAttribution(locale, p.attribution), builtInAttribution(KANA_LOCALE, p.attribution)) : {}),
         })),
         (p) => p.pack,
       ),

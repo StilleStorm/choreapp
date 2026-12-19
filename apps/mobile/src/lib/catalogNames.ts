@@ -6,7 +6,7 @@
  * to show. A Japanese child reading kana gets the kana twin where the catalogue
  * has one. These read the app language: call them where the text is used.
  */
-import { registerReading } from './furigana.js';
+import { registerFormatted, registerReading } from './furigana.js';
 import { i18n } from './i18n.svelte.js';
 
 interface Named {
@@ -41,7 +41,11 @@ export function itemReading(x: Named): string | undefined {
 
 /** The name of the album an item belongs to. */
 export function itemAlbum(x: InAlbum): string {
-  if (furigana() && x.albumName) registerReading(x.albumName, x.albumNameKana);
+  if (furigana() && x.albumName) {
+    registerReading(x.albumName, x.albumNameKana);
+    // Also shown inside a sentence ("レア・シール帳『…』" after opening a pack): the name brings its readings there.
+    registerFormatted(x.albumName);
+  }
   return (kana() && x.albumNameKana) || x.albumName || x.album;
 }
 

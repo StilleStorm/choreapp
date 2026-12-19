@@ -172,4 +172,7 @@
 :root:lang(ja) .script-kana,
 :root:lang(ja)[data-ja-script='kana'] body {
   word-break: keep-all;
+  /* A text without spaces (the standard-spelling screens for adults before login, a long title a
+     parent typed) must still wrap: keep-all alone lets it run off the screen. */
+  overflow-wrap: break-word;
 }
