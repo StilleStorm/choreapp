@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="pl">
+<html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Zadania</title>
+<title></title>
 <style>
   html, body { margin: 0; height: 100%; background: #fff6ea; color: #5b3416; font-family: system-ui, sans-serif; }
   body { display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; }
@@ -16,14 +16,56 @@
 <div>
   <!-- Capacitor shows this page (server.errorPath) when the Android System WebView
        is older than android.minWebViewVersion, and also when a page fails to load.
-       No links out: children use the app. -->
-  <p class="old">Zaktualizuj Android System WebView w Sklepie Google Play, żeby uruchomić aplikację</p>
+       No links out: children use the app. The page cannot load the app bundle, so
+       its texts are written in below; plain old JavaScript only (old WebViews). -->
+  <p class="old" id="update"></p>
   <div class="other">
-    <p>Nie udało się otworzyć aplikacji.</p>
-    <button type="button" onclick="location.replace('/')">Spróbuj ponownie</button>
+    <p id="failed"></p>
+    <button type="button" id="retry" onclick="location.replace('/')"></button>
   </div>
 </div>
 <script>
+  // Per language: app name, "update the WebView", "could not open", "try again".
+  /* i18n:start generated from docs/i18n (app.name, webview.*) by packages/i18n/scripts/build.mjs; do not edit by hand */
+  var TEXTS = {
+    cs: ["Úkoly","Ke spuštění aplikace je potřeba aktualizovat Android System WebView v Obchodě Google Play.","Aplikaci se nepodařilo otevřít.","Zkusit znovu"],
+    da: ["Udfordringer","Opdater Android System WebView i Google Play for at kunne starte appen","Appen kunne ikke åbnes.","Prøv igen"],
+    de: ["Missionen","Aktualisiere Android System WebView im Google Play Store, um die App zu starten","Die App konnte nicht geöffnet werden.","Erneut versuchen"],
+    en: ["I Did It!","To open the app, update Android System WebView in the Google Play Store.","The app couldn’t open.","Try again"],
+    es: ["Misiones","Actualiza Android System WebView en Google Play Store para abrir la app","No se puede abrir la app.","Reintentar"],
+    fi: ["Tehtävät","Päivitä Android System WebView Google Play Kaupasta, jotta voit käynnistää sovelluksen","Sovelluksen avaaminen epäonnistui.","Yritä uudelleen"],
+    fr: ["Ça y est !","Pour lancer l’appli, il faut mettre à jour Android System WebView dans le Google Play Store.","Impossible d’ouvrir l’appli.","Réessayer"],
+    it: ["Fatto!","Per avviare l’app, aggiorna Android System WebView da Google Play.","Impossibile aprire l’app.","Riprova"],
+    ja: ["できた！","アプリを使うには、Google Play ストアでAndroid System WebViewをアップデートしてね。","アプリを開けなかったよ","もう一回ためす"],
+    lt: ["Užduotys","Norint paleisti programėlę, reikia atnaujinti Android System WebView Google Play parduotuvėje","Nepavyko atidaryti programėlės.","Bandyti dar kartą"],
+    nb: ["Klarte det!","Oppdater Android System WebView i Google Play for å starte appen","Kunne ikke åpne appen.","Prøv igjen"],
+    nl: ["Missies","Update Android System WebView in de Google Play Store om de app te starten","De app kon niet worden geopend.","Opnieuw proberen"],
+    pl: ["Zadania","Zaktualizuj Android System WebView w Sklepie Google Play, żeby uruchomić aplikację","Nie udało się otworzyć aplikacji.","Spróbuj ponownie"],
+    pt: ["Missões","Para continuar, atualize o Android System WebView na loja Google Play","Não foi possível abrir.","Tentar de novo"],
+    sk: ["Úlohy","Ak chcete spustiť aplikáciu, aktualizujte Android System WebView v Obchode Google Play.","Aplikáciu sa nepodarilo otvoriť.","Skúsiť znova"],
+    sv: ["Fixat!","Uppdatera Android System WebView i Google Play Butik för att starta appen","Appen kunde inte öppnas.","Försök igen"],
+    uk: ["Місії","Оновіть Android System WebView у Google Play, щоб запустити застосунок.","Не вдалося відкрити застосунок.","Спробувати ще раз"],
+  };
+  /* i18n:end */
+
+  // The phone's language (the app's own setting is out of reach here), else English.
+  var tags = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+  var lang = 'en';
+  for (var i = 0; i < tags.length; i++) {
+    var base = String(tags[i]).toLowerCase().split(/[-_]/)[0];
+    if (base === 'no' || base === 'nn') base = 'nb';
+    if (TEXTS.hasOwnProperty(base)) {
+      lang = base;
+      break;
+    }
+  }
+  var text = TEXTS[lang];
+  document.documentElement.lang = lang;
+  document.title = text[0];
+  document.getElementById('update').textContent = text[1];
+  document.getElementById('failed').textContent = text[2];
+  document.getElementById('retry').textContent = text[3];
+
   // Same page for any load error: if the WebView is new enough, it was not the
   // WebView, so offer a retry instead of the update hint.
   var m = /Chrome\/(\d+)/.exec(navigator.userAgent);

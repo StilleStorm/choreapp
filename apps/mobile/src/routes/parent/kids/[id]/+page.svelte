@@ -1,5 +1,6 @@
 <script lang="ts">
   import { BONUS_MAX, BONUS_REASON_MAX, type BonusResultDto, type HistoryEntryDto, type PointsDto, type StatsDto } from '@choreapp/shared';
+  import { escapeVars } from '@choreapp/i18n';
   import { page } from '$app/state';
   import { api } from '#lib/api.js';
   import Avatar from '#lib/components/Avatar.svelte';
@@ -9,7 +10,8 @@
   import ShieldMeter from '#lib/components/ShieldMeter.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
-  import { dateTime, dayMonth } from '#lib/format.js';
+  import { dateTime, dayMonth, nameList } from '#lib/format.js';
+  import { t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -57,8 +59,8 @@
 
   function toConfirm(e: SubmitEvent) {
     e.preventDefault();
-    if (!amountOk) return void (bonusError = `Wpisz liczbę punktów od 1 do ${BONUS_MAX}.`);
-    if (!reasonOk) return void (bonusError = 'Wpisz, za co są punkty.');
+    if (!amountOk) return void (bonusError = t('parent_kid.err_bonus_amount', { max: BONUS_MAX }));
+    if (!reasonOk) return void (bonusError = t('parent_kid.err_bonus_reason'));
     bonusError = '';
     bonusOpId = crypto.randomUUID();
     bonusStep = 'confirm';
@@ -74,7 +76,7 @@
         clientOpId: bonusOpId,
       });
       bonusOpen = false;
-      toast = `${child.name}: +${bonusAmount} pkt`;
+      toast = t('parent_kid.toast_bonus', { name: child.name, points: bonusAmount ?? 0 });
       setTimeout(() => (toast = ''), 3000);
       tab = 'points';
       await load(child.id);
@@ -85,13 +87,21 @@
     }
   }
 
-  const STATUS: Record<HistoryEntryDto['status'], [string, string]> = {
-    approved: ['Zrobione', 'success'],
-    reported: ['Do sprawdzenia', 'warning'],
-    rejected: ['Odrzucone', 'danger'],
-    missed: ['Niezrobione', 'danger'],
-    closed: ['Zrobione przez rodzeństwo', ''],
-  };
+  /** Badge per history status: dictionary key and colour class. */
+  const STATUS = {
+    approved: ['parent_kid.status_approved', 'success'],
+    reported: ['parent_kid.status_reported', 'warning'],
+    rejected: ['parent_kid.status_rejected', 'danger'],
+    missed: ['parent_kid.status_missed', 'danger'],
+    closed: ['parent_kid.status_closed', ''],
+  } as const satisfies Record<HistoryEntryDto['status'], readonly [string, string]>;
+
+  /** The confirm line with the name and the points in bold: markers go through the dictionary, then become the marked-up values. */
+  const summaryHtml = $derived(
+    tHtml('parent_kid.bonus_summary', { name: '\u0001', points: '\u0002' })
+      .replace('\u0001', () => `<strong>${escapeVars({ name: child?.name ?? '' })!.name}</strong>`)
+      .replace('\u0002', `<strong class="plus">${bonusAmount ?? ''}</strong>`),
+  );
 
   const byDay = $derived.by(() => {
     const groups: { date: string; items: HistoryEntryDto[] }[] = [];
@@ -105,22 +115,22 @@
 </script>
 
 <main class="screen">
-  <BackHeader title={child?.name ?? 'Dziecko'} back="/parent/kids" />
+  <BackHeader title={child?.name ?? t('parent_kid.fallback_title')} back="/parent/kids" />
   {#if error}<div class="error-box">{error}</div>{/if}
 
   {#if stats && child}
     <section class="card head">
       <Avatar name={child.name} url={child.avatarUrl} frameUrl={child.frameUrl} size={72} />
       <div class="grid">
-        <div><span class="num">{stats.balance}</span><span class="muted small">saldo</span></div>
-        <div><span class="num">{stats.earnedTotal}</span><span class="muted small">zdobyte łącznie</span></div>
-        <div><span class="num">{stats.streak.current}</span><span class="muted small">seria (dni)</span></div>
-        <div><span class="num">{stats.streak.longest}</span><span class="muted small">najdłuższa</span></div>
+        <div><span class="num">{stats.balance}</span><span class="muted small">{t('parent_kid.stat_balance')}</span></div>
+        <div><span class="num">{stats.earnedTotal}</span><span class="muted small">{t('parent_kid.stat_earned_total')}</span></div>
+        <div><span class="num">{stats.streak.current}</span><span class="muted small">{t('parent_kid.stat_streak')}</span></div>
+        <div><span class="num">{stats.streak.longest}</span><span class="muted small">{t('parent_kid.stat_longest')}</span></div>
         <div>
-          <span class="num">{stats.onTimeRate30 === null ? '–' : `${Math.round(stats.onTimeRate30 * 100)}%`}</span>
-          <span class="muted small">w terminie (30 dni)</span>
+          <span class="num">{stats.onTimeRate30 === null ? '–' : t('parent_kid.stat_on_time_value', { percent: Math.round(stats.onTimeRate30 * 100) })}</span>
+          <span class="muted small">{t('parent_kid.stat_on_time')}</span>
         </div>
-        <div><span class="num">{stats.stickersOwned}/{stats.stickersTotal}</span><span class="muted small">naklejki</span></div>
+        <div><span class="num">{stats.stickersOwned}/{stats.stickersTotal}</span><span class="muted small">{t('parent_kid.stat_stickers')}</span></div>
       </div>
       {#if stats.streak.shields}
         {@const sh = stats.streak.shields}
@@ -128,22 +138,21 @@
           <ShieldMeter shields={sh} />
           <p class="muted small">
             {#if sh.used.length > 0}
-              Tarcza uratowała serię: {sh.used.slice(0, 3).map(dayMonth).join(', ')}.
+              {t('parent_kid.shield_saved_on', { dates: nameList(sh.used.slice(0, 3).map(dayMonth)) })}
             {:else}
-              Tarcza jeszcze nie była użyta.
+              {t('parent_kid.shield_not_used')}
             {/if}
-            Za każde 7 dni bez wpadki dziecko dostaje tarczę (najwyżej 2). Chroni tylko serię: zadanie zostaje zaległe, a ten dzień
-            nie liczy się do paczki naklejek.
+            {t('parent_kid.shield_explainer')}
           </p>
         </div>
       {/if}
     </section>
 
-    <button class="btn primary block" onclick={openBonus}><Icon name="plus" size={20} /> Daj punkty</button>
+    <button class="btn primary block" onclick={openBonus}><Icon name="plus" size={20} /> {t('parent_kid.give_points')}</button>
 
     <div class="segmented" role="tablist">
-      <button aria-pressed={tab === 'tasks'} onclick={() => (tab = 'tasks')}>Zadania (30 dni)</button>
-      <button aria-pressed={tab === 'points'} onclick={() => (tab = 'points')}>Punkty</button>
+      <button aria-pressed={tab === 'tasks'} onclick={() => (tab = 'tasks')}>{t('parent_kid.tab_tasks')}</button>
+      <button aria-pressed={tab === 'points'} onclick={() => (tab = 'points')}>{t('parent_kid.tab_points')}</button>
     </div>
 
     {#if tab === 'tasks'}
@@ -152,7 +161,7 @@
           <h2 class="section-title">
             {dayMonth(g.date)}
             {#if stats.streak.shields?.used.includes(g.date)}
-              <span class="badge accent shield-badge"><Icon name="shield" size={12} filled /> Tarcza uratowała serię</span>
+              <span class="badge accent shield-badge"><Icon name="shield" size={12} filled /> {t('parent_kid.shield_badge')}</span>
             {/if}
           </h2>
           <div class="list">
@@ -161,16 +170,16 @@
                 <TaskIcon icon={h.icon} size={32} />
                 <span class="grow">
                   <span class="title">{h.title}</span>
-                  {#if h.late}<span class="meta">zgłoszone po terminie</span>{/if}
+                  {#if h.late}<span class="meta">{t('parent_kid.reported_late')}</span>{/if}
                 </span>
                 {#if h.points > 0}<span class="muted small">+{h.points}</span>{/if}
-                <span class="badge {STATUS[h.status][1]}">{STATUS[h.status][0]}</span>
+                <span class="badge {STATUS[h.status][1]}">{t(STATUS[h.status][0])}</span>
               </div>
             {/each}
           </div>
         </section>
       {:else}
-        <p class="empty">Brak historii z ostatnich 30 dni.</p>
+        <p class="empty">{t('parent_kid.history_empty')}</p>
       {/each}
     {:else if points}
       <div class="list">
@@ -183,7 +192,7 @@
             <strong class:neg={e.amount < 0} class="amount">{e.amount > 0 ? '+' : ''}{e.amount}</strong>
           </div>
         {:else}
-          <p class="empty">Brak wpisów.</p>
+          <p class="empty">{t('parent_kid.ledger_empty')}</p>
         {/each}
       </div>
     {/if}
@@ -192,36 +201,36 @@
   {/if}
 </main>
 
-<Sheet bind:open={bonusOpen} title="Daj punkty">
+<Sheet bind:open={bonusOpen} title={t('parent_kid.give_points')}>
   {#if bonusStep === 'form'}
     <form class="stack" onsubmit={toConfirm}>
       <div class="field">
-        <span>Ile punktów?</span>
+        <span>{t('parent_kid.bonus_amount_label')}</span>
         <div class="chips">
           {#each QUICK as q (q)}
             <button type="button" class="chip" aria-pressed={bonusAmount === q} onclick={() => (bonusAmount = q)}>+{q}</button>
           {/each}
         </div>
-        <input type="number" inputmode="numeric" min="1" max={BONUS_MAX} step="1" bind:value={bonusAmount} placeholder="albo wpisz liczbę" />
-        <span class="hint">Od 1 do {BONUS_MAX}. Punkty można tylko dodać.</span>
+        <input type="number" inputmode="numeric" min="1" max={BONUS_MAX} step="1" bind:value={bonusAmount} placeholder={t('parent_kid.bonus_amount_placeholder')} />
+        <span class="hint">{t('parent_kid.bonus_amount_hint', { max: BONUS_MAX })}</span>
       </div>
       <label class="field">
-        <span>Za co?</span>
-        <input type="text" bind:value={bonusReason} maxlength={BONUS_REASON_MAX} required placeholder="np. pomoc babci" />
-        <span class="hint">{child?.name ?? 'Dziecko'} zobaczy to w historii punktów.</span>
+        <span>{t('parent_kid.bonus_reason_label')}</span>
+        <input type="text" bind:value={bonusReason} maxlength={BONUS_REASON_MAX} required placeholder={t('parent_kid.bonus_reason_placeholder')} />
+        <span class="hint">{t('parent_kid.bonus_reason_hint', { name: child?.name ?? t('parent_kid.fallback_title') })}</span>
       </label>
       {#if bonusError}<div class="error-box">{bonusError}</div>{/if}
-      <button class="btn primary block">Dalej</button>
+      <button class="btn primary block">{t('parent_kid.next_button')}</button>
     </form>
   {:else}
     <div class="stack">
       <div class="card summary">
-        <p class="big"><strong>{child?.name}</strong> dostanie <strong class="plus">+{bonusAmount} pkt</strong></p>
-        <p>za: {bonusReason.trim()}</p>
+        <p class="big">{@html summaryHtml}</p>
+        <p>{t('parent_kid.bonus_summary_reason', { reason: bonusReason.trim() })}</p>
       </div>
       {#if bonusError}<div class="error-box">{bonusError}</div>{/if}
-      <button class="btn success block" use:pending={bonusBusy} onclick={giveBonus}>Tak, daj +{bonusAmount} pkt</button>
-      <button class="btn ghost block" disabled={bonusBusy} onclick={() => (bonusStep = 'form')}>Wróć i popraw</button>
+      <button class="btn success block" use:pending={bonusBusy} onclick={giveBonus}>{t('parent_kid.bonus_confirm_button', { points: bonusAmount ?? 0 })}</button>
+      <button class="btn ghost block" disabled={bonusBusy} onclick={() => (bonusStep = 'form')}>{t('parent_kid.bonus_back_button')}</button>
     </div>
   {/if}
 </Sheet>
@@ -248,7 +257,7 @@
   .summary .big {
     font-size: 1.15rem;
   }
-  .plus {
+  .summary :global(.plus) {
     color: var(--success);
   }
   .head {

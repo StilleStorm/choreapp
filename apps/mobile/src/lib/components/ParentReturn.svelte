@@ -6,6 +6,7 @@
    */
   import Icon from './Icon.svelte';
   import Sheet from './Sheet.svelte';
+  import { t } from '../i18n.svelte.js';
   import { errorMessage } from '../messages.js';
   import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
@@ -57,21 +58,21 @@
 
 {#if session.swapped}
   <button class="btn {prominent ? 'primary block' : 'ghost small'}" onclick={start} use:pending={busy}>
-    <Icon name="key" size={18} /> Wróć do rodzica
+    <Icon name="key" size={18} /> {t('parent_return.button')}
   </button>
   {#if error}<div class="error-box" role="alert">{error}</div>{/if}
 
-  <Sheet bind:open={passwordOpen} title="Wróć do rodzica">
+  <Sheet bind:open={passwordOpen} title={t('parent_return.button')}>
     <form class="stack" onsubmit={withPassword}>
-      <p class="muted small">Ten telefon nie ma blokady ekranu, więc potrzebne jest hasło rodzica do aplikacji.</p>
+      <p class="muted small">{t('parent_return.no_screen_lock')}</p>
       <label class="field">
-        <span>Hasło rodzica</span>
+        <span>{t('parent_return.password_label')}</span>
         <input type="password" bind:value={password} required autocomplete="current-password" />
       </label>
       {#if passwordError}<div class="error-box" role="alert">{passwordError}</div>{/if}
       <div class="inline">
-        <button type="button" class="btn grow" onclick={() => (passwordOpen = false)}>Anuluj</button>
-        <button class="btn primary grow" use:pending={{ busy, disabled: !password }}>Wróć</button>
+        <button type="button" class="btn grow" onclick={() => (passwordOpen = false)}>{t('parent_return.cancel')}</button>
+        <button class="btn primary grow" use:pending={{ busy, disabled: !password }}>{t('parent_return.submit')}</button>
       </div>
     </form>
   </Sheet>

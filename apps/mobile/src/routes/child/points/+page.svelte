@@ -5,7 +5,8 @@
   import Icon from '#lib/components/Icon.svelte';
   import ShieldMeter from '#lib/components/ShieldMeter.svelte';
   import ShieldSavedNotice from '#lib/components/ShieldSavedNotice.svelte';
-  import { dateTime, days, plural, streakHint } from '#lib/format.js';
+  import { dateTime, days, streakHint } from '#lib/format.js';
+  import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
 
@@ -28,29 +29,29 @@
 </script>
 
 <main class="screen">
-  <header class="screen-header"><h1>Punkty</h1></header>
+  <header class="screen-header"><h1>{t('child_points.title')}</h1></header>
   {#if error}<div class="error-box">{error}</div>{/if}
 
   {#if data}
     <ShieldSavedNotice used={data.streak.shields?.used} />
     <section class="balance card">
-      <span class="label">Masz</span>
+      <span class="label">{t('child_points.balance_you_have')}</span>
       <span class="value">{data.balance}</span>
-      <span class="label">{plural(data.balance, 'punkt', 'punkty', 'punktów')}</span>
-      <a class="btn primary" href="/child/shop"><Icon name="shop" size={20} /> Do sklepu</a>
+      <span class="label">{t('child_points.balance_unit', { count: data.balance })}</span>
+      <a class="btn primary" href="/child/shop"><Icon name="shop" size={20} /> {t('child_points.to_shop_button')}</a>
     </section>
 
     <section class="streaks">
       <div class="card stat">
         <span class="flame" class:lit={data.streak.current > 0}><Icon name="flame" size={30} /></span>
         <span class="num">{data.streak.current}</span>
-        <span class="muted small">{data.streak.current === 1 ? 'dzień' : 'dni'} z rzędu</span>
+        <span class="muted small">{t('child_points.streak_days_in_row', { count: data.streak.current })}</span>
         {#if data.streak.shields}<span class="shield-meter"><ShieldMeter shields={data.streak.shields} /></span>{/if}
       </div>
       <div class="card stat">
         <span class="trophy"><Icon name="trophy" size={30} /></span>
         <span class="num">{data.streak.longest}</span>
-        <span class="muted small">najdłuższa seria</span>
+        <span class="muted small">{t('child_points.longest_streak')}</span>
       </div>
     </section>
     {#if data.streak.todayLeft}
@@ -61,24 +62,24 @@
     <section class="card next">
       <div class="inline">
         <Icon name="package" size={22} />
-        <strong>Paczka naklejek za {days(data.streak.nextPack.threshold)}</strong>
+        <strong>{t('child_points.next_pack_title', { days: days(data.streak.nextPack.threshold) })}</strong>
       </div>
       <div class="bar"><span style:width="{progress * 100}%"></span></div>
       <p class="muted small">
-        Jeszcze {days(data.streak.nextPack.daysLeft)} bez wpadki, a dostaniesz 3 naklejki, w tym
-        {data.streak.nextPack.rarity === 'legendary' ? 'jedną legendarną' : 'jedną rzadką'}!
+        {t(data.streak.nextPack.rarity === 'legendary' ? 'child_points.next_pack_progress_legendary' : 'child_points.next_pack_progress_rare', {
+          days: days(data.streak.nextPack.daysLeft),
+        })}
       </p>
-      <p class="muted small">Seria rośnie, gdy zrobisz wszystkie zadania danego dnia w terminie.</p>
+      <p class="muted small">{t('child_points.streak_rule')}</p>
       {#if data.streak.shields}
         <p class="muted small">
-          Za każde {days(data.streak.shields.every)} bez wpadki dostajesz tarczę (najwyżej {data.streak.shields.max}). Gdy
-          coś się nie uda, tarcza uratuje serię, ale ten dzień nie przybliża paczki.
+          {t('child_points.shield_rule', { days: days(data.streak.shields.every), max: data.streak.shields.max })}
         </p>
       {/if}
     </section>
 
     <section class="section">
-      <h2 class="section-title">Historia</h2>
+      <h2 class="section-title">{t('child_points.history_heading')}</h2>
       <div class="list">
         {#each data.ledger as e (e.id)}
           <div class="row">
@@ -89,7 +90,7 @@
             <span class="amount" class:neg={e.amount < 0}>{e.amount > 0 ? '+' : ''}{e.amount}</span>
           </div>
         {:else}
-          <p class="empty">Tu pojawią się zdobyte punkty.</p>
+          <p class="empty">{t('child_points.history_empty')}</p>
         {/each}
       </div>
     </section>

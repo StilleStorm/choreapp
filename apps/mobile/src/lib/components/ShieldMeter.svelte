@@ -1,11 +1,12 @@
 <script lang="ts">
   // "Tarcza": held shields (filled) out of the maximum, and progress to the next one.
   import type { StreakShieldsDto } from '@choreapp/shared';
+  import { t } from '../i18n.svelte.js';
   import Icon from './Icon.svelte';
 
   let { shields, size = 22 }: { shields: StreakShieldsDto; size?: number } = $props();
 
-  const label = $derived(`Tarcze: ${shields.held} z ${shields.max}`);
+  const label = $derived(t('shield_meter.aria', { held: shields.held, max: shields.max }));
 </script>
 
 <div class="shields">
@@ -16,9 +17,9 @@
   </span>
   <span class="next">
     {#if shields.held >= shields.max}
-      tarcze pełne
+      {t('shield_meter.full')}
     {:else}
-      do następnej tarczy: {shields.progress}/{shields.every} dni
+      {t('shield_meter.next', { progress: shields.progress, every: shields.every })}
     {/if}
   </span>
 </div>

@@ -5,6 +5,7 @@
   import { onMount, untrack } from 'svelte';
   import { goto } from '$app/navigation';
   import { page } from '$app/state';
+  import { t } from '#lib/i18n.svelte.js';
   import { installNativeHandlers } from '#lib/native.js';
   import BackNotice from '#lib/components/BackNotice.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
@@ -46,7 +47,7 @@
 </script>
 
 <svelte:head>
-  <title>Zadania</title>
+  <title>{t('app.name')}</title>
 </svelte:head>
 
 {#if session.ready && !swapTarget}

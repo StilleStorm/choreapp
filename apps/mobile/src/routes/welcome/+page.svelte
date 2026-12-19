@@ -2,6 +2,7 @@
   import Icon from '#lib/components/Icon.svelte';
   import ParentReturn from '#lib/components/ParentReturn.svelte';
   import { leaveIfSignedIn } from '#lib/guards.svelte.js';
+  import { t, tHtml } from '#lib/i18n.svelte.js';
   import { session } from '#lib/session.svelte.js';
 
   leaveIfSignedIn();
@@ -27,31 +28,31 @@
 
   <div class="body">
     <div class="title">
-      <h1>Zadania</h1>
-      <p class="tagline">rodzinne misje</p>
+      <h1>{t('app.name')}</h1>
+      <p class="tagline">{t('welcome.tagline')}</p>
     </div>
 
     {#if session.swapped}
       <!-- A parent's phone lent to a child whose session ended: only the way back to the parent. -->
       <section class="part">
-        <p class="lead">Konto dziecka na tym telefonie zostało wylogowane.</p>
+        <p class="lead">{t('welcome.swapped_logged_out')}</p>
         <ParentReturn prominent />
       </section>
     {:else}
     <section class="part">
-      <p class="lead"><b>Dla dzieci.</b> Odhaczaj swoje zadania, zbieraj punkty i&nbsp;naklejki.</p>
+      <p class="lead">{@html tHtml('welcome.kids_lead')}</p>
       <a class="btn kid-btn block" href="/join">
-        <Icon name="qr" size={24} /> Mam kod od rodzica
+        <Icon name="qr" size={24} /> {t('welcome.kid_button')}
       </a>
     </section>
 
     <section class="part">
-      <p class="lead"><b>Dla rodziców.</b> Ustalasz zadania i&nbsp;nagrody, a&nbsp;potem tylko zatwierdzasz.</p>
-      <a class="btn parent-btn block" href="/login">Zaloguj się jako rodzic</a>
+      <p class="lead">{@html tHtml('welcome.parents_lead')}</p>
+      <a class="btn parent-btn block" href="/login">{t('welcome.parent_login_button')}</a>
       <a class="btn ghost block second-parent" href="/join?as=parent">
-        <Icon name="qr" size={20} /> Drugi rodzic? Mam kod
+        <Icon name="qr" size={20} /> {t('welcome.second_parent_button')}
       </a>
-      <a class="btn ghost block new-family" href="/register">Załóż nową rodzinę</a>
+      <a class="btn ghost block new-family" href="/register">{t('welcome.new_family_button')}</a>
     </section>
     {/if}
   </div>
@@ -149,7 +150,8 @@
     font-size: 1rem;
     line-height: 1.35;
   }
-  .lead b {
+  /* The <b> comes from the dictionary text. */
+  .lead :global(b) {
     color: var(--brown);
   }
 

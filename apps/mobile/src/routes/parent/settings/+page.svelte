@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { SUPPORT_LABEL, SUPPORT_URL, showSupport } from '#lib/support.js';
+  import { showSupport, supportLabel, supportUrl } from '#lib/support.js';
   import type { FamilyDto, ItemDto, MemberDto, Role } from '@choreapp/shared';
   import { api } from '#lib/api.js';
   import { Busy } from '#lib/busy.svelte.js';
@@ -10,11 +10,12 @@
   import InviteSheet from '#lib/components/InviteSheet.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import ThemeAvatarGrid from '#lib/components/ThemeAvatarGrid.svelte';
-  import { deviceStatus, devices } from '#lib/format.js';
+  import { deviceStatus, devices, metaJoin } from '#lib/format.js';
+  import { intlTag, t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
-  import { ADULT_THEMES, NEUTRAL } from '#lib/themes/pickable.js';
+  import { ADULT_THEMES, NEUTRAL, themeTitle } from '#lib/themes/pickable.js';
   import { selfUpdates } from '#lib/update.svelte.js';
 
   /** Requests in flight, one per sheet/form (keys below); a second tap is ignored. */
@@ -187,21 +188,21 @@
   async function doSaveLogin() {
     loginError = '';
     if (loginKind === 'password' && newPassword.length < 8) {
-      loginError = 'Hasło musi mieć co najmniej 8 znaków.';
+      loginError = t('parent_settings.err_password_too_short');
       return;
     }
     if (loginKind === 'password' && newPassword !== newPassword2) {
-      loginError = 'Hasła nie są takie same.';
+      loginError = t('parent_settings.err_passwords_differ');
       return;
     }
     try {
       if (loginKind === 'email') {
         await api.post('/v1/me/email', { currentPassword, newEmail: newEmail.trim() });
         await session.refresh();
-        loginDone = 'E-mail został zmieniony.';
+        loginDone = t('parent_settings.email_changed');
       } else {
         await api.post('/v1/me/password', { currentPassword, newPassword });
-        loginDone = 'Hasło zostało zmienione. Inne telefony zostały wylogowane.';
+        loginDone = t('parent_settings.password_changed');
       }
     } catch (err) {
       loginError = errorMessage(err);
@@ -254,7 +255,7 @@
   let deletePassword = $state('');
   let deleteConfirmName = $state('');
   const deleteNameOk = $derived(
-    deleteMode !== 'family' || deleteConfirmName.trim().toLocaleLowerCase('pl') === (session.family?.name ?? '').trim().toLocaleLowerCase('pl'),
+    deleteMode !== 'family' || deleteConfirmName.trim().toLocaleLowerCase(intlTag()) === (session.family?.name ?? '').trim().toLocaleLowerCase(intlTag()),
   );
   let deleteError = $state('');
   function openDelete() {
@@ -322,7 +323,7 @@
     settingsError = '';
     // The same start and end means "no quiet hours" to the server.
     if (quietEnabled && quietFrom === quietTo) {
-      settingsError = 'Godziny ciszy muszą się zaczynać i kończyć o różnych godzinach.';
+      settingsError = t('parent_settings.err_quiet_hours_same');
       return;
     }
     try {
@@ -343,13 +344,13 @@
 <main class="screen">
   <header class="screen-header">
     <div>
-      <h1>Ustawienia</h1>
-      <p class="sub">Rodzina {session.family?.name}</p>
+      <h1>{t('parent_settings.title')}</h1>
+      <p class="sub">{t('parent_settings.family_subtitle', { family_name: session.family?.name ?? '' })}</p>
     </div>
   </header>
 
   <section class="section">
-    <h2 class="section-title">Dzieci</h2>
+    <h2 class="section-title">{t('parent_settings.section_children')}</h2>
     <div class="list">
       {#each session.children as m (m.id)}
         <button class="row member" onclick={() => openMember(m)}>
@@ -361,84 +362,84 @@
           <Icon name="chevron" size={20} />
         </button>
       {:else}
-        <p class="empty">Nie ma jeszcze dzieci.</p>
+        <p class="empty">{t('parent_settings.no_children')}</p>
       {/each}
     </div>
-    <button class="btn primary block" onclick={openAddChild}><Icon name="plus" /> Dodaj dziecko</button>
+    <button class="btn primary block" onclick={openAddChild}><Icon name="plus" /> {t('parent_settings.add_child')}</button>
   </section>
 
   <section class="section">
-    <h2 class="section-title">Rodzice i opiekunowie</h2>
+    <h2 class="section-title">{t('parent_settings.section_adults')}</h2>
     <div class="list">
       {#each session.parents as m (m.id)}
         <button class="row member" onclick={() => openMember(m)}>
           <Avatar name={m.name} url={m.avatarUrl} />
           <span class="grow">
-            <span class="title">{m.name}{m.id === session.me?.id ? ' (Ty)' : ''}</span>
-            <span class="meta">{m.id === session.family?.adminMemberId ? 'Administrator' : ''}{m.id === session.family?.adminMemberId && m.email ? ' · ' : ''}{m.email ?? ''}</span>
+            <span class="title">{m.id === session.me?.id ? t('parent_settings.you_suffix', { name: m.name }) : m.name}</span>
+            <span class="meta">{metaJoin([m.id === session.family?.adminMemberId && t('parent_settings.admin_label'), m.email])}</span>
           </span>
           <Icon name="chevron" size={20} />
         </button>
       {/each}
     </div>
-    <button class="btn block" onclick={() => openInvite('parent')}><Icon name="plus" /> Dodaj rodzica lub opiekuna</button>
+    <button class="btn block" onclick={() => openInvite('parent')}><Icon name="plus" /> {t('parent_settings.add_adult_button')}</button>
     {#if session.isAdmin && otherAdults.length > 0}
-      <button class="btn ghost block" onclick={openAdmin}><Icon name="key" /> Przekaż rolę administratora</button>
+      <button class="btn ghost block" onclick={openAdmin}><Icon name="key" /> {t('parent_settings.transfer_admin')}</button>
     {/if}
   </section>
 
   {#if session.isAdmin}
     <form class="section" onsubmit={saveSettings}>
-      <h2 class="section-title">Rodzina i powiadomienia</h2>
+      <h2 class="section-title">{t('parent_settings.section_family')}</h2>
       <div class="card stack">
         <label class="field">
-          <span>Nazwa rodziny</span>
+          <span>{t('parent_settings.family_name_label')}</span>
           <input type="text" bind:value={familyName} maxlength="40" required />
         </label>
         <label class="field">
-          <span>Codzienne przypomnienie o zadaniach</span>
+          <span>{t('parent_settings.reminder_label')}</span>
           <input type="time" bind:value={reminderTime} required />
-          <span class="hint">Dzieci z niezrobionymi zadaniami dostaną jedno przypomnienie dziennie.</span>
+          <span class="hint">{t('parent_settings.reminder_hint')}</span>
         </label>
         <label class="inline">
           <input type="checkbox" bind:checked={quietEnabled} />
-          <span>Godziny ciszy</span>
+          <span>{t('parent_settings.quiet_hours_label')}</span>
         </label>
         {#if quietEnabled}
           <div class="inline times">
-            <label class="field"><span>Od</span><input type="time" bind:value={quietFrom} required /></label>
-            <label class="field"><span>Do</span><input type="time" bind:value={quietTo} required /></label>
+            <label class="field"><span>{t('parent_settings.quiet_from_label')}</span><input type="time" bind:value={quietFrom} required /></label>
+            <label class="field"><span>{t('parent_settings.quiet_to_label')}</span><input type="time" bind:value={quietTo} required /></label>
           </div>
-          <span class="hint muted small">W tych godzinach nikt nie dostaje powiadomień. Wstrzymane przyjdą rano jako jedno zbiorcze.</span>
+          <span class="hint muted small">{t('parent_settings.quiet_hours_hint')}</span>
         {/if}
         {#if settingsError}<div class="error-box">{settingsError}</div>{/if}
-        <button class="btn primary" use:pending={busy.is('settings')}>{saved ? 'Zapisano ✓' : 'Zapisz'}</button>
+        <button class="btn primary" use:pending={busy.is('settings')}>{saved ? t('parent_settings.saved_button') : t('parent_settings.save_button')}</button>
       </div>
     </form>
   {/if}
 
   <section class="section">
-    <h2 class="section-title">Konto</h2>
+    <h2 class="section-title">{t('parent_settings.section_account')}</h2>
     <div class="list">
       <button class="row member" onclick={() => openLogin('email')}>
         <Icon name="edit" />
         <span class="grow">
-          <span class="title">Zmień e-mail</span>
+          <span class="title">{t('parent_settings.change_email')}</span>
           {#if session.me?.email}<span class="meta">{session.me.email}</span>{/if}
         </span>
         <Icon name="chevron" size={20} />
       </button>
       <button class="row member" onclick={() => openLogin('password')}>
         <Icon name="key" />
-        <span class="grow title">Zmień hasło</span>
+        <span class="grow title">{t('parent_settings.change_password')}</span>
         <Icon name="chevron" size={20} />
       </button>
       {#if session.children.length > 0}
         <button class="row member" onclick={openSwap}>
           <Icon name="phone" />
           <span class="grow">
-            <span class="title">Przełącz na konto dziecka</span>
-            <span class="meta">Dla dziecka bez własnego telefonu</span>
+            <span class="title">{t('parent_settings.switch_to_child')}</span>
+            <span class="meta">{t('parent_settings.switch_to_child_sub')}</span>
           </span>
           <Icon name="chevron" size={20} />
         </button>
@@ -446,28 +447,28 @@
       <a class="row member" href="/parent/settings/theme">
         <Icon name="palette" />
         <span class="grow">
-          <span class="title">Wygląd aplikacji</span>
-          <span class="meta">{ADULT_THEMES.find((t) => t.id === session.me?.theme)?.title ?? NEUTRAL.title}</span>
+          <span class="title">{t('parent_settings.app_look')}</span>
+          <span class="meta">{themeTitle(ADULT_THEMES.find((x) => x.id === session.me?.theme)?.id ?? NEUTRAL.id)}</span>
         </span>
         <Icon name="chevron" size={20} />
       </a>
       {#if selfUpdates}
         <a class="row member" href="/update">
           <Icon name="download" />
-          <span class="grow title">Wersja aplikacji</span>
+          <span class="grow title">{t('parent_settings.app_version')}</span>
           <Icon name="chevron" size={20} />
         </a>
       {/if}
       {#if showSupport}
-        <a class="row member" href={SUPPORT_URL} target="_blank" rel="noopener">
+        <a class="row member" href={supportUrl()} target="_blank" rel="noopener">
           <Icon name="heart" />
-          <span class="grow title">{SUPPORT_LABEL}<span class="muted small support-sub">Aplikacja jest darmowa i bez reklam</span></span>
+          <span class="grow title">{supportLabel()}<span class="muted small support-sub">{t('parent_settings.support_sub')}</span></span>
           <Icon name="chevron" size={20} />
         </a>
       {/if}
       <a class="row member" href="/about">
         <Icon name="info" />
-        <span class="grow title">O aplikacji</span>
+        <span class="grow title">{t('parent_settings.about')}</span>
         <Icon name="chevron" size={20} />
       </a>
     </div>
@@ -478,7 +479,7 @@
     <div class="list">
       <button class="row member" onclick={() => (logoutOpen = true)}>
         <Icon name="logout" />
-        <span class="grow title">Wyloguj się</span>
+        <span class="grow title">{t('parent_settings.logout')}</span>
       </button>
     </div>
   </section>
@@ -488,7 +489,7 @@
     <div class="list">
       <button class="row member danger-text" onclick={() => openDelete()}>
         <Icon name="trash" />
-        <span class="grow title">{session.isAdmin ? 'Usuń rodzinę' : 'Usuń konto'}</span>
+        <span class="grow title">{session.isAdmin ? t('parent_settings.delete_family') : t('parent_settings.delete_account')}</span>
       </button>
     </div>
   </section>
@@ -502,23 +503,23 @@
   addDevice={inviteAddDevice}
 />
 
-<Sheet bind:open={addChildOpen} title="Dodaj dziecko">
+<Sheet bind:open={addChildOpen} title={t('parent_settings.add_child')}>
   {#if addChildStep === 'choose'}
-    <p class="muted small">Czy dziecko ma swój telefon albo tablet?</p>
+    <p class="muted small">{t('parent_settings.add_child_question')}</p>
     <div class="list">
       <button class="row member" onclick={() => openInvite('child')}>
         <Icon name="qr" />
         <span class="grow">
-          <span class="title">Ma swój telefon</span>
-          <span class="meta">Połączysz go kodem QR albo 6 cyframi</span>
+          <span class="title">{t('parent_settings.has_phone')}</span>
+          <span class="meta">{t('parent_settings.has_phone_sub')}</span>
         </span>
         <Icon name="chevron" size={20} />
       </button>
       <button class="row member" onclick={() => (addChildStep = 'name')}>
         <Icon name="user" />
         <span class="grow">
-          <span class="title">Nie ma telefonu</span>
-          <span class="meta">Będzie korzystać z Twojego telefonu</span>
+          <span class="title">{t('parent_settings.no_phone')}</span>
+          <span class="meta">{t('parent_settings.no_phone_sub')}</span>
         </span>
         <Icon name="chevron" size={20} />
       </button>
@@ -526,28 +527,28 @@
   {:else if addChildStep === 'name'}
     <form class="stack" onsubmit={createChild}>
       <label class="field">
-        <span>Jak nazywać dziecko?</span>
+        <span>{t('parent_settings.child_name_label')}</span>
         <input type="text" bind:value={newChildName} required maxlength="40" autocomplete="off" />
-        <span class="hint muted small">Może być pseudonim. Nie wpisuj nazwiska.</span>
+        <span class="hint muted small">{t('parent_settings.nickname_hint')}</span>
       </label>
-      <p class="muted small">Dziecko będzie korzystać z aplikacji na Twoim telefonie („Przełącz na konto dziecka”). Telefon możesz dodać później w jego profilu.</p>
+      <p class="muted small">{t('parent_settings.add_child_no_phone_info')}</p>
       {#if addChildError}<div class="error-box" role="alert">{addChildError}</div>{/if}
       <div class="inline">
-        <button type="button" class="btn grow" onclick={() => (addChildStep = 'choose')}>Wstecz</button>
-        <button class="btn primary grow" use:pending={{ busy: busy.is('addChild'), disabled: !newChildName.trim() }}>Dodaj</button>
+        <button type="button" class="btn grow" onclick={() => (addChildStep = 'choose')}>{t('parent_settings.back_button')}</button>
+        <button class="btn primary grow" use:pending={{ busy: busy.is('addChild'), disabled: !newChildName.trim() }}>{t('parent_settings.add_button')}</button>
       </div>
     </form>
   {:else if newChild}
     <div class="created">
       <Avatar name={newChild.name} url={newChild.avatarUrl} size={72} />
-      <p><strong>{newChild.name}</strong> jest w rodzinie.</p>
-      <p class="muted small">{deviceStatus(0)}. Przełącz telefon na konto dziecka, żeby mogło zobaczyć swoje zadania.</p>
+      <p>{t('parent_settings.child_added', { name: newChild.name })}</p>
+      <p class="muted small">{t('parent_settings.child_added_hint', { device_status: deviceStatus(0) })}</p>
     </div>
     {#if addChildError}<div class="error-box" role="alert">{addChildError}</div>{/if}
     <button class="btn primary block" onclick={swapToNewChild} use:pending={busy.is('addChild')}>
-      <Icon name="phone" /> Przełącz teraz
+      <Icon name="phone" /> {t('parent_settings.switch_now_button')}
     </button>
-    <button class="btn block" onclick={() => (addChildOpen = false)}>Zamknij</button>
+    <button class="btn block" onclick={() => (addChildOpen = false)}>{t('parent_settings.close_button')}</button>
   {/if}
 </Sheet>
 
@@ -556,43 +557,43 @@
     {#if isMe && selected.role === 'parent'}
       <!-- Photos are for adults only; children use avatars (Google Play Families policy). -->
       <AvatarPicker name={editName || selected.name} currentUrl={selected.avatarUrl} bind:blob={avatarBlob} />
-      <div class="center"><button type="button" class="btn ghost small" onclick={openAvatars}><Icon name="user" size={18} /> Albo wybierz awatar</button></div>
+      <div class="center"><button type="button" class="btn ghost small" onclick={openAvatars}><Icon name="user" size={18} /> {t('parent_settings.choose_avatar_button')}</button></div>
     {/if}
     {#if canEdit}
       <label class="field">
-        <span>{selected.role === 'child' ? 'Nazwa' : 'Imię'}</span>
+        <span>{selected.role === 'child' ? t('parent_settings.name_label_child') : t('parent_settings.name_label_adult')}</span>
         <input type="text" bind:value={editName} maxlength="40" autocomplete="off" />
-        {#if selected.role === 'child'}<span class="hint muted small">Może być pseudonim. Nie wpisuj nazwiska.</span>{/if}
+        {#if selected.role === 'child'}<span class="hint muted small">{t('parent_settings.nickname_hint')}</span>{/if}
       </label>
-      <button class="btn primary block" onclick={saveMember} use:pending={busy.is('member')}>Zapisz</button>
+      <button class="btn primary block" onclick={saveMember} use:pending={busy.is('member')}>{t('parent_settings.save_button')}</button>
     {:else}
-      <p class="hint muted small">Profile innych dorosłych zmienia administrator rodziny.</p>
+      <p class="hint muted small">{t('parent_settings.others_edit_by_admin')}</p>
     {/if}
     {#if memberError}<div class="error-box">{memberError}</div>{/if}
 
     {#if selected.role === 'child'}
       <p class="device-status"><Icon name="phone" size={18} /> {deviceStatus(deviceCount(selected))}</p>
       <button class="btn block" onclick={() => openInvite('child', selected, true)}>
-        <Icon name="plus" /> Dodaj kolejne urządzenie
+        <Icon name="plus" /> {t('parent_settings.add_device_button')}
       </button>
-      <p class="hint muted small">Telefon albo tablet. Pozostałe urządzenia dziecka zostaną zalogowane.</p>
+      <p class="hint muted small">{t('parent_settings.add_device_hint')}</p>
       {#if confirmMove}
         <div class="error-box" role="alert">
-          Wszystkie pozostałe urządzenia {selected.name} zostaną wylogowane (teraz: {devices(deviceCount(selected))}). Punkty, naklejki i zadania zostają.
+          {t('parent_settings.move_confirm', { name: selected.name, devices: devices(deviceCount(selected)) })}
         </div>
         <div class="inline">
-          <button class="btn grow" onclick={() => (confirmMove = false)}>Anuluj</button>
-          <button class="btn primary grow" onclick={moveToNewPhone}>Przenieś</button>
+          <button class="btn grow" onclick={() => (confirmMove = false)}>{t('parent_settings.cancel_button')}</button>
+          <button class="btn primary grow" onclick={moveToNewPhone}>{t('parent_settings.move_button')}</button>
         </div>
       {:else}
         <button class="btn block" onclick={moveToNewPhone}>
-          <Icon name="phone" /> Przenieś na nowy telefon
+          <Icon name="phone" /> {t('parent_settings.move_to_new_phone')}
         </button>
-        <p class="hint muted small">Dziecko zachowa punkty, naklejki i historię. Wszystkie inne urządzenia zostaną wylogowane.</p>
+        <p class="hint muted small">{t('parent_settings.move_hint')}</p>
       {/if}
     {:else if !isMe && session.isAdmin}
       <button class="btn block" onclick={() => openInvite('parent', selected)}>
-        <Icon name="key" /> Kod do zmiany hasła
+        <Icon name="key" /> {t('parent_settings.password_reset_code')}
       </button>
     {/if}
 
@@ -600,28 +601,27 @@
       {#if confirmRemove}
         <div class="error-box">
           {#if selected.role === 'child'}
-            Profil {selected.name} zostanie usunięty razem z punktami, naklejkami, historią zadań i zdjęciem. Wszystkie urządzenia zostaną wylogowane. Tego nie da się cofnąć.
+            {t('parent_settings.remove_child_confirm', { name: selected.name })}
           {:else}
-            Konto {selected.name} zostanie usunięte (e-mail, hasło, zdjęcie), a telefon wylogowany. Założone przez tę osobę zadania przejdą na Ciebie.
+            {t('parent_settings.remove_adult_confirm', { name: selected.name })}
           {/if}
         </div>
         <div class="inline">
-          <button class="btn grow" onclick={() => (confirmRemove = false)}>Anuluj</button>
-          <button class="btn danger grow" onclick={removeMember} use:pending={busy.is('member')}>Usuń z rodziny</button>
+          <button class="btn grow" onclick={() => (confirmRemove = false)}>{t('parent_settings.cancel_button')}</button>
+          <button class="btn danger grow" onclick={removeMember} use:pending={busy.is('member')}>{t('parent_settings.remove_from_family')}</button>
         </div>
       {:else}
         <button class="btn ghost block danger-text" onclick={() => (confirmRemove = true)}>
-          <Icon name="trash" size={20} /> Usuń z rodziny
+          <Icon name="trash" size={20} /> {t('parent_settings.remove_from_family')}
         </button>
       {/if}
     {/if}
   {/if}
 </Sheet>
 
-<Sheet bind:open={swapOpen} title="Przełącz na konto dziecka">
+<Sheet bind:open={swapOpen} title={t('parent_settings.switch_to_child')}>
   <p class="muted small">
-    Dziecko korzysta z aplikacji na Twoim telefonie i widzi tylko swoje ekrany. Twoje konto pozostaje zalogowane. Aby wrócić, wybierz w profilu
-    dziecka „Wróć do rodzica” i odblokuj telefon (odcisk palca, twarz, PIN albo wzór) lub podaj swoje hasło.
+    {t('parent_settings.switch_info')}
   </p>
   <div class="list">
     {#each session.children as m (m.id)}
@@ -635,127 +635,123 @@
   {#if swapError}<div class="error-box" role="alert">{swapError}</div>{/if}
 </Sheet>
 
-<Sheet bind:open={avatarsOpen} title="Awatar">
+<Sheet bind:open={avatarsOpen} title={t('parent_settings.avatar_sheet_title')}>
   {#if avatarsError}<div class="error-box">{avatarsError}</div>{/if}
   {#if session.me}
     <ThemeAvatarGrid avatars={themeAvatars} theme={session.me.theme} selectedId={session.me.avatarItemId} onpick={(a) => wearAvatar(a.id)}>
       {#if session.me.avatarItemId}
-        <button class="btn block" onclick={() => wearAvatar(null)} use:pending={busy.is('wear')}>Bez awatara (zdjęcie albo inicjały)</button>
+        <button class="btn block" onclick={() => wearAvatar(null)} use:pending={busy.is('wear')}>{t('parent_settings.no_avatar_button')}</button>
       {/if}
     </ThemeAvatarGrid>
     {#if !themeAvatars.length && !avatarsError}<BusyDuck />{/if}
   {/if}
 </Sheet>
 
-<Sheet bind:open={loginOpen} title={loginKind === 'email' ? 'Zmień e-mail' : 'Zmień hasło'}>
+<Sheet bind:open={loginOpen} title={loginKind === 'email' ? t('parent_settings.change_email') : t('parent_settings.change_password')}>
   {#if loginDone}
     <p>{loginDone}</p>
-    <button class="btn primary block" onclick={() => (loginOpen = false)}>Zamknij</button>
+    <button class="btn primary block" onclick={() => (loginOpen = false)}>{t('parent_settings.close_button')}</button>
   {:else}
     <form class="stack" onsubmit={saveLogin}>
       {#if loginKind === 'email'}
         <label class="field">
-          <span>Nowy e-mail</span>
+          <span>{t('parent_settings.new_email_label')}</span>
           <input type="email" bind:value={newEmail} required autocomplete="email" />
         </label>
       {:else}
         <label class="field">
-          <span>Nowe hasło</span>
+          <span>{t('parent_settings.new_password_label')}</span>
           <input type="password" bind:value={newPassword} required minlength="8" autocomplete="new-password" />
-          <span class="hint">Co najmniej 8 znaków. Inne telefony zostaną wylogowane.</span>
+          <span class="hint">{t('parent_settings.new_password_hint')}</span>
         </label>
         <label class="field">
-          <span>Powtórz nowe hasło</span>
+          <span>{t('parent_settings.repeat_password_label')}</span>
           <input type="password" bind:value={newPassword2} required minlength="8" autocomplete="new-password" />
         </label>
       {/if}
       <label class="field">
-        <span>Obecne hasło</span>
+        <span>{t('parent_settings.current_password_label')}</span>
         <input type="password" bind:value={currentPassword} required autocomplete="current-password" />
       </label>
       {#if loginError}<div class="error-box" role="alert">{loginError}</div>{/if}
-      <button class="btn primary block" use:pending={busy.is('login')}>Zapisz</button>
+      <button class="btn primary block" use:pending={busy.is('login')}>{t('parent_settings.save_button')}</button>
     </form>
   {/if}
 </Sheet>
 
-<Sheet bind:open={adminOpen} title="Przekaż rolę administratora">
+<Sheet bind:open={adminOpen} title={t('parent_settings.transfer_admin')}>
   <form class="stack" onsubmit={transferAdmin}>
     <label class="field">
-      <span>Nowy administrator</span>
+      <span>{t('parent_settings.new_admin_label')}</span>
       <select bind:value={adminTarget} required>
-        {#each otherAdults as m (m.id)}<option value={m.id}>{m.name}{m.email ? ` (${m.email})` : ''}</option>{/each}
+        {#each otherAdults as m (m.id)}<option value={m.id}>{m.email ? t('parent_settings.admin_option', { name: m.name, email: m.email }) : m.name}</option>{/each}
       </select>
     </label>
     <div class="error-box">
-      {session.member(adminTarget)?.name ?? 'Ta osoba'} będzie zmieniać ustawienia rodziny, zarządzać dorosłymi i usuwać członków.
-      Ty zostaniesz zwykłym rodzicem i nie cofniesz tego sam.
+      {t('parent_settings.transfer_admin_warning', { name: session.member(adminTarget)?.name ?? t('parent_settings.this_person') })}
     </div>
     <label class="field">
-      <span>Twoje hasło</span>
+      <span>{t('parent_settings.your_password_label')}</span>
       <input type="password" bind:value={adminPassword} required autocomplete="current-password" />
     </label>
     {#if adminError}<div class="error-box" role="alert">{adminError}</div>{/if}
     <div class="inline">
-      <button type="button" class="btn grow" onclick={() => (adminOpen = false)}>Anuluj</button>
+      <button type="button" class="btn grow" onclick={() => (adminOpen = false)}>{t('parent_settings.cancel_button')}</button>
       <button class="btn primary grow" use:pending={{ busy: busy.is('admin'), disabled: !adminPassword || !adminTarget }}>
-        Przekaż rolę
+        {t('parent_settings.transfer_admin_button')}
       </button>
     </div>
   </form>
 </Sheet>
 
-<Sheet bind:open={logoutOpen} title="Wylogować się?">
+<Sheet bind:open={logoutOpen} title={t('parent_settings.logout_sheet_title')}>
   <div class="stack">
-    <p class="muted">Żeby wrócić, zalogujesz się ponownie e-mailem i hasłem. Zadania, punkty i nagrody zostają bez zmian.</p>
+    <p class="muted">{t('parent_settings.logout_info')}</p>
     <div class="inline">
-      <button type="button" class="btn grow" onclick={() => (logoutOpen = false)}>Anuluj</button>
+      <button type="button" class="btn grow" onclick={() => (logoutOpen = false)}>{t('parent_settings.cancel_button')}</button>
       <button type="button" class="btn danger grow" use:pending={busy.is('logout')} onclick={logout}>
-        Wyloguj się
+        {t('parent_settings.logout')}
       </button>
     </div>
   </div>
 </Sheet>
 
-<Sheet bind:open={deleteOpen} title={deleteMode === 'family' ? 'Usuń całą rodzinę' : 'Usuń konto'}>
+<Sheet bind:open={deleteOpen} title={deleteMode === 'family' ? t('parent_settings.delete_family_sheet_title') : t('parent_settings.delete_account')}>
   <form class="stack" onsubmit={deleteAccount}>
     <div class="error-box">
       {#if deleteMode === 'family'}
-        Usuniesz rodzinę {session.family?.name} i wszystko, co w niej jest: profile dzieci, zadania, punkty, naklejki, nagrody, własne
-        paczki i zdjęcia, a także konta wszystkich dorosłych. <strong>Twoje konto też zostanie usunięte</strong> i nie zalogujesz się już
-        tym e-mailem. Wszystkie telefony zostaną wylogowane.
+        {@html tHtml('parent_settings.delete_family_warning', { family_name: session.family?.name ?? '' })}
       {:else}
-        Usuniesz swoje konto: e-mail, hasło, imię i zdjęcie. Rodzina i dzieci zostają, a założone przez Ciebie zadania przejdą na
-        administratora.
+        {t('parent_settings.delete_account_warning')}
       {/if}
-      <strong>Tego nie da się cofnąć.</strong>
+      <strong>{t('parent_settings.cannot_undo')}</strong>
     </div>
     {#if deleteMode === 'family' && otherAdults.length > 0}
-      <p class="muted small">Chcesz tylko odejść, a rodzinę zostawić? Najpierw przekaż rolę administratora innemu dorosłemu, potem usuń swoje konto.</p>
+      <p class="muted small">{t('parent_settings.leave_only_hint')}</p>
       <button
         type="button"
         class="btn ghost block"
         onclick={() => {
           deleteOpen = false;
           openAdmin();
-        }}><Icon name="key" /> Przekaż rolę administratora</button
+        }}><Icon name="key" /> {t('parent_settings.transfer_admin')}</button
       >
     {/if}
     {#if deleteMode === 'family'}
       <label class="field">
-        <span>Wpisz nazwę rodziny: {session.family?.name}</span>
+        <span>{t('parent_settings.type_family_name_label', { family_name: session.family?.name ?? '' })}</span>
         <input type="text" bind:value={deleteConfirmName} required autocomplete="off" />
       </label>
     {/if}
     <label class="field">
-      <span>Hasło</span>
+      <span>{t('parent_settings.password_label')}</span>
       <input type="password" bind:value={deletePassword} required autocomplete="current-password" />
     </label>
     {#if deleteError}<div class="error-box" role="alert">{deleteError}</div>{/if}
     <div class="inline">
-      <button type="button" class="btn grow" onclick={() => (deleteOpen = false)}>Anuluj</button>
+      <button type="button" class="btn grow" onclick={() => (deleteOpen = false)}>{t('parent_settings.cancel_button')}</button>
       <button class="btn danger grow" use:pending={{ busy: busy.is('delete'), disabled: !deletePassword || !deleteNameOk }}>
-        {deleteMode === 'family' ? 'Usuń rodzinę' : 'Usuń konto'}
+        {deleteMode === 'family' ? t('parent_settings.delete_family') : t('parent_settings.delete_account')}
       </button>
     </div>
   </form>

@@ -5,17 +5,19 @@
    * after `delay` ms, so fast loads don't flash; `inline` is a small duck
    * inside a row. Screen readers get "Chwileczkę…" straight away.
    */
+  import { t } from '../i18n.svelte.js';
+
   let { delay = 300, size = 64, inline = false }: { delay?: number; size?: number; inline?: boolean } = $props();
 
   let shown = $state(false);
   $effect(() => {
-    const t = setTimeout(() => (shown = true), delay);
-    return () => clearTimeout(t);
+    const timer = setTimeout(() => (shown = true), delay);
+    return () => clearTimeout(timer);
   });
 </script>
 
 <span class={inline ? 'busy-inline' : 'busy-wait'} role="status" aria-busy="true">
-  <span class="sr-only">Chwileczkę…</span>
+  <span class="sr-only">{t('busy_duck.loading_sr')}</span>
   {#if shown}
     <img
       class="busy-duck"

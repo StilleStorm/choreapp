@@ -10,10 +10,13 @@
   import Icon from '#lib/components/Icon.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import TemplateForm from '#lib/components/TemplateForm.svelte';
+  import { nameList } from '#lib/format.js';
+  import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
+  import { recurrenceText } from '#lib/recurrence.js';
   import { session } from '#lib/session.svelte.js';
-  import { nameList, templateBadge } from '#lib/templates.js';
+  import { templateBadge } from '#lib/templates.js';
 
   /**
    * A menu entry: "Zleć", its active series (change or stop each from
@@ -33,7 +36,7 @@
   function load() {
     api
       .get<TemplateDto>(`/v1/templates/${page.params.id}`)
-      .then((t) => (tpl = t))
+      .then((loaded) => (tpl = loaded))
       .catch((e) => (error = errorMessage(e)));
   }
   $effect(load);
@@ -82,7 +85,7 @@
 </script>
 
 <main class="screen">
-  <BackHeader title={tpl?.title ?? 'Zadanie'} back="/parent/tasks" />
+  <BackHeader title={tpl?.title ?? t('parent_task.fallback_title')} back="/parent/tasks" />
   {#if error}<div class="error-box">{error}</div>{/if}
 
   {#if tpl}
@@ -91,18 +94,22 @@
       <div class="grow">
         <p class="title">{tpl.title}</p>
         <p class="muted small">
-          {tpl.recurrenceText} · {tpl.points} pkt{tpl.dueTime ? ` · do ${tpl.dueTime}` : ''}
+          {t('parent_task.head_meta', {
+            recurrence: recurrenceText(tpl.recurrence),
+            points: tpl.points,
+            due: tpl.dueTime ? t('parent_task.due_suffix', { time: tpl.dueTime }) : '',
+          })}
         </p>
         <p class="muted small">{templateBadge(tpl, (id) => session.member(id)?.name, session.today)}</p>
       </div>
     </div>
     {#if tpl.description}<p>{tpl.description}</p>{/if}
 
-    <a class="btn primary block" href="/parent/tasks/{tpl.id}/assign"><Icon name="plus" size={20} /> Zleć</a>
+    <a class="btn primary block" href="/parent/tasks/{tpl.id}/assign"><Icon name="plus" size={20} /> {t('parent_task.assign_button')}</a>
 
     {#if tpl.activeSeries.length > 0}
       <section class="section">
-        <h2 class="section-title">Aktywne serie</h2>
+        <h2 class="section-title">{t('parent_task.active_series_heading')}</h2>
         <div class="stack">
           {#each tpl.activeSeries as s (s.id)}
             <div class="card stack series">
@@ -114,20 +121,26 @@
                   {/each}
                 </span>
                 <span class="grow">
-                  <span class="title">{names(s.assignees)}</span>
-                  <span class="muted small">{s.recurrenceText}{s.dueTime ? ` · do ${s.dueTime}` : ''} · {s.points} pkt</span>
+                  <span class="title">{t('parent_task.series_assignees', { names: names(s.assignees) })}</span>
+                  <span class="muted small">
+                    {t('parent_task.series_meta', {
+                      recurrence: recurrenceText(s.recurrence),
+                      due: s.dueTime ? t('parent_task.due_suffix', { time: s.dueTime }) : '',
+                      points: s.points,
+                    })}
+                  </span>
                 </span>
               </div>
               {#if stopping === s.id}
-                <p>Zatrzymać tę serię od jutra? Dzisiejsze i wcześniejsze zadania zostają.</p>
+                <p>{t('parent_task.stop_series_confirm')}</p>
                 <div class="inline">
-                  <button class="btn small grow" onclick={() => (stopping = null)}>Anuluj</button>
-                  <button class="btn small danger grow" use:pending={busy.on} onclick={() => stop(s)}>Zatrzymaj</button>
+                  <button class="btn small grow" onclick={() => (stopping = null)}>{t('parent_task.cancel_button')}</button>
+                  <button class="btn small danger grow" use:pending={busy.on} onclick={() => stop(s)}>{t('parent_task.stop_button')}</button>
                 </div>
               {:else}
                 <div class="inline">
-                  <a class="btn small grow" href="/parent/tasks/edit/{s.id}?back={encodeURIComponent(`/parent/tasks/${tpl.id}`)}"><Icon name="edit" size={18} /> Zmień</a>
-                  <button class="btn small grow" onclick={() => (stopping = s.id)}>Zatrzymaj</button>
+                  <a class="btn small grow" href="/parent/tasks/edit/{s.id}?back={encodeURIComponent(`/parent/tasks/${tpl.id}`)}"><Icon name="edit" size={18} /> {t('parent_task.change_series_button')}</a>
+                  <button class="btn small grow" onclick={() => (stopping = s.id)}>{t('parent_task.stop_button')}</button>
                 </div>
               {/if}
             </div>
@@ -139,17 +152,17 @@
     <section class="section">
       {#if pendingEdit}
         <div class="card stack">
-          <p>Zmienić też aktywne serie od jutra?</p>
-          <p class="muted small">Zmienią się tylko poprawione pola. Dzisiejsze zadania zostają bez zmian.</p>
-          <button class="btn primary block" use:pending={busy.on} onclick={() => pendingEdit && saveEdit(pendingEdit, true)}>Tak, od jutra</button>
-          <button class="btn block" disabled={busy.on} onclick={() => pendingEdit && saveEdit(pendingEdit, false)}>Tylko szablon</button>
-          <button class="btn ghost block" disabled={busy.on} onclick={() => (pendingEdit = null)}>Anuluj</button>
+          <p>{t('parent_task.apply_to_series_question')}</p>
+          <p class="muted small">{t('parent_task.apply_to_series_hint')}</p>
+          <button class="btn primary block" use:pending={busy.on} onclick={() => pendingEdit && saveEdit(pendingEdit, true)}>{t('parent_task.apply_yes_button')}</button>
+          <button class="btn block" disabled={busy.on} onclick={() => pendingEdit && saveEdit(pendingEdit, false)}>{t('parent_task.apply_template_only_button')}</button>
+          <button class="btn ghost block" disabled={busy.on} onclick={() => (pendingEdit = null)}>{t('parent_task.cancel_button')}</button>
         </div>
       {:else if editing}
-        <h2 class="section-title">Edytuj szablon</h2>
-        <TemplateForm initial={tpl} submitLabel="Zapisz szablon" altLabel="Anuluj" busy={busy.on} onsubmit={(input, cancel) => (cancel ? (editing = false) : onEdit(input))} />
+        <h2 class="section-title">{t('parent_task.edit_template')}</h2>
+        <TemplateForm initial={tpl} submitLabel={t('parent_task.save_template_button')} altLabel={t('parent_task.cancel_button')} busy={busy.on} onsubmit={(input, cancel) => (cancel ? (editing = false) : onEdit(input))} />
       {:else}
-        <button class="btn block" onclick={() => (editing = true)}><Icon name="edit" size={20} /> Edytuj szablon</button>
+        <button class="btn block" onclick={() => (editing = true)}><Icon name="edit" size={20} /> {t('parent_task.edit_template')}</button>
       {/if}
     </section>
 
@@ -158,19 +171,20 @@
         {#if confirmDelete}
           <div class="card stack">
             {#if tpl.activeSeries.length > 0}
-              <p>Zakończyć też serie od jutra?</p>
-              <p class="muted small">Zadanie zniknie z menu. Dzisiejsze i zrobione zadania zostają.</p>
-              <button class="btn danger block" use:pending={busy.on} onclick={() => remove(true)}>Tak, zakończ serie</button>
-              <button class="btn block" disabled={busy.on} onclick={() => remove(false)}>Nie, tylko usuń z menu</button>
+              <p>{t('parent_task.end_series_too_question')}</p>
+              <p class="muted small">{t('parent_task.end_series_too_hint')}</p>
+              <button class="btn danger block" use:pending={busy.on} onclick={() => remove(true)}>{t('parent_task.end_series_yes_button')}</button>
+              <button class="btn block" disabled={busy.on} onclick={() => remove(false)}>{t('parent_task.remove_only_button')}</button>
             {:else}
-              <p>Usunąć z menu? Zlecone zadania zostaną u dzieci.</p>
-              <button class="btn danger block" use:pending={busy.on} onclick={() => remove(false)}>Usuń z menu</button>
+              <p>{t('parent_task.remove_confirm')}</p>
+              <button class="btn danger block" use:pending={busy.on} onclick={() => remove(false)}>{t('parent_task.remove_button')}</button>
             {/if}
-            <button class="btn ghost block" disabled={busy.on} onclick={() => (confirmDelete = false)}>Anuluj</button>
+            <button class="btn ghost block" disabled={busy.on} onclick={() => (confirmDelete = false)}>{t('parent_task.cancel_button')}</button>
           </div>
         {:else}
           <button class="btn ghost block danger-text" onclick={() => (confirmDelete = true)}>
-            <Icon name="trash" size={20} /> Usuń z menu
+            <Icon name="trash" size={20} />
+            {t('parent_task.remove_button')}
           </button>
         {/if}
       </section>

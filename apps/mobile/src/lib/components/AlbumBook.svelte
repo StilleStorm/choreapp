@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../i18n.svelte.js';
   import type { AlbumDto } from '@choreapp/shared';
   import { coverItem, percent, titleFit } from '#lib/album.js';
 
@@ -24,7 +25,8 @@
   class:done
   class:lean
   href="/child/album/{encodeURIComponent(album.name)}"
-  aria-label="{label}{album.name}: {album.owned} z {album.total}{fresh ? ', nowe naklejki' : ''}"
+  aria-label={t('album_book.aria_label', { label, album: album.name, owned: album.owned, total: album.total }) +
+    (fresh ? t('album_book.aria_new_suffix') : '')}
 >
   <span class="ribbon" aria-hidden="true">{album.owned}/{album.total}</span>
   <span class="art" aria-hidden="true">
@@ -36,7 +38,7 @@
   </span>
   <span class="title {titleFit(album.name)}" aria-hidden="true">{album.name}</span>
   <span class="bar" aria-hidden="true"><span style:width="{percent(album.owned, album.total)}%"></span></span>
-  {#if fresh}<span class="new-badge" aria-hidden="true">Nowe!</span>{/if}
+  {#if fresh}<span class="new-badge" aria-hidden="true">{t('album_book.new_badge')}</span>{/if}
 </a>
 
 <style>

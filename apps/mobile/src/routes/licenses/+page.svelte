@@ -2,6 +2,7 @@
   import type { LicenseDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
 
@@ -16,18 +17,14 @@
 </script>
 
 <main class="screen no-tabs">
-  <BackHeader title="Licencje grafik" back="/about" />
-  <p class="muted small">
-    Wszystkie grafiki w aplikacji pochodzą ze źródeł, które pozwalają ich używać, albo są naszymi własnymi grafikami. Część
-    naklejek, awatarów i ramek to oryginalne ilustracje wygenerowane z pomocą AI dla Stille Storm Studio: nie przedstawiają postaci
-    ani znaków z istniejących bajek, gier czy filmów. Oto skąd są:
-  </p>
+  <BackHeader title={t('licenses.title')} back="/about" />
+  <p class="muted small">{t('licenses.intro')}</p>
   {#if error}<div class="error-box">{error}</div>{/if}
   <div class="list">
     {#each list as l (l.pack)}
       <div class="row lic">
         <strong>{l.pack}</strong>
-        <span class="small">Licencja: {l.license === 'private' ? 'prywatna (własne grafiki)' : l.license}</span>
+        <span class="small">{t('licenses.license_line', { license: l.license === 'private' ? t('licenses.private') : l.license })}</span>
         {#if l.attribution}<span class="small muted">{l.attribution}</span>{/if}
         {#if session.isParent && l.source.startsWith('http')}<a class="small" href={l.source} target="_blank" rel="noopener">{l.source}</a>{:else}<span class="small muted">{l.source}</span>{/if}
       </div>

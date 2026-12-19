@@ -1,10 +1,11 @@
 <script lang="ts">
-  import { REWARD_ICON_GROUPS, REWARD_ICONS, TASK_ICON_GROUPS, TASK_ICONS } from '../taskIcons.js';
+  import { t } from '../i18n.svelte.js';
+  import { iconGroupLabel, iconLabel, REWARD_ICON_GROUPS, REWARD_ICONS, TASK_ICON_GROUPS, TASK_ICONS } from '../taskIcons.js';
   import Sheet from './Sheet.svelte';
   import TaskIcon from './TaskIcon.svelte';
 
   /** forRewards: the "Nagrody" group first, pocket money at the top. */
-  let { value = $bindable(), label = 'Ikonka', forRewards = false }: { value: string; label?: string; forRewards?: boolean } = $props();
+  let { value = $bindable(), label, forRewards = false }: { value: string; label?: string; forRewards?: boolean } = $props();
   let open = $state(false);
   const groups = $derived(forRewards ? REWARD_ICON_GROUPS : TASK_ICON_GROUPS);
   const icons = $derived(forRewards ? REWARD_ICONS : TASK_ICONS);
@@ -12,32 +13,32 @@
 </script>
 
 <div class="field">
-  <span>{label}</span>
+  <span>{label ?? t('icon_picker.default_label')}</span>
   <button type="button" class="picker-btn" onclick={() => (open = true)}>
     <TaskIcon icon={value} size={36} />
-    <span class="grow">{current?.label ?? 'Wybierz'}</span>
-    <span class="muted small">Zmień</span>
+    <span class="grow">{(current && iconLabel(current.id)) || t('icon_picker.choose')}</span>
+    <span class="muted small">{t('icon_picker.change')}</span>
   </button>
 </div>
 
-<Sheet bind:open title="Wybierz ikonkę">
+<Sheet bind:open title={t('icon_picker.sheet_title')}>
   {#each groups as group (group)}
     <section class="group">
-      <h3 class="section-title">{group}</h3>
+      <h3 class="section-title">{iconGroupLabel(group)}</h3>
       <div class="grid">
         {#each icons.filter((i) => i.group === group) as icon (icon.id)}
           <button
             type="button"
             class="icon-cell"
             aria-pressed={icon.id === value}
-            aria-label={icon.label}
+            aria-label={iconLabel(icon.id)}
             onclick={() => {
               value = icon.id;
               open = false;
             }}
           >
             <TaskIcon icon={icon.id} size={40} />
-            <span>{icon.label}</span>
+            <span>{iconLabel(icon.id)}</span>
           </button>
         {/each}
       </div>

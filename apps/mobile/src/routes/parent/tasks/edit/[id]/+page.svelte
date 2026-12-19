@@ -9,6 +9,7 @@
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import TaskForm from '#lib/components/TaskForm.svelte';
+  import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -30,7 +31,7 @@
   $effect(() => {
     api
       .get<TaskDto>(`/v1/tasks/${page.params.id}`)
-      .then((t) => (task = t.recurrence.kind === 'once' ? t : seriesFormStart(t, session.today)))
+      .then((loaded) => (task = loaded.recurrence.kind === 'once' ? loaded : seriesFormStart(loaded, session.today)))
       .catch((e) => (error = errorMessage(e)));
   });
 
@@ -60,20 +61,20 @@
 </script>
 
 <main class="screen">
-  <BackHeader title={recurring ? 'Zmień serię' : 'Zmień zadanie'} {back} />
+  <BackHeader title={recurring ? t('parent_task_edit.title_series') : t('parent_task_edit.title_task')} {back} />
   {#if error}<div class="error-box">{error}</div>{/if}
   {#if task}
     {#if task.hasHistory}
-      <p class="info-box">To zadanie jest już zrobione, więc nie można go zmienić. Możesz zlecić je jeszcze raz z menu zadań.</p>
+      <p class="info-box">{t('parent_task_edit.done_locked_info')}</p>
       {#if task.templateId}
-        <a class="btn primary block" href="/parent/tasks/{task.templateId}/assign">Zleć ponownie</a>
+        <a class="btn primary block" href="/parent/tasks/{task.templateId}/assign">{t('parent_task_edit.assign_again_button')}</a>
       {/if}
     {:else}
       <TaskForm
         initial={task}
-        submitLabel="Zapisz zmiany"
+        submitLabel={t('parent_task_edit.save_button')}
         minDate={recurring ? addDays(session.today, 1) : undefined}
-        dateHint={recurring ? 'Zmiany od jutra. Dzisiejsze zadanie zmienisz w zakładce Dziś.' : null}
+        dateHint={recurring ? t('parent_task_edit.series_date_hint') : null}
         busy={busy.on}
         onsubmit={save}
       />
@@ -83,21 +84,22 @@
       <section class="section">
         {#if confirmEnd}
           <div class="card stack">
-            <p>Zakończyć serię od jutra? Dzisiejsze i wcześniejsze zadania zostają.</p>
+            <p>{t('parent_task_edit.end_series_confirm')}</p>
             <div class="inline">
-              <button class="btn grow" onclick={() => (confirmEnd = false)}>Anuluj</button>
-              <button class="btn danger grow" use:pending={busy.on} onclick={end}>Zakończ serię</button>
+              <button class="btn grow" onclick={() => (confirmEnd = false)}>{t('parent_task_edit.cancel_button')}</button>
+              <button class="btn danger grow" use:pending={busy.on} onclick={end}>{t('parent_task_edit.end_series_button')}</button>
             </div>
           </div>
         {:else}
           <button class="btn ghost block danger-text" onclick={() => (confirmEnd = true)}>
-            <Icon name="trash" size={20} /> Zakończ serię
+            <Icon name="trash" size={20} />
+            {t('parent_task_edit.end_series_button')}
           </button>
         {/if}
       </section>
     {/if}
     {#if task.templateId}
-      <a class="btn ghost block" href="/parent/tasks/{task.templateId}">Szablon w menu zadań</a>
+      <a class="btn ghost block" href="/parent/tasks/{task.templateId}">{t('parent_task_edit.template_link')}</a>
     {/if}
   {:else if !error}
     <BusyDuck />

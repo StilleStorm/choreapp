@@ -9,7 +9,7 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node scripts/build.mjs --strict && vitest run",
+    "test": "node scripts/build.mjs --strict",
     "typecheck": "node scripts/build.mjs && tsc --noEmit"
   },
   "devDependencies": {

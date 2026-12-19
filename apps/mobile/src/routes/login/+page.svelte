@@ -3,6 +3,7 @@
   import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -33,22 +34,19 @@
 </script>
 
 <main class="screen no-tabs auth">
-  <BackHeader title="Logowanie rodzica" back="/welcome" />
+  <BackHeader title={t('login.title')} back="/welcome" />
   <form class="stack" onsubmit={submit}>
     <label class="field">
-      <span>E-mail</span>
+      <span>{t('auth.email_label')}</span>
       <input type="email" bind:value={email} required autocomplete="email" />
     </label>
     <label class="field">
-      <span>Hasło</span>
+      <span>{t('auth.password_label')}</span>
       <input type="password" bind:value={password} required autocomplete="current-password" />
     </label>
     {#if error}<div class="error-box" role="alert">{error}</div>{/if}
-    <button class="btn primary block" use:pending={busy}>Zaloguj się</button>
+    <button class="btn primary block" use:pending={busy}>{t('login.submit')}</button>
   </form>
-  <a class="btn ghost block" href={email ? `/forgot?email=${encodeURIComponent(email)}` : '/forgot'}>Nie pamiętam hasła</a>
-  <p class="muted small">
-    Kod do zmiany hasła przyjdzie e-mailem. Możesz też poprosić administratora rodziny o kod resetu w Ustawieniach i wybrać
-    „Mam kod od rodzica”.
-  </p>
+  <a class="btn ghost block" href={email ? `/forgot?email=${encodeURIComponent(email)}` : '/forgot'}>{t('login.forgot_button')}</a>
+  <p class="muted small">{t('login.reset_hint')}</p>
 </main>

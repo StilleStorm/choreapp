@@ -12,7 +12,7 @@
   import { onDestroy } from 'svelte';
   import { takeBack } from '../back.svelte.js';
   import { haptic } from '../native.js';
-  import { plural } from '../format.js';
+  import { t } from '../i18n.svelte.js';
 
   let {
     result,
@@ -29,7 +29,7 @@
     itemKind?: 'sticker' | 'avatar' | 'frame';
     ondone: () => void;
   } = $props();
-  const TITLE = { sticker: 'Naklejka Twoja!', avatar: 'Awatar Twój!', frame: 'Ramka Twoja!' } as const;
+  const TITLE = { sticker: 'piggy_break.title_sticker', avatar: 'piggy_break.title_avatar', frame: 'piggy_break.title_frame' } as const;
 
   const reduce = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
   /** Strike pacing (ms): raise, hit, settle. */
@@ -49,22 +49,22 @@
   if (!reduce) {
     // Loaded now, so the broken piggy doesn't blink in empty after the third strike.
     new Image().src = '/piggy/piggy-broken.webp';
-    let t = 650;
+    let when = 650;
     for (let i = 1; i <= STRIKES; i++) {
-      at(t, () => {
+      at(when, () => {
         phase = 'strike';
         down = true;
         hit = i;
         void haptic(i === STRIKES ? 'heavy' : 'medium');
       });
-      at(t + 170, () => (down = false));
-      t += STRIKE;
+      at(when + 170, () => (down = false));
+      when += STRIKE;
     }
-    at(t - STRIKE + 200, () => {
+    at(when - STRIKE + 200, () => {
       phase = 'broken';
       void haptic('success');
     });
-    at(t + 900, () => (phase = 'done'));
+    at(when + 900, () => (phase = 'done'));
   }
 
   /** Coins flying out of the broken piggy: direction and delay per coin. */
@@ -83,10 +83,10 @@
   const surplus = $derived(result.returned - cost);
 </script>
 
-<div class="overlay" role="dialog" aria-modal="true" aria-label="Rozbijanie skarbonki">
+<div class="overlay" role="dialog" aria-modal="true" aria-label={t('piggy_break.dialog_aria')}>
   <div class="stage">
     {#if phase === 'broken' || phase === 'done'}
-      <img class="pig broken" src="/piggy/piggy-broken.webp" alt="Rozbita skarbonka" width="230" height="230" />
+      <img class="pig broken" src="/piggy/piggy-broken.webp" alt={t('piggy_break.broken_alt')} width="230" height="230" />
       {#if !reduce}
         {#each COINS as [dx, dy, delay], i (i)}
           <span class="coin" style="--dx:{dx}px;--dy:{dy}px;animation-delay:{delay}ms"></span>
@@ -94,9 +94,9 @@
       {/if}
     {:else}
       {#key hit}
-        <img class="pig" class:wobble={hit > 0} src="/piggy/piggy-full.webp" alt="Skarbonka" width="230" height="230" />
+        <img class="pig" class:wobble={hit > 0} src="/piggy/piggy-full.webp" alt={t('piggy_break.piggy_alt')} width="230" height="230" />
       {/key}
-      {#if hit > 0 && down}<span class="bang">{hit === STRIKES ? 'TRACH!' : 'Puk!'}</span>{/if}
+      {#if hit > 0 && down}<span class="bang">{hit === STRIKES ? t('piggy_break.final_hit') : t('piggy_break.hit')}</span>{/if}
     {/if}
     {#if phase === 'in' || phase === 'strike'}
       <img class="hammer" class:enter={phase === 'in'} class:down src="/piggy/hammer.webp" alt="" width="170" height="170" />
@@ -105,12 +105,12 @@
 
   {#if phase === 'done'}
     <div class="caption">
-      <h2>{kind === 'item' ? TITLE[itemKind] : 'Nagroda Twoja!'}</h2>
+      <h2>{kind === 'item' ? t(TITLE[itemKind]) : t('piggy_break.title_reward')}</h2>
       <p class="goal">{goalName}</p>
-      {#if kind === 'reward'}<p class="small">Rodzic dostał powiadomienie.</p>{:else if itemKind !== 'sticker'}<p class="small">Ustawisz w Profilu.</p>{/if}
-      <p class="bonus">+{result.bonus} {plural(result.bonus, 'punkt', 'punkty', 'punktów')} premii za oszczędzanie!</p>
-      {#if surplus > 0}<p class="small">Reszta ze skarbonki wraca do Ciebie: {surplus} pkt.</p>{/if}
-      <button class="btn primary block" onclick={ondone}>Super!</button>
+      {#if kind === 'reward'}<p class="small">{t('piggy_break.parent_notified')}</p>{:else if itemKind !== 'sticker'}<p class="small">{t('piggy_break.set_in_profile')}</p>{/if}
+      <p class="bonus">{t('piggy_break.bonus', { count: result.bonus })}</p>
+      {#if surplus > 0}<p class="small">{t('piggy_break.surplus', { points: surplus })}</p>{/if}
+      <button class="btn primary block" onclick={ondone}>{t('piggy_break.done')}</button>
     </div>
   {/if}
 </div>

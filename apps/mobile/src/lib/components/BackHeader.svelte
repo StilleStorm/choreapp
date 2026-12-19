@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { t } from '../i18n.svelte.js';
   import type { Snippet } from 'svelte';
   import Icon from './Icon.svelte';
 
@@ -7,7 +8,7 @@
 
 <header class="back-header">
   {#if back}
-    <a class="icon-btn" href={back} aria-label="Wstecz"><Icon name="back" /></a>
+    <a class="icon-btn" href={back} aria-label={t('back_header.back_aria')}><Icon name="back" /></a>
   {/if}
   <h1>{title}</h1>
   <span class="spacer"></span>

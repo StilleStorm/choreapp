@@ -8,10 +8,11 @@
   import type { Rarity } from '@choreapp/core';
   import { onDestroy } from 'svelte';
   import { Busy } from '../busy.svelte.js';
+  import { t } from '../i18n.svelte.js';
   import { haptic } from '../native.js';
   import { pending } from '../pending.js';
   import { REASON_CAPTION, type Pack } from '../packGroups.js';
-  import { RARITY_LABEL } from '../rarity.js';
+  import { rarityLabel } from '../rarity.js';
   import { TapGuard } from '../tapGuard.js';
 
   let {
@@ -31,7 +32,7 @@
   /** "Do albumu" takes the place of "Gotowe!": a double tap must not open the album. */
   const summaryTap = new TapGuard();
   const finish = (album: string | null) => summaryTap.ready && leaving.runSolo(() => ondone(album), album ? 'album' : 'next');
-  const primaryLabel = $derived(waiting > 0 ? `Następna paczka (${waiting})` : 'Super!');
+  const primaryLabel = $derived(waiting > 0 ? t('pack_stage.next_pack', { count: waiting }) : t('pack_stage.super'));
 
   /** Layer geometry from packages/seed/booster-packs.py (720 px tall art). */
   const ART: Record<Rarity, { strip: number; body: number; title: [number, number, number, number]; ink: string }> = {
@@ -42,9 +43,9 @@
   const art = $derived(ART[pack.rarity]);
   const bodyTop = $derived(((art.strip - 6) / 720) * 100);
   const titleBox = $derived.by(() => {
-    const [l, t, r, b] = art.title;
+    const [l, top, r, b] = art.title;
     const h = (art.body / 720) * 100;
-    return `left:${l * 100}%;width:${(r - l) * 100}%;top:${bodyTop + t * h}%;height:${(b - t) * h}%`;
+    return `left:${l * 100}%;width:${(r - l) * 100}%;top:${bodyTop + top * h}%;height:${(b - top) * h}%`;
   });
 
   /**
@@ -295,7 +296,7 @@
   style={timingVars}
   role="dialog"
   aria-modal="true"
-  aria-label="Paczka z naklejkami. {caption}"
+  aria-label={t('pack_stage.dialog_aria', { caption })}
   tabindex="-1"
   bind:this={overlayEl}
 >
@@ -348,8 +349,8 @@
           <div class="holo" style:top="{bodyTop}%" style:height="{(art.body / 720) * 100}%" style:--mask="url(/packs/legendary-body.webp)"><i></i></div>
         {/if}
         <div class="title" style={titleBox} style:--ink={art.ink} aria-hidden="true">
-          <span class="t1">Zadania</span>
-          <span class="t2">rodzinne misje</span>
+          <span class="t1">{t('pack_stage.brand_title', { app_name: t('app.name') })}</span>
+          <span class="t2">{t('pack_stage.brand_tagline')}</span>
         </div>
         <div class="tear" style:top="{((art.strip - 3) / 720) * 100}%" style:transform="scaleX({progress})"></div>
         <img
@@ -369,26 +370,26 @@
 
   <div class="bottom" aria-live="polite">
     {#if stage === 'closed'}
-      <p class="hint" aria-hidden="true">Przesuń palcem po górnym pasku paczki<br /><small>albo stuknij w nią kilka razy</small></p>
+      <p class="hint" aria-hidden="true">{t('pack_stage.open_hint')}<br /><small>{t('pack_stage.open_hint_tap')}</small></p>
       <!-- For TalkBack and keyboards: the swipe/taps above have no other way in. -->
-      <button class="sr-open" bind:this={openBtn} onclick={() => stage === 'closed' && ((progress = 1), void open())}>Otwórz paczkę</button>
+      <button class="sr-open" bind:this={openBtn} onclick={() => stage === 'closed' && ((progress = 1), void open())}>{t('pack_stage.open_sr')}</button>
     {:else if stage === 'shown'}
       <div class="card result landed">
-        <h2>{pack.items.length > 1 ? `Naklejka ${index + 1} z ${pack.items.length}` : 'Nowa naklejka!'}</h2>
+        <h2>{pack.items.length > 1 ? t('pack_stage.sticker_n_of', { index: index + 1, total: pack.items.length }) : t('pack_stage.new_sticker')}</h2>
         <p class="name">{item.name}</p>
-        <p class="muted small">{RARITY_LABEL[item.rarity]} · album {item.album}</p>
+        <p class="muted small">{t('pack_stage.rarity_album', { rarity: rarityLabel(item.rarity), album: item.album })}</p>
         {#if last && pack.items.length === 1}
           <div class="actions">
             <button class="btn primary" onclick={() => finish(null)} use:pending={leaving.is('next')}>{primaryLabel}</button>
-            <button class="btn" onclick={() => finish(item.album)} use:pending={leaving.is('album')}>Do albumu</button>
+            <button class="btn" onclick={() => finish(item.album)} use:pending={leaving.is('album')}>{t('pack_stage.to_album')}</button>
           </div>
         {:else}
-          <button class="btn primary block" onclick={nextSticker}>{last ? 'Gotowe!' : 'Następna!'}</button>
+          <button class="btn primary block" onclick={nextSticker}>{last ? t('pack_stage.done') : t('pack_stage.next')}</button>
         {/if}
       </div>
     {:else if stage === 'summary'}
       <div class="card result">
-        <h2>{pack.items.length > 1 ? 'Nowe naklejki!' : 'Nowa naklejka!'}</h2>
+        <h2>{pack.items.length > 1 ? t('pack_stage.new_stickers') : t('pack_stage.new_sticker')}</h2>
         <div class="row-items" class:single={pack.items.length === 1}>
           {#each pack.items as it (it.id)}
             <figure data-rarity={it.rarity}>
@@ -399,7 +400,7 @@
         </div>
         <div class="actions">
           <button class="btn primary" onclick={() => finish(null)} use:pending={leaving.is('next')}>{primaryLabel}</button>
-          <button class="btn" onclick={() => finish(pack.items[pack.items.length - 1]!.album)} use:pending={leaving.is('album')}>Do albumu</button>
+          <button class="btn" onclick={() => finish(pack.items[pack.items.length - 1]!.album)} use:pending={leaving.is('album')}>{t('pack_stage.to_album')}</button>
         </div>
       </div>
     {/if}
@@ -416,13 +417,13 @@
       onpointerleave={holdEnd}
       oncontextmenu={(e) => e.preventDefault()}
       onclick={(e) => e.detail === 0 && skip()}
-      aria-label="Pomiń (przytrzymaj albo aktywuj czytnikiem ekranu)"
+      aria-label={t('pack_stage.skip_aria')}
     >
       <svg viewBox="0 0 36 36" aria-hidden="true">
         <circle cx="18" cy="18" r="15" class="track" />
         <circle cx="18" cy="18" r="15" class="fill" />
       </svg>
-      <span>Pomiń</span>
+      <span>{t('pack_stage.skip')}</span>
     </button>
   {/if}
 </div>

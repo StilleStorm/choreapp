@@ -1,8 +1,10 @@
 <script lang="ts">
   import { api } from '#lib/api.js';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
+  import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { session } from '#lib/session.svelte.js';
+  import { themeTitle } from '#lib/themes/pickable.js';
   import type { ThemeInfo } from '#lib/themes/themes.js';
 
   /** Picks the signed-in person's own theme (saved on the server, so it follows them to every phone). */
@@ -29,28 +31,28 @@
 {#if error}<div class="error-box">{error}</div>{/if}
 
 <div class="themes">
-  {#each themes as t (t.id)}
+  {#each themes as theme (theme.id)}
     <button
       class="theme"
-      aria-pressed={session.me?.theme === t.id}
-      onclick={() => choose(t.id)}
+      aria-pressed={session.me?.theme === theme.id}
+      onclick={() => choose(theme.id)}
       disabled={busy !== null}
-      aria-busy={busy === t.id || undefined}
-      style:background={t.preview.bg}
+      aria-busy={busy === theme.id || undefined}
+      style:background={theme.preview.bg}
     >
       <span
         class="mini-card"
-        style:background={t.preview.card}
-        style:color={t.preview.text}
-        style:border={t.preview.border}
-        style:border-radius="min({t.preview.radius}, 14px)"
-        style:font-family={t.preview.font}
+        style:background={theme.preview.card}
+        style:color={theme.preview.text}
+        style:border={theme.preview.border}
+        style:border-radius="min({theme.preview.radius}, 14px)"
+        style:font-family={theme.preview.font}
       >
-        <span class="mini-title">Pokój</span>
-        <span class="mini-btn" style:background={t.preview.accent}>{buttonLabel(t)}</span>
+        <span class="mini-title">{t('theme_picker.preview_title')}</span>
+        <span class="mini-btn" style:background={theme.preview.accent}>{buttonLabel(theme)}</span>
       </span>
-      <span class="name">{t.title}{#if busy === t.id} <BusyDuck inline size={20} delay={0} />{/if}</span>
-      {#if session.me?.theme === t.id}<span class="current">Wybrany</span>{/if}
+      <span class="name">{themeTitle(theme.id)}{#if busy === theme.id} <BusyDuck inline size={20} delay={0} />{/if}</span>
+      {#if session.me?.theme === theme.id}<span class="current">{t('theme_picker.selected')}</span>{/if}
     </button>
   {/each}
 </div>

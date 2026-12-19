@@ -1,12 +1,13 @@
 <script lang="ts">
   /** "Press back again to exit" (Android, root screens only). */
+  import { t } from '../i18n.svelte.js';
   import { backNotice, EXIT_WINDOW_MS } from '../back.svelte.js';
 </script>
 
 {#if backNotice.shown}
   {#key backNotice.key}
     <div class="back-notice" role="status" style:--window="{EXIT_WINDOW_MS}ms">
-      Naciśnij Wstecz jeszcze raz, aby wyjść
+      {t('back_notice.press_again_to_exit')}
       <span class="left" aria-hidden="true"></span>
     </div>
   {/key}

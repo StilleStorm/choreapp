@@ -1,6 +1,7 @@
 <script lang="ts">
   /** The "Skarbonka" card at the top of the child's shop; opens the piggy screen. */
   import type { PiggyDto } from '@choreapp/shared';
+  import { t } from '../i18n.svelte.js';
   import { litCoins, piggyStage, progressOf } from '../piggy.js';
   import PiggyCoins from './PiggyCoins.svelte';
   import PiggyGoalIcon from './PiggyGoalIcon.svelte';
@@ -13,15 +14,15 @@
   <img class="pig" src={stage === 'reached' ? '/piggy/piggy-full.webp' : '/piggy/piggy-normal.webp'} alt="" width="74" height="74" />
   <span class="body">
     {#if stage === 'empty' || !piggy.goal}
-      <span class="t">Skarbonka</span>
-      <span class="sub">Odkładaj punkty na wymarzoną nagrodę i dostań premię!</span>
-      <span class="go">Wybierz cel ›</span>
+      <span class="t">{t('piggy_tile.title')}</span>
+      <span class="sub">{t('piggy_tile.intro')}</span>
+      <span class="go">{t('piggy_tile.choose_goal')}</span>
     {:else}
       <span class="goal"><PiggyGoalIcon goal={piggy.goal} size={24} /><span class="goal-name">{piggy.goal.name}</span></span>
       {#if stage === 'gone'}
-        <span class="warn">Tej nagrody nie ma już w sklepie</span>
-        <span class="sub">W środku: {piggy.saved} pkt</span>
-        <span class="go">Wybierz nowy cel ›</span>
+        <span class="warn">{t('piggy_tile.goal_gone')}</span>
+        <span class="sub">{t('piggy_tile.inside', { points: piggy.saved })}</span>
+        <span class="go">{t('piggy_tile.choose_new_goal')}</span>
       {:else}
         {#if stage === 'saving'}
           <span class="bar" aria-hidden="true">
@@ -29,10 +30,10 @@
           </span>
         {/if}
         <span class="meta">
-          <span class="nums">{piggy.saved} / {piggy.goal.cost} pkt</span>
+          <span class="nums">{t('piggy_tile.progress', { saved: piggy.saved, cost: piggy.goal.cost })}</span>
           <PiggyCoins lit={litCoins(piggy)} bonus={piggy.shownBonus} />
         </span>
-        {#if stage === 'reached'}<span class="cta">🔨 Rozbij!</span>{/if}
+        {#if stage === 'reached'}<span class="cta">{t('piggy_tile.break_cta')}</span>{/if}
       {/if}
     {/if}
   </span>

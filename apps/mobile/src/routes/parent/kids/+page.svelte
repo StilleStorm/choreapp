@@ -3,9 +3,15 @@
   import { api } from '#lib/api.js';
   import Avatar from '#lib/components/Avatar.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import { t, tHtml } from '#lib/i18n.svelte.js';
   import { session } from '#lib/session.svelte.js';
 
   let summary = $state<Record<string, PointsDto>>({});
+
+  /** A counted text from the dictionary with its number in bold (rendered with {@html}; dictionary texts are trusted). */
+  function boldNumber(text: string, n: number): string {
+    return text.replace(String(n), `<strong>${n}</strong>`);
+  }
 
   // Only a changed list of children reloads, not every /me refresh.
   const childIds = $derived(session.children.map((c) => c.id).join(','));
@@ -20,7 +26,7 @@
 </script>
 
 <main class="screen">
-  <header class="screen-header"><h1>Dzieci</h1></header>
+  <header class="screen-header"><h1>{t('parent_kids.title')}</h1></header>
 
   <div class="stack">
     {#each session.children as child (child.id)}
@@ -31,9 +37,9 @@
           <h2>{child.name}</h2>
           {#if p}
             <div class="facts">
-              <span><strong>{p.balance}</strong> pkt</span>
-              <span class="flame"><Icon name="flame" size={16} /> <strong>{p.streak.current}</strong> dni</span>
-              <span class="muted">rekord {p.streak.longest}</span>
+              <span>{@html boldNumber(tHtml('parent_kids.balance', { points: p.balance }), p.balance)}</span>
+              <span class="flame"><Icon name="flame" size={16} /> {@html boldNumber(tHtml('parent_kids.streak_days', { count: p.streak.current }), p.streak.current)}</span>
+              <span class="muted">{t('parent_kids.streak_record', { count: p.streak.longest })}</span>
             </div>
           {/if}
         </div>
@@ -41,8 +47,8 @@
       </a>
     {:else}
       <div class="card empty">
-        <p>Nie ma jeszcze dzieci.</p>
-        <a class="btn primary" style="margin-top: 12px" href="/parent/settings">Dodaj dziecko</a>
+        <p>{t('parent_kids.empty')}</p>
+        <a class="btn primary" style="margin-top: 12px" href="/parent/settings">{t('parent_kids.add_child_button')}</a>
       </div>
     {/each}
   </div>
