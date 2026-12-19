@@ -148,3 +148,6 @@ Nigdy w tekstach aplikacji i sklepu: **faccenda/faccende** („faccende domestic
 - Do kodu: słowo wypisu w mailu testerów – akceptować „disiscrivimi” i „cancellami”; powtarzanie dnia miesiąca: „il 1º”.
 - Do kodu: skrót „gg” dla „giorni” w etykietach ≤18 znaków; pack_meta wymaga form liczby w źródle.
 - Do oryginału PL: etykieta „Przekaż rolę admina i usuń tylko moje konto” nie ma klucza w aplikacji (nie sprawdzalna); „doppione” dla duplikatów naklejek, jeśli pojawi się w tekście.
+
+## Ustalenia 19.12.2026 – krótsze tytuły i etykiety
+- Atrybucja utworu zależnego (Creative Commons): «elaborazione di …» (legalcode CC 4.0: „Materiale Elaborato”; „adattamento” w tekstach CC nie występuje – arbiter).

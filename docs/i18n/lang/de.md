@@ -103,3 +103,7 @@ Nigdy w tekstach aplikacji i sklepu: **Pflicht/Pflichten**, **Haushaltspflichten
 - organy ochrony danych: Niemcy – BfDI: https://www.bfdi.bund.de (plus urzędy krajów związkowych); Austria – Datenschutzbehörde: https://www.dsb.gv.at; Szwajcaria (nie UE, revDSG) – EDÖB: https://www.edoeb.admin.ch. Organ wiodący dla aplikacji pozostaje UODO (decisions.md, en).
 - Google Play – zasady programu „Für Familien” (DE): https://support.google.com/googleplay/android-developer/answer/9893335?hl=de
 - Ochrona młodzieży (terminologia, oceny wieku USK/IARC): https://usk.de
+
+## Ustalenia 19.12.2026 – krótsze tytuły i etykiety
+- Tytuły ekranów z przyciskiem języka w nagłówku: najwyżej 17 znaków, lepiej ≤ 16 (wielkie litery są szerokie). Złożenia z łącznikiem są w porządku: „Eltern-Anmeldung“, „Eltern-Beitritt“; ekran dziecka: „Familie beitreten“; „Noch ein Zuhause“. Dwa ekrany dołączania (rodzic / dziecko) muszą mieć różne tytuły.
+- Atrybucja utworu zależnego (Creative Commons): „Bearbeitung nach …“ (termin CC „Bearbeiten/Bearbeitung“; „von“ byłoby dwuznaczne – jakby autorem był pierwowzór; „auf Basis von“ to nie termin CC – arbiter).

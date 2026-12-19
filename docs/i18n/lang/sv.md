@@ -118,3 +118,6 @@ Nigdy w tekstach aplikacji i sklepu: **syssla/sysslor** (też złożenia: hushå
 - Kod: słowo odpowiedzi do rezygnacji z listy testerów: „avregistrera”.
 - Kod: „co N tygodni” – szwedzki „varannan vecka”, potrzebna liczba/porządkowe; dzień miesiąca bez liczebnika porządkowego (1:a, 3:e); przełącznik rodzaju Zrobiłem/Zrobiłam ukryć (obie formy „Fixat!”).
 - Kod: skrót dnia „Tor” (torsdag) wątpliwy; szwedzki wspólny dla Szwecji i fińskich Szwedów (waluta bez symbolu).
+
+## Ustalenia 19.12.2026 – krótsze tytuły i etykiety
+- Tytuły ekranów logowania/dołączania: ≤ 17 znaków, bez wskazania roli, gdy daje ją przycisk, z którego się przyszło („Logga in”, „Andra föräldern”, „Lägg till hem”). Unikać w tytułach eliptycznego „et/ett … til(l)” – brzmi jak urwane zdanie.

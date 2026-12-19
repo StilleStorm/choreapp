@@ -147,3 +147,7 @@ Nigdy w tekstach aplikacji i sklepu: **pareiga / pareigos** (obowiązek), **prie
 - Katalog: Mandarynka-kaczka = „Mandarininė antis” (nie owoc), Czubatka kura = „Kuoduotoji višta”; Franek zostaje; „Vyslos drakonas” = Smok znad Wisły.
 - Rzeczownik „priedas” dla bonusu dopuszczony (glosariusz); regex \bbonus daje fałszywy alarm na {bonus}.
 - Do kodu: wołacz imienia w „Labas, {name}!” (teraz „Labas!” bez imienia), days() w mianowniku, prefiks „Rėmelis: ” zgodny z katalogiem, słowo wypisu z newslettera (atsisakau/„Atsisakyti”), fmt.parent_acc_* w mianowniku, many = ułamki.
+
+## Ustalenia 19.12.2026 – krótsze tytuły i etykiety
+- Plakietki stanu misji jako imiesłowy bierne / formy stanu, nie bezokoliczniki (bezokolicznik wygląda jak przycisk): „Neatlikta“, „Laukia patikros“, „Pavėluota“, „Atlikta“.
+- Tytuły ekranów z przyciskiem języka: ≤ 17 znaków („Prisijungimas“, „Keisti slaptažodį“, „Kitas iš tėvų“, „Prisijunk su kodu“, „Dar vieni namai“).

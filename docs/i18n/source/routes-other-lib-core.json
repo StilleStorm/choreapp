@@ -158,9 +158,10 @@
   "pl": "Logowanie rodzica",
   "who": "parent",
   "where": "Nagłówek ekranu logowania (pasek z przyciskiem wstecz)",
-  "where_en": "Login screen heading (bar with a back button)",
-  "max": 28,
-  "file": "apps/mobile/src/routes/login/+page.svelte:36"
+  "where_en": "Login screen heading (bar with a back button); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+  "max": 18,
+  "file": "apps/mobile/src/routes/login/+page.svelte:36",
+  "note": "Tytuł stoi w jednym wierszu obok strzałki wstecz, przycisku języka i ikony aplikacji (360 px): łacinka do 17 znaków, cyrylica do 16, japoński do 9 znaków pełnej szerokości (także zapis kana). Dłuższy tytuł się zawija – szukać krótszego sformułowania; szczegóły wyjaśnia tekst pod nagłówkiem."
  },
  "login.submit": {
   "pl": "Zaloguj się",
@@ -190,9 +191,10 @@
   "pl": "Nowa rodzina",
   "who": "parent",
   "where": "Nagłówek ekranu rejestracji",
-  "where_en": "Registration screen heading",
-  "max": 28,
-  "file": "apps/mobile/src/routes/register/+page.svelte:48"
+  "where_en": "Registration screen heading; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+  "max": 18,
+  "file": "apps/mobile/src/routes/register/+page.svelte:48",
+  "note": "Tytuł stoi w jednym wierszu obok strzałki wstecz, przycisku języka i ikony aplikacji (360 px): łacinka do 17 znaków, cyrylica do 16, japoński do 9 znaków pełnej szerokości (także zapis kana). Dłuższy tytuł się zawija – szukać krótszego sformułowania; szczegóły wyjaśnia tekst pod nagłówkiem."
  },
  "register.intro": {
   "pl": "Zakładasz rodzinę jako pierwszy rodzic. Drugiego rodzica i dzieci zaprosisz kodem QR.",
@@ -273,41 +275,46 @@
   "pl": "Nowe hasło",
   "who": "parent",
   "where": "Nagłówek ekranu dołączania po wpisaniu kodu resetu hasła",
-  "where_en": "Join screen heading after entering a password reset code",
-  "max": 28,
-  "file": "apps/mobile/src/routes/join/+page.svelte:130"
+  "where_en": "Join screen heading after entering a password reset code; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+  "max": 18,
+  "file": "apps/mobile/src/routes/join/+page.svelte:130",
+  "note": "Tytuł stoi w jednym wierszu obok strzałki wstecz, przycisku języka i ikony aplikacji (360 px): łacinka do 17 znaków, cyrylica do 16, japoński do 9 znaków pełnej szerokości (także zapis kana). Dłuższy tytuł się zawija – szukać krótszego sformułowania; szczegóły wyjaśnia tekst pod nagłówkiem."
  },
  "join.title_welcome": {
   "pl": "Witaj!",
   "who": "both",
   "where": "Nagłówek ekranu dołączania po wpisaniu poprawnego kodu zaproszenia",
-  "where_en": "Join screen heading after entering a valid invitation code",
-  "max": 28,
-  "file": "apps/mobile/src/routes/join/+page.svelte:130"
+  "where_en": "Join screen heading after entering a valid invitation code; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+  "max": 18,
+  "file": "apps/mobile/src/routes/join/+page.svelte:130",
+  "note": "Tytuł stoi w jednym wierszu obok strzałki wstecz, przycisku języka i ikony aplikacji (360 px): łacinka do 17 znaków, cyrylica do 16, japoński do 9 znaków pełnej szerokości (także zapis kana). Dłuższy tytuł się zawija – szukać krótszego sformułowania; szczegóły wyjaśnia tekst pod nagłówkiem."
  },
  "join.title_add_home": {
   "pl": "Dodaj kolejny dom",
   "who": "child",
   "where": "Nagłówek ekranu, gdy zalogowane dziecko dodaje kolejny dom (np. u drugiego rodzica)",
-  "where_en": "Screen heading when a logged-in child adds another home (e.g. at the other parent's)",
-  "max": 28,
-  "file": "apps/mobile/src/routes/join/+page.svelte:130"
+  "where_en": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon",
+  "max": 18,
+  "file": "apps/mobile/src/routes/join/+page.svelte:130",
+  "note": "Tytuł stoi w jednym wierszu obok strzałki wstecz, przycisku języka i ikony aplikacji (360 px): łacinka do 17 znaków, cyrylica do 16, japoński do 9 znaków pełnej szerokości (także zapis kana). Dłuższy tytuł się zawija – szukać krótszego sformułowania; szczegóły wyjaśnia tekst pod nagłówkiem."
  },
  "join.title_as_parent": {
   "pl": "Dołącz jako rodzic",
   "who": "parent",
   "where": "Nagłówek ekranu dołączania drugiego rodzica",
-  "where_en": "Heading of the screen for joining as a second parent",
-  "max": 28,
-  "file": "apps/mobile/src/routes/join/+page.svelte:130"
+  "where_en": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+  "max": 18,
+  "file": "apps/mobile/src/routes/join/+page.svelte:130",
+  "note": "Tytuł stoi w jednym wierszu obok strzałki wstecz, przycisku języka i ikony aplikacji (360 px): łacinka do 17 znaków, cyrylica do 16, japoński do 9 znaków pełnej szerokości (także zapis kana). Dłuższy tytuł się zawija – szukać krótszego sformułowania; szczegóły wyjaśnia tekst pod nagłówkiem."
  },
  "join.title_default": {
   "pl": "Dołącz do rodziny",
   "who": "child",
   "where": "Nagłówek ekranu dołączania dziecka",
-  "where_en": "Heading of the screen for a child joining",
-  "max": 28,
-  "file": "apps/mobile/src/routes/join/+page.svelte:130"
+  "where_en": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon",
+  "max": 18,
+  "file": "apps/mobile/src/routes/join/+page.svelte:130",
+  "note": "Tytuł stoi w jednym wierszu obok strzałki wstecz, przycisku języka i ikony aplikacji (360 px): łacinka do 17 znaków, cyrylica do 16, japoński do 9 znaków pełnej szerokości (także zapis kana). Dłuższy tytuł się zawija – szukać krótszego sformułowania; szczegóły wyjaśnia tekst pod nagłówkiem."
  },
  "join.intro_add_home": {
   "pl": "Dodajesz kolejny dom. Poproś dorosłego z tamtego domu o kod: Ustawienia → Dodaj dziecko. Twój obecny dom zostaje na telefonie.",
@@ -475,7 +482,7 @@
   "who": "parent",
   "where": "Nagłówek ekranu resetu hasła",
   "where_en": "Password reset screen heading",
-  "max": 28,
+  "max": 22,
   "file": "apps/mobile/src/routes/forgot/+page.svelte:65"
  },
  "forgot.intro": {

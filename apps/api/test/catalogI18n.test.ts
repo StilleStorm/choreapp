@@ -230,8 +230,9 @@ describe('catalogue names: a Japanese member', () => {
 
 describe('attribution of the built-in emoji packs', () => {
   const FLUENT = 'builtin-fluent-minki';
-  beforeAll(() => run(seedLines((l) => l.startsWith('INSERT INTO pack ') && l.includes(`'${FLUENT}'`))));
-  afterAll(() => env.DB.prepare('DELETE FROM pack WHERE id = ?').bind(FLUENT).run());
+  const LORELEI = 'builtin-avatars-lorelei';
+  beforeAll(() => run(seedLines((l) => l.startsWith('INSERT INTO pack ') && (l.includes(`'${FLUENT}'`) || l.includes(`'${LORELEI}'`)))));
+  afterAll(() => env.DB.prepare('DELETE FROM pack WHERE id IN (?, ?)').bind(FLUENT, LORELEI).run());
   const attributions = async (token: string) => {
     const packs = (await call('GET', '/v1/packs', { token })).body as any[];
     return Object.fromEntries(packs.map((p) => [p.id, p.attribution]));
@@ -244,6 +245,9 @@ describe('attribution of the built-in emoji packs', () => {
     const de = await attributions(german.fam.parentToken);
     expect(de[FLUENT]).toBe('Fluent Emoji © Microsoft Corporation, MIT-Lizenz');
     expect(de[DUCKS]).toBe(pl[DUCKS]);
+    // A DiceBear remix: the author's name stays, the words in parentheses follow the reader.
+    expect(pl[LORELEI]).toBe('Lorelei – Lisa Wischofsky (remiks DiceBear), CC0 1.0');
+    expect(de[LORELEI]).toBe('Lorelei – Lisa Wischofsky (Bearbeitung nach DiceBear), CC0 1.0');
     const licenses = (await call('GET', '/v1/licenses', { token: german.fam.parentToken })).body as any[];
     expect(licenses.filter((l) => /Polish|licencja/.test(l.attribution ?? ''))).toEqual([]);
     expect(licenses.filter((l) => l.attribution === 'Fluent Emoji © Microsoft Corporation, MIT-Lizenz').length).toBe(2); // the icons and this pack

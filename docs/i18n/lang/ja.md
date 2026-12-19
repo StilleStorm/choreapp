@@ -295,3 +295,7 @@ Terminy (w tekstach public i parent):
 - **Przełącznik Zrobiłem/Zrobiłam** ukryty dla ja (`done_label.m` = `done_label.f` = 「できた！」).
 - **`child_points.streak_days_in_row` (19.12.2026):** w ja etykieta pod liczbą to teraz 「連続」/「れんぞく」 (bez 日), a DUŻY element ma pokazywać wynik `fmt.days(count)` w trybie pisma dziecka: 「7日」 / 「なのか」 / ruby nad „7日”; „11日” → „11にち”. Bez tej zmiany w kodzie tryb 漢字 pokaże „7 / 連続” (zrozumiałe, ale bez 日). Inne języki bez zmian.
 - **Opis sklepu (ja):** nagłówki sekcji w 【】 (【子ども向け】), punkty listy 「・」, bez emoji i bez wersalików – konwencja Google Play JP; nie zamieniać na „• ”.
+
+## Ustalenia 19.12.2026 – krótsze tytuły i etykiety
+- Tytuły ekranów z przyciskiem języka w nagłówku: W ≤ 9 w `text` i w `kana` (max 18 w źródle). 体言止め zamiast zachęty: 「家族に参加」/「かぞくに さんか」, 「おうちを追加」/「おうちを ついか」.
+- Atrybucja utworu zależnego (Creative Commons): 「…を改変」/「…を かいへん」 – słowo z japońskiego deed CC (リミックスしたり、改変したり); oficjalne 翻案 odpada (翻 spoza 教育漢字), 「…のリミックス」 czyta się jak remiks zrobiony przez pierwowzór (arbiter).

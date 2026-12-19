@@ -122,3 +122,6 @@ Nigdy w tekstach aplikacji i sklepu: **gjøremål** (standardowe tłumaczenie �
 - Do kodu: ukryć przełącznik Masc./Fem. dla nb („Klarte det!” jednakowe); etykiety punktów max 8 „{points} p”; słowo odpowiedzi przy wypisaniu „avmeld”.
 - Przycisk «Overfør administratorrollen og slett bare kontoen min» cytowany w page_delete nie ma klucza w źródle — sprawdzić w kodzie.
 - (nieaktualne od 15.12.2026) Nazwa „Oppdrag” zmieniona na „Klarte det!” – patrz konwencja w „Wariant i rynek”.
+
+## Ustalenia 19.12.2026 – krótsze tytuły i etykiety
+- Tytuły ekranów logowania/dołączania: ≤ 17 znaków, bez wskazania roli, gdy daje ją przycisk, z którego się przyszło („Logg inn”, „Bli med”, „Andre forelder”, „Legg til hjem”). Unikać w tytułach eliptycznego „et/ett … til(l)” – brzmi jak urwane zdanie.

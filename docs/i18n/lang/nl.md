@@ -126,3 +126,7 @@ Nigdy w tekstach aplikacji i sklepu: **klusje/klusjes** (też „klusjesapp”, 
 - Przycisk „Gelukt!”: przełącznik rodzaju (m/ż) można ukryć w nl; tematy kawaii i magical mają done_label „Gelukt!”.
 - Do kodu: słowo wypisu z maila testerów „afmelden”; pakiet „pakje”, seria „reeks”, powtarzanie „herhaling”.
 - Do oryginału PL: etykieta „Beheerdersrol overdragen en alleen mijn account verwijderen” nie ma klucza w aplikacji; „Gruba Berta” – dwuznaczność kanonu.
+
+## Ustalenia 19.12.2026 – krótsze tytuły i etykiety
+- `state_badge.overdue` = „Te laat” (zamiast „Achterstallig”). Zostało do ujednolicenia przy następnej zmianie: parent_week.legend_overdue, task_form.time_hint, parent_kid.shield_explainer.
+- Tytuły ekranów logowania/dołączania bez wskazania roli są dozwolone, gdy rolę daje przycisk, z którego się przyszło: „Inloggen”, „Doe mee!”, „Nog een thuis”.

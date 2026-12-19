@@ -109,3 +109,8 @@ Status: **stable** (fala 1, 15.12.2026).
 - Organ wiodący dla aplikacji: UODO (Polska) – w tekstach prawnych z oryginalną nazwą, jak w en.
 - Google Play – zasady dla rodzin (uk): https://support.google.com/googleplay/android-developer/answer/9893335?hl=uk
 - Język interfejsu: Закон України «Про забезпечення функціонування української мови як державної» (art. 27 – interfejs oprogramowania po ukraińsku) – https://zakon.rada.gov.ua/laws/show/2704-19
+
+## Ustalenia 19.12.2026 – krótsze tytuły i etykiety
+- Tytuły ekranów z przyciskiem języka w nagłówku (logowanie, rejestracja, dołączanie): **najwyżej 16 znaków** – cyrylica jest szeroka (`max` 18 w źródle liczy łacinkę). Dziś: «Вхід для батьків», «Ще один дорослий», «Приєднайся», «Ще один дім».
+- Plakietki stanu misji: «Пізніше» / «До виконання» / «До перевірки» / «Прострочено» / «Виконано» – stany oczekujące „До + dopełniacz”, zakończone forma na -но; cel ≤ 12 znaków. «Треба виконати» wycofane (za szerokie – zawijało tytuł misji).
+- Atrybucja utworu zależnego (Creative Commons): «адаптація …» (termin z ukraińskiego tekstu CC BY 4.0).

@@ -233,11 +233,15 @@ const uploadQuery = z.object({
 
 /**
  * The attribution of a built-in pack in the reader's language. The catalogue (seed) stores it in
- * Polish; the Fluent Emoji packs carry the very sentence of `api_label.licenses_builtin_attribution`,
- * which every language has. Other attributions are names and stay as stored.
+ * Polish. Two parts of it are sentences that every language has: the Fluent Emoji packs carry the
+ * whole of `api_label.licenses_builtin_attribution`, and the avatar packs remixed from DiceBear
+ * carry `api_label.licenses_dicebear_remix` in parentheses after the author. The rest (titles,
+ * authors, licence codes) are names and stay as stored.
  */
 function builtInAttribution(locale: string, stored: string | null): string | null {
-  return stored !== null && stored === tr(SOURCE_LOCALE, 'api_label.licenses_builtin_attribution') ? tr(locale, 'api_label.licenses_builtin_attribution') : stored;
+  if (stored === null) return null;
+  if (stored === tr(SOURCE_LOCALE, 'api_label.licenses_builtin_attribution')) return tr(locale, 'api_label.licenses_builtin_attribution');
+  return stored.replace(`(${tr(SOURCE_LOCALE, 'api_label.licenses_dicebear_remix')})`, `(${tr(locale, 'api_label.licenses_dicebear_remix')})`);
 }
 
 export const shop = new Hono<AppBindings>()

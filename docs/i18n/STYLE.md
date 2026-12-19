@@ -29,6 +29,7 @@ Znak końca zdania: pełne zdanie stojące jako akapit lub komunikat (np. `webvi
 ## 5. Długość
 - `max` to limit miejsca w interfejsie (przycisk, zakładka, chip, etykieta). Przekroczenie = przeformułuj, nie skracaj słów kropką.
 - Niemiecki, fiński i niderlandzki bywają o 30–40% dłuższe: szukaj krótszego naturalnego sformułowania.
+- Tekst, który na ekranie się zawija, dostaje krótsze sformułowanie (decyzja Pjotera 19.12.2026). Tytuł ekranu z przyciskiem języka w nagłówku (logowanie, rejestracja, dołączanie): łacinka ≤ 17 znaków, cyrylica ≤ 16, japoński ≤ 9 znaków pełnej szerokości; tytuł może pominąć to, co wyjaśnia tekst pod nim, ale dwa różne ekrany nie mogą mieć tego samego tytułu. Plakietka stanu misji: cel ≤ 12 znaków.
 
 ## 6. Obietnice i fakty
 - Nie dodawaj i nie odejmuj obietnic (bez reklam, bez śledzenia, dane, usuwanie). Treść z polskiego, słowa z języka docelowego.
