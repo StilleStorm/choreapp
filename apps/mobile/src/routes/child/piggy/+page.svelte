@@ -3,6 +3,7 @@
   import type { ItemDto, PiggyBreakDto, PiggyDto, ShopDto } from '@choreapp/shared';
   import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
+  import { itemName } from '#lib/catalogNames.js';
   import { Busy } from '#lib/busy.svelte.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
@@ -112,7 +113,7 @@
     try {
       const result = await api.post<PiggyBreakDto>('/v1/piggy/break');
       const item = goal.kind === 'item' ? (shop?.items.find((i) => i.id === goal.id) ?? null) : null;
-      broke = { result, name: goal.name, cost: goal.cost, kind: goal.kind, item };
+      broke = { result, name: itemName(goal), cost: goal.cost, kind: goal.kind, item };
     } catch (e) {
       error = errorMessage(e);
       await load();
@@ -169,7 +170,7 @@
           <PiggyGoalIcon goal={piggy.goal} size={48} />
           <span class="grow">
             <span class="label">{t('child_piggy.goal_label')}</span>
-            <span class="name">{piggy.goal.name}</span>
+            <span class="name">{itemName(piggy.goal)}</span>
           </span>
           <span class="cost">{t('child_piggy.points_value', { points: piggy.goal.cost })}</span>
         </div>

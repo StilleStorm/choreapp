@@ -3,6 +3,7 @@
   import type { FamilyDto, PackDto, RedemptionDto, RewardDto } from '@choreapp/shared';
   import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
+  import { itemName } from '#lib/catalogNames.js';
   import { pendingCounts } from '#lib/badges.svelte.js';
   import { Busy } from '#lib/busy.svelte.js';
   import Icon from '#lib/components/Icon.svelte';
@@ -272,7 +273,7 @@
       {#each packs as p (p.id)}
         <div class="row">
           <a class="grow pack-link" href="/parent/packs/{p.id}">
-            <span class="title">{p.name}</span>
+            <span class="title">{itemName(p)}</span>
             <span class="meta">{t('parent_rewards.pack_meta', { count: p.itemCount, license: p.license === 'private' ? t('parent_rewards.license_private') : p.license, built_in: p.builtIn ? t('parent_rewards.built_in_suffix') : '' })}</span>
           </a>
           <label class="switch" aria-label={t('parent_rewards.pack_enabled_aria')}>

@@ -1,6 +1,7 @@
 <script lang="ts">
   /** The "Skarbonka" card at the top of the child's shop; opens the piggy screen. */
   import type { PiggyDto } from '@choreapp/shared';
+  import { itemName } from '../catalogNames.js';
   import { t } from '../i18n.svelte.js';
   import { litCoins, piggyStage, progressOf } from '../piggy.js';
   import PiggyCoins from './PiggyCoins.svelte';
@@ -18,7 +19,7 @@
       <span class="sub">{t('piggy_tile.intro')}</span>
       <span class="go">{t('piggy_tile.choose_goal')}</span>
     {:else}
-      <span class="goal"><PiggyGoalIcon goal={piggy.goal} size={24} /><span class="goal-name">{piggy.goal.name}</span></span>
+      <span class="goal"><PiggyGoalIcon goal={piggy.goal} size={24} /><span class="goal-name">{itemName(piggy.goal)}</span></span>
       {#if stage === 'gone'}
         <span class="warn">{t('piggy_tile.goal_gone')}</span>
         <span class="sub">{t('piggy_tile.inside', { points: piggy.saved })}</span>

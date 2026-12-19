@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { ItemDto } from '@choreapp/shared';
   import type { Snippet } from 'svelte';
+  import { itemAlbum, itemName } from '../catalogNames.js';
   import { t } from '../i18n.svelte.js';
   import { groupThemeAvatars } from '../themeAvatars.js';
 
@@ -29,7 +30,7 @@
 {#snippet grid(items: ItemDto[])}
   <div class="grid">
     {#each items as a (a.id)}
-      <button class="pick" aria-pressed={selectedId === a.id} aria-label={t('theme_avatar_grid.item_aria', { album: a.album, name: a.name })} onclick={() => onpick(a)}>
+      <button class="pick" aria-pressed={selectedId === a.id} aria-label={t('theme_avatar_grid.item_aria', { album: itemAlbum(a), name: itemName(a) })} onclick={() => onpick(a)}>
         <img src={a.imageUrl} alt="" width="64" height="64" loading="lazy" decoding="async" />
       </button>
     {/each}

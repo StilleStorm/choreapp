@@ -20,6 +20,7 @@ import {
   type VarsArg,
 } from '@choreapp/i18n';
 import pl from '@choreapp/i18n/generated/app/pl.json';
+import { registerEntry } from './furigana.js';
 
 export type AppKey = keyof AppMessages;
 /** Japanese writing for a child: kanji, kanji with readings above, or kana only. */
@@ -43,12 +44,22 @@ async function load(name: string): Promise<Dict | undefined> {
 class I18n {
   /** Language code from LOCALES (packages/i18n). */
   locale = $state(SOURCE_LOCALE);
-  /** Only matters in Japanese, and only on a child's screens. */
-  script = $state<JaScript>('kanji');
+  /** The child's choice of Japanese writing, stored on the phone. */
+  private chosen = $state<JaScript>('kanji');
+  /** An adult is logged in: adults always read standard spelling, whatever the child chose on this phone. */
+  private adult = $state(false);
   /** Lookup order: kana (when chosen), the language, English, Polish. */
   private chain = $state.raw<readonly (Dict | undefined)[]>([pl as Dict]);
   private kana: Dict | undefined;
   private wanted = SOURCE_LOCALE;
+  /** What Preferences holds, so an unchanged language is not written again on every /me. */
+  private saved: string | null = null;
+  private applied: string | null = null;
+
+  /** Japanese writing in effect: the child's choice, or standard spelling for an adult. */
+  get script(): JaScript {
+    return this.adult ? 'kanji' : this.chosen;
+  }
 
   get info(): LocaleInfo {
     return localeInfo(this.locale);
@@ -61,7 +72,8 @@ class I18n {
   async init(signedIn: boolean): Promise<void> {
     const saved = (await Preferences.get({ key: LOCALE_KEY })).value;
     const script = (await Preferences.get({ key: SCRIPT_KEY })).value;
-    if (script === 'kanji' || script === 'furigana' || script === 'kana') this.script = script;
+    if (script === 'kanji' || script === 'furigana' || script === 'kana') this.chosen = script;
+    this.saved = saved;
     const phone = typeof navigator === 'undefined' ? [] : (navigator.languages ?? [navigator.language]);
     await this.use(isLocale(saved) ? saved : signedIn ? SOURCE_LOCALE : matchLocale(phone));
   }
@@ -76,17 +88,42 @@ class I18n {
       code === 'ja' ? load('ja-kana') : undefined,
     ]);
     if (this.wanted !== code) return; // a later call won
-    this.kana = kana;
-    this.locale = code;
-    this.rebuild(dict, en);
+    // Every /me comes through here: the same language again must not re-render the texts.
+    if (code !== this.applied) {
+      this.applied = code;
+      this.kana = kana;
+      this.locale = code;
+      this.rebuild(dict, en);
+    }
     if (typeof document !== 'undefined') document.documentElement.lang = code;
-    if (remember) await Preferences.set({ key: LOCALE_KEY, value: code });
+    if (remember && this.saved !== code) {
+      this.saved = code;
+      await Preferences.set({ key: LOCALE_KEY, value: code });
+    }
   }
 
+  /** The child's choice of Japanese writing (kept for the child while an adult uses the phone). */
   async setScript(script: JaScript, remember = true): Promise<void> {
-    this.script = script;
+    this.chosen = script;
     this.rebuild(loaded.get(this.locale), loaded.get(FALLBACK_LOCALE));
     if (remember) await Preferences.set({ key: SCRIPT_KEY, value: script });
+  }
+
+  /** Who reads the screen: for an adult the child's kana/furigana choice is not applied (nor changed). */
+  setAudience(audience: 'adult' | 'child'): void {
+    const adult = audience === 'adult';
+    if (adult === this.adult) return;
+    this.adult = adult;
+    this.rebuild(loaded.get(this.locale), loaded.get(FALLBACK_LOCALE));
+  }
+
+  /**
+   * The language and writing of the account now on screen. Call it before the
+   * account's data is shown, so no frame mixes two accounts' languages.
+   */
+  async follow(member: { locale?: string; role: 'parent' | 'child' }): Promise<void> {
+    await this.use(member.locale ?? SOURCE_LOCALE);
+    this.setAudience(member.role === 'parent' ? 'adult' : 'child');
   }
 
   private rebuild(dict: Dict | undefined, en: Dict | undefined): void {
@@ -95,7 +132,14 @@ class I18n {
   }
 
   lookup(key: string, vars?: Vars): string | undefined {
-    return translate(this.locale, this.chain, key, vars);
+    const text = translate(this.locale, this.chain, key, vars);
+    // 漢字＋ふりがな: remember which kana belong to this text; furigana.ts puts them above the kanji on a child's screens.
+    if (text !== undefined && this.kana?.[key] != null && this.locale === 'ja' && this.script === 'furigana') {
+      const ja = this.chain[1];
+      const appName = ja?.['app.name'];
+      registerEntry(text, ja?.[key], this.kana[key], typeof appName === 'string' ? { app_name: appName, ...vars } : vars);
+    }
+    return text;
   }
 
   /** The kana spelling of a text (Japanese only), for readings above kanji. */

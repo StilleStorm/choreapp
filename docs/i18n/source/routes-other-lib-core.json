@@ -1830,7 +1830,7 @@
   "where": "Status pod jednorazową pozycją menu zleconą w przeszłości",
   "where_en": "Status under a one-time menu item that was assigned in the past",
   "file": "apps/mobile/src/lib/templates.ts:30",
-  "note": "PRZEBUDOWA: zastąpić Intl.DateTimeFormat"
+  "note": "{date} to dzień i miesiąc z formatowania systemowego (np. „24 listopada”); sam tekst wymaga tłumaczenia."
  },
  "templates.badge_never": {
   "pl": "Jeszcze nie zlecone",
@@ -3718,5 +3718,60 @@
   "where_en": "Monthly recurrence description",
   "file": "packages/core/src/recurrence.ts:200",
   "note": "„{day}.” = liczebnik porządkowy z kropką."
+ },
+ "album.page_range_one": {
+  "pl": "naklejka {number}",
+  "vars": {
+   "number": "numer miejsca na naklejkę"
+  },
+  "who": "child",
+  "where": "Nagłówek strony otwartego albumu, gdy na stronie jest jedno miejsce na naklejkę",
+  "where_en": "Header of a page in the opened sticker album when the page holds a single sticker slot",
+  "max": 24,
+  "file": "apps/mobile/src/lib/album.ts:49"
+ },
+ "album.page_range": {
+  "pl": "naklejki {from}–{to}",
+  "vars": {
+   "from": "numer pierwszego miejsca na stronie",
+   "to": "numer ostatniego miejsca na stronie"
+  },
+  "who": "child",
+  "where": "Nagłówek strony otwartego albumu: zakres numerów miejsc na naklejki na tej stronie",
+  "where_en": "Header of a page in the opened sticker album: the range of sticker slot numbers on that page",
+  "max": 24,
+  "file": "apps/mobile/src/lib/album.ts:49"
+ },
+ "lang.title": {
+  "pl": "Język",
+  "who": "both",
+  "where": "Etykieta wiersza i tytuł arkusza wyboru języka aplikacji (ustawienia rodzica, profil dziecka, ekran powitalny)",
+  "where_en": "Row label and sheet title of the app language picker (parent settings, child profile, welcome screen)",
+  "max": 20,
+  "file": "apps/mobile/src/lib/components/LanguagePicker.svelte"
+ },
+ "lang.hint": {
+  "pl": "Każda osoba w rodzinie może mieć swój język.",
+  "who": "both",
+  "where": "Krótkie wyjaśnienie pod listą języków w arkuszu wyboru języka",
+  "where_en": "Short explanation under the list of languages in the language picker sheet",
+  "file": "apps/mobile/src/lib/components/LanguagePicker.svelte"
+ },
+ "lang.report_error": {
+  "pl": "Zgłoś błąd tłumaczenia",
+  "who": "parent",
+  "where": "Link w ustawieniach rodzica pod wyborem języka; otwiera wiadomość e-mail do twórców",
+  "where_en": "Link in the parent's settings under the language choice; opens an e-mail to the developers",
+  "max": 40,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte"
+ },
+ "lang.script_title": {
+  "pl": "Sposób zapisu",
+  "who": "child",
+  "where": "Nagłówek wyboru pisma w profilu dziecka; widoczny tylko w języku japońskim (かな / 漢字＋ふりがな / 漢字)",
+  "where_en": "Heading of the writing-system choice in the child's profile; shown only in Japanese (kana / kanji with furigana / kanji)",
+  "max": 20,
+  "file": "apps/mobile/src/routes/child/profile/+page.svelte",
+  "note": "W językach innych niż japoński nigdy niewidoczny; tłumaczenie dla porządku."
  }
 }

@@ -4,6 +4,7 @@ import { tick } from 'svelte';
 import { goto } from '$app/navigation';
 import { Preferences } from '@capacitor/preferences';
 import { ApiFailure, api, hasToken, request, setToken, setUnauthorizedHandler } from './api.js';
+import { i18n } from './i18n.svelte.js';
 import { offline } from './offline.svelte.js';
 import { NO_HOMES, activeHome, addHome, removeHome, restoreHomes, switchHome, updateHome, type Home, type Homes } from './homes.js';
 
@@ -91,6 +92,10 @@ class Session {
     const swapped = !!parent.active && parent.active !== homes.active;
     this.swapParent = swapped ? parent : null;
     if (swap.value && !swapped) await Preferences.remove({ key: SWAP_KEY });
+    // Before the first screen: the saved language; a phone that was signed in before
+    // languages existed stays Polish; a new install takes the phone's language.
+    // /me below then brings the account's own language.
+    await i18n.init(!!homes.active || swapped);
     await this.setHomes(homes);
     if (hasToken()) {
       try {
@@ -135,6 +140,9 @@ class Session {
     const token = this.homes.active;
     const data = await api.get<MeDto>('/v1/me');
     if (token !== this.homes.active) return; // switched meanwhile
+    // The language follows the account; switched first, so its data never shows in the previous one.
+    await i18n.follow(data.me);
+    if (token !== this.homes.active) return;
     this.clockSkew = data.now - Date.now();
     this.refreshedAt = Date.now();
     this.data = data;
@@ -142,6 +150,31 @@ class Session {
     if (token && home && (home.familyName !== data.family.name || home.memberName !== data.me.name || !home.familyId)) {
       await this.setHomes(updateHome(this.homes, token, detailsOf(data)));
     }
+  }
+
+  /**
+   * The logged-in member's own language: saved on the account, then the screen
+   * switches. Names that come translated from the server (shop, albums, packs,
+   * the piggy goal) are in the old language until loaded again: the calling
+   * screen reloads its own, other screens load when they open.
+   */
+  async setLanguage(code: string): Promise<void> {
+    const token = this.homes.active;
+    const me = await api.patch<MemberDto>('/v1/me', { locale: code });
+    if (token !== this.homes.active) return;
+    await i18n.follow(me);
+    if (this.data && token === this.homes.active) this.data = { ...this.data, me: { ...this.data.me, locale: me.locale } };
+    try {
+      await this.refresh();
+    } catch {
+      /* offline right after saving: /me comes with the next refresh */
+    }
+  }
+
+  /** An adult sets a child's language (the screen stays in the adult's). */
+  async setMemberLanguage(memberId: string, code: string): Promise<void> {
+    await api.patch<MemberDto>(`/v1/members/${memberId}`, { locale: code });
+    await this.refresh();
   }
 
   /**
@@ -174,6 +207,7 @@ class Session {
     }
     const parent = this.homes;
     await Preferences.set({ key: SWAP_KEY, value: JSON.stringify(parent) });
+    await i18n.follow(data.me);
     // Switched together, so no screen ever sees an adult in child mode or the other way round.
     this.swapParent = parent;
     this.data = data;
@@ -202,6 +236,7 @@ class Session {
     }
     await offline.flush(); // queued taps belong to the child
     const childTokens = this.homes.list.map((h) => h.token);
+    await i18n.follow(data.me);
     this.swapParent = null;
     this.data = data;
     this.clockSkew = data.now - Date.now();

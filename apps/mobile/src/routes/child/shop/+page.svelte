@@ -4,6 +4,7 @@
   import { tick } from 'svelte';
   import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
+  import { itemAlbum, itemName } from '#lib/catalogNames.js';
   import { Busy } from '#lib/busy.svelte.js';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
@@ -170,12 +171,12 @@
       {#each albums as album (album)}
         {@const inAlbum = items.filter((i) => i.album === album)}
         {@const visible = expanded.has(album) ? inAlbum : inAlbum.slice(0, 9)}
-        {#if albums.length > 1}<h3 class="album-title">{album}</h3>{/if}
+        {#if albums.length > 1}<h3 class="album-title">{inAlbum[0] ? itemAlbum(inAlbum[0]) : album}</h3>{/if}
         <div class="grid">
           {#each visible as i (i.id)}
-            <button class="cell" onclick={() => pickItem(i)} disabled={i.owned} aria-label={t('child_shop.item_aria', { name: i.name, count: i.price ?? 0 })}>
-              <ItemImage url={i.imageUrl} name={i.name} rarity={i.rarity} size={76} />
-              <span class="cell-name">{i.name}</span>
+            <button class="cell" onclick={() => pickItem(i)} disabled={i.owned} aria-label={t('child_shop.item_aria', { name: itemName(i), count: i.price ?? 0 })}>
+              <ItemImage url={i.imageUrl} name={itemName(i)} rarity={i.rarity} size={76} />
+              <span class="cell-name">{itemName(i)}</span>
               {#if i.owned}
                 <span class="owned">{t('child_shop.owned')}</span>
               {:else}
@@ -205,8 +206,8 @@
       <h2>{reward.name}</h2>
       {#if reward.oneTime}<p class="muted small">{t('child_shop.one_time_info')}</p>{/if}
     {:else if item}
-      <ItemImage url={item.imageUrl} name={item.name} rarity={item.rarity} size={120} />
-      <h2>{item.name}</h2>
+      <ItemImage url={item.imageUrl} name={itemName(item)} rarity={item.rarity} size={120} />
+      <h2>{itemName(item)}</h2>
       <span class="badge">{rarityLabel(item.rarity)}</span>
     {/if}
     {#if result}
@@ -232,7 +233,7 @@
         </button>
         {#if piggy?.goal && !isGoal}
           <p class="muted small">
-            {t('child_shop.replace_goal', { goal: piggy.goal.name })}
+            {t('child_shop.replace_goal', { goal: itemName(piggy.goal) })}
             {piggy.saved > cost ? t('child_shop.replace_goal_overflow', { points: piggy.saved - cost }) : t('child_shop.replace_goal_keep')}
           </p>
         {/if}

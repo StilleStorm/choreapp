@@ -27,8 +27,7 @@ export function templateBadge(tpl: TemplateDto, nameOf: (id: string) => string |
   if (recurring) return t('templates.badge_not_assigned');
   if (tpl.lastDate) {
     const date = dayMonth(tpl.lastDate);
-    // i18n-missing: `templates.badge_last` is in the catalogue but has no translations, so it is not in the dictionaries.
-    return tMaybe('templates.badge_last', { date }) ?? `Ostatnio ${date}`;
+    return t('templates.badge_last', { date });
   }
   return t('templates.badge_never');
 }

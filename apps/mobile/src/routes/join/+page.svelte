@@ -5,8 +5,9 @@
   import { api, ApiFailure } from '#lib/api.js';
   import { Busy } from '#lib/busy.svelte.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import LanguagePicker from '#lib/components/LanguagePicker.svelte';
   import Icon from '#lib/components/Icon.svelte';
-  import { t, tHtml } from '#lib/i18n.svelte.js';
+  import { i18n, t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { inviteTokenFrom, isNative, scanQr } from '#lib/native.js';
   import { pending } from '#lib/pending.js';
@@ -107,6 +108,8 @@
         '/v1/invites/redeem',
         {
           ...ref,
+          // Used when a new member joins; an existing one keeps their own language.
+          locale: i18n.locale,
           ...(info.kind === 'join' ? { name } : {}),
           ...(info.kind === 'join' && info.role === 'parent' ? { email, password } : {}),
           ...(info.kind === 'reset' ? { password } : {}),
@@ -128,7 +131,10 @@
 </script>
 
 <main class="screen no-tabs auth">
-  <BackHeader title={t(info ? (info.kind === 'reset' ? 'join.title_reset' : 'join.title_welcome') : addingHome ? 'join.title_add_home' : asParent ? 'join.title_as_parent' : 'join.title_default')} back={addingHome ? '/child/profile' : '/welcome'} />
+  <BackHeader title={t(info ? (info.kind === 'reset' ? 'join.title_reset' : 'join.title_welcome') : addingHome ? 'join.title_add_home' : asParent ? 'join.title_as_parent' : 'join.title_default')} back={addingHome ? '/child/profile' : '/welcome'}>
+    <!-- Before login only: a signed-in child adding a home keeps the account's language. -->
+    {#snippet action()}{#if !session.me}<LanguagePicker compact />{/if}{/snippet}
+  </BackHeader>
 
   {#if !info}
     {#if addingHome}

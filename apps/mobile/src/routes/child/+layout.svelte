@@ -4,7 +4,8 @@
   import PackOpening from '#lib/components/PackOpening.svelte';
   import TabBar, { type Tab } from '#lib/components/TabBar.svelte';
   import { doneLabel } from '#lib/doneLabel.svelte.js';
-  import { t } from '#lib/i18n.svelte.js';
+  import { startFurigana } from '#lib/furigana.js';
+  import { i18n, t } from '#lib/i18n.svelte.js';
   import { offline } from '#lib/offline.svelte.js';
   import { packs } from '#lib/packs.svelte.js';
   import { session } from '#lib/session.svelte.js';
@@ -23,6 +24,18 @@
     if (!theme) return;
     document.documentElement.dataset.theme = theme;
     return () => delete document.documentElement.dataset.theme;
+  });
+
+  // Japanese writing chosen by the child: line heights (themes-ja.css) and readings above kanji.
+  $effect(() => {
+    const script = i18n.locale === 'ja' ? i18n.script : 'kanji';
+    if (script === 'kanji') return;
+    document.documentElement.dataset.jaScript = script;
+    const stop = script === 'furigana' ? startFurigana() : undefined;
+    return () => {
+      stop?.();
+      delete document.documentElement.dataset.jaScript;
+    };
   });
 
   $effect(() => {

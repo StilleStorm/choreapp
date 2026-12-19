@@ -45,8 +45,7 @@ export function pageRange(slots: readonly { no: number }[]): string {
   if (!slots.length) return '';
   const a = slots[0]!.no;
   const b = slots[slots.length - 1]!.no;
-  // i18n-missing: no catalogue key for the page header ("naklejka 13" / "naklejki 1–6").
-  return a === b ? `naklejka ${a}` : `naklejki ${a}–${b}`;
+  return a === b ? t('album.page_range_one', { number: a }) : t('album.page_range', { from: a, to: b });
 }
 
 const TILTS = [-2.5, 1.5, -1, 2.5, -1.8, 1, 2, -2.2, 0.8];

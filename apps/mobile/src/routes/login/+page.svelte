@@ -3,6 +3,7 @@
   import { goto } from '$app/navigation';
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import LanguagePicker from '#lib/components/LanguagePicker.svelte';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
@@ -34,7 +35,9 @@
 </script>
 
 <main class="screen no-tabs auth">
-  <BackHeader title={t('login.title')} back="/welcome" />
+  <BackHeader title={t('login.title')} back="/welcome">
+    {#snippet action()}<LanguagePicker compact />{/snippet}
+  </BackHeader>
   <form class="stack" onsubmit={submit}>
     <label class="field">
       <span>{t('auth.email_label')}</span>

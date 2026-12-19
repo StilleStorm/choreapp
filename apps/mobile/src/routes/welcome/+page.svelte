@@ -1,5 +1,6 @@
 <script lang="ts">
   import Icon from '#lib/components/Icon.svelte';
+  import LanguagePicker from '#lib/components/LanguagePicker.svelte';
   import ParentReturn from '#lib/components/ParentReturn.svelte';
   import { leaveIfSignedIn } from '#lib/guards.svelte.js';
   import { t, tHtml } from '#lib/i18n.svelte.js';
@@ -18,6 +19,8 @@
 
 <main class="welcome">
   <header class="band">
+    <!-- Before login: the language of this phone (a new account starts in it). -->
+    <div class="lang"><LanguagePicker compact /></div>
     <div class="stage">
       {#each kids as k (k.src)}
         <img class="kid {k.cls}" src={k.src} alt="" width="64" height="64" />
@@ -81,6 +84,20 @@
     border-radius: 0 0 50% 50% / 0 0 32px 32px;
     display: flex;
     justify-content: center;
+    position: relative;
+  }
+  /* Top corner, above the stickers: small, out of the way of the four actions. */
+  .lang {
+    position: absolute;
+    top: calc(var(--safe-top) + 4px);
+    right: 10px;
+    z-index: 2;
+    color: var(--brown);
+  }
+  .lang :global(.pill) {
+    min-height: 32px;
+    background: var(--cream);
+    font-size: 0.85rem;
   }
   .stage {
     position: relative;

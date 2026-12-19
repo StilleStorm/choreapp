@@ -8,10 +8,11 @@
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import InviteSheet from '#lib/components/InviteSheet.svelte';
+  import LanguagePicker from '#lib/components/LanguagePicker.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import ThemeAvatarGrid from '#lib/components/ThemeAvatarGrid.svelte';
   import { deviceStatus, devices, metaJoin } from '#lib/format.js';
-  import { intlTag, t, tHtml } from '#lib/i18n.svelte.js';
+  import { i18n, intlTag, t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -121,6 +122,18 @@
     } catch (e) {
       memberError = errorMessage(e);
     }
+  }
+
+  // Language: the adult's own, and each child's (in the child's sheet).
+  /** Translators hear about mistakes by e-mail; the subject is for the developers, not translated. */
+  const reportHref = $derived(`mailto:hello@stillestormstudio.com?subject=${encodeURIComponent(`[Zadania] Translation: ${i18n.locale}`)}`);
+  async function setMyLanguage(code: string) {
+    await session.setLanguage(code);
+    themeAvatars = []; // their names came in the previous language
+  }
+  async function setChildLanguage(child: MemberDto, code: string) {
+    await session.setMemberLanguage(child.id, code);
+    if (selected?.id === child.id) selected = session.member(child.id) ?? selected;
   }
 
   // Theme avatars: adults may wear them too, instead of a photo.
@@ -452,6 +465,10 @@
         </span>
         <Icon name="chevron" size={20} />
       </a>
+      <LanguagePicker value={session.me?.locale ?? i18n.locale} onpick={setMyLanguage}>
+        <!-- Adults only (a link out of the app), like the contact address in "O aplikacji". -->
+        <a class="btn ghost small" href={reportHref}>{t('lang.report_error')}</a>
+      </LanguagePicker>
       {#if selfUpdates}
         <a class="row member" href="/update">
           <Icon name="download" />
@@ -572,6 +589,10 @@
     {#if memberError}<div class="error-box">{memberError}</div>{/if}
 
     {#if selected.role === 'child'}
+      {@const child = selected}
+      <div class="list">
+        <LanguagePicker value={child.locale ?? 'pl'} onpick={(code) => setChildLanguage(child, code)} />
+      </div>
       <p class="device-status"><Icon name="phone" size={18} /> {deviceStatus(deviceCount(selected))}</p>
       <button class="btn block" onclick={() => openInvite('child', selected, true)}>
         <Icon name="plus" /> {t('parent_settings.add_device_button')}

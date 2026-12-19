@@ -4,6 +4,7 @@
   import type { ItemDto, PackDto } from '@choreapp/shared';
   import { page } from '$app/state';
   import { api, request } from '#lib/api.js';
+  import { itemAlbum, itemName } from '#lib/catalogNames.js';
   import { Busy } from '#lib/busy.svelte.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
@@ -119,7 +120,7 @@
 </script>
 
 <main class="screen">
-  <BackHeader title={pack?.name ?? t('parent_pack.fallback_title')} back="/parent/rewards" />
+  <BackHeader title={pack ? itemName(pack) : t('parent_pack.fallback_title')} back="/parent/rewards" />
   {#if error}<div class="error-box">{error}</div>{/if}
   {#if pack}
     <p class="muted small">
@@ -175,13 +176,14 @@
     {/if}
 
     {#each albums as a (a)}
+      {@const inAlbum = items.filter((i) => i.album === a)}
       <section class="section">
-        <h2 class="section-title">{a}</h2>
+        <h2 class="section-title">{inAlbum[0] ? itemAlbum(inAlbum[0]) : a}</h2>
         <div class="grid">
-          {#each items.filter((i) => i.album === a) as i (i.id)}
+          {#each inAlbum as i (i.id)}
             <button class="cell" onclick={() => openItem(i)} disabled={pack.builtIn}>
-              <ItemImage url={i.imageUrl} name={i.name} rarity={i.rarity} size={64} />
-              <span class="name">{i.name}</span>
+              <ItemImage url={i.imageUrl} name={itemName(i)} rarity={i.rarity} size={64} />
+              <span class="name">{itemName(i)}</span>
               <span class="meta">{i.price === null ? t('parent_pack.item_meta_drop', { kind: kindLabel(i.kind) }) : t('parent_pack.item_meta_price', { kind: kindLabel(i.kind), price: i.price })}</span>
             </button>
           {/each}

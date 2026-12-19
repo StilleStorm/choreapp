@@ -10,11 +10,13 @@
   import Avatar from '#lib/components/Avatar.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import ItemImage from '#lib/components/ItemImage.svelte';
+  import LanguagePicker from '#lib/components/LanguagePicker.svelte';
   import ParentReturn from '#lib/components/ParentReturn.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import ThemeAvatarGrid from '#lib/components/ThemeAvatarGrid.svelte';
   import { metaJoin } from '#lib/format.js';
-  import { t } from '#lib/i18n.svelte.js';
+  import { itemName, withoutPrefix } from '#lib/catalogNames.js';
+  import { i18n, t, type JaScript } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -71,6 +73,22 @@
       busy = false;
     }
   }
+
+  // Language (saved on the account), and for Japanese how it is written (kept on this phone).
+  async function setLanguage(code: string) {
+    await session.setLanguage(code);
+    await load(); // album and sticker names come translated from the server
+  }
+  /**
+   * Japanese writing modes, labelled in Japanese whatever the app language
+   * (they are only shown in Japanese): kana only / kanji with readings above
+   * (furigana) / standard kanji.
+   */
+  const JA_SCRIPTS: readonly { value: JaScript; label: string }[] = [
+    { value: 'kana', label: 'かな' },
+    { value: 'furigana', label: '漢字＋ふりがな' },
+    { value: 'kanji', label: '漢字' },
+  ];
 
   // Avatar item / frame
   let lookOpen = $state(false);
@@ -198,6 +216,20 @@
   </section>
   {/if}
 
+  <section class="section">
+    <div class="list">
+      <LanguagePicker value={me.locale ?? i18n.locale} onpick={setLanguage} />
+    </div>
+    {#if i18n.locale === 'ja'}
+      <h2 class="section-title">{t('lang.script_title')}</h2>
+      <div class="segmented scripts" lang="ja">
+        {#each JA_SCRIPTS as s (s.value)}
+          <button aria-pressed={i18n.script === s.value} onclick={() => i18n.setScript(s.value)}>{s.label}</button>
+        {/each}
+      </div>
+    {/if}
+  </section>
+
   <a class="btn ghost small" href="/about">{t('child_profile.about_link')}</a>
 </main>
 
@@ -235,7 +267,7 @@
       {#each ownedAvatars as a (a.id)}
         <button class="pick" aria-pressed={isWorn(a)} onclick={() => wear(a.id, me.frameItemId)}>
           <img src={a.imageUrl} alt="" width="64" height="64" />
-          <span>{a.name}</span>
+          <span>{itemName(a)}</span>
         </button>
       {/each}
     </div>
@@ -248,8 +280,8 @@
       </button>
       {#each ownedFrames as f (f.id)}
         <button class="pick" aria-pressed={isWorn(f)} onclick={() => wear(me.avatarItemId, f.id)}>
-          <ItemImage url={f.imageUrl} name={f.name} rarity={f.rarity} size={64} />
-          <span>{f.name.replace(t('child_profile.frame_name_prefix'), '')}</span>
+          <ItemImage url={f.imageUrl} name={itemName(f)} rarity={f.rarity} size={64} />
+          <span>{withoutPrefix(itemName(f), t('child_profile.frame_name_prefix'))}</span>
         </button>
       {/each}
     </div>
@@ -341,6 +373,11 @@
     flex: 1;
     display: flex;
     flex-direction: column;
+  }
+  /* The middle label (kanji with furigana) is the longest of the three. */
+  .scripts button {
+    font-size: 0.9rem;
+    padding: 0 4px;
   }
   .pick-grid {
     display: grid;

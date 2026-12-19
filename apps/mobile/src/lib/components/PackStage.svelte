@@ -8,6 +8,7 @@
   import type { Rarity } from '@choreapp/core';
   import { onDestroy } from 'svelte';
   import { Busy } from '../busy.svelte.js';
+  import { itemAlbum, itemName } from '../catalogNames.js';
   import { t } from '../i18n.svelte.js';
   import { haptic } from '../native.js';
   import { pending } from '../pending.js';
@@ -330,7 +331,7 @@
 
     <!-- The sticker waits inside the pack (behind its front) until it slides out. -->
     <div class="sticker" bind:this={stickerEl} style:opacity={stage === 'summary' ? 0 : undefined}>
-      <img src={item.imageUrl} alt={stage === 'shown' ? item.name : ''} draggable="false" />
+      <img src={item.imageUrl} alt={stage === 'shown' ? itemName(item) : ''} draggable="false" />
     </div>
 
     <div class="pack-wrap" class:hide={stage === 'summary'}>
@@ -376,8 +377,8 @@
     {:else if stage === 'shown'}
       <div class="card result landed">
         <h2>{pack.items.length > 1 ? t('pack_stage.sticker_n_of', { index: index + 1, total: pack.items.length }) : t('pack_stage.new_sticker')}</h2>
-        <p class="name">{item.name}</p>
-        <p class="muted small">{t('pack_stage.rarity_album', { rarity: rarityLabel(item.rarity), album: item.album })}</p>
+        <p class="name">{itemName(item)}</p>
+        <p class="muted small">{t('pack_stage.rarity_album', { rarity: rarityLabel(item.rarity), album: itemAlbum(item) })}</p>
         {#if last && pack.items.length === 1}
           <div class="actions">
             <button class="btn primary" onclick={() => finish(null)} use:pending={leaving.is('next')}>{primaryLabel}</button>
@@ -393,8 +394,8 @@
         <div class="row-items" class:single={pack.items.length === 1}>
           {#each pack.items as it (it.id)}
             <figure data-rarity={it.rarity}>
-              <img src={it.imageUrl} alt={it.name} />
-              <figcaption>{it.name}</figcaption>
+              <img src={it.imageUrl} alt={itemName(it)} />
+              <figcaption>{itemName(it)}</figcaption>
             </figure>
           {/each}
         </div>

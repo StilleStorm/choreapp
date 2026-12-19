@@ -4,6 +4,7 @@
   import { page as route } from '$app/state';
   import { albumPages, bookTone, coverItem, pageRange, percent, perPage, tilt, toGoText, type AlbumFilter, type Slot, type Tone } from '#lib/album.js';
   import { api } from '#lib/api.js';
+  import { albumTitle, itemName } from '#lib/catalogNames.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
@@ -249,7 +250,7 @@
     <div class="frame">
       {#if i.owned}
         <span class="stk" style:--tilt="{tilt(s.no)}deg">
-          <img src={i.imageUrl} alt={i.name} decoding="async" draggable="false" />
+          <img src={i.imageUrl} alt={itemName(i)} decoding="async" draggable="false" />
           {#if i.rarity === 'legendary'}<span class="holo"></span>{/if}
           <span class="no" aria-hidden="true">{s.no}</span>
           {#if i.isNew}<span class="new-badge">{t('child_album.new_badge')}</span>{/if}
@@ -261,7 +262,7 @@
       {/if}
     </div>
     <div class="nm">
-      {i.owned ? i.name : t('child_album.unknown_name')}
+      {i.owned ? itemName(i) : t('child_album.unknown_name')}
       {#if i.rarity !== 'common'}<span class="chip-r {i.rarity}">{rarityLabel(i.rarity)}</span>{/if}
     </div>
   </div>
@@ -270,7 +271,7 @@
 {#snippet leaf(p: number, under: boolean)}
   {@const slots = pages[p] ?? []}
   <div class="leaf card">
-    <div class="lf-head"><b>{album?.name}</b><span>{pageRange(slots)}</span></div>
+    <div class="lf-head"><b>{album ? albumTitle(album) : ''}</b><span>{pageRange(slots)}</span></div>
     {#if slots.length}
       <div class="slots" class:n6={per === 6}>
         {#each slots as s (s.no)}{@render slot(s)}{/each}
@@ -284,7 +285,7 @@
 {/snippet}
 
 <main class="screen">
-  <BackHeader title={album?.name ?? t('child_album.fallback_title')} back="/child/profile">
+  <BackHeader title={album ? albumTitle(album) : t('child_album.fallback_title')} back="/child/profile">
     {#snippet action()}
       {#if album}
         <button

@@ -2,12 +2,14 @@
   import BackHeader from '#lib/components/BackHeader.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import { PRIVACY_URL } from '#lib/api.js';
-  import { t } from '#lib/i18n.svelte.js';
+  import { i18n, t } from '#lib/i18n.svelte.js';
   import { appVersion } from '#lib/native.js';
   import { session } from '#lib/session.svelte.js';
   import { showSupport, supportLabel, supportUrl } from '#lib/support.js';
 
-  const WEBSITE = 'https://stillestormstudio.com/pl';
+  /** The studio's website has these language versions (app language → its path); the rest get English. */
+  const WEBSITE_PATHS: Record<string, string> = { pl: 'pl', en: 'en', es: 'es', nb: 'no', sv: 'sv', da: 'dk' };
+  const website = $derived(`https://stillestormstudio.com/${WEBSITE_PATHS[i18n.locale] ?? 'en'}`);
   const EMAIL = 'hello@stillestormstudio.com';
   const STUDIO = 'Stille Storm Studio';
 
@@ -32,7 +34,7 @@
     <h2>{t('app.name')}</h2>
     {#if version}<span class="muted small">{t('about.version', { version })}</span>{/if}
     {#if session.isParent}
-      <p>{madeBy[0]}<a href={WEBSITE} target="_blank" rel="noopener">{STUDIO}</a>{madeBy[1]}</p>
+      <p>{madeBy[0]}<a href={website} target="_blank" rel="noopener">{STUDIO}</a>{madeBy[1]}</p>
       <p>{contact[0]}<a href="mailto:{EMAIL}">{EMAIL}</a>{contact[1]}</p>
       {#if showSupport}
         <p>{support[0]}<a href={supportUrl()} target="_blank" rel="noopener">{supportLabel()}</a>{support[1]}</p>

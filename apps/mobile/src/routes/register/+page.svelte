@@ -3,7 +3,8 @@
   import { goto } from '$app/navigation';
   import { api, PRIVACY_URL } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
-  import { t } from '#lib/i18n.svelte.js';
+  import LanguagePicker from '#lib/components/LanguagePicker.svelte';
+  import { i18n, t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -36,7 +37,7 @@
     busy = true;
     try {
       const timezone = Intl.DateTimeFormat().resolvedOptions().timeZone || 'Europe/Warsaw';
-      const s = await api.post<SessionDto>('/v1/auth/register', { familyName, parentName, email, password, timezone }, { public: true });
+      const s = await api.post<SessionDto>('/v1/auth/register', { familyName, parentName, email, password, timezone, locale: i18n.locale }, { public: true });
       await session.signIn(s);
       await goto('/parent', { replace: true });
     } catch (err) {
@@ -48,7 +49,9 @@
 </script>
 
 <main class="screen no-tabs auth">
-  <BackHeader title={t('register.title')} back="/welcome" />
+  <BackHeader title={t('register.title')} back="/welcome">
+    {#snippet action()}<LanguagePicker compact />{/snippet}
+  </BackHeader>
   <p class="muted">{t('register.intro')}</p>
   <form class="stack" onsubmit={submit}>
     <label class="field">
