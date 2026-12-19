@@ -248,6 +248,9 @@ importers:
       '@choreapp/core':
         specifier: workspace:*
         version: link:../../packages/core
+      '@choreapp/i18n':
+        specifier: workspace:*
+        version: link:../../packages/i18n
       '@choreapp/shared':
         specifier: workspace:*
         version: link:../../packages/shared
@@ -287,6 +290,15 @@ importers:
         version: 5.1.1(vite@8.3.8(esbuild@0.28.2))
 
   packages/core:
+    devDependencies:
+      typescript:
+        specifier: ^7.0.2
+        version: 7.0.2
+      vitest:
+        specifier: ^5.1.1
+        version: 5.1.1(vite@8.3.8(esbuild@0.28.2))
+
+  packages/i18n:
     devDependencies:
       typescript:
         specifier: ^7.0.2

@@ -1,13 +1,17 @@
 import { describe, expect, it } from 'vitest';
-import { capitalize, dayMonth, deviceStatus, devices, longDate, parentAccusative, plural, points, relativeDay, streakHint } from './format.js';
+import { afterAll, beforeAll } from 'vitest';
+import { capitalize, dayMonth, days, deviceStatus, devices, isoWeekdayShort, longDate, nameList, points, relativeDay, streakHint } from './format.js';
+import { i18n, t, tMaybe } from './i18n.svelte.js';
 
 describe('Polish formatting', () => {
+  beforeAll(() => i18n.use('pl', false));
+
   it('plural forms', () => {
     expect([1, 2, 4, 5, 11, 12, 14, 21, 22, 25, 112, 122].map((n) => points(n))).toEqual([
       '1 punkt', '2 punkty', '4 punkty', '5 punktów', '11 punktów', '12 punktów', '14 punktów',
       '21 punktów', '22 punkty', '25 punktów', '112 punktów', '122 punkty',
     ]);
-    expect(plural(0, 'zadanie', 'zadania', 'zadań')).toBe('zadań');
+    expect(points(0)).toBe('0 punktów');
   });
 
   it('streak hint: tasks left today', () => {
@@ -36,17 +40,55 @@ describe('Polish formatting', () => {
   });
 
   it('relative days', () => {
-    expect(relativeDay('2026-11-25', '2026-11-25')).toBe('dziś');
+    expect(relativeDay('2026-11-25', '2026-11-25')).toBe('dzisiaj'); // wording comes from Intl (CLDR)
     expect(relativeDay('2026-11-24', '2026-11-25')).toBe('wczoraj');
     expect(relativeDay('2026-11-26', '2026-11-25')).toBe('jutro');
     expect(relativeDay('2026-11-20', '2026-11-25')).toBe('5 dni temu');
     expect(relativeDay('2026-03-30', '2026-03-29')).toBe('jutro'); // across the DST switch
   });
 
-  it('"czeka na mamę/tatę"', () => {
-    expect(parentAccusative(['Mama', 'Tata'])).toBe('mamę/tatę');
-    expect(parentAccusative(['Mama'])).toBe('mamę');
-    expect(parentAccusative(['Tata'])).toBe('tatę');
-    expect(parentAccusative(['Kasia', 'Marek'])).toBe('rodzica');
+  it('name lists are joined by Intl, never inflected', () => {
+    expect(nameList(['Ola'])).toBe('Ola');
+    expect(nameList(['Ola', 'Zosia', 'Kuba'])).toBe('Ola, Zosia i Kuba');
+  });
+});
+
+describe('other languages', () => {
+  afterAll(() => i18n.use('pl', false));
+
+  it('German: plurals, dates and lists', async () => {
+    await i18n.use('de', false);
+    expect([1, 2, 5].map(points)).toEqual(['1 Punkt', '2 Punkte', '5 Punkte']);
+    expect(dayMonth('2026-11-25')).toBe('25. November');
+    expect(longDate('2026-11-25')).toBe('Mittwoch, 25. November');
+    expect(relativeDay('2026-11-26', '2026-11-25')).toBe('morgen');
+    expect(nameList(['Ola', 'Zosia', 'Kuba'])).toBe('Ola, Zosia und Kuba');
+    expect(isoWeekdayShort(1)).toBe('Mo');
+  });
+
+  it('Ukrainian: four plural forms', async () => {
+    await i18n.use('uk', false);
+    expect([1, 2, 5, 21].map(days)).toEqual(['1 день', '2 дні', '5 днів', '21 день']);
+  });
+
+  it('Portuguese: zero is plural', async () => {
+    await i18n.use('pt', false);
+    expect(points(0)).toMatch(/pontos/);
+    expect(points(1)).toMatch(/ponto$/);
+  });
+
+  it('Japanese: kana mode swaps child texts, parents keep kanji', async () => {
+    await i18n.use('ja', false);
+    expect(t('child_layout.tab_today')).toBe('今日');
+    await i18n.setScript('kana', false);
+    expect(t('child_layout.tab_today')).toBe('きょう');
+    expect(i18n.reading('child_layout.tab_today')).toBe('きょう');
+    await i18n.setScript('kanji', false);
+  });
+
+  it('unknown keys', async () => {
+    await i18n.use('en', false);
+    expect(tMaybe('err.no_such_code')).toBeUndefined();
+    expect(tMaybe('err.network')).toBeTruthy();
   });
 });

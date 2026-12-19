@@ -1,0 +1,5 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "types": [], "lib": ["ES2023", "DOM"], "resolveJsonModule": true },
+  "include": ["src", "generated/keys.ts"]
+}

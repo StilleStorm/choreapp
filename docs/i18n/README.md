@@ -17,6 +17,7 @@ Wejście do procesu: skill `/teksty` (`.claude/skills/teksty/SKILL.md`). Role: `
 | `translations/<kod>/*.json` | gotowe tłumaczenia, ten sam podział na pliki i te same klucze co `source/` |
 | `lang/ja-kanji.json` | listy kanji według klas (教育漢字, 常用漢字) do kontroli skryptem |
 | `../../scripts/i18n_tools.py` | narzędzia redaktora: `split` (partie), `blind` (plik na ślepo), `merge` (scalenie przeglądów), `check` (kontrola) |
+| `CODE.md` | zasady dla kodu: jak aplikacja i serwer korzystają ze słowników |
 | `work/<kod>/` | robocze wyniki przeglądów (można usuwać po zamknięciu fali) |
 
 Języki i fale (decyzja Pjotera 15.12.2026): pl (źródło); fala 1: en, de, uk, es, fr; fala 2: cs, sk, lt, nb, sv, da, fi; fala 3: it, pt, nl; fala 4 (18.12.2026): ja. Białoruski i rosyjski: nie.
