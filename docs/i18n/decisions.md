@@ -331,3 +331,56 @@ Pliki robocze: `work/small2-2026-12-19-*.json` (src, tr, blind-w1…w4, naturaln
 
 **Przebieg i kontrola.** 53 teksty; 7 uruchomień ról: 1 tłumacz, 4 recenzentów naturalności, 1 recenzent znaczenia, 1 arbiter; ok. 0,28 mln tokenów. Zmiany po przeglądzie: naturalność 21 propozycji (11 przyjętych, 4 odrzucone, reszta zastąpiona fixem/arbitrem), znaczenie 13 fixów, arbiter: 2 spory ja + ujednolicenie czasownika w 8 językach. `i18n_tools.py check`: 0 problemów w en, de, uk, es, fr, cs, sk, fi, it, pt, nl, ja; znane sprzed zmiany: lt (fałszywe „polskie znaki” – 2 nowe trafienia tego samego rodzaju na ą/ė w nowych tekstach, oraz {bonus}), „Wisła” w katalogu nb/sv/da. Budowy słowników i testów nie uruchamiano (robi koordynator).
 - Otwarte: fr 38 i sv 38 są dokładnie na limicie – sprawdzić na zrzucie (WebView 91); fi `_illustrations` „tilaustyönä … tilaaja” (uwaga naturalności o powtórzeniu – zostawione, bo poprawka dopisywała „tekoäly”); (kod) podmiana trzech napisów źródła + para kana dla ja.
+
+## 2026-12-19 · nowe nazwy da/ja/en (kolizje w Google Play)
+Pliki robocze: `work/names-2026-12-19/` (`collisions.md`, `shortlist.md`, `BRIEF-titles.md`, `<kod>-titles-tr.json`, `ja-ganbari-blind/-naturalness.json`, `da-name-*`, `en-name-*`, `names-final-meaning-in.json`, `names-final-meaning.json`, `applied.json`).
+
+**Decyzja Pjotera (19.12.2026 wieczór, ostateczna):** nazwy pod ikoną da „Klaret!” → **„Heltedag”**, ja 「できた！」 → **「がんばりシール」** (jego propozycja), en „I Did It!” → **„Missionaut”**; it zostaje „Fatto!”. Powód: kolizje z aplikacjami tej samej kategorii w Google Play danego kraju (`collisions.md`). Oceny samej nazwy japońskiej Pjoter nie chce („podoba mi się znaczenie i nie koliduje”); ucięcie „…” pod ikoną mu nie przeszkadza. Dział oceniał tylko teksty wokół nazw (mała zmiana: tłumacz → naturalność na ślepo → znaczenie; bez sporu, arbiter niepotrzebny).
+
+**Tytuły w sklepie (wybór działu, ≤30 znaków):**
+- ja 「がんばりシール｜ミッションとごほうび」 (18) – na ślepo „natural”, nr 1 z 5; nie powtarza シール. Odrzucone: 「…　家族のミッション」 (nie mówi, czym jest aplikacja), 「…　おうちのミッションとごほうび」 (22; propozycja recenzenta, ale おうち skręca w stronę prac domowych).
+- da „Heltedag – sjove udfordringer” (29) – „natural”, nr 1; „sjove” zdejmuje odczytanie „udfordringer” = problemy. Odrzucone m.in. „– familieudfordringer” (brzmi jak poradnia rodzinna), „– klistermærker” (odd).
+- en „Missionaut: Stickers & Rewards” (30) – „natural”, nr 1 u tłumacza i recenzenta; dwukropek zamiast „–” (z półpauzą 31 znaków) – świadomy wyjątek od karty en. Zapas z półpauzą: „Missionaut – Stickers & Points” (30).
+
+**Zmienione klucze** (stare → nowe: `work/names-2026-12-19/applied.json`):
+- wszystkie trzy: `app.name`; `store.title`; `store.full_description` (zdanie otwierające i zamykające; da mówiło jeszcze „appen Udfordringer”; ja dodatkowo 「できた！」をタップ → 「できた！」ボタンをタップ, bo przycisk nie jest już nazwą).
+- da `api.json`: powrót do brzmień sprzed „Klaret!” w `email_reset.intro`, `email_reset.reply_footer`, `tester_email.subject`, `tester_email.intro_html`, `tester_email.intro_text`. Zostają w brzmieniu z rana: `page_delete.subtitle` („{controller} – appen {app_name}” – recenzent na ślepo woli je od wersji z przecinkiem), `tester_email.footer_unsubscribe`.
+- en `api.json`: `email_reset.intro` („a {app_name} account (the family missions and rewards app)”), `tester_email.subject` („{app_name} {version} is ready!”).
+- ja `api.json`: bez zmian – wszystkie 13 zdań z 「{app_name}」アプリ / 【{app_name}】 czyta się dobrze (na ślepo „fine”).
+
+**Rozstrzygnięcia recenzenta znaczenia:** ja `store.short_description` zostaje (naturalność chciała usunąć シール pod tytułem; źródło wymienia naklejki – powtórzenie nie jest błędem); da `email_reset.intro` – wersja z nawiasem sprzed „Klaret!” zamiast propozycji z myślnikiem (karta: „appen {app_name}”); en `page_delete.subtitle` zostaje („by {controller}” przypisywałoby autorstwo administratorowi danych).
+
+**Otwarte:**
+- ja – nazwa obok terminu シール w aplikacji (na ślepo „confusing”/„repetitive”, bez poprawki tekstem): napis marki na grafice paczki (`pack_stage.brand_title` = `{app_name}` nad 「新しいシール！」/「シール帳へ」 – czyta się jak zawartość paczki), nagłówek powiadomienia Androida nad 「…：新しいシールをもらったよ！」, zakładka sklepu 「シール」. Do decyzji Pjotera/projektu, nie tekstów.
+- `i18n_tools.py check ja`: 2 problemy z reguły szerokości – `app.name` 14 > 12 (7 znaków pełnej szerokości; przyjęte przez Pjotera) i `store.title` 36 > 30 (reguła liczy szerokość, Google Play liczy znaki: 18). Wymaga wyjątku w narzędziu albo `max` w źródle – poza zakresem tekstów.
+- da: „DayHero” (App Store DK, ta sama nisza) – recenzent na ślepo: „noticeable, close to confusing”; ryzyko przyjęte z decyzją. Uwagi naturalności niezwiązane z nazwą, do następnej małej zmiany: `tester_email.kids_intro` („på en af to måder” – kalka), `tester_email.kids_after_launch` (sztywna strona bierna). en: `tester_email.kids_intro` („(Google accounts of minors)”, „While testing is on”). ja: 「連続記録を続けると」 w opisie sklepu (tautologia).
+- Przed publikacją: J-PlatPat (ja), DKPTO/EUIPO (da), USPTO/UKIPO (en) – ręcznie; (kod) build i18n → `values-*/strings.xml`, `webview.html`, słowniki; komentarz o nazwie w `glossary.json` it/fr poprawiony.
+- Pomiar: 7 uruchomień ról (2 tłumaczy, 3 recenzentów naturalności, 1 znaczenia; arbiter 0), ok. 0,24 mln tokenów; 16 zmienionych wpisów w 3 językach.
+
+## 2026-12-19 · japoński: teksty wokół nazwy がんばりシール
+Pliki robocze: `work/ja-around-name-2026-12-19/` (`candidates.json`, `blind.json` + `blind-keymap.json`, `naturalness.json`, `meaning-in.json`, `meaning.json`, `arbiter.json`). Nazwa 「がんばりシール」 jest ostateczna (Pjoter); ocenę tekstów wokół niej Pjoter oddał działowi, więc wszystkie cztery miejsca z „Otwarte” (wpis wyżej) rozstrzygnął arbiter – nic nie wraca do Pjotera. Ścieżka: tłumacz (2–3 wersje na miejsce) → naturalność na ślepo (nowy czytelnik) → znaczenie → arbiter.
+
+### 1. Grafika paczki – `pack_stage.brand_title`, `pack_stage.brand_tagline` · BEZ ZMIAN
+- Zostaje: 「がんばりシール」 (duży napis, `{app_name}`) / 「家族ミッション」, kana 「かぞくミッション」 – dosłownie: „Naklejka za staranie” / „rodzinne misje”.
+- Tłumacz: nazwa + 「ミッションパック」 („paczka misji”). Recenzent naturalności (dzisiejszy): obecna para „natural”, nazwa czyta się jak marka – tak wyglądają prawdziwe japońskie paczki (marka duża, seria mała); 「ミッションパック」 „odd” (= paczka z misjami); własna propozycja 「ボーナスパック」 („paczka bonusowa”). Recenzent znaczenia: obecna para; 「ボーナスパック」 to nieprawda dla paczek kupionych w sklepie.
+- Powód (kryterium 2 i 3): dwaj czytelnicy na ślepo różnią się w ocenie (wcześniejszy: „czyta się jak zawartość”), ale to odczytanie nie jest fałszywe – w paczce naprawdę są naklejki za staranie; każda wersja tekstowa jest gorsza: „paczka misji” myli, „bonus” bywa nieprawdą (ta sama grafika owija naklejki z misji, paczki za serię i zakupy), 「シールパック」 („paczka naklejek”) usuwa markę i dokłada kolejne シール przed 「新しいシール！」. Obecna para = polskie źródło słowo w słowo. Wyjątek w `i18n_tools.py` niepotrzebny (tekst nadal drukuje `{app_name}`).
+- Uwaga dla projektu (nie teksty, na później): nazwa na opakowaniu jako logo (znak ikony + liternictwo) zamiast zwykłego pisma.
+
+### 2. Powiadomienie Androida – `notify.approved_body_new_sticker` · ZMIANA
+- Było: 「{title}：新しいシールをもらったよ！」 / 「{title}：あたらしい シールを もらったよ！」 („{title}: dostałeś nową naklejkę!”).
+- Jest: 「{title}：シールが届いたよ！」 / kana 「{title}：シールが とどいたよ！」 – dosłownie: „{title}: przyszły naklejki!” (japoński nie rozróżnia liczby: „naklejka/naklejki dotarły”).
+- Zgodnie: tłumacz, naturalność („natural”, nr 1 z 3), znaczenie, arbiter. Powód (kryterium 1 i 2): pod nagłówkiem systemu 「がんばりシール」 zdanie czyta się jak zdarzenie w aplikacji, nie jak kategoria naklejek; jest prawdziwe także wtedy, gdy dziecko dostało tylko nieotwartą paczkę za serię (ten sam tekst idzie w obu przypadkach – `notify.ts:230`; polskie „masz nową naklejkę” jest wtedy nieścisłe – do rozważenia przy okazji w źródle). Odrzucone: 「シール帳に新しいシールが入ったよ！」 („do albumu wpadła nowa naklejka”) – nieprawda przed otwarciem paczki. 届 = kanji 6. klasy (教育漢字).
+- Przy okazji (z tego samego przeglądu powiadomień) `notify.rejected_body_default`: było 「おうちの人から：もう一回やってみてね」 („Od kogoś z domu: spróbuj jeszcze raz”) – powtarzało tytuł 「{title}をもう一回やってみよう！」; jest 「おうちの人から：直してほしいところがあるよ」 / kana 「おうちの ひとから：なおして ほしい ところが あるよ」 – dosłownie: „Od kogoś z domu: jest coś, co prosimy poprawić” (bliżej pl „Rodzic prosi, żeby to poprawić.”). Tytuł zostaje. Pozostałe powiadomienia dziecka pod nagłówkiem z nazwą: bez zmian.
+- Nie zmienione, odnotowane: recenzent wolałby 「あと2つ」 zamiast 「あと{count}個」 w przypomnieniu – licznik 個/こ dla misji jest ustaleniem karty, zostaje.
+
+### 3. Ekrany dziecka (nazwa obok 「シール」) · BEZ ZMIAN
+- Nazwa jest widoczna dla dziecka tylko jako nagłówek powitania (nad 「家族のミッション」 – „rodzinne misje”), nagłówek „O aplikacji”, w przełączniku aplikacji i na paczce; na ekranie sklepu (nagłówek 「ショップ」, zakładki 「シール」「アバター」「フレーム」) nazwy nie ma. Tłumacz, naturalność (wszystkie trzy miejsca „fine”, marka czytelna), znaczenie i arbiter zgodnie: bez zmian; zakładka to termin glosariusza.
+
+### 4. Krótki opis w sklepie – `store.short_description` · ZMIANA
+- Było: 「おうちのおてつだいを子どものミッションに。ポイント・シール・ごほうび。広告なし。」 (40) – „Domowe pomaganie staje się misjami dziecka. Punkty, naklejki, nagrody. Bez reklam.”
+- Jest: 「おうちのおてつだいを子どものミッションに。シールを集めて、ポイントはごほうびと交換。広告なし。」 (47 z 80 znaków) – dosłownie: „Domowe pomaganie staje się misjami dziecka. Zbieraj naklejki, a punkty wymieniaj na nagrody. Bez reklam.”
+- Tłumacz: wersja bez naklejek (「…ポイントをためてごほうびと交換。」). Recenzent naturalności: bez naklejek opis mówi mniej; własna wersja = przyjęta. Recenzent znaczenia: przyjęta wersja zachowuje wszystkie elementy źródła.
+- Powód (teksty sklepu: obietnice wyznacza polskie źródło, potem kryterium 2): w tytule シール jest tylko częścią nazwy, więc opis bez naklejek obiecywałby mniej niż źródło. Powtórzenie słów tytułu w krótkim opisie jest w Google Play JP zwyczajne (i pomaga w wyszukiwaniu); w zdaniu z czasownikami czyta się jak wyjaśnienie, nie jak druga lista haseł. Świadomie zostaje: シール i ごほうび po razie w tytule i po razie w opisie.
+
+**Kontrola:** `i18n_tools.py check ja` – wynik w raporcie redaktora (0 problemów po zmianach). Karta `lang/ja.md`: nowa sekcja „Ustalenia 19.12.2026 – teksty wokół nazwy”. Do etapu kodu: build i18n (słowniki serwera i aplikacji), karta sklepu ja-JP – nowy krótki opis.
+**Pomiar:** 4 uruchomienia ról (tłumacz, naturalność, znaczenie, arbiter), ok. 0,16 mln tokenów; 3 zmienione wpisy (2 × `api.json`, 1 × `store.json`), 2 miejsca bez zmian.

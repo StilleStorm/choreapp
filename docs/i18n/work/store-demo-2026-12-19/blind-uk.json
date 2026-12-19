@@ -1,0 +1,176 @@
+{
+ "family.name": {
+  "text": "Родина Коваленків",
+  "who": "parent",
+  "where": "Name of the family, typed by a parent at registration; shown in parent settings",
+  "max": 24
+ },
+ "parent.mother": {
+  "text": "Мама",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 10,
+  "context": "this is the mother"
+ },
+ "parent.father": {
+  "text": "Тато",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 10,
+  "context": "this is the father"
+ },
+ "child.girl": {
+  "text": "Соломійка",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 10,
+  "context": "girl, age 9"
+ },
+ "child.boy": {
+  "text": "Матвійко",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 10,
+  "context": "boy, age 7"
+ },
+ "task.t1.title": {
+  "text": "Застели ліжко",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: bed; for: Соломійка, Матвійко"
+ },
+ "task.t2.title": {
+  "text": "Нагодуй кота",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: cat; for: Матвійко"
+ },
+ "task.t2.note": {
+  "text": "Одна мірка сухого корму",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: cat; for: Матвійко; mission: Нагодуй кота"
+ },
+ "task.t3.title": {
+  "text": "Вивчи уроки",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: books; for: Соломійка, Матвійко"
+ },
+ "task.t4.title": {
+  "text": "Накрий на стіл",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: plate; for: Матвійко"
+ },
+ "task.t4.note": {
+  "text": "Тарілки, прибори та склянки",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: plate; for: Матвійко; mission: Накрий на стіл"
+ },
+ "task.t5.title": {
+  "text": "Полий квіти",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: plant; for: Соломійка"
+ },
+ "task.t6.title": {
+  "text": "Винеси сміття",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: trash; for: Соломійка"
+ },
+ "task.t7.title": {
+  "text": "Прибери у своїй кімнаті",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: broom; for: Матвійко"
+ },
+ "task.t7.note": {
+  "text": "Іграшки в коробки, одяг у шафу",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: broom; for: Матвійко; mission: Прибери у своїй кімнаті"
+ },
+ "task.t8.title": {
+  "text": "Допоможи готувати вечерю",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: cooking; for: Соломійка"
+ },
+ "reward.r1": {
+  "text": "Морозиво на вихідних",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: icecream"
+ },
+ "reward.r2": {
+  "text": "Ще 30 хвилин гри",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: game"
+ },
+ "reward.r3": {
+  "text": "Вечір настільних ігор",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: chess"
+ },
+ "reward.r4": {
+  "text": "Кіно з мамою і татом",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: movie"
+ },
+ "reward.r5": {
+  "text": "День у парку розваг",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: rollercoaster"
+ },
+ "bonus.b1": {
+  "text": "За допомогу бабусі в саду",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 40,
+  "context": "to Матвійко (boy) from Тато"
+ },
+ "bonus.b2": {
+  "text": "Ти сама прибрала після вечері",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 40,
+  "context": "to Соломійка (girl) from Мама"
+ },
+ "redo.n1": {
+  "text": "Майже! Ще іграшки з-під ліжка",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 60,
+  "context": "mission: Прибери у своїй кімнаті; to Матвійко (boy) from Мама"
+ },
+ "redo.n2": {
+  "text": "Ще залишилися квіти на кухні",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 60,
+  "context": "mission: Полий квіти; to Соломійка (girl) from Тато"
+ }
+}

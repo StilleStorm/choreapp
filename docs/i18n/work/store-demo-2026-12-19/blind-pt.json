@@ -1,0 +1,176 @@
+{
+ "family.name": {
+  "text": "Família Silva",
+  "who": "parent",
+  "where": "Name of the family, typed by a parent at registration; shown in parent settings",
+  "max": 24
+ },
+ "parent.mother": {
+  "text": "Mãe",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 10,
+  "context": "this is the mother"
+ },
+ "parent.father": {
+  "text": "Pai",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 10,
+  "context": "this is the father"
+ },
+ "child.girl": {
+  "text": "Alice",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 10,
+  "context": "girl, age 9"
+ },
+ "child.boy": {
+  "text": "Miguel",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 10,
+  "context": "boy, age 7"
+ },
+ "task.t1.title": {
+  "text": "Fazer a cama",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: bed; for: Alice, Miguel"
+ },
+ "task.t2.title": {
+  "text": "Dar comida ao gato",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: cat; for: Miguel"
+ },
+ "task.t2.note": {
+  "text": "Uma medida de ração",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: cat; for: Miguel; mission: Dar comida ao gato"
+ },
+ "task.t3.title": {
+  "text": "Hora de estudar",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: books; for: Alice, Miguel"
+ },
+ "task.t4.title": {
+  "text": "Pôr a mesa",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: plate; for: Miguel"
+ },
+ "task.t4.note": {
+  "text": "Pratos, talheres e copos",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: plate; for: Miguel; mission: Pôr a mesa"
+ },
+ "task.t5.title": {
+  "text": "Regar as plantas",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: plant; for: Alice"
+ },
+ "task.t6.title": {
+  "text": "Levar o lixo",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: trash; for: Alice"
+ },
+ "task.t7.title": {
+  "text": "Arrumar o quarto",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: broom; for: Miguel"
+ },
+ "task.t7.note": {
+  "text": "Brinquedos nas caixas, roupa no armário",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: broom; for: Miguel; mission: Arrumar o quarto"
+ },
+ "task.t8.title": {
+  "text": "Ajudar a fazer o jantar",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: cooking; for: Alice"
+ },
+ "reward.r1": {
+  "text": "Sorvete no fim de semana",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: icecream"
+ },
+ "reward.r2": {
+  "text": "Mais meia hora de jogos",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: game"
+ },
+ "reward.r3": {
+  "text": "Jogo de tabuleiro juntos",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: chess"
+ },
+ "reward.r4": {
+  "text": "Cinema em família",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: movie"
+ },
+ "reward.r5": {
+  "text": "Parque de diversões",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: rollercoaster"
+ },
+ "bonus.b1": {
+  "text": "Por ajudar a avó no jardim",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 40,
+  "context": "to Miguel (boy) from Pai"
+ },
+ "bonus.b2": {
+  "text": "Por tirar a mesa sozinha",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 40,
+  "context": "to Alice (girl) from Mãe"
+ },
+ "redo.n1": {
+  "text": "Quase! Faltam os brinquedos debaixo da cama",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 60,
+  "context": "mission: Arrumar o quarto; to Miguel (boy) from Mãe"
+ },
+ "redo.n2": {
+  "text": "Ainda faltam as plantas da cozinha",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 60,
+  "context": "mission: Regar as plantas; to Alice (girl) from Pai"
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "family.name": {
+  "text": "Familien Nielsen",
+  "who": "parent",
+  "where": "Name of the family, typed by a parent at registration; shown in parent settings",
+  "max": 24
+ },
+ "parent.mother": {
+  "text": "Mor",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 10,
+  "context": "this is the mother"
+ },
+ "parent.father": {
+  "text": "Far",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 10,
+  "context": "this is the father"
+ },
+ "child.girl": {
+  "text": "Alma",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 10,
+  "context": "girl, age 9"
+ },
+ "child.boy": {
+  "text": "Malthe",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 10,
+  "context": "boy, age 7"
+ },
+ "task.t1.title": {
+  "text": "Red sengen",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: bed; for: Alma, Malthe"
+ },
+ "task.t2.title": {
+  "text": "Giv katten mad",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: cat; for: Malthe"
+ },
+ "task.t2.note": {
+  "text": "Én skefuld tørfoder",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: cat; for: Malthe; mission: Giv katten mad"
+ },
+ "task.t3.title": {
+  "text": "Læs i 20 minutter",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: books; for: Alma, Malthe"
+ },
+ "task.t4.title": {
+  "text": "Dæk bord",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: plate; for: Malthe"
+ },
+ "task.t4.note": {
+  "text": "Tallerkener, bestik og glas",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: plate; for: Malthe; mission: Dæk bord"
+ },
+ "task.t5.title": {
+  "text": "Vand blomsterne",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: plant; for: Alma"
+ },
+ "task.t6.title": {
+  "text": "Gå ud med skraldet",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: trash; for: Alma"
+ },
+ "task.t7.title": {
+  "text": "Ryd op på dit værelse",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: broom; for: Malthe"
+ },
+ "task.t7.note": {
+  "text": "Legetøj i kasserne, tøj i skabet",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: broom; for: Malthe; mission: Ryd op på dit værelse"
+ },
+ "task.t8.title": {
+  "text": "Hjælp med at lave aftensmad",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: cooking; for: Alma"
+ },
+ "reward.r1": {
+  "text": "Is i weekenden",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: icecream"
+ },
+ "reward.r2": {
+  "text": "30 min ekstra spilletid",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: game"
+ },
+ "reward.r3": {
+  "text": "Brætspilsaften",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: chess"
+ },
+ "reward.r4": {
+  "text": "Biograf med mor og far",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: movie"
+ },
+ "reward.r5": {
+  "text": "Tur i forlystelsespark",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: rollercoaster"
+ },
+ "bonus.b1": {
+  "text": "Du hjalp mormor i haven",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 40,
+  "context": "to Malthe (boy) from Far"
+ },
+ "bonus.b2": {
+  "text": "Du ryddede op efter maden helt selv",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 40,
+  "context": "to Alma (girl) from Mor"
+ },
+ "redo.n1": {
+  "text": "Næsten! Også legetøjet under sengen",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 60,
+  "context": "mission: Ryd op på dit værelse; to Malthe (boy) from Mor"
+ },
+ "redo.n2": {
+  "text": "Blomsterne i køkkenet mangler stadig vand",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 60,
+  "context": "mission: Vand blomsterne; to Alma (girl) from Far"
+ }
+}

@@ -75,6 +75,10 @@ NUM_VARS = {"count", "points", "total", "done", "owned", "page", "cost", "days",
 VAR_UNITS = {"time": 5, "version": 6}     # reszta: liczbowe 3, inne (imiona, tytuły) 8 – karta lang/ja.md
 
 
+# Decyzja Pjotera 19.12.2026: nazwa pod ikoną może być ucinana przez launcher („…”).
+LONG_OK = {("ja", "app.name")}
+
+
 def width(text, code):
     """Długość w jednostkach `max`. Języki WIDE_LANGS: znak pełnej szerokości = 2, inny = 1,
     zmienna według typowej wartości (karta języka: W <= max/2)."""
@@ -300,8 +304,10 @@ def check_set(code, label, src, tr, forbidden, complete=True):
             got = set(VAR.findall(t))
             if got != srcvars and not ("." in lab and got <= srcvars and srcvars - got <= {"{count}"}):
                 bad(k, f"{lab}: zmienne {sorted(got)} != {sorted(srcvars)}")
-            if "max" in s and width(t, code) > s["max"]:
-                bad(k, f"{lab}: za długie {width(t, code)} > {s['max']}: {t}")
+            # Karta sklepu: Google Play liczy znaki, nie szerokość. Zaakceptowane wyjątki: LONG_OK.
+            w = len(t) if k.startswith("store.") else width(t, code)
+            if "max" in s and w > s["max"] and (code, k) not in LONG_OK:
+                bad(k, f"{lab}: za długie {w} > {s['max']}: {t}")
             if PL_CHARS.search(VAR.sub("", t)) and "uodo" not in t.lower():
                 bad(k, f"{lab}: polskie znaki: {t}")
             for r in forbidden:

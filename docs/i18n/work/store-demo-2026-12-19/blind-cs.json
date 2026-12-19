@@ -1,0 +1,176 @@
+{
+ "family.name": {
+  "text": "Novákovi",
+  "who": "parent",
+  "where": "Name of the family, typed by a parent at registration; shown in parent settings",
+  "max": 24
+ },
+ "parent.mother": {
+  "text": "Máma",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 10,
+  "context": "this is the mother"
+ },
+ "parent.father": {
+  "text": "Táta",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 10,
+  "context": "this is the father"
+ },
+ "child.girl": {
+  "text": "Eliška",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 10,
+  "context": "girl, age 9"
+ },
+ "child.boy": {
+  "text": "Vojta",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 10,
+  "context": "boy, age 7"
+ },
+ "task.t1.title": {
+  "text": "Ustel si postel",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: bed; for: Eliška, Vojta"
+ },
+ "task.t2.title": {
+  "text": "Nakrm kočku",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: cat; for: Vojta"
+ },
+ "task.t2.note": {
+  "text": "Jedna odměrka granulí",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: cat; for: Vojta; mission: Nakrm kočku"
+ },
+ "task.t3.title": {
+  "text": "Udělej si úkoly do školy",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: books; for: Eliška, Vojta"
+ },
+ "task.t4.title": {
+  "text": "Prostři stůl",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: plate; for: Vojta"
+ },
+ "task.t4.note": {
+  "text": "Talíře, příbory a skleničky",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: plate; for: Vojta; mission: Prostři stůl"
+ },
+ "task.t5.title": {
+  "text": "Zalij kytky",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: plant; for: Eliška"
+ },
+ "task.t6.title": {
+  "text": "Vynes koš",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: trash; for: Eliška"
+ },
+ "task.t7.title": {
+  "text": "Ukliď si pokoj",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: broom; for: Vojta"
+ },
+ "task.t7.note": {
+  "text": "Hračky do krabic, oblečení do skříně",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: broom; for: Vojta; mission: Ukliď si pokoj"
+ },
+ "task.t8.title": {
+  "text": "Pomoz s večeří",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: cooking; for: Eliška"
+ },
+ "reward.r1": {
+  "text": "Zmrzlina o víkendu",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: icecream"
+ },
+ "reward.r2": {
+  "text": "30 minut hraní navíc",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: game"
+ },
+ "reward.r3": {
+  "text": "Večer deskových her",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: chess"
+ },
+ "reward.r4": {
+  "text": "Kino s rodiči",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: movie"
+ },
+ "reward.r5": {
+  "text": "Den v zábavním parku",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: rollercoaster"
+ },
+ "bonus.b1": {
+  "text": "Za pomoc babičce na zahradě",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 40,
+  "context": "to Vojta (boy) from Táta"
+ },
+ "bonus.b2": {
+  "text": "Sama jsi uklidila po večeři",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 40,
+  "context": "to Eliška (girl) from Máma"
+ },
+ "redo.n1": {
+  "text": "Skoro! Ještě hračky pod postelí",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 60,
+  "context": "mission: Ukliď si pokoj; to Vojta (boy) from Máma"
+ },
+ "redo.n2": {
+  "text": "Ještě zbývají kytky v kuchyni",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 60,
+  "context": "mission: Zalij kytky; to Eliška (girl) from Táta"
+ }
+}

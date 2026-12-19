@@ -1,0 +1,176 @@
+{
+ "family.name": {
+  "text": "Familjen Andersson",
+  "who": "parent",
+  "where": "Name of the family, typed by a parent at registration; shown in parent settings",
+  "max": 24
+ },
+ "parent.mother": {
+  "text": "Mamma",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 10,
+  "context": "this is the mother"
+ },
+ "parent.father": {
+  "text": "Pappa",
+  "who": "both",
+  "where": "Display name of a parent = what the child calls them; shown on the child screen as \"Waiting for {name}\"",
+  "max": 10,
+  "context": "this is the father"
+ },
+ "child.girl": {
+  "text": "Maja",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 10,
+  "context": "girl, age 9"
+ },
+ "child.boy": {
+  "text": "Hugo",
+  "who": "both",
+  "where": "First name of a child (girl / boy as stated), born about 2015-2020; typed by the parent; shown in greetings",
+  "max": 10,
+  "context": "boy, age 7"
+ },
+ "task.t1.title": {
+  "text": "Bädda sängen",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: bed; for: Maja, Hugo"
+ },
+ "task.t2.title": {
+  "text": "Ge katten mat",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: cat; for: Hugo"
+ },
+ "task.t2.note": {
+  "text": "Ett mått torrfoder",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: cat; for: Hugo; mission: Ge katten mat"
+ },
+ "task.t3.title": {
+  "text": "Läs i 20 minuter",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: books; for: Maja, Hugo"
+ },
+ "task.t4.title": {
+  "text": "Duka bordet",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: plate; for: Hugo"
+ },
+ "task.t4.note": {
+  "text": "Tallrikar, bestick och glas",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: plate; for: Hugo; mission: Duka bordet"
+ },
+ "task.t5.title": {
+  "text": "Vattna blommorna",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: plant; for: Maja"
+ },
+ "task.t6.title": {
+  "text": "Gå ut med soporna",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: trash; for: Maja"
+ },
+ "task.t7.title": {
+  "text": "Städa ditt rum",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: broom; for: Hugo"
+ },
+ "task.t7.note": {
+  "text": "Leksaker i lådor, kläder i garderoben",
+  "who": "child",
+  "where": "Optional short note a parent added under the mission title",
+  "max": 40,
+  "context": "icon: broom; for: Hugo; mission: Städa ditt rum"
+ },
+ "task.t8.title": {
+  "text": "Hjälp till med middagen",
+  "who": "child",
+  "where": "Title of a family mission typed by a parent; shown on the child's card for today",
+  "max": 28,
+  "context": "icon: cooking; for: Maja"
+ },
+ "reward.r1": {
+  "text": "Glass i helgen",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: icecream"
+ },
+ "reward.r2": {
+  "text": "30 min extra speltid",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: game"
+ },
+ "reward.r3": {
+  "text": "Brädspelskväll",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: chess"
+ },
+ "reward.r4": {
+  "text": "Bio med mamma och pappa",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: movie"
+ },
+ "reward.r5": {
+  "text": "En dag på nöjesfältet",
+  "who": "child",
+  "where": "Name of a reward a parent offers for points; shown on a tile in the child's shop",
+  "max": 24,
+  "context": "icon: rollercoaster"
+ },
+ "bonus.b1": {
+  "text": "Du hjälpte mormor i trädgården",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 40,
+  "context": "to Hugo (boy) from Pappa"
+ },
+ "bonus.b2": {
+  "text": "Du dukade av efter middagen helt själv",
+  "who": "child",
+  "where": "Parent's short reason for giving the child bonus points; shown in the points history",
+  "max": 40,
+  "context": "to Maja (girl) from Mamma"
+ },
+ "redo.n1": {
+  "text": "Nästan! Leksakerna under sängen också",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 60,
+  "context": "mission: Städa ditt rum; to Hugo (boy) from Mamma"
+ },
+ "redo.n2": {
+  "text": "Blommorna i köket behöver också vatten",
+  "who": "child",
+  "where": "Short note from a parent sending a mission back to be done again; shown to the child",
+  "max": 60,
+  "context": "mission: Vattna blommorna; to Maja (girl) from Pappa"
+ }
+}

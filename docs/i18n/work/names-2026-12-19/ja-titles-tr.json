@@ -1,0 +1,161 @@
+{
+ "lang": "ja",
+ "label": "がんばりシール",
+ "store_titles": [
+  {
+   "rank": 1,
+   "title": "がんばりシール　家族のミッション",
+   "chars": 16,
+   "baseline": false,
+   "reasoning": "Shortest clear statement of what the app is (family missions); the label already carries the sticker idea, so the title adds the missions core."
+  },
+  {
+   "rank": 2,
+   "title": "がんばりシール　ミッションでごほうび",
+   "chars": 18,
+   "baseline": false,
+   "reasoning": "Adds the payoff parents look for (missions lead to rewards); natural 体言止め tagline."
+  },
+  {
+   "rank": 3,
+   "title": "がんばりシール｜ミッションとごほうび",
+   "chars": 18,
+   "baseline": false,
+   "reasoning": "Plain list of the two core glossary terms; ｜ gives a cleaner store-style split, but reads a bit flatter than 1–2."
+  },
+  {
+   "rank": 4,
+   "title": "がんばりシール　ポイントでごほうび",
+   "chars": 17,
+   "baseline": false,
+   "reasoning": "Points-for-rewards is a familiar reward-chart pitch; drops the word ミッション, so weaker for search on the app's own term."
+  },
+  {
+   "rank": 5,
+   "title": "がんばりシール　おうちのミッション",
+   "chars": 17,
+   "baseline": false,
+   "reasoning": "Warm and short, but おうちのミッション leans toward 'housework' (家事) associations; keep as a reserve."
+  }
+ ],
+ "store_description": {
+  "opening": "「がんばりシール」アプリで、おてつだいや毎日のちょっとしたことが、家族で楽しむミッションになります。",
+  "closing": "「がんばりシール」アプリは無料です。",
+  "other_passages": [
+   {
+    "where": "store.full_description, paragraph 1, sentence 2",
+    "current": "保護者がミッションを作り、子どもは自分のスマホやタブレットで「できた！」をタップ。",
+    "proposed": "保護者がミッションを作り、子どもは自分のスマホやタブレットで「できた！」ボタンをタップ。",
+    "reason": "Before, 「できた！」 was also the app name, so the reader knew what it was; now it appears unintroduced right after the name 「がんばりシール」 – ボタン makes clear it is the child's button."
+   },
+   {
+    "where": "store.full_description, paragraph 1 (optional addition after sentence 3)",
+    "current": "ポイントをためて、家族で決めたごほうびと交換できます。",
+    "proposed": "ポイントをためて、家族で決めたごほうびと交換できます。がんばったミッションには、シール帳に集めるシールも。",
+    "reason": "Optional: ties the new name to the feature (stickers for effort) in the first paragraph. Not required – the 【子ども向け】 list already mentions シール; skip if the owner wants the text unchanged."
+   }
+  ]
+ },
+ "sentences": [
+  {
+   "key": "email_reset.subject",
+   "current": "【{app_name}】パスワード再設定のコード",
+   "filled": "【がんばりシール】パスワード再設定のコード",
+   "proposed": null,
+   "reason": "【】 subject tag reads cleanly; no repetition."
+  },
+  {
+   "key": "email_reset.intro",
+   "current": "「{app_name}」アプリ（家族のミッションとごほうび）のアカウントで、パスワードの再設定がリクエストされました。",
+   "filled": "「がんばりシール」アプリ（家族のミッションとごほうび）のアカウントで、パスワードの再設定がリクエストされました。",
+   "proposed": null,
+   "reason": "The gloss （家族のミッションとごほうび） usefully says the name is an app, not a physical sticker sheet; no シール repetition inside the gloss."
+  },
+  {
+   "key": "email_reset.reply_footer",
+   "current": "このメールに返信すると、「{app_name}」アプリの開発者に届きます。",
+   "filled": "このメールに返信すると、「がんばりシール」アプリの開発者に届きます。",
+   "proposed": null,
+   "reason": "Card pattern 「{app_name}」アプリ reads naturally with the new label; no sentence puts the name next to シール or がんばる."
+  },
+  {
+   "key": "page_common.html_title",
+   "current": "{title}｜{app_name}",
+   "filled": "{title}｜がんばりシール",
+   "proposed": null,
+   "reason": "Title bar convention ｜name unchanged; page titles contain no シール/がんばる."
+  },
+  {
+   "key": "page_privacy.title",
+   "current": "「{app_name}」アプリのプライバシーポリシー",
+   "filled": "「がんばりシール」アプリのプライバシーポリシー",
+   "proposed": null,
+   "reason": "Card pattern 「{app_name}」アプリ reads naturally with the new label; no sentence puts the name next to シール or がんばる."
+  },
+  {
+   "key": "page_delete.title",
+   "current": "「{app_name}」アプリのアカウントを削除する方法",
+   "filled": "「がんばりシール」アプリのアカウントを削除する方法",
+   "proposed": null,
+   "reason": "Card pattern 「{app_name}」アプリ reads naturally with the new label; no sentence puts the name next to シール or がんばる."
+  },
+  {
+   "key": "page_delete.subtitle",
+   "current": "「{app_name}」アプリ（{controller}）",
+   "filled": "「がんばりシール」アプリ（{controller}）",
+   "proposed": null,
+   "reason": "Fine; アプリ keeps it from reading as a sticker product."
+  },
+  {
+   "key": "tester_email.subject",
+   "current": "【{app_name}】新しいバージョン（{version}）を公開しました！",
+   "filled": "【がんばりシール】新しいバージョン（{version}）を公開しました！",
+   "proposed": null,
+   "reason": "Card pattern 「{app_name}」アプリ reads naturally with the new label; no sentence puts the name next to シール or がんばる."
+  },
+  {
+   "key": "tester_email.intro_html",
+   "current": "「{app_name}」アプリの新しいバージョンができました。ご家族みなさんで試していただき、ありがとうございます！",
+   "filled": "「がんばりシール」アプリの新しいバージョンができました。ご家族みなさんで試していただき、ありがとうございます！",
+   "proposed": null,
+   "reason": "試していただき is not an echo of がんば; fine."
+  },
+  {
+   "key": "tester_email.intro_text",
+   "current": "「{app_name}」アプリの新しいバージョン（{version}）ができました。ご家族みなさんで試していただき、ありがとうございます！",
+   "filled": "「がんばりシール」アプリの新しいバージョン（{version}）ができました。ご家族みなさんで試していただき、ありがとうございます！",
+   "proposed": null,
+   "reason": "Same as intro_html."
+  },
+  {
+   "key": "tester_email.kids_intro",
+   "current": "Google Playでは、お子さま（未成年のGoogle アカウント）はテストに参加できません。テスト期間中は、次のどちらかの方法でお子さまも「{app_name}」アプリを使えます：",
+   "filled": "Google Playでは、お子さま（未成年のGoogle アカウント）はテストに参加できません。テスト期間中は、次のどちらかの方法でお子さまも「がんばりシール」アプリを使えます：",
+   "proposed": null,
+   "reason": "Card pattern 「{app_name}」アプリ reads naturally with the new label; no sentence puts the name next to シール or がんばる."
+  },
+  {
+   "key": "tester_email.kids_after_launch",
+   "current": "正式リリース後は、お子さまのスマホでもGoogle Playから「{app_name}」アプリを使えるようになります。",
+   "filled": "正式リリース後は、お子さまのスマホでもGoogle Playから「がんばりシール」アプリを使えるようになります。",
+   "proposed": null,
+   "reason": "Card pattern 「{app_name}」アプリ reads naturally with the new label; no sentence puts the name next to シール or がんばる."
+  },
+  {
+   "key": "tester_email.footer_unsubscribe",
+   "current": "このメールは「{app_name}」アプリのテスターの方にお送りしています。テストをやめたい場合は、「配信停止」とご返信ください。",
+   "filled": "このメールは「がんばりシール」アプリのテスターの方にお送りしています。テストをやめたい場合は、「配信停止」とご返信ください。",
+   "proposed": null,
+   "reason": "Card pattern 「{app_name}」アプリ reads naturally with the new label; no sentence puts the name next to シール or がんばる."
+  }
+ ],
+ "kana_twin": {
+  "label_kana_mode": "がんばりシール",
+  "confirm": "All kana already (hiragana がんばり + katakana シール); identical in かな, 漢字＋ふりがな and 漢字 modes; one compound word, so no wakachigaki space inside it.",
+  "example_text": "「がんばりシール」アプリへようこそ！",
+  "example_kana": "「がんばりシール」アプリへ ようこそ！",
+  "example_note": "「…」アプリへ is one phrase (quote + noun + particle); space only after it. No space inside 「」."
+ },
+ "card_rule": "App name (approved label 「がんばりシール」, no ！): in sentences always 「{app_name}」アプリ – without アプリ the label reads as an ordinary reward sticker (ごほうびシール sold in shops), not as the app. Mail subject 【{app_name}】, page title {title}｜{app_name}. Never write the name next to シール or がんばる (e.g. no 「がんばりシール」アプリでシールを… in one clause); the child's button stays 「できた！」 and is quoted as 「できた！」ボタン when it appears near the name. Store title: label + full-width space + phrase without シール/がんば, e.g. 「がんばりシール　家族のミッション」.",
+ "note": "がんばりシール is a generic Japanese term for teacher/parent reward stickers (sold as products, used in がんばり表). Distinctiveness as a brand is low and trademark/Play JP search results may be crowded – check J-PlatPat and Google Play JP before release. In child UI the word シール also names the collectible items, so in-app the name should appear only as 「…」アプリ, never bare."
+}

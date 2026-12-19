@@ -4,7 +4,8 @@ Status: **stable** (pilotaż 15.12.2026 zakończony).
 
 ## Wariant i rynek
 - Pisownia **amerykańska** (color, favorite, center), bo en-US to domyślna karta sklepu. en-GB dostaje ten sam tekst; różnice tylko tam, gdzie razi (do ustalenia po pilotażu).
-- Nazwa aplikacji: „I Did It!” (pod ikoną), w sklepie „I Did It! Missions & Stickers” (names.md).
+- Nazwa aplikacji (od 19.12.2026): **„Missionaut”** (pod ikoną, `{app_name}`, 10 znaków), w sklepie „Missionaut: Stickers & Rewards” (names.md; dwukropek, bo z „–” wychodzi 31 znaków). Poprzednia nazwa „I Did It!” kolidowała w Google Play.
+- `{app_name}` w zdaniu: sama nazwa, bez cudzysłowu i bez „the”; może zaczynać i kończyć zdanie oraz stać jako przydawka („a Missionaut account”, „the Missionaut developer”); dopełniacz „Missionaut’s” tylko gdy nie da się inaczej. Nie dzielić i nie zmieniać wielkości liter (nie „MissionAut”, nie „Mission-aut”); nie używać „missionaut” jako rzeczownika pospolitego o dziecku. Cudzysłów tylko dla przycisku dziecka “I did it!”, który zostaje i nie jest już nazwą aplikacji.
 
 ## Forma zwracania się
 - do dziecka: „you”, krótkie zdania, ciepło, wykrzykniki z umiarem; czasowniki w trybie rozkazującym są OK („Tap to open your pack!”).

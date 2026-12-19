@@ -1,0 +1,154 @@
+{
+ "context": {
+  "who": "child / public",
+  "where": "A family app for Android (Google Play Japan) named 「がんばりシール」 (the name is final, do not judge it). Parents set playful missions for children aged 5-12; the child taps 「できた！」, the parent approves, the child earns points (ポイント), swaps them for rewards (ごほうび), collects stickers (the app's word: シール) in sticker albums (シール帳), opens sticker packs (シールパック). Children can switch the app to a kana-only script with spaces between phrases; both scripts are shown where they exist.",
+  "how_to_answer": "You are a native Japanese parent and an editor of family-app texts. Judge only the Japanese. Options are in random order and nobody's preference is marked. For EACH option: verdict natural / acceptable / odd, plus whether the app name still reads as a BRAND (not as an ordinary sticker / the contents) in that context: brand_reads 'yes' / 'blurry' / 'no' (where the name is shown), and a short reason. Then rank the options of each part (best first). You may propose ONE better wording per part (both scripts where the part has them), within the limits stated."
+ },
+ "part_1_pack_artwork": {
+  "where": "Sticker-pack opening overlay for the child. On the closed pack's wrapper artwork: line A printed large, line B small under it (one line each, no wrapping; line A at most 7 full-width characters, line B at most 8 full-width characters in both scripts, an ASCII space counts 0.5). After the child tears the pack open, the screen shows: 「新しいシール！」, 「レア・シール帳『どうぶつ』」 and the button 「シール帳へ」 (kana mode: 「あたらしい シール！」, 「レア・シールちょう『どうぶつ』」, 「シールちょうへ」). Packs are earned by clearing missions.",
+  "options": [
+   {
+    "id": "w1",
+    "line_A": "シールパック",
+    "line_B": "家族ミッション",
+    "kana_mode": {
+     "line_A": "シールパック",
+     "line_B": "かぞくミッション"
+    }
+   },
+   {
+    "id": "w2",
+    "line_A": "がんばりシール",
+    "line_B": "家族ミッション",
+    "kana_mode": {
+     "line_A": "がんばりシール",
+     "line_B": "かぞくミッション"
+    }
+   },
+   {
+    "id": "w3",
+    "line_A": "がんばりシール",
+    "line_B": "ミッションパック",
+    "kana_mode": {
+     "line_A": "がんばりシール",
+     "line_B": "ミッションパック"
+    }
+   }
+  ]
+ },
+ "part_2_notification": {
+  "where": "Android notification to the child after a parent approved a mission. The system prints the app name as the header (fixed), then the title line (fixed), then the body line (the options). 'おへやのかたづけ' is a mission title typed by the parent. The body is sent when the child received one or more collectible stickers for the mission, and ALSO when the child received an unopened bonus sticker pack (its stickers reach the album only after the pack is opened in the app).",
+  "fixed_lines": [
+   "がんばりシール",
+   "OKが出たよ！　+10ポイント"
+  ],
+  "fixed_lines_kana_mode": [
+   "がんばりシール",
+   "OKが でたよ！ +10ポイント"
+  ],
+  "options": [
+   {
+    "id": "m1",
+    "body": "おへやのかたづけ：シール帳に新しいシールが入ったよ！",
+    "kana_mode": "おへやのかたづけ：シールちょうに あたらしい シールが はいったよ！"
+   },
+   {
+    "id": "m2",
+    "body": "おへやのかたづけ：シールが届いたよ！",
+    "kana_mode": "おへやのかたづけ：シールが とどいたよ！"
+   },
+   {
+    "id": "m3",
+    "body": "おへやのかたづけ：新しいシールをもらったよ！",
+    "kana_mode": "おへやのかたづけ：あたらしい シールを もらったよ！"
+   }
+  ],
+  "also_check": {
+   "task": "Other notifications to the child under the same header 「がんばりシール」. For each: fine / odd + reason (only about how it reads under that header).",
+   "items": [
+    {
+     "id": "o1",
+     "title": "新しいミッション",
+     "body": "おへやのかたづけ"
+    },
+    {
+     "id": "o2",
+     "title": "おへやのかたづけをもう一回やってみよう！",
+     "body": "おうちの人から：もう一回やってみてね"
+    },
+    {
+     "id": "o3",
+     "title": "ボーナス！　+5ポイント",
+     "body": "理由：いもうとにやさしくした"
+    },
+    {
+     "id": "o4",
+     "title": "今日のミッション",
+     "body": "ミッションはあと2個。きっとできるよ！"
+    },
+    {
+     "id": "o5",
+     "title": "お知らせが3件あるよ",
+     "body": "（titles of the held-back notifications）"
+    }
+   ]
+  }
+ },
+ "part_3_child_screens": {
+  "where": "Places where the child sees the app name near the word シール. Question: does any of these texts need rewording (the name and the tab labels are fixed terms)? Verdict per item: fine / reword + reason; propose a wording only if 'reword'.",
+  "items": [
+   {
+    "id": "k1",
+    "where": "Welcome screen: big heading (app name), tagline under it, lead for children",
+    "texts": [
+     "がんばりシール",
+     "家族のミッション",
+     "子ども：ミッションをクリアして、ポイントとシールをゲットしよう！"
+    ],
+    "kana_mode": [
+     "がんばりシール",
+     "かぞくの ミッション",
+     "こども：ミッションを クリアして、ポイントと シールを ゲットしよう！"
+    ]
+   },
+   {
+    "id": "k2",
+    "where": "Child's shop screen: heading and tabs (the app name is NOT printed on this screen; it is only in the phone's task switcher)",
+    "texts": [
+     "ショップ",
+     "シール",
+     "アバター",
+     "フレーム"
+    ]
+   },
+   {
+    "id": "k3",
+    "where": "About screen: heading (app name), lines under it",
+    "texts": [
+     "がんばりシール",
+     "バージョン1.0.28",
+     "ライセンスとイラストの作者"
+    ]
+   }
+  ]
+ },
+ "part_4_store": {
+  "where": "Google Play listing: title (fixed) and the short description directly under it (the options; at most 80 characters, written for parents). The listing must tell a parent: missions for children at home, points, stickers, rewards, no ads; the title line counts.",
+  "fixed_title": "がんばりシール｜ミッションとごほうび",
+  "options": [
+   {
+    "id": "d1",
+    "text": "おうちのおてつだいを子どものミッションに。クリアしてポイントをためよう。広告なし。"
+   },
+   {
+    "id": "d2",
+    "text": "おうちのおてつだいを子どものミッションに。ポイント・シール・ごほうび。広告なし。"
+   },
+   {
+    "id": "d3",
+    "text": "おうちのおてつだいを子どものミッションに。ポイントをためてごほうびと交換。広告なし。"
+   }
+  ]
+ },
+ "output": "Write JSON to docs/i18n/work/ja-around-name-2026-12-19/naturalness.json: {\"part_1\":[{\"id\",\"verdict\",\"brand_reads\",\"comment\"}],\"ranking_1\":[],\"own_1\":{\"line_A\",\"line_B\",\"kana_mode\":{...},\"comment\"}|null,\"part_2\":[...],\"ranking_2\":[],\"own_2\":{\"body\",\"kana_mode\",\"comment\"}|null,\"also_check\":[{\"id\",\"verdict\",\"comment\"}],\"part_3\":[{\"id\",\"verdict\",\"comment\",\"proposed\":null}],\"part_4\":[{\"id\",\"verdict\",\"comment\"}],\"ranking_4\":[],\"own_4\":{\"text\",\"chars\",\"comment\"}|null,\"note\":\"...\"}. Comments in English."
+}

@@ -1,0 +1,58 @@
+{
+ "item1": {
+  "ruling": "no change",
+  "brand_title": {
+   "text": "{app_name}",
+   "kana": null
+  },
+  "brand_tagline": {
+   "text": "家族ミッション",
+   "kana": "かぞくミッション"
+  },
+  "back_translation_en": "Ganbari Sticker / Family missions",
+  "criterion": "2",
+  "reason": "Criterion 1 is met by every option: the child already holds the pack and the next screen says 「新しいシール！」, so nothing on the wrapper decides what happens. Criterion 2: the brand name big with a short series line under it is the standard layout of Japanese sticker and card packs (today's reader); the earlier reader's 'reads as the contents' is not a false reading, because the pack really holds stickers earned for effort, so even a child who reads it as 'がんばりシール inside' is right. Every text-only alternative is worse: ミッションパック reads as 'a pack of missions' (today's reader, meaning reviewer), ボーナスパック and any 'mission reward' wording are untrue for packs bought in the shop, シールパック removes the brand and adds yet another シール before 「新しいシール！」/「シール帳へ」, and ゲット！ (earlier reader) says nothing about the app. Criterion 3: the current pair is the Polish source word for word ({app_name} / rodzinne misje). This is the best achievable with text alone. 家族 is grade 2 教育漢字; text/kana pair matches word for word; widths 7.0 / 7.0 and 8.0.",
+  "designer_note": "If the clash ever matters, a designer can set 「がんばりシール」 on the wrapper as a logo (the app-icon mark next to stylised lettering) instead of plain type, which is what makes a brand read as a maker and not as a product label on real packs."
+ },
+ "item2": {
+  "ruling": "change (confirm translator n1)",
+  "key": "notify.approved_body_new_sticker",
+  "text": "{title}：シールが届いたよ！",
+  "kana": "{title}：シールが とどいたよ！",
+  "back_translation_en": "{title}: your stickers have arrived!",
+  "criterion": "1",
+  "reason": "Criterion 1 (truth of what the child will find): the body is sent for loose stickers and for an unopened streak pack (notify.ts:230). 〜が届いたよ is how Japanese apps announce gifts and parcels; a pack full of stickers arriving is a sticker delivery, so the line stays true, while 新しいシールをもらった is loose for a pack and for duplicates and シール帳に入った is false for a pack. Criterion 2: all three readers rank it first, and as an event sentence it no longer reads like a sticker category under the header 「がんばりシール」. 届 is grade 6 教育漢字; in 漢字＋ふりがな mode it gets とど furigana, and the 5–8 year olds see the kana field. Loss of 'new' (pl nowa) is minor and number is unmarked in Japanese.",
+  "o2": {
+   "ruling": "change",
+   "title": {
+    "text": "{title}をもう一回やってみよう！",
+    "kana": "{title}を もう いっかい やって みよう！"
+   },
+   "body": {
+    "text": "おうちの人から：直してほしいところがあるよ",
+    "kana": "おうちの ひとから：なおして ほしい ところが あるよ"
+   },
+   "back_translation_en": "Title (unchanged): Let's try {title} once more! / Default body (new): From your family: there's something they'd like you to fix",
+   "reason": "Criterion 2: title and default body both say もう一回やって…, which a native reader flags as repetitive in one notification. Keep the title (encouraging, already approved; c11 found the がんばり echo fitting) and change only the default body, which is used when the parent writes no comment (notify.ts:236). Criterion 3: the new body is closer to the Polish 'Rodzic prosi, żeby to poprawić' (the parent wants it fixed) than the old one, and it does not promise 'almost done' like あとちょっと would. 直 is grade 2 教育漢字, read なおして unambiguously; kana splits なおして ほしい the same way the title splits やって みよう."
+  }
+ },
+ "item3": {
+  "ruling": "no change",
+  "reason": "Confirmed. Welcome screen: the name stands alone as the heading and 「家族のミッション」 under it makes it read as an app; kids_lead names シール in its own sentence without the name (card rule met; both blind readers: acceptable/fine). Shop: 「シール」 is a glossary tab and the name is not on that screen; the task-switcher overlap is the brand describing the app correctly. About: name-only heading. The optional space in 「バージョン 1.0.28」 is not required and stays out of scope."
+ },
+ "item4": {
+  "ruling": "change",
+  "text": "おうちのおてつだいを子どものミッションに。シールを集めて、ポイントはごほうびと交換。広告なし。",
+  "chars": 47,
+  "back_translation_en": "Turn helping at home into missions for kids. Collect stickers, and trade points for rewards. No ads.",
+  "criterion": "3",
+  "reason": "Honesty of content comes first for store.*: the Polish source lists points, stickers and rewards, so a description without stickers (s1, s2) promises less than the source, and in the title シール only sits inside the brand name, where a parent reads it as a name and not as a feature. That rules out s1 and s2. Between the current list and the blind reader's sentence, both keep every source item; the sentence also states two true mechanisms (stickers are collected, points are exchanged for rewards, as in the full description), reads naturally (criterion 2, blind reader's own proposal, meaning reviewer's pick), and keeps シール in a separate sentence from the name. The echo with the title is not a real flaw on Google Play Japan: repeating the key words of the title in the short description is normal there and helps search, and in a sentence with verbs it reads as explanation, not as a duplicated keyword list. 47 characters ≤ 80; 集/交/換 are 常用 (public text, no 教育漢字 limit).",
+  "source": null
+ },
+ "card_rules": [
+  "Pack wrapper (pack_stage.brand_title / brand_tagline): keep the name big and 「家族ミッション」 small; do not write 'bonus' or 'mission reward' on the wrapper, because the same artwork wraps mission drops, streak packs and shop purchases.",
+  "Notifications about a drop that may be loose stickers or an unopened pack: say the stickers 届いた (arrived); never シール帳に入った, which is false for an unopened pack.",
+  "Avoid repeating the same phrase in one notification's title and body (e.g. もう一回やって… twice); vary the body, preferably towards the Polish source."
+ ],
+ "note": "Final call on all four items at the lead editor's request. Changes: item 2 (notify.approved_body_new_sticker), o2 default body (notify.rejected_body_default), item 4 (store.short_description). No change: item 1 (pack artwork), item 3 (child screens). No web sources needed; no legal terms involved."
+}

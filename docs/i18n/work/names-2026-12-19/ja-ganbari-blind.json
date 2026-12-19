@@ -1,0 +1,210 @@
+{
+ "context": {
+  "who": "public",
+  "where": "A family app for Android (Google Play Japan). Parents set playful missions (everyday things, routines) for children aged 5-12; the child taps the big 「できた！」 button, the parent approves, the child earns points, swaps them for rewards the family invents, collects stickers (the app's word: シール) in sticker albums (シール帳), opens sticker packs (シールパック), avatars, frames, themes. No ads. Children can switch the whole app to a kana-only script with spaces between phrases.",
+  "how_to_answer": "You are a native Japanese parent and an editor of family-app texts. Judge only the Japanese. The order of items is random and nobody's preference is marked."
+ },
+ "part_A_names": {
+  "task": "Each item is a candidate NAME of the app (shown under the home-screen icon, as a big heading on the welcome screen, on the sticker-pack artwork, and in sentences as 「name」アプリ). For EACH: verdict natural / acceptable / odd as the name of THIS app, with reasons: what a parent understands at first sight, what a 6-year-old understands, tone (playful vs duty), whether it sounds like an app name or like an ordinary thing/product, anything it could be confused with. Then rank the four.",
+  "items": [
+   {
+    "id": "a1",
+    "label": "にこぴか"
+   },
+   {
+    "id": "a2",
+    "label": "がんばりシール"
+   },
+   {
+    "id": "a3",
+    "label": "ほめぼし"
+   },
+   {
+    "id": "a4",
+    "label": "がんばりぼし"
+   }
+  ]
+ },
+ "part_B_store_titles": {
+  "task": "Google Play titles (max 30 characters, full-width = 1) for the app if it were named 「がんばりシール」. For EACH: verdict natural / acceptable / odd, reason, and whether it tells a parent what the app is. Rank them. You may propose at most 2 better titles of your own (must start with the name, at most 30 characters, must not repeat シール or がんば).",
+  "items": [
+   {
+    "id": "t1",
+    "title": "がんばりシール｜ミッションとごほうび",
+    "chars": 18
+   },
+   {
+    "id": "t2",
+    "title": "がんばりシール　家族のミッション",
+    "chars": 16
+   },
+   {
+    "id": "t3",
+    "title": "がんばりシール　おうちのミッション",
+    "chars": 17
+   },
+   {
+    "id": "t4",
+    "title": "がんばりシール　ミッションでごほうび",
+    "chars": 18
+   },
+   {
+    "id": "t5",
+    "title": "がんばりシール　ポイントでごほうび",
+    "chars": 17
+   }
+  ]
+ },
+ "part_C_name_on_screens": {
+  "task": "The same app, named 「がんばりシール」. Each item shows texts that appear TOGETHER on one screen, mail or page, with the name in place. For EACH: verdict fine / repetitive / confusing, and a short reason. 'confusing' = a reader could take the name for an ordinary sticker/the sticker feature, or not know what is meant. If a different wording of the surrounding text (NOT of the name) would fix it, propose it (give the kana-mode version too when the item has one).",
+  "items": [
+   {
+    "id": "c1",
+    "where": "Sticker-pack opening overlay for the child: big brand text printed on the pack artwork, small tagline under it; after opening: headline, caption line, button",
+    "texts": [
+     "がんばりシール",
+     "家族ミッション",
+     "新しいシール！",
+     "レア・シール帳『どうぶつ』",
+     "シール帳へ"
+    ],
+    "kana_mode": [
+     "がんばりシール",
+     "かぞくミッション",
+     "あたらしい シール！",
+     "レア・シールちょう『どうぶつ』",
+     "シールちょうへ"
+    ]
+   },
+   {
+    "id": "c2",
+    "where": "Welcome screen: big heading (app name), tagline, lead for children",
+    "texts": [
+     "がんばりシール",
+     "家族のミッション",
+     "子ども：ミッションをクリアして、ポイントとシールをゲットしよう！"
+    ],
+    "kana_mode": [
+     "がんばりシール",
+     "かぞくの ミッション",
+     "こども：ミッションを クリアして、ポイントと シールを ゲットしよう！"
+    ]
+   },
+   {
+    "id": "c3",
+    "where": "Android notification to the child: the system shows the app name as the header line, then the message ('おへやのかたづけ' is a mission title written by the parent)",
+    "texts": [
+     "がんばりシール",
+     "おへやのかたづけ：新しいシールをもらったよ！"
+    ],
+    "kana_mode": [
+     "がんばりシール",
+     "おへやのかたづけ：あたらしい シールを もらったよ！"
+    ]
+   },
+   {
+    "id": "c4",
+    "where": "Child's shop screen: the app name is in the phone's task switcher / window title; tabs on the screen",
+    "texts": [
+     "がんばりシール",
+     "ショップ",
+     "シール",
+     "アバター",
+     "フレーム"
+    ]
+   },
+   {
+    "id": "c5",
+    "where": "Google Play full description, first paragraph and one bullet list, last line",
+    "texts": [
+     "「がんばりシール」アプリで、おてつだいや毎日のちょっとしたことが、家族で楽しむミッションになります。保護者がミッションを作り、子どもは自分のスマホやタブレットで「できた！」をタップ。ポイントをためて、家族で決めたごほうびと交換できます。",
+     "・ポイントをためて、シールやアバターを集められます",
+     "・ページをめくって楽しめるシール帳",
+     "・連続記録を続けると、ボーナスのシールパックがもらえます（ノーマルからレジェンドまで）",
+     "「がんばりシール」アプリは無料です。"
+    ]
+   },
+   {
+    "id": "c6",
+    "where": "Google Play short description under the title (title would start with the name)",
+    "texts": [
+     "がんばりシール　…（title）",
+     "おうちのおてつだいを子どものミッションに。ポイント・シール・ごほうび。広告なし。"
+    ]
+   },
+   {
+    "id": "c7",
+    "where": "Privacy policy web page: title, then one row of the data table",
+    "texts": [
+     "「がんばりシール」アプリのプライバシーポリシー",
+     "ミッション、完了の報告、承認、保護者のコメント、ポイント、シール、ごほうびとその受け取り",
+     "保護者が自作のシールパックに追加した画像",
+     "家族内で使うシールとごほうび"
+    ]
+   },
+   {
+    "id": "c8",
+    "where": "Account deletion web page: title, then list items",
+    "texts": [
+     "「がんばりシール」アプリのアカウントを削除する方法",
+     "家族全体（管理者）：すべてのメンバーとその情報、ミッション、完了の報告、ポイント、シール、ごほうび、自作のシールパック、すべての写真と画像、家族の設定。"
+    ]
+   },
+   {
+    "id": "c9",
+    "where": "Password reset mail: subject, first sentence, footer",
+    "texts": [
+     "【がんばりシール】パスワード再設定のコード",
+     "「がんばりシール」アプリ（家族のミッションとごほうび）のアカウントで、パスワードの再設定がリクエストされました。",
+     "このメールに返信すると、「がんばりシール」アプリの開発者に届きます。"
+    ]
+   },
+   {
+    "id": "c10",
+    "where": "Tester mail: subject and first sentence",
+    "texts": [
+     "【がんばりシール】新しいバージョン（1.0.28）を公開しました！",
+     "「がんばりシール」アプリの新しいバージョン（1.0.28）ができました。ご家族みなさんで試していただき、ありがとうございます！"
+    ]
+   },
+   {
+    "id": "c11",
+    "where": "Child's shop, when points are not enough (the app name is not on this screen, only the verb is related)",
+    "texts": [
+     "あと5ポイントたりないよ。ミッションをもう少しがんばろう！"
+    ],
+    "kana_mode": [
+     "あと 5ポイント たりないよ。ミッションを もう すこし がんばろう！"
+    ]
+   },
+   {
+    "id": "c12",
+    "where": "About screen: heading (app name), lines under it",
+    "texts": [
+     "がんばりシール",
+     "バージョン1.0.28",
+     "ライセンスとイラストの作者"
+    ]
+   },
+   {
+    "id": "c13",
+    "where": "Licences screen for the child, intro (app name is the window title)",
+    "texts": [
+     "アプリのイラストはすべて、使ってよいと許可された素材か、わたしたちが自分で作ったものだよ。シール・アバター・フレームの一部は、…"
+    ]
+   }
+  ]
+ },
+ "part_D_kana_mode": {
+  "task": "In the child's kana-only mode phrases are separated by spaces (wakachigaki). Is the name written correctly as one unit, and is the example sentence correct in both scripts? Would you ever write the name with a space (がんばり シール)? Answer ok / change + reason.",
+  "items": [
+   {
+    "id": "d1",
+    "name_in_kana_mode": "がんばりシール",
+    "text": "「がんばりシール」アプリへようこそ！",
+    "kana": "「がんばりシール」アプリへ ようこそ！"
+   }
+  ]
+ },
+ "output": "Write JSON to docs/i18n/work/names-2026-12-19/ja-ganbari-naturalness.json: {\"part_A\":[{\"id\",\"verdict\",\"comment\"}],\"ranking_A\":[ids],\"part_B\":[{\"id\",\"verdict\",\"tells_what_app_is\":true/false,\"comment\"}],\"ranking_B\":[ids],\"own_titles\":[{\"title\",\"chars\",\"comment\"}],\"part_C\":[{\"id\",\"verdict\",\"comment\",\"proposed\":null or {\"text\",\"kana\"}}],\"part_D\":[{\"id\",\"verdict\",\"comment\"}],\"note\":\"…\"}. Comments in English, Japanese examples in Japanese."
+}

@@ -8,7 +8,7 @@ Japoński różni się od 15 dotychczasowych języków w trzech miejscach, któr
 - **Jeden tekst dla Japonii** (karta sklepu ja-JP). Standardowy japoński (共通語), bez dialektu (関西弁 itp.) i bez slangu internetowego.
 - Waluta jen – kwot unikać; w przykładach 10 zł ≈ **300円** (w tekście „300円”, kwota z Intl). Daty, liczby, dni tygodnia wyłącznie przez Intl (`ja-JP`).
 - Mama/tata: do dziecka **ママ / パパ** (najczęstsze w rodzinach z dziećmi 5–12; お母さん/お父さん też naturalne, ale dłuższe). W tekstach o „rodzicu” ogólnie: patrz glosariusz `parent` (dziecko: **おうちの人**, rodzic/prawo: **保護者**).
-- **Nazwa aplikacji (zatwierdzona 18.12.2026):** pod ikoną **「できた！」**, w sklepie **「できた！ミッションとシール」** (`names.md`; kandydatury: `work/ja/names-proposal.md`). Konwencja `{app_name}` – sekcja „Nazwa aplikacji w zdaniu”.
+- **Nazwa aplikacji (decyzja Pjotera 19.12.2026):** pod ikoną **「がんばりシール」** (7 znaków; „naklejka za staranie”), w sklepie **「がんばりシール｜ミッションとごほうび」** (18) (`names.md`; kolizje i kandydatury: `work/names-2026-12-19/`). Poprzednia nazwa 「できた！」 (18.12) kolidowała w Google Play JP; 「できた！」 zostaje tekstem dużego przycisku dziecka. Konwencja `{app_name}` – sekcja „Nazwa aplikacji w zdaniu”.
 
 ## Forma zwracania się (rejestr)
 | who | Rejestr | Przykład |
@@ -131,14 +131,14 @@ Szyk: „シールを3枚もらった” / „3枚のシール” – oba natura
 Przykłady: zakładka (max 10 → W ≤ 5): 「ミッション」 5,0 ✓, 「プロフィール」 6,0 ✗ → 「マイページ」 5,0; cena (max 8 → W ≤ 4): 「{points}pt」 = 1,5 + 1,0 = 2,5 ✓, 「{points}ポイント」 = 5,5 ✗; przycisk dziecka (max 12 → W ≤ 6): 「できた！」 4,0 ✓; dzień tygodnia (max 3 → W ≤ 1,5): 「月」 ✓.
 Uzasadnienie: proste, jednoznaczne, zgodne z rzeczywistą szerokością renderowania (glif CJK ≈ 1 em, średni glif łaciński ≈ 0,5–0,6 em); proponowana reguła max/2 nie wymagała zmiany – dookreśliłem tylko zmienne i spacje. Przekroczenie = przeformułuj (krótsze słowo, 体言止め, pt), nie skracaj sztucznie.
 
-## Nazwa aplikacji w zdaniu (`{app_name}`) – nazwa zatwierdzona 18.12.2026
-Dla nazwy **「できた！」** (to także tekst dużego przycisku dziecka):
-- W zdaniu **zawsze z rzeczownikiem アプリ i w 「」**: 「{app_name}」アプリ – „「できた！」アプリへようこそ”, „「{app_name}」アプリは無料です”. Bez アプリ nazwa czyta się jak okrzyk/czasownik („できた” = „udało się”).
-- Przycisk w instrukcjach: 「{app_name}」 tylko gdy chodzi o aplikację; przycisk cytujemy dosłownie 「できた！」ボタン / 「できた！」をおしてね. Słowo アプリ vs ボタン rozstrzyga, o co chodzi.
-- Nie stawiaj 。 ani drugiego ！ bezpośrednio po nazwie (nazwa ma już ！) – po 」 zdanie biegnie dalej normalnie.
-- Temat maila: 「【{app_name}】…」 (nawias 【】 zamiast 「」).
-- Tytuł strony: 「{title}｜{app_name}」 (pionowa kreska pełnej szerokości – japońska konwencja tytułów).
-- Gdyby zatwierdzono nazwę bez ！ (np. 「ミッション」 lub 「やったね！」) – zasada 「{app_name}」アプリ pozostaje bez zmian.
+## Nazwa aplikacji w zdaniu (`{app_name}`) – nazwa 「がんばりシール」 od 19.12.2026
+Nazwa **「がんばりシール」** jest też zwykłym japońskim słowem (naklejka-nagroda z がんばり表), a シール to termin aplikacji (naklejki, シール帳, シールパック):
+- W zdaniu **zawsze z rzeczownikiem アプリ i w 「」**: 「{app_name}」アプリ – „「がんばりシール」アプリへようこそ！”, „「{app_name}」アプリは無料です”. Bez アプリ nazwa czyta się jak zwykła naklejka, nie jak aplikacja.
+- Nie stawiaj nazwy obok シール ani がんばる w tym samym zdaniu składowym (nie: 「がんばりシール」アプリでシールを…); o naklejkach pisz w osobnym zdaniu lub punkcie.
+- Przycisk dziecka zostaje 「できた！」 i nie jest już nazwą aplikacji; w pobliżu nazwy cytujemy go z rzeczownikiem: 「できた！」ボタン / 「できた！」をおしてね.
+- Nazwa jest w całości kaną – w trybie かな, 漢字＋ふりがな i 漢字 wygląda tak samo; to jeden wyraz złożony, **bez spacji wakachigaki w środku** (nigdy 「がんばり シール」): kana 「「がんばりシール」アプリへ ようこそ！」. Klucz `app.name` nie ma pola `kana`.
+- Temat maila: 「【{app_name}】…」 (nawias 【】 zamiast 「」). Tytuł strony: 「{title}｜{app_name}」.
+- Tytuł w sklepie: nazwa + 「｜」 (lub spacja pełnej szerokości) + fraza **bez シール i bez がんば…** (nazwa już je zawiera).
 
 ## Typowe kalki (z polskiego/angielskiego) → lepiej
 | Kalka | Lepiej |
@@ -287,7 +287,7 @@ Terminy (w tekstach public i parent):
 - Imię i nazwisko: nie składać w kodzie; brak odmiany – zero logiki parentAccusative dla ja; sufiksów nie doklejać (sekcja Zmienne).
 - Przełącznik Zrobiłem/Zrobiłam ukryć dla ja. Wykrywanie Mama/Tata → 「ママ」「パパ」.
 - Słowo wypisu w mailach testerów: akceptować 「配信停止」 i 「停止」.
-- Launcher: 「できた！」 = 4 znaki pełnej szerokości – mieści się (limit ok. 6).
+- Launcher: 「がんばりシール」 = 7 znaków pełnej szerokości – ponad limit ok. 6, launcher może uciąć „…” albo złamać na 2 wiersze (Pjoter 19.12.2026: nie przeszkadza). Poprzednio 「できた！」 (4).
 - **Separatory list i dni:** w ja 「、」 (zdania, listy imion przez Intl.ListFormat) i 「・」 (etykiety, chipy) zamiast „, ” i „ · ” – dotyczy `core.recurrence_*` (lista dni tygodnia), `{extras}` i wszystkich podpisów sklejanych w kodzie (meta wierszy, `parent_rewards.request_meta`, `pack_meta`, `built_in_suffix`).
 - **Strona awaryjna WebView** (static) – wyświetlana zanim jest profil dziecka: używać zapisu `text` (bez furigany i bez kana).
 - **relativeDay, daty i dni tygodnia z Intl (19.12.2026):** w trybach かな i 漢字＋ふりがな kod stosuje `lang/ja-readings.json` (tabele `month`, `dayOfMonth`, `weekdayLong`, `weekdayShort`, `relative`, `counters`; instrukcja w `notes`): きょう／あした／きのう／おととい／あさって, „12がつ 19にち(ど)”, „しがつ みっか”. Wcześniejsze „daty Intl zostają” – nieaktualne.
@@ -299,3 +299,10 @@ Terminy (w tekstach public i parent):
 ## Ustalenia 19.12.2026 – krótsze tytuły i etykiety
 - Tytuły ekranów z przyciskiem języka w nagłówku: W ≤ 9 w `text` i w `kana` (max 18 w źródle). 体言止め zamiast zachęty: 「家族に参加」/「かぞくに さんか」, 「おうちを追加」/「おうちを ついか」.
 - Atrybucja utworu zależnego (Creative Commons): 「…を改変」/「…を かいへん」 – słowo z japońskiego deed CC (リミックスしたり、改変したり); oficjalne 翻案 odpada (翻 spoza 教育漢字), 「…のリミックス」 czyta się jak remiks zrobiony przez pierwowzór (arbiter).
+
+## Ustalenia 19.12.2026 – teksty wokół nazwy 「がんばりシール」 (arbiter)
+- **Grafika paczki** (`pack_stage.brand_title` / `brand_tagline`): nazwa dużym pismem, pod nią 「家族ミッション」/「かぞくミッション」 – układ „marka duża, seria mała” jak na japońskich paczkach naklejek i kart. Na opakowaniu nie piszemy „bonus” ani „nagroda za misję” (ボーナスパック, ミッションパック): ta sama grafika owija naklejki z misji, paczki za serię i zakupy w sklepie; 「ミッションパック」 czyta się jak „paczka misji”.
+- **Powiadomienie o naklejkach** (`notify.approved_body_new_sticker`): 「シールが届いたよ！」 („przyszły naklejki”) – prawdziwe także wtedy, gdy dziecko dostało tylko nieotwartą paczkę za serię; nigdy 「シール帳に入った」 (nieprawda przed otwarciem paczki). Pod nagłówkiem systemowym z nazwą nie piszemy 「新しいシールをもらった」 (czyta się jak kategoria naklejek).
+- **Tytuł i treść jednego powiadomienia nie powtarzają tej samej frazy** (było: もう一回やって… dwa razy); treść różnicujemy w stronę polskiego źródła.
+- **Krótki opis w sklepie:** powtórzenie słów tytułu (シール, ごほうび) w zdaniu z czasownikiem jest w Google Play JP zwyczajne i zostaje; opis sam wymienia wszystko, co obiecuje źródło (misje, punkty, naklejki, nagrody, brak reklam) – シール w tytule jest tylko częścią nazwy.
+- Ekrany dziecka (powitanie, sklep z zakładką 「シール」, „O aplikacji”): nazwa czyta się jako marka, bez zmian.

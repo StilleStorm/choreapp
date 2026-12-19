@@ -1,0 +1,45 @@
+{
+ "part_1": [
+  {"id": "w1", "verdict": "acceptable", "brand_reads": "no", "comment": "Natural and safe, but the brand is not on the pack at all; シールパック on a sticker pack just states the obvious. 家族ミッション as a small line reads like a series name, fine."},
+  {"id": "w2", "verdict": "natural", "brand_reads": "yes", "comment": "Large maker name on the wrapper is exactly how real Japanese sticker packs/trading packs look (brand big, series small). The child already knows it is a pack, so がんばりシール reads as the maker, not the contents. 家族ミッション as the sub-line is slightly abstract on a pack but OK."},
+  {"id": "w3", "verdict": "odd", "brand_reads": "blurry", "comment": "ミッションパック reads as 'a pack of missions', not a pack of stickers; contradicts what is inside and what the open screen then shows. Widths fit (7 / 8)."}
+ ],
+ "ranking_1": ["w2", "w1", "w3"],
+ "own_1": {
+  "line_A": "がんばりシール",
+  "line_B": "ボーナスパック",
+  "kana_mode": {"line_A": "がんばりシール", "line_B": "ボーナスパック"},
+  "comment": "Width 7 / 7. Brand on top as maker, sub-line says what it is and that it was earned (matches the 'bonus sticker pack' wording elsewhere); avoids repeating シール under the name and avoids 'pack of missions'. All kana, identical in both scripts."
+ },
+ "part_2": [
+  {"id": "m1", "verdict": "odd", "brand_reads": "yes", "comment": "Natural Japanese, but factually wrong for the bonus-pack case (stickers reach the album only after opening). Also longest; may truncate."},
+  {"id": "m2", "verdict": "natural", "brand_reads": "yes", "comment": "〜が届いたよ！ is the usual app phrasing for gifts; true for both loose stickers and an unopened pack. Under the header it reads as 'stickers arrived', no clash with the brand."},
+  {"id": "m3", "verdict": "acceptable", "brand_reads": "yes", "comment": "Natural for a child, but 新しい is slightly loose if the sticker is a duplicate, and for the pack case the child got a pack, not a sticker yet."}
+ ],
+ "ranking_2": ["m2", "m3", "m1"],
+ "own_2": null,
+ "also_check": [
+  {"id": "o1", "verdict": "fine", "comment": "Clear under the header."},
+  {"id": "o2", "verdict": "odd", "comment": "Title and body both say もう一回やって… – reads repetitive. Keep the body as the parent's voice and shorten the title, e.g. 「おへやのかたづけ、もう一回！」, or vary the body (「おうちの人から：あとちょっと！」)."},
+  {"id": "o3", "verdict": "fine", "comment": "理由： is a bit adult but clear with furigana; acceptable."},
+  {"id": "o4", "verdict": "odd", "comment": "Missions counted with 個 sounds like objects; 「ミッションはあと2つ。きっとできるよ！」 is more natural for children (or 2こ only if the counter rule demands it)."},
+  {"id": "o5", "verdict": "fine", "comment": "Natural."}
+ ],
+ "part_3": [
+  {"id": "k1", "verdict": "fine", "comment": "Name stands alone as a heading; tagline 家族のミッション makes it read as an app; シール in the lead is in a separate sentence, so no clash.", "proposed": null},
+  {"id": "k2", "verdict": "fine", "comment": "Tab シール is a product category in the shop; the name is not on screen, no confusion.", "proposed": null},
+  {"id": "k3", "verdict": "fine", "comment": "Fine; optional: a space in 「バージョン 1.0.28」 is slightly more usual, not required.", "proposed": null}
+ ],
+ "part_4": [
+  {"id": "d1", "verdict": "acceptable", "comment": "41 chars. Natural, but stickers are missing entirely and rewards only appear in the title; the listing does not mention what points are for."},
+  {"id": "d2", "verdict": "natural", "comment": "40 chars. Telegraphic noun list is very common in Play short descriptions and covers every required point (missions, points, stickers, rewards, no ads)."},
+  {"id": "d3", "verdict": "natural", "comment": "42 chars. Reads best as a sentence and explains points→rewards, but stickers are missing."}
+ ],
+ "ranking_4": ["d2", "d3", "d1"],
+ "own_4": {
+  "text": "おうちのおてつだいを子どものミッションに。シールを集めて、ポイントはごほうびと交換。広告なし。",
+  "chars": 47,
+  "comment": "Combines d3's explanation with stickers; accurate (stickers are collected, points are exchanged). シール is in a separate sentence from the name in the title line, as the card requires."
+ },
+ "note": "No text needs changing because of the name itself; the name reads as a brand everywhere it stands alone or as a maker on the pack. Only factual issue: m1 is untrue for the unopened-pack case. Side findings unrelated to the name: o2 repetition, o4 counter 個 for missions."
+}

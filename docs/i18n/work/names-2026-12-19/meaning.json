@@ -1,0 +1,310 @@
+{
+ "da": {
+  "candidates": [
+   {
+    "label": "Heltemærker",
+    "decision": "ok_with_note",
+    "reason": "Reads as a badge/sticker-collecting app (sticker-first impression) and echoes the UI tab child_shop.tab_stickers = 'Mærker'; title term 'udfordringer' is correct, no forbidden word. 11 chars, title 26.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Stjernejagt",
+    "decision": "ok_with_note",
+    "reason": "'Hunt' gives a game/collecting feel (mild competition) and the app has no stars (points, stickers); no forbidden word, title 26 uses the term 'udfordringer'.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Heltedag",
+    "decision": "ok_with_note",
+    "reason": "Sounds like a one-day event or a single-day screen (cf. 'I dag'); 'sjove udfordringer' is supported by the da short description. Hero framing is playful, not duty. Title 29.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Sådan der!",
+    "decision": "ok_with_note",
+    "reason": "Colloquial 'there you go!' praise fits the playful tone, but it is a parent's phrase as much as a child's and sits next to the child button 'Klaret!'. Needs rebuilding in a few keys (echo 'Sådan' in page_delete.title). Title 29, 'sjove udfordringer' supported.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Stjernedag",
+    "decision": "ok_with_note",
+    "reason": "Sounds like a day/event; no stars in the app; harmless otherwise. Title 25 uses the term.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Udfordr mig",
+    "decision": "reject",
+    "reason": "Imperative 'challenge me' promises competition/dares, echoes the term 'udfordring' as a verb, and the store title names only 'klistermærker' (sticker-only impression, no missions/points/rewards) - not supported as the whole promise.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Dagens helt",
+    "decision": "reject",
+    "reason": "'Hero of the day' implies one winner per day = competition between siblings; also a stock newspaper/TV phrase and an echo of 'I dag'. Title itself is fine (26).",
+    "store_title_fix": null
+   },
+   {
+    "label": "Kan selv",
+    "decision": "ok_with_note",
+    "reason": "'Can do it myself' fits a child's pride, but leans on self-reliance (no parent approval/family) and reads as verb phrase in sentences (see rebuild keys). Title 23, no forbidden word.",
+    "store_title_fix": null
+   }
+  ],
+  "keys_to_rebuild": {
+   "labels_without_exclamation": [
+    {
+     "key": "email_reset.reply_footer",
+     "problem": "Only for 'Kan selv' / 'Udfordr mig': 'Udvikleren af appen Kan selv modtager svar' - name reads as a verb phrase + 'modtager'."
+    },
+    {
+     "key": "tester_email.kids_intro",
+     "problem": "Only for 'Kan selv': 'kan barnet bruge appen Kan selv' - echo of 'kan'."
+    },
+    {
+     "key": "(all other keys)",
+     "problem": "Heltemærker, Stjernejagt, Heltedag, Stjernedag, Dagens helt: no key needs rebuilding ('appen X' works everywhere; none ends before a full stop)."
+    }
+   ],
+   "labels_with_exclamation": [
+    {
+     "key": "tester_email.intro_html / intro_text",
+     "problem": "'Sådan der! er kommet' - ! mid-sentence then verb, reads as a broken sentence (same pattern as current Klaret!, allowed by the card, but weaker here)."
+    },
+    {
+     "key": "page_delete.title",
+     "problem": "'Sådan sletter du din konto i appen Sådan der!' - echo of 'Sådan'; rebuild e.g. 'Slet din konto i appen {app_name}'."
+    },
+    {
+     "key": "tester_email.subject",
+     "problem": "'af appen Sådan der! venter allerede på jer' - ! mid-sentence; acceptable per card, consider moving the name to the end."
+    },
+    {
+     "key": "email_reset.subject",
+     "problem": "'[Sådan der!]' - ! directly before a bracket; the card lists subject '[{app_name}]' as an exception, so OK."
+    }
+   ]
+  },
+  "literal_name": [
+   {
+    "file": "store.json",
+    "key": "store.title",
+    "excerpt": "Udfordringer for familien (approved store title, names.md; changes only if the owner replaces the title)"
+   },
+   {
+    "file": "store.json",
+    "key": "store.full_description",
+    "excerpt": "'Med appen Udfordringer bliver hverdagen til sjove udfordringer...' and '...Appen Udfordringer er gratis.' (old name 'Udfordringer' written literally, not even 'Klaret!'; both must be rewritten by hand)"
+   },
+   {
+    "file": "store.json",
+    "key": "store.short_description",
+    "excerpt": "'Udfordringer for børn med point, ...' - the term, not the name; check only if the title wording changes"
+   },
+   {
+    "file": "store.json",
+    "key": "store.full_description (button)",
+    "excerpt": "'dit barn trykker på »Klaret!« fra sin egen enhed' - child button, STAYS"
+   },
+   {
+    "file": "routes-other-lib-core.json",
+    "key": "app.name",
+    "excerpt": "Klaret! (replace with the label)"
+   },
+   {
+    "file": "routes-other-lib-core.json",
+    "key": "done_label.m / done_label.f / theme.*.done_label",
+    "excerpt": "Klaret! / Klaret - child button, STAYS"
+   }
+  ]
+ },
+ "ja": {
+  "candidates": [
+   {
+    "label": "がんばりぼし",
+    "decision": "ok_with_note",
+    "reason": "Echoes the がんばり表 reward chart (the classic お手伝い chart) and がんばる = effort/endurance, a slight duty tone; otherwise supports points/stars/stickers. 6 full-width, title 19, no forbidden word.",
+    "store_title_fix": null
+   },
+   {
+    "label": "にこぴか",
+    "decision": "ok",
+    "reason": "Pure feeling (smile + sparkle), promises nothing false; ぴかぴか can hint at cleaning, minor. 4 wide, title 17.",
+    "store_title_fix": null
+   },
+   {
+    "label": "ほめぼし",
+    "decision": "ok",
+    "reason": "'Praise star' - fits praise/points/stickers, positive not duty. 4 wide, title 17.",
+    "store_title_fix": null
+   },
+   {
+    "label": "ミッシール",
+    "decision": "ok_with_note",
+    "reason": "Blend of the glossary terms ミッション + シール (not a bare term); sticker-leaning and parents may not decode it, but the title explains it. 5 wide, title 18.",
+    "store_title_fix": null
+   },
+   {
+    "label": "まかせて！",
+    "decision": "ok_with_note",
+    "reason": "'Leave it to me' = taking responsibility, edges toward duty tone and is also an お任せ-service phrase; second ！-shout beside the child button 「できた！」. Title 15 uses ミッション and ごほうび correctly.",
+    "store_title_fix": null
+   },
+   {
+    "label": "シールぺたっ",
+    "decision": "ok_with_note",
+    "reason": "Sounds like a sticker-only/deco app; title adds ミッションとごほうび which mitigates only in the store. Contains glossary term シール inside a coinage (ok). 6 wide, title 17.",
+    "store_title_fix": null
+   },
+   {
+    "label": "ばっちり！",
+    "decision": "ok_with_note",
+    "reason": "Generic 'perfect!' with grading flavour and high collision risk, but nothing false; title 15 supported. 5 wide.",
+    "store_title_fix": null
+   },
+   {
+    "label": "ほめポ",
+    "decision": "reject",
+    "reason": "ポ = ポイント clipping, reads as a loyalty-points app; a child cannot decode it; 'praise points' is workplace-recognition style. Title 'ミッションでポイントとシール' is supported but the label is not.",
+    "store_title_fix": null
+   }
+  ],
+  "keys_to_rebuild": {
+   "labels_without_exclamation": [],
+   "labels_with_exclamation": [],
+   "note": "All ja sentences use 「{app_name}」アプリ, 【{app_name}】 or ｜{app_name}, so ！ inside the label never meets 。or 、 - no key needs rebuilding for any ja candidate."
+  },
+  "literal_name": [
+   {
+    "file": "store.json",
+    "key": "store.title",
+    "excerpt": "できた！　ミッションとシール"
+   },
+   {
+    "file": "store.json",
+    "key": "store.full_description",
+    "excerpt": "opening '「できた！」アプリで、おてつだいや毎日の...' and closing '「できた！」アプリは無料です。' - name, rewrite by hand"
+   },
+   {
+    "file": "store.json",
+    "key": "store.full_description (button)",
+    "excerpt": "'自分のスマホやタブレットで「できた！」をタップ' - child button, STAYS"
+   },
+   {
+    "file": "routes-other-lib-core.json",
+    "key": "app.name",
+    "excerpt": "できた！ (replace with the label)"
+   },
+   {
+    "file": "routes-other-lib-core.json",
+    "key": "err.not_reportable / err.future_task / err.already_reported / done_label.* / theme.*.done_label",
+    "excerpt": "「できた！」にできない / 「できた！」をおしてある - child button, STAYS"
+   }
+  ]
+ },
+ "en": {
+  "candidates": [
+   {
+    "label": "Stickaroo",
+    "decision": "ok_with_note",
+    "reason": "Sticker-first impression (not sticker-only: title adds Missions & Rewards, both in the Polish text). Starts with the glossary word 'Sticker' inside a coinage (ok). 9 chars, title 30.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Missionaut",
+    "decision": "ok_with_note",
+    "reason": "Space/game flavour, contains term 'mission' inside a coinage (ok, term 'mission' is the glossary term). Title 'Stickers & Points' is supported but omits missions/rewards. 10 chars, title 30.",
+    "store_title_fix": null
+   },
+   {
+    "label": "StarStreak",
+    "decision": "ok_with_note",
+    "reason": "'Streak' is a glossary term used in the UI (bonus packs for keeping a streak) and implies daily streak pressure, close to duty; no stars in the app. Suggested title adds the missing missions promise.",
+    "store_title_fix": "StarStreak – Family Missions"
+   },
+   {
+    "label": "MissionPop",
+    "decision": "ok_with_note",
+    "reason": "Contains term 'Mission'; 'Pop' hints at a bubble-pop game. Title supported. 10 chars, title 30.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Go Me!",
+    "decision": "ok_with_note",
+    "reason": "Self-cheer, slightly egocentric (sibling-competition flavour); '!' causes punctuation problems in sentences (see rebuild keys). 6 chars, title 26 supported.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Ta-da Stars",
+    "decision": "ok_with_note",
+    "reason": "Celebratory; the app has no stars, so 'Stars' promises something not in the Polish text (points/stickers). Title 'Family Missions' supported. 11 chars, title 29.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Yippee!",
+    "decision": "ok_with_note",
+    "reason": "Generic exclamation, says nothing about the app; '!' causes punctuation problems in sentences. Title 27 supported.",
+    "store_title_fix": null
+   },
+   {
+    "label": "Mission Pal",
+    "decision": "ok_with_note",
+    "reason": "'Pal' implies a companion/helper figure that does not exist in the app (leans toward a helper app); title uses ':' where names.md uses a dash, but ' – ' would give 31 chars, so the colon must stay. 11 chars, title 30.",
+    "store_title_fix": null
+   }
+  ],
+  "keys_to_rebuild": {
+   "labels_without_exclamation": [
+    {
+     "key": "(all keys)",
+     "problem": "No key needs rebuilding for Stickaroo, Missionaut, StarStreak, MissionPop, Ta-da Stars, Mission Pal (checked each sentence: no possessive, no sentence-final name, name not read as a verb). Note page_privacy.title 'StarStreak Privacy Policy' etc. fine."
+    }
+   ],
+   "labels_with_exclamation": [
+    {
+     "key": "tester_email.intro_html",
+     "problem": "'a new version of Go Me!. Thanks' - '!.' double punctuation (Yippee! too); rebuild so the name is not sentence-final, e.g. 'Thanks for testing {app_name} with us' order."
+    },
+    {
+     "key": "email_reset.reply_footer",
+     "problem": "'Replies to this email go to the Go Me! developer' - echo 'go' / 'Go' (Go Me! only)."
+    },
+    {
+     "key": "tester_email.subject",
+     "problem": "'A new version of Go Me! (1.0) is ready!' - two exclamations in one subject; acceptable but noisy."
+    },
+    {
+     "key": "tester_email.intro_text",
+     "problem": "'of Go Me! (1.0).' fine thanks to the version in brackets; only intro_html is sentence-final."
+    }
+   ]
+  },
+  "literal_name": [
+   {
+    "file": "store.json",
+    "key": "store.title",
+    "excerpt": "I Did It! Missions & Stickers"
+   },
+   {
+    "file": "store.json",
+    "key": "store.full_description",
+    "excerpt": "opening 'I Did It! turns the everyday things kids do into fun family missions.' and closing 'I Did It! is free.' - name, rewrite by hand ('is free' is singular - fine for all candidates; for 'Ta-da Stars' use 'is' or reword)"
+   },
+   {
+    "file": "store.json",
+    "key": "store.full_description (button)",
+    "excerpt": "'your kids tap “I did it!” on their own device' - child button, STAYS"
+   },
+   {
+    "file": "routes-other-lib-core.json",
+    "key": "app.name",
+    "excerpt": "I Did It! (replace with the label)"
+   },
+   {
+    "file": "routes-other-lib-core.json",
+    "key": "done_label.m / done_label.f",
+    "excerpt": "I did it! - child button, STAYS"
+   }
+  ]
+ },
+ "note": "Counts verified with python len(): all labels within limits (da/en <= 11, ja <= 6 full-width) and all store titles <= 30; no forbidden regex from glossary _forbidden matches any label or title. components.json pack_stage.brand_title is just {app_name} on the pack artwork with 'little space' (source note) - longest labels (11 chars da/en, 6 ja) should be checked visually. da store.json still uses the old name 'Udfordringer' in store.full_description, independent of this decision. Other files (routes-parent-child.json, components.json) contain the child button strings and were not checked for the name. Only the three rejects are not recommended for the shortlist."
+}

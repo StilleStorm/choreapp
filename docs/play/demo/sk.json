@@ -1,0 +1,260 @@
+{
+  "fields": {
+    "_about": "Demo family for the Google Play store screenshots. One file per language, same structure and same ids. TEXT fields are localized (not translated); every other field is identical in all 17 files.",
+    "lang": "language code of this file",
+    "family.name": "TEXT. Family name as typed at registration (shown in parent Settings). Max 24 characters.",
+    "parents[]": "Two adults. id (mother, father), name = TEXT: what a child calls this parent, it is the display name and appears in 'Waiting for {name}' on the child's screen (max 10 characters), email (example.com only, same everywhere), role (admin = registered the family).",
+    "children[]": "Two children. id (girl, boy), name = TEXT: first name or everyday short form as the parent types it (max 10 characters), gender (for choosing the avatar; not app data), age (for the writer's orientation; not app data).",
+    "tasks[]": "8 missions. id; title = TEXT (max 28 characters, 14 full-width); note = TEXT or null: the optional description a parent adds (max 40 characters, 20 full-width); icon = key from the app's task icon set; points; time = due time HH:MM or null; recurrence = as in packages/core Recurrence (weekdays ISO 1 = Monday .. 7 = Sunday); assignees = ids of children.",
+    "rewards[]": "5 rewards from the parents. id; name = TEXT (max 24 characters, 12 full-width); icon = key from the app's icon set; cost in points.",
+    "piggy_goal": "The piggy-bank goal: child saves points towards one reward. child, reward (id from rewards), saved points. No text of its own: the reward name is shown.",
+    "bonuses[]": "2 bonuses a parent gave. id; child; points; from (parent id); reason = TEXT: the parent's short reason, shown in the child's points history (max 40 characters, 20 full-width).",
+    "redo_notes[]": "2 notes a parent wrote when sending a mission back ('do it again'). id; task (id from tasks); child; from (parent id); note = TEXT, said warmly, to the child (max 60 characters, 30 full-width).",
+    "family_note": "null in every file: the app has no family note field (a family has only a name).",
+    "_ja": "Japanese only: every TEXT field has a twin with the suffix _kana (name_kana, title_kana, note_kana, reason_kana) with the same wording in kana, phrases separated by spaces, for the child's kana and furigana modes."
+  },
+  "lang": "sk",
+  "family": {
+    "name": "Horváthovci"
+  },
+  "parents": [
+    {
+      "id": "mother",
+      "name": "Mama",
+      "email": "mama@example.com",
+      "role": "admin"
+    },
+    {
+      "id": "father",
+      "name": "Ocko",
+      "email": "tata@example.com",
+      "role": "adult"
+    }
+  ],
+  "children": [
+    {
+      "id": "girl",
+      "name": "Emka",
+      "gender": "girl",
+      "age": 9
+    },
+    {
+      "id": "boy",
+      "name": "Samko",
+      "gender": "boy",
+      "age": 7
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Ustel si posteľ",
+      "note": null,
+      "icon": "bed",
+      "points": 5,
+      "time": "07:30",
+      "recurrence": {
+        "kind": "daily"
+      },
+      "assignees": [
+        "girl",
+        "boy"
+      ]
+    },
+    {
+      "id": "t2",
+      "title": "Nakŕm mačku",
+      "note": "Jedna odmerka granúl",
+      "icon": "cat",
+      "points": 10,
+      "time": "07:45",
+      "recurrence": {
+        "kind": "daily"
+      },
+      "assignees": [
+        "boy"
+      ]
+    },
+    {
+      "id": "t3",
+      "title": "Čítaj si 20 minút",
+      "note": null,
+      "icon": "books",
+      "points": 20,
+      "time": "17:00",
+      "recurrence": {
+        "kind": "weekly",
+        "interval": 1,
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "assignees": [
+        "girl",
+        "boy"
+      ]
+    },
+    {
+      "id": "t4",
+      "title": "Prestri stôl",
+      "note": "Taniere, príbory a poháre",
+      "icon": "plate",
+      "points": 10,
+      "time": "18:00",
+      "recurrence": {
+        "kind": "daily"
+      },
+      "assignees": [
+        "boy"
+      ]
+    },
+    {
+      "id": "t5",
+      "title": "Polej kvety",
+      "note": null,
+      "icon": "plant",
+      "points": 10,
+      "time": null,
+      "recurrence": {
+        "kind": "weekly",
+        "interval": 1,
+        "days": [
+          3,
+          6
+        ]
+      },
+      "assignees": [
+        "girl"
+      ]
+    },
+    {
+      "id": "t6",
+      "title": "Vynes smeti",
+      "note": null,
+      "icon": "trash",
+      "points": 10,
+      "time": "18:30",
+      "recurrence": {
+        "kind": "weekly",
+        "interval": 1,
+        "days": [
+          2,
+          5
+        ]
+      },
+      "assignees": [
+        "girl"
+      ]
+    },
+    {
+      "id": "t7",
+      "title": "Uprac si izbu",
+      "note": "Hračky do krabíc, oblečenie do skrine",
+      "icon": "broom",
+      "points": 20,
+      "time": "11:00",
+      "recurrence": {
+        "kind": "weekly",
+        "interval": 1,
+        "days": [
+          6
+        ]
+      },
+      "assignees": [
+        "boy"
+      ]
+    },
+    {
+      "id": "t8",
+      "title": "Pomôž s večerou",
+      "note": null,
+      "icon": "cooking",
+      "points": 15,
+      "time": "17:30",
+      "recurrence": {
+        "kind": "weekly",
+        "interval": 1,
+        "days": [
+          6
+        ]
+      },
+      "assignees": [
+        "girl"
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "id": "r1",
+      "name": "Zmrzlina cez víkend",
+      "icon": "icecream",
+      "cost": 30
+    },
+    {
+      "id": "r2",
+      "name": "30 minút hrania navyše",
+      "icon": "game",
+      "cost": 40
+    },
+    {
+      "id": "r3",
+      "name": "Večer spoločenských hier",
+      "icon": "chess",
+      "cost": 50
+    },
+    {
+      "id": "r4",
+      "name": "Kino s rodičmi",
+      "icon": "movie",
+      "cost": 120
+    },
+    {
+      "id": "r5",
+      "name": "Deň v zábavnom parku",
+      "icon": "rollercoaster",
+      "cost": 300
+    }
+  ],
+  "piggy_goal": {
+    "child": "girl",
+    "reward": "r5",
+    "saved": 180
+  },
+  "bonuses": [
+    {
+      "id": "b1",
+      "child": "boy",
+      "points": 15,
+      "from": "father",
+      "reason": "Za pomoc babke v záhrade"
+    },
+    {
+      "id": "b2",
+      "child": "girl",
+      "points": 10,
+      "from": "mother",
+      "reason": "Sama si upratala po večeri"
+    }
+  ],
+  "redo_notes": [
+    {
+      "id": "n1",
+      "task": "t7",
+      "child": "boy",
+      "from": "mother",
+      "note": "Takmer! Ešte hračky spod postele"
+    },
+    {
+      "id": "n2",
+      "task": "t5",
+      "child": "girl",
+      "from": "father",
+      "note": "Ešte zostali kvety v kuchyni"
+    }
+  ],
+  "family_note": null
+}
