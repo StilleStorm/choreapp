@@ -43,6 +43,9 @@ android {
         }
     }
     if (staging) sourceSets.release.res.srcDirs += 'src/staging/res'
+    // The launcher name is translated per phone language (values-<lang>); the test
+    // build keeps one name ("Zadania TEST") on every phone.
+    if (staging) defaultConfig.resourceConfigurations += ['en']
     if (sideload) {
         sourceSets.main.java.srcDirs += 'src/sideload/java'
         sourceSets.debug.manifest.srcFile 'src/sideload/AndroidManifest.xml'
