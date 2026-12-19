@@ -27,7 +27,7 @@
         <strong>{serverText(l.pack, l.packKana)}</strong>
         <span class="small">{t('licenses.license_line', { license: l.license === 'private' ? t('licenses.private') : l.license })}</span>
         {#if l.attribution}<span class="small muted">{serverText(l.attribution, l.attributionKana)}</span>{/if}
-        {#if session.isParent && l.source.startsWith('http')}<a class="small" href={l.source} target="_blank" rel="noopener">{l.source}</a>{:else}<span class="small muted">{l.source}</span>{/if}
+        {#if session.isParent && l.source.startsWith('http')}<a class="small" href={l.source} target="_blank" rel="noopener">{l.source}</a>{:else}<span class="small muted">{serverText(l.source, l.sourceKana)}</span>{/if}
       </div>
     {/each}
   </div>

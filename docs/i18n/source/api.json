@@ -383,6 +383,30 @@
   "max": 28,
   "note": "DiceBear to nazwa własna – zostaje łacinką. Mała litera, jak wypada w nawiasie w danym języku. Słowo na „remiks/adaptację” takie, jakiego używa Creative Commons w danym języku (jeśli ma). Ekran licencji widzi też dziecko – dlatego who: both."
  },
+ "api_label.licenses_builtin_source": {
+  "pl": "oryginalne grafiki wygenerowane z pomocą AI (OpenAI gpt-image-1.5) na zlecenie Stille Storm Studio",
+  "who": "both",
+  "where": "Ekran licencji (osobny szary wiersz pod nazwą paczki i wierszem licencji) oraz szczegóły paczki u rodzica (w szarym opisie po etykiecie „źródło:”) – skąd pochodzą grafiki własnych, wbudowanych paczek studia (25 paczek: zestawy naklejek, awatary Kaczki i Kury, Ramki Deluxe). Znaczy: grafiki są oryginalne, wygenerowało je narzędzie AI na zamówienie studia, które wydaje aplikację.",
+  "where_en": "Licences screen (a grey line of its own under the pack name and the licence line) and the parent's pack detail (in the grey description, right after a label meaning source and a colon): says where the artwork of the studio's own built-in packs comes from (sticker sets, two avatar packs, the deluxe frames). Meaning: the artwork is original, it was generated with the help of an AI tool, and it was commissioned by the studio that publishes the app.",
+  "file": "apps/api/src/routes/shop.ts; packages/seed/build-packs.mjs:177",
+  "note": "„OpenAI gpt-image-1.5” i „Stille Storm Studio” to nazwy własne – bez zmian, łacinką; nawias zostaje. Fragment, nie zdanie: mała litera na początku (chyba że język wymaga wielkiej, np. rzeczownik w de), bez kropki na końcu – stoi po etykiecie „źródło:” albo sam w wierszu. pl musi być identyczne z napisem zapisanym w bazie (serwer podmienia cały napis). Ekran licencji widzi też dziecko – dlatego who: both (ja: text + kana)."
+ },
+ "api_label.licenses_builtin_source_illustrations": {
+  "pl": "ilustracje wygenerowane na zlecenie Stille Storm Studio (OpenAI gpt-image-1.5)",
+  "who": "both",
+  "where": "Ekran licencji (osobny szary wiersz pod nazwą paczki i wierszem licencji) oraz szczegóły paczki u rodzica (w szarym opisie po etykiecie „źródło:”) – źródło wbudowanej paczki „Awatary motywów” (ilustracje-awatary należące do motywów wyglądu aplikacji). Znaczy: ilustracje wygenerowano na zamówienie studia; w nawiasie narzędzie, którym je wygenerowano.",
+  "where_en": "Licences screen (a grey line of its own under the pack name and the licence line) and the parent's pack detail (in the grey description, right after a label meaning source and a colon): the source of the built-in pack of theme avatars (avatar illustrations that belong to the app's visual themes). Meaning: the illustrations were generated on commission for the studio that publishes the app; the parentheses name the tool that generated them.",
+  "file": "apps/api/src/routes/shop.ts; packages/seed/build-packs.mjs:254",
+  "note": "„OpenAI gpt-image-1.5” i „Stille Storm Studio” to nazwy własne – bez zmian, łacinką; nawias zostaje. Słownictwo spójne z api_label.licenses_builtin_source („wygenerowane”, „na zlecenie”). Fragment, nie zdanie: mała litera na początku (chyba że język wymaga wielkiej, np. rzeczownik w de), bez kropki na końcu – stoi po etykiecie „źródło:” albo sam w wierszu. pl musi być identyczne z napisem zapisanym w bazie (serwer podmienia cały napis). Ekran licencji widzi też dziecko – dlatego who: both (ja: text + kana)."
+ },
+ "api_label.licenses_builtin_source_own": {
+  "pl": "własne (wygenerowane w aplikacji)",
+  "who": "both",
+  "where": "Ekran licencji (osobny szary wiersz pod nazwą paczki i wierszem licencji) oraz szczegóły paczki u rodzica (w szarym opisie po etykiecie „źródło:”) – źródło wbudowanej paczki „Ramki awatarów”. Znaczy: ramki są własne (studia, nie z zewnętrznego źródła) i nie są plikami graficznymi – rysuje je sama aplikacja (kodem).",
+  "where_en": "Licences screen (a grey line of its own under the pack name and the licence line) and the parent's pack detail (in the grey description, right after a label meaning source and a colon): the source of the built-in pack of avatar frames. Meaning: the frames are the studio's own work, not taken from an outside source, and they are not image files: the app itself draws them (in code).",
+  "file": "apps/api/src/routes/shop.ts; packages/seed/build-packs.mjs:310",
+  "note": "„własne” odnosi się do ramek/grafik (liczba mnoga) i znaczy „nasze, nie z zewnątrz”; „wygenerowane w aplikacji” = tworzone przez samą aplikację, NIE przez AI i nie przez użytkownika. Fragment, nie zdanie: mała litera na początku (chyba że język wymaga wielkiej, np. rzeczownik w de), bez kropki na końcu – stoi po etykiecie „źródło:” albo sam w wierszu. pl musi być identyczne z napisem zapisanym w bazie (serwer podmienia cały napis). Ekran licencji widzi też dziecko – dlatego who: both (ja: text + kana)."
+ },
  "page_common.html_title": {
   "pl": "{title} – {app_name}",
   "vars": {

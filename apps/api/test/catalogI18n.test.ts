@@ -250,6 +250,11 @@ describe('attribution of the built-in emoji packs', () => {
     expect(de[LORELEI]).toBe('Lorelei – Lisa Wischofsky (Bearbeitung nach DiceBear), CC0 1.0');
     const licenses = (await call('GET', '/v1/licenses', { token: german.fam.parentToken })).body as any[];
     expect(licenses.filter((l) => /Polish|licencja/.test(l.attribution ?? ''))).toEqual([]);
+    // The source line of the studio's own packs is a stored Polish sentence: German readers get theirs.
+    expect(licenses.filter((l) => /grafiki|ilustracje|własne|zlecenie/.test(l.source))).toEqual([]);
+    expect(licenses.some((l) => l.source === 'mit KI generierte Originalgrafiken (OpenAI gpt-image-1.5) im Auftrag von Stille Storm Studio')).toBe(true);
+    const germanPacks = (await call('GET', '/v1/packs', { token: german.fam.parentToken })).body as any[];
+    expect(germanPacks.filter((p) => p.builtIn && /grafiki|ilustracje|własne|zlecenie/.test(p.source))).toEqual([]);
     expect(licenses.filter((l) => l.attribution === 'Fluent Emoji © Microsoft Corporation, MIT-Lizenz').length).toBe(2); // the icons and this pack
   });
 });

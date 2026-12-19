@@ -249,6 +249,19 @@ function kanaTwin(text: string | null, kana: string | null): { attributionKana?:
   return kana !== null && kana !== text ? { attributionKana: kana } : {};
 }
 
+/** Sources of built-in packs that are sentences: stored in Polish, every language has them. */
+const BUILT_IN_SOURCES = [
+  'api_label.licenses_builtin_source',
+  'api_label.licenses_builtin_source_illustrations',
+  'api_label.licenses_builtin_source_own',
+] as const;
+
+/** The source of a built-in pack in the reader's language; an address stays as stored. */
+function builtInSource(locale: string, stored: string): string {
+  const key = BUILT_IN_SOURCES.find((k) => tr(SOURCE_LOCALE, k) === stored);
+  return key ? tr(locale, key) : stored;
+}
+
 export const shop = new Hono<AppBindings>()
   // -------------------------------------------------------------------------
   // Shop
@@ -579,7 +592,7 @@ export const shop = new Hono<AppBindings>()
     const dto: PackDto[] = rows.map((p) => ({
       id: p.id,
       name: p.name,
-      source: p.source,
+      source: p.family_id === null ? builtInSource(locale, p.source) : p.source,
       license: p.license,
       attribution: p.family_id === null ? builtInAttribution(locale, p.attribution) : p.attribution,
       builtIn: p.family_id === null,
@@ -753,7 +766,10 @@ export const shop = new Hono<AppBindings>()
         packs.map((p) => ({
           pack: catalogName(names, `pack.${p.id}`, p.name),
           ...(names?.kana[`pack.${p.id}`] ? { packKana: names.kana[`pack.${p.id}`] } : {}),
-          source: p.source,
+          source: p.id.startsWith('builtin-') ? builtInSource(locale, p.source) : p.source,
+          ...(locale === 'ja' && p.id.startsWith('builtin-') && builtInSource(KANA_LOCALE, p.source) !== builtInSource(locale, p.source)
+            ? { sourceKana: builtInSource(KANA_LOCALE, p.source) }
+            : {}),
           license: p.license,
           attribution: p.id.startsWith('builtin-') ? builtInAttribution(locale, p.attribution) : p.attribution,
           // The translated part of a built-in attribution has kanji in Japanese ("DiceBearを改変"): its kana twin for a child.

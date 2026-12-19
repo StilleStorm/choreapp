@@ -471,6 +471,8 @@ export interface LicenseDto {
   /** Japanese only: `pack` spelled in kana, when that differs. */
   packKana?: string;
   source: string;
+  /** Japanese: `source` in kana, when it is a sentence and differs. */
+  sourceKana?: string;
   license: string;
   attribution: string | null;
   /** Japanese: the attribution in kana, when it differs (a child who reads kana or furigana also opens this screen). */

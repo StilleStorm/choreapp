@@ -69,10 +69,11 @@
  "back_notice.press_again_to_exit": {
   "pl": "Naciśnij Wstecz jeszcze raz, aby wyjść",
   "who": "both",
-  "where": "Dymek na dole ekranu głównego (Android) po pierwszym naciśnięciu systemowego Wstecz",
-  "where_en": "Bubble at the bottom of the home screen (Android) after the first press of the system Back button",
+  "where": "Mały wyśrodkowany dymek na dole ekranu głównego (Android) po pierwszym naciśnięciu systemowego Wstecz albo geście cofania; musi zmieścić się w jednym wierszu na ekranie 360 px",
+  "where_en": "Small centred bubble at the bottom of the home screen (Android) after the first press of the system Back button or back gesture; it must fit on a single line of a 360 px wide phone screen",
+  "max": 38,
   "file": "apps/mobile/src/lib/components/BackNotice.svelte:9",
-  "note": "„Wstecz” = nazwa systemowego przycisku Androida w danym języku."
+  "note": "„Wstecz” = nazwa systemowego przycisku Androida w danym języku; nazwę przycisku wolno pominąć (użytkownik właśnie go nacisnął – jak de, ja). Bez kropki na końcu (krótki dymek). Jeden wiersz: max 38."
  },
  "busy_duck.loading_sr": {
   "pl": "Trwa ładowanie…",
