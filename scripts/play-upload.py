@@ -10,6 +10,7 @@ Committing the edit SENDS IT FOR GOOGLE REVIEW: run only with the owner's approv
 
 DRY_RUN=1          check texts, limits and files and print the plan; no network, nothing sent.
 LISTINGS_ONLY=1    no AAB and no track change (<aab> and <release name> are ignored).
+RELEASE_ONLY=1     only the AAB and its release notes; the store listings stay as they are.
 CONTACT_EMAIL=...  also set the store contact e-mail.
 
 Feature graphic: docs/play/feature-graphic/<lang>.png for every language but Polish, whose
@@ -29,6 +30,7 @@ TRACK = "alpha"
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 DRY = os.environ.get("DRY_RUN") == "1"
 LISTINGS_ONLY = os.environ.get("LISTINGS_ONLY") == "1"
+RELEASE_ONLY = os.environ.get("RELEASE_ONLY") == "1"
 
 # App language -> Google Play listing languages that get its texts and screenshots.
 PLAY_LOCALES = {
@@ -148,7 +150,7 @@ if os.environ.get("CONTACT_EMAIL"):
     d["contactEmail"] = os.environ["CONTACT_EMAIL"]
     ok(S.put(f"{B}/edits/{edit}/details", headers=H, json=d), "details update")
     print("contact email", d["contactEmail"])
-for lang, (locales, texts, shots, graphic) in plan.items():
+for lang, (locales, texts, shots, graphic) in ({} if RELEASE_ONLY else plan).items():
     for loc in locales:
         ok(S.put(f"{B}/edits/{edit}/listings/{loc}", headers=H, json={"language": loc, **texts}), f"listing {loc}")
         if graphic:
