@@ -4,7 +4,8 @@ Usage:
   [EMAIL_LANG=<code>] python3 -I scripts/tester-email.py <version> <notes.txt> <to> [bcc ...]
 
 EMAIL_LANG: app language code (pl, en, de, uk, es, fr, cs, sk, lt, nb, sv, da, fi, it, pt, nl, ja);
-default pl. Site sign-ups carry the same code in `locale:`. Send one message per language, with
+default pl. Site sign-ups carry the same code in the `locale:` line of the TESTER-SIGNUP block
+(old sign-ups: `no`, `dk`; these are mapped, anything unknown gets English). Send one message per language, with
 that language's testers in BCC and a notes file written in that language.
 Texts come from docs/i18n (`tester_email.*` in api.json, the app name from `app.name`); they are
 changed only through /teksty.
@@ -26,9 +27,14 @@ KIDS_APK = "https://github.com/StilleStorm/choreapp/releases/download/v{v}/chore
 ICON = os.environ.get("EMAIL_ICON_URL", "https://choreapp-api.stillestormstudio.workers.dev/builtin/brand/icon-128.png")
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 LANGS = "pl en de uk es fr cs sk lt nb sv da fi it pt nl ja".split()
-LANG = os.environ.get("EMAIL_LANG", "pl")
+# The sign-up form's `locale:` line can be passed as it is: old site codes are mapped, and a
+# missing or unknown value ("-", anything else) falls back to English, the site's default.
+ALIASES = {"no": "nb", "dk": "da"}
+_asked = os.environ.get("EMAIL_LANG", "pl").strip().lower()
+LANG = ALIASES.get(_asked, _asked)
 if LANG not in LANGS:
-    sys.exit(f"EMAIL_LANG={LANG}: unknown language; use one of: {' '.join(LANGS)}")
+    print(f"EMAIL_LANG={_asked}: not an app language, using en", file=sys.stderr)
+    LANG = "en"
 
 version, notes_path, to, bcc = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4:]
 kids_apk = KIDS_APK.format(v=version)
