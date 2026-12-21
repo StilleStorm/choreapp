@@ -48,9 +48,13 @@
     {:else}
       <div class="card empty">
         <p>{t('parent_kids.empty')}</p>
-        <a class="btn primary" style="margin-top: 12px" href="/parent/settings">{t('parent_kids.add_child_button')}</a>
+        <a class="btn primary" style="margin-top: 12px" href="/parent/settings?add=child">{t('parent_kids.add_child_button')}</a>
       </div>
     {/each}
+    {#if session.children.length > 0}
+      <!-- Adding a child lives in Settings; this opens its sheet straight away. -->
+      <a class="btn block" href="/parent/settings?add=child"><Icon name="plus" /> {t('parent_kids.add_child_button')}</a>
+    {/if}
   </div>
 </main>
 

@@ -857,6 +857,22 @@
   "max": 12,
   "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:129"
  },
+ "parent_task.assigned_once_heading": {
+  "pl": "Zlecone",
+  "who": "parent",
+  "where": "Strona szablonu zadania, nagłówek sekcji z listą jednorazowych zadań z tego szablonu, które dzieci już dostały (na dziś lub później)",
+  "where_en": "Task template page, heading of the section listing one-off tasks from this template that children have already been given (for today or later)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte"
+ },
+ "parent_task.change_assigned_button": {
+  "pl": "Zmień",
+  "who": "parent",
+  "where": "Karta zleconego jednorazowego zadania na stronie szablonu, mały przycisk z ołówkiem; otwiera edycję tego zadania",
+  "where_en": "Card of an assigned one-off task on the template page, small button with a pencil; opens editing of that task",
+  "max": 12,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte"
+ },
  "parent_task.apply_to_series_question": {
   "pl": "Zmienić też aktywne serie od jutra?",
   "who": "parent",

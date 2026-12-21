@@ -417,3 +417,17 @@ Klucz `task_card.waiting_for` (etykieta na karcie misji dziecka po zgłoszeniu).
 - **Otwarte (poza zakresem):** zapasowy tekst bez imion `fmt.parent_acc_both` jest w sk, cs i uk w bierniku („mamu alebo ocka”, „mámu nebo tátu”, „маму чи тата”) i po dwukropku nie pasuje („Čaká na kontrolu: mamu alebo ocka”); w cs i uk było tak już wcześniej. Do następnej małej zmiany.
 
 **Pomiar:** 4 uruchomienia ról (tłumacz, 2 × naturalność, znaczenie), ok. 0,09 mln tokenów; 3 zmienione wpisy, 0 sporów.
+
+## 2026-12-21 – mała zmiana: 4 klucze do wersji 1.0.29
+- Nowe klucze: `auth.show_password`, `auth.hide_password` (etykiety czytnika ekranu na przycisku oka w polu hasła), `parent_task.assigned_once_heading`, `parent_task.change_assigned_button` (sekcja „Zlecone” na stronie szablonu zadania). 16 języków, tryb „mała zmiana”: 1 tłumacz, 3 recenzentów naturalności (fale 1, 2, 3+4), 1 recenzent znaczenia, 1 arbiter.
+- Poprawka po recenzji: en nagłówek „Assigned” → „Assigned missions” (samo „Assigned” wygląda jak plakietka).
+- Spór nl o nagłówek: tłumacz „Gegeven missies” (kalka, „gegeven” = też „dana/fakt”), recenzent naturalności „Ingeplande missies” (sugeruje tylko przyszłość, a na liście są też zadania na dziś). Arbiter: „Toegewezen missies”. Przycisk `parent_task.assign_button` zostaje „Geven”.
+- `parent_task.change_assigned_button` ma w każdym języku ten sam tekst co `parent_task.change_series_button`.
+- Pliki robocze: `work/small-2026-12-21/`.
+
+## 2026-12-21 – mała zmiana: notatki wydania 1.0.29 (Google Play i mail do testerów)
+
+- Dwa teksty w 16 językach: `docs/play/release-notes/1.0.29.json` i `1.0.29-email/<kod>.txt`. Pliki robocze: `work/notes-1.0.29/`.
+- Tłumacz 1, recenzenci naturalności 4 (fale), recenzent znaczenia 1, arbiter 0 (brak sporów). Zmiany po przeglądzie: 13 z 16 języków (bez zmian de, uk, nl).
+- Ustalenia: w notatkach z nowościami nie zaczynać od „poprawek” (it, pt); nb/sv/da – nie „gitt/givet/given oppdrag” jako przydawka, tylko „oppdrag du har gitt”; es – w mailu do testerów „tú”, nie „ustedes”; fr – unikać „suite à”; cs/sk – twarde spacje po jednoliterowych przyimkach także w notatkach; pt – w notatkach „a instalação” zamiast zakazanego „app”.
+- Otwarte: duńska etykieta zakładki „Opgaver” kłóci się z glosariuszem (główny termin „udfordring”) – do przejrzenia przy następnej fali.

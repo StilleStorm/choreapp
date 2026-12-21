@@ -4,6 +4,7 @@
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import LanguagePicker from '#lib/components/LanguagePicker.svelte';
+  import PasswordInput from '#lib/components/PasswordInput.svelte';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
@@ -45,7 +46,7 @@
     </label>
     <label class="field">
       <span>{t('auth.password_label')}</span>
-      <input type="password" bind:value={password} required autocomplete="current-password" />
+      <PasswordInput bind:value={password} autocomplete="current-password" />
     </label>
     {#if error}<div class="error-box" role="alert">{error}</div>{/if}
     <button class="btn primary block" use:pending={busy}>{t('login.submit')}</button>

@@ -11,6 +11,7 @@
   import { pending } from '../pending.js';
   import { session } from '../session.svelte.js';
   import { unlockPhone } from '../unlock.js';
+  import PasswordInput from '#lib/components/PasswordInput.svelte';
 
   let { prominent = false }: { prominent?: boolean } = $props();
 
@@ -67,7 +68,7 @@
       <p class="muted small">{t('parent_return.no_screen_lock')}</p>
       <label class="field">
         <span>{t('parent_return.password_label')}</span>
-        <input type="password" bind:value={password} required autocomplete="current-password" />
+        <PasswordInput bind:value={password} autocomplete="current-password" />
       </label>
       {#if passwordError}<div class="error-box" role="alert">{passwordError}</div>{/if}
       <div class="inline">
