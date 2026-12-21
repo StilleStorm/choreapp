@@ -148,7 +148,7 @@ Potem wydanie aplikacji 1.0.16. Starsze aplikacje dalej działają (kod bez `add
 
 ## Serwer testowy (staging)
 
-Osobny Worker `choreapp-api-staging` z własną bazą D1 `choreapp-staging` i kubełkiem R2 `choreapp-files-staging` (`env.staging` w `wrangler.jsonc`, bez crona: przypomnienia dzienne i zbiorcze po godzinach ciszy tam nie chodzą). Produkcja zostaje nietknięta. Jednorazowo:
+Osobny Worker `choreapp-api-staging` z własną bazą D1 `choreapp-staging` i kubełkiem R2 `choreapp-files-staging` (`env.staging` w `wrangler.jsonc`, bez crona: przypomnienia dzienne i zbiorcze po godzinach ciszy tam nie chodzą). Produkcja zostaje nietknięta. Serwer istnieje od 21.12.2026 (`https://choreapp-api-staging.stillestormstudio.workers.dev`), a aplikacja `app.choreapp.family.staging` jest dodana w Firebase, więc powiadomienia w wersji testowej działają. Kroki jednorazowe (już wykonane, zostają jako opis odtworzenia):
 
 ```bash
 cd apps/api
