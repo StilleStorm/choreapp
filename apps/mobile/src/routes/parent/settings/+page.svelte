@@ -1,6 +1,8 @@
 <script lang="ts">
   import { showSupport, supportLabel, supportUrl } from '#lib/support.js';
   import type { FamilyDto, ItemDto, MemberDto, Role } from '@choreapp/shared';
+  import { goto } from '$app/navigation';
+  import { page } from '$app/state';
   import { api } from '#lib/api.js';
   import { Busy } from '#lib/busy.svelte.js';
   import Avatar from '#lib/components/Avatar.svelte';
@@ -9,6 +11,7 @@
   import Icon from '#lib/components/Icon.svelte';
   import InviteSheet from '#lib/components/InviteSheet.svelte';
   import LanguagePicker from '#lib/components/LanguagePicker.svelte';
+  import PasswordInput from '#lib/components/PasswordInput.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
   import ThemeAvatarGrid from '#lib/components/ThemeAvatarGrid.svelte';
   import { deviceStatus, devices, metaJoin } from '#lib/format.js';
@@ -54,6 +57,13 @@
     addChildError = '';
     addChildOpen = true;
   }
+  // "Dodaj dziecko" on the Dzieci tab comes here with ?add=child: open the sheet
+  // once and drop the parameter, so going back doesn't open it again.
+  $effect(() => {
+    if (page.url.searchParams.get('add') !== 'child') return;
+    openAddChild();
+    void goto('/parent/settings', { replaceState: true });
+  });
   function createChild(e: SubmitEvent) {
     e.preventDefault();
     void busy.run(doCreateChild, 'addChild');
@@ -682,17 +692,17 @@
       {:else}
         <label class="field">
           <span>{t('parent_settings.new_password_label')}</span>
-          <input type="password" bind:value={newPassword} required minlength="8" autocomplete="new-password" />
+          <PasswordInput bind:value={newPassword} minlength={8} autocomplete="new-password" />
           <span class="hint">{t('parent_settings.new_password_hint')}</span>
         </label>
         <label class="field">
           <span>{t('parent_settings.repeat_password_label')}</span>
-          <input type="password" bind:value={newPassword2} required minlength="8" autocomplete="new-password" />
+          <PasswordInput bind:value={newPassword2} minlength={8} autocomplete="new-password" />
         </label>
       {/if}
       <label class="field">
         <span>{t('parent_settings.current_password_label')}</span>
-        <input type="password" bind:value={currentPassword} required autocomplete="current-password" />
+        <PasswordInput bind:value={currentPassword} autocomplete="current-password" />
       </label>
       {#if loginError}<div class="error-box" role="alert">{loginError}</div>{/if}
       <button class="btn primary block" use:pending={busy.is('login')}>{t('parent_settings.save_button')}</button>
@@ -713,7 +723,7 @@
     </div>
     <label class="field">
       <span>{t('parent_settings.your_password_label')}</span>
-      <input type="password" bind:value={adminPassword} required autocomplete="current-password" />
+      <PasswordInput bind:value={adminPassword} autocomplete="current-password" />
     </label>
     {#if adminError}<div class="error-box" role="alert">{adminError}</div>{/if}
     <div class="inline">
@@ -766,7 +776,7 @@
     {/if}
     <label class="field">
       <span>{t('parent_settings.password_label')}</span>
-      <input type="password" bind:value={deletePassword} required autocomplete="current-password" />
+      <PasswordInput bind:value={deletePassword} autocomplete="current-password" />
     </label>
     {#if deleteError}<div class="error-box" role="alert">{deleteError}</div>{/if}
     <div class="inline">

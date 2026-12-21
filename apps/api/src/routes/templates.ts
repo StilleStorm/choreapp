@@ -101,7 +101,19 @@ async function loadTemplate(env: Env, familyId: string, id: string): Promise<Tem
 
 async function templateDetail(env: Env, t: TemplateRow, familyId: string, today: LocalDate): Promise<TemplateDto> {
   const [usage, children] = await Promise.all([loadUsage(env, [t.id], today), childIds(env, familyId)]);
-  return { ...toDto(t, usage, children, today), activeSeries: await taskDtos(env, usage.heads, today) };
+  // The one-offs waiting from today on, so the template's page can lead to changing them.
+  const upcomingRows = await all<TaskRow>(
+    env.DB,
+    `SELECT * FROM task WHERE template_id = ? AND archived_at IS NULL AND recurrence IS NULL AND start_date >= ?
+       ORDER BY start_date, created_at LIMIT 20`,
+    t.id,
+    today,
+  );
+  return {
+    ...toDto(t, usage, children, today),
+    activeSeries: await taskDtos(env, usage.heads, today),
+    upcomingOnce: await taskDtos(env, upcomingRows, today),
+  };
 }
 
 async function cleanDefaults(env: Env, familyId: string, ids: string[]): Promise<string> {

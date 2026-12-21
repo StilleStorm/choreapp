@@ -7,6 +7,7 @@
   import BackHeader from '#lib/components/BackHeader.svelte';
   import LanguagePicker from '#lib/components/LanguagePicker.svelte';
   import Icon from '#lib/components/Icon.svelte';
+  import PasswordInput from '#lib/components/PasswordInput.svelte';
   import { i18n, t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { inviteTokenFrom, isNative, scanQr } from '#lib/native.js';
@@ -192,12 +193,12 @@
         </label>
         <label class="field">
           <span>{t('auth.password_label')}</span>
-          <input type="password" bind:value={password} required minlength="8" autocomplete="new-password" />
+          <PasswordInput bind:value={password} minlength={8} autocomplete="new-password" />
           <span class="hint">{t('auth.password_hint')}</span>
         </label>
         <label class="field">
           <span>{t('auth.repeat_password_label')}</span>
-          <input type="password" bind:value={password2} required minlength="8" autocomplete="new-password" />
+          <PasswordInput bind:value={password2} minlength={8} autocomplete="new-password" />
         </label>
       {:else if info.kind === 'reconnect'}
         <p>{@html tHtml('join.reconnect_intro', { name: info.memberName ?? '' })}</p>
@@ -210,11 +211,11 @@
         <p>{@html tHtml('join.reset_intro', { name: info.memberName ?? '' })}</p>
         <label class="field">
           <span>{t('auth.new_password_label')}</span>
-          <input type="password" bind:value={password} required minlength="8" autocomplete="new-password" />
+          <PasswordInput bind:value={password} minlength={8} autocomplete="new-password" />
         </label>
         <label class="field">
           <span>{t('auth.repeat_new_password_label')}</span>
-          <input type="password" bind:value={password2} required minlength="8" autocomplete="new-password" />
+          <PasswordInput bind:value={password2} minlength={8} autocomplete="new-password" />
         </label>
       {/if}
       {#if error}<div class="error-box" role="alert">{error}</div>{/if}

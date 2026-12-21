@@ -4,6 +4,7 @@
   import { page } from '$app/state';
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
+  import PasswordInput from '#lib/components/PasswordInput.svelte';
   import { t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
@@ -91,12 +92,12 @@
       />
       <label class="field">
         <span>{t('auth.new_password_label')}</span>
-        <input type="password" bind:value={password} required minlength="8" autocomplete="new-password" />
+        <PasswordInput bind:value={password} minlength={8} autocomplete="new-password" />
         <span class="hint">{t('auth.password_hint')}</span>
       </label>
       <label class="field">
         <span>{t('auth.repeat_new_password_label')}</span>
-        <input type="password" bind:value={password2} required minlength="8" autocomplete="new-password" />
+        <PasswordInput bind:value={password2} minlength={8} autocomplete="new-password" />
       </label>
       {#if error}<div class="error-box" role="alert">{error}</div>{/if}
       <button class="btn primary block" use:pending={busy}>{t('forgot.submit')}</button>

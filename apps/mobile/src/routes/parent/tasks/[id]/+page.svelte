@@ -10,7 +10,7 @@
   import Icon from '#lib/components/Icon.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
   import TemplateForm from '#lib/components/TemplateForm.svelte';
-  import { nameList } from '#lib/format.js';
+  import { longDate, nameList } from '#lib/format.js';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
@@ -142,6 +142,34 @@
                   <a class="btn small grow" href="/parent/tasks/edit/{s.id}?back={encodeURIComponent(`/parent/tasks/${tpl.id}`)}"><Icon name="edit" size={18} /> {t('parent_task.change_series_button')}</a>
                   <button class="btn small grow" onclick={() => (stopping = s.id)}>{t('parent_task.stop_button')}</button>
                 </div>
+              {/if}
+            </div>
+          {/each}
+        </div>
+      </section>
+    {/if}
+
+    {#if (tpl.upcomingOnce ?? []).length > 0}
+      <!-- What children already have from this template: changing the template below doesn't change these. -->
+      <section class="section">
+        <h2 class="section-title">{t('parent_task.assigned_once_heading')}</h2>
+        <div class="stack">
+          {#each tpl.upcomingOnce ?? [] as o (o.id)}
+            <div class="card stack series">
+              <div class="series-head">
+                <span class="avatars">
+                  {#each o.assignees as id (id)}
+                    {@const m = session.member(id)}
+                    {#if m}<Avatar name={m.name} url={m.avatarUrl} size={32} />{/if}
+                  {/each}
+                </span>
+                <span class="grow">
+                  <span class="title">{t('parent_task.series_assignees', { names: names(o.assignees) })}</span>
+                  <span class="muted small">{o.dueTime ? t('occurrence_sheet.date_due', { date: longDate(o.startDate), time: o.dueTime }) : longDate(o.startDate)}</span>
+                </span>
+              </div>
+              {#if !o.hasHistory}
+                <a class="btn small" href="/parent/tasks/edit/{o.id}?back={encodeURIComponent(`/parent/tasks/${tpl.id}`)}"><Icon name="edit" size={18} /> {t('parent_task.change_assigned_button')}</a>
               {/if}
             </div>
           {/each}

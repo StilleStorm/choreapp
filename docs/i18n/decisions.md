@@ -417,3 +417,10 @@ Klucz `task_card.waiting_for` (etykieta na karcie misji dziecka po zgłoszeniu).
 - **Otwarte (poza zakresem):** zapasowy tekst bez imion `fmt.parent_acc_both` jest w sk, cs i uk w bierniku („mamu alebo ocka”, „mámu nebo tátu”, „маму чи тата”) i po dwukropku nie pasuje („Čaká na kontrolu: mamu alebo ocka”); w cs i uk było tak już wcześniej. Do następnej małej zmiany.
 
 **Pomiar:** 4 uruchomienia ról (tłumacz, 2 × naturalność, znaczenie), ok. 0,09 mln tokenów; 3 zmienione wpisy, 0 sporów.
+
+## 2026-12-21 – mała zmiana: 4 klucze do wersji 1.0.29
+- Nowe klucze: `auth.show_password`, `auth.hide_password` (etykiety czytnika ekranu na przycisku oka w polu hasła), `parent_task.assigned_once_heading`, `parent_task.change_assigned_button` (sekcja „Zlecone” na stronie szablonu zadania). 16 języków, tryb „mała zmiana”: 1 tłumacz, 3 recenzentów naturalności (fale 1, 2, 3+4), 1 recenzent znaczenia, 1 arbiter.
+- Poprawka po recenzji: en nagłówek „Assigned” → „Assigned missions” (samo „Assigned” wygląda jak plakietka).
+- Spór nl o nagłówek: tłumacz „Gegeven missies” (kalka, „gegeven” = też „dana/fakt”), recenzent naturalności „Ingeplande missies” (sugeruje tylko przyszłość, a na liście są też zadania na dziś). Arbiter: „Toegewezen missies”. Przycisk `parent_task.assign_button` zostaje „Geven”.
+- `parent_task.change_assigned_button` ma w każdym języku ten sam tekst co `parent_task.change_series_button`.
+- Pliki robocze: `work/small-2026-12-21/`.

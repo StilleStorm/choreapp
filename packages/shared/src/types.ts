@@ -140,6 +140,8 @@ export interface TemplateDto {
   lastDate: LocalDate | null;
   /** Upcoming one-off days assigned from it (today or later). */
   upcoming: number;
+  /** Those upcoming one-offs themselves, soonest first (filled by GET /templates/:id only). Since 1.0.29. */
+  upcomingOnce?: TaskDto[];
 }
 
 export interface AgendaChildDto {

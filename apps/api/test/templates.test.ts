@@ -64,6 +64,29 @@ describe('templates (the "Zadania" menu)', () => {
     expect((await call('GET', '/v1/templates', { token: fam.parentToken })).body).toHaveLength(1);
   });
 
+  it('the detail lists upcoming one-offs (soonest first) with whether they can still be changed', async () => {
+    const { fam, ola, zosia } = await setup();
+    const t = (await newTemplate(fam, { recurrence: { kind: 'once' }, dueTime: null })).body;
+    const once = { recurrence: { kind: 'once' }, dueTime: null };
+    const later = (await assign(fam, t.id, [zosia.id], { ...once, startDate: tomorrow() })).body;
+    const now = (await assign(fam, t.id, [ola.id], once)).body;
+
+    let detail = (await call('GET', `/v1/templates/${t.id}`, { token: fam.parentToken })).body;
+    expect(detail.upcomingOnce.map((o: any) => [o.id, o.startDate, o.assignees, o.hasHistory])).toEqual([
+      [now.id, today(), [ola.id], false],
+      [later.id, tomorrow(), [zosia.id], false],
+    ]);
+    // The list of templates stays light: no tasks in it.
+    const listed = (await call('GET', '/v1/templates', { token: fam.parentToken })).body.find((x: any) => x.id === t.id);
+    expect(listed.upcomingOnce).toBeUndefined();
+
+    // Once Ola has reported hers it can't be edited any more: the app shows no "Zmień" for it.
+    const occ = (await agenda(fam.parentToken)).find((i) => i.taskId === now.id);
+    await complete(ola.id, occ.occurrenceId, 'reported');
+    detail = (await call('GET', `/v1/templates/${t.id}`, { token: fam.parentToken })).body;
+    expect(detail.upcomingOnce.map((o: any) => o.hasHistory)).toEqual([true, false]);
+  });
+
   it('refuses a template of another family', async () => {
     const { fam, ola } = await setup();
     const other = await registerFamily();

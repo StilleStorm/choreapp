@@ -87,6 +87,20 @@
   "max": 20,
   "file": "apps/mobile/src/routes/login/+page.svelte:43; apps/mobile/src/routes/register/+page.svelte:64; apps/mobile/src/routes/join/+page.svelte:190"
  },
+ "auth.show_password": {
+  "pl": "Pokaż hasło",
+  "who": "parent",
+  "where": "Przycisk z ikoną oka w polu hasła, gdy hasło jest ukryte (tekst dla czytnika ekranu, niewidoczny)",
+  "where_en": "Eye-icon button inside a password field while the password is hidden (screen-reader label, not visible)",
+  "file": "apps/mobile/src/lib/components/PasswordInput.svelte"
+ },
+ "auth.hide_password": {
+  "pl": "Ukryj hasło",
+  "who": "parent",
+  "where": "Przycisk z ikoną przekreślonego oka w polu hasła, gdy hasło jest widoczne (tekst dla czytnika ekranu, niewidoczny)",
+  "where_en": "Crossed-eye-icon button inside a password field while the password is shown (screen-reader label, not visible)",
+  "file": "apps/mobile/src/lib/components/PasswordInput.svelte"
+ },
  "auth.password_hint": {
   "pl": "Co najmniej 8 znaków.",
   "who": "parent",
