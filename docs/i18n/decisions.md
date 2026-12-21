@@ -424,3 +424,10 @@ Klucz `task_card.waiting_for` (etykieta na karcie misji dziecka po zgłoszeniu).
 - Spór nl o nagłówek: tłumacz „Gegeven missies” (kalka, „gegeven” = też „dana/fakt”), recenzent naturalności „Ingeplande missies” (sugeruje tylko przyszłość, a na liście są też zadania na dziś). Arbiter: „Toegewezen missies”. Przycisk `parent_task.assign_button` zostaje „Geven”.
 - `parent_task.change_assigned_button` ma w każdym języku ten sam tekst co `parent_task.change_series_button`.
 - Pliki robocze: `work/small-2026-12-21/`.
+
+## 2026-12-21 – mała zmiana: notatki wydania 1.0.29 (Google Play i mail do testerów)
+
+- Dwa teksty w 16 językach: `docs/play/release-notes/1.0.29.json` i `1.0.29-email/<kod>.txt`. Pliki robocze: `work/notes-1.0.29/`.
+- Tłumacz 1, recenzenci naturalności 4 (fale), recenzent znaczenia 1, arbiter 0 (brak sporów). Zmiany po przeglądzie: 13 z 16 języków (bez zmian de, uk, nl).
+- Ustalenia: w notatkach z nowościami nie zaczynać od „poprawek” (it, pt); nb/sv/da – nie „gitt/givet/given oppdrag” jako przydawka, tylko „oppdrag du har gitt”; es – w mailu do testerów „tú”, nie „ustedes”; fr – unikać „suite à”; cs/sk – twarde spacje po jednoliterowych przyimkach także w notatkach; pt – w notatkach „a instalação” zamiast zakazanego „app”.
+- Otwarte: duńska etykieta zakładki „Opgaver” kłóci się z glosariuszem (główny termin „udfordring”) – do przejrzenia przy następnej fali.
