@@ -1,90 +1,278 @@
+<script lang="ts" module>
+  export type NotebookMode = 'stickers' | 'draw' | 'stamps' | 'texts';
+  /** The layer of things that the fingers move in a mode (draw mode moves nothing). */
+  export type ObjectLayer = 'stickers' | 'stamps' | 'texts';
+  let pages = 0;
+</script>
+
 <script lang="ts">
   /**
-   * One notesik page (1:√2) with the child's stickers, laid out by fractions of
-   * the page. Fingers (Pointer Events, so mouse and pen too):
-   *  - one finger on a sticker drags it (after 6 px; less is a tap);
-   *  - a second finger anywhere turns that pinch into size + turn;
-   *  - the round handle at the selected sticker's corner does the same with one finger;
-   *  - a tap selects a sticker and brings it to the top; a tap on paper deselects;
-   *  - a sideways swipe on paper turns the page.
+   * One notesik page (1:√2). Layers, bottom to top: paper, stickers, drawing,
+   * stamps, texts (a drawing may go over stickers; stamps and texts stay on
+   * top, readable). Only the layer of the current mode reacts to fingers
+   * (Pointer Events, so mouse and pen too):
+   *  - stickers / stamps / texts: one finger drags (after 6 px; less is a
+   *    tap), a second finger anywhere turns that into size + turn, the round
+   *    handle does the same with one finger, a tap selects and brings to the
+   *    top; a tap on paper deselects, or puts a stamp / starts a text; a
+   *    sideways swipe on paper turns the page;
+   *  - draw: one finger draws with the chosen tool, or the eraser takes whole
+   *    lines it touches. The line being drawn is painted once per frame on its
+   *    own layer; the page changes only when the finger is lifted.
    * While a finger moves, only this component's copy changes; `onchange` gets
-   * the result once the finger is lifted. Keys on a focused sticker: arrows,
+   * the result once the finger is lifted. Keys on a focused thing: arrows,
    * + and −, [ and ], Delete, Escape.
    */
-  import { PAGE_RATIO, dragTo, handle, pinch, step, type NotebookPage, type PlacedSticker, type Point, type StepAction } from '@choreapp/core';
+  import {
+    PAGE_RATIO,
+    STAMP_SIZE,
+    STICKER_SIZE,
+    TEXT_SIZE,
+    TOOL_WIDTH,
+    asPlacement,
+    brushOutline,
+    brushWidth,
+    cutLine,
+    dragTo,
+    finishLine,
+    fromPlacement,
+    handle,
+    hasContent,
+    inkFull,
+    linesAt,
+    newStamp,
+    pinch,
+    pointsLeft,
+    stampsFull,
+    step,
+    toGrid,
+    type InkLine,
+    type NotebookPage,
+    type Placement,
+    type Point,
+    type SizeLimits,
+    type StepAction,
+  } from '@choreapp/core';
   import type { ItemDto } from '@choreapp/shared';
+  import { onDestroy } from 'svelte';
   import { itemName } from '../catalogNames.js';
-  import { t } from '../i18n.svelte.js';
+  import { t, tMaybe } from '../i18n.svelte.js';
+  import type { NotebookStamp } from '../notebook-stamps/index.js';
+  import { colorOf, isDarkBackground, perfMark, perfMeasure, type DrawTool } from '../notebookDraw.js';
   import Icon from './Icon.svelte';
+  import NotebookInk from './NotebookInk.svelte';
   import NotebookPaper from './NotebookPaper.svelte';
 
   let {
     page,
     pageNo,
     items,
+    stamps,
+    mode,
+    tool = 'pen',
+    color = 0,
+    size = 1,
+    stamp = null,
     selected = $bindable(null),
+    dark = $bindable(false),
     onchange,
     onswipe,
+    ontext,
+    onfull,
   }: {
     page: NotebookPage;
     pageNo: number;
     /** The child's stickers by id (pictures and names come from the collection). */
     items: ReadonlyMap<string, ItemDto>;
+    /** The built-in stamps by id. */
+    stamps: ReadonlyMap<string, NotebookStamp>;
+    mode: NotebookMode;
+    tool?: DrawTool;
+    color?: number;
+    size?: number;
+    /** The stamp a tap on paper puts (stamps mode). */
+    stamp?: string | null;
+    /** Index in the current mode's layer. */
     selected?: number | null;
-    onchange: (stickers: PlacedSticker[]) => void;
+    /** The page is dark (theme paper of a dark theme): colours are drawn lighter. */
+    dark?: boolean;
+    onchange: (page: NotebookPage) => void;
     onswipe?: (dir: 1 | -1) => void;
+    /** A tap on paper in texts mode: write a new text there (fractions of the page). */
+    ontext?: (x: number, y: number) => void;
+    /** Something does not fit on the page any more. */
+    onfull?: (what: 'ink' | 'stamps') => void;
   } = $props();
 
+  const uid = `nb${++pages}`;
   let el = $state<HTMLElement | null>(null);
-  /** The stickers while a finger moves one (null = as saved). */
-  let live = $state<PlacedSticker[] | null>(null);
-  const shown = $derived(live ?? page.stickers);
+  let ink = $state<{ liveStart: (k: InkLine['k'], c: number, s: number) => void; liveSet: (d: string) => void; liveClear: () => void } | null>(null);
+  /** The page while a finger moves something or erases (null = as saved). */
+  let live = $state<NotebookPage | null>(null);
+  const shown = $derived(live ?? page);
+  const layer = $derived<ObjectLayer | null>(mode === 'draw' ? null : mode);
+  /** Page width in pixels (text sizes are fractions of it). */
+  let pw = $state(300);
 
   const TAP_PX = 6;
   const SWIPE_PX = 50;
+  /** The eraser's reach around the finger, in grid units (page width 1000). */
+  const ERASE_R = 14;
+  const LIMITS: Record<ObjectLayer, SizeLimits> = { stickers: STICKER_SIZE, stamps: STAMP_SIZE, texts: TEXT_SIZE };
+
+  $effect(() => {
+    if (!el) return;
+    pw = el.clientWidth || pw;
+    const ro = new ResizeObserver(() => (pw = el?.clientWidth || pw));
+    ro.observe(el);
+    return () => ro.disconnect();
+  });
+  // Dark paper: read once per paper colour (not while drawing).
+  $effect(() => {
+    const c = page.bg.c;
+    dark = c === 'theme' && isDarkBackground(el);
+  });
+  // How long a change takes to reach the screen (measured on slow phones).
+  $effect(() => {
+    void shown;
+    perfMeasure('nb:render-page', 'nb:change');
+  });
+
+  function emit(next: NotebookPage) {
+    perfMark('nb:change');
+    onchange(next);
+  }
+
+  function placements(p: NotebookPage, l: ObjectLayer): Placement[] {
+    return l === 'stickers' ? p.stickers : l === 'stamps' ? p.stamps.map(asPlacement) : p.texts.map(asPlacement);
+  }
+  function withPlacement(p: NotebookPage, l: ObjectLayer, i: number, pl: Placement): NotebookPage {
+    if (l === 'stickers') return { ...p, stickers: p.stickers.map((s, j) => (j === i ? { ...s, ...pl } : s)) };
+    if (l === 'stamps') return { ...p, stamps: p.stamps.map((s, j) => (j === i ? fromPlacement(s, pl) : s)) };
+    return { ...p, texts: p.texts.map((s, j) => (j === i ? fromPlacement(s, pl) : s)) };
+  }
+  function toTop<T>(list: readonly T[], i: number): T[] {
+    const out = list.slice();
+    const [x] = out.splice(i, 1);
+    if (x !== undefined) out.push(x);
+    return out;
+  }
+  function withTop(p: NotebookPage, l: ObjectLayer, i: number): NotebookPage {
+    return l === 'stickers' ? { ...p, stickers: toTop(p.stickers, i) } : l === 'stamps' ? { ...p, stamps: toTop(p.stamps, i) } : { ...p, texts: toTop(p.texts, i) };
+  }
+  const count = (p: NotebookPage, l: ObjectLayer) => (l === 'stickers' ? p.stickers.length : l === 'stamps' ? p.stamps.length : p.texts.length);
 
   type Gesture =
-    | { kind: 'drag'; index: number; start: PlacedSticker; p0: Point; moved: boolean }
-    | { kind: 'handle'; index: number; start: PlacedSticker; p0: Point; c: Point; moved: boolean }
-    | { kind: 'pinch'; index: number; start: PlacedSticker; a: number; b: number; a0: Point; b0: Point }
+    | { kind: 'drag'; layer: ObjectLayer; index: number; start: Placement; p0: Point; moved: boolean }
+    | { kind: 'handle'; layer: ObjectLayer; index: number; start: Placement; p0: Point; c: Point; moved: boolean }
+    | { kind: 'pinch'; layer: ObjectLayer; index: number; start: Placement; a: number; b: number; a0: Point; b0: Point }
     | { kind: 'paper'; p0: Point; moved: boolean }
-    /** A pinch ended with one finger still down: nothing until it lifts. */
+    | { kind: 'stroke'; id: number }
+    | { kind: 'erase'; id: number }
+    /** A pinch ended with one finger still down, or a second finger while drawing: nothing until all lift. */
     | { kind: 'done' };
   let g: Gesture | null = null;
   const fingers = new Map<number, Point>();
 
-  function at(e: PointerEvent): Point {
+  function at(e: { clientX: number; clientY: number }): Point {
     const r = el!.getBoundingClientRect();
     return { x: e.clientX - r.left, y: e.clientY - r.top };
   }
   const width = () => el?.clientWidth || 1;
 
-  function setLive(index: number, s: PlacedSticker) {
-    const list = (live ?? page.stickers).slice();
-    list[index] = s;
-    live = list;
+  function setLive(l: ObjectLayer, index: number, pl: Placement) {
+    live = withPlacement(live ?? page, l, index, pl);
   }
 
-  /** The finger is lifted: the moved sticker goes on top and stays selected. */
-  function commit(index: number) {
-    const list = (live ?? page.stickers).slice();
+  /** The finger is lifted: the moved thing goes on top and stays selected. */
+  function commit(l: ObjectLayer, index: number) {
+    const base = live ?? page;
     live = null;
-    const [s] = list.splice(index, 1);
-    if (!s) return;
-    list.push(s);
-    selected = list.length - 1;
-    onchange(list);
+    if (index >= count(base, l)) return;
+    selected = count(base, l) - 1;
+    emit(withTop(base, l, index));
   }
 
   /** A tap: select and bring to the top (only a change when it was not on top already). */
-  function tap(index: number) {
-    if (index === page.stickers.length - 1) {
+  function tap(l: ObjectLayer, index: number) {
+    if (index === count(page, l) - 1) {
       selected = index;
       return;
     }
-    commit(index);
+    commit(l, index);
   }
 
+  // --- drawing --------------------------------------------------------------
+  let stroke: InkLine | null = null;
+  let strokeD = '';
+  let lastT = 0;
+  let frame = 0;
+  function paint() {
+    frame = 0;
+    if (!stroke || !ink) return;
+    if (stroke.k === 'brush') ink.liveSet(stroke.p.length >= 4 ? brushOutline(stroke.p, stroke.w ?? []) : '');
+    else ink.liveSet(stroke.p.length === 2 ? `${strokeD}h0` : strokeD);
+  }
+  function addPoint(e: { clientX: number; clientY: number; timeStamp: number }) {
+    if (!stroke) return;
+    const p = at(e);
+    const [x, y] = toGrid(p.x, p.y, width());
+    const n = stroke.p.length;
+    const px = stroke.p[n - 2]!;
+    const py = stroke.p[n - 1]!;
+    if (x === px && y === py) return;
+    if (stroke.w) {
+      const dt = Math.max(1, e.timeStamp - lastT);
+      stroke.w.push(brushWidth(TOOL_WIDTH.brush[stroke.s] ?? 22, Math.hypot(x - px, y - py) / dt, stroke.w[stroke.w.length - 1]!));
+    }
+    lastT = e.timeStamp;
+    stroke.p.push(x, y);
+    strokeD += `L${x} ${y}`;
+  }
+  function startStroke(e: PointerEvent, p: Point) {
+    if (tool === 'eraser') {
+      g = { kind: 'erase', id: e.pointerId };
+      erase(p);
+      return;
+    }
+    if (inkFull(page)) {
+      g = { kind: 'done' };
+      onfull?.('ink');
+      return;
+    }
+    perfMark('nb:stroke-start');
+    const [x, y] = toGrid(p.x, p.y, width());
+    stroke = { k: tool, c: color, s: size, p: [x, y] };
+    if (tool === 'brush') stroke.w = [TOOL_WIDTH.brush[size] ?? 22];
+    strokeD = `M${x} ${y}`;
+    lastT = e.timeStamp;
+    ink?.liveStart(tool, color, size);
+    g = { kind: 'stroke', id: e.pointerId };
+    frame ||= requestAnimationFrame(paint);
+  }
+  function endStroke() {
+    const s = stroke;
+    stroke = null;
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0;
+    if (!s) return;
+    // Simplify once, when the finger is lifted (never while drawing).
+    const line = cutLine(finishLine(s), pointsLeft(page.ink));
+    if (line.p.length >= 2) emit({ ...page, ink: [...page.ink, line] });
+    ink?.liveClear();
+    perfMeasure('nb:stroke-end', 'nb:stroke-start');
+    if (inkFull({ ...page, ink: [...page.ink, line] })) onfull?.('ink');
+  }
+  function erase(p: Point) {
+    const base = live ?? page;
+    const [x, y] = toGrid(p.x, p.y, width());
+    const hit = linesAt(base.ink, x, y, ERASE_R);
+    if (!hit.length) return;
+    const gone = new Set(hit);
+    live = { ...base, ink: base.ink.filter((_, i) => !gone.has(i)) };
+  }
+
+  // --- fingers ----------------------------------------------------------------
   function down(e: PointerEvent) {
     if (!el || (e.pointerType === 'mouse' && e.button !== 0)) return;
     const p = at(e);
@@ -95,43 +283,57 @@
       /* pointer already gone */
     }
     if (fingers.size === 1) {
+      if (mode === 'draw') return startStroke(e, p);
       const target = e.target as Element;
-      const s = target.closest<HTMLElement>('[data-i]');
-      const index = s ? Number(s.dataset.i) : -1;
-      const start = shown[index];
-      if (start && target.closest('[data-handle]')) {
+      const thing = layer ? target.closest<HTMLElement>(`[data-layer="${layer}"]`) : null;
+      const index = thing ? Number(thing.dataset.i) : -1;
+      const start = layer && index >= 0 ? placements(shown, layer)[index] : undefined;
+      if (layer && start && target.closest('[data-handle]')) {
         const w = width();
-        g = { kind: 'handle', index, start, p0: p, c: { x: start.x * w, y: start.y * w * PAGE_RATIO }, moved: false };
-      } else if (start) g = { kind: 'drag', index, start, p0: p, moved: false };
+        g = { kind: 'handle', layer, index, start, p0: p, c: { x: start.x * w, y: start.y * w * PAGE_RATIO }, moved: false };
+      } else if (layer && start) g = { kind: 'drag', layer, index, start, p0: p, moved: false };
       else g = { kind: 'paper', p0: p, moved: false };
       return;
     }
-    if (fingers.size === 2 && g && g.kind !== 'done' && g.kind !== 'pinch') {
-      // Second finger: pinch the sticker under the first one, or the selected one.
+    if (g?.kind === 'stroke' || g?.kind === 'erase') return; // a palm or a second finger while drawing: ignored
+    if (fingers.size === 2 && g && layer && (g.kind === 'paper' || g.kind === 'drag' || g.kind === 'handle')) {
+      // Second finger: pinch the thing under the first one, or the selected one.
       const index = g.kind === 'paper' ? selected : g.index;
-      const start = index === null ? undefined : shown[index];
+      const start = index === null ? undefined : placements(shown, layer)[index];
       if (index === null || !start) return;
       const [[a, a0], [b, b0]] = [...fingers.entries()] as [[number, Point], [number, Point]];
-      g = { kind: 'pinch', index, start, a, b, a0, b0 };
+      g = { kind: 'pinch', layer, index, start, a, b, a0, b0 };
       selected = index;
     }
   }
 
   function move(e: PointerEvent) {
     if (!g || !fingers.has(e.pointerId)) return;
+    if (g.kind === 'stroke' || g.kind === 'erase') {
+      if (e.pointerId !== g.id) return;
+      // All the points the screen saw since the last event (smooth lines on fast fingers).
+      const list = typeof e.getCoalescedEvents === 'function' ? e.getCoalescedEvents() : [];
+      const events = list.length ? list : [e];
+      if (g.kind === 'stroke') {
+        if (stroke && stroke.p.length >> 1 >= pointsLeft(page.ink) * 4 + 50) return; // far over what the page can keep
+        for (const ev of events) addPoint(ev);
+        frame ||= requestAnimationFrame(paint);
+      } else for (const ev of events) erase(at(ev));
+      return;
+    }
     const p = at(e);
     fingers.set(e.pointerId, p);
-    if (g.kind === 'done') return;
+    if (g.kind === 'done' || !layer) return;
     if (g.kind === 'pinch') {
       const a1 = fingers.get(g.a);
       const b1 = fingers.get(g.b);
-      if (a1 && b1) setLive(g.index, pinch(g.start, g.a0, g.b0, a1, b1, width()));
+      if (a1 && b1) setLive(g.layer, g.index, pinch(g.start, g.a0, g.b0, a1, b1, width(), LIMITS[g.layer]));
       return;
     }
     if (!g.moved && Math.hypot(p.x - g.p0.x, p.y - g.p0.y) < TAP_PX) return;
     g.moved = true;
-    if (g.kind === 'drag') setLive(g.index, dragTo(g.start, p.x - g.p0.x, p.y - g.p0.y, width()));
-    else if (g.kind === 'handle') setLive(g.index, handle(g.start, g.c, g.p0, p));
+    if (g.kind === 'drag') setLive(g.layer, g.index, dragTo(g.start, p.x - g.p0.x, p.y - g.p0.y, width(), LIMITS[g.layer]));
+    else if (g.kind === 'handle') setLive(g.layer, g.index, handle(g.start, g.c, g.p0, p, LIMITS[g.layer]));
   }
 
   function up(e: PointerEvent) {
@@ -140,8 +342,19 @@
     fingers.delete(e.pointerId);
     const cur = g;
     if (!cur) return;
+    if (cur.kind === 'stroke' || cur.kind === 'erase') {
+      if (cur.id !== e.pointerId) return;
+      g = fingers.size ? { kind: 'done' } : null;
+      if (cur.kind === 'stroke') endStroke();
+      else if (live) {
+        const next = live;
+        live = null;
+        emit(next);
+      }
+      return;
+    }
     if (cur.kind === 'pinch') {
-      commit(cur.index);
+      commit(cur.layer, cur.index);
       g = fingers.size ? { kind: 'done' } : null;
       return;
     }
@@ -151,17 +364,37 @@
     if (cur.kind === 'paper') {
       const dx = p.x - cur.p0.x;
       const dy = p.y - cur.p0.y;
-      if (!cur.moved) selected = null;
+      if (!cur.moved && Math.hypot(dx, dy) < TAP_PX) paperTap(p);
       else if (e.type === 'pointerup' && Math.abs(dx) > SWIPE_PX && Math.abs(dx) > Math.abs(dy) * 1.5) onswipe?.(dx < 0 ? 1 : -1);
       return;
     }
-    if (cur.moved) commit(cur.index);
-    else if (cur.kind === 'drag') tap(cur.index);
+    if (cur.moved) commit(cur.layer, cur.index);
+    else if (cur.kind === 'drag') tap(cur.layer, cur.index);
   }
+
+  /** A tap on paper: deselect; or, with nothing selected, put a stamp / start a text there. */
+  function paperTap(p: Point) {
+    if (selected !== null || mode === 'stickers') {
+      selected = null;
+      return;
+    }
+    const w = width();
+    const x = p.x / w;
+    const y = p.y / (w * PAGE_RATIO);
+    if (mode === 'stamps' && stamp) {
+      if (stampsFull(page)) return onfull?.('stamps');
+      const def = stamps.get(stamp);
+      emit({ ...page, stamps: [...page.stamps, newStamp(stamp, x, y, def?.tint ? color : undefined)] });
+    } else if (mode === 'texts') ontext?.(x, y);
+  }
+
+  onDestroy(() => {
+    if (frame) cancelAnimationFrame(frame);
+  });
 
   /**
    * Keyboard and switch access: Enter/Space select (a click with detail 0 is not
-   * a finger). The order stays, so the focused button keeps its sticker.
+   * a finger). The order stays, so the focused button keeps its thing.
    */
   function clicked(e: MouseEvent, index: number) {
     if (e.detail === 0) selected = selected === index ? null : index;
@@ -178,29 +411,37 @@
     '[': 'rotate_left',
     ']': 'rotate_right',
   };
-  function key(e: KeyboardEvent, index: number) {
-    const s = page.stickers[index];
+  function key(e: KeyboardEvent, l: ObjectLayer, index: number) {
+    const s = placements(page, l)[index];
     if (!s) return;
     const action = KEYS[e.key];
     if (action) {
       e.preventDefault();
-      const list = page.stickers.slice();
-      list[index] = step(s, action);
       selected = index;
-      onchange(list);
+      emit(withPlacement(page, l, index, step(s, action, LIMITS[l])));
     } else if (e.key === 'Delete' || e.key === 'Backspace') {
       e.preventDefault();
       selected = null;
-      onchange(page.stickers.filter((_, i) => i !== index));
+      emit(
+        l === 'stickers'
+          ? { ...page, stickers: page.stickers.filter((_, i) => i !== index) }
+          : l === 'stamps'
+            ? { ...page, stamps: page.stamps.filter((_, i) => i !== index) }
+            : { ...page, texts: page.texts.filter((_, i) => i !== index) },
+      );
     } else if (e.key === 'Escape' && selected !== null) {
       e.preventDefault();
       selected = null;
     }
   }
+
+  /** The handle sits in the corner towards the middle of the page, so it is never off the page. */
+  const handleClass = (pl: Placement) => `handle${pl.x > 0.6 ? ' hl' : ''}${pl.y > 0.6 ? ' ht' : ''}`;
+  const stampName = (id: string) => tMaybe(`child_notebook.stamp.${id}`) ?? id;
 </script>
 
 <div
-  class="nb-page card"
+  class="nb-page card mode-{mode}"
   class:fixed={page.bg.c !== 'theme'}
   role="region"
   aria-label={t('child_notebook.page_region_aria', { page: pageNo + 1 })}
@@ -211,32 +452,97 @@
   onpointercancel={up}
 >
   <NotebookPaper paper={page.bg} />
-  {#each shown as s, i (i)}
+  {#each shown.stickers as s, i (i)}
     {@const item = items.get(s.item)}
+    {@const active = layer === 'stickers'}
     {#if item}
       <button
         type="button"
-        class="stk"
-        class:sel={selected === i}
-        class:moving={live !== null && selected === i}
+        class="obj stk"
+        class:on={active}
+        class:sel={active && selected === i}
+        class:moving={active && live !== null && selected === i}
+        data-layer="stickers"
         data-i={i}
+        tabindex={active ? 0 : -1}
         style:left="{s.x * 100}%"
         style:top="{s.y * 100}%"
         style:width="{s.w * 100}%"
         style:transform="translate(-50%, -50%) rotate({s.r}deg)"
         aria-label={t('child_notebook.sticker_aria', { name: itemName(item) })}
-        aria-pressed={selected === i}
+        aria-pressed={active ? selected === i : undefined}
         onclick={(e) => clicked(e, i)}
-        onkeydown={(e) => key(e, i)}
+        onkeydown={(e) => key(e, 'stickers', i)}
       >
         <img src={item.imageUrl} alt="" decoding="async" draggable="false" />
-        {#if selected === i}
-          <span class="handle" data-handle aria-hidden="true"><Icon name="rotate-right" size={16} stroke={2.6} /></span>
+        {#if active && selected === i}
+          <span class={handleClass(s)} data-handle aria-hidden="true"><Icon name="rotate-right" size={16} stroke={2.6} /></span>
         {/if}
       </button>
     {/if}
   {/each}
-  {#if shown.length === 0}
+
+  <NotebookInk bind:this={ink} lines={shown.ink} {dark} {uid} />
+
+  {#each shown.stamps as s, i (i)}
+    {@const def = stamps.get(s.k)}
+    {@const active = layer === 'stamps'}
+    {#if def}
+      <button
+        type="button"
+        class="obj stamp"
+        class:on={active}
+        class:sel={active && selected === i}
+        class:moving={active && live !== null && selected === i}
+        data-layer="stamps"
+        data-i={i}
+        tabindex={active ? 0 : -1}
+        style:left="{s.x * 100}%"
+        style:top="{s.y * 100}%"
+        style:width="{s.s * 100}%"
+        style:transform="translate(-50%, -50%) rotate({s.r}deg)"
+        aria-label={t('child_notebook.stamp_aria', { name: stampName(s.k) })}
+        aria-pressed={active ? selected === i : undefined}
+        onclick={(e) => clicked(e, i)}
+        onkeydown={(e) => key(e, 'stamps', i)}
+      >
+        <svg viewBox="0 0 100 100" color={def.tint ? colorOf(s.c, false) : undefined} aria-hidden="true">{@html def.svg}</svg>
+        {#if active && selected === i}
+          <span class={handleClass(asPlacement(s))} data-handle aria-hidden="true"><Icon name="rotate-right" size={16} stroke={2.6} /></span>
+        {/if}
+      </button>
+    {/if}
+  {/each}
+
+  {#each shown.texts as s, i (i)}
+    {@const active = layer === 'texts'}
+    <button
+      type="button"
+      class="obj txt"
+      class:on={active}
+      class:sel={active && selected === i}
+      class:moving={active && live !== null && selected === i}
+      data-layer="texts"
+      data-i={i}
+      tabindex={active ? 0 : -1}
+      style:left="{s.x * 100}%"
+      style:top="{s.y * 100}%"
+      style:font-size="{s.s * pw}px"
+      style:color={colorOf(s.c, dark)}
+      style:transform="translate(-50%, -50%) rotate({s.r}deg)"
+      aria-label={t('child_notebook.text_aria', { text: s.t })}
+      aria-pressed={active ? selected === i : undefined}
+      onclick={(e) => clicked(e, i)}
+      onkeydown={(e) => key(e, 'texts', i)}
+    >
+      <span class="t">{s.t}</span>
+      {#if active && selected === i}
+        <span class={handleClass(asPlacement(s))} data-handle aria-hidden="true"><Icon name="rotate-right" size={16} stroke={2.6} /></span>
+      {/if}
+    </button>
+  {/each}
+
+  {#if !hasContent(shown) && mode === 'stickers'}
     <p class="empty-page">{t('child_notebook.empty_page')}</p>
   {/if}
 </div>
@@ -260,10 +566,14 @@
     background: var(--card-bg);
     color: var(--text);
     overflow: hidden;
+    /* No scrolling, zooming or text selection while fingers are on the page. */
     touch-action: none;
     user-select: none;
     -webkit-user-select: none;
     -webkit-touch-callout: none;
+  }
+  .nb-page.mode-draw {
+    cursor: crosshair;
   }
   /* Pastel papers keep dark ink in every theme. */
   .nb-page.fixed {
@@ -272,7 +582,7 @@
     --accent: #3d5afe;
     --accent-text: #fff;
   }
-  /* Binding holes along the top. */
+  /* Binding holes along the top: whole holes only, spread evenly. */
   .nb-page::after {
     content: '';
     position: absolute;
@@ -280,24 +590,31 @@
     left: 4%;
     right: 4%;
     height: 12px;
-    background: radial-gradient(circle, rgba(0, 0, 0, 0.42) 0 4px, rgba(0, 0, 0, 0.12) 4.5px, transparent 6px) 0 0 / 7.4% 12px repeat-x;
+    background: radial-gradient(circle, rgba(0, 0, 0, 0.42) 0 4px, rgba(0, 0, 0, 0.12) 4.5px, transparent 6px) 0 0 / 12px 12px space no-repeat;
     pointer-events: none;
     z-index: 0;
   }
-  .stk {
+  .obj {
     appearance: none;
     position: absolute;
-    aspect-ratio: 1 / 1;
     padding: 0;
     margin: 0;
     border: 0;
     background: none;
     color: inherit;
     font: inherit;
-    cursor: grab;
-    z-index: 1;
     outline: none;
+    pointer-events: none;
     -webkit-tap-highlight-color: transparent;
+  }
+  /* Only the current mode's things take fingers. */
+  .obj.on {
+    pointer-events: auto;
+    cursor: grab;
+  }
+  .stk {
+    aspect-ratio: 1 / 1;
+    z-index: 1;
   }
   .stk img {
     display: block;
@@ -312,16 +629,46 @@
   :global([data-theme='pixel']) .stk img {
     image-rendering: auto;
   }
-  .stk.sel {
+  .stamp {
+    aspect-ratio: 1 / 1;
+    z-index: 3;
+  }
+  .stamp svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+    /* A white edge like the stickers': the dark outline stays visible on dark paper. A CSS filter on a
+       still element is painted once, and the line being drawn is on its own layer above. */
+    filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff);
+  }
+  /* As wide as the text, at most 90% of the page, then a second line. */
+  .txt {
+    z-index: 4;
+    width: max-content;
+    max-width: 90%;
+    overflow-wrap: anywhere;
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.15;
+    text-align: center;
+    white-space: pre-wrap;
+  }
+  .txt .t {
+    display: block;
+    pointer-events: none;
+  }
+  .obj.sel {
     outline: 2px dashed var(--accent);
     outline-offset: 2px;
   }
-  .stk:focus-visible {
+  .obj:focus-visible {
     outline: 3px solid var(--accent);
     outline-offset: 2px;
   }
-  .stk.moving {
-    z-index: 2;
+  .obj.moving {
+    z-index: 6;
     cursor: grabbing;
     will-change: transform;
   }
@@ -339,15 +686,24 @@
     justify-content: center;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
     border: 2px solid #fff;
+    font-size: 16px;
   }
-  /* A bigger target than it looks. */
+  .handle.hl {
+    right: auto;
+    left: -14px;
+  }
+  .handle.ht {
+    bottom: auto;
+    top: -14px;
+  }
+  /* A bigger target than it looks (44 px). */
   .handle::before {
     content: '';
     position: absolute;
-    top: -10px;
-    right: -10px;
-    bottom: -10px;
-    left: -10px;
+    top: -9px;
+    right: -9px;
+    bottom: -9px;
+    left: -9px;
     border-radius: 50%;
   }
   .empty-page {

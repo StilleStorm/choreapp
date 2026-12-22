@@ -48,15 +48,16 @@
     flex-direction: column;
     align-items: center;
     gap: 6px;
-    padding: 8px 6px;
+    padding: 8px 3px;
     border: 2px solid transparent;
     border-radius: 14px;
     background: var(--surface-2);
     color: var(--text);
     font: inherit;
-    font-size: 0.78rem;
+    font-size: 0.74rem;
     font-weight: 700;
     cursor: pointer;
+    min-width: 0;
   }
   .tile[aria-pressed='true'] {
     border-color: var(--accent);
@@ -76,9 +77,13 @@
       0 0 0 1px rgba(0, 0, 0, 0.18),
       0 3px 6px -3px rgba(0, 0, 0, 0.45);
   }
+  /* One line in every theme font (wide display fonts such as pixel and bento): cut with … rather than wrap. */
   .label {
+    max-width: 100%;
     text-align: center;
     line-height: 1.15;
-    overflow-wrap: anywhere;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 </style>

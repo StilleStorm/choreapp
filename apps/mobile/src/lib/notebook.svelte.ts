@@ -1,37 +1,91 @@
 /**
- * Notesik (1.0.30): the child's sticker notebook, edited on the phone first.
+ * Notesik (1.0.30): the child's notebook, edited on the phone first and kept
+ * page by page.
  *
- * The phone keeps a copy per child (`notebook:<memberId>`: rev, dirty, pages),
- * so the notebook opens at once and edits survive without the internet. Edits
- * are written to the phone shortly after they happen and sent to the server on
- * leaving the screen, when the app goes to the background, after a minute of
- * quiet and when the child part of the app starts. The server keeps the last
- * save. Only the layout is kept (item ids), never image URLs: pictures of own
- * packs are signed URLs that expire, so they always come from the collection.
+ * The phone keeps a copy per child: an index (`notebook2:<memberId>`: page ids
+ * in order with their revision and whether they changed, pages taken out but
+ * not yet told to the server, the server index tag) and each page on its own
+ * (`notebook2:<memberId>:<pageId>`), so a change writes only that page. Edits
+ * are written to the phone shortly after they happen (never during a finger
+ * gesture: the screen calls `change` when the finger is lifted) and the
+ * changed pages are sent on leaving the screen, when the app goes to the
+ * background, after a minute of quiet and when the child part of the app
+ * starts. For each page the server keeps the last save. Only the layout is
+ * kept (item ids, points, stamp ids), never image URLs: pictures of own packs
+ * are signed URLs that expire, so they always come from the collection.
  */
 import { Preferences } from '@capacitor/preferences';
-import { emptyPage, normalizePages, type NotebookPage } from '@choreapp/core';
-import type { CollectionDto, NotebookDto, NotebookSavedDto } from '@choreapp/shared';
+import { emptyPage, normalizePage, type NotebookPage } from '@choreapp/core';
+import type { CollectionDto, NotebookIndexDto, NotebookPageDto, NotebookSavedDto } from '@choreapp/shared';
 import { ApiFailure, api } from './api.js';
 
-const keyOf = (memberId: string) => `notebook:${memberId}`;
-const SAVE_DELAY_MS = 400;
+const indexKey = (memberId: string) => `notebook2:${memberId}`;
+const pageKey = (memberId: string, pageId: string) => `notebook2:${memberId}:${pageId}`;
+/** The one-row notebook of the first 1.0.30 test builds (staging only); dropped on sight. */
+const oldKey = (memberId: string) => `notebook:${memberId}`;
+const SAVE_DELAY_MS = 800;
 const IDLE_FLUSH_MS = 60_000;
+/** Pages fetched at once when another phone changed many. */
+const FETCH_AT_ONCE = 4;
 
-interface Stored {
+interface PageMeta {
+  id: string;
+  /** Server revision of this page (0 = never saved). */
   rev: number;
+  /** Changed since the last save that reached the server. */
   dirty: boolean;
-  pages: NotebookPage[];
+}
+interface StoredIndex {
+  v: 2;
+  pages: PageMeta[];
+  /** Pages taken out here; the server is told on the next save. */
+  deleted: string[];
+  /** ETag of the server index last taken in. */
+  tag: string;
 }
 
-async function readStored(memberId: string): Promise<Stored | null> {
+function mark(name: string) {
   try {
-    const raw = (await Preferences.get({ key: keyOf(memberId) })).value;
-    if (!raw) return null;
-    const s = JSON.parse(raw) as Partial<Stored>;
-    return { rev: typeof s.rev === 'number' ? s.rev : 0, dirty: !!s.dirty, pages: normalizePages(s.pages) };
+    performance.mark(name);
+  } catch {
+    /* no User Timing */
+  }
+}
+function measure(name: string, start: string) {
+  try {
+    performance.measure(name, start);
+  } catch {
+    /* start mark missing */
+  }
+}
+
+/** A page id made on the phone (a page may be started offline): 16 hex digits. */
+export function newPageId(): string {
+  const b = new Uint8Array(8);
+  crypto.getRandomValues(b);
+  return Array.from(b, (x) => x.toString(16).padStart(2, '0')).join('');
+}
+
+async function readJson(key: string): Promise<unknown> {
+  try {
+    const raw = (await Preferences.get({ key })).value;
+    return raw ? JSON.parse(raw) : null;
   } catch {
     return null;
+  }
+}
+async function write(key: string, value: unknown): Promise<void> {
+  try {
+    await Preferences.set({ key, value: JSON.stringify(value) });
+  } catch {
+    /* storage full or unavailable: the copy in memory still goes to the server */
+  }
+}
+async function drop(key: string): Promise<void> {
+  try {
+    await Preferences.remove({ key });
+  } catch {
+    /* nothing to drop */
   }
 }
 
@@ -41,15 +95,29 @@ class NotebookStore {
   pages = $state<NotebookPage[]>([emptyPage()]);
   /** The phone copy is in place (the screen can show it). */
   ready = $state(false);
-  rev = 0;
-  /** Edited since the last save that reached the server. */
-  dirty = false;
+  /** Page ids and their sync state, in the order of `pages`. */
+  private metas: PageMeta[] = [{ id: newPageId(), rev: 0, dirty: false }];
+  private deleted: string[] = [];
+  private tag = '';
   /** Bumped by every edit, so an answer that arrives later never overwrites newer edits. */
   private edits = 0;
+  private pageEdits = new Map<string, number>();
+  /** Pages to write to the phone with the next save. */
+  private unsaved = new Set<string>();
   private saveTimer: ReturnType<typeof setTimeout> | undefined;
   private idleTimer: ReturnType<typeof setTimeout> | undefined;
   private sending: Promise<void> | null = null;
   private switching: Promise<void> | null = null;
+
+  /** Something here has not reached the server. */
+  get dirty(): boolean {
+    return this.deleted.length > 0 || this.metas.some((m) => m.dirty);
+  }
+
+  /** Page ids in order (tests, sharing later). */
+  get ids(): string[] {
+    return this.metas.map((m) => m.id);
+  }
 
   /** Holds `memberId`'s notebook, from the phone copy. */
   private async use(memberId: string): Promise<void> {
@@ -63,63 +131,167 @@ class NotebookStore {
       this.member = memberId;
       this.ready = false;
       clearTimeout(this.idleTimer);
-      const s = await readStored(memberId);
+      const ix = (await readJson(indexKey(memberId))) as Partial<StoredIndex> | null;
+      void drop(oldKey(memberId));
+      const metas = (Array.isArray(ix?.pages) ? ix.pages : []).filter((m): m is PageMeta => !!m && typeof m.id === 'string');
+      const pages = await Promise.all(metas.map((m) => readJson(pageKey(memberId, m.id))));
       if (this.member !== memberId) return;
-      this.rev = s?.rev ?? 0;
-      this.dirty = s?.dirty ?? false;
-      this.pages = s?.pages ?? [emptyPage()];
+      this.metas = metas.map((m, i) => ({ id: m.id, rev: pages[i] ? Number(m.rev) || 0 : 0, dirty: !!m.dirty && !!pages[i] }));
+      this.pages = pages.map((p) => normalizePage(p));
+      this.deleted = Array.isArray(ix?.deleted) ? ix.deleted.filter((d): d is string => typeof d === 'string') : [];
+      this.tag = typeof ix?.tag === 'string' ? ix.tag : '';
+      this.pageEdits.clear();
+      this.unsaved.clear();
+      if (!this.pages.length) this.startEmpty();
       this.edits++;
       this.ready = true;
     })();
     await this.switching;
   }
 
-  /** Writes the copy on the phone. */
+  private startEmpty() {
+    this.metas = [{ id: newPageId(), rev: 0, dirty: false }];
+    this.pages = [emptyPage()];
+  }
+
+  /** Writes the index and the pages changed since the last write to the phone. */
   private async persist(): Promise<void> {
     clearTimeout(this.saveTimer);
     this.saveTimer = undefined;
-    if (!this.member) return;
-    const s: Stored = { rev: this.rev, dirty: this.dirty, pages: $state.snapshot(this.pages) as NotebookPage[] };
-    try {
-      await Preferences.set({ key: keyOf(this.member), value: JSON.stringify(s) });
-    } catch {
-      /* storage full or unavailable: the copy in memory still goes to the server */
-    }
-  }
-
-  /**
-   * The notebook screen opens: the phone copy at once; then unsaved edits go
-   * to the server, or else the server's version is fetched if it changed
-   * (another phone, an adult's phone switched into this child).
-   */
-  async open(memberId: string): Promise<void> {
-    await this.use(memberId);
-    if (this.dirty) return this.flush(memberId);
-    const edits = this.edits;
-    let r: NotebookDto | null;
-    try {
-      r = await api.get<NotebookDto | null>('/v1/members/me/notebook', { headers: { 'If-None-Match': `"${this.rev}"` } });
-    } catch {
-      return; // offline: the phone copy it is
-    }
-    // 304, or the child already changed something while it loaded: keep what is on screen.
-    if (!r || this.member !== memberId || this.edits !== edits || this.dirty) return;
-    this.rev = r.rev;
-    this.pages = normalizePages(r.pages);
-    await this.persist();
-  }
-
-  /** An edit on screen: kept on the phone shortly after, sent after a minute of quiet. */
-  change(pages: NotebookPage[]): void {
-    if (!this.member) return;
     const member = this.member;
-    this.pages = pages;
-    this.dirty = true;
-    this.edits++;
+    if (!member) return;
+    mark('nb:save-start');
+    const ids = [...this.unsaved];
+    this.unsaved.clear();
+    const writes: Promise<void>[] = [];
+    for (const id of ids) {
+      const i = this.metas.findIndex((m) => m.id === id);
+      if (i >= 0) writes.push(write(pageKey(member, id), $state.snapshot(this.pages[i])));
+    }
+    const ix: StoredIndex = { v: 2, pages: this.metas.map((m) => ({ ...m })), deleted: [...this.deleted], tag: this.tag };
+    writes.push(write(indexKey(member), ix));
+    await Promise.all(writes);
+    measure('nb:save', 'nb:save-start');
+  }
+
+  private schedule(member: string) {
     clearTimeout(this.saveTimer);
     this.saveTimer = setTimeout(() => void this.persist(), SAVE_DELAY_MS);
     clearTimeout(this.idleTimer);
     this.idleTimer = setTimeout(() => void this.flush(member), IDLE_FLUSH_MS);
+  }
+
+  /**
+   * The notebook screen opens: the phone copy at once; then unsaved edits go
+   * to the server, and pages changed elsewhere (another phone, an adult's
+   * phone switched into this child) are fetched.
+   */
+  async open(memberId: string): Promise<void> {
+    await this.use(memberId);
+    if (this.dirty) await this.flush(memberId);
+    await this.sync(memberId);
+  }
+
+  /** Takes in the server's pages that changed; keeps pages edited here. */
+  private async sync(member: string): Promise<void> {
+    const edits = this.edits;
+    let ix: NotebookIndexDto | null;
+    try {
+      ix = await api.get<NotebookIndexDto | null>('/v1/members/me/notebook', { headers: this.tag ? { 'If-None-Match': `"${this.tag}"` } : {} });
+    } catch {
+      return; // offline: the phone copy it is
+    }
+    if (!ix || this.member !== member) return;
+    mark('nb:sync-start');
+    const local = new Map(this.metas.map((m, i) => [m.id, { meta: m, page: this.pages[i]! }]));
+    const gone = new Set(this.deleted);
+    const server = ix.pages.filter((p) => !gone.has(p.id));
+    const wanted = server.filter((p) => {
+      const l = local.get(p.id);
+      return !l || (!l.meta.dirty && l.meta.rev !== p.rev);
+    });
+    const fetched = new Map<string, NotebookPageDto>();
+    try {
+      for (let i = 0; i < wanted.length; i += FETCH_AT_ONCE) {
+        const got = await Promise.all(
+          wanted.slice(i, i + FETCH_AT_ONCE).map((p) => {
+            const l = local.get(p.id);
+            return api.get<NotebookPageDto | null>(`/v1/members/me/notebook/pages/${p.id}`, l ? { headers: { 'If-None-Match': `"${l.meta.rev}"` } } : {});
+          }),
+        );
+        got.forEach((g) => g && fetched.set(g.id, g));
+        if (this.member !== member) return;
+      }
+    } catch {
+      return; // half fetched: next time
+    }
+    // The child changed something while it loaded: keep what is on screen (taken in on the next open).
+    if (this.member !== member || this.edits !== edits) return;
+    const metas: PageMeta[] = [];
+    const pages: NotebookPage[] = [];
+    for (const p of server) {
+      const got = fetched.get(p.id);
+      const l = local.get(p.id);
+      if (got) {
+        metas.push({ id: p.id, rev: got.rev, dirty: false });
+        pages.push(normalizePage(got.page));
+        this.unsaved.add(p.id);
+      } else if (l) {
+        metas.push(l.meta);
+        pages.push(l.page);
+      }
+      local.delete(p.id);
+    }
+    // Pages edited here and not on the server yet (new, or taken out elsewhere but changed here) stay.
+    for (const [id, l] of local) {
+      if (l.meta.dirty) {
+        metas.push(l.meta);
+        pages.push(l.page);
+      } else void drop(pageKey(member, id));
+    }
+    this.metas = metas;
+    this.pages = pages;
+    if (!pages.length) this.startEmpty();
+    this.tag = ix.tag;
+    this.edits++;
+    measure('nb:sync', 'nb:sync-start');
+    await this.persist();
+  }
+
+  /** An edit of page `index` on screen: kept on the phone shortly after, sent after a minute of quiet. */
+  change(index: number, page: NotebookPage): void {
+    const member = this.member;
+    const meta = this.metas[index];
+    if (!member || !meta) return;
+    this.pages = this.pages.map((p, i) => (i === index ? page : p));
+    meta.dirty = true;
+    this.edits++;
+    this.pageEdits.set(meta.id, (this.pageEdits.get(meta.id) ?? 0) + 1);
+    this.unsaved.add(meta.id);
+    this.schedule(member);
+  }
+
+  /** A new empty page at the end (sent once something is on it). Returns its index. */
+  addPage(): number {
+    this.metas = [...this.metas, { id: newPageId(), rev: 0, dirty: false }];
+    this.pages = [...this.pages, emptyPage()];
+    if (this.member) this.schedule(this.member);
+    return this.pages.length - 1;
+  }
+
+  /** Takes page `index` out (the server is told on the next save). The last page left is emptied instead. */
+  removePage(index: number): void {
+    const member = this.member;
+    const meta = this.metas[index];
+    if (!member || !meta) return;
+    if (meta.rev > 0) this.deleted = [...this.deleted, meta.id];
+    void drop(pageKey(member, meta.id));
+    this.unsaved.delete(meta.id);
+    this.metas = this.metas.filter((_, i) => i !== index);
+    this.pages = this.pages.filter((_, i) => i !== index);
+    if (!this.pages.length) this.startEmpty();
+    this.edits++;
+    this.schedule(member);
   }
 
   /**
@@ -136,38 +308,62 @@ class NotebookStore {
     return this.sending;
   }
 
-  /** The child part of the app starts or another child becomes active: a copy left unsaved goes now. */
+  /** The child part of the app starts or another child becomes active: pages left unsaved go now. */
   async resume(memberId: string): Promise<void> {
     await this.use(memberId);
     if (this.dirty) await this.flush(memberId);
   }
 
-  private async send(member: string, retried = false): Promise<void> {
-    const edits = this.edits;
-    const pages = $state.snapshot(this.pages) as NotebookPage[];
+  private async send(member: string): Promise<void> {
     await this.persist();
     try {
-      const r = await api.put<NotebookSavedDto>('/v1/me/notebook', { baseRev: this.rev, pages });
-      if (this.member !== member) return;
-      this.rev = r.rev;
-      if (this.edits === edits) this.dirty = false;
-      await this.persist();
-    } catch (e) {
-      // A sticker that is no longer the child's (rare: a removed pack): take it off and try once more.
-      if (!retried && e instanceof ApiFailure && e.code === 'item_not_owned' && this.member === member) {
+      for (const id of [...this.deleted]) {
         try {
-          const col = await api.get<CollectionDto>('/v1/members/me/collection');
-          const owned = new Set(col.albums.flatMap((a) => a.items.filter((i) => i.owned).map((i) => i.id)));
-          if (this.member !== member) return;
-          this.pages = this.pages.map((p) => ({ ...p, stickers: p.stickers.filter((s) => owned.has(s.item)) }));
-          this.edits++;
-          return this.send(member, true);
-        } catch {
-          return;
+          await api.del(`/v1/me/notebook/pages/${id}`);
+        } catch (e) {
+          if (!(e instanceof ApiFailure) || e.status !== 404) throw e;
+        }
+        if (this.member !== member) return;
+        this.deleted = this.deleted.filter((d) => d !== id);
+      }
+      let owned: Set<string> | null = null;
+      for (const meta of this.metas.filter((m) => m.dirty)) {
+        if (this.member !== member) return;
+        for (let attempt = 0; attempt < 2; attempt++) {
+          const i = this.metas.indexOf(meta);
+          if (i < 0) break;
+          const edits = this.pageEdits.get(meta.id) ?? 0;
+          const page = $state.snapshot(this.pages[i]) as NotebookPage;
+          try {
+            const r = await api.put<NotebookSavedDto>(`/v1/me/notebook/pages/${meta.id}`, { baseRev: meta.rev, page });
+            if (this.member !== member) return;
+            meta.rev = r.rev;
+            if ((this.pageEdits.get(meta.id) ?? 0) === edits) meta.dirty = false;
+            break;
+          } catch (e) {
+            // A sticker that is no longer the child's (rare: a removed pack): take it off and try once more.
+            if (attempt === 0 && e instanceof ApiFailure && e.code === 'item_not_owned') {
+              if (!owned) {
+                const col = await api.get<CollectionDto>('/v1/members/me/collection');
+                owned = new Set(col.albums.flatMap((a) => a.items.filter((it) => it.owned).map((it) => it.id)));
+              }
+              const j = this.metas.indexOf(meta);
+              if (this.member !== member || j < 0) return;
+              const cur = this.pages[j]!;
+              const keep = owned;
+              this.change(j, { ...cur, stickers: cur.stickers.filter((s) => keep.has(s.item)) });
+              continue;
+            }
+            // The notebook is full on the server (pages added on another phone): this page waits.
+            if (e instanceof ApiFailure && e.code === 'notebook_full') break;
+            throw e;
+          }
         }
       }
+    } catch {
       // Offline or refused: the edits stay on the phone (dirty) and go with the next save.
     }
+    if (this.member === member) await this.persist();
   }
 }
 

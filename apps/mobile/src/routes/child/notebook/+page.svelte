@@ -1,23 +1,50 @@
 <script lang="ts">
   /**
-   * Notesik (1.0.30): a free sticker notebook. The child sticks any of their
-   * stickers on pages (as many times as they like; nothing leaves the album),
-   * moves, turns and resizes them, and picks each page's paper. Edits are kept
-   * on the phone and saved to the account (lib/notebook.svelte.ts).
+   * Notesik (1.0.30): a free notebook. The child sticks any of their stickers
+   * on pages (as many times as they like; nothing leaves the album), draws
+   * with pens, felt-tips, highlighters, crayons, a brush and paints, puts
+   * built-in stamps and writes short texts with the keyboard; picks each
+   * page's paper. Modes keep the fingers apart: in each mode only its own
+   * things move. Undo / redo cover every change of the page while it is open.
+   * Edits are kept on the phone and saved page by page (lib/notebook.svelte.ts).
    */
-  import { addBlocked, canAddPage, emptyPage, newSticker, step, type NotebookPage as Page, type Paper, type PlacedSticker, type StepAction } from '@choreapp/core';
+  import {
+    NOTEBOOK,
+    STAMP_SIZE,
+    STICKER_SIZE,
+    TEXT_SIZE,
+    addBlocked,
+    asPlacement,
+    canAddPage,
+    cleanText,
+    fromPlacement,
+    inkFull,
+    newSticker,
+    newText,
+    stampsFull,
+    step,
+    textsFull,
+    type NotebookPage as Page,
+    type Paper,
+    type StepAction,
+  } from '@choreapp/core';
   import type { CollectionDto, ItemDto } from '@choreapp/shared';
-  import { onDestroy } from 'svelte';
+  import { onDestroy, tick } from 'svelte';
   import { api } from '#lib/api.js';
   import BackHeader from '#lib/components/BackHeader.svelte';
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
-  import NotebookPage from '#lib/components/NotebookPage.svelte';
+  import NotebookPage, { type NotebookMode, type ObjectLayer } from '#lib/components/NotebookPage.svelte';
+  import NotebookToolIcon from '#lib/components/NotebookToolIcon.svelte';
   import PaperPicker from '#lib/components/PaperPicker.svelte';
+  import Sheet from '#lib/components/Sheet.svelte';
+  import StampPicker from '#lib/components/StampPicker.svelte';
   import StickerPicker from '#lib/components/StickerPicker.svelte';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
+  import { NOTEBOOK_STAMPS, type NotebookStamp } from '#lib/notebook-stamps/index.js';
   import { notebook } from '#lib/notebook.svelte.js';
+  import { DRAW_TOOLS, PALETTE, colorKey, colorOf, type DrawTool } from '#lib/notebookDraw.js';
   import { session } from '#lib/session.svelte.js';
 
   let collection = $state<CollectionDto | null>(null);
@@ -37,28 +64,73 @@
 
   /** The child's stickers by id: pictures (fresh signed URLs) and names. */
   const items = $derived(new Map<string, ItemDto>((collection?.albums ?? []).flatMap((a) => a.items.filter((i) => i.owned).map((i) => [i.id, i] as const))));
+  const stampsById = new Map(NOTEBOOK_STAMPS.map((s) => [s.id, s]));
 
   const pages = $derived(notebook.pages);
   let pageNo = $state(0);
   const cur = $derived(Math.min(pageNo, pages.length - 1));
   const page = $derived(pages[cur]!);
   let selected = $state<number | null>(null);
+  let dark = $state(false);
   const blocked = $derived(addBlocked(pages, cur));
+
+  // --- mode and tools -----------------------------------------------------------
+  let mode = $state<NotebookMode>('stickers');
+  let tool = $state<DrawTool>('felt');
+  /** The last drawing tool (the eraser button switches back to it). */
+  let pen = $state<Exclude<DrawTool, 'eraser'>>('felt');
+  let color = $state(3);
+  let size = $state(1);
+  let stamp = $state<string | null>(NOTEBOOK_STAMPS[0]?.id ?? null);
+  const stampDef = $derived(stamp ? stampsById.get(stamp) : undefined);
+  const MODES: { id: NotebookMode; icon: 'sticker' | 'pencil' | 'stamp' | 'text'; label: 'child_notebook.mode_stickers' | 'child_notebook.mode_draw' | 'child_notebook.mode_stamps' | 'child_notebook.mode_text' }[] = [
+    { id: 'stickers', icon: 'sticker', label: 'child_notebook.mode_stickers' },
+    { id: 'draw', icon: 'pencil', label: 'child_notebook.mode_draw' },
+    { id: 'stamps', icon: 'stamp', label: 'child_notebook.mode_stamps' },
+    { id: 'texts', icon: 'text', label: 'child_notebook.mode_text' },
+  ];
+  function setMode(m: NotebookMode) {
+    selected = null;
+    mode = m;
+  }
+  const layer = $derived<ObjectLayer | null>(mode === 'draw' ? null : mode);
 
   const reduce = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
   /** Which way the last page turn went, for the slide-in (none with reduced motion). */
   let turnDir = $state<1 | -1 | 0>(0);
 
+  // --- changes, undo, redo (per page, while it is open) ----------------------------
+  const HISTORY = 60;
+  let past = $state<Page[]>([]);
+  let future = $state<Page[]>([]);
   function setPage(next: Page) {
-    notebook.change(pages.map((p, i) => (i === cur ? next : p)));
+    past = [...past.slice(-(HISTORY - 1)), page];
+    future = [];
+    notebook.change(cur, next);
   }
-  function setStickers(stickers: PlacedSticker[]) {
-    setPage({ ...page, stickers });
+  function undo() {
+    const prev = past[past.length - 1];
+    if (!prev) return;
+    past = past.slice(0, -1);
+    future = [...future, page];
+    selected = null;
+    notebook.change(cur, prev);
   }
+  function redo() {
+    const next = future[future.length - 1];
+    if (!next) return;
+    future = future.slice(0, -1);
+    past = [...past, page];
+    selected = null;
+    notebook.change(cur, next);
+  }
+
   function go(to: number) {
     if (to < 0 || to >= pages.length || to === cur) return;
     turnDir = reduce ? 0 : to > cur ? 1 : -1;
     selected = null;
+    past = [];
+    future = [];
     pageNo = to;
   }
 
@@ -66,7 +138,7 @@
   function pick(item: ItemDto) {
     pickerOpen = false;
     if (addBlocked(pages, cur)) return;
-    setStickers([...page.stickers, newSticker(item.id)]);
+    setPage({ ...page, stickers: [...page.stickers, newSticker(item.id)] });
     selected = page.stickers.length - 1;
   }
 
@@ -77,75 +149,296 @@
 
   function addPage() {
     if (!canAddPage(pages)) return;
-    notebook.change([...pages, emptyPage()]);
-    go(pages.length - 1);
+    pagesOpen = false;
+    go(notebook.addPage());
   }
 
+  // --- the selection bar ----------------------------------------------------------
+  const LIMITS = { stickers: STICKER_SIZE, stamps: STAMP_SIZE, texts: TEXT_SIZE };
+  const selectedThing = $derived(
+    selected === null || !layer ? undefined : layer === 'stickers' ? page.stickers[selected] : layer === 'stamps' ? page.stamps[selected] : page.texts[selected],
+  );
+  /** The selected thing takes a colour (a one-colour stamp, a text). */
+  const selectedTint = $derived(
+    selected !== null && ((layer === 'stamps' && !!stampsById.get(page.stamps[selected]?.k ?? '')?.tint) || (layer === 'texts' && !!page.texts[selected])),
+  );
   function apply(action: StepAction) {
-    const s = selected === null ? undefined : page.stickers[selected];
-    if (selected === null || !s) return;
-    const list = page.stickers.slice();
-    list[selected] = step(s, action);
-    setStickers(list);
+    const i = selected;
+    if (i === null || !layer) return;
+    const lim = LIMITS[layer];
+    if (layer === 'stickers') {
+      const s = page.stickers[i];
+      if (s) setPage({ ...page, stickers: page.stickers.map((x, j) => (j === i ? step(s, action, lim) : x)) });
+    } else if (layer === 'stamps') {
+      const s = page.stamps[i];
+      if (s) setPage({ ...page, stamps: page.stamps.map((x, j) => (j === i ? fromPlacement(s, step(asPlacement(s), action, lim)) : x)) });
+    } else {
+      const s = page.texts[i];
+      if (s) setPage({ ...page, texts: page.texts.map((x, j) => (j === i ? fromPlacement(s, step(asPlacement(s), action, lim)) : x)) });
+    }
   }
   function remove() {
-    if (selected === null) return;
-    const index = selected;
+    const i = selected;
+    if (i === null || !layer) return;
     selected = null;
-    setStickers(page.stickers.filter((_, i) => i !== index));
+    if (layer === 'stickers') setPage({ ...page, stickers: page.stickers.filter((_, j) => j !== i) });
+    else if (layer === 'stamps') setPage({ ...page, stamps: page.stamps.filter((_, j) => j !== i) });
+    else setPage({ ...page, texts: page.texts.filter((_, j) => j !== i) });
   }
 
-  const MOVES: { action: StepAction; icon: 'back' | 'up' | 'down' | 'chevron'; label: 'child_notebook.move_left' | 'child_notebook.move_up' | 'child_notebook.move_down' | 'child_notebook.move_right' }[] = [
-    { action: 'left', icon: 'back', label: 'child_notebook.move_left' },
-    { action: 'up', icon: 'up', label: 'child_notebook.move_up' },
-    { action: 'down', icon: 'down', label: 'child_notebook.move_down' },
-    { action: 'right', icon: 'chevron', label: 'child_notebook.move_right' },
+  // --- colours --------------------------------------------------------------------
+  let colorsOpen = $state(false);
+  /** A colour for the selected stamp or text, or else for what comes next. */
+  function setColor(c: number) {
+    colorsOpen = false;
+    const i = selected;
+    if (i !== null && layer === 'stamps' && page.stamps[i]) {
+      setPage({ ...page, stamps: page.stamps.map((s, j) => (j === i ? { ...s, c } : s)) });
+    } else if (i !== null && layer === 'texts' && page.texts[i]) {
+      setPage({ ...page, texts: page.texts.map((s, j) => (j === i ? { ...s, c } : s)) });
+    }
+    color = c;
+  }
+  const shownColor = $derived(
+    selected !== null && layer === 'stamps' ? (page.stamps[selected]?.c ?? color) : selected !== null && layer === 'texts' ? (page.texts[selected]?.c ?? color) : color,
+  );
+
+  // --- tools ----------------------------------------------------------------------
+  let toolsOpen = $state(false);
+  const SIZES: { s: number; dot: number; label: 'child_notebook.size_thin' | 'child_notebook.size_medium' | 'child_notebook.size_thick' }[] = [
+    { s: 0, dot: 6, label: 'child_notebook.size_thin' },
+    { s: 1, dot: 11, label: 'child_notebook.size_medium' },
+    { s: 2, dot: 17, label: 'child_notebook.size_thick' },
   ];
+  const toolKey = (k: DrawTool) => `child_notebook.tool_${k}` as const;
+  function pickTool(k: Exclude<DrawTool, 'eraser'>) {
+    tool = k;
+    pen = k;
+  }
+  function toggleEraser() {
+    tool = tool === 'eraser' ? pen : 'eraser';
+  }
+
+  // --- stamps ---------------------------------------------------------------------
+  let stampsOpen = $state(false);
+  function pickStamp(s: NotebookStamp) {
+    stamp = s.id;
+    stampsOpen = false;
+  }
+
+  // --- texts ----------------------------------------------------------------------
+  let textOpen = $state(false);
+  let textValue = $state('');
+  /** Where a new text goes, or which text is being changed. */
+  let textTarget: { x: number; y: number } | { index: number } = { x: 0.5, y: 0.5 };
+  let textInput = $state<HTMLTextAreaElement | null>(null);
+  async function openText(target: typeof textTarget, value = '') {
+    textTarget = target;
+    textValue = value;
+    textOpen = true;
+    await tick();
+    textInput?.focus();
+  }
+  function newTextAt(x: number, y: number) {
+    if (textsFull(page)) return;
+    void openText({ x, y });
+  }
+  function editText() {
+    const s = selected === null ? undefined : page.texts[selected];
+    if (s && selected !== null) void openText({ index: selected }, s.t);
+  }
+  function saveText() {
+    textOpen = false;
+    const tt = cleanText(textValue);
+    if ('index' in textTarget) {
+      const i = textTarget.index;
+      if (!page.texts[i]) return;
+      if (!tt) {
+        selected = null;
+        setPage({ ...page, texts: page.texts.filter((_, j) => j !== i) });
+      } else setPage({ ...page, texts: page.texts.map((s, j) => (j === i ? { ...s, t: tt } : s)) });
+    } else if (tt && !textsFull(page)) {
+      setPage({ ...page, texts: [...page.texts, newText(tt, textTarget.x, textTarget.y, color)] });
+    }
+  }
+  /** Enter finishes; Shift+Enter (or a hardware keyboard) starts the second line. */
+  function textKey(e: KeyboardEvent) {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      saveText();
+    }
+  }
+
+  // --- pages sheet ----------------------------------------------------------------
+  let pagesOpen = $state(false);
+  let confirmDelete = $state(false);
+  function deletePage() {
+    if (!confirmDelete) {
+      confirmDelete = true;
+      return;
+    }
+    confirmDelete = false;
+    pagesOpen = false;
+    const at = cur;
+    selected = null;
+    past = [];
+    future = [];
+    notebook.removePage(at);
+    pageNo = Math.min(at, notebook.pages.length - 1);
+  }
+  $effect(() => {
+    if (!pagesOpen) confirmDelete = false;
+  });
+
+  const full = $derived(
+    mode === 'draw' && tool !== 'eraser' && inkFull(page)
+      ? 'child_notebook.draw_full'
+      : mode === 'stamps' && stampsFull(page)
+        ? 'child_notebook.stamps_full'
+        : mode === 'texts' && textsFull(page)
+          ? 'child_notebook.texts_full'
+          : null,
+  );
+  const hint = $derived(
+    mode === 'stickers'
+      ? t('child_notebook.hint')
+      : mode === 'draw'
+        ? t(tool === 'eraser' ? 'child_notebook.eraser_hint' : 'child_notebook.draw_hint')
+        : mode === 'stamps'
+          ? t('child_notebook.stamps_hint')
+          : t('child_notebook.text_hint'),
+  );
 </script>
 
-<main class="screen">
-  <BackHeader title={t('child_notebook.title')} back="/child/profile" />
+<main class="screen nb-screen">
+  <BackHeader title={t('child_notebook.title')} back="/child/profile">
+    {#snippet action()}
+      <button type="button" class="icon-btn" aria-label={t('child_notebook.undo')} disabled={!past.length} onclick={undo}><Icon name="undo" /></button>
+      <button type="button" class="icon-btn" aria-label={t('child_notebook.redo')} disabled={!future.length} onclick={redo}><Icon name="redo" /></button>
+    {/snippet}
+  </BackHeader>
   {#if error}<div class="error-box">{error}</div>{/if}
 
   {#if notebook.ready && notebook.member === session.me?.id}
+    <div class="modes" role="radiogroup" aria-label={t('child_notebook.modes_aria')}>
+      {#each MODES as m (m.id)}
+        <button type="button" class="mode" role="radio" aria-checked={mode === m.id} onclick={() => setMode(m.id)}>
+          <Icon name={m.icon} size={20} />
+          <span class="one-line">{t(m.label)}</span>
+        </button>
+      {/each}
+    </div>
+
     <div class="nb-stage">
       {#key cur}
         <div class="nb-turn" class:from-right={turnDir > 0} class:from-left={turnDir < 0}>
-          <NotebookPage {page} pageNo={cur} {items} bind:selected onchange={setStickers} onswipe={(d) => go(cur + d)} />
+          <NotebookPage
+            {page}
+            pageNo={cur}
+            {items}
+            stamps={stampsById}
+            {mode}
+            {tool}
+            {color}
+            {size}
+            {stamp}
+            bind:selected
+            bind:dark
+            onchange={setPage}
+            onswipe={(d) => go(cur + d)}
+            ontext={newTextAt}
+          />
         </div>
       {/key}
     </div>
 
-    {#if selected !== null && page.stickers[selected]}
-      <div class="bar" role="toolbar" aria-label={t('child_notebook.edit_aria')}>
-        <div class="tools">
-          {#each MOVES as m (m.action)}
-            <button type="button" class="icon-btn tool" aria-label={t(m.label)} onclick={() => apply(m.action)}><Icon name={m.icon} /></button>
-          {/each}
-          <button type="button" class="icon-btn tool" aria-label={t('child_notebook.smaller')} onclick={() => apply('smaller')}><Icon name="minus" /></button>
-          <button type="button" class="icon-btn tool" aria-label={t('child_notebook.bigger')} onclick={() => apply('bigger')}><Icon name="plus" /></button>
+    {#if selectedThing && layer}
+      <div class="row bar" role="toolbar" aria-label={t(layer === 'stickers' ? 'child_notebook.edit_aria' : layer === 'stamps' ? 'child_notebook.edit_stamp_aria' : 'child_notebook.edit_text_aria')}>
+        <button type="button" class="icon-btn tool" aria-label={t('child_notebook.smaller')} onclick={() => apply('smaller')}><Icon name="minus" /></button>
+        <button type="button" class="icon-btn tool" aria-label={t('child_notebook.bigger')} onclick={() => apply('bigger')}><Icon name="plus" /></button>
+        {#if layer !== 'texts'}
           <button type="button" class="icon-btn tool" aria-label={t('child_notebook.rotate_left')} onclick={() => apply('rotate_left')}><Icon name="rotate-left" /></button>
-          <button type="button" class="icon-btn tool" aria-label={t('child_notebook.rotate_right')} onclick={() => apply('rotate_right')}><Icon name="rotate-right" /></button>
-        </div>
-        <div class="inline actions">
-          <button type="button" class="btn danger small grow" onclick={remove}><Icon name="trash" size={18} /> {t('child_notebook.remove')}</button>
-          <button type="button" class="btn primary small grow" onclick={() => (selected = null)}><Icon name="check" size={18} /> {t('child_notebook.done')}</button>
-        </div>
+        {/if}
+        <button type="button" class="icon-btn tool" aria-label={t('child_notebook.rotate_right')} onclick={() => apply('rotate_right')}><Icon name="rotate-right" /></button>
+        {#if selectedTint}
+          <button type="button" class="icon-btn tool" aria-label={t('child_notebook.color')} onclick={() => (colorsOpen = true)}>
+            <span class="swatch small" style:background={colorOf(shownColor, layer === 'texts' && dark)}></span>
+          </button>
+        {/if}
+        {#if layer === 'texts'}
+          <button type="button" class="icon-btn tool" aria-label={t('child_notebook.text_edit')} onclick={editText}><Icon name="edit" /></button>
+        {/if}
+        <button type="button" class="icon-btn tool danger" aria-label={t(layer === 'stickers' ? 'child_notebook.remove' : 'child_notebook.delete')} onclick={remove}>
+          <Icon name="trash" />
+        </button>
+        <button type="button" class="icon-btn tool primary" aria-label={t('child_notebook.done')} onclick={() => (selected = null)}><Icon name="check" /></button>
       </div>
-    {:else}
-      <div class="inline actions">
+    {:else if mode === 'stickers'}
+      <div class="row">
         {#if blocked}
           <span class="badge full">{t(blocked === 'page_full' ? 'child_notebook.page_full' : 'child_notebook.notebook_full')}</span>
         {:else}
           <button type="button" class="btn primary small grow" onclick={() => (pickerOpen = true)} disabled={!collection}>
             <Icon name="plus" size={18} />
-            {t('child_notebook.add_sticker')}
+            <span class="one-line">{t('child_notebook.add_sticker')}</span>
           </button>
         {/if}
-        <button type="button" class="btn small grow" onclick={() => (paperOpen = true)}><Icon name="paper" size={18} /> {t('child_notebook.paper')}</button>
+        <button type="button" class="btn small grow" onclick={() => (paperOpen = true)}><Icon name="paper" size={18} /> <span class="one-line">{t('child_notebook.paper')}</span></button>
         {#if canAddPage(pages)}
-          <button type="button" class="btn small grow" onclick={addPage}><Icon name="book" size={18} /> {t('child_notebook.add_page')}</button>
+          <button type="button" class="btn small grow" onclick={addPage}><Icon name="book" size={18} /> <span class="one-line">{t('child_notebook.add_page')}</span></button>
         {/if}
+      </div>
+    {:else if mode === 'draw'}
+      <div class="row">
+        {#if full}
+          <span class="badge full">{t(full)}</span>
+        {:else}
+          <button type="button" class="btn small grow" aria-pressed={tool !== 'eraser'} onclick={() => (tool === 'eraser' ? (tool = pen) : (toolsOpen = true))}>
+            <NotebookToolIcon tool={pen} tip={colorOf(color, false)} size={26} />
+            <span class="one-line">{t(toolKey(pen))}</span>
+          </button>
+        {/if}
+        <button type="button" class="btn small grow" aria-pressed={tool === 'eraser'} onclick={toggleEraser}>
+          <NotebookToolIcon tool="eraser" size={26} />
+          <span class="one-line">{t('child_notebook.tool_eraser')}</span>
+        </button>
+        <button type="button" class="btn small grow" onclick={() => (colorsOpen = true)}>
+          <span class="swatch small" style:background={colorOf(color, false)}></span>
+          <span class="one-line">{t('child_notebook.color')}</span>
+        </button>
+      </div>
+    {:else if mode === 'stamps'}
+      <div class="row">
+        {#if full}
+          <span class="badge full">{t(full)}</span>
+        {/if}
+        <button type="button" class="btn small grow" onclick={() => (stampsOpen = true)}>
+          {#if stampDef}
+            <svg class="stamp-preview" viewBox="0 0 100 100" color={stampDef.tint ? colorOf(color, false) : undefined} aria-hidden="true">{@html stampDef.svg}</svg>
+          {/if}
+          <span class="one-line">{t('child_notebook.stamp_pick')}</span>
+        </button>
+        {#if stampDef?.tint}
+          <button type="button" class="btn small grow" onclick={() => (colorsOpen = true)}>
+            <span class="swatch small" style:background={colorOf(color, false)}></span>
+            <span class="one-line">{t('child_notebook.color')}</span>
+          </button>
+        {/if}
+      </div>
+    {:else}
+      <div class="row">
+        {#if full}
+          <span class="badge full">{t(full)}</span>
+        {:else}
+          <button type="button" class="btn primary small grow" onclick={() => newTextAt(0.5, 0.5)}>
+            <Icon name="plus" size={18} />
+            <span class="one-line">{t('child_notebook.text_write')}</span>
+          </button>
+        {/if}
+        <button type="button" class="btn small grow" onclick={() => (colorsOpen = true)}>
+          <span class="swatch small" style:background={colorOf(color, dark)}></span>
+          <span class="one-line">{t('child_notebook.color')}</span>
+        </button>
       </div>
     {/if}
 
@@ -154,20 +447,16 @@
         <button class="icon-btn" aria-label={t('child_album.prev_page_aria')} disabled={cur === 0} onclick={() => go(cur - 1)}>
           <Icon name="back" />
         </button>
-        <div class="pg-mid">
+        <button type="button" class="btn ghost small pg-mid" aria-label={t('child_notebook.pages_aria')} onclick={() => (pagesOpen = true)}>
+          <Icon name="pages" size={16} />
           <span aria-live="polite">{t('child_album.page_of', { page: cur + 1, total: pages.length })}</span>
-          <div class="dots">
-            {#each pages as _, p (p)}
-              <button aria-label={t('child_album.page_aria', { page: p + 1 })} aria-current={p === cur ? 'true' : undefined} onclick={() => go(p)}></button>
-            {/each}
-          </div>
-        </div>
+        </button>
         <button class="icon-btn" aria-label={t('child_album.next_page_aria')} disabled={cur === pages.length - 1} onclick={() => go(cur + 1)}>
           <Icon name="chevron" />
         </button>
       </nav>
     {/if}
-    <p class="muted small hint">{t('child_notebook.hint')}</p>
+    <p class="muted small hint">{hint}</p>
   {:else if !error}
     <BusyDuck />
   {/if}
@@ -175,12 +464,81 @@
 
 <StickerPicker bind:open={pickerOpen} albums={collection?.albums ?? []} onpick={pick} />
 <PaperPicker bind:open={paperOpen} paper={page.bg} onpick={setPaper} />
+<StampPicker bind:open={stampsOpen} current={stamp} {color} onpick={pickStamp} />
+
+<Sheet bind:open={toolsOpen} title={t('child_notebook.tools_title')}>
+  <div class="tiles" role="radiogroup" aria-label={t('child_notebook.tools_title')}>
+    {#each DRAW_TOOLS as k (k)}
+      <button type="button" class="tile" role="radio" aria-checked={pen === k && tool !== 'eraser'} onclick={() => pickTool(k)}>
+        <NotebookToolIcon tool={k} tip={colorOf(color, false)} size={40} />
+        <span class="one-line">{t(toolKey(k))}</span>
+      </button>
+    {/each}
+  </div>
+  <h3 class="section-title">{t('child_notebook.size_title')}</h3>
+  <div class="sizes" role="radiogroup" aria-label={t('child_notebook.size_title')}>
+    {#each SIZES as z (z.s)}
+      <button type="button" class="tile size" role="radio" aria-checked={size === z.s} aria-label={t(z.label)} onclick={() => (size = z.s)}>
+        <span class="dot" style:width="{z.dot}px" style:height="{z.dot}px" style:background={colorOf(color, false)}></span>
+      </button>
+    {/each}
+  </div>
+  <button type="button" class="btn primary block" onclick={() => (toolsOpen = false)}>{t('child_notebook.done')}</button>
+</Sheet>
+
+<Sheet bind:open={colorsOpen} title={t('child_notebook.color')}>
+  <div class="swatches" role="radiogroup" aria-label={t('child_notebook.color')}>
+    {#each PALETTE as _, c (c)}
+      {@const onDark = mode === 'texts' && dark}
+      <button type="button" class="sw-btn" role="radio" aria-checked={shownColor === c} aria-label={t(colorKey(c, onDark))} onclick={() => setColor(c)}>
+        <span class="swatch" style:background={colorOf(c, onDark)}></span>
+      </button>
+    {/each}
+  </div>
+</Sheet>
+
+<Sheet bind:open={textOpen} title={t('child_notebook.text_title')}>
+  <textarea
+    bind:this={textInput}
+    bind:value={textValue}
+    class="text-input"
+    rows="2"
+    maxlength={NOTEBOOK.textLen}
+    placeholder={t('child_notebook.text_placeholder')}
+    aria-label={t('child_notebook.text_title')}
+    onkeydown={textKey}
+  ></textarea>
+  <button type="button" class="btn primary block" onclick={saveText}><Icon name="check" size={18} /> {t('child_notebook.done')}</button>
+</Sheet>
+
+<Sheet bind:open={pagesOpen} title={t('child_notebook.pages_title')}>
+  <div class="page-grid">
+    {#each pages as _, p (p)}
+      <button type="button" class="pg" aria-current={p === cur ? 'page' : undefined} aria-label={t('child_album.page_aria', { page: p + 1 })} onclick={() => ((pagesOpen = false), go(p))}>
+        {p + 1}
+      </button>
+    {/each}
+  </div>
+  {#if canAddPage(pages)}
+    <button type="button" class="btn block" onclick={addPage}><Icon name="book" size={18} /> {t('child_notebook.add_page')}</button>
+  {/if}
+  {#if pages.length > 1}
+    <button type="button" class="btn danger block" onclick={deletePage}>
+      <Icon name="trash" size={18} />
+      {t(confirmDelete ? 'child_notebook.delete_page_confirm' : 'child_notebook.delete_page')}
+    </button>
+  {/if}
+</Sheet>
 
 <style>
-  /* The page fits the screen with the buttons, pager and tab bar below it (about 330px). */
+  /* Tighter than other screens: the page, the buttons and the pager fit on a 640 px tall screen. */
+  .nb-screen {
+    gap: 10px;
+  }
+  /* The page fits the screen with the header, modes, one row of buttons, the pager, the hint and the tab bar. */
   .nb-stage {
     width: 100%;
-    width: min(100%, max(240px, calc((100vh - 330px) / 1.4142)));
+    width: min(100%, max(150px, calc((100vh - 375px) / 1.4142)));
     margin: 0 auto;
   }
   .nb-turn.from-right {
@@ -201,40 +559,112 @@
       transform: translateX(-24px) rotate(-1deg);
     }
   }
-  .bar {
+  .one-line {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  /* --- modes: four equal buttons, icon over a short label ---------------------- */
+  .modes {
+    display: flex;
+    gap: 4px;
+    padding: 3px;
+    border-radius: 14px;
+    background: var(--surface-2);
+  }
+  .mode {
+    appearance: none;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 44px;
     display: flex;
     flex-direction: column;
-    gap: 8px;
-  }
-  .tools {
-    display: flex;
-    flex-wrap: wrap;
+    align-items: center;
     justify-content: center;
-    gap: 4px;
+    gap: 1px;
+    padding: 3px 2px;
+    border: 0;
+    border-radius: 11px;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.72rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .mode .one-line {
+    max-width: 100%;
+  }
+  .mode[aria-checked='true'] {
+    background: var(--accent);
+    color: var(--accent-text);
+  }
+  /* --- one row under the page, equal heights, one-line labels -------------------- */
+  .row {
+    display: flex;
+    align-items: stretch;
+    gap: 6px;
+  }
+  .row .btn {
+    min-height: 44px;
+  }
+  .grow {
+    flex: 1 1 0;
+    min-width: 0;
+    gap: 6px;
+  }
+  .row .btn[aria-pressed='true'] {
+    box-shadow: inset 0 0 0 2px var(--accent);
+  }
+  .bar {
+    justify-content: center;
+    gap: 2px;
   }
   .tool {
     background: var(--surface-2);
     color: var(--text);
+    flex: 0 0 44px;
   }
-  .actions {
-    flex-wrap: nowrap;
+  .tool.danger {
+    background: var(--danger-soft);
+    color: var(--danger);
   }
-  .grow {
-    flex: 1;
-    min-width: 0;
+  .tool.primary {
+    background: var(--accent);
+    color: var(--accent-text);
   }
   .full {
-    flex: 1;
+    flex: 1 1 0;
     justify-content: center;
-    min-height: 36px;
+    min-height: 44px;
     white-space: normal;
     text-align: center;
+  }
+  .swatch {
+    display: inline-block;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    box-shadow:
+      0 0 0 2px #fff,
+      0 0 0 3px rgba(0, 0, 0, 0.25);
+  }
+  .swatch.small {
+    flex: 0 0 auto;
+    width: 20px;
+    height: 20px;
+  }
+  .stamp-preview {
+    flex: 0 0 auto;
+    width: 26px;
+    height: 26px;
   }
   .hint {
     margin: 0;
     text-align: center;
   }
-  /* --- pager: "Strona 2 z 5" + dots (as in the album) ---------------------- */
+  /* --- pager: "Strona 2 z 5" opens the pages sheet ------------------------------- */
   .pager {
     display: flex;
     align-items: center;
@@ -245,54 +675,111 @@
     visibility: hidden;
   }
   .pg-mid {
+    min-height: 44px;
+    gap: 6px;
+    font-size: 0.85rem;
+  }
+  /* --- sheets -------------------------------------------------------------------- */
+  .tiles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .tile {
+    appearance: none;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 5px;
-    color: var(--muted);
-    font-size: 0.82rem;
-    font-weight: 700;
-  }
-  .dots {
-    display: flex;
-    flex-wrap: wrap;
     justify-content: center;
     gap: 4px;
-  }
-  .dots button {
-    appearance: none;
-    border: 0;
-    padding: 0;
-    width: 18px;
-    height: 18px;
-    background: transparent;
+    min-height: 76px;
+    padding: 8px 4px;
+    border: 2px solid transparent;
+    border-radius: 14px;
+    background: var(--surface-2);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
     cursor: pointer;
+  }
+  .tile .one-line {
+    max-width: 100%;
+  }
+  .tile[aria-checked='true'] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .sizes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .tile.size {
+    min-height: 52px;
+  }
+  .dot {
+    display: block;
+    border-radius: 50%;
+  }
+  .swatches {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 6px;
+    justify-items: center;
+  }
+  .sw-btn {
+    appearance: none;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 3px solid transparent;
+    border-radius: 50%;
+    background: none;
     display: flex;
     align-items: center;
     justify-content: center;
+    cursor: pointer;
   }
-  .dots button::before {
-    content: '';
-    display: block;
-    width: 8px;
-    height: 8px;
-    border-radius: 4px;
-    background: var(--muted);
-    opacity: 0.55;
-    transition: transform 0.2s;
+  .sw-btn[aria-checked='true'] {
+    border-color: var(--accent);
   }
-  .dots button[aria-current='true']::before {
-    background: var(--text);
-    opacity: 1;
-    transform: scaleX(2);
+  .text-input {
+    width: 100%;
+    min-height: 72px;
+    resize: none;
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    border: 2px solid var(--border, rgba(0, 0, 0, 0.2));
+    background: var(--surface);
+    color: var(--text);
+  }
+  .page-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
+    gap: 6px;
+  }
+  .pg {
+    appearance: none;
+    min-height: 48px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background: var(--surface-2);
+    color: var(--text);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .pg[aria-current='page'] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
   }
   @media (prefers-reduced-motion: reduce) {
     .nb-turn.from-right,
     .nb-turn.from-left {
       animation: none;
-    }
-    .dots button::before {
-      transition: none;
     }
   }
 </style>

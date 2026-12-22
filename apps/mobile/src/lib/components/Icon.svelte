@@ -49,6 +49,15 @@
     down: 'M6 9l6 6 6-6',
     'rotate-left': 'M1 4v6h6M3.5 15a9 9 0 1 0 2.1-9.4L1 10',
     'rotate-right': 'M23 4v6h-6M20.5 15a9 9 0 1 1-2.1-9.4L23 10',
+    // Notesik modes and drawing.
+    sticker: 'M15.5 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h9.5L21 14.5V5a2 2 0 0 0-2-2h-3.5zM14 21v-4.5a2 2 0 0 1 2-2h5M8.5 10a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z',
+    pencil: 'M17 3l4 4L8 20l-5 1 1-5zM14 6l4 4',
+    stamp: 'M9 3h6v4.5l2.5 4.5H6.5L9 7.5zM4 12h16v4H4zM6 20h12',
+    text: 'M4 7V4h16v3M9 20h6M12 4v16',
+    undo: 'M9 14L4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11',
+    redo: 'M15 14l5-5-5-5M20 9H9.5a5.5 5.5 0 0 0 0 11H13',
+    eraser: 'M20 20H8.5L3.6 15.1a2 2 0 0 1 0-2.8L13.3 2.6a2 2 0 0 1 2.8 0l4.3 4.3a2 2 0 0 1 0 2.8L10 20M7 11l6 6',
+    pages: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
   } as const;
   export type IconName = keyof typeof ICONS;
 </script>
