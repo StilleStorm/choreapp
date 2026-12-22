@@ -5,7 +5,12 @@ description: Dodanie nowego testera Zadań – sprawdzenie podpisu zgłoszenia z
 
 # /tester – nowy tester testu zamkniętego (Alpha)
 
-Wejście: ID wiadomości Gmail ze zgłoszeniem `TESTER-SIGNUP v1` (z formularza strony) **albo** adres podany wprost przez Pjotera / Studio Manager (wtedy krok 1 pomijasz, język bierzesz z wiadomości, domyślnie polski).
+Wejście (od 22.12.2026 głównie przez Centralę, skill `centrala`):
+- **sprawa typu `tester` z Centrali** – pola `gmail` (ID wiadomości) i `podpis` (`ok` / `bez-podpisu`). Przebieg: `centrala wez ID` → `centrala podejmij ID` → kroki 1–5 tego skilla na ID z pola `gmail` (pole `podpis` to tylko podpowiedź – rozstrzyga wynik `podpis-testera.py`) → zamknięcie: `centrala zrobione ID "dodany, lista <nazwa>: N adresów, zaproszenie wysłane (<język>, <wersja>)[, bez podpisu]"` albo `centrala blad ID "<powód>"`. **Bez adresu e-mail** w wyniku. Wynik wraca do Studio Manager sam – krok 6 wtedy pomijasz;
+- awaryjnie (Centrala nie działa): ID wiadomości przez `SendMessage` od Studio Manager, jak dotąd;
+- adres podany wprost przez Pjotera / Studio Manager (np. poprawka z Messengera) – krok 1 pomijasz, język z wiadomości, domyślnie polski.
+
+Przy naborze testerów można trzymać w tle budzik `centrala czekaj` (Bash, `run_in_background`; kończy się, gdy coś przyjdzie – po obsłużeniu uruchomić ponownie). Play Console i Chrome są zasobami: agent `play-konsola` pracuje w Chrome studia – gdy Centrala to obsługuje, zajmij `centrala urzadzenie wez chrome-studio --cel "…"`, potem `oddaj`.
 
 Adres testera nie trafia do repo (ani do plików, ani do commitów). W pamięci zapisuj tylko liczbę adresów i datę.
 
@@ -60,4 +65,4 @@ Brak pliku dla języka → `en.txt` i `EMAIL_LANG=en`. Wersja jeszcze w przeglą
 
 ## 6. Odpowiedź do Studio Manager
 
-`SendMessage` do „Studio Manager”, jedna krótka wiadomość: wynik podpisu (przy kodzie 8: „bez podpisu”), lista, **liczba adresów na liście po dodaniu**, język i wersja zaproszenia (albo powód, dla którego testera nie dodano). Bez adresu e-mail w treści.
+Sprawa z Centrali: wynik idzie w `centrala zrobione` (patrz wyżej). W pozostałych przypadkach `SendMessage` do „Studio Manager”, jedna krótka wiadomość: wynik podpisu (przy kodzie 8: „bez podpisu”), lista, **liczba adresów na liście po dodaniu**, język i wersja zaproszenia (albo powód, dla którego testera nie dodano). Bez adresu e-mail w treści.
