@@ -1,0 +1,485 @@
+{
+ "notify.approved_body_praise": {
+  "pl": "{title} · {praise}",
+  "vars": {
+   "title": "tytuł zadania",
+   "praise": "krótka pochwała wpisana przez rodzica przy „Zatwierdź wszystkie” (treść użytkownika, do 80 znaków)"
+  },
+  "who": "child",
+  "where": "Powiadomienie push (treść) po zatwierdzeniu, gdy rodzic dopisał pochwałę: tytuł zadania i pochwała rodzica",
+  "where_en": "Push notification body after approval when the parent added praise: the mission title and the parent's praise",
+  "file": "apps/api/src/services/notify.ts:231",
+  "note": "Pochwała to tekst rodzica, nie tłumaczymy go; tylko układ i znak oddzielający (jak w notify.approved_body_new_sticker).",
+  "src_file": "api"
+ },
+ "task_card.praise": {
+  "pl": "„{praise}”",
+  "vars": {
+   "praise": "pochwała wpisana przez rodzica (treść użytkownika, do 80 znaków)"
+  },
+  "who": "child",
+  "where": "Karta zadania dziecka po zatwierdzeniu: pochwała od rodzica w zielonym pasku z serduszkiem",
+  "where_en": "Child's mission card after approval: the parent's praise in a green strip with a heart",
+  "file": "apps/mobile/src/lib/components/TaskCard.svelte:55",
+  "note": "Tylko cudzysłów właściwy dla języka wokół tekstu rodzica.",
+  "src_file": "components"
+ },
+ "child_week.paused_day": {
+  "pl": "Pauza – odpoczywasz!",
+  "who": "child",
+  "where": "Tydzień dziecka, dzień z pauzą (choroba, wyjazd) zamiast listy zadań",
+  "where_en": "Child's week, a day during a pause (illness, trip) instead of the mission list",
+  "max": 24,
+  "file": "apps/mobile/src/routes/child/week/+page.svelte:53",
+  "note": "Ciepło, bez wspominania choroby; dziecko ma wolne.",
+  "src_file": "routes-parent-child"
+ },
+ "parent_today.approve_all_button": {
+  "pl": "Zatwierdź wszystkie ({count})",
+  "vars": {
+   "count": "liczba zgłoszeń w terminie, które zostaną zatwierdzone (spóźnione się nie liczą)"
+  },
+  "who": "parent",
+  "where": "Ekran Dziś, zielony przycisk na całą szerokość nad listą zgłoszeń (gdy są co najmniej 2 zgłoszenia w terminie)",
+  "where_en": "Today screen, full-width green button above the list of submissions (shown when at least 2 are on time)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:203",
+  "src_file": "routes-parent-child"
+ },
+ "parent_today.approve_all_late_note": {
+  "plural": {
+   "one": "1 spóźnione zgłoszenie sprawdź osobno.",
+   "few": "{count} spóźnione zgłoszenia sprawdź osobno.",
+   "many": "{count} spóźnionych zgłoszeń sprawdź osobno."
+  },
+  "vars": {
+   "count": "liczba spóźnionych zgłoszeń"
+  },
+  "who": "parent",
+  "where": "Ekran Dziś pod przyciskiem „Zatwierdź wszystkie” i w jego panelu, szary tekst: ile spóźnionych zgłoszeń trzeba sprawdzić pojedynczo",
+  "where_en": "Today screen under the approve-all button and in its panel, grey text: how many late submissions must be checked one by one",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:205; apps/mobile/src/routes/parent/today/+page.svelte:350",
+  "src_file": "routes-parent-child"
+ },
+ "parent_today.approve_all_sheet_title": {
+  "pl": "Zatwierdź wszystkie",
+  "who": "parent",
+  "where": "Wysuwany panel zatwierdzania wszystkich zgłoszeń naraz, tytuł",
+  "where_en": "Slide-up panel for approving all submissions at once, title",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:348",
+  "src_file": "routes-parent-child"
+ },
+ "parent_today.approve_all_summary": {
+  "plural": {
+   "one": "Zatwierdzasz 1 zadanie. Punkty i naklejki dzieci dostaną jak zwykle.",
+   "few": "Zatwierdzasz {count} zadania. Punkty i naklejki dzieci dostaną jak zwykle.",
+   "many": "Zatwierdzasz {count} zadań. Punkty i naklejki dzieci dostaną jak zwykle."
+  },
+  "vars": {
+   "count": "liczba zgłoszeń w terminie"
+  },
+  "who": "parent",
+  "where": "Panel „Zatwierdź wszystkie”, pierwsze zdanie: ile zgłoszeń zostanie zatwierdzonych",
+  "where_en": "Approve-all panel, first sentence: how many submissions will be approved",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:349",
+  "src_file": "routes-parent-child"
+ },
+ "parent_today.praise_label": {
+  "pl": "Pochwała (opcjonalnie)",
+  "who": "parent",
+  "where": "Panel „Zatwierdź wszystkie”, etykieta krótkiego pola tekstowego",
+  "where_en": "Approve-all panel, label of a short text field",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:352",
+  "src_file": "routes-parent-child"
+ },
+ "parent_today.praise_placeholder": {
+  "pl": "np. Super, dziękuję!",
+  "who": "parent",
+  "where": "Panel „Zatwierdź wszystkie”, placeholder pola pochwały (do 80 znaków wpisu)",
+  "where_en": "Approve-all panel, placeholder of the praise field (up to 80 characters of input)",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:353",
+  "note": "Przykład pochwały od rodzica dla dzieci, krótki i ciepły.",
+  "src_file": "routes-parent-child"
+ },
+ "parent_today.praise_hint": {
+  "pl": "Dzieci zobaczą ją w powiadomieniu i przy zadaniu.",
+  "who": "parent",
+  "where": "Panel „Zatwierdź wszystkie”, podpowiedź pod polem pochwały",
+  "where_en": "Approve-all panel, hint under the praise field",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:354",
+  "src_file": "routes-parent-child"
+ },
+ "parent_today.approve_all_submit": {
+  "pl": "Zatwierdź ({count})",
+  "vars": {
+   "count": "liczba zgłoszeń do zatwierdzenia"
+  },
+  "who": "parent",
+  "where": "Panel „Zatwierdź wszystkie”, zielony przycisk na całą szerokość",
+  "where_en": "Approve-all panel, full-width green button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:358",
+  "src_file": "routes-parent-child"
+ },
+ "parent_today.toast_approved_all": {
+  "plural": {
+   "one": "Zatwierdzone: 1 zadanie.",
+   "few": "Zatwierdzone: {count} zadania.",
+   "many": "Zatwierdzone: {count} zadań."
+  },
+  "vars": {
+   "count": "liczba zatwierdzonych zgłoszeń (może być 0, gdy inny dorosły zdążył wcześniej)"
+  },
+  "who": "parent",
+  "where": "Toast po zatwierdzeniu wszystkich zgłoszeń",
+  "where_en": "Toast after approving all submissions",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:145",
+  "src_file": "routes-parent-child"
+ },
+ "parent_today.paused_badge": {
+  "pl": "Pauza do {date}",
+  "vars": {
+   "date": "ostatni dzień pauzy (dzień i miesiąc, lib/format dayMonth)"
+  },
+  "who": "parent",
+  "where": "Ekran Dziś, plakietka z księżycem obok imienia dziecka, gdy dziecko ma dziś pauzę (choroba, wyjazd)",
+  "where_en": "Today screen, badge with a moon next to the child's name when the child is on a pause today (illness, trip)",
+  "max": 18,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:279",
+  "note": "Ostatni dzień włącznie.",
+  "src_file": "routes-parent-child"
+ },
+ "parent_week.paused_cell_aria": {
+  "pl": "{name}, {date}: pauza",
+  "vars": {
+   "name": "imię dziecka",
+   "date": "pełna data (lib/format longDate)"
+  },
+  "who": "parent",
+  "where": "Siatka tygodnia, aria-label komórki dnia z pauzą dziecka (widoczna ikona księżyca)",
+  "where_en": "Week grid, aria-label of a child's day cell during a pause (a moon icon is shown)",
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:113",
+  "src_file": "routes-parent-child"
+ },
+ "parent_week.legend_paused": {
+  "pl": "pauza",
+  "who": "parent",
+  "where": "Legenda pod siatką tygodnia, przy ikonie księżyca (tylko gdy w tygodniu jest pauza)",
+  "where_en": "Legend under the week grid, next to the moon icon (only when the week has a pause)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:130",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.notebook_tile_title": {
+  "pl": "Notesik",
+  "who": "parent",
+  "where": "Ekran dziecka u rodzica, kafelek z ikoną książki otwierający podgląd notesika dziecka",
+  "where_en": "Child screen on the parent's side, tile with a book icon that opens the child's notebook preview",
+  "max": 20,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:277",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.notebook_tile_sub": {
+  "pl": "Strony dziecka do obejrzenia",
+  "who": "parent",
+  "where": "Kafelek „Notesik”, szary podpis pod tytułem",
+  "where_en": "Notebook tile, grey caption under the title",
+  "max": 32,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:278",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_title": {
+  "pl": "Pauza",
+  "who": "parent",
+  "where": "Ekran dziecka, nagłówek karty z pauzami (choroba, wyjazd), z ikoną księżyca",
+  "where_en": "Child screen, heading of the card with pauses (illness, trip), with a moon icon",
+  "max": 20,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:284",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_hint": {
+  "pl": "Choroba albo wyjazd? Na te dni zadania znikają, a seria czeka.",
+  "who": "parent",
+  "where": "Karta „Pauza”, szary tekst, gdy nie ma pauzy",
+  "where_en": "Pause card, grey text when there is no pause",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:294",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_add_button": {
+  "pl": "Dodaj pauzę",
+  "who": "parent",
+  "where": "Karta „Pauza”, przycisk z plusem",
+  "where_en": "Pause card, button with a plus",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:296",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_range": {
+  "pl": "{from} – {to}",
+  "vars": {
+   "from": "pierwszy dzień (dzień i miesiąc)",
+   "to": "ostatni dzień (dzień i miesiąc)"
+  },
+  "who": "parent",
+  "where": "Karta „Pauza” i panel zmiany pauzy: zakres dat pauzy (oba dni włącznie)",
+  "where_en": "Pause card and the edit panel: date range of a pause (both days included)",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:69",
+  "note": "Tylko układ i znak zakresu; same daty są już sformatowane w języku aplikacji.",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_reason_sick": {
+  "pl": "Choroba",
+  "who": "parent",
+  "where": "Powód pauzy: chip w panelu i szary podpis przy pauzie",
+  "where_en": "Reason for a pause: chip in the panel and grey caption at the pause",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:64",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_reason_trip": {
+  "pl": "Wyjazd",
+  "who": "parent",
+  "where": "Powód pauzy: chip w panelu i szary podpis przy pauzie",
+  "where_en": "Reason for a pause: chip in the panel and grey caption at the pause",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:65",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_reason_other": {
+  "pl": "Inne",
+  "who": "parent",
+  "where": "Powód pauzy: chip w panelu i szary podpis przy pauzie",
+  "where_en": "Reason for a pause: chip in the panel and grey caption at the pause",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:66",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_change_button": {
+  "pl": "Zmień",
+  "who": "parent",
+  "where": "Karta „Pauza”, mały przycisk przy pauzie (skrócenie, przedłużenie, zakończenie)",
+  "where_en": "Pause card, small button at a pause (shorten, extend, end)",
+  "max": 12,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:291",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_sheet_title": {
+  "pl": "Nowa pauza",
+  "who": "parent",
+  "where": "Wysuwany panel dodawania pauzy, tytuł",
+  "where_en": "Slide-up panel for adding a pause, title",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:384",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_sheet_hint": {
+  "pl": "Zadania z tych dni znikną, a seria się nie przerwie. Zrobione i zgłoszone zostają, punkty się nie zmieniają.",
+  "who": "parent",
+  "where": "Panel „Nowa pauza”, szary tekst na górze",
+  "where_en": "New-pause panel, grey text at the top",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:386",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_children_label": {
+  "pl": "Dla kogo",
+  "who": "parent",
+  "where": "Panel „Nowa pauza”, etykieta chipów z imionami dzieci (gdy dzieci jest kilka)",
+  "where_en": "New-pause panel, label of the chips with the children's names (when there are several children)",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:389",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_from_label": {
+  "pl": "Od",
+  "who": "parent",
+  "where": "Panel „Nowa pauza”, etykieta pola daty (pierwszy dzień)",
+  "where_en": "New-pause panel, label of the date field (first day)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:398",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_to_label": {
+  "pl": "Do (włącznie)",
+  "who": "parent",
+  "where": "Panel „Nowa pauza”, etykieta pola daty (ostatni dzień, włącznie)",
+  "where_en": "New-pause panel, label of the date field (last day, included)",
+  "max": 18,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:399",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_reason_label": {
+  "pl": "Powód (opcjonalnie)",
+  "who": "parent",
+  "where": "Panel „Nowa pauza”, etykieta chipów z powodem",
+  "where_en": "New-pause panel, label of the reason chips",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:402",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_save_button": {
+  "pl": "Zapisz pauzę",
+  "who": "parent",
+  "where": "Panele pauzy, główny przycisk na całą szerokość",
+  "where_en": "Pause panels, full-width main button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:410; apps/mobile/src/routes/parent/kids/[id]/+page.svelte:424",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.err_pause_dates": {
+  "pl": "Wybierz dziecko i daty: koniec nie może być przed początkiem.",
+  "who": "parent",
+  "where": "Panele pauzy, błąd walidacji",
+  "where_en": "Pause panels, validation error",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:93; apps/mobile/src/routes/parent/kids/[id]/+page.svelte:124",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_edit_title": {
+  "pl": "Zmień pauzę",
+  "who": "parent",
+  "where": "Wysuwany panel zmiany pauzy, tytuł",
+  "where_en": "Slide-up panel for changing a pause, title",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:414",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_end_label": {
+  "pl": "Ostatni dzień pauzy",
+  "who": "parent",
+  "where": "Panel „Zmień pauzę”, etykieta pola daty",
+  "where_en": "Change-pause panel, label of the date field",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:420",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_end_now_button": {
+  "pl": "Zakończ pauzę teraz",
+  "who": "parent",
+  "where": "Panel „Zmień pauzę”, czerwony przycisk dla pauzy, która już trwa",
+  "where_en": "Change-pause panel, red button for a pause that is already on",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:426",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_end_now_hint": {
+  "pl": "Zadania wrócą od dziś. Minione dni pauzy zostają bez zmian.",
+  "who": "parent",
+  "where": "Panel „Zmień pauzę”, szary tekst pod czerwonym przyciskiem (pauza trwa)",
+  "where_en": "Change-pause panel, grey text under the red button (pause is on)",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:428",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_cancel_button": {
+  "pl": "Odwołaj pauzę",
+  "who": "parent",
+  "where": "Panel „Zmień pauzę”, czerwony przycisk dla pauzy, która się jeszcze nie zaczęła (albo zaczyna się dziś)",
+  "where_en": "Change-pause panel, red button for a pause that has not started yet (or starts today)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:426",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.pause_cancel_hint": {
+  "pl": "Zadania z tych dni wrócą, oprócz tych, które wcześniej usunąłeś ręcznie.",
+  "who": "parent",
+  "where": "Panel „Zmień pauzę”, szary tekst pod czerwonym przyciskiem (pauza jeszcze nie trwa)",
+  "where_en": "Change-pause panel, grey text under the red button (pause not started)",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:428",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.toast_pause_saved": {
+  "pl": "Pauza zapisana.",
+  "who": "parent",
+  "where": "Toast po zapisaniu albo zmianie pauzy",
+  "where_en": "Toast after saving or changing a pause",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:98; apps/mobile/src/routes/parent/kids/[id]/+page.svelte:129",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.toast_pause_ended": {
+  "pl": "Pauza zakończona. Zadania wracają od dziś.",
+  "who": "parent",
+  "where": "Toast po zakończeniu trwającej pauzy",
+  "where_en": "Toast after ending a pause that was on",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:144",
+  "src_file": "routes-parent-child"
+ },
+ "parent_kid.toast_pause_cancelled": {
+  "pl": "Pauza odwołana.",
+  "who": "parent",
+  "where": "Toast po odwołaniu pauzy, która się jeszcze nie zaczęła",
+  "where_en": "Toast after cancelling a pause that had not started",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/+page.svelte:144",
+  "src_file": "routes-parent-child"
+ },
+ "parent_notebook.title": {
+  "pl": "Notesik: {name}",
+  "vars": {
+   "name": "imię dziecka (mianownik)"
+  },
+  "who": "parent",
+  "where": "Podgląd notesika dziecka u rodzica, nagłówek ekranu ze strzałką wstecz",
+  "where_en": "Parent's preview of the child's notebook, screen heading with a back arrow",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/kids/[id]/notebook/+page.svelte:114",
+  "src_file": "routes-parent-child"
+ },
+ "parent_notebook.read_only_hint": {
+  "pl": "Tylko do oglądania. Strony zmienia samo dziecko.",
+  "who": "parent",
+  "where": "Podgląd notesika, szary tekst nad stroną",
+  "where_en": "Notebook preview, grey text above the page",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/notebook/+page.svelte:121",
+  "src_file": "routes-parent-child"
+ },
+ "parent_notebook.empty": {
+  "pl": "Notesik jest jeszcze pusty.",
+  "who": "parent",
+  "where": "Podgląd notesika, pusty stan (dziecko nie ma jeszcze stron)",
+  "where_en": "Notebook preview, empty state (the child has no pages yet)",
+  "file": "apps/mobile/src/routes/parent/kids/[id]/notebook/+page.svelte:119",
+  "src_file": "routes-parent-child"
+ },
+ "child_today.paused_title": {
+  "pl": "Wolne!",
+  "who": "child",
+  "where": "Ekran Dziś dziecka w dniu pauzy (choroba, wyjazd): duży napis w karcie z ikoną imprezy",
+  "where_en": "Child's Today screen on a pause day (illness, trip): big title in a card with a party icon",
+  "max": 16,
+  "file": "apps/mobile/src/routes/child/today/+page.svelte:142",
+  "src_file": "routes-parent-child"
+ },
+ "child_today.paused_body": {
+  "pl": "Dziś odpoczywasz. Zadania wracają {day}.",
+  "vars": {
+   "day": "pierwszy dzień po pauzie: „jutro” albo data (lib/format relativeDay)"
+  },
+  "who": "child",
+  "where": "Ekran Dziś dziecka w dniu pauzy, tekst pod „Wolne!”",
+  "where_en": "Child's Today screen on a pause day, text under the big title",
+  "file": "apps/mobile/src/routes/child/today/+page.svelte:143",
+  "note": "Bez wspominania choroby; seria dziecka czeka.",
+  "src_file": "routes-parent-child"
+ },
+ "child_notebook.undo_button": {
+  "pl": "Cofnij",
+  "who": "child",
+  "where": "Notesik: przycisk z napisem tuż pod stroną (strzałka w lewo i tekst): cofa ostatnią zmianę strony (linię, starcie gumką, naklejkę, pieczątkę, napis, papier)",
+  "where_en": "Notebook: labelled button right under the page (arrow and text): undoes the last change of the page (a line, rubbing out, a sticker, stamp, text, paper)",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "src_file": "routes-parent-child"
+ },
+ "child_notebook.redo_button": {
+  "pl": "Powtórz",
+  "who": "child",
+  "where": "Notesik: przycisk z napisem tuż pod stroną, obok „Cofnij”: przywraca zmianę cofniętą przed chwilą",
+  "where_en": "Notebook: labelled button right under the page, next to Undo: brings back the change just undone",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "src_file": "routes-parent-child"
+ },
+ "child_notebook.eraser_rub_hint": {
+  "pl": "Przesuń palcem, a gumka zetrze rysunek.",
+  "who": "child",
+  "where": "Notesik, włączona gumka: szary tekst pod stroną. Gumka ściera rysunek tylko tam, gdzie przesuwa się palec (naklejek, pieczątek i napisów nie rusza)",
+  "where_en": "Notebook, eraser on: grey text under the page. The eraser rubs out the drawing only where the finger moves (stickers, stamps and texts stay)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "src_file": "routes-parent-child"
+ }
+}
