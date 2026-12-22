@@ -4818,18 +4818,20 @@
   "max": 13,
   "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
  },
- "child_notebook.undo": {
+ "child_notebook.undo_button": {
   "pl": "Cofnij",
   "who": "child",
-  "where": "aria-label przycisku ze strzałką w nagłówku notesika: cofa ostatnią zmianę strony",
-  "where_en": "aria-label of the arrow button in the notebook header: undoes the last change of the page",
+  "where": "Notesik: przycisk z napisem tuż pod stroną (strzałka w lewo i tekst): cofa ostatnią zmianę strony (linię, starcie gumką, naklejkę, pieczątkę, napis, papier)",
+  "where_en": "Notebook: labelled button right under the page (arrow and text): undoes the last change of the page (a line, rubbing out, a sticker, stamp, text, paper)",
+  "max": 12,
   "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
  },
- "child_notebook.redo": {
-  "pl": "Ponów",
+ "child_notebook.redo_button": {
+  "pl": "Powtórz",
   "who": "child",
-  "where": "aria-label przycisku ze strzałką w nagłówku notesika: przywraca cofniętą zmianę",
-  "where_en": "aria-label of the arrow button in the notebook header: redoes the undone change",
+  "where": "Notesik: przycisk z napisem tuż pod stroną, obok „Cofnij”: przywraca zmianę cofniętą przed chwilą",
+  "where_en": "Notebook: labelled button right under the page, next to Undo: brings back the change just undone",
+  "max": 12,
   "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_notebook.tools_title": {
@@ -4891,8 +4893,8 @@
  "child_notebook.tool_eraser": {
   "pl": "Gumka",
   "who": "child",
-  "where": "Notesik, tryb rysowania: przycisk pod stroną włączający gumkę (dotknięta linia znika w całości)",
-  "where_en": "Notebook, drawing mode: button under the page that turns on the eraser (a touched line disappears whole)",
+  "where": "Notesik, tryb rysowania: przycisk pod stroną włączający gumkę (ściera rysunek tam, gdzie przesuwa się palec)",
+  "where_en": "Notebook, drawing mode: button under the page that turns on the eraser (rubs out the drawing where the finger moves)",
   "max": 14,
   "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
  },
@@ -5070,11 +5072,11 @@
   "where_en": "Notebook, drawing mode: grey text under the page",
   "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
  },
- "child_notebook.eraser_hint": {
-  "pl": "Dotknij linii, a zniknie cała.",
+ "child_notebook.eraser_rub_hint": {
+  "pl": "Przesuń palcem, a gumka zetrze rysunek.",
   "who": "child",
-  "where": "Notesik, włączona gumka: szary tekst pod stroną",
-  "where_en": "Notebook, eraser on: grey text under the page",
+  "where": "Notesik, włączona gumka: szary tekst pod stroną. Gumka ściera rysunek tylko tam, gdzie przesuwa się palec (naklejek, pieczątek i napisów nie rusza)",
+  "where_en": "Notebook, eraser on: grey text under the page. The eraser rubs out the drawing only where the finger moves (stickers, stamps and texts stay)",
   "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_notebook.stamps_hint": {
