@@ -443,9 +443,12 @@
           <input type="time" bind:value={reminderTime} required />
           <span class="hint">{t('parent_settings.reminder_hint')}</span>
         </label>
-        <label class="inline">
-          <input type="checkbox" bind:checked={quietEnabled} />
-          <span>{t('parent_settings.quiet_hours_label')}</span>
+        <label class="inline switch-row">
+          <span class="grow">{t('parent_settings.quiet_hours_label')}</span>
+          <span class="switch">
+            <input type="checkbox" bind:checked={quietEnabled} />
+            <span></span>
+          </span>
         </label>
         {#if quietEnabled}
           <div class="inline times">
@@ -860,7 +863,8 @@
   }
   /* The checkbox lines up with the first line of its label; the hint under the label. */
   /* The label, and the same on/off switch as the sticker packs (app.css), on the right. */
-  .share-setting .inline {
+  .share-setting .inline,
+  .switch-row {
     flex-wrap: nowrap;
     align-items: center;
     gap: 12px;
