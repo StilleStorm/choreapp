@@ -80,3 +80,6 @@ Specyfikacja: https://claude.ai/artifact/SK3JoeQcavgGKoMuXnsXkS. Poniżej to, cz
 - Po sprawdzeniu ekranów dorosłych (listy, formularze, arkusze) poprawione tokeny: jasne `--surface-2` w manga, sport, comic oraz w kartach i arkuszach lanterns i detective, ciemniejszy kolor akcentu w sport, ducks, comic i na kartach w detective, jaśniejsze tła etykiet (`*-soft`).
 - Poprawki kontrastu względem mockupów (guild, lanterns, detective, retro90, sport, monsters, comic): ciemniejsze kolory tekstu na jasnych kartach i nieco ciemniejsze tła przycisków, żeby spełnić WCAG AA.
 - Napis na przycisku pochodzi z motywu. „Zrobiłem/Zrobiłam” dziecko wybiera samo.
+
+## 2026-12-22 · Notesik: obrazek do udostępnienia bez zamrażania (1.0.30)
+Pomiary na Złomku (ciężka strona: 30 naklejek, 210 linii, 30 pieczątek, 10 napisów): `ctx.filter` (biały obrys + cień) ustawiony na canvasie całej strony kosztował przy każdej naklejce pracę na całej powierzchni – 1,5 s zamrożenia na GPU, a po przejściu na canvas w pamięci (`willReadFrequently`) 25 s. Obrys i cień nakłada się teraz raz na małym canvasie per obrazek i rozmiar, potem zwykłe drawImage; canvas strony zostaje na GPU, JPEG 0,9. Wynik: 0,53–0,64 s (×4: 1,21 s), zamrożenie 0,25–0,33 s; lekka strona 0,17–0,19 s. Napisy na ekranie bez pustej drugiej linii (pre-wrap tylko na tekście), obrazek zgodny z ekranem co do 0–2 px.
