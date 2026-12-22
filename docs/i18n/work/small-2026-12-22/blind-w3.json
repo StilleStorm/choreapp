@@ -1,0 +1,757 @@
+{
+ "it": {
+  "child_profile.notebook_title": {
+   "text": "Quaderno",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Attacca le figurine dove vuoi",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Quaderno",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Attacca",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Carta",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Nuova pagina",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Questa pagina è piena",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "Il quaderno è pieno",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Sposta le figurine con un dito. Con due dita puoi girarle e cambiarne la grandezza.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Pagina vuota. Attacca qualcosa!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Figurina: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Quaderno, pagina {page}",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Pagine del quaderno",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Modifica la figurina",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Sposta a sinistra",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Sposta a destra",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Sposta su",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Sposta giù",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Più piccola",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Più grande",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Ruota a sinistra",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Ruota a destra",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Stacca",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Fine",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Scegli una figurina",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "La figurina resta nell’album, quindi puoi attaccarla tutte le volte che vuoi.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Non hai ancora figurine: arrivano con le missioni completate!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "La carta cambia su questa pagina.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Tipo di foglio",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Colore",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Righe",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Quadretti",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Puntini",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Semplice",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Del tema",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Crema",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Rosa",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Menta",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Azzurro",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Lilla",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "one": "{names} ha già questa missione. Per cambiarla, tocca «{button}» sulla missione già assegnata. Se la assegni lo stesso, la riceverà una seconda volta.",
+    "many": "{names} hanno già questa missione. Per cambiarla, tocca «{button}» sulla missione già assegnata. Se la assegni lo stesso, la riceveranno una seconda volta.",
+    "other": "{names} hanno già questa missione. Per cambiarla, tocca «{button}» sulla missione già assegnata. Se la assegni lo stesso, la riceveranno una seconda volta."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ },
+ "pt": {
+  "child_profile.notebook_title": {
+   "text": "Caderno",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Para colar stickers à vontade",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Caderno",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Colar",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Papel",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Nova página",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Esta página já está cheia",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "O caderno já está cheio",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Com um dedo, os stickers mudam de lugar. Com dois dedos, giram e mudam de tamanho.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Página vazia. Vamos colar algo!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Sticker: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Caderno, página {page}",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Páginas do caderno",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Ajustar sticker",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Mover para a esquerda",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Mover para a direita",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Mover para cima",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Mover para baixo",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Menor",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Maior",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Girar para a esquerda",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Girar para a direita",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Descolar",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Pronto",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Escolher sticker",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "O sticker continua no álbum, por isso pode ser colado quantas vezes quiser.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Ainda não há stickers. Vêm com as missões cumpridas!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "O papel muda nesta página.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Tipo de folha",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Cor",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Linhas",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Quadrados",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Bolinhas",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Liso",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Do tema",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Creme",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Rosa",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Menta",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Celeste",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Lilás",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "one": "{names} já tem esta missão. Para alterar, toque em “{button}” na missão já atribuída. Se atribuir mesmo assim, vai receber a mesma missão outra vez.",
+    "many": "{names} já têm esta missão. Para alterar, toque em “{button}” na missão já atribuída. Se atribuir mesmo assim, vão receber a mesma missão outra vez.",
+    "other": "{names} já têm esta missão. Para alterar, toque em “{button}” na missão já atribuída. Se atribuir mesmo assim, vão receber a mesma missão outra vez."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ },
+ "nl": {
+  "child_profile.notebook_title": {
+   "text": "Stickerboek",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Plak stickers waar je maar wilt",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Stickerboek",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Plakken",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Papier",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Nieuwe bladzijde",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Deze bladzijde is vol",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "Je stickerboek is vol",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Verschuif stickers met je vinger. Met twee vingers kun je ze draaien en groter of kleiner maken.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Lege bladzijde. Plak er iets op!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Sticker: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Stickerboek, bladzijde {page}",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Bladzijden van het stickerboek",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Sticker aanpassen",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Naar links schuiven",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Naar rechts schuiven",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Omhoog schuiven",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Omlaag schuiven",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Kleiner",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Groter",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Naar links draaien",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Naar rechts draaien",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Eraf halen",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Klaar",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Kies een sticker",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "De sticker blijft in je album, dus je kunt hem zo vaak plakken als je wilt.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Je hebt nog geen stickers. Die krijg je voor missies die je afmaakt!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "Het papier verandert op deze bladzijde.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Patroon",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Kleur",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Lijntjes",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Ruitjes",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Stipjes",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Blanco",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Themakleur",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Crème",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Roze",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Mint",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Lichtblauw",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Lila",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "one": "{names} heeft deze missie al. Je kunt die wijzigen met “{button}” bij de missie die al gegeven is. Geef je hem toch, dan krijgt het kind de missie nog een keer.",
+    "other": "{names} hebben deze missie al. Je kunt die wijzigen met “{button}” bij de missie die al gegeven is. Geef je hem toch, dan krijgen de kinderen de missie nog een keer."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ }
+}

@@ -105,6 +105,13 @@
  "parent_tasks_assign.submit_button": {
   "text": "Attribuer"
  },
+ "parent_tasks_assign.already_has_note": {
+  "plural": {
+   "one": "{names} a déjà cette mission. Vous pouvez la modifier avec « {button} » sur la page de la mission. Si vous l’attribuez quand même, l’enfant la recevra deux fois.",
+   "many": "{names} ont déjà cette mission. Vous pouvez la modifier avec « {button} » sur la page de la mission. Si vous l’attribuez quand même, les enfants la recevront deux fois.",
+   "other": "{names} ont déjà cette mission. Vous pouvez la modifier avec « {button} » sur la page de la mission. Si vous l’attribuez quand même, les enfants la recevront deux fois."
+  }
+ },
  "child_themes.title": {
   "text": "Apparence de l’appli"
  },
@@ -1404,6 +1411,12 @@
  "child_profile.frames_hint": {
   "text": "Tu trouveras des cadres dans la boutique."
  },
+ "child_profile.notebook_title": {
+  "text": "Mon carnet"
+ },
+ "child_profile.notebook_hint": {
+  "text": "Colle tes autocollants où tu veux"
+ },
  "child_album.new_badge": {
   "text": "Nouveau"
  },
@@ -1469,5 +1482,119 @@
  },
  "child_album.cover_hint": {
   "text": "Appuie pour l’ouvrir"
+ },
+ "child_notebook.title": {
+  "text": "Mon carnet"
+ },
+ "child_notebook.add_sticker": {
+  "text": "Coller"
+ },
+ "child_notebook.paper": {
+  "text": "Papier"
+ },
+ "child_notebook.add_page": {
+  "text": "Nouvelle page"
+ },
+ "child_notebook.page_full": {
+  "text": "Cette page est pleine"
+ },
+ "child_notebook.notebook_full": {
+  "text": "Ton carnet est plein"
+ },
+ "child_notebook.hint": {
+  "text": "Fais glisser les autocollants avec le doigt. Avec deux doigts, tu peux les tourner et changer leur taille."
+ },
+ "child_notebook.empty_page": {
+  "text": "Page vide. Colle quelque chose !"
+ },
+ "child_notebook.sticker_aria": {
+  "text": "Autocollant : {name}"
+ },
+ "child_notebook.page_region_aria": {
+  "text": "Page {page} du carnet"
+ },
+ "child_notebook.pager_aria": {
+  "text": "Pages du carnet"
+ },
+ "child_notebook.edit_aria": {
+  "text": "Modifier l’autocollant"
+ },
+ "child_notebook.move_left": {
+  "text": "Déplacer vers la gauche"
+ },
+ "child_notebook.move_right": {
+  "text": "Déplacer vers la droite"
+ },
+ "child_notebook.move_up": {
+  "text": "Déplacer vers le haut"
+ },
+ "child_notebook.move_down": {
+  "text": "Déplacer vers le bas"
+ },
+ "child_notebook.smaller": {
+  "text": "Réduire"
+ },
+ "child_notebook.bigger": {
+  "text": "Agrandir"
+ },
+ "child_notebook.rotate_left": {
+  "text": "Tourner vers la gauche"
+ },
+ "child_notebook.rotate_right": {
+  "text": "Tourner vers la droite"
+ },
+ "child_notebook.remove": {
+  "text": "Décoller"
+ },
+ "child_notebook.done": {
+  "text": "Terminé"
+ },
+ "child_notebook.picker_title": {
+  "text": "Choisis un autocollant"
+ },
+ "child_notebook.picker_hint": {
+  "text": "L’autocollant reste dans ton album : tu peux le coller autant de fois que tu veux."
+ },
+ "child_notebook.picker_empty": {
+  "text": "Tu n’as pas encore d’autocollants. Tu en gagnes en réussissant des missions !"
+ },
+ "child_notebook.paper_hint": {
+  "text": "Change le papier de cette page."
+ },
+ "child_notebook.paper_pattern": {
+  "text": "Motif"
+ },
+ "child_notebook.paper_color": {
+  "text": "Couleur"
+ },
+ "child_notebook.pattern_lines": {
+  "text": "Lignes"
+ },
+ "child_notebook.pattern_grid": {
+  "text": "Carreaux"
+ },
+ "child_notebook.pattern_dots": {
+  "text": "Points"
+ },
+ "child_notebook.pattern_plain": {
+  "text": "Uni"
+ },
+ "child_notebook.color_theme": {
+  "text": "Thème"
+ },
+ "child_notebook.color_cream": {
+  "text": "Crème"
+ },
+ "child_notebook.color_pink": {
+  "text": "Rose"
+ },
+ "child_notebook.color_mint": {
+  "text": "Menthe"
+ },
+ "child_notebook.color_sky": {
+  "text": "Bleu ciel"
+ },
+ "child_notebook.color_lilac": {
+  "text": "Lilas"
  }
 }

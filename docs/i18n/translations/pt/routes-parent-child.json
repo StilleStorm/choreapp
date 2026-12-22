@@ -105,6 +105,13 @@
  "parent_tasks_assign.submit_button": {
   "text": "Atribuir"
  },
+ "parent_tasks_assign.already_has_note": {
+  "plural": {
+   "one": "{names} já tem esta missão. Para alterar, toque em “{button}” na missão já atribuída. Se atribuir mesmo assim, vai receber a mesma missão outra vez.",
+   "many": "{names} já têm esta missão. Para alterar, toque em “{button}” na missão já atribuída. Se atribuir mesmo assim, vão receber a mesma missão outra vez.",
+   "other": "{names} já têm esta missão. Para alterar, toque em “{button}” na missão já atribuída. Se atribuir mesmo assim, vão receber a mesma missão outra vez."
+  }
+ },
  "child_themes.title": {
   "text": "Aparência"
  },
@@ -1404,6 +1411,12 @@
  "child_profile.frames_hint": {
   "text": "As molduras estão na Loja."
  },
+ "child_profile.notebook_title": {
+  "text": "Caderno"
+ },
+ "child_profile.notebook_hint": {
+  "text": "Para colar stickers à vontade"
+ },
  "child_album.new_badge": {
   "text": "Novo!"
  },
@@ -1469,5 +1482,119 @@
  },
  "child_album.cover_hint": {
   "text": "Tocar para abrir"
+ },
+ "child_notebook.title": {
+  "text": "Caderno"
+ },
+ "child_notebook.add_sticker": {
+  "text": "Colar"
+ },
+ "child_notebook.paper": {
+  "text": "Papel"
+ },
+ "child_notebook.add_page": {
+  "text": "Nova página"
+ },
+ "child_notebook.page_full": {
+  "text": "Esta página já está cheia"
+ },
+ "child_notebook.notebook_full": {
+  "text": "O caderno já está cheio"
+ },
+ "child_notebook.hint": {
+  "text": "Para mudar um sticker de lugar, basta um dedo. Com dois dedos, ele gira e muda de tamanho."
+ },
+ "child_notebook.empty_page": {
+  "text": "Página vazia. Vamos colar algo!"
+ },
+ "child_notebook.sticker_aria": {
+  "text": "Sticker: {name}"
+ },
+ "child_notebook.page_region_aria": {
+  "text": "Caderno, página {page}"
+ },
+ "child_notebook.pager_aria": {
+  "text": "Páginas do caderno"
+ },
+ "child_notebook.edit_aria": {
+  "text": "Ajustar sticker"
+ },
+ "child_notebook.move_left": {
+  "text": "Mover para a esquerda"
+ },
+ "child_notebook.move_right": {
+  "text": "Mover para a direita"
+ },
+ "child_notebook.move_up": {
+  "text": "Mover para cima"
+ },
+ "child_notebook.move_down": {
+  "text": "Mover para baixo"
+ },
+ "child_notebook.smaller": {
+  "text": "Reduzir"
+ },
+ "child_notebook.bigger": {
+  "text": "Aumentar"
+ },
+ "child_notebook.rotate_left": {
+  "text": "Girar para a esquerda"
+ },
+ "child_notebook.rotate_right": {
+  "text": "Girar para a direita"
+ },
+ "child_notebook.remove": {
+  "text": "Descolar"
+ },
+ "child_notebook.done": {
+  "text": "Pronto"
+ },
+ "child_notebook.picker_title": {
+  "text": "Escolher sticker"
+ },
+ "child_notebook.picker_hint": {
+  "text": "O sticker continua no álbum, por isso pode ser colado quantas vezes quiser."
+ },
+ "child_notebook.picker_empty": {
+  "text": "Ainda não há stickers. Vêm com as missões cumpridas!"
+ },
+ "child_notebook.paper_hint": {
+  "text": "O papel muda nesta página."
+ },
+ "child_notebook.paper_pattern": {
+  "text": "Tipo de folha"
+ },
+ "child_notebook.paper_color": {
+  "text": "Cor"
+ },
+ "child_notebook.pattern_lines": {
+  "text": "Linhas"
+ },
+ "child_notebook.pattern_grid": {
+  "text": "Quadrados"
+ },
+ "child_notebook.pattern_dots": {
+  "text": "Bolinhas"
+ },
+ "child_notebook.pattern_plain": {
+  "text": "Liso"
+ },
+ "child_notebook.color_theme": {
+  "text": "Do tema"
+ },
+ "child_notebook.color_cream": {
+  "text": "Creme"
+ },
+ "child_notebook.color_pink": {
+  "text": "Rosa"
+ },
+ "child_notebook.color_mint": {
+  "text": "Menta"
+ },
+ "child_notebook.color_sky": {
+  "text": "Celeste"
+ },
+ "child_notebook.color_lilac": {
+  "text": "Lilás"
  }
 }

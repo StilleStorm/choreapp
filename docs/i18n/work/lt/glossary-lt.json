@@ -287,7 +287,7 @@
   "\\bpilnai\\b",
   "\\bsekant(is|i|į|ys|ieji|ą)\\b",
   "\\bstiker\\w*",
-  "\\bbonus\\w*",
+  "(?<!\\{)\\bbonus\\w*(?!\\})",
   "\\bakaunt\\w*",
   "\\baplikacij\\w*",
   "\\bprisilogin\\w*|\\bužsilogin\\w*|\\batsilogin\\w*"

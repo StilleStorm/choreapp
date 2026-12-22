@@ -1,0 +1,535 @@
+{
+ "ja": {
+  "child_profile.notebook_title": {
+   "text": "自由帳",
+   "kana": "じゆうちょう",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "シールを好きなところにはろう",
+   "kana": "シールを すきな ところに はろう",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "自由帳",
+   "kana": "じゆうちょう",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "シールをはる",
+   "kana": "シールを はる",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "紙をえらぶ",
+   "kana": "かみを えらぶ",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "ページをふやす",
+   "kana": "ページを ふやす",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "このページはもういっぱいだよ",
+   "kana": "この ページは もう いっぱいだよ",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "自由帳はもういっぱいだよ",
+   "kana": "じゆうちょうは もう いっぱいだよ",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "シールは指で動かせるよ。2本の指で、回したり大きさを変えたりできるよ。",
+   "kana": "シールは ゆびで うごかせるよ。2ほんの ゆびで、まわしたり おおきさを かえたり できるよ。",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "からっぽのページ。シールをはろう！",
+   "kana": "からっぽの ページ。シールを はろう！",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "シール：{name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "自由帳の{page}ページ",
+   "kana": "じゆうちょうの {page}ページ",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "自由帳のページ",
+   "kana": "じゆうちょうの ページ",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "シールの場所・向き・大きさ",
+   "kana": "シールの ばしょ・むき・おおきさ",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "左に動かす",
+   "kana": "ひだりに うごかす",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "右に動かす",
+   "kana": "みぎに うごかす",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "上に動かす",
+   "kana": "うえに うごかす",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "下に動かす",
+   "kana": "したに うごかす",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "小さくする",
+   "kana": "ちいさく する",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "大きくする",
+   "kana": "おおきく する",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "左に回す",
+   "kana": "ひだりに まわす",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "右に回す",
+   "kana": "みぎに まわす",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "はがす",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "これでOK",
+   "kana": "これで OK",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "シールを選ぼう",
+   "kana": "シールを えらぼう",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "シールはシール帳に残るから、何回でもはれるよ。",
+   "kana": "シールは シールちょうに のこるから、なんかいでも はれるよ。",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "まだシールがないよ。ミッションをクリアするともらえるよ！",
+   "kana": "まだ シールが ないよ。ミッションを クリアすると もらえるよ！",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "このページの紙が変わるよ。",
+   "kana": "この ページの かみが かわるよ。",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "模様",
+   "kana": "もよう",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "色",
+   "kana": "いろ",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "横線",
+   "kana": "よこせん",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "マス目",
+   "kana": "マスめ",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "ドット",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "無地",
+   "kana": "むじ",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "テーマ色",
+   "kana": "テーマいろ",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "クリーム",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "ピンク",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "ミント",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "水色",
+   "kana": "みずいろ",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "ラベンダー",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "other": "{names}には、このミッションをすでに出しています。変更するときは、出しているミッションの「{button}」をタップしてください。このまま出すと、同じミッションをもう一度出すことになります。"
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ },
+ "vi": {
+  "child_profile.notebook_title": {
+   "text": "Sổ dán hình",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Dán hình dán ở bất cứ chỗ nào bạn thích",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Sổ dán hình",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Dán hình",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Giấy",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Thêm trang",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Trang này đầy rồi",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "Sổ dán hình đầy rồi",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Kéo hình dán bằng một ngón tay để di chuyển. Dùng hai ngón tay để xoay và đổi cỡ hình dán.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Trang này còn trống. Dán hình nào!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Hình dán: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Sổ dán hình, trang {page}",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Các trang của sổ dán hình",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Chỉnh hình dán",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Di chuyển sang trái",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Di chuyển sang phải",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Di chuyển lên",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Di chuyển xuống",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Thu nhỏ",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Phóng to",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Xoay sang trái",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Xoay sang phải",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Gỡ ra",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Được rồi",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Chọn hình dán",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "Hình dán vẫn còn trong album, nên bạn dán bao nhiêu lần cũng được.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Bạn chưa có hình dán nào. Làm xong nhiệm vụ để nhận hình dán nhé!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "Trang này sẽ đổi sang giấy bạn chọn.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Kiểu giấy",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Màu",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Kẻ dòng",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Ô vuông",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Chấm bi",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Trơn",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Giao diện",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Kem",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Hồng",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Bạc hà",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Xanh trời",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Tím nhạt",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "other": "{names} đã có nhiệm vụ này. Muốn thay đổi, nhấn “{button}” ở lần giao hiện có. Nếu vẫn giao, con sẽ nhận nhiệm vụ này thêm một lần nữa."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ }
+}

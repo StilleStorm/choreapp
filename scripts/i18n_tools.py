@@ -23,6 +23,7 @@ FILES = ["api", "catalog", "components", "routes-other-lib-core", "routes-parent
 PART_SIZE = 340          # powyżej tylu wpisów plik jest dzielony na równe partie
 SKIP_NOTE = "PRZEBUDOWA: zastąpić Intl"
 PL_CHARS = re.compile(r"[ąćęłńśźżĄĆĘŁŃŚŹŻ]")
+PL_ONLY_CHARS = re.compile(r"[ćłńśźżĆŁŃŚŹŻ]")   # litewski ma też ą/ę
 VAR = re.compile(r"\{[a-zA-Z_][a-zA-Z0-9_]*\}")
 KANJI = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff々〆]")
 # kategorie Intl.PluralRules (cardinal)
@@ -312,7 +313,7 @@ def check_set(code, label, src, tr, forbidden, complete=True):
             w = len(t) if k.startswith("store.") else width(t, code)
             if "max" in s and w > s["max"] and (code, k) not in LONG_OK:
                 bad(k, f"{lab}: za długie {w} > {s['max']}: {t}")
-            if PL_CHARS.search(VAR.sub("", t)) and "uodo" not in t.lower():
+            if (PL_ONLY_CHARS if code == "lt" else PL_CHARS).search(VAR.sub("", t)) and "uodo" not in t.lower() and "wisła" not in t.lower():
                 bad(k, f"{lab}: polskie znaki: {t}")
             for r in forbidden:
                 if r.search(t):

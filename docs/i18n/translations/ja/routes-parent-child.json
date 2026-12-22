@@ -105,6 +105,11 @@
  "parent_tasks_assign.submit_button": {
   "text": "ミッションを出す"
  },
+ "parent_tasks_assign.already_has_note": {
+  "plural": {
+   "other": "{names}には、このミッションをすでに出しています。変更するときは、出しているミッションの「{button}」をタップしてください。このまま出すと、同じミッションがもう1つ増えます。"
+  }
+ },
  "child_themes.title": {
   "text": "アプリの見た目",
   "kana": "アプリの みため"
@@ -1491,6 +1496,14 @@
   "text": "フレームは「ショップ」でゲットできるよ。",
   "kana": "フレームは 「ショップ」で ゲットできるよ。"
  },
+ "child_profile.notebook_title": {
+  "text": "自由帳",
+  "kana": "じゆうちょう"
+ },
+ "child_profile.notebook_hint": {
+  "text": "シールを好きなところにはろう",
+  "kana": "シールを すきな ところに はろう"
+ },
  "child_album.new_badge": {
   "text": "NEW"
  },
@@ -1571,5 +1584,157 @@
  "child_album.cover_hint": {
   "text": "おしてひらこう",
   "kana": "おして ひらこう"
+ },
+ "child_notebook.title": {
+  "text": "自由帳",
+  "kana": "じゆうちょう"
+ },
+ "child_notebook.add_sticker": {
+  "text": "シールをはる",
+  "kana": "シールを はる"
+ },
+ "child_notebook.paper": {
+  "text": "紙をえらぶ",
+  "kana": "かみを えらぶ"
+ },
+ "child_notebook.add_page": {
+  "text": "ページをふやす",
+  "kana": "ページを ふやす"
+ },
+ "child_notebook.page_full": {
+  "text": "このページはもういっぱいだよ",
+  "kana": "この ページは もう いっぱいだよ"
+ },
+ "child_notebook.notebook_full": {
+  "text": "自由帳はもういっぱいだよ",
+  "kana": "じゆうちょうは もう いっぱいだよ"
+ },
+ "child_notebook.hint": {
+  "text": "シールは指で動かせるよ。2本の指で、回したり大きさを変えたりできるよ。",
+  "kana": "シールは ゆびで うごかせるよ。2ほんの ゆびで、まわしたり おおきさを かえたり できるよ。"
+ },
+ "child_notebook.empty_page": {
+  "text": "からっぽのページ。シールをはろう！",
+  "kana": "からっぽの ページ。シールを はろう！"
+ },
+ "child_notebook.sticker_aria": {
+  "text": "シール：{name}",
+  "kana": "シール：{name}"
+ },
+ "child_notebook.page_region_aria": {
+  "text": "自由帳の{page}ページ",
+  "kana": "じゆうちょうの {page}ページ"
+ },
+ "child_notebook.pager_aria": {
+  "text": "自由帳のページ",
+  "kana": "じゆうちょうの ページ"
+ },
+ "child_notebook.edit_aria": {
+  "text": "シールの場所・向き・大きさ",
+  "kana": "シールの ばしょ・むき・おおきさ"
+ },
+ "child_notebook.move_left": {
+  "text": "左に動かす",
+  "kana": "ひだりに うごかす"
+ },
+ "child_notebook.move_right": {
+  "text": "右に動かす",
+  "kana": "みぎに うごかす"
+ },
+ "child_notebook.move_up": {
+  "text": "上に動かす",
+  "kana": "うえに うごかす"
+ },
+ "child_notebook.move_down": {
+  "text": "下に動かす",
+  "kana": "したに うごかす"
+ },
+ "child_notebook.smaller": {
+  "text": "小さくする",
+  "kana": "ちいさく する"
+ },
+ "child_notebook.bigger": {
+  "text": "大きくする",
+  "kana": "おおきく する"
+ },
+ "child_notebook.rotate_left": {
+  "text": "左に回す",
+  "kana": "ひだりに まわす"
+ },
+ "child_notebook.rotate_right": {
+  "text": "右に回す",
+  "kana": "みぎに まわす"
+ },
+ "child_notebook.remove": {
+  "text": "はがす",
+  "kana": "はがす"
+ },
+ "child_notebook.done": {
+  "text": "これでOK",
+  "kana": "これで OK"
+ },
+ "child_notebook.picker_title": {
+  "text": "シールを選ぼう",
+  "kana": "シールを えらぼう"
+ },
+ "child_notebook.picker_hint": {
+  "text": "シールはシール帳に残るから、何回でもはれるよ。",
+  "kana": "シールは シールちょうに のこるから、なんかいでも はれるよ。"
+ },
+ "child_notebook.picker_empty": {
+  "text": "まだシールがないよ。ミッションをクリアするともらえるよ！",
+  "kana": "まだ シールが ないよ。ミッションを クリアすると もらえるよ！"
+ },
+ "child_notebook.paper_hint": {
+  "text": "このページの紙が変わるよ。",
+  "kana": "この ページの かみが かわるよ。"
+ },
+ "child_notebook.paper_pattern": {
+  "text": "模様",
+  "kana": "もよう"
+ },
+ "child_notebook.paper_color": {
+  "text": "色",
+  "kana": "いろ"
+ },
+ "child_notebook.pattern_lines": {
+  "text": "横線",
+  "kana": "よこせん"
+ },
+ "child_notebook.pattern_grid": {
+  "text": "マス目",
+  "kana": "マスめ"
+ },
+ "child_notebook.pattern_dots": {
+  "text": "ドット",
+  "kana": "ドット"
+ },
+ "child_notebook.pattern_plain": {
+  "text": "無地",
+  "kana": "むじ"
+ },
+ "child_notebook.color_theme": {
+  "text": "テーマ色",
+  "kana": "テーマいろ"
+ },
+ "child_notebook.color_cream": {
+  "text": "クリーム",
+  "kana": "クリーム"
+ },
+ "child_notebook.color_pink": {
+  "text": "ピンク",
+  "kana": "ピンク"
+ },
+ "child_notebook.color_mint": {
+  "text": "ミント",
+  "kana": "ミント"
+ },
+ "child_notebook.color_sky": {
+  "text": "水色",
+  "kana": "みずいろ"
+ },
+ "child_notebook.color_lilac": {
+  "text": "ラベンダー",
+  "kana": "ラベンダー"
  }
 }

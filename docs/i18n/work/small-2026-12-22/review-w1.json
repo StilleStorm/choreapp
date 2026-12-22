@@ -1,0 +1,672 @@
+{
+ "en": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "change",
+   "proposed": "Empty page. Stick something here!",
+   "reason": "“Stick something on!” lacks an object and sounds unfinished."
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "ok"
+  },
+  "child_notebook.bigger": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "proposed": {
+    "one": "{names} already has this mission. You can change it with “{button}” on the mission page. If you assign it anyway, they’ll get it twice.",
+    "other": "{names} already have this mission. You can change it with “{button}” on the mission page. If you assign it anyway, they’ll each get it twice."
+   },
+   "reason": "Matches the form’s submit button (“Assign”); “send” is not the action the parent sees; “twice” is more natural. “mission page” rather than “mission’s page”."
+  }
+ },
+ "de": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "ok"
+  },
+  "child_notebook.bigger": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "change",
+   "proposed": "Hier änderst du das Papier dieser Seite.",
+   "reason": "„Das Papier ändert sich auf dieser Seite“ klingt übersetzt; direkte du-Ansprache ist natürlicher."
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "proposed": {
+    "one": "{names} hat diese Mission schon. Ändern kannst du sie mit „{button}“ auf der Seite der Mission. Wenn du sie trotzdem zuweist, bekommt das Kind sie doppelt.",
+    "other": "{names} haben diese Mission schon. Ändern kannst du sie mit „{button}“ auf der Seite der Mission. Wenn du sie trotzdem zuweist, bekommen die Kinder sie doppelt."
+   },
+   "reason": "Button heißt „Zuweisen“, nicht „Senden“; „doppelt“ natürlicher als „ein zweites Mal“."
+  }
+ },
+ "uk": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "proposed": "Зменшити",
+   "reason": "Button aria-label: verb (like the other buttons) instead of the adjective «Менша»."
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "proposed": "Збільшити",
+   "reason": "Button aria-label: verb instead of the adjective «Більша»."
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "change",
+   "proposed": "Тема",
+   "reason": "«Як тема» sounds like a calque; plain «Тема» (glossary theme) is clear on a colour tile."
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "proposed": {
+    "one": "{names} вже має цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, дитина отримає її двічі.",
+    "few": "{names} вже мають цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, діти отримають її двічі.",
+    "many": "{names} вже мають цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, діти отримають її двічі.",
+    "other": "{names} вже мають цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, діти отримають її двічі."
+   },
+   "reason": "Кнопка форми — «Доручити», не «Надіслати»; «все одно» передає, що це дозволено."
+  }
+ },
+ "es": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "ok"
+  },
+  "child_notebook.bigger": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "change",
+   "proposed": "Cambia el papel de esta página.",
+   "reason": "“El papel cambia en esta página” suena traducido; más natural como instrucción."
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "proposed": {
+    "one": "{names} ya tiene esta misión. Puedes cambiarla con “{button}” en la página de la misión. Si la asignas de todos modos, la recibirá dos veces.",
+    "many": "{names} ya tienen esta misión. Puedes cambiarla con “{button}” en la página de la misión. Si la asignas de todos modos, la recibirán dos veces.",
+    "other": "{names} ya tienen esta misión. Puedes cambiarla con “{button}” en la página de la misión. Si la asignas de todos modos, la recibirán dos veces."
+   },
+   "reason": "El botón del formulario es “Asignar”, no “Enviar”; “de todos modos” aclara que se permite."
+  }
+ },
+ "fr": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "change",
+   "proposed": "Fais glisser les autocollants avec le doigt. Avec deux doigts, tu peux les tourner et changer leur taille.",
+   "reason": "« avec ton doigt » calque le possessif ; en français « avec le doigt »."
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "ok"
+  },
+  "child_notebook.bigger": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "change",
+   "proposed": "Change le papier de cette page.",
+   "reason": "« Le papier change sur cette page » sonne traduit ; consigne directe plus naturelle."
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "proposed": {
+    "one": "{names} a déjà cette mission. Vous pouvez la modifier avec « {button} » sur la page de la mission. Si vous l’attribuez quand même, l’enfant la recevra deux fois.",
+    "many": "{names} ont déjà cette mission. Vous pouvez la modifier avec « {button} » sur la page de la mission. Si vous l’attribuez quand même, les enfants la recevront deux fois.",
+    "other": "{names} ont déjà cette mission. Vous pouvez la modifier avec « {button} » sur la page de la mission. Si vous l’attribuez quand même, les enfants la recevront deux fois."
+   },
+   "reason": "Le bouton du formulaire est « Attribuer », pas « Envoyer » ; « quand même » indique que c’est permis."
+  }
+ }
+}
