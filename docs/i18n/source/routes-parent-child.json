@@ -285,9 +285,9 @@
  },
  "parent_tasks_assign.already_has_note": {
   "plural": {
-   "one": "{names} już ma to zadanie. Zmienisz je przez „{button}” przy zleceniu, a jeśli wyślesz, dostanie je jeszcze raz.",
-   "few": "{names} już mają to zadanie. Zmienisz je przez „{button}” przy zleceniu, a jeśli wyślesz, dostaną je jeszcze raz.",
-   "many": "{names} już mają to zadanie. Zmienisz je przez „{button}” przy zleceniu, a jeśli wyślesz, dostaną je jeszcze raz."
+   "one": "{names} już ma to zadanie. Zmienisz je przez „{button}” przy zleceniu, a jeśli i tak zlecisz, dostanie je jeszcze raz.",
+   "few": "{names} już mają to zadanie. Zmienisz je przez „{button}” przy zleceniu, a jeśli i tak zlecisz, dostaną je jeszcze raz.",
+   "many": "{names} już mają to zadanie. Zmienisz je przez „{button}” przy zleceniu, a jeśli i tak zlecisz, dostaną je jeszcze raz."
   },
   "vars": {
    "count": "liczba wymienionych dzieci (nie jest wypisywana; wybiera formę: jedno dziecko albo kilkoro)",
@@ -298,7 +298,7 @@
   "where": "Formularz zlecania zadania z szablonu, łagodna ramka informacyjna pod wyborem dzieci; pojawia się, gdy rodzic zaznaczy dziecko, które już ma to zadanie (trwająca seria albo zlecenie na dziś lub później). Nie blokuje wysłania",
   "where_en": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
   "file": "apps/mobile/src/lib/templates.ts:71; apps/mobile/src/lib/components/TaskForm.svelte:115",
-  "note": "Rodzic klika „Zleć” drugi raz, żeby dodać kolejne dziecko; wysłanie z zaznaczonym dzieckiem da mu zadanie drugi raz. Cudzysłów wokół {button} według zwyczaju języka; {button} musi brzmieć jak przycisk na ekranie szablonu"
+  "note": "Rodzic klika „Zleć” drugi raz, żeby dodać kolejne dziecko; zlecenie (przycisk „Zleć” = parent_tasks_assign.submit_button) z zaznaczonym dzieckiem da mu zadanie drugi raz. Cudzysłów wokół {button} według zwyczaju języka; {button} musi brzmieć jak przycisk na ekranie szablonu"
  },
  "child_themes.title": {
   "pl": "Wygląd aplikacji",
