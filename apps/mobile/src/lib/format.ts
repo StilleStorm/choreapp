@@ -87,6 +87,11 @@ export function dayMonth(date: LocalDate): string {
   return formatDate({ timeZone: 'UTC', day: 'numeric', month: 'long' }, utc(date));
 }
 
+/** "24 lis" – short month, for tight badges. */
+export function dayMonthShort(date: LocalDate): string {
+  return formatDate({ timeZone: 'UTC', day: 'numeric', month: 'short' }, utc(date));
+}
+
 /** "Wtorek, 24 listopada" */
 export function longDate(date: LocalDate): string {
   return capitalize(formatDate({ timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long' }, utc(date)));

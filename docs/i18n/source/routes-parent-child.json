@@ -799,7 +799,7 @@
  "parent_today.paused_badge": {
   "pl": "Pauza do {date}",
   "vars": {
-   "date": "ostatni dzień pauzy (dzień i miesiąc, lib/format dayMonth)"
+   "date": "ostatni dzień pauzy, dzień i skrócony miesiąc (np. „28 gru”, „28 dic”, „12月28日”; lib/format dayMonthShort)"
   },
   "who": "parent",
   "where": "Ekran Dziś, plakietka z księżycem obok imienia dziecka, gdy dziecko ma dziś pauzę (choroba, wyjazd)",

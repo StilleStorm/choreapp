@@ -9,7 +9,7 @@
   import Sheet from '#lib/components/Sheet.svelte';
   import StateBadge, { shownState } from '#lib/components/StateBadge.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
-  import { clockTime, dayMonth, longDate, relativeDay } from '#lib/format.js';
+  import { clockTime, dayMonthShort, longDate, relativeDay } from '#lib/format.js';
   import { intlTag, t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pauseOn } from '#lib/pause.js';
@@ -276,7 +276,7 @@
         <div class="child-head">
           <Avatar name={child.name} url={child.avatarUrl} frameUrl={child.frameUrl} size={32} />
           <h2>{child.name}</h2>
-          {#if paused}<span class="badge accent pause-badge"><Icon name="moon" size={12} /> {t('parent_today.paused_badge', { date: dayMonth(paused.endDate) })}</span>{/if}
+          {#if paused}<span class="badge accent pause-badge"><Icon name="moon" size={12} /> {t('parent_today.paused_badge', { date: dayMonthShort(paused.endDate) })}</span>{/if}
           <span class="spacer"></span>
           {#if todays.length > 0}<span class="muted small">{t('parent_today.child_done_count', { done, total: todays.length })}</span>{/if}
         </div>
