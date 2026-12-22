@@ -22,8 +22,9 @@ import pt from '@choreapp/i18n/generated/server/pt.json';
 import sk from '@choreapp/i18n/generated/server/sk.json';
 import sv from '@choreapp/i18n/generated/server/sv.json';
 import uk from '@choreapp/i18n/generated/server/uk.json';
+import vi from '@choreapp/i18n/generated/server/vi.json';
 
-const DICTS: Record<string, Dict> = { cs, da, de, en, es, fi, fr, it, ja, lt, nb, nl, pl, pt, sk, sv, uk };
+const DICTS: Record<string, Dict> = { cs, da, de, en, es, fi, fr, it, ja, lt, nb, nl, pl, pt, sk, sv, uk, vi };
 
 export type ServerKey = keyof ServerMessages;
 /** `{app_name}` is filled from the dictionary itself, so callers never pass it. */

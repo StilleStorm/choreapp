@@ -3,7 +3,7 @@
 Usage:
   [EMAIL_LANG=<code>] python3 -I scripts/tester-email.py <version> <notes.txt> <to> [bcc ...]
 
-EMAIL_LANG: app language code (pl, en, de, uk, es, fr, cs, sk, lt, nb, sv, da, fi, it, pt, nl, ja);
+EMAIL_LANG: app language code (pl, en, de, uk, es, fr, cs, sk, lt, nb, sv, da, fi, it, pt, nl, ja, vi);
 default pl. Site sign-ups carry the same code in the `locale:` line of the TESTER-SIGNUP block
 (old sign-ups: `no`, `dk`; these are mapped, anything unknown gets English). Send one message per language, with
 that language's testers in BCC and a notes file written in that language.
@@ -26,7 +26,7 @@ FROM = "hello@stillestormstudio.com"
 KIDS_APK = "https://github.com/StilleStorm/choreapp/releases/download/v{v}/choreapp-{v}.apk"
 ICON = os.environ.get("EMAIL_ICON_URL", "https://choreapp-api.stillestormstudio.workers.dev/builtin/brand/icon-128.png")
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-LANGS = "pl en de uk es fr cs sk lt nb sv da fi it pt nl ja".split()
+LANGS = "pl en de uk es fr cs sk lt nb sv da fi it pt nl ja vi".split()
 # The sign-up form's `locale:` line can be passed as it is: old site codes are mapped, and a
 # missing or unknown value ("-", anything else) falls back to English, the site's default.
 ALIASES = {"no": "nb", "dk": "da"}

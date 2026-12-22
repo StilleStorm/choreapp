@@ -54,7 +54,7 @@ describe('catalogue names: seed', () => {
   it('stores one row per language (plus Japanese kana), none for Polish, idempotently', async () => {
     await run(namesSeed()); // the seed is re-run on every deploy
     const { results } = await env.DB.prepare('SELECT locale, part, length(names) AS size FROM catalog_i18n ORDER BY locale').all<any>();
-    expect(results.map((r) => r.locale)).toEqual(['cs', 'da', 'de', 'en', 'es', 'fi', 'fr', 'it', 'ja', 'ja-kana', 'lt', 'nb', 'nl', 'pt', 'sk', 'sv', 'uk']);
+    expect(results.map((r) => r.locale)).toEqual(['cs', 'da', 'de', 'en', 'es', 'fi', 'fr', 'it', 'ja', 'ja-kana', 'lt', 'nb', 'nl', 'pt', 'sk', 'sv', 'uk', 'vi']);
     for (const r of results) expect(r.part).toBe(0);
     const row = await env.DB.prepare("SELECT names FROM catalog_i18n WHERE locale = 'de'").first<{ names: string }>();
     expect(JSON.parse(row!.names)).toEqual(DE);

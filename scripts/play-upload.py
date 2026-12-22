@@ -51,6 +51,7 @@ PLAY_LOCALES = {
     "pt": ["pt-PT", "pt-BR"],
     "nl": ["nl-NL"],
     "ja": ["ja-JP"],
+    "vi": ["vi"],
 }
 LIMITS = {"title": 30, "shortDescription": 80, "fullDescription": 4000}
 NOTES_MAX = 500
