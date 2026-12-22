@@ -125,8 +125,7 @@
    "text": "Cancel time off"
   },
   "parent_kid.pause_cancel_hint": {
-   "text": "Missions on those days will come back. Anything you deleted by hand earlier stays deleted.",
-   "note": "„Dni usunięte wcześniej ręcznie” oddane ogólnie („anything you deleted by hand earlier”) – obejmuje usunięte dni i pojedyncze misje; do potwierdzenia, co dokładnie usuwa rodzic."
+   "text": "Missions on those days will come back, except any you deleted by hand earlier."
   },
   "parent_kid.toast_pause_saved": {
    "text": "Time off saved."
@@ -149,8 +148,11 @@
   "child_today.paused_title": {
    "text": "Day off!"
   },
-  "child_today.paused_body": {
-   "text": "You’re resting today. Your missions are back {day}."
+  "child_today.paused_body_tomorrow": {
+   "text": "You’re resting today. Your missions are back tomorrow."
+  },
+  "child_today.paused_body_date": {
+   "text": "You’re resting today. Your missions are back on {date}."
   },
   "child_notebook.undo_button": {
    "text": "Undo"
@@ -287,7 +289,7 @@
    "text": "Pause absagen"
   },
   "parent_kid.pause_cancel_hint": {
-   "text": "Die Missionen an diesen Tagen kommen zurück. Was du vorher selbst gelöscht hast, bleibt gelöscht."
+   "text": "Die Missionen an diesen Tagen kommen zurück, außer denen, die du vorher selbst gelöscht hast."
   },
   "parent_kid.toast_pause_saved": {
    "text": "Pause gespeichert."
@@ -310,9 +312,11 @@
   "child_today.paused_title": {
    "text": "Frei!"
   },
-  "child_today.paused_body": {
-   "text": "Heute ruhst du dich aus. Ab {day} gibt’s wieder Missionen.",
-   "note": "„Ab {day}” pasuje do „morgen” i do daty („ab 5. Januar”)."
+  "child_today.paused_body_tomorrow": {
+   "text": "Heute ruhst du dich aus. Ab morgen gibt’s wieder Missionen."
+  },
+  "child_today.paused_body_date": {
+   "text": "Heute ruhst du dich aus. Ab {date} gibt’s wieder Missionen."
   },
   "child_notebook.undo_button": {
    "text": "Rückgängig"
@@ -455,7 +459,7 @@
    "text": "Скасувати паузу"
   },
   "parent_kid.pause_cancel_hint": {
-   "text": "Місії цих днів повернуться. Те, що ви раніше видалили вручну, залишиться видаленим."
+   "text": "Місії цих днів повернуться, крім тих, які ви раніше видалили вручну."
   },
   "parent_kid.toast_pause_saved": {
    "text": "Паузу збережено."
@@ -478,8 +482,11 @@
   "child_today.paused_title": {
    "text": "Вільний день!"
   },
-  "child_today.paused_body": {
-   "text": "Сьогодні ти відпочиваєш. Місії повернуться {day}."
+  "child_today.paused_body_tomorrow": {
+   "text": "Сьогодні ти відпочиваєш. Місії повернуться завтра."
+  },
+  "child_today.paused_body_date": {
+   "text": "Сьогодні ти відпочиваєш. Місії повернуться {date}."
   },
   "child_notebook.undo_button": {
    "text": "Скасувати"
@@ -619,7 +626,7 @@
    "text": "Cancelar pausa"
   },
   "parent_kid.pause_cancel_hint": {
-   "text": "Las misiones de esos días vuelven. Lo que borraste a mano antes sigue borrado."
+   "text": "Las misiones de esos días vuelven, salvo las que borraste a mano antes."
   },
   "parent_kid.toast_pause_saved": {
    "text": "Pausa guardada."
@@ -642,9 +649,11 @@
   "child_today.paused_title": {
    "text": "¡Día libre!"
   },
-  "child_today.paused_body": {
-   "text": "Hoy descansas. Próximas misiones: {day}.",
-   "note": "{day} z relativeDay daje „mañana” albo „5 de enero” (bez „el”), więc „vuelven {day}” nie pasuje do daty; stąd „Próximas misiones: {day}”."
+  "child_today.paused_body_tomorrow": {
+   "text": "Hoy descansas. Tus misiones vuelven mañana."
+  },
+  "child_today.paused_body_date": {
+   "text": "Hoy descansas. Tus misiones vuelven el {date}."
   },
   "child_notebook.undo_button": {
    "text": "Deshacer"
@@ -784,7 +793,7 @@
    "text": "Annuler la pause"
   },
   "parent_kid.pause_cancel_hint": {
-   "text": "Les missions de ces jours-là reviennent. Ce que vous aviez supprimé vous-même reste supprimé."
+   "text": "Les missions de ces jours-là reviennent, sauf celles que vous aviez supprimées vous-même."
   },
   "parent_kid.toast_pause_saved": {
    "text": "Pause enregistrée."
@@ -807,9 +816,12 @@
   "child_today.paused_title": {
    "text": "Repos !"
   },
-  "child_today.paused_body": {
-   "text": "Aujourd’hui, tu te reposes. Retour des missions : {day}.",
-   "note": "{day} daje „demain” albo „5 janvier” (bez „le”), więc „reviennent {day}” nie pasuje do daty; stąd „Retour des missions : {day}”."
+  "child_today.paused_body_tomorrow": {
+   "text": "Aujourd’hui, tu te reposes. Tes missions reviennent demain."
+  },
+  "child_today.paused_body_date": {
+   "text": "Aujourd’hui, tu te reposes. Tes missions reviennent le {date}.",
+   "note": "Intl fr daje „1 janvier”, nie „1er janvier” – „le 1 janvier” 1 dnia miesiąca; do etapu kodu, jeśli razi."
   },
   "child_notebook.undo_button": {
    "text": "Annuler"
@@ -953,7 +965,7 @@
    "text": "Zrušit pauzu"
   },
   "parent_kid.pause_cancel_hint": {
-   "text": "Úkoly z těchto dnů se vrátí. Co bylo dříve ručně smazáno, zůstane smazané."
+   "text": "Úkoly z těchto dnů se vrátí, kromě těch, které byly dříve ručně smazány."
   },
   "parent_kid.toast_pause_saved": {
    "text": "Pauza uložena."
@@ -976,8 +988,11 @@
   "child_today.paused_title": {
    "text": "Volno!"
   },
-  "child_today.paused_body": {
-   "text": "Dnes odpočíváš. Mise se vrátí {day}."
+  "child_today.paused_body_tomorrow": {
+   "text": "Dnes odpočíváš. Mise se vrátí zítra."
+  },
+  "child_today.paused_body_date": {
+   "text": "Dnes odpočíváš. Mise se vrátí {date}."
   },
   "child_notebook.undo_button": {
    "text": "Zpět"
@@ -1121,7 +1136,7 @@
    "text": "Zrušiť pauzu"
   },
   "parent_kid.pause_cancel_hint": {
-   "text": "Úlohy z týchto dní sa vrátia. Čo ste predtým ručne odstránili, zostane odstránené."
+   "text": "Úlohy z týchto dní sa vrátia, okrem tých, ktoré ste predtým ručne odstránili."
   },
   "parent_kid.toast_pause_saved": {
    "text": "Pauza je uložená."
@@ -1144,8 +1159,11 @@
   "child_today.paused_title": {
    "text": "Voľno!"
   },
-  "child_today.paused_body": {
-   "text": "Dnes oddychuješ. Úlohy sa vrátia {day}."
+  "child_today.paused_body_tomorrow": {
+   "text": "Dnes oddychuješ. Úlohy sa vrátia zajtra."
+  },
+  "child_today.paused_body_date": {
+   "text": "Dnes oddychuješ. Úlohy sa vrátia {date}."
   },
   "child_notebook.undo_button": {
    "text": "Späť"
@@ -1289,7 +1307,7 @@
    "text": "Atšaukti pertrauką"
   },
   "parent_kid.pause_cancel_hint": {
-   "text": "Šių dienų užduotys grįš. Tai, ką anksčiau ištrynėte rankiniu būdu, liks ištrinta."
+   "text": "Šių dienų užduotys grįš, išskyrus tas, kurias anksčiau ištrynėte rankiniu būdu."
   },
   "parent_kid.toast_pause_saved": {
    "text": "Pertrauka išsaugota."
@@ -1312,8 +1330,11 @@
   "child_today.paused_title": {
    "text": "Laisva diena!"
   },
-  "child_today.paused_body": {
-   "text": "Šiandien ilsiesi. Užduotys grįš {day}."
+  "child_today.paused_body_tomorrow": {
+   "text": "Šiandien ilsiesi. Užduotys grįš rytoj."
+  },
+  "child_today.paused_body_date": {
+   "text": "Šiandien ilsiesi. Užduotys grįš {date}."
   },
   "child_notebook.undo_button": {
    "text": "Atšaukti"

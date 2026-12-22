@@ -1,0 +1,480 @@
+{
+ "en": {
+  "parent_today.toast_approved_all": {
+   "verdict": "accept_reviewer",
+   "final": {
+    "one": "1 mission approved.",
+    "other": "{count} missions approved."
+   },
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_sheet_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Missions on those days will disappear, and the streak won’t break. Missions already done or sent in aren’t affected, and points don’t change.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Rub your finger over the parts you want to erase.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "de": {
+  "parent_today.toast_approved_all": {
+   "verdict": "accept_reviewer",
+   "final": {
+    "one": "1 Mission bestätigt.",
+    "other": "{count} Missionen bestätigt."
+   },
+   "reason": "Sens zgodny z pl."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Wisch mit dem Finger über das, was weg soll.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "uk": {
+  "child_week.paused_day": {
+   "verdict": "accept_reviewer",
+   "final": "Пауза — відпочивай!",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_today.praise_placeholder": {
+   "verdict": "accept_reviewer",
+   "final": "Наприклад: супер, дякую!",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_sheet_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Місії на ці дні зникнуть, а серія не перерветься. Уже виконані й надіслані на перевірку місії залишаться, а бали не зміняться.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_from_label": {
+   "verdict": "accept_reviewer",
+   "final": "Перший день",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_to_label": {
+   "verdict": "accept_reviewer",
+   "final": "Останній день",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_cancel_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Місії на ці дні повернуться, крім тих, які ви раніше видалили вручну.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Потри пальцем там, де хочеш стерти.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "es": {
+  "parent_today.toast_approved_all": {
+   "verdict": "accept_reviewer",
+   "final": {
+    "one": "1 misión aprobada.",
+    "many": "{count} misiones aprobadas.",
+    "other": "{count} misiones aprobadas."
+   },
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_today.paused_badge": {
+   "verdict": "accept_reviewer",
+   "final": "Hasta el {date}",
+   "reason": "Sens „do {date}” zachowany, pauzę pokazuje ikona księżyca; z „pauzą” przekracza max 18."
+  },
+  "parent_kid.pause_sheet_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Las misiones de esos días desaparecen y la racha no se rompe. Lo que ya está hecho o enviado se mantiene y los puntos no cambian.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_cancel_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Las misiones de esos días vuelven, salvo las que ya hayas borrado a mano.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Pasa el dedo por donde quieras borrar.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "fr": {
+  "parent_today.paused_badge": {
+   "verdict": "accept_reviewer",
+   "final": "Jusqu’au {date}",
+   "reason": "Sens „do {date}” zachowany, pauzę pokazuje ikona księżyca; z „pauzą” przekracza max 18."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Passe ton doigt là où tu veux effacer.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "cs": {
+  "parent_today.praise_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Děti ji uvidí v oznámení a u úkolu.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Nemoc nebo výlet? Na ty dny úkoly zmizí a série počká.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_reason_trip": {
+   "verdict": "accept_reviewer",
+   "final": "Výlet",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_sheet_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Úkoly z těchto dnů zmizí a série se nepřeruší. Splněné a odeslané úkoly zůstanou, body se nezmění.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.err_pause_dates": {
+   "verdict": "accept_reviewer",
+   "final": "Vyberte dítě a termín. Konec nemůže být před začátkem.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_cancel_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Úkoly z těchto dnů se vrátí, kromě těch, které byly dříve ručně smazány.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_today.paused_body_tomorrow": {
+   "verdict": "fix",
+   "final": "Dnes odpočíváš. Úkoly se vrátí zítra.",
+   "reason": "Glosariusz: zadanie = úkol (nie „mise”); tak też w pozostałych tekstach dziecka."
+  },
+  "child_today.paused_body_date": {
+   "verdict": "fix",
+   "final": "Dnes odpočíváš. Úkoly se vrátí {date}.",
+   "reason": "Glosariusz: zadanie = úkol (nie „mise”)."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Přejeď prstem tam, kde chceš kresbu vygumovat.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "sk": {
+  "parent_today.praise_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Deti ju uvidia v upozornení a pri úlohe.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Choroba alebo výlet? Na tie dni úlohy zmiznú a séria počká.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_reason_trip": {
+   "verdict": "accept_reviewer",
+   "final": "Výlet",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_sheet_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Úlohy z týchto dní zmiznú a séria sa nepreruší. Splnené a odoslané úlohy zostanú, body sa nezmenia.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_cancel_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Úlohy z týchto dní sa vrátia, okrem tých, ktoré ste predtým ručne odstránili.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Prejdi prstom tam, kde chceš kresbu zotrieť.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "lt": {
+  "parent_today.paused_badge": {
+   "verdict": "accept_reviewer",
+   "final": "Ilsisi iki {date}",
+   "reason": "Sens „do {date}” zachowany, pauzę pokazuje ikona księżyca; z „pauzą” przekracza max 18."
+  },
+  "parent_notebook.title": {
+   "verdict": "keep_translator",
+   "final": "Lipdukų knygelė: {name}",
+   "reason": "Tytuł może mieć do 30 znaków; „lipdukų knygelė” to termin glosariusza, propozycja go skraca."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Braukyk pirštu ten, kur nori ištrinti piešinį.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "nb": {
+  "parent_today.approve_all_late_note": {
+   "verdict": "accept_reviewer",
+   "final": {
+    "one": "1 oppdrag ble sendt inn for sent – sjekk det separat.",
+    "other": "{count} oppdrag ble sendt inn for sent – sjekk dem hver for seg."
+   },
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_today.approve_all_summary": {
+   "verdict": "accept_reviewer",
+   "final": {
+    "one": "Du godkjenner 1 oppdrag. Barnet får poeng og klistremerker som vanlig.",
+    "other": "Du godkjenner {count} oppdrag. Barna får poeng og klistremerker som vanlig."
+   },
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Syk eller på reise? De dagene forsvinner oppdragene, og rekken står på vent.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_sheet_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Oppdragene på disse dagene forsvinner, og rekken blir ikke brutt. Oppdrag som er gjort eller sendt inn, blir værende, og poengene endres ikke.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_cancel_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Oppdragene på disse dagene kommer tilbake, bortsett fra dem du selv har slettet tidligere.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_notebook.read_only_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Her kan du bare se på sidene. Kun barnet kan endre dem.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_today.paused_body_tomorrow": {
+   "verdict": "accept_reviewer",
+   "final": "I dag kan du slappe av. Oppdragene kommer tilbake i morgen.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_today.paused_body_date": {
+   "verdict": "accept_reviewer",
+   "final": "I dag kan du slappe av. Oppdragene kommer tilbake den {date}.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "sv": {
+  "child_week.paused_day": {
+   "verdict": "accept_reviewer",
+   "final": "Paus – du får vila!",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_today.approve_all_summary": {
+   "verdict": "accept_reviewer",
+   "final": {
+    "one": "Du godkänner 1 uppdrag. Barnet får poäng och klistermärken som vanligt.",
+    "other": "Du godkänner {count} uppdrag. Barnen får poäng och klistermärken som vanligt."
+   },
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Sjuk eller på resa? De dagarna försvinner uppdragen och sviten står still.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_sheet_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Uppdragen under de här dagarna försvinner och sviten bryts inte. Uppdrag som redan är gjorda eller inskickade ligger kvar, och poängen ändras inte.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_cancel_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Uppdragen under de här dagarna kommer tillbaka, utom dem som du själv har tagit bort tidigare.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_notebook.read_only_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Här kan du bara titta. Endast barnet kan ändra sidorna.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_today.paused_body_tomorrow": {
+   "verdict": "accept_reviewer",
+   "final": "I dag får du vila. Uppdragen kommer tillbaka i morgon.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_today.paused_body_date": {
+   "verdict": "accept_reviewer",
+   "final": "I dag får du vila. Uppdragen kommer tillbaka den {date}.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "da": {
+  "parent_today.approve_all_summary": {
+   "verdict": "accept_reviewer",
+   "final": {
+    "one": "Du godkender 1 udfordring. Barnet får point og klistermærker som sædvanlig.",
+    "other": "Du godkender {count} udfordringer. Børnene får point og klistermærker som sædvanlig."
+   },
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Syg eller ude at rejse? Så forsvinder udfordringerne de dage, og serien holder pause.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_sheet_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Udfordringerne på de dage forsvinder, og serien bliver ikke brudt. Udfordringer der allerede er klaret eller sendt, bliver stående, og pointene ændres ikke.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_end_now_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Udfordringerne kommer tilbage fra i dag. Pausedage der er gået, ændres ikke.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_cancel_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Udfordringerne på de dage kommer tilbage, undtagen dem du selv har slettet tidligere.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_notebook.read_only_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Her kan du bare kigge. Kun barnet kan ændre siderne.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Træk fingeren hen over det du vil viske ud.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "fi": {
+  "parent_today.approve_all_summary": {
+   "verdict": "accept_reviewer",
+   "final": {
+    "one": "Hyväksyt 1 tehtävän. Lapsi saa pisteet ja tarrat tavalliseen tapaan.",
+    "other": "Hyväksyt {count} tehtävää. Lapset saavat pisteet ja tarrat tavalliseen tapaan."
+   },
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Sairaana tai matkalla? Niinä päivinä tehtäviä ei ole eikä putki katkea.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_sheet_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Näiden päivien tehtävät poistuvat eikä putki katkea. Tehdyt ja ilmoitetut tehtävät säilyvät eivätkä pisteet muutu.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_notebook.read_only_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Voit katsoa sivuja, mutta vain lapsi voi muuttaa niitä.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Vedä sormella sen päältä, minkä haluat pyyhkiä pois.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "it": {
+  "child_week.paused_day": {
+   "verdict": "fix",
+   "final": "Pausa: riposati!",
+   "reason": "„Giorno libero!” gubi pauzę i powiela child_week.free_day; scalone: pauza zostaje, naturalny tryb rozkazujący."
+  },
+  "parent_today.approve_all_summary": {
+   "verdict": "accept_reviewer",
+   "final": {
+    "one": "Stai per approvare 1 missione. I bambini ricevono punti e figurine come sempre.",
+    "many": "Stai per approvare {count} di missioni. I bambini ricevono punti e figurine come sempre.",
+    "other": "Stai per approvare {count} missioni. I bambini ricevono punti e figurine come sempre."
+   },
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_today.paused_badge": {
+   "verdict": "accept_reviewer",
+   "final": "Fino al {date}",
+   "reason": "Sens „do {date}” zachowany, pauzę pokazuje ikona księżyca; z „pauzą” przekracza max 18."
+  },
+  "parent_kid.pause_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Malattia o viaggio? In quei giorni le missioni spariscono e la serie non si interrompe.",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "pt": {
+  "parent_today.paused_badge": {
+   "verdict": "keep_translator",
+   "final": "Pausa até {date}",
+   "reason": "pt-PT daje krótką datę „28/12”: „Pausa até 28/12” (15) mieści się i zachowuje „pauzę”."
+  },
+  "parent_kid.pause_sheet_hint": {
+   "verdict": "accept_reviewer",
+   "final": "As missões destes dias desaparecem e a sequência não se perde. As que já foram feitas ou enviadas continuam na lista, e os pontos não mudam.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.pause_cancel_hint": {
+   "verdict": "fix",
+   "final": "As missões destes dias voltam, exceto as que já tinha apagado manualmente.",
+   "reason": "Propozycja gubi „ręcznie” (wyjątek: pojedyncze dni usunięte przez rodzica); „manualmente” zamiast „à mão”."
+  }
+ },
+ "nl": {
+  "parent_today.paused_badge": {
+   "verdict": "keep_translator",
+   "final": "Pauze t/m {date}",
+   "reason": "Data jest teraz krótka: „Pauze t/m 28 dec” mieści się w 18 i zachowuje „pauzę”."
+  },
+  "parent_kid.pause_hint": {
+   "verdict": "accept_reviewer",
+   "final": "Ziek of op reis? Op die dagen verdwijnen de missies en blijft de reeks staan.",
+   "reason": "Sens zgodny z pl."
+  },
+  "parent_kid.err_pause_dates": {
+   "verdict": "accept_reviewer",
+   "final": "Kies een kind en de datums: de einddatum kan niet vóór de begindatum liggen.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_today.paused_body_tomorrow": {
+   "verdict": "accept_reviewer",
+   "final": "Vandaag mag je uitrusten. Morgen zijn de missies er weer.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_today.paused_body_date": {
+   "verdict": "accept_reviewer",
+   "final": "Vandaag mag je uitrusten. Op {date} zijn de missies er weer.",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_notebook.eraser_rub_hint": {
+   "verdict": "keep_translator",
+   "final": "Veeg met je vinger over wat je wilt uitgummen.",
+   "reason": "„weghalen” (usunąć) sugeruje, że znikną też naklejki i napisy; gumka ściera tylko rysunek („uitgummen”)."
+  }
+ },
+ "ja": {
+  "parent_notebook.read_only_hint": {
+   "verdict": "accept_reviewer",
+   "final": "閲覧のみです。ページを変更できるのは子ども本人だけです。",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_notebook.undo_button": {
+   "verdict": "accept_reviewer",
+   "final": "1つもどる",
+   "reason": "Sens zgodny z pl."
+  },
+  "child_notebook.redo_button": {
+   "verdict": "accept_reviewer",
+   "final": "1つすすむ",
+   "reason": "Sens zgodny z pl."
+  }
+ },
+ "vi": {
+  "parent_today.paused_badge": {
+   "verdict": "fix",
+   "final": "Nghỉ đến {date}",
+   "reason": "„Đến {date}” gubi pauzę; „Nghỉ đến 28 thg 12” mieści się w max 18."
+  },
+  "parent_kid.pause_hint": {
+   "verdict": "fix",
+   "final": "Con không khỏe hay đi xa? Những ngày đó sẽ không có nhiệm vụ, chuỗi ngày vẫn được giữ.",
+   "reason": "„cả nhà” (cała rodzina) dodane względem pl; wyjazd może dotyczyć samego dziecka."
+  }
+ }
+}

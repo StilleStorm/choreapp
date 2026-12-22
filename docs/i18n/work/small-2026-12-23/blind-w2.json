@@ -1,0 +1,953 @@
+{
+ "cs": {
+  "k01": {
+   "text": "{title} · {praise}",
+   "who": "child",
+   "max": null,
+   "where": "Push notification body after approval when the parent added praise: the mission title and the parent's praise"
+  },
+  "k02": {
+   "text": "„{praise}“",
+   "who": "child",
+   "max": null,
+   "where": "Child's mission card after approval: the parent's praise in a green strip with a heart"
+  },
+  "k03": {
+   "text": "Pauza – odpočíváš!",
+   "who": "child",
+   "max": 24,
+   "where": "Child's week, a day during a pause (illness, trip) instead of the mission list"
+  },
+  "k04": {
+   "text": "Schválit vše ({count})",
+   "who": "parent",
+   "max": 28,
+   "where": "Today screen, full-width green button above the list of submissions (shown when at least 2 are on time)"
+  },
+  "k05": {
+   "plural": {
+    "one": "1 úkol po termínu zkontrolujte zvlášť.",
+    "few": "{count} úkoly po termínu zkontrolujte zvlášť.",
+    "many": "{count} úkolu po termínu zkontrolujte zvlášť.",
+    "other": "{count} úkolů po termínu zkontrolujte zvlášť."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Today screen under the approve-all button and in its panel, grey text: how many late submissions must be checked one by one"
+  },
+  "k06": {
+   "text": "Schválit vše",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for approving all submissions at once, title"
+  },
+  "k07": {
+   "plural": {
+    "one": "Schvalujete 1 úkol. Body a samolepky dostanou děti jako obvykle.",
+    "few": "Schvalujete {count} úkoly. Body a samolepky dostanou děti jako obvykle.",
+    "many": "Schvalujete {count} úkolu. Body a samolepky dostanou děti jako obvykle.",
+    "other": "Schvalujete {count} úkolů. Body a samolepky dostanou děti jako obvykle."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, first sentence: how many submissions will be approved"
+  },
+  "k08": {
+   "text": "Pochvala (nepovinné)",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, label of a short text field"
+  },
+  "k09": {
+   "text": "např. Super, děkuju!",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, placeholder of the praise field (up to 80 characters of input)"
+  },
+  "k10": {
+   "text": "Děti ji uvidí v oznámení a u úkolu.",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, hint under the praise field"
+  },
+  "k11": {
+   "text": "Schválit ({count})",
+   "who": "parent",
+   "max": 24,
+   "where": "Approve-all panel, full-width green button"
+  },
+  "k12": {
+   "plural": {
+    "one": "Schválen 1 úkol.",
+    "few": "Schváleny {count} úkoly.",
+    "many": "Schváleno {count} úkolu.",
+    "other": "Schváleno {count} úkolů."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Toast after approving all submissions"
+  },
+  "k13": {
+   "text": "Pauza do {date}",
+   "who": "parent",
+   "max": 18,
+   "where": "Today screen, badge with a moon next to the child's name when the child is on a pause today (illness, trip)"
+  },
+  "k14": {
+   "text": "{name}, {date}: pauza",
+   "who": "parent",
+   "max": null,
+   "where": "Week grid, aria-label of a child's day cell during a pause (a moon icon is shown)"
+  },
+  "k15": {
+   "text": "pauza",
+   "who": "parent",
+   "max": 14,
+   "where": "Legend under the week grid, next to the moon icon (only when the week has a pause)"
+  },
+  "k16": {
+   "text": "Notýsek",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen on the parent's side, tile with a book icon that opens the child's notebook preview"
+  },
+  "k17": {
+   "text": "Prohlédnout strany dítěte",
+   "who": "parent",
+   "max": 32,
+   "where": "Notebook tile, grey caption under the title"
+  },
+  "k18": {
+   "text": "Pauza",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen, heading of the card with pauses (illness, trip), with a moon icon"
+  },
+  "k19": {
+   "text": "Nemoc nebo cesta? Na tyto dny úkoly zmizí a série počká.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card, grey text when there is no pause"
+  },
+  "k20": {
+   "text": "Přidat pauzu",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause card, button with a plus"
+  },
+  "k21": {
+   "text": "{from} – {to}",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card and the edit panel: date range of a pause (both days included)"
+  },
+  "k22": {
+   "text": "Nemoc",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "k23": {
+   "text": "Cesta",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "k24": {
+   "text": "Jiné",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "k25": {
+   "text": "Změnit",
+   "who": "parent",
+   "max": 12,
+   "where": "Pause card, small button at a pause (shorten, extend, end)"
+  },
+  "k26": {
+   "text": "Nová pauza",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for adding a pause, title"
+  },
+  "k27": {
+   "text": "Úkoly z těchto dnů zmizí a série se nepřeruší. Splněné a odeslané úkoly zůstanou, body se nezmění.",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, grey text at the top"
+  },
+  "k28": {
+   "text": "Pro koho",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the chips with the children's names (when there are several children)"
+  },
+  "k29": {
+   "text": "Od",
+   "who": "parent",
+   "max": 14,
+   "where": "New-pause panel, label of the date field (first day)"
+  },
+  "k30": {
+   "text": "Do (včetně)",
+   "who": "parent",
+   "max": 18,
+   "where": "New-pause panel, label of the date field (last day, included)"
+  },
+  "k31": {
+   "text": "Důvod (nepovinné)",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the reason chips"
+  },
+  "k32": {
+   "text": "Uložit pauzu",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause panels, full-width main button"
+  },
+  "k33": {
+   "text": "Vyberte dítě a data: konec nemůže být před začátkem.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause panels, validation error"
+  },
+  "k34": {
+   "text": "Změnit pauzu",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for changing a pause, title"
+  },
+  "k35": {
+   "text": "Poslední den pauzy",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, label of the date field"
+  },
+  "k36": {
+   "text": "Ukončit pauzu hned",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that is already on"
+  },
+  "k37": {
+   "text": "Úkoly se vrátí od dneška. Uplynulé dny pauzy zůstanou beze změny.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause is on)"
+  },
+  "k38": {
+   "text": "Zrušit pauzu",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that has not started yet (or starts today)"
+  },
+  "k39": {
+   "text": "Úkoly z těchto dnů se vrátí. Co bylo dříve ručně smazáno, zůstane smazané.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause not started)"
+  },
+  "k40": {
+   "text": "Pauza uložena.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after saving or changing a pause"
+  },
+  "k41": {
+   "text": "Pauza ukončena. Úkoly se vracejí od dneška.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after ending a pause that was on"
+  },
+  "k42": {
+   "text": "Pauza zrušena.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after cancelling a pause that had not started"
+  },
+  "k43": {
+   "text": "Notýsek: {name}",
+   "who": "parent",
+   "max": 24,
+   "where": "Parent's preview of the child's notebook, screen heading with a back arrow"
+  },
+  "k44": {
+   "text": "Jen k prohlížení. Strany může měnit jen dítě.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, grey text above the page"
+  },
+  "k45": {
+   "text": "Notýsek je zatím prázdný.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, empty state (the child has no pages yet)"
+  },
+  "k46": {
+   "text": "Volno!",
+   "who": "child",
+   "max": 16,
+   "where": "Child's Today screen on a pause day (illness, trip): big title in a card with a party icon"
+  },
+  "k47": {
+   "text": "Dnes odpočíváš. Mise se vrátí {day}.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "k48": {
+   "text": "Zpět",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page (arrow and text): undoes the last change of the page (a line, rubbing out, a sticker, stamp, text, paper)"
+  },
+  "k49": {
+   "text": "Znovu",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page, next to Undo: brings back the change just undone"
+  },
+  "k50": {
+   "text": "Přejeď prstem a guma kresbu vygumuje.",
+   "who": "child",
+   "max": null,
+   "where": "Notebook, eraser on: grey text under the page. The eraser rubs out the drawing only where the finger moves (stickers, stamps and texts stay)"
+  }
+ },
+ "sk": {
+  "k01": {
+   "text": "{title} · {praise}",
+   "who": "child",
+   "max": null,
+   "where": "Push notification body after approval when the parent added praise: the mission title and the parent's praise"
+  },
+  "k02": {
+   "text": "„{praise}“",
+   "who": "child",
+   "max": null,
+   "where": "Child's mission card after approval: the parent's praise in a green strip with a heart"
+  },
+  "k03": {
+   "text": "Pauza – oddychuješ!",
+   "who": "child",
+   "max": 24,
+   "where": "Child's week, a day during a pause (illness, trip) instead of the mission list"
+  },
+  "k04": {
+   "text": "Schváliť všetky ({count})",
+   "who": "parent",
+   "max": 28,
+   "where": "Today screen, full-width green button above the list of submissions (shown when at least 2 are on time)"
+  },
+  "k05": {
+   "plural": {
+    "one": "1 úlohu po termíne skontrolujte zvlášť.",
+    "few": "{count} úlohy po termíne skontrolujte zvlášť.",
+    "many": "{count} úlohy po termíne skontrolujte zvlášť.",
+    "other": "{count} úloh po termíne skontrolujte zvlášť."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Today screen under the approve-all button and in its panel, grey text: how many late submissions must be checked one by one"
+  },
+  "k06": {
+   "text": "Schváliť všetky",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for approving all submissions at once, title"
+  },
+  "k07": {
+   "plural": {
+    "one": "Schvaľujete 1 úlohu. Body a nálepky dostanú deti ako zvyčajne.",
+    "few": "Schvaľujete {count} úlohy. Body a nálepky dostanú deti ako zvyčajne.",
+    "many": "Schvaľujete {count} úlohy. Body a nálepky dostanú deti ako zvyčajne.",
+    "other": "Schvaľujete {count} úloh. Body a nálepky dostanú deti ako zvyčajne."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, first sentence: how many submissions will be approved"
+  },
+  "k08": {
+   "text": "Pochvala (nepovinné)",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, label of a short text field"
+  },
+  "k09": {
+   "text": "napr. Super, ďakujem!",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, placeholder of the praise field (up to 80 characters of input)"
+  },
+  "k10": {
+   "text": "Deti ju uvidia v upozornení a pri úlohe.",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, hint under the praise field"
+  },
+  "k11": {
+   "text": "Schváliť ({count})",
+   "who": "parent",
+   "max": 24,
+   "where": "Approve-all panel, full-width green button"
+  },
+  "k12": {
+   "plural": {
+    "one": "Schválená 1 úloha.",
+    "few": "Schválené {count} úlohy.",
+    "many": "Schválené {count} úlohy.",
+    "other": "Schválených {count} úloh."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Toast after approving all submissions"
+  },
+  "k13": {
+   "text": "Pauza do {date}",
+   "who": "parent",
+   "max": 18,
+   "where": "Today screen, badge with a moon next to the child's name when the child is on a pause today (illness, trip)"
+  },
+  "k14": {
+   "text": "{name}, {date}: pauza",
+   "who": "parent",
+   "max": null,
+   "where": "Week grid, aria-label of a child's day cell during a pause (a moon icon is shown)"
+  },
+  "k15": {
+   "text": "pauza",
+   "who": "parent",
+   "max": 14,
+   "where": "Legend under the week grid, next to the moon icon (only when the week has a pause)"
+  },
+  "k16": {
+   "text": "Notesík",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen on the parent's side, tile with a book icon that opens the child's notebook preview"
+  },
+  "k17": {
+   "text": "Pozrieť si strany dieťaťa",
+   "who": "parent",
+   "max": 32,
+   "where": "Notebook tile, grey caption under the title"
+  },
+  "k18": {
+   "text": "Pauza",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen, heading of the card with pauses (illness, trip), with a moon icon"
+  },
+  "k19": {
+   "text": "Choroba alebo cesta? Na tie dni úlohy zmiznú a séria počká.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card, grey text when there is no pause"
+  },
+  "k20": {
+   "text": "Pridať pauzu",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause card, button with a plus"
+  },
+  "k21": {
+   "text": "{from} – {to}",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card and the edit panel: date range of a pause (both days included)"
+  },
+  "k22": {
+   "text": "Choroba",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "k23": {
+   "text": "Cesta",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "k24": {
+   "text": "Iné",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "k25": {
+   "text": "Zmeniť",
+   "who": "parent",
+   "max": 12,
+   "where": "Pause card, small button at a pause (shorten, extend, end)"
+  },
+  "k26": {
+   "text": "Nová pauza",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for adding a pause, title"
+  },
+  "k27": {
+   "text": "Úlohy z týchto dní zmiznú a séria sa nepreruší. Splnené a odoslané úlohy zostanú, body sa nezmenia.",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, grey text at the top"
+  },
+  "k28": {
+   "text": "Pre koho",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the chips with the children's names (when there are several children)"
+  },
+  "k29": {
+   "text": "Od",
+   "who": "parent",
+   "max": 14,
+   "where": "New-pause panel, label of the date field (first day)"
+  },
+  "k30": {
+   "text": "Do (vrátane)",
+   "who": "parent",
+   "max": 18,
+   "where": "New-pause panel, label of the date field (last day, included)"
+  },
+  "k31": {
+   "text": "Dôvod (nepovinné)",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the reason chips"
+  },
+  "k32": {
+   "text": "Uložiť pauzu",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause panels, full-width main button"
+  },
+  "k33": {
+   "text": "Vyberte dieťa a dátumy: koniec nemôže byť pred začiatkom.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause panels, validation error"
+  },
+  "k34": {
+   "text": "Zmeniť pauzu",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for changing a pause, title"
+  },
+  "k35": {
+   "text": "Posledný deň pauzy",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, label of the date field"
+  },
+  "k36": {
+   "text": "Ukončiť pauzu teraz",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that is already on"
+  },
+  "k37": {
+   "text": "Úlohy sa vrátia od dnes. Uplynulé dni pauzy zostanú bez zmeny.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause is on)"
+  },
+  "k38": {
+   "text": "Zrušiť pauzu",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that has not started yet (or starts today)"
+  },
+  "k39": {
+   "text": "Úlohy z týchto dní sa vrátia. Čo ste predtým ručne odstránili, zostane odstránené.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause not started)"
+  },
+  "k40": {
+   "text": "Pauza je uložená.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after saving or changing a pause"
+  },
+  "k41": {
+   "text": "Pauza je ukončená. Úlohy sa vracajú od dnes.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after ending a pause that was on"
+  },
+  "k42": {
+   "text": "Pauza je zrušená.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after cancelling a pause that had not started"
+  },
+  "k43": {
+   "text": "Notesík: {name}",
+   "who": "parent",
+   "max": 24,
+   "where": "Parent's preview of the child's notebook, screen heading with a back arrow"
+  },
+  "k44": {
+   "text": "Len na prezeranie. Strany môže meniť iba dieťa.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, grey text above the page"
+  },
+  "k45": {
+   "text": "Notesík je zatiaľ prázdny.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, empty state (the child has no pages yet)"
+  },
+  "k46": {
+   "text": "Voľno!",
+   "who": "child",
+   "max": 16,
+   "where": "Child's Today screen on a pause day (illness, trip): big title in a card with a party icon"
+  },
+  "k47": {
+   "text": "Dnes oddychuješ. Úlohy sa vrátia {day}.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "k48": {
+   "text": "Späť",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page (arrow and text): undoes the last change of the page (a line, rubbing out, a sticker, stamp, text, paper)"
+  },
+  "k49": {
+   "text": "Znova",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page, next to Undo: brings back the change just undone"
+  },
+  "k50": {
+   "text": "Prejdi prstom a guma zotrie kresbu.",
+   "who": "child",
+   "max": null,
+   "where": "Notebook, eraser on: grey text under the page. The eraser rubs out the drawing only where the finger moves (stickers, stamps and texts stay)"
+  }
+ },
+ "lt": {
+  "k01": {
+   "text": "{title} · {praise}",
+   "who": "child",
+   "max": null,
+   "where": "Push notification body after approval when the parent added praise: the mission title and the parent's praise"
+  },
+  "k02": {
+   "text": "„{praise}“",
+   "who": "child",
+   "max": null,
+   "where": "Child's mission card after approval: the parent's praise in a green strip with a heart"
+  },
+  "k03": {
+   "text": "Pertrauka – ilsiesi!",
+   "who": "child",
+   "max": 24,
+   "where": "Child's week, a day during a pause (illness, trip) instead of the mission list"
+  },
+  "k04": {
+   "text": "Patvirtinti visas ({count})",
+   "who": "parent",
+   "max": 28,
+   "where": "Today screen, full-width green button above the list of submissions (shown when at least 2 are on time)"
+  },
+  "k05": {
+   "plural": {
+    "one": "{count} pavėluotą užduotį patikrinkite atskirai.",
+    "few": "{count} pavėluotas užduotis patikrinkite atskirai.",
+    "many": "{count} pavėluotos užduoties patikrinkite atskirai.",
+    "other": "{count} pavėluotų užduočių patikrinkite atskirai."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Today screen under the approve-all button and in its panel, grey text: how many late submissions must be checked one by one"
+  },
+  "k06": {
+   "text": "Patvirtinti visas",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for approving all submissions at once, title"
+  },
+  "k07": {
+   "plural": {
+    "one": "Tvirtinate {count} užduotį. Taškus ir lipdukus vaikai gaus kaip įprasta.",
+    "few": "Tvirtinate {count} užduotis. Taškus ir lipdukus vaikai gaus kaip įprasta.",
+    "many": "Tvirtinate {count} užduoties. Taškus ir lipdukus vaikai gaus kaip įprasta.",
+    "other": "Tvirtinate {count} užduočių. Taškus ir lipdukus vaikai gaus kaip įprasta."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, first sentence: how many submissions will be approved"
+  },
+  "k08": {
+   "text": "Pagyrimas (nebūtina)",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, label of a short text field"
+  },
+  "k09": {
+   "text": "pvz., Puiku, ačiū!",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, placeholder of the praise field (up to 80 characters of input)"
+  },
+  "k10": {
+   "text": "Vaikai jį matys pranešime ir prie užduoties.",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, hint under the praise field"
+  },
+  "k11": {
+   "text": "Patvirtinti ({count})",
+   "who": "parent",
+   "max": 24,
+   "where": "Approve-all panel, full-width green button"
+  },
+  "k12": {
+   "plural": {
+    "one": "Patvirtinta {count} užduotis.",
+    "few": "Patvirtintos {count} užduotys.",
+    "many": "Patvirtinta {count} užduoties.",
+    "other": "Patvirtinta {count} užduočių."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Toast after approving all submissions"
+  },
+  "k13": {
+   "text": "Pertrauka iki {date}",
+   "who": "parent",
+   "max": 18,
+   "where": "Today screen, badge with a moon next to the child's name when the child is on a pause today (illness, trip)"
+  },
+  "k14": {
+   "text": "{name}, {date}: pertrauka",
+   "who": "parent",
+   "max": null,
+   "where": "Week grid, aria-label of a child's day cell during a pause (a moon icon is shown)"
+  },
+  "k15": {
+   "text": "pertrauka",
+   "who": "parent",
+   "max": 14,
+   "where": "Legend under the week grid, next to the moon icon (only when the week has a pause)"
+  },
+  "k16": {
+   "text": "Lipdukų knygelė",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen on the parent's side, tile with a book icon that opens the child's notebook preview"
+  },
+  "k17": {
+   "text": "Peržiūrėti vaiko puslapius",
+   "who": "parent",
+   "max": 32,
+   "where": "Notebook tile, grey caption under the title"
+  },
+  "k18": {
+   "text": "Pertrauka",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen, heading of the card with pauses (illness, trip), with a moon icon"
+  },
+  "k19": {
+   "text": "Liga ar kelionė? Tomis dienomis užduočių nebus, o serija palauks.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card, grey text when there is no pause"
+  },
+  "k20": {
+   "text": "Pridėti pertrauką",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause card, button with a plus"
+  },
+  "k21": {
+   "text": "{from} – {to}",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card and the edit panel: date range of a pause (both days included)"
+  },
+  "k22": {
+   "text": "Liga",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "k23": {
+   "text": "Kelionė",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "k24": {
+   "text": "Kita",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "k25": {
+   "text": "Keisti",
+   "who": "parent",
+   "max": 12,
+   "where": "Pause card, small button at a pause (shorten, extend, end)"
+  },
+  "k26": {
+   "text": "Nauja pertrauka",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for adding a pause, title"
+  },
+  "k27": {
+   "text": "Šių dienų užduotys dings, o serija nenutrūks. Atliktos ir pateiktos užduotys liks, taškai nepasikeis.",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, grey text at the top"
+  },
+  "k28": {
+   "text": "Kuriems vaikams",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the chips with the children's names (when there are several children)"
+  },
+  "k29": {
+   "text": "Nuo",
+   "who": "parent",
+   "max": 14,
+   "where": "New-pause panel, label of the date field (first day)"
+  },
+  "k30": {
+   "text": "Iki (imtinai)",
+   "who": "parent",
+   "max": 18,
+   "where": "New-pause panel, label of the date field (last day, included)"
+  },
+  "k31": {
+   "text": "Priežastis (nebūtina)",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the reason chips"
+  },
+  "k32": {
+   "text": "Išsaugoti pertrauką",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause panels, full-width main button"
+  },
+  "k33": {
+   "text": "Pasirinkite vaiką ir datas: pabaiga negali būti anksčiau už pradžią.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause panels, validation error"
+  },
+  "k34": {
+   "text": "Keisti pertrauką",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for changing a pause, title"
+  },
+  "k35": {
+   "text": "Paskutinė pertraukos diena",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, label of the date field"
+  },
+  "k36": {
+   "text": "Baigti pertrauką dabar",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that is already on"
+  },
+  "k37": {
+   "text": "Užduotys grįš nuo šiandien. Praėjusios pertraukos dienos nesikeis.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause is on)"
+  },
+  "k38": {
+   "text": "Atšaukti pertrauką",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that has not started yet (or starts today)"
+  },
+  "k39": {
+   "text": "Šių dienų užduotys grįš. Tai, ką anksčiau ištrynėte rankiniu būdu, liks ištrinta.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause not started)"
+  },
+  "k40": {
+   "text": "Pertrauka išsaugota.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after saving or changing a pause"
+  },
+  "k41": {
+   "text": "Pertrauka baigta. Užduotys grįžta nuo šiandien.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after ending a pause that was on"
+  },
+  "k42": {
+   "text": "Pertrauka atšaukta.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after cancelling a pause that had not started"
+  },
+  "k43": {
+   "text": "Lipdukų knygelė: {name}",
+   "who": "parent",
+   "max": 24,
+   "where": "Parent's preview of the child's notebook, screen heading with a back arrow"
+  },
+  "k44": {
+   "text": "Tik peržiūrai. Puslapius keisti gali tik vaikas.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, grey text above the page"
+  },
+  "k45": {
+   "text": "Lipdukų knygelė dar tuščia.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, empty state (the child has no pages yet)"
+  },
+  "k46": {
+   "text": "Laisva diena!",
+   "who": "child",
+   "max": 16,
+   "where": "Child's Today screen on a pause day (illness, trip): big title in a card with a party icon"
+  },
+  "k47": {
+   "text": "Šiandien ilsiesi. Užduotys grįš {day}.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "k48": {
+   "text": "Atšaukti",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page (arrow and text): undoes the last change of the page (a line, rubbing out, a sticker, stamp, text, paper)"
+  },
+  "k49": {
+   "text": "Pakartoti",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page, next to Undo: brings back the change just undone"
+  },
+  "k50": {
+   "text": "Braukyk pirštu – trintukas ištrins piešinį.",
+   "who": "child",
+   "max": null,
+   "where": "Notebook, eraser on: grey text under the page. The eraser rubs out the drawing only where the finger moves (stickers, stamps and texts stay)"
+  }
+ }
+}

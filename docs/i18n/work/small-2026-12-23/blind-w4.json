@@ -1,0 +1,959 @@
+{
+ "it": {
+  "n01": {
+   "text": "{title} · {praise}",
+   "who": "child",
+   "max": null,
+   "where": "Push notification body after approval when the parent added praise: the mission title and the parent's praise"
+  },
+  "n02": {
+   "text": "«{praise}»",
+   "who": "child",
+   "max": null,
+   "where": "Child's mission card after approval: the parent's praise in a green strip with a heart"
+  },
+  "n03": {
+   "text": "Pausa: ti riposi!",
+   "who": "child",
+   "max": 24,
+   "where": "Child's week, a day during a pause (illness, trip) instead of the mission list"
+  },
+  "n04": {
+   "text": "Approva tutte ({count})",
+   "who": "parent",
+   "max": 28,
+   "where": "Today screen, full-width green button above the list of submissions (shown when at least 2 are on time)"
+  },
+  "n05": {
+   "plural": {
+    "one": "1 missione inviata in ritardo: controllala a parte.",
+    "many": "{count} di missioni inviate in ritardo: controllale una per una.",
+    "other": "{count} missioni inviate in ritardo: controllale una per una."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Today screen under the approve-all button and in its panel, grey text: how many late submissions must be checked one by one"
+  },
+  "n06": {
+   "text": "Approva tutte",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for approving all submissions at once, title"
+  },
+  "n07": {
+   "plural": {
+    "one": "Approvi 1 missione. I bambini ricevono punti e figurine come sempre.",
+    "many": "Approvi {count} di missioni. I bambini ricevono punti e figurine come sempre.",
+    "other": "Approvi {count} missioni. I bambini ricevono punti e figurine come sempre."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, first sentence: how many submissions will be approved"
+  },
+  "n08": {
+   "text": "Complimento (facoltativo)",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, label of a short text field"
+  },
+  "n09": {
+   "text": "es. Grande, grazie!",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, placeholder of the praise field (up to 80 characters of input)"
+  },
+  "n10": {
+   "text": "I bambini lo vedranno nella notifica e accanto alla missione.",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, hint under the praise field"
+  },
+  "n11": {
+   "text": "Approva ({count})",
+   "who": "parent",
+   "max": 24,
+   "where": "Approve-all panel, full-width green button"
+  },
+  "n12": {
+   "plural": {
+    "one": "1 missione approvata.",
+    "many": "{count} di missioni approvate.",
+    "other": "{count} missioni approvate."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Toast after approving all submissions"
+  },
+  "n13": {
+   "text": "Pausa fino al {date}",
+   "who": "parent",
+   "max": 18,
+   "where": "Today screen, badge with a moon next to the child's name when the child is on a pause today (illness, trip)"
+  },
+  "n14": {
+   "text": "{name}, {date}: in pausa",
+   "who": "parent",
+   "max": null,
+   "where": "Week grid, aria-label of a child's day cell during a pause (a moon icon is shown)"
+  },
+  "n15": {
+   "text": "in pausa",
+   "who": "parent",
+   "max": 14,
+   "where": "Legend under the week grid, next to the moon icon (only when the week has a pause)"
+  },
+  "n16": {
+   "text": "Quaderno",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen on the parent's side, tile with a book icon that opens the child's notebook preview"
+  },
+  "n17": {
+   "text": "Sfoglia le sue pagine",
+   "who": "parent",
+   "max": 32,
+   "where": "Notebook tile, grey caption under the title"
+  },
+  "n18": {
+   "text": "Pausa",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen, heading of the card with pauses (illness, trip), with a moon icon"
+  },
+  "n19": {
+   "text": "Malattia o viaggio? In quei giorni le missioni spariscono e la serie aspetta.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card, grey text when there is no pause"
+  },
+  "n20": {
+   "text": "Aggiungi pausa",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause card, button with a plus"
+  },
+  "n21": {
+   "text": "{from} – {to}",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card and the edit panel: date range of a pause (both days included)"
+  },
+  "n22": {
+   "text": "Malattia",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n23": {
+   "text": "Viaggio",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n24": {
+   "text": "Altro",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n25": {
+   "text": "Modifica",
+   "who": "parent",
+   "max": 12,
+   "where": "Pause card, small button at a pause (shorten, extend, end)"
+  },
+  "n26": {
+   "text": "Nuova pausa",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for adding a pause, title"
+  },
+  "n27": {
+   "text": "Le missioni di questi giorni spariscono e la serie non si interrompe. Quelle già fatte o inviate restano e i punti non cambiano.",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, grey text at the top"
+  },
+  "n28": {
+   "text": "Per chi",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the chips with the children's names (when there are several children)"
+  },
+  "n29": {
+   "text": "Dal",
+   "who": "parent",
+   "max": 14,
+   "where": "New-pause panel, label of the date field (first day)"
+  },
+  "n30": {
+   "text": "Al (compreso)",
+   "who": "parent",
+   "max": 18,
+   "where": "New-pause panel, label of the date field (last day, included)"
+  },
+  "n31": {
+   "text": "Motivo (facoltativo)",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the reason chips"
+  },
+  "n32": {
+   "text": "Salva pausa",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause panels, full-width main button"
+  },
+  "n33": {
+   "text": "Scegli il bambino e le date: la fine non può essere prima dell’inizio.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause panels, validation error"
+  },
+  "n34": {
+   "text": "Modifica pausa",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for changing a pause, title"
+  },
+  "n35": {
+   "text": "Ultimo giorno di pausa",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, label of the date field"
+  },
+  "n36": {
+   "text": "Termina la pausa ora",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that is already on"
+  },
+  "n37": {
+   "text": "Le missioni tornano da oggi. I giorni di pausa già passati restano invariati.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause is on)"
+  },
+  "n38": {
+   "text": "Annulla la pausa",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that has not started yet (or starts today)"
+  },
+  "n39": {
+   "text": "Le missioni di questi giorni tornano, tranne quelle che avevi già eliminato a mano.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause not started)"
+  },
+  "n40": {
+   "text": "Pausa salvata.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after saving or changing a pause"
+  },
+  "n41": {
+   "text": "Pausa terminata. Le missioni tornano da oggi.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after ending a pause that was on"
+  },
+  "n42": {
+   "text": "Pausa annullata.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after cancelling a pause that had not started"
+  },
+  "n43": {
+   "text": "Quaderno di {name}",
+   "who": "parent",
+   "max": 24,
+   "where": "Parent's preview of the child's notebook, screen heading with a back arrow"
+  },
+  "n44": {
+   "text": "Solo da guardare. Le pagine le modifica solo il bambino.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, grey text above the page"
+  },
+  "n45": {
+   "text": "Il quaderno è ancora vuoto.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, empty state (the child has no pages yet)"
+  },
+  "n46": {
+   "text": "Giorno libero!",
+   "who": "child",
+   "max": 16,
+   "where": "Child's Today screen on a pause day (illness, trip): big title in a card with a party icon"
+  },
+  "n47": {
+   "text": "Oggi ti riposi. Le missioni tornano domani.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "n48": {
+   "text": "Oggi ti riposi. Le missioni tornano il {date}.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "n49": {
+   "text": "Annulla",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page (arrow and text): undoes the last change of the page (a line, rubbing out, a sticker, stamp, text, paper)"
+  },
+  "n50": {
+   "text": "Ripeti",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page, next to Undo: brings back the change just undone"
+  },
+  "n51": {
+   "text": "Passa il dito dove vuoi cancellare.",
+   "who": "child",
+   "max": null,
+   "where": "Notebook, eraser on: grey text under the page. The eraser rubs out the drawing only where the finger moves (stickers, stamps and texts stay)"
+  }
+ },
+ "pt": {
+  "n01": {
+   "text": "{title} · {praise}",
+   "who": "child",
+   "max": null,
+   "where": "Push notification body after approval when the parent added praise: the mission title and the parent's praise"
+  },
+  "n02": {
+   "text": "“{praise}”",
+   "who": "child",
+   "max": null,
+   "where": "Child's mission card after approval: the parent's praise in a green strip with a heart"
+  },
+  "n03": {
+   "text": "Pausa para descansar!",
+   "who": "child",
+   "max": 24,
+   "where": "Child's week, a day during a pause (illness, trip) instead of the mission list"
+  },
+  "n04": {
+   "text": "Aprovar todas ({count})",
+   "who": "parent",
+   "max": 28,
+   "where": "Today screen, full-width green button above the list of submissions (shown when at least 2 are on time)"
+  },
+  "n05": {
+   "plural": {
+    "one": "1 missão enviada com atraso: verifique-a à parte.",
+    "many": "{count} missões enviadas com atraso: verifique-as uma a uma.",
+    "other": "{count} missões enviadas com atraso: verifique-as uma a uma."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Today screen under the approve-all button and in its panel, grey text: how many late submissions must be checked one by one"
+  },
+  "n06": {
+   "text": "Aprovar todas",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for approving all submissions at once, title"
+  },
+  "n07": {
+   "plural": {
+    "one": "Vai aprovar 1 missão. As crianças recebem pontos e stickers como de costume.",
+    "many": "Vai aprovar {count} missões. As crianças recebem pontos e stickers como de costume.",
+    "other": "Vai aprovar {count} missões. As crianças recebem pontos e stickers como de costume."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, first sentence: how many submissions will be approved"
+  },
+  "n08": {
+   "text": "Elogio (opcional)",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, label of a short text field"
+  },
+  "n09": {
+   "text": "ex.: Muito bem, adorei!",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, placeholder of the praise field (up to 80 characters of input)"
+  },
+  "n10": {
+   "text": "As crianças vão ver o elogio na notificação e junto à missão.",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, hint under the praise field"
+  },
+  "n11": {
+   "text": "Aprovar ({count})",
+   "who": "parent",
+   "max": 24,
+   "where": "Approve-all panel, full-width green button"
+  },
+  "n12": {
+   "plural": {
+    "one": "1 missão aprovada.",
+    "many": "{count} missões aprovadas.",
+    "other": "{count} missões aprovadas."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Toast after approving all submissions"
+  },
+  "n13": {
+   "text": "Pausa até {date}",
+   "who": "parent",
+   "max": 18,
+   "where": "Today screen, badge with a moon next to the child's name when the child is on a pause today (illness, trip)"
+  },
+  "n14": {
+   "text": "{name}, {date}: em pausa",
+   "who": "parent",
+   "max": null,
+   "where": "Week grid, aria-label of a child's day cell during a pause (a moon icon is shown)"
+  },
+  "n15": {
+   "text": "em pausa",
+   "who": "parent",
+   "max": 14,
+   "where": "Legend under the week grid, next to the moon icon (only when the week has a pause)"
+  },
+  "n16": {
+   "text": "Caderno",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen on the parent's side, tile with a book icon that opens the child's notebook preview"
+  },
+  "n17": {
+   "text": "Ver as páginas da criança",
+   "who": "parent",
+   "max": 32,
+   "where": "Notebook tile, grey caption under the title"
+  },
+  "n18": {
+   "text": "Pausa",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen, heading of the card with pauses (illness, trip), with a moon icon"
+  },
+  "n19": {
+   "text": "Doença ou viagem? Nesses dias as missões desaparecem e a sequência não se perde.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card, grey text when there is no pause"
+  },
+  "n20": {
+   "text": "Adicionar pausa",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause card, button with a plus"
+  },
+  "n21": {
+   "text": "{from} – {to}",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card and the edit panel: date range of a pause (both days included)"
+  },
+  "n22": {
+   "text": "Doença",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n23": {
+   "text": "Viagem",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n24": {
+   "text": "Outro",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n25": {
+   "text": "Alterar",
+   "who": "parent",
+   "max": 12,
+   "where": "Pause card, small button at a pause (shorten, extend, end)"
+  },
+  "n26": {
+   "text": "Nova pausa",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for adding a pause, title"
+  },
+  "n27": {
+   "text": "As missões destes dias desaparecem e a sequência não se perde. As que já foram feitas ou enviadas ficam, e os pontos não mudam.",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, grey text at the top"
+  },
+  "n28": {
+   "text": "Para quem",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the chips with the children's names (when there are several children)"
+  },
+  "n29": {
+   "text": "De",
+   "who": "parent",
+   "max": 14,
+   "where": "New-pause panel, label of the date field (first day)"
+  },
+  "n30": {
+   "text": "Até (inclusive)",
+   "who": "parent",
+   "max": 18,
+   "where": "New-pause panel, label of the date field (last day, included)"
+  },
+  "n31": {
+   "text": "Motivo (opcional)",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the reason chips"
+  },
+  "n32": {
+   "text": "Guardar pausa",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause panels, full-width main button"
+  },
+  "n33": {
+   "text": "Escolha a criança e as datas: o fim não pode ser antes do início.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause panels, validation error"
+  },
+  "n34": {
+   "text": "Alterar pausa",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for changing a pause, title"
+  },
+  "n35": {
+   "text": "Último dia da pausa",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, label of the date field"
+  },
+  "n36": {
+   "text": "Terminar a pausa agora",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that is already on"
+  },
+  "n37": {
+   "text": "As missões voltam a partir de hoje. Os dias de pausa que já passaram ficam como estão.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause is on)"
+  },
+  "n38": {
+   "text": "Cancelar a pausa",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that has not started yet (or starts today)"
+  },
+  "n39": {
+   "text": "As missões destes dias voltam, exceto as que já tinha apagado à mão.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause not started)"
+  },
+  "n40": {
+   "text": "Pausa guardada.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after saving or changing a pause"
+  },
+  "n41": {
+   "text": "Pausa terminada. As missões voltam a partir de hoje.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after ending a pause that was on"
+  },
+  "n42": {
+   "text": "Pausa cancelada.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after cancelling a pause that had not started"
+  },
+  "n43": {
+   "text": "Caderno de {name}",
+   "who": "parent",
+   "max": 24,
+   "where": "Parent's preview of the child's notebook, screen heading with a back arrow"
+  },
+  "n44": {
+   "text": "Só para ver. Só a criança pode alterar as páginas.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, grey text above the page"
+  },
+  "n45": {
+   "text": "O caderno ainda está vazio.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, empty state (the child has no pages yet)"
+  },
+  "n46": {
+   "text": "Dia livre!",
+   "who": "child",
+   "max": 16,
+   "where": "Child's Today screen on a pause day (illness, trip): big title in a card with a party icon"
+  },
+  "n47": {
+   "text": "Hoje é dia de descanso. As missões voltam amanhã.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "n48": {
+   "text": "Hoje é dia de descanso. As missões voltam no dia {date}.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "n49": {
+   "text": "Desfazer",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page (arrow and text): undoes the last change of the page (a line, rubbing out, a sticker, stamp, text, paper)"
+  },
+  "n50": {
+   "text": "Refazer",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page, next to Undo: brings back the change just undone"
+  },
+  "n51": {
+   "text": "A borracha apaga por onde o dedo passar.",
+   "who": "child",
+   "max": null,
+   "where": "Notebook, eraser on: grey text under the page. The eraser rubs out the drawing only where the finger moves (stickers, stamps and texts stay)"
+  }
+ },
+ "nl": {
+  "n01": {
+   "text": "{title} · {praise}",
+   "who": "child",
+   "max": null,
+   "where": "Push notification body after approval when the parent added praise: the mission title and the parent's praise"
+  },
+  "n02": {
+   "text": "“{praise}”",
+   "who": "child",
+   "max": null,
+   "where": "Child's mission card after approval: the parent's praise in a green strip with a heart"
+  },
+  "n03": {
+   "text": "Pauze – even rusten!",
+   "who": "child",
+   "max": 24,
+   "where": "Child's week, a day during a pause (illness, trip) instead of the mission list"
+  },
+  "n04": {
+   "text": "Alles goedkeuren ({count})",
+   "who": "parent",
+   "max": 28,
+   "where": "Today screen, full-width green button above the list of submissions (shown when at least 2 are on time)"
+  },
+  "n05": {
+   "plural": {
+    "one": "1 missie is te laat gemeld – bekijk die apart.",
+    "other": "{count} missies zijn te laat gemeld – bekijk ze apart."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Today screen under the approve-all button and in its panel, grey text: how many late submissions must be checked one by one"
+  },
+  "n06": {
+   "text": "Alles goedkeuren",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for approving all submissions at once, title"
+  },
+  "n07": {
+   "plural": {
+    "one": "Je keurt 1 missie goed. Je kinderen krijgen punten en stickers zoals altijd.",
+    "other": "Je keurt {count} missies goed. Je kinderen krijgen punten en stickers zoals altijd."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, first sentence: how many submissions will be approved"
+  },
+  "n08": {
+   "text": "Compliment (optioneel)",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, label of a short text field"
+  },
+  "n09": {
+   "text": "bv. Super, dank je wel!",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, placeholder of the praise field (up to 80 characters of input)"
+  },
+  "n10": {
+   "text": "Je kinderen zien het compliment in de melding en bij de missie.",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, hint under the praise field"
+  },
+  "n11": {
+   "text": "Goedkeuren ({count})",
+   "who": "parent",
+   "max": 24,
+   "where": "Approve-all panel, full-width green button"
+  },
+  "n12": {
+   "plural": {
+    "one": "Goedgekeurd: 1 missie.",
+    "other": "Goedgekeurd: {count} missies."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Toast after approving all submissions"
+  },
+  "n13": {
+   "text": "Pauze t/m {date}",
+   "who": "parent",
+   "max": 18,
+   "where": "Today screen, badge with a moon next to the child's name when the child is on a pause today (illness, trip)"
+  },
+  "n14": {
+   "text": "{name}, {date}: pauze",
+   "who": "parent",
+   "max": null,
+   "where": "Week grid, aria-label of a child's day cell during a pause (a moon icon is shown)"
+  },
+  "n15": {
+   "text": "pauze",
+   "who": "parent",
+   "max": 14,
+   "where": "Legend under the week grid, next to the moon icon (only when the week has a pause)"
+  },
+  "n16": {
+   "text": "Plakboek",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen on the parent's side, tile with a book icon that opens the child's notebook preview"
+  },
+  "n17": {
+   "text": "Bladzijden van je kind",
+   "who": "parent",
+   "max": 32,
+   "where": "Notebook tile, grey caption under the title"
+  },
+  "n18": {
+   "text": "Pauze",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen, heading of the card with pauses (illness, trip), with a moon icon"
+  },
+  "n19": {
+   "text": "Ziek of op reis? Op die dagen verdwijnen de missies en wacht de reeks.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card, grey text when there is no pause"
+  },
+  "n20": {
+   "text": "Pauze toevoegen",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause card, button with a plus"
+  },
+  "n21": {
+   "text": "{from} – {to}",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card and the edit panel: date range of a pause (both days included)"
+  },
+  "n22": {
+   "text": "Ziek",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n23": {
+   "text": "Op reis",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n24": {
+   "text": "Anders",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n25": {
+   "text": "Wijzigen",
+   "who": "parent",
+   "max": 12,
+   "where": "Pause card, small button at a pause (shorten, extend, end)"
+  },
+  "n26": {
+   "text": "Nieuwe pauze",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for adding a pause, title"
+  },
+  "n27": {
+   "text": "De missies van deze dagen verdwijnen en de reeks wordt niet onderbroken. Wat al gedaan of gemeld is, blijft staan en de punten veranderen niet.",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, grey text at the top"
+  },
+  "n28": {
+   "text": "Voor wie",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the chips with the children's names (when there are several children)"
+  },
+  "n29": {
+   "text": "Van",
+   "who": "parent",
+   "max": 14,
+   "where": "New-pause panel, label of the date field (first day)"
+  },
+  "n30": {
+   "text": "Tot en met",
+   "who": "parent",
+   "max": 18,
+   "where": "New-pause panel, label of the date field (last day, included)"
+  },
+  "n31": {
+   "text": "Reden (optioneel)",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the reason chips"
+  },
+  "n32": {
+   "text": "Pauze opslaan",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause panels, full-width main button"
+  },
+  "n33": {
+   "text": "Kies een kind en de data: het einde kan niet vóór het begin liggen.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause panels, validation error"
+  },
+  "n34": {
+   "text": "Pauze wijzigen",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for changing a pause, title"
+  },
+  "n35": {
+   "text": "Laatste dag van de pauze",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, label of the date field"
+  },
+  "n36": {
+   "text": "Pauze nu stoppen",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that is already on"
+  },
+  "n37": {
+   "text": "De missies komen vanaf vandaag terug. Pauzedagen die al voorbij zijn, blijven zoals ze zijn.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause is on)"
+  },
+  "n38": {
+   "text": "Pauze annuleren",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that has not started yet (or starts today)"
+  },
+  "n39": {
+   "text": "De missies van deze dagen komen terug, behalve die je eerder zelf hebt verwijderd.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause not started)"
+  },
+  "n40": {
+   "text": "Pauze opgeslagen.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after saving or changing a pause"
+  },
+  "n41": {
+   "text": "Pauze gestopt. De missies zijn er vanaf vandaag weer.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after ending a pause that was on"
+  },
+  "n42": {
+   "text": "Pauze geannuleerd.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after cancelling a pause that had not started"
+  },
+  "n43": {
+   "text": "Plakboek van {name}",
+   "who": "parent",
+   "max": 24,
+   "where": "Parent's preview of the child's notebook, screen heading with a back arrow"
+  },
+  "n44": {
+   "text": "Alleen om te bekijken. Alleen je kind kan de bladzijden aanpassen.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, grey text above the page"
+  },
+  "n45": {
+   "text": "Het plakboek is nog leeg.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, empty state (the child has no pages yet)"
+  },
+  "n46": {
+   "text": "Vrij!",
+   "who": "child",
+   "max": 16,
+   "where": "Child's Today screen on a pause day (illness, trip): big title in a card with a party icon"
+  },
+  "n47": {
+   "text": "Vandaag mag je lekker uitrusten. Morgen zijn de missies er weer.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "n48": {
+   "text": "Vandaag mag je lekker uitrusten. Op {date} zijn de missies er weer.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "n49": {
+   "text": "Stap terug",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page (arrow and text): undoes the last change of the page (a line, rubbing out, a sticker, stamp, text, paper)"
+  },
+  "n50": {
+   "text": "Stap vooruit",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page, next to Undo: brings back the change just undone"
+  },
+  "n51": {
+   "text": "Veeg met je vinger over wat je wilt uitgummen.",
+   "who": "child",
+   "max": null,
+   "where": "Notebook, eraser on: grey text under the page. The eraser rubs out the drawing only where the finger moves (stickers, stamps and texts stay)"
+  }
+ }
+}

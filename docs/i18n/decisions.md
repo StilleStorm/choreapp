@@ -460,3 +460,11 @@ Klucz `task_card.waiting_for` (etykieta na karcie misji dziecka po zgłoszeniu).
 - vi `tester_email.subject`: „Đã có phiên bản mới {version} của ứng dụng {app_name}” – nazwa „Xong rồi!” stoi na końcu, więc bez podwójnego „!”.
 - Ustalenia do kart: farby i pędzel = „malować” (cs malovat, sk maľovať, nb/da male, sv måla, fi maalata), nie „rysować”; klawisz nie „sam przeskakuje” – zdanie z rodzicem jako podmiotem albo „przenosi do” (it porta, pt leva, nl „ga je”); uk – czasownik aplikacji „доручити”, nie „призначити”; en „place stickers”, nie „stick in stickers”; ja – ostrzeżenie o ponownym zleceniu tymi samymi słowami co w aplikacji.
 - W notes.play (limit 500) fr, sv, da, it, nl skróciły listę narzędzi (bez flamastrów) – zgodnie ze źródłem.
+
+## 2026-12-23 – mała zmiana: teksty 1.0.31 (pauza, zatwierdź wszystkie, podgląd notesika, cofnij/powtórz, gumka)
+- 51 kluczy × 17 języków (`work/small-2026-12-23/`). Tłumacze 2 (A/B), recenzenci naturalności 6 (w6 = dogrywka 3 kluczy po zmianie źródła), recenzent znaczenia 1, arbiter 0. Zmiany po naturalności 83 propozycje; znaczenie: accept 73, fix 6, keep_translator 4, spory 0.
+- Zmiany źródła/kodu po uwagach tłumaczy: `child_today.paused_body` rozbity na `paused_body_tomorrow` i `paused_body_date` (it/pt/es/fr potrzebują rodzajnika przy dacie); `parent_kid.pause_cancel_hint` pl doprecyzowany; plakietka pauzy dostaje datę ze skróconym miesiącem (`dayMonthShort`) – z pełnym miesiącem nie mieściła się w it/pt/vi/lt; toast „zatwierdzono” nie pokazuje się przy 0 (pt liczy 0 jako „one”).
+- Nowy termin glosariusza `pause` (status pilot): en „time off”, lt „pertrauka”, ja お休み, vi „tạm nghỉ”.
+- Cofnij/Powtórz (max 12): fi „Kumoa/Toista”, nl „Stap terug/vooruit”, vi „Lùi 1 bước/Tiến 1 bước”, ja 1つもどる/1つすすむ (すすめる w kanach = „polecać”).
+- Do kart języków: zmienna z datą sprawdzać z prawdziwą datą (`dayMonth` pisze miesiąc słownie – vi „28 tháng 12”); seria nie „czeka” (kalka) – „nie przerywa się”; nb/sv/da/fi „jedna misja = jedno dziecko” w formie one; nl bez słów tylko z Holandii (uitgummen); cs/sk twarda spacja po jednoliterowych przyimkach.
+- Znane drobiazgi: fr „le 1 janvier” zamiast „1er” (Intl); de plakietka „Pause bis 30. Sept.” 19/18 znaków we wrześniu; `parent_notebook.title` sv/da zawija się przy długich imionach (nagłówek, dopuszczalne).

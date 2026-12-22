@@ -1,0 +1,637 @@
+{
+ "ja": {
+  "n01": {
+   "text": "{title}：{praise}",
+   "who": "child",
+   "max": null,
+   "where": "Push notification body after approval when the parent added praise: the mission title and the parent's praise"
+  },
+  "n02": {
+   "text": "「{praise}」",
+   "who": "child",
+   "max": null,
+   "where": "Child's mission card after approval: the parent's praise in a green strip with a heart"
+  },
+  "n03": {
+   "text": "ゆっくり休む日！",
+   "kana": "ゆっくり やすむ ひ！",
+   "who": "child",
+   "max": 24,
+   "where": "Child's week, a day during a pause (illness, trip) instead of the mission list"
+  },
+  "n04": {
+   "text": "すべて承認（{count}）",
+   "who": "parent",
+   "max": 28,
+   "where": "Today screen, full-width green button above the list of submissions (shown when at least 2 are on time)"
+  },
+  "n05": {
+   "plural": {
+    "other": "期限後の報告（{count}件）は、1件ずつ確認してください。"
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Today screen under the approve-all button and in its panel, grey text: how many late submissions must be checked one by one"
+  },
+  "n06": {
+   "text": "すべて承認",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for approving all submissions at once, title"
+  },
+  "n07": {
+   "plural": {
+    "other": "{count}件のミッションを承認します。ポイントとシールは、いつもどおり子どもに届きます。"
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, first sentence: how many submissions will be approved"
+  },
+  "n08": {
+   "text": "ほめ言葉（任意）",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, label of a short text field"
+  },
+  "n09": {
+   "text": "例：すごいね、ありがとう！",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, placeholder of the praise field (up to 80 characters of input)"
+  },
+  "n10": {
+   "text": "子どもへの通知と、ミッションのカードに表示されます。",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, hint under the praise field"
+  },
+  "n11": {
+   "text": "承認する（{count}）",
+   "who": "parent",
+   "max": 24,
+   "where": "Approve-all panel, full-width green button"
+  },
+  "n12": {
+   "plural": {
+    "other": "{count}件のミッションを承認しました"
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Toast after approving all submissions"
+  },
+  "n13": {
+   "text": "{date}までお休み",
+   "who": "parent",
+   "max": 18,
+   "where": "Today screen, badge with a moon next to the child's name when the child is on a pause today (illness, trip)"
+  },
+  "n14": {
+   "text": "{name}、{date}：お休み",
+   "who": "parent",
+   "max": null,
+   "where": "Week grid, aria-label of a child's day cell during a pause (a moon icon is shown)"
+  },
+  "n15": {
+   "text": "お休み",
+   "who": "parent",
+   "max": 14,
+   "where": "Legend under the week grid, next to the moon icon (only when the week has a pause)"
+  },
+  "n16": {
+   "text": "自由帳",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen on the parent's side, tile with a book icon that opens the child's notebook preview"
+  },
+  "n17": {
+   "text": "子どものページを見る",
+   "who": "parent",
+   "max": 32,
+   "where": "Notebook tile, grey caption under the title"
+  },
+  "n18": {
+   "text": "お休み",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen, heading of the card with pauses (illness, trip), with a moon icon"
+  },
+  "n19": {
+   "text": "病気や旅行のときに。お休み中はミッションが表示されず、連続記録も途切れません。",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card, grey text when there is no pause"
+  },
+  "n20": {
+   "text": "お休みを追加",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause card, button with a plus"
+  },
+  "n21": {
+   "text": "{from}〜{to}",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card and the edit panel: date range of a pause (both days included)"
+  },
+  "n22": {
+   "text": "病気",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n23": {
+   "text": "旅行",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n24": {
+   "text": "その他",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n25": {
+   "text": "変更",
+   "who": "parent",
+   "max": 12,
+   "where": "Pause card, small button at a pause (shorten, extend, end)"
+  },
+  "n26": {
+   "text": "お休みを設定",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for adding a pause, title"
+  },
+  "n27": {
+   "text": "この期間のミッションは表示されなくなり、連続記録も途切れません。完了・報告済みのミッションはそのまま残り、ポイントも変わりません。",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, grey text at the top"
+  },
+  "n28": {
+   "text": "対象の子ども",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the chips with the children's names (when there are several children)"
+  },
+  "n29": {
+   "text": "開始日",
+   "who": "parent",
+   "max": 14,
+   "where": "New-pause panel, label of the date field (first day)"
+  },
+  "n30": {
+   "text": "最終日",
+   "who": "parent",
+   "max": 18,
+   "where": "New-pause panel, label of the date field (last day, included)"
+  },
+  "n31": {
+   "text": "理由（任意）",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the reason chips"
+  },
+  "n32": {
+   "text": "お休みを保存",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause panels, full-width main button"
+  },
+  "n33": {
+   "text": "子どもと日付を選んでください。最終日を開始日より前にすることはできません。",
+   "who": "parent",
+   "max": null,
+   "where": "Pause panels, validation error"
+  },
+  "n34": {
+   "text": "お休みを変更",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for changing a pause, title"
+  },
+  "n35": {
+   "text": "お休みの最終日",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, label of the date field"
+  },
+  "n36": {
+   "text": "今すぐお休みを終える",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that is already on"
+  },
+  "n37": {
+   "text": "ミッションは今日から再開します。すでに過ぎたお休みの日は変わりません。",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause is on)"
+  },
+  "n38": {
+   "text": "お休みを取り消す",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that has not started yet (or starts today)"
+  },
+  "n39": {
+   "text": "この期間のミッションは元に戻ります。ただし、以前に手動で削除したミッションは戻りません。",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause not started)"
+  },
+  "n40": {
+   "text": "お休みを保存しました",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after saving or changing a pause"
+  },
+  "n41": {
+   "text": "お休みを終了しました。ミッションは今日から再開します。",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after ending a pause that was on"
+  },
+  "n42": {
+   "text": "お休みを取り消しました",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after cancelling a pause that had not started"
+  },
+  "n43": {
+   "text": "{name}の自由帳",
+   "who": "parent",
+   "max": 24,
+   "where": "Parent's preview of the child's notebook, screen heading with a back arrow"
+  },
+  "n44": {
+   "text": "見るだけです。ページを変更できるのは子ども本人だけです。",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, grey text above the page"
+  },
+  "n45": {
+   "text": "自由帳にはまだ何もありません。",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, empty state (the child has no pages yet)"
+  },
+  "n46": {
+   "text": "お休みだよ！",
+   "kana": "おやすみだよ！",
+   "who": "child",
+   "max": 16,
+   "where": "Child's Today screen on a pause day (illness, trip): big title in a card with a party icon"
+  },
+  "n47": {
+   "text": "今日はゆっくり休んでね。明日からまたミッションが始まるよ。",
+   "kana": "きょうは ゆっくり やすんでね。あしたから また ミッションが はじまるよ。",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "n48": {
+   "text": "今日はゆっくり休んでね。{date}からまたミッションが始まるよ。",
+   "kana": "きょうは ゆっくり やすんでね。{date}から また ミッションが はじまるよ。",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "n49": {
+   "text": "1つもどす",
+   "kana": "1つ もどす",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page (arrow and text): undoes the last change of the page (a line, rubbing out, a sticker, stamp, text, paper)"
+  },
+  "n50": {
+   "text": "1つすすめる",
+   "kana": "1つ すすめる",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page, next to Undo: brings back the change just undone"
+  },
+  "n51": {
+   "text": "指でこすったところの絵が消えるよ。",
+   "kana": "ゆびで こすった ところの えが きえるよ。",
+   "who": "child",
+   "max": null,
+   "where": "Notebook, eraser on: grey text under the page. The eraser rubs out the drawing only where the finger moves (stickers, stamps and texts stay)"
+  }
+ },
+ "vi": {
+  "n01": {
+   "text": "{title} · {praise}",
+   "who": "child",
+   "max": null,
+   "where": "Push notification body after approval when the parent added praise: the mission title and the parent's praise"
+  },
+  "n02": {
+   "text": "“{praise}”",
+   "who": "child",
+   "max": null,
+   "where": "Child's mission card after approval: the parent's praise in a green strip with a heart"
+  },
+  "n03": {
+   "text": "Tạm nghỉ – thư giãn nhé!",
+   "who": "child",
+   "max": 24,
+   "where": "Child's week, a day during a pause (illness, trip) instead of the mission list"
+  },
+  "n04": {
+   "text": "Duyệt tất cả ({count})",
+   "who": "parent",
+   "max": 28,
+   "where": "Today screen, full-width green button above the list of submissions (shown when at least 2 are on time)"
+  },
+  "n05": {
+   "plural": {
+    "other": "Có {count} nhiệm vụ báo xong trễ hạn, hãy xem riêng từng nhiệm vụ."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Today screen under the approve-all button and in its panel, grey text: how many late submissions must be checked one by one"
+  },
+  "n06": {
+   "text": "Duyệt tất cả",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for approving all submissions at once, title"
+  },
+  "n07": {
+   "plural": {
+    "other": "Bạn sẽ duyệt {count} nhiệm vụ. Con vẫn nhận điểm và hình dán như mọi khi."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, first sentence: how many submissions will be approved"
+  },
+  "n08": {
+   "text": "Lời khen (không bắt buộc)",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, label of a short text field"
+  },
+  "n09": {
+   "text": "Ví dụ: Giỏi quá, cảm ơn con!",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, placeholder of the praise field (up to 80 characters of input)"
+  },
+  "n10": {
+   "text": "Con sẽ thấy lời khen trong thông báo và bên cạnh nhiệm vụ.",
+   "who": "parent",
+   "max": null,
+   "where": "Approve-all panel, hint under the praise field"
+  },
+  "n11": {
+   "text": "Duyệt ({count})",
+   "who": "parent",
+   "max": 24,
+   "where": "Approve-all panel, full-width green button"
+  },
+  "n12": {
+   "plural": {
+    "other": "Đã duyệt {count} nhiệm vụ."
+   },
+   "who": "parent",
+   "max": null,
+   "where": "Toast after approving all submissions"
+  },
+  "n13": {
+   "text": "Tạm nghỉ đến {date}",
+   "who": "parent",
+   "max": 18,
+   "where": "Today screen, badge with a moon next to the child's name when the child is on a pause today (illness, trip)"
+  },
+  "n14": {
+   "text": "{name}, {date}: tạm nghỉ",
+   "who": "parent",
+   "max": null,
+   "where": "Week grid, aria-label of a child's day cell during a pause (a moon icon is shown)"
+  },
+  "n15": {
+   "text": "tạm nghỉ",
+   "who": "parent",
+   "max": 14,
+   "where": "Legend under the week grid, next to the moon icon (only when the week has a pause)"
+  },
+  "n16": {
+   "text": "Sổ dán hình",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen on the parent's side, tile with a book icon that opens the child's notebook preview"
+  },
+  "n17": {
+   "text": "Xem các trang của con",
+   "who": "parent",
+   "max": 32,
+   "where": "Notebook tile, grey caption under the title"
+  },
+  "n18": {
+   "text": "Tạm nghỉ",
+   "who": "parent",
+   "max": 20,
+   "where": "Child screen, heading of the card with pauses (illness, trip), with a moon icon"
+  },
+  "n19": {
+   "text": "Con không khỏe hay cả nhà đi xa? Những ngày đó sẽ không có nhiệm vụ, chuỗi ngày vẫn được giữ.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card, grey text when there is no pause"
+  },
+  "n20": {
+   "text": "Thêm đợt tạm nghỉ",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause card, button with a plus"
+  },
+  "n21": {
+   "text": "{from} – {to}",
+   "who": "parent",
+   "max": null,
+   "where": "Pause card and the edit panel: date range of a pause (both days included)"
+  },
+  "n22": {
+   "text": "Không khỏe",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n23": {
+   "text": "Đi xa",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n24": {
+   "text": "Khác",
+   "who": "parent",
+   "max": 16,
+   "where": "Reason for a pause: chip in the panel and grey caption at the pause"
+  },
+  "n25": {
+   "text": "Sửa",
+   "who": "parent",
+   "max": 12,
+   "where": "Pause card, small button at a pause (shorten, extend, end)"
+  },
+  "n26": {
+   "text": "Đợt tạm nghỉ mới",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for adding a pause, title"
+  },
+  "n27": {
+   "text": "Nhiệm vụ trong những ngày này sẽ ẩn đi, chuỗi ngày không bị đứt. Nhiệm vụ đã làm xong hoặc đã báo xong vẫn giữ nguyên, điểm không thay đổi.",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, grey text at the top"
+  },
+  "n28": {
+   "text": "Cho ai",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the chips with the children's names (when there are several children)"
+  },
+  "n29": {
+   "text": "Từ ngày",
+   "who": "parent",
+   "max": 14,
+   "where": "New-pause panel, label of the date field (first day)"
+  },
+  "n30": {
+   "text": "Đến hết ngày",
+   "who": "parent",
+   "max": 18,
+   "where": "New-pause panel, label of the date field (last day, included)"
+  },
+  "n31": {
+   "text": "Lý do (không bắt buộc)",
+   "who": "parent",
+   "max": null,
+   "where": "New-pause panel, label of the reason chips"
+  },
+  "n32": {
+   "text": "Lưu đợt tạm nghỉ",
+   "who": "parent",
+   "max": 24,
+   "where": "Pause panels, full-width main button"
+  },
+  "n33": {
+   "text": "Hãy chọn con và ngày. Ngày kết thúc không thể trước ngày bắt đầu.",
+   "who": "parent",
+   "max": null,
+   "where": "Pause panels, validation error"
+  },
+  "n34": {
+   "text": "Sửa đợt tạm nghỉ",
+   "who": "parent",
+   "max": 24,
+   "where": "Slide-up panel for changing a pause, title"
+  },
+  "n35": {
+   "text": "Ngày cuối của đợt tạm nghỉ",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, label of the date field"
+  },
+  "n36": {
+   "text": "Kết thúc tạm nghỉ ngay",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that is already on"
+  },
+  "n37": {
+   "text": "Nhiệm vụ sẽ trở lại từ hôm nay. Những ngày tạm nghỉ đã qua vẫn giữ nguyên.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause is on)"
+  },
+  "n38": {
+   "text": "Hủy đợt tạm nghỉ",
+   "who": "parent",
+   "max": 28,
+   "where": "Change-pause panel, red button for a pause that has not started yet (or starts today)"
+  },
+  "n39": {
+   "text": "Nhiệm vụ trong những ngày này sẽ trở lại, trừ những nhiệm vụ bạn đã tự xóa trước đó.",
+   "who": "parent",
+   "max": null,
+   "where": "Change-pause panel, grey text under the red button (pause not started)"
+  },
+  "n40": {
+   "text": "Đã lưu đợt tạm nghỉ.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after saving or changing a pause"
+  },
+  "n41": {
+   "text": "Đã kết thúc tạm nghỉ. Nhiệm vụ trở lại từ hôm nay.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after ending a pause that was on"
+  },
+  "n42": {
+   "text": "Đã hủy đợt tạm nghỉ.",
+   "who": "parent",
+   "max": null,
+   "where": "Toast after cancelling a pause that had not started"
+  },
+  "n43": {
+   "text": "Sổ dán hình của {name}",
+   "who": "parent",
+   "max": 24,
+   "where": "Parent's preview of the child's notebook, screen heading with a back arrow"
+  },
+  "n44": {
+   "text": "Chỉ để xem. Chỉ con mới thay đổi được các trang.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, grey text above the page"
+  },
+  "n45": {
+   "text": "Sổ dán hình vẫn còn trống.",
+   "who": "parent",
+   "max": null,
+   "where": "Notebook preview, empty state (the child has no pages yet)"
+  },
+  "n46": {
+   "text": "Nghỉ ngơi thôi!",
+   "who": "child",
+   "max": 16,
+   "where": "Child's Today screen on a pause day (illness, trip): big title in a card with a party icon"
+  },
+  "n47": {
+   "text": "Hôm nay nghỉ ngơi nhé. Ngày mai nhiệm vụ sẽ trở lại.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "n48": {
+   "text": "Hôm nay nghỉ ngơi nhé. Nhiệm vụ sẽ trở lại vào ngày {date}.",
+   "who": "child",
+   "max": null,
+   "where": "Child's Today screen on a pause day, text under the big title"
+  },
+  "n49": {
+   "text": "Lùi 1 bước",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page (arrow and text): undoes the last change of the page (a line, rubbing out, a sticker, stamp, text, paper)"
+  },
+  "n50": {
+   "text": "Tiến 1 bước",
+   "who": "child",
+   "max": 12,
+   "where": "Notebook: labelled button right under the page, next to Undo: brings back the change just undone"
+  },
+  "n51": {
+   "text": "Di ngón tay đến đâu, cục tẩy xóa đến đó nhé.",
+   "who": "child",
+   "max": null,
+   "where": "Notebook, eraser on: grey text under the page. The eraser rubs out the drawing only where the finger moves (stickers, stamps and texts stay)"
+  }
+ }
+}

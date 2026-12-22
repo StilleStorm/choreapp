@@ -1,0 +1,803 @@
+{
+ "cs": {
+  "k01": {
+   "verdict": "ok",
+   "final": "{title} · {praise}",
+   "reason": ""
+  },
+  "k02": {
+   "verdict": "ok",
+   "final": "„{praise}“",
+   "reason": ""
+  },
+  "k03": {
+   "verdict": "ok",
+   "final": "Pauza – odpočíváš!",
+   "reason": ""
+  },
+  "k04": {
+   "verdict": "ok",
+   "final": "Schválit vše ({count})",
+   "reason": ""
+  },
+  "k05": {
+   "verdict": "ok",
+   "final": {
+    "one": "1 úkol po termínu zkontrolujte zvlášť.",
+    "few": "{count} úkoly po termínu zkontrolujte zvlášť.",
+    "many": "{count} úkolu po termínu zkontrolujte zvlášť.",
+    "other": "{count} úkolů po termínu zkontrolujte zvlášť."
+   },
+   "reason": ""
+  },
+  "k06": {
+   "verdict": "ok",
+   "final": "Schválit vše",
+   "reason": ""
+  },
+  "k07": {
+   "verdict": "ok",
+   "final": {
+    "one": "Schvalujete 1 úkol. Body a samolepky dostanou děti jako obvykle.",
+    "few": "Schvalujete {count} úkoly. Body a samolepky dostanou děti jako obvykle.",
+    "many": "Schvalujete {count} úkolu. Body a samolepky dostanou děti jako obvykle.",
+    "other": "Schvalujete {count} úkolů. Body a samolepky dostanou děti jako obvykle."
+   },
+   "reason": ""
+  },
+  "k08": {
+   "verdict": "ok",
+   "final": "Pochvala (nepovinné)",
+   "reason": ""
+  },
+  "k09": {
+   "verdict": "ok",
+   "final": "např. Super, děkuju!",
+   "reason": ""
+  },
+  "k10": {
+   "verdict": "change",
+   "final": "Děti ji uvidí v oznámení a u úkolu.",
+   "reason": "Twarde spacje po jednoliterowych przyimkach (v, u)."
+  },
+  "k11": {
+   "verdict": "ok",
+   "final": "Schválit ({count})",
+   "reason": ""
+  },
+  "k12": {
+   "verdict": "ok",
+   "final": {
+    "one": "Schválen 1 úkol.",
+    "few": "Schváleny {count} úkoly.",
+    "many": "Schváleno {count} úkolu.",
+    "other": "Schváleno {count} úkolů."
+   },
+   "reason": ""
+  },
+  "k13": {
+   "verdict": "ok",
+   "final": "Pauza do {date}",
+   "reason": ""
+  },
+  "k14": {
+   "verdict": "ok",
+   "final": "{name}, {date}: pauza",
+   "reason": ""
+  },
+  "k15": {
+   "verdict": "ok",
+   "final": "pauza",
+   "reason": ""
+  },
+  "k16": {
+   "verdict": "ok",
+   "final": "Notýsek",
+   "reason": ""
+  },
+  "k17": {
+   "verdict": "ok",
+   "final": "Prohlédnout strany dítěte",
+   "reason": ""
+  },
+  "k18": {
+   "verdict": "ok",
+   "final": "Pauza",
+   "reason": ""
+  },
+  "k19": {
+   "verdict": "change",
+   "final": "Nemoc nebo výlet? Na ty dny úkoly zmizí a série počká.",
+   "reason": "„Cesta“ samo w sobie czyta się jak droga – rodzic powie „výlet“; „tyto dny“ bez odniesienia (pauzy jeszcze nie ma) → „ty dny“."
+  },
+  "k20": {
+   "verdict": "ok",
+   "final": "Přidat pauzu",
+   "reason": ""
+  },
+  "k21": {
+   "verdict": "ok",
+   "final": "{from} – {to}",
+   "reason": ""
+  },
+  "k22": {
+   "verdict": "ok",
+   "final": "Nemoc",
+   "reason": ""
+  },
+  "k23": {
+   "verdict": "change",
+   "final": "Výlet",
+   "reason": "Samo „Cesta“ na chipie brzmi jak droga/trasa; rodzic mówi „jedeme na výlet“. Spójne z k19."
+  },
+  "k24": {
+   "verdict": "ok",
+   "final": "Jiné",
+   "reason": ""
+  },
+  "k25": {
+   "verdict": "ok",
+   "final": "Změnit",
+   "reason": ""
+  },
+  "k26": {
+   "verdict": "ok",
+   "final": "Nová pauza",
+   "reason": ""
+  },
+  "k27": {
+   "verdict": "change",
+   "final": "Úkoly z těchto dnů zmizí a série se nepřeruší. Splněné a odeslané úkoly zůstanou, body se nezmění.",
+   "reason": "Twarda spacja po przyimku z."
+  },
+  "k28": {
+   "verdict": "ok",
+   "final": "Pro koho",
+   "reason": ""
+  },
+  "k29": {
+   "verdict": "ok",
+   "final": "Od",
+   "reason": ""
+  },
+  "k30": {
+   "verdict": "ok",
+   "final": "Do (včetně)",
+   "reason": ""
+  },
+  "k31": {
+   "verdict": "ok",
+   "final": "Důvod (nepovinné)",
+   "reason": ""
+  },
+  "k32": {
+   "verdict": "ok",
+   "final": "Uložit pauzu",
+   "reason": ""
+  },
+  "k33": {
+   "verdict": "change",
+   "final": "Vyberte dítě a termín. Konec nemůže být před začátkem.",
+   "reason": "„data“ myli się z „data“ (dane); dwa zdania zamiast tłumaczonego dwukropka."
+  },
+  "k34": {
+   "verdict": "ok",
+   "final": "Změnit pauzu",
+   "reason": ""
+  },
+  "k35": {
+   "verdict": "ok",
+   "final": "Poslední den pauzy",
+   "reason": ""
+  },
+  "k36": {
+   "verdict": "ok",
+   "final": "Ukončit pauzu hned",
+   "reason": ""
+  },
+  "k37": {
+   "verdict": "ok",
+   "final": "Úkoly se vrátí od dneška. Uplynulé dny pauzy zůstanou beze změny.",
+   "reason": ""
+  },
+  "k38": {
+   "verdict": "ok",
+   "final": "Zrušit pauzu",
+   "reason": ""
+  },
+  "k39": {
+   "verdict": "change",
+   "final": "Úkoly z těchto dnů se vrátí. Ručně smazané úkoly zůstanou smazané.",
+   "reason": "„Co bylo… smazáno, zůstane smazané“ – sztywne, mieszane formy; prościej i bez rodzaju. Twarda spacja po z."
+  },
+  "k40": {
+   "verdict": "ok",
+   "final": "Pauza uložena.",
+   "reason": ""
+  },
+  "k41": {
+   "verdict": "ok",
+   "final": "Pauza ukončena. Úkoly se vracejí od dneška.",
+   "reason": ""
+  },
+  "k42": {
+   "verdict": "ok",
+   "final": "Pauza zrušena.",
+   "reason": ""
+  },
+  "k43": {
+   "verdict": "ok",
+   "final": "Notýsek: {name}",
+   "reason": ""
+  },
+  "k44": {
+   "verdict": "ok",
+   "final": "Jen k prohlížení. Strany může měnit jen dítě.",
+   "reason": ""
+  },
+  "k45": {
+   "verdict": "ok",
+   "final": "Notýsek je zatím prázdný.",
+   "reason": ""
+  },
+  "k46": {
+   "verdict": "ok",
+   "final": "Volno!",
+   "reason": ""
+  },
+  "k47": {
+   "verdict": "ok",
+   "final": "Dnes odpočíváš. Mise se vrátí {day}.",
+   "reason": ""
+  },
+  "k48": {
+   "verdict": "ok",
+   "final": "Zpět",
+   "reason": ""
+  },
+  "k49": {
+   "verdict": "ok",
+   "final": "Znovu",
+   "reason": ""
+  },
+  "k50": {
+   "verdict": "change",
+   "final": "Přejeď prstem tam, kde chceš kresbu vygumovat.",
+   "reason": "Obecne brzmienie sugeruje, że guma zmaże całą kresbę; guma działa tylko pod palcem."
+  }
+ },
+ "sk": {
+  "k01": {
+   "verdict": "ok",
+   "final": "{title} · {praise}",
+   "reason": ""
+  },
+  "k02": {
+   "verdict": "ok",
+   "final": "„{praise}“",
+   "reason": ""
+  },
+  "k03": {
+   "verdict": "ok",
+   "final": "Pauza – oddychuješ!",
+   "reason": ""
+  },
+  "k04": {
+   "verdict": "ok",
+   "final": "Schváliť všetky ({count})",
+   "reason": ""
+  },
+  "k05": {
+   "verdict": "ok",
+   "final": {
+    "one": "1 úlohu po termíne skontrolujte zvlášť.",
+    "few": "{count} úlohy po termíne skontrolujte zvlášť.",
+    "many": "{count} úlohy po termíne skontrolujte zvlášť.",
+    "other": "{count} úloh po termíne skontrolujte zvlášť."
+   },
+   "reason": ""
+  },
+  "k06": {
+   "verdict": "ok",
+   "final": "Schváliť všetky",
+   "reason": ""
+  },
+  "k07": {
+   "verdict": "ok",
+   "final": {
+    "one": "Schvaľujete 1 úlohu. Body a nálepky dostanú deti ako zvyčajne.",
+    "few": "Schvaľujete {count} úlohy. Body a nálepky dostanú deti ako zvyčajne.",
+    "many": "Schvaľujete {count} úlohy. Body a nálepky dostanú deti ako zvyčajne.",
+    "other": "Schvaľujete {count} úloh. Body a nálepky dostanú deti ako zvyčajne."
+   },
+   "reason": ""
+  },
+  "k08": {
+   "verdict": "ok",
+   "final": "Pochvala (nepovinné)",
+   "reason": ""
+  },
+  "k09": {
+   "verdict": "ok",
+   "final": "napr. Super, ďakujem!",
+   "reason": ""
+  },
+  "k10": {
+   "verdict": "change",
+   "final": "Deti ju uvidia v upozornení a pri úlohe.",
+   "reason": "Twarda spacja po przyimku v."
+  },
+  "k11": {
+   "verdict": "ok",
+   "final": "Schváliť ({count})",
+   "reason": ""
+  },
+  "k12": {
+   "verdict": "ok",
+   "final": {
+    "one": "Schválená 1 úloha.",
+    "few": "Schválené {count} úlohy.",
+    "many": "Schválené {count} úlohy.",
+    "other": "Schválených {count} úloh."
+   },
+   "reason": ""
+  },
+  "k13": {
+   "verdict": "ok",
+   "final": "Pauza do {date}",
+   "reason": ""
+  },
+  "k14": {
+   "verdict": "ok",
+   "final": "{name}, {date}: pauza",
+   "reason": ""
+  },
+  "k15": {
+   "verdict": "ok",
+   "final": "pauza",
+   "reason": ""
+  },
+  "k16": {
+   "verdict": "ok",
+   "final": "Notesík",
+   "reason": ""
+  },
+  "k17": {
+   "verdict": "ok",
+   "final": "Pozrieť si strany dieťaťa",
+   "reason": ""
+  },
+  "k18": {
+   "verdict": "ok",
+   "final": "Pauza",
+   "reason": ""
+  },
+  "k19": {
+   "verdict": "change",
+   "final": "Choroba alebo výlet? Na tie dni úlohy zmiznú a séria počká.",
+   "reason": "Samo „cesta“ znaczy też drogę; rodzic powie „výlet“. Spójne z k23."
+  },
+  "k20": {
+   "verdict": "ok",
+   "final": "Pridať pauzu",
+   "reason": ""
+  },
+  "k21": {
+   "verdict": "ok",
+   "final": "{from} – {to}",
+   "reason": ""
+  },
+  "k22": {
+   "verdict": "ok",
+   "final": "Choroba",
+   "reason": ""
+  },
+  "k23": {
+   "verdict": "change",
+   "final": "Výlet",
+   "reason": "Samo „Cesta“ na chipie brzmi jak droga; „výlet“ naturalne i zrozumiałe dla dziecka."
+  },
+  "k24": {
+   "verdict": "ok",
+   "final": "Iné",
+   "reason": ""
+  },
+  "k25": {
+   "verdict": "ok",
+   "final": "Zmeniť",
+   "reason": ""
+  },
+  "k26": {
+   "verdict": "ok",
+   "final": "Nová pauza",
+   "reason": ""
+  },
+  "k27": {
+   "verdict": "change",
+   "final": "Úlohy z týchto dní zmiznú a séria sa nepreruší. Splnené a odoslané úlohy zostanú, body sa nezmenia.",
+   "reason": "Twarda spacja po przyimku z."
+  },
+  "k28": {
+   "verdict": "ok",
+   "final": "Pre koho",
+   "reason": ""
+  },
+  "k29": {
+   "verdict": "ok",
+   "final": "Od",
+   "reason": ""
+  },
+  "k30": {
+   "verdict": "ok",
+   "final": "Do (vrátane)",
+   "reason": ""
+  },
+  "k31": {
+   "verdict": "ok",
+   "final": "Dôvod (nepovinné)",
+   "reason": ""
+  },
+  "k32": {
+   "verdict": "ok",
+   "final": "Uložiť pauzu",
+   "reason": ""
+  },
+  "k33": {
+   "verdict": "ok",
+   "final": "Vyberte dieťa a dátumy: koniec nemôže byť pred začiatkom.",
+   "reason": ""
+  },
+  "k34": {
+   "verdict": "ok",
+   "final": "Zmeniť pauzu",
+   "reason": ""
+  },
+  "k35": {
+   "verdict": "ok",
+   "final": "Posledný deň pauzy",
+   "reason": ""
+  },
+  "k36": {
+   "verdict": "ok",
+   "final": "Ukončiť pauzu teraz",
+   "reason": ""
+  },
+  "k37": {
+   "verdict": "ok",
+   "final": "Úlohy sa vrátia od dnes. Uplynulé dni pauzy zostanú bez zmeny.",
+   "reason": ""
+  },
+  "k38": {
+   "verdict": "ok",
+   "final": "Zrušiť pauzu",
+   "reason": ""
+  },
+  "k39": {
+   "verdict": "change",
+   "final": "Úlohy z týchto dní sa vrátia. Čo ste predtým ručne odstránili, zostane odstránené.",
+   "reason": "Twarda spacja po przyimku z."
+  },
+  "k40": {
+   "verdict": "ok",
+   "final": "Pauza je uložená.",
+   "reason": ""
+  },
+  "k41": {
+   "verdict": "ok",
+   "final": "Pauza je ukončená. Úlohy sa vracajú od dnes.",
+   "reason": ""
+  },
+  "k42": {
+   "verdict": "ok",
+   "final": "Pauza je zrušená.",
+   "reason": ""
+  },
+  "k43": {
+   "verdict": "ok",
+   "final": "Notesík: {name}",
+   "reason": ""
+  },
+  "k44": {
+   "verdict": "ok",
+   "final": "Len na prezeranie. Strany môže meniť iba dieťa.",
+   "reason": ""
+  },
+  "k45": {
+   "verdict": "ok",
+   "final": "Notesík je zatiaľ prázdny.",
+   "reason": ""
+  },
+  "k46": {
+   "verdict": "ok",
+   "final": "Voľno!",
+   "reason": ""
+  },
+  "k47": {
+   "verdict": "ok",
+   "final": "Dnes oddychuješ. Úlohy sa vrátia {day}.",
+   "reason": ""
+  },
+  "k48": {
+   "verdict": "ok",
+   "final": "Späť",
+   "reason": ""
+  },
+  "k49": {
+   "verdict": "ok",
+   "final": "Znova",
+   "reason": ""
+  },
+  "k50": {
+   "verdict": "change",
+   "final": "Prejdi prstom tam, kde chceš kresbu zotrieť.",
+   "reason": "Obecne brzmienie sugeruje zmazanie całej kresby; guma ściera tylko pod palcem."
+  }
+ },
+ "lt": {
+  "k01": {
+   "verdict": "ok",
+   "final": "{title} · {praise}",
+   "reason": ""
+  },
+  "k02": {
+   "verdict": "ok",
+   "final": "„{praise}“",
+   "reason": ""
+  },
+  "k03": {
+   "verdict": "ok",
+   "final": "Pertrauka – ilsiesi!",
+   "reason": ""
+  },
+  "k04": {
+   "verdict": "ok",
+   "final": "Patvirtinti visas ({count})",
+   "reason": ""
+  },
+  "k05": {
+   "verdict": "ok",
+   "final": {
+    "one": "{count} pavėluotą užduotį patikrinkite atskirai.",
+    "few": "{count} pavėluotas užduotis patikrinkite atskirai.",
+    "many": "{count} pavėluotos užduoties patikrinkite atskirai.",
+    "other": "{count} pavėluotų užduočių patikrinkite atskirai."
+   },
+   "reason": ""
+  },
+  "k06": {
+   "verdict": "ok",
+   "final": "Patvirtinti visas",
+   "reason": ""
+  },
+  "k07": {
+   "verdict": "ok",
+   "final": {
+    "one": "Tvirtinate {count} užduotį. Taškus ir lipdukus vaikai gaus kaip įprasta.",
+    "few": "Tvirtinate {count} užduotis. Taškus ir lipdukus vaikai gaus kaip įprasta.",
+    "many": "Tvirtinate {count} užduoties. Taškus ir lipdukus vaikai gaus kaip įprasta.",
+    "other": "Tvirtinate {count} užduočių. Taškus ir lipdukus vaikai gaus kaip įprasta."
+   },
+   "reason": ""
+  },
+  "k08": {
+   "verdict": "ok",
+   "final": "Pagyrimas (nebūtina)",
+   "reason": ""
+  },
+  "k09": {
+   "verdict": "ok",
+   "final": "pvz., Puiku, ačiū!",
+   "reason": ""
+  },
+  "k10": {
+   "verdict": "ok",
+   "final": "Vaikai jį matys pranešime ir prie užduoties.",
+   "reason": ""
+  },
+  "k11": {
+   "verdict": "ok",
+   "final": "Patvirtinti ({count})",
+   "reason": ""
+  },
+  "k12": {
+   "verdict": "ok",
+   "final": {
+    "one": "Patvirtinta {count} užduotis.",
+    "few": "Patvirtintos {count} užduotys.",
+    "many": "Patvirtinta {count} užduoties.",
+    "other": "Patvirtinta {count} užduočių."
+   },
+   "reason": ""
+  },
+  "k13": {
+   "verdict": "change",
+   "final": "Ilsisi iki {date}",
+   "reason": "„Pertrauka iki {date}“ = 20 znaków > max 18 (a data to np. „gruodžio 28 d.“); „ilsisi“ + ikona księżyca jasne dla rodzica."
+  },
+  "k14": {
+   "verdict": "ok",
+   "final": "{name}, {date}: pertrauka",
+   "reason": ""
+  },
+  "k15": {
+   "verdict": "ok",
+   "final": "pertrauka",
+   "reason": ""
+  },
+  "k16": {
+   "verdict": "ok",
+   "final": "Lipdukų knygelė",
+   "reason": ""
+  },
+  "k17": {
+   "verdict": "ok",
+   "final": "Peržiūrėti vaiko puslapius",
+   "reason": ""
+  },
+  "k18": {
+   "verdict": "ok",
+   "final": "Pertrauka",
+   "reason": ""
+  },
+  "k19": {
+   "verdict": "ok",
+   "final": "Liga ar kelionė? Tomis dienomis užduočių nebus, o serija palauks.",
+   "reason": ""
+  },
+  "k20": {
+   "verdict": "ok",
+   "final": "Pridėti pertrauką",
+   "reason": ""
+  },
+  "k21": {
+   "verdict": "ok",
+   "final": "{from} – {to}",
+   "reason": ""
+  },
+  "k22": {
+   "verdict": "ok",
+   "final": "Liga",
+   "reason": ""
+  },
+  "k23": {
+   "verdict": "ok",
+   "final": "Kelionė",
+   "reason": ""
+  },
+  "k24": {
+   "verdict": "ok",
+   "final": "Kita",
+   "reason": ""
+  },
+  "k25": {
+   "verdict": "ok",
+   "final": "Keisti",
+   "reason": ""
+  },
+  "k26": {
+   "verdict": "ok",
+   "final": "Nauja pertrauka",
+   "reason": ""
+  },
+  "k27": {
+   "verdict": "ok",
+   "final": "Šių dienų užduotys dings, o serija nenutrūks. Atliktos ir pateiktos užduotys liks, taškai nepasikeis.",
+   "reason": ""
+  },
+  "k28": {
+   "verdict": "ok",
+   "final": "Kuriems vaikams",
+   "reason": ""
+  },
+  "k29": {
+   "verdict": "ok",
+   "final": "Nuo",
+   "reason": ""
+  },
+  "k30": {
+   "verdict": "ok",
+   "final": "Iki (imtinai)",
+   "reason": ""
+  },
+  "k31": {
+   "verdict": "ok",
+   "final": "Priežastis (nebūtina)",
+   "reason": ""
+  },
+  "k32": {
+   "verdict": "ok",
+   "final": "Išsaugoti pertrauką",
+   "reason": ""
+  },
+  "k33": {
+   "verdict": "ok",
+   "final": "Pasirinkite vaiką ir datas: pabaiga negali būti anksčiau už pradžią.",
+   "reason": ""
+  },
+  "k34": {
+   "verdict": "ok",
+   "final": "Keisti pertrauką",
+   "reason": ""
+  },
+  "k35": {
+   "verdict": "ok",
+   "final": "Paskutinė pertraukos diena",
+   "reason": ""
+  },
+  "k36": {
+   "verdict": "ok",
+   "final": "Baigti pertrauką dabar",
+   "reason": ""
+  },
+  "k37": {
+   "verdict": "ok",
+   "final": "Užduotys grįš nuo šiandien. Praėjusios pertraukos dienos nesikeis.",
+   "reason": ""
+  },
+  "k38": {
+   "verdict": "ok",
+   "final": "Atšaukti pertrauką",
+   "reason": ""
+  },
+  "k39": {
+   "verdict": "ok",
+   "final": "Šių dienų užduotys grįš. Tai, ką anksčiau ištrynėte rankiniu būdu, liks ištrinta.",
+   "reason": ""
+  },
+  "k40": {
+   "verdict": "ok",
+   "final": "Pertrauka išsaugota.",
+   "reason": ""
+  },
+  "k41": {
+   "verdict": "ok",
+   "final": "Pertrauka baigta. Užduotys grįžta nuo šiandien.",
+   "reason": ""
+  },
+  "k42": {
+   "verdict": "ok",
+   "final": "Pertrauka atšaukta.",
+   "reason": ""
+  },
+  "k43": {
+   "verdict": "change",
+   "final": "Knygelė: {name}",
+   "reason": "Z imieniem nagłówek przekroczy 24 (np. „Lipdukų knygelė: Gabrielė“ = 25); skrót „knygelė“ już używany w aplikacji („Knygelė jau pilna“)."
+  },
+  "k44": {
+   "verdict": "ok",
+   "final": "Tik peržiūrai. Puslapius keisti gali tik vaikas.",
+   "reason": ""
+  },
+  "k45": {
+   "verdict": "ok",
+   "final": "Lipdukų knygelė dar tuščia.",
+   "reason": ""
+  },
+  "k46": {
+   "verdict": "ok",
+   "final": "Laisva diena!",
+   "reason": ""
+  },
+  "k47": {
+   "verdict": "ok",
+   "final": "Šiandien ilsiesi. Užduotys grįš {day}.",
+   "reason": ""
+  },
+  "k48": {
+   "verdict": "ok",
+   "final": "Atšaukti",
+   "reason": ""
+  },
+  "k49": {
+   "verdict": "ok",
+   "final": "Pakartoti",
+   "reason": ""
+  },
+  "k50": {
+   "verdict": "change",
+   "final": "Braukyk pirštu ten, kur nori ištrinti piešinį.",
+   "reason": "„trintukas ištrins piešinį“ brzmi jak zmazanie całego rysunku; trintukas działa tylko pod palcem."
+  }
+ }
+}
