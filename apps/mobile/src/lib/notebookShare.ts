@@ -263,8 +263,26 @@ function place(ctx: Ctx, x: number, y: number, r: number): void {
 /** The die-cut white edge (and for stickers the soft shadow), as on screen, in output pixels. */
 const edge = (f: number) => `drop-shadow(0 0 ${f}px #fff) drop-shadow(0 0 ${f}px #fff)`;
 
+/**
+ * The picture with its filter (white edge, shadow) on a small canvas of its own, `pad` pixels round it.
+ * A filter set on the big page canvas was paid for over the whole page on every draw: ~0.6 s per sticker
+ * on Złomek (QA 22.12). Drawn here once per picture and size, it costs the sticker's own area.
+ */
+function edged(img: CanvasImageSource, dw: number, dh: number, filter: string, pad: number): HTMLCanvasElement | null {
+  const c = document.createElement('canvas');
+  c.width = Math.max(1, Math.ceil(dw + 2 * pad));
+  c.height = Math.max(1, Math.ceil(dh + 2 * pad));
+  const x = c.getContext('2d');
+  if (!x) return null;
+  x.filter = filter;
+  x.drawImage(img, pad, pad, dw, dh);
+  return c;
+}
+
 function drawStickers(ctx: Ctx, page: NotebookPage, images: Map<string, HTMLImageElement>, W: number, H: number, f: number): void {
   const filter = `${edge(f)} drop-shadow(0 ${2 * f}px ${2 * f}px rgba(0,0,0,0.35))`;
+  const pad = Math.ceil(8 * f + 2);
+  const cache = new Map<string, HTMLCanvasElement | null>();
   for (const s of page.stickers) {
     const img = images.get(s.item);
     if (!img) continue;
@@ -273,10 +291,16 @@ function drawStickers(ctx: Ctx, page: NotebookPage, images: Map<string, HTMLImag
     const a = img.naturalWidth > 0 && img.naturalHeight > 0 ? img.naturalWidth / img.naturalHeight : 1;
     const dw = a >= 1 ? box : box * a;
     const dh = a >= 1 ? box / a : box;
+    const key = `${s.item}|${Math.round(dw)}x${Math.round(dh)}`;
+    if (!cache.has(key)) cache.set(key, edged(img, dw, dh, filter, pad));
+    const pic = cache.get(key);
     ctx.save();
     place(ctx, s.x * W, s.y * H, s.r);
-    ctx.filter = filter;
-    ctx.drawImage(img, -dw / 2, -dh / 2, dw, dh);
+    if (pic) ctx.drawImage(pic, -dw / 2 - pad, -dh / 2 - pad);
+    else {
+      ctx.filter = filter;
+      ctx.drawImage(img, -dw / 2, -dh / 2, dw, dh);
+    }
     ctx.restore();
   }
 }
@@ -383,15 +407,25 @@ async function drawStamps(
   });
   const ready = await Promise.all(list.map((x) => (x ? x.img : Promise.resolve(null))));
   const filter = edge(f);
+  const pad = Math.ceil(4 * f + 2);
+  const edgedOf = new Map<HTMLImageElement, Map<number, HTMLCanvasElement | null>>();
   list.forEach((x, i) => {
     const img = ready[i];
     if (!x || !img) return;
     const box = x.s.s * W;
     const full = box * (1 + (2 * STAMP_PAD) / 100);
+    let sizes = edgedOf.get(img);
+    if (!sizes) edgedOf.set(img, (sizes = new Map()));
+    const k = Math.round(full);
+    if (!sizes.has(k)) sizes.set(k, edged(img, full, full, filter, pad));
+    const pic = sizes.get(k);
     ctx.save();
     place(ctx, x.s.x * W, x.s.y * H, x.s.r);
-    ctx.filter = filter;
-    ctx.drawImage(img, -full / 2, -full / 2, full, full);
+    if (pic) ctx.drawImage(pic, -full / 2 - pad, -full / 2 - pad);
+    else {
+      ctx.filter = filter;
+      ctx.drawImage(img, -full / 2, -full / 2, full, full);
+    }
     ctx.restore();
   });
 }
@@ -496,9 +530,7 @@ export async function renderPage(
   const canvas = document.createElement('canvas');
   canvas.width = W;
   canvas.height = H;
-  // A canvas kept in memory, not on the GPU: reading a GPU canvas back for the image held the main thread
-  // ~1.5 s on a full page (Złomek, WebView 126, QA 22.12). Older WebViews ignore the option.
-  const ctx = canvas.getContext('2d', { willReadFrequently: true } as CanvasRenderingContext2DSettings);
+  const ctx = canvas.getContext('2d');
   if (!ctx) throw new Error('canvas');
   try {
     // Layers bottom to top, as on screen: paper, stickers, drawing, stamps, texts.

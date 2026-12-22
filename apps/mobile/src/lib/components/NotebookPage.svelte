@@ -760,6 +760,19 @@
     bottom: auto;
     top: -14px;
   }
+  /* A text's box is only a line high: the handle stands beside the last letter, not on it (QA 22.12). */
+  .txt .handle {
+    right: -34px;
+    bottom: -18px;
+  }
+  .txt .handle.hl {
+    right: auto;
+    left: -34px;
+  }
+  .txt .handle.ht {
+    bottom: auto;
+    top: -18px;
+  }
   /* A bigger target than it looks (44 px). */
   .handle::before {
     content: '';
