@@ -4,6 +4,7 @@
   import { t } from '../i18n.svelte.js';
   import { pending as busyButton } from '../pending.js';
   import { session } from '../session.svelte.js';
+  import Icon from './Icon.svelte';
   import { shownState } from './StateBadge.svelte';
   import TaskIcon from './TaskIcon.svelte';
 
@@ -48,6 +49,10 @@
     {#if item.description}<p class="desc">{item.description}</p>{/if}
     {#if child.rejection && (state === 'todo' || state === 'overdue')}
       <p class="rejection">{child.rejection.comment ? t('task_card.to_fix_comment', { comment: child.rejection.comment }) : t('task_card.to_fix')}</p>
+    {/if}
+    {#if child.praise && state === 'approved'}
+      <!-- The adult's praise from "Zatwierdź wszystkie" (1.0.31). -->
+      <p class="praise"><Icon name="heart" size={14} filled /> <span>{t('task_card.praise', { praise: child.praise })}</span></p>
     {/if}
   </div>
   <div class="action">
@@ -134,6 +139,22 @@
     border-radius: 8px;
     padding: 4px 8px;
     font-weight: 600;
+  }
+  .praise {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    margin-top: 6px;
+    font-size: 0.9rem;
+    background: var(--success-soft);
+    color: var(--success);
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-weight: 700;
+  }
+  .praise :global(svg) {
+    flex: none;
+    margin-top: 3px;
   }
   .action {
     grid-area: action;

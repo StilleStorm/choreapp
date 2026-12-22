@@ -86,6 +86,7 @@
     onfull,
     ongesture,
     defer = false,
+    readonly = false,
   }: {
     page: NotebookPage;
     pageNo: number;
@@ -113,6 +114,8 @@
     ongesture?: (active: boolean) => void;
     /** Shown by a page turn: the drawing and the stamps come one frame later. */
     defer?: boolean;
+    /** To look at only (an adult's preview, 1.0.31): nothing moves or draws, a sideways swipe still turns the page. */
+    readonly?: boolean;
   } = $props();
 
   const uid = `nb${++pages}`;
@@ -121,7 +124,7 @@
   /** The page while a finger moves something or erases (null = as saved); replaced, never changed in place. */
   let live = $state.raw<NotebookPage | null>(null);
   const shown = $derived(live ?? page);
-  const layer = $derived<ObjectLayer | null>(mode === 'draw' ? null : mode);
+  const layer = $derived<ObjectLayer | null>(readonly || mode === 'draw' ? null : mode);
   /** Page width in pixels (text sizes are fractions of it). */
   let pw = $state(300);
 
@@ -316,7 +319,7 @@
       /* pointer already gone */
     }
     if (fingers.size === 1) {
-      if (mode === 'draw') return startStroke(e, p);
+      if (mode === 'draw' && !readonly) return startStroke(e, p);
       const target = e.target as Element;
       const thing = layer ? target.closest<HTMLElement>(`[data-layer="${layer}"]`) : null;
       const index = thing ? Number(thing.dataset.i) : -1;
@@ -408,6 +411,7 @@
 
   /** A tap on paper: deselect; or, with nothing selected, put a stamp / start a text there. */
   function paperTap(p: Point) {
+    if (readonly) return;
     if (selected !== null || mode === 'stickers') {
       selected = null;
       return;
@@ -596,7 +600,7 @@
     </button>
   {/each}
 
-  {#if !hasContent(shown) && mode === 'stickers'}
+  {#if !hasContent(shown) && mode === 'stickers' && !readonly}
     <p class="empty-page">{t('child_notebook.empty_page')}</p>
   {/if}
 </div>

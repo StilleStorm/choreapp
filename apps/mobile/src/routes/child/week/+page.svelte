@@ -7,6 +7,7 @@
   import { capitalize, dayMonth, weekdayName } from '#lib/format.js';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
+  import { pauseOn } from '#lib/pause.js';
   import { session } from '#lib/session.svelte.js';
 
   let agenda = $state<AgendaDto | null>(null);
@@ -48,7 +49,9 @@
             date: `<span class="muted">${dayMonth(d)}</span>`,
           })}
         </h2>
-        {#if items.length === 0}
+        {#if pauseOn(agenda.pauses, session.me?.id ?? '', d)}
+          <p class="small free paused">{t('child_week.paused_day')}</p>
+        {:else if items.length === 0}
           <p class="muted small free">{t('child_week.free_day')}</p>
         {:else}
           <div class="list">
@@ -80,6 +83,10 @@
   }
   .free {
     padding-left: 4px;
+  }
+  .paused {
+    font-weight: 800;
+    color: var(--success);
   }
   .grow {
     flex: 1;

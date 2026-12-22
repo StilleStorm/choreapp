@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { AgendaDto, AgendaItemDto, ApprovalDto, ApproveResultDto } from '@choreapp/shared';
+  import { APPROVE_ALL_MAX, PRAISE_MAX, type AgendaDto, type AgendaItemDto, type ApprovalDto, type ApproveAllResultDto, type ApproveResultDto } from '@choreapp/shared';
   import { api } from '#lib/api.js';
   import { Busy } from '#lib/busy.svelte.js';
   import Avatar from '#lib/components/Avatar.svelte';
@@ -9,9 +9,10 @@
   import Sheet from '#lib/components/Sheet.svelte';
   import StateBadge, { shownState } from '#lib/components/StateBadge.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
-  import { clockTime, longDate, relativeDay } from '#lib/format.js';
+  import { clockTime, dayMonth, longDate, relativeDay } from '#lib/format.js';
   import { intlTag, t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
+  import { pauseOn } from '#lib/pause.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
   import { pendingCounts } from '#lib/badges.svelte.js';
@@ -112,6 +113,44 @@
     }
   }
 
+  // "Zatwierdź wszystkie" (1.0.31): every report on time; late ones need a decision one by one.
+  const onTime = $derived(approvals.filter((a) => !a.late));
+  const lateCount = $derived(approvals.length - onTime.length);
+  let allOpen = $state(false);
+  let praise = $state('');
+  let allBusy = $state(false);
+  /** The batch's idempotency key: made when the sheet opens, so a retried tap approves once. */
+  let allOpId = '';
+  function openAll() {
+    praise = '';
+    allOpId = crypto.randomUUID();
+    allOpen = true;
+  }
+  async function approveAll() {
+    if (allBusy) return;
+    allBusy = true;
+    const ids = onTime.map((a) => a.completionId);
+    let approved = 0;
+    try {
+      // The server approves at most APPROVE_ALL_MAX per request: bigger days go in turns.
+      for (let i = 0; i < ids.length; i += APPROVE_ALL_MAX) {
+        const r = await api.post<ApproveAllResultDto>('/v1/completions/approve-all', {
+          completionIds: ids.slice(i, i + APPROVE_ALL_MAX),
+          comment: praise.trim() || null,
+          clientOpId: `${allOpId}-${i / APPROVE_ALL_MAX}`,
+        });
+        approved += r.items.filter((x) => x.status === 'approved').length;
+      }
+      allOpen = false;
+      showToast(t('parent_today.toast_approved_all', { count: approved }));
+    } catch (e) {
+      showToast(errorMessage(e));
+    } finally {
+      allBusy = false;
+      await load();
+    }
+  }
+
   // Day state per child
   const today = $derived(agenda?.today ?? session.today);
   function childItems(id: string): AgendaItemDto[] {
@@ -157,6 +196,15 @@
     {:else if approvals.length === 0}
       <p class="card muted small">{t('parent_today.no_approvals')}</p>
     {:else}
+      {#if onTime.length >= 2}
+        <div class="approve-all">
+          <button class="btn success block" onclick={openAll}>
+            <Icon name="check" size={20} />
+            {t('parent_today.approve_all_button', { count: onTime.length })}
+          </button>
+          {#if lateCount > 0}<p class="muted small">{t('parent_today.approve_all_late_note', { count: lateCount })}</p>{/if}
+        </div>
+      {/if}
       {#each approvals as a (a.completionId)}
         {@const m = session.member(a.memberId)}
         <article class="card approval">
@@ -223,10 +271,12 @@
       {@const items = childItems(child.id)}
       {@const todays = items.filter((i) => i.date === today)}
       {@const done = todays.filter((i) => ['approved', 'closed'].includes(stateOf(i, child.id))).length}
+      {@const paused = pauseOn(agenda.pauses, child.id, today)}
       <section class="section">
         <div class="child-head">
           <Avatar name={child.name} url={child.avatarUrl} frameUrl={child.frameUrl} size={32} />
           <h2>{child.name}</h2>
+          {#if paused}<span class="badge accent pause-badge"><Icon name="moon" size={12} /> {t('parent_today.paused_badge', { date: dayMonth(paused.endDate) })}</span>{/if}
           <span class="spacer"></span>
           {#if todays.length > 0}<span class="muted small">{t('parent_today.child_done_count', { done, total: todays.length })}</span>{/if}
         </div>
@@ -295,6 +345,20 @@
   {/if}
 </Sheet>
 
+<Sheet bind:open={allOpen} title={t('parent_today.approve_all_sheet_title')}>
+  <p>{t('parent_today.approve_all_summary', { count: onTime.length })}</p>
+  {#if lateCount > 0}<p class="muted small">{t('parent_today.approve_all_late_note', { count: lateCount })}</p>{/if}
+  <label class="field">
+    <span>{t('parent_today.praise_label')}</span>
+    <input type="text" bind:value={praise} maxlength={PRAISE_MAX} placeholder={t('parent_today.praise_placeholder')} />
+    <span class="hint">{t('parent_today.praise_hint')}</span>
+  </label>
+  <button class="btn success block" onclick={approveAll} use:pending={allBusy}>
+    <Icon name="check" size={20} />
+    {t('parent_today.approve_all_submit', { count: onTime.length })}
+  </button>
+</Sheet>
+
 <OccurrenceSheet bind:open={occOpen} item={occItem} moveNow={occMove} onchange={load} />
 
 {#if toast}<div class="toast" role="status">{toast}</div>{/if}
@@ -329,6 +393,21 @@
   }
   .late-hint {
     margin: 0;
+  }
+  .approve-all {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .approve-all p {
+    margin: 0;
+    text-align: center;
+  }
+  .pause-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
   }
   .amounts {
     display: flex;

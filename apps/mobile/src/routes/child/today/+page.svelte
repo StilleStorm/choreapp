@@ -8,11 +8,12 @@
   import ShieldSavedNotice from '#lib/components/ShieldSavedNotice.svelte';
   import TaskCard from '#lib/components/TaskCard.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
-  import { longDate } from '#lib/format.js';
+  import { longDate, relativeDay } from '#lib/format.js';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { doneLabel } from '#lib/doneLabel.svelte.js';
   import { offline } from '#lib/offline.svelte.js';
+  import { backOn, pauseOn } from '#lib/pause.js';
   import { session } from '#lib/session.svelte.js';
 
   let agenda = $state<AgendaDto | null>(null);
@@ -64,6 +65,9 @@
   // A "wystarczy jedno" task a sibling did is no longer this child's: not in the progress.
   const mine = $derived(todays.filter((i) => child(i).state !== 'closed'));
   const doneCount = $derived(mine.filter((i) => ['approved', 'reported'].includes(child(i).state) || offline.isQueued(i.occurrenceId)).length);
+
+  /** A pause today (illness, a trip): "Wolne!" instead of the tasks. */
+  const paused = $derived(pauseOn(agenda?.pauses, me.id, today));
 
   function child(i: AgendaItemDto) {
     return i.children[0]!;
@@ -132,13 +136,22 @@
 
     <section class="section">
       <h2 class="section-title">{t('child_today.section_today')}</h2>
+      {#if paused}
+        <div class="card empty free-day">
+          <p class="big-emoji"><TaskIcon icon="party" size={64} /></p>
+          <p class="free-title">{t('child_today.paused_title')}</p>
+          <p>{t('child_today.paused_body', { day: relativeDay(backOn(paused), today) })}</p>
+        </div>
+      {/if}
       {#each todays as item (item.occurrenceId)}
         <TaskCard {item} child={child(item)} {today} pending={offline.isQueued(item.occurrenceId)} doneText={doneLabel.for(me.theme)} busy={busy.is(item.occurrenceId)} onreport={() => report(item)} />
       {:else}
-        <div class="card empty">
-          <p class="big-emoji"><TaskIcon icon="party" size={64} /></p>
-          <p>{t('child_today.empty')}</p>
-        </div>
+        {#if !paused}
+          <div class="card empty">
+            <p class="big-emoji"><TaskIcon icon="party" size={64} /></p>
+            <p>{t('child_today.empty')}</p>
+          </div>
+        {/if}
       {/each}
     </section>
   {:else if !error}
@@ -193,6 +206,12 @@
   }
   .big-emoji {
     font-size: 2.5rem;
+  }
+  .free-title {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--text);
   }
   .toast {
     position: fixed;
