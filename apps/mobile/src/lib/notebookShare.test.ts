@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { SHARE_FILE, SHARE_WIDTH, wrapText } from './notebookShare.js';
+import { SHARE_FILE, SHARE_TYPE, SHARE_WIDTH, TEXT_LINE_HEIGHT, baselineFromMetrics, lineBaselines, wrapText } from './notebookShare.js';
 
 /** Every character is 10 px wide (code points, so an emoji counts once). */
 const measure = (s: string) => Array.from(s).length * 10;
@@ -26,8 +26,32 @@ describe('notesik sharing: texts laid out like on the page', () => {
     expect(wrapText('Chúc mừng năm mới', 100, measure)).toEqual(['Chúc mừng', 'năm mới']);
   });
 
-  it('makes a 1080 px picture in one reused cache file', () => {
+  it('makes a 1080 px JPEG in one reused cache file', () => {
     expect(SHARE_WIDTH).toBe(1080);
-    expect(SHARE_FILE).toMatch(/^[a-z-]+\.png$/);
+    expect(SHARE_FILE).toMatch(/^[a-z-]+\.jpg$/);
+    expect(SHARE_TYPE).toBe('image/jpeg');
+  });
+});
+
+describe('notesik sharing: texts at the height they have on the page', () => {
+  it('puts one line’s baseline below the text’s centre by the measured amount', () => {
+    expect(lineBaselines(1, 100, 0.3)).toEqual([30]);
+    expect(lineBaselines(1, 100, 0)).toEqual([0]);
+  });
+
+  it('stacks two lines around the centre, one line height apart', () => {
+    const [a, b] = lineBaselines(2, 100, 0.3);
+    expect(a).toBeCloseTo(-0.5 * TEXT_LINE_HEIGHT * 100 + 30);
+    expect(b).toBeCloseTo(0.5 * TEXT_LINE_HEIGHT * 100 + 30);
+    expect(b! - a!).toBeCloseTo(TEXT_LINE_HEIGHT * 100);
+  });
+
+  it('places the baseline from font metrics like CSS (even split of the extra line height)', () => {
+    // Line box 1.15 em; content ascent 0.9 em, descent 0.3 em: the baseline is 0.3 em below the middle.
+    expect(baselineFromMetrics(90, 30, 100)).toBeCloseTo(0.3);
+    // A tall font (Baloo 2-like ascent 1.16, descent 0.56) and a symmetric one.
+    expect(baselineFromMetrics(116, 56, 100)).toBeCloseTo(0.3);
+    expect(baselineFromMetrics(50, 50, 100)).toBe(0);
+    expect(baselineFromMetrics(10, 5, 0)).toBe(0);
   });
 });

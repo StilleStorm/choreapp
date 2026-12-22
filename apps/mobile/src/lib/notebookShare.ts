@@ -1,6 +1,6 @@
 /**
  * Sharing a notesik page (1.0.30, only when an adult allowed it): the page is
- * drawn into a PNG on the phone (canvas, 1080 px wide) and handed to Android's
+ * drawn into a JPEG on the phone (canvas, 1080 px wide) and handed to Android's
  * share sheet; the child picks the app. Nothing goes through our server.
  *
  * The image is only the page: paper, stickers, drawing, stamps and texts, plus
@@ -33,7 +33,16 @@ import { CRAYON_DOTS, CRAYON_TILE, PALETTE, colorOf, paintLayers, perfMark, perf
 /** Width of the shared image in pixels (height 1:√2). */
 export const SHARE_WIDTH = 1080;
 /** The one file in the app's cache that each share overwrites (no copies pile up). */
-export const SHARE_FILE = 'notesik-share.png';
+export const SHARE_FILE = 'notesik-share.jpg';
+/**
+ * JPEG, not PNG: the WebView encodes on the main thread in one block, and a
+ * PNG of a full page froze the screen for 1.5–3 s on a slow phone; messengers
+ * recompress the picture anyway. The page has no see-through parts.
+ */
+export const SHARE_TYPE = 'image/jpeg';
+export const SHARE_QUALITY = 0.9;
+/** Line height of a text on the page (NotebookPage `.txt`), in ems. */
+export const TEXT_LINE_HEIGHT = 1.15;
 
 /** What the page looks like on screen in the current theme (read from the page element). */
 export interface PageLook {
@@ -46,6 +55,11 @@ export interface PageLook {
   inkOpacity: number;
   /** The theme's display font (texts). */
   font: string;
+  /**
+   * Where the page puts a text line's baseline: ems below the middle of the
+   * line (measured on screen; NaN: not known, the canvas's font metrics are used).
+   */
+  baseline: number;
   /** Dark theme paper: drawings and texts in their lighter shades. */
   dark: boolean;
   /** The app's name, small in a corner (empty: none). */
@@ -64,9 +78,57 @@ export function lookOf(el: HTMLElement, dark: boolean, mark: string): PageLook {
     ink: ink?.color || '#5d5d6e',
     inkOpacity: ink ? Number(ink.opacity) || 0 : 0.3,
     font: getComputedStyle(el).getPropertyValue('--font-display').trim() || 'sans-serif',
+    baseline: baselineOf(el),
     dark,
     mark,
   };
+}
+
+/**
+ * Measures where CSS puts the baseline of a text line on the page: a hidden
+ * line in the texts' font and line height, with an empty inline block (it
+ * sits on the baseline). Exactly the browser's own layout, with each theme's
+ * font (and Vietnamese / Japanese stand-ins) and their metric overrides.
+ */
+function baselineOf(el: HTMLElement): number {
+  const size = 200;
+  const probe = document.createElement('div');
+  probe.setAttribute('aria-hidden', 'true');
+  probe.style.cssText =
+    `position:absolute;left:0;top:0;margin:0;padding:0;border:0;visibility:hidden;pointer-events:none;white-space:nowrap;` +
+    `font-family:var(--font-display);font-weight:700;font-size:${size}px;line-height:${TEXT_LINE_HEIGHT}`;
+  probe.textContent = 'Hg';
+  const mark = document.createElement('span');
+  mark.style.cssText = 'display:inline-block;width:0;height:0;margin:0;padding:0;border:0';
+  probe.appendChild(mark);
+  el.appendChild(probe);
+  try {
+    const line = probe.offsetHeight;
+    // The probe is the mark's offset parent (positioned): offsetTop is from the line's top.
+    if (!(line > 0) || mark.offsetParent !== probe) return NaN;
+    return (mark.offsetTop - line / 2) / size;
+  } finally {
+    probe.remove();
+  }
+}
+
+/**
+ * Baselines of a text's lines, from its centre (y down, in pixels): the lines
+ * are stacked around the centre like the block on screen, and in each line
+ * the baseline sits `baseline` ems below the line's middle.
+ */
+export function lineBaselines(lines: number, size: number, baseline: number, lineHeight = TEXT_LINE_HEIGHT): number[] {
+  const lh = lineHeight * size;
+  return Array.from({ length: lines }, (_, i) => (i - (lines - 1) / 2) * lh + baseline * size);
+}
+
+/**
+ * The same from the font's metrics, when the page could not be measured: CSS
+ * splits the line's extra height evenly above the ascent and below the
+ * descent, so the baseline is (ascent − descent) / 2 below the middle.
+ */
+export function baselineFromMetrics(ascent: number, descent: number, size: number): number {
+  return size > 0 ? (ascent - descent) / 2 / size : 0;
 }
 
 type Ctx = CanvasRenderingContext2D;
@@ -124,6 +186,9 @@ function stampImage(def: NotebookStamp, color: string | undefined, px: number): 
 // --- paper -------------------------------------------------------------------------
 
 function drawPaper(ctx: Ctx, page: NotebookPage, look: PageLook, W: number, H: number, f: number): void {
+  // Opaque underneath (a JPEG has no see-through parts), then the paper.
+  ctx.fillStyle = look.dark ? '#000000' : '#ffffff';
+  ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = look.paper;
   ctx.fillRect(0, 0, W, H);
   const lw = Math.max(1, Math.round(f));
@@ -363,18 +428,28 @@ export function wrapText(text: string, maxWidth: number, measure: (s: string) =>
   return out;
 }
 
+/** Baseline (ems below a line's middle) from the canvas's metrics of the current font. */
+function metricsBaseline(ctx: Ctx, size: number): number {
+  const m = ctx.measureText('Hg') as TextMetrics & { fontBoundingBoxAscent?: number; fontBoundingBoxDescent?: number };
+  if (m.fontBoundingBoxAscent !== undefined && m.fontBoundingBoxDescent !== undefined) return baselineFromMetrics(m.fontBoundingBoxAscent, m.fontBoundingBoxDescent, size);
+  // No font metrics: centre the capitals' height on the line's middle.
+  const h = ctx.measureText('H') as TextMetrics & { actualBoundingBoxAscent?: number };
+  return h.actualBoundingBoxAscent ? h.actualBoundingBoxAscent / 2 / size : 0.35;
+}
+
 function drawTexts(ctx: Ctx, texts: readonly NoteText[], look: PageLook, W: number, H: number): void {
   for (const s of texts) {
     const size = s.s * W;
     ctx.save();
     setFont(ctx, size, look.font);
     const lines = wrapText(s.t, 0.9 * W, (x) => ctx.measureText(x).width);
-    const lh = 1.15 * size;
+    const ys = lineBaselines(lines.length, size, Number.isFinite(look.baseline) ? look.baseline : metricsBaseline(ctx, size));
     place(ctx, s.x * W, s.y * H, s.r);
     ctx.fillStyle = colorOf(s.c, look.dark);
     ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    lines.forEach((line, i) => ctx.fillText(line, 0, (i - (lines.length - 1) / 2) * lh));
+    // Alphabetic, placed where CSS puts the baseline ('middle' sat lower than on screen).
+    ctx.textBaseline = 'alphabetic';
+    lines.forEach((line, i) => ctx.fillText(line, 0, ys[i]!));
     ctx.restore();
   }
 }
@@ -439,14 +514,21 @@ export async function renderPage(
   return canvas;
 }
 
-/** PNG of the canvas (encoded off the main thread by the browser); the canvas memory is freed. */
-export function toPng(canvas: HTMLCanvasElement): Promise<Blob> {
+/**
+ * The canvas as a JPEG; the canvas memory is freed. Chrome 88's WebView
+ * encodes on the main thread, which is why it is a JPEG (see SHARE_TYPE).
+ */
+export function toImage(canvas: HTMLCanvasElement): Promise<Blob> {
   return new Promise((resolve, reject) =>
-    canvas.toBlob((blob) => {
-      canvas.width = canvas.height = 0;
-      if (blob) resolve(blob);
-      else reject(new Error('png'));
-    }, 'image/png'),
+    canvas.toBlob(
+      (blob) => {
+        canvas.width = canvas.height = 0;
+        if (blob) resolve(blob);
+        else reject(new Error('image'));
+      },
+      SHARE_TYPE,
+      SHARE_QUALITY,
+    ),
   );
 }
 
@@ -460,13 +542,13 @@ function base64Of(blob: Blob): Promise<string> {
 }
 
 /**
- * Hands the PNG to the system share sheet. On the phone: one file in the
+ * Hands the picture to the system share sheet. On the phone: one file in the
  * app's cache (overwritten by the next share, so no copies pile up) and the
  * Share plugin (the WebView has no Web Share with files). In a browser: Web
  * Share if it takes files, else a download. Returns false when the child
  * closed the sheet without sharing.
  */
-export async function sharePng(blob: Blob, dialogTitle: string): Promise<boolean> {
+export async function shareImage(blob: Blob, dialogTitle: string): Promise<boolean> {
   const { Capacitor } = await import('@capacitor/core');
   if (Capacitor.isNativePlatform()) {
     const [{ Filesystem, Directory }, { Share }] = await Promise.all([import('@capacitor/filesystem'), import('@capacitor/share')]);
@@ -479,7 +561,7 @@ export async function sharePng(blob: Blob, dialogTitle: string): Promise<boolean
       throw e;
     }
   }
-  const file = new File([blob], SHARE_FILE, { type: 'image/png' });
+  const file = new File([blob], SHARE_FILE, { type: SHARE_TYPE });
   const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean };
   if (nav.share && nav.canShare?.({ files: [file] })) {
     try {
@@ -498,7 +580,7 @@ export async function sharePng(blob: Blob, dialogTitle: string): Promise<boolean
   return true;
 }
 
-/** Renders and shares one page; timed with User Timing (nb:share-render → nb:share-png, nb:share-sheet). */
+/** Renders and shares one page; timed with User Timing (nb:share-render → nb:share-image, nb:share-sheet). */
 export async function sharePage(
   page: NotebookPage,
   look: PageLook,
@@ -507,9 +589,9 @@ export async function sharePage(
   dialogTitle: string,
 ): Promise<boolean> {
   perfMark('nb:share-render');
-  const png = await toPng(await renderPage(page, look, items, stamps));
-  perfMeasure('nb:share-png', 'nb:share-render');
-  const shared = await sharePng(png, dialogTitle);
+  const image = await toImage(await renderPage(page, look, items, stamps));
+  perfMeasure('nb:share-image', 'nb:share-render');
+  const shared = await shareImage(image, dialogTitle);
   perfMeasure('nb:share-sheet', 'nb:share-render');
   return shared;
 }
