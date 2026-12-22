@@ -8,7 +8,7 @@
   import ShieldSavedNotice from '#lib/components/ShieldSavedNotice.svelte';
   import TaskCard from '#lib/components/TaskCard.svelte';
   import TaskIcon from '#lib/components/TaskIcon.svelte';
-  import { longDate, relativeDay } from '#lib/format.js';
+  import { dayMonth, longDate } from '#lib/format.js';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { doneLabel } from '#lib/doneLabel.svelte.js';
@@ -140,7 +140,7 @@
         <div class="card empty free-day">
           <p class="big-emoji"><TaskIcon icon="party" size={64} /></p>
           <p class="free-title">{t('child_today.paused_title')}</p>
-          <p>{t('child_today.paused_body', { day: relativeDay(backOn(paused), today) })}</p>
+          <p>{backOn(paused) === addDays(today, 1) ? t('child_today.paused_body_tomorrow') : t('child_today.paused_body_date', { date: dayMonth(backOn(paused)) })}</p>
         </div>
       {/if}
       {#each todays as item (item.occurrenceId)}

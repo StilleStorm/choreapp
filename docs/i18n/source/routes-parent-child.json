@@ -3479,16 +3479,24 @@
   "max": 16,
   "file": "apps/mobile/src/routes/child/today/+page.svelte:142"
  },
- "child_today.paused_body": {
-  "pl": "Dziś odpoczywasz. Zadania wracają {day}.",
-  "vars": {
-   "day": "pierwszy dzień po pauzie: „jutro” albo data (lib/format relativeDay)"
-  },
+ "child_today.paused_body_tomorrow": {
   "who": "child",
   "where": "Ekran Dziś dziecka w dniu pauzy, tekst pod „Wolne!”",
   "where_en": "Child's Today screen on a pause day, text under the big title",
   "file": "apps/mobile/src/routes/child/today/+page.svelte:143",
-  "note": "Bez wspominania choroby; seria dziecka czeka."
+  "note": "Pauza kończy się dziś; bez wspominania choroby.",
+  "pl": "Dziś odpoczywasz. Zadania wracają jutro."
+ },
+ "child_today.paused_body_date": {
+  "who": "child",
+  "where": "Ekran Dziś dziecka w dniu pauzy, tekst pod „Wolne!”",
+  "where_en": "Child's Today screen on a pause day, text under the big title",
+  "file": "apps/mobile/src/routes/child/today/+page.svelte:143",
+  "note": "Zdanie musi pasować do samej daty (bez dnia tygodnia); w językach z rodzajnikiem/przyimkiem przy dacie dodaj go w tekście.",
+  "pl": "Dziś odpoczywasz. Zadania wracają {date}.",
+  "vars": {
+   "date": "pierwszy dzień po pauzie, dzień i miesiąc (np. 5 stycznia; lib/format dayMonth)"
+  }
  },
  "child_shop.redeemed_one_parent": {
   "pl": "Wybrane! Rodzic dostał powiadomienie.",

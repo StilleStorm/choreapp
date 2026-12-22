@@ -142,7 +142,7 @@
         approved += r.items.filter((x) => x.status === 'approved').length;
       }
       allOpen = false;
-      showToast(t('parent_today.toast_approved_all', { count: approved }));
+      if (approved > 0) showToast(t('parent_today.toast_approved_all', { count: approved }));
     } catch (e) {
       showToast(errorMessage(e));
     } finally {
