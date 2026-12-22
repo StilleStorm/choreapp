@@ -1,15 +1,27 @@
 /** Reporting "Zrobiłem", the approvals queue, approve and reject. */
 import { addedAfterDue, childState, dueInstant, lateGraceEnd, localDateAt, type CompletionRecord } from '@choreapp/core';
-import { approveBody, parentCompleteBody, rejectBody, reportBody, type ApprovalDto, type ApproveResultDto, type ParentCompleteResultDto } from '@choreapp/shared';
+import {
+  approveAllBody,
+  approveBody,
+  parentCompleteBody,
+  rejectBody,
+  reportBody,
+  type ApprovalDto,
+  type ApproveAllItemDto,
+  type ApproveAllResultDto,
+  type ApproveResultDto,
+  type DropResultDto,
+  type ParentCompleteResultDto,
+} from '@choreapp/shared';
 import { Hono } from 'hono';
 import type { AppBindings } from '../env.js';
 import { requireChild, requireParent } from '../lib/auth.js';
 import { newId } from '../lib/crypto.js';
-import { all, first, isUniqueViolation, run } from '../lib/db.js';
+import { all, allIn, first, isUniqueViolation, run } from '../lib/db.js';
 import { ApiError, background, body, notFound } from '../lib/http.js';
 import { loadFamily } from '../lib/rows.js';
 import type { CompletionRow } from '../services/agenda.js';
-import { approve, loadPendingCompletion, moveToToday, moveToTodayFuture } from '../services/approval.js';
+import { approve, isLateReport, loadPendingCompletion, moveToToday, moveToTodayFuture, type PendingCompletion } from '../services/approval.js';
 import { plMessage } from '../lib/i18n.js';
 import { localizeDrop } from '../services/catalogNames.js';
 import { notifyParentsOfReport, notifyReviewed } from '../services/notify.js';
@@ -259,6 +271,64 @@ export const reviews = new Hono<AppBindings>()
     const drop = await approve(c.env, family, pending, memberId, new URL(c.req.url).origin, Date.now(), b.points);
     await background(c, notifyReviewed(c.env, family, { ...pending, points: drop.points }, true, null, drop));
     const dto: ApproveResultDto = { completionId: pending.id, drop: await localizeDrop(c.env.DB, c.get('auth').locale, drop) };
+    return c.json(dto);
+  })
+
+  /**
+   * "Zatwierdź wszystkie" (1.0.31): approves the reports the adult saw, one by
+   * one through approve() (points, stickers, streak packs, piggy and the
+   * child's notification exactly as for single approvals), with an optional
+   * praise for all of them. Late reports are left for a decision one by one.
+   * Every report gets its own result. A retry with the same clientOpId gives
+   * the reports this batch approved as approved again (without their drops:
+   * the first answer had them), and approves nothing twice.
+   */
+  .post('/completions/approve-all', requireParent, async (c) => {
+    const b = await body(c, approveAllBody);
+    const { familyId, memberId, locale } = c.get('auth');
+    const family = await loadFamily(c.env, familyId);
+    const origin = new URL(c.req.url).origin;
+    const comment = b.comment?.trim() || null;
+    const ids = [...new Set(b.completionIds)];
+    const earlier = new Map(
+      (
+        await allIn<{ id: string; points: number | null }>(
+          c.env.DB,
+          (ph) => `SELECT c.id, (SELECT SUM(l.amount) FROM points_ledger l WHERE l.completion_id = c.id AND l.reason = 'task') AS points
+                     FROM completion c JOIN occurrence o ON o.id = c.occurrence_id JOIN task t ON t.id = o.task_id
+                    WHERE c.id IN (${ph}) AND c.approve_op_id = ? AND c.status = 'approved' AND t.family_id = ?`,
+          ids,
+          b.clientOpId,
+          familyId,
+        )
+      ).map((r) => [r.id, r.points ?? 0]),
+    );
+    const items: ApproveAllItemDto[] = [];
+    const approved: { pending: PendingCompletion; drop: DropResultDto }[] = [];
+    for (const id of ids) {
+      const again = earlier.get(id);
+      if (again !== undefined) {
+        items.push({ completionId: id, status: 'approved', points: again, drop: null });
+        continue;
+      }
+      try {
+        const pending = await loadPendingCompletion(c.env, familyId, id);
+        if (isLateReport(pending, family.timezone)) {
+          items.push({ completionId: id, status: 'late' });
+          continue;
+        }
+        const drop = await approve(c.env, family, pending, memberId, origin, Date.now(), undefined, { comment, opId: b.clientOpId });
+        approved.push({ pending, drop });
+        items.push({ completionId: id, status: 'approved', points: drop.points, drop: await localizeDrop(c.env.DB, locale, drop) });
+      } catch (e) {
+        // Reviewed by another adult meanwhile, or gone: this one is simply not waiting any more.
+        if (e instanceof ApiError && (e.code === 'not_found' || e.code === 'not_pending')) items.push({ completionId: id, status: 'gone' });
+        else if (e instanceof ApiError && e.code === 'move_to_today') items.push({ completionId: id, status: 'late' });
+        else throw e;
+      }
+    }
+    await background(c, Promise.all(approved.map((a) => notifyReviewed(c.env, family, { ...a.pending, points: a.drop.points }, true, comment, a.drop))));
+    const dto: ApproveAllResultDto = { items };
     return c.json(dto);
   })
 

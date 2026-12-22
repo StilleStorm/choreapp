@@ -227,7 +227,12 @@ export async function notifyReviewed(
         ? {
             type: 'approved',
             title: t('notify.approved_title', { points: c.points }),
-            body: drop && (drop.items.length > 0 || drop.streakPack) ? t('notify.approved_body_new_sticker', { title: c.title }) : c.title,
+            // The adult's praise ("Zatwierdź wszystkie") says the most; stickers still open the collection.
+            body: comment
+              ? t('notify.approved_body_praise', { title: c.title, praise: comment })
+              : drop && (drop.items.length > 0 || drop.streakPack)
+                ? t('notify.approved_body_new_sticker', { title: c.title })
+                : c.title,
             data: { screen: drop && drop.items.length > 0 ? 'collection' : 'points' },
           }
         : {

@@ -38,7 +38,7 @@ function pageId(raw: string): string {
 }
 
 export const notebook = new Hono<AppBindings>()
-  /** The child's own notebook ("me"); a parent may read any child's (no screen for it yet). The list of pages only. */
+  /** The child's own notebook ("me"); every adult of the family may read any of its children's (the read-only preview, 1.0.31). The list of pages only. */
   .get('/members/:id/notebook', async (c) => {
     const memberId = await resolveChild(c.env, c.get('auth'), c.req.param('id'));
     const pages = await all<NotebookPageInfo>(

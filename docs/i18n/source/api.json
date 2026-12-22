@@ -73,6 +73,18 @@
   "where_en": "Push notification body after approval when the child got a sticker; without a sticker the body is just the mission title",
   "file": "apps/api/src/services/notify.ts:180"
  },
+ "notify.approved_body_praise": {
+  "pl": "{title} · {praise}",
+  "vars": {
+   "title": "tytuł zadania",
+   "praise": "krótka pochwała wpisana przez rodzica przy „Zatwierdź wszystkie” (treść użytkownika, do 80 znaków)"
+  },
+  "who": "child",
+  "where": "Powiadomienie push (treść) po zatwierdzeniu, gdy rodzic dopisał pochwałę: tytuł zadania i pochwała rodzica",
+  "where_en": "Push notification body after approval when the parent added praise: the mission title and the parent's praise",
+  "file": "apps/api/src/services/notify.ts:231",
+  "note": "Pochwała to tekst rodzica, nie tłumaczymy go; tylko układ i znak oddzielający (jak w notify.approved_body_new_sticker)."
+ },
  "notify.rejected_title": {
   "pl": "Do poprawki: {title}",
   "vars": {

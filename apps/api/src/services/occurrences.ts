@@ -7,6 +7,7 @@ import { addDays, expandOccurrences, parseRRule, type LocalDate } from '@choreap
 import { newId } from '../lib/crypto.js';
 import { all } from '../lib/db.js';
 import type { TaskRow } from '../lib/rows.js';
+import { applyPauses } from './pauses.js';
 
 export const HORIZON_DAYS = 14;
 
@@ -37,7 +38,14 @@ export async function ensureOccurrences(db: D1Database, tasks: readonly TaskRow[
       );
     }
   }
-  for (let i = 0; i < stmts.length; i += 50) await db.batch(stmts.slice(i, i + 50));
+  let added = 0;
+  for (let i = 0; i < stmts.length; i += 50) {
+    for (const r of await db.batch(stmts.slice(i, i + 50))) added += r.meta.changes ?? 0;
+  }
+  // New days of a paused child are paused too (1.0.31). Only when something was added.
+  if (added > 0) {
+    for (const familyId of new Set(tasks.filter((t) => !t.archived_at).map((t) => t.family_id))) await applyPauses(db, familyId, from, to);
+  }
   return stmts.length;
 }
 

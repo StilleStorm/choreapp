@@ -269,6 +269,37 @@ describe('notesik', () => {
     expect((await call('GET', '/v1/members/me/notebook')).status).toBe(401);
   });
 
+  it('the parent preview (1.0.31): every adult of the family reads; children of other families never do', async () => {
+    const { fam, kid, ids } = await setup();
+    await put(kid.token, P1, { baseRev: 0, page: page({ stickers: [sticker(ids[0]!)] }) });
+    // A second adult (not the administrator) reads the list, the page and the stickers' pictures.
+    const inv = await call('POST', '/v1/invites', { token: fam.parentToken, json: { role: 'parent' } });
+    const dad = await call('POST', '/v1/invites/redeem', {
+      json: { token: inv.body.token, name: 'Tata', email: `tata${Date.now()}@example.com`, password: 'haslo-taty-123' },
+    });
+    expect(dad.status).toBe(201);
+    const list = await call('GET', `/v1/members/${kid.id}/notebook`, { token: dad.body.token });
+    expect(list.status).toBe(200);
+    expect(list.body.pages.map((p: { id: string }) => p.id)).toEqual([P1]);
+    const one = await call('GET', `/v1/members/${kid.id}/notebook/pages/${P1}`, { token: dad.body.token });
+    expect(one.body.page.stickers[0].item).toBe(ids[0]);
+    const col = await call('GET', `/v1/members/${kid.id}/collection`, { token: dad.body.token });
+    expect(col.status).toBe(200);
+    // A 304 for the copy the preview already has.
+    expect((await call('GET', `/v1/members/${kid.id}/notebook/pages/${P1}`, { token: dad.body.token, headers: { 'If-None-Match': '"1"' } })).status).toBe(304);
+
+    // A child of another family: not by id, and "me" is their own (empty) notebook.
+    const other = await registerFamily('Nowakowie');
+    const stranger = await addChild(other, 'Zosia');
+    expect((await call('GET', `/v1/members/${kid.id}/notebook`, { token: stranger.token })).status).toBe(403);
+    expect((await call('GET', `/v1/members/${kid.id}/notebook/pages/${P1}`, { token: stranger.token })).status).toBe(403);
+    expect((await getPage(stranger.token, P1)).status).toBe(404);
+    expect((await call('GET', `/v1/members/${kid.id}/notebook/pages/${P1}`, { token: other.parentToken })).status).toBe(404);
+    // An adult phone switched into the stranger's account is that child: the same.
+    const swap = await call('POST', `/v1/members/${stranger.id}/session`, { token: other.parentToken });
+    expect((await call('GET', `/v1/members/${kid.id}/notebook`, { token: swap.body.token })).status).toBe(403);
+  });
+
   it('works on an adult phone switched into the child (swap)', async () => {
     const { fam, kid, ids } = await setup();
     const swap = await call('POST', `/v1/members/${kid.id}/session`, { token: fam.parentToken });
