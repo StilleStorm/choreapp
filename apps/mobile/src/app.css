@@ -1,5 +1,7 @@
 /* Japanese fonts, furigana and line heights; every rule is under :lang(ja). */
 @import './lib/themes/themes-ja.css';
+/* Vietnamese look-alike fonts for themes without Vietnamese, line heights; every rule is under :lang(vi). */
+@import './lib/themes/themes-vi.css';
 
 /*
  * Base tokens. The default look (no data-theme) is refined at the end of this

@@ -1,0 +1,67 @@
+/*
+ * Vietnamese: theme fonts, line heights, no capitals. Everything here is under :lang(vi) (i18n.svelte.ts sets
+ * <html lang>), so no other language is touched and no look-alike font file is fetched for them.
+ * Font files and @font-face rules: static/fonts/vi (fonts-vi.css, linked in app.html; built by
+ * local-assets/i18n/fonts-vi/build/build_vi.py).
+ *
+ * Theme fonts with Google's 'vietnamese' subset keep working as they are (fonts-vi.css adds the subset under
+ * their name). The ones without it would draw nearly every Vietnamese word in two fonts (the letters with tone
+ * marks from the system font), so these themes switch to a whole look-alike family that has Vietnamese.
+ * The same swap for the theme picker's previews: themes/viFonts.ts (VI_FONT_SWAP, kept equal by fonts.test.ts).
+ */
+:root:lang(vi)[data-theme='pixel'] {
+  /* Pixelify Sans -> VT323 (pixel font with Vietnamese, size-adjusted in fonts-vi.css) */
+  --font: 'VT323', 'Courier New', monospace;
+  --font-display: 'VT323', 'Courier New', monospace;
+}
+:root:lang(vi)[data-theme='magical'] {
+  /* Fredoka -> M PLUS Rounded 1c (also the Ukrainian stand-in) */
+  --font: 'M PLUS Rounded 1c', system-ui, sans-serif;
+  --font-display: 'M PLUS Rounded 1c', system-ui, sans-serif;
+}
+:root:lang(vi)[data-theme='guild'] {
+  /* Cinzel -> Cormorant SC */
+  --font-display: 'Cormorant SC', serif;
+}
+:root:lang(vi)[data-theme='ink'] {
+  /* Kaushan Script -> Pacifico */
+  --font-display: 'Pacifico', cursive;
+}
+:root:lang(vi)[data-theme='retro90'] {
+  /* Rubik -> Be Vietnam Pro, Righteous -> Rowdies */
+  --font: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-display: 'Rowdies', sans-serif;
+}
+:root:lang(vi)[data-theme='monsters'] {
+  /* Lilita One -> Paytone One */
+  --font-display: 'Paytone One', sans-serif;
+}
+:root:lang(vi)[data-theme='idols'] {
+  /* Poppins -> Be Vietnam Pro */
+  --font: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-display: 'Be Vietnam Pro', system-ui, sans-serif;
+}
+:root:lang(vi)[data-theme='detective'] {
+  /* Courier Prime -> IBM Plex Mono */
+  --font: 'IBM Plex Mono', 'Courier New', monospace;
+}
+:root:lang(vi)[data-theme='capybara'] {
+  /* Outfit -> Onest */
+  --font: 'Onest', system-ui, sans-serif;
+  --font-display: 'Onest', system-ui, sans-serif;
+}
+:root:lang(vi)[data-theme='comic'] {
+  /* Titan One -> Paytone One */
+  --font-display: 'Paytone One', sans-serif;
+}
+
+/* Tone marks above a circumflex (ế, Ễ) and below a letter (ạ, ộ) need room: headings get a little more than
+   the 1.2 of app.css (body text stays at 1.4). */
+:root:lang(vi) :is(h1, h2, h3) {
+  line-height: 1.3;
+}
+
+/* No capitals in the interface (docs/i18n/lang/vi.md): stacked marks on capitals (Ầ, Ễ) are tall and get cut. */
+:root:lang(vi) :is(.section-title, .label, .cv-kicker) {
+  text-transform: none;
+}
