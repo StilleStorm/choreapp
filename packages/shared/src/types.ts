@@ -1,5 +1,5 @@
 /** Response shapes returned by the API. */
-import type { ChildTaskState, LocalDate, LocalTime, Rarity, Recurrence } from '@choreapp/core';
+import type { ChildTaskState, LocalDate, LocalTime, NotebookPage, Rarity, Recurrence } from '@choreapp/core';
 
 export type Role = 'parent' | 'child';
 
@@ -490,4 +490,16 @@ export interface AppReleaseDto {
   size?: number | null;
   /** SHA-256 of the APK (hex), checked after the download when known. */
   sha256?: string | null;
+}
+
+/** GET /v1/members/:id/notebook. No notebook yet = rev 0 and one empty page. */
+export interface NotebookDto {
+  rev: number;
+  pages: NotebookPage[];
+}
+
+/** PUT /v1/me/notebook. `replaced`: someone saved in between (another phone), and this save won. */
+export interface NotebookSavedDto {
+  rev: number;
+  replaced: boolean;
 }

@@ -1,7 +1,7 @@
 /**
  * Request schemas and response types shared by the API and the app.
  */
-import { isLocalDate, isLocalTime, isValidTimeZone } from '@choreapp/core';
+import { NOTEBOOK, PAPER_COLORS, PAPER_PATTERNS, isLocalDate, isLocalTime, isValidTimeZone } from '@choreapp/core';
 import { isLocale } from '@choreapp/i18n';
 import { z } from 'zod';
 
@@ -293,6 +293,42 @@ export const approveBody = z.object({ points: z.number().int().min(0).max(1000).
 export type ApproveBody = z.infer<typeof approveBody>;
 
 export const rejectBody = z.object({ comment: z.string().trim().max(300).nullable().optional() });
+
+// ---------------------------------------------------------------------------
+// Notesik (the child's sticker notebook, 1.0.30)
+// ---------------------------------------------------------------------------
+
+export { NOTEBOOK, PAPER_COLORS, PAPER_PATTERNS };
+
+/** A page's paper. Pages saved before paper could be chosen get the default (lines, theme colour). */
+export const notebookPaper = z.object({ p: z.enum(PAPER_PATTERNS), c: z.enum(PAPER_COLORS) });
+
+/** Layout only: which sticker (item id) and where. Pictures come from the collection, never URLs. */
+export const notebookSticker = z.object({
+  item: id,
+  x: z.number().min(0).max(1),
+  y: z.number().min(0).max(1),
+  w: z.number().min(NOTEBOOK.minW).max(NOTEBOOK.maxW),
+  r: z.number().min(-180).max(180),
+});
+
+export const notebookPage = z.object({
+  bg: notebookPaper.default({ p: 'lines', c: 'theme' }),
+  stickers: z.array(notebookSticker).max(NOTEBOOK.perPage),
+});
+
+export const notebookPages = z
+  .array(notebookPage)
+  .min(1)
+  .max(NOTEBOOK.pages)
+  .refine((pages) => pages.reduce((n, p) => n + p.stickers.length, 0) <= NOTEBOOK.total, 'too_many_stickers');
+
+/** PUT /v1/me/notebook: the whole notebook, with the revision it was edited from. */
+export const notebookBody = z.object({
+  baseRev: z.number().int().min(0),
+  pages: notebookPages,
+});
+export type NotebookBody = z.infer<typeof notebookBody>;
 
 // ---------------------------------------------------------------------------
 // Shop, rewards, packs

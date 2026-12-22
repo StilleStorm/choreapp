@@ -8,6 +8,7 @@ import { account, publicAccount } from './routes/account.js';
 import { appRelease } from './routes/app.js';
 import { files } from './routes/files.js';
 import { invites, publicInvites } from './routes/invites.js';
+import { notebook } from './routes/notebook.js';
 import { passwordReset } from './routes/passwordReset.js';
 import { piggy } from './routes/piggy.js';
 import { points } from './routes/points.js';
@@ -20,8 +21,9 @@ import { runCron } from './services/cron.js';
 export const app = new Hono<AppBindings>();
 
 // The app runs in a Capacitor WebView (origin https://localhost) and sends a
-// bearer token, never cookies, so any origin may call the API.
-app.use('*', cors({ origin: '*', allowHeaders: ['Authorization', 'Content-Type'], maxAge: 86400 }));
+// bearer token, never cookies, so any origin may call the API. If-None-Match:
+// the notebook is fetched with its last revision (304 when unchanged).
+app.use('*', cors({ origin: '*', allowHeaders: ['Authorization', 'Content-Type', 'If-None-Match'], exposeHeaders: ['ETag'], maxAge: 86400 }));
 
 app.get('/', (c) => c.json({ name: 'choreapp-api', ok: true }));
 
@@ -30,7 +32,7 @@ app.route('/', pages);
 
 // Everything mounted on `authed` requires a session. Public routes are
 // registered first so they answer before the auth middleware runs.
-const authed = new Hono<AppBindings>().use(requireAuth).route('/', invites).route('/', account).route('/', tasks).route('/', templates).route('/', reviews).route('/', points).route('/', piggy).route('/', shop).route('/', appRelease);
+const authed = new Hono<AppBindings>().use(requireAuth).route('/', invites).route('/', account).route('/', tasks).route('/', templates).route('/', reviews).route('/', points).route('/', piggy).route('/', notebook).route('/', shop).route('/', appRelease);
 
 const v1 = new Hono<AppBindings>()
   .route('/', files)

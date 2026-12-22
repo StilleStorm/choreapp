@@ -5,3 +5,4 @@ export * from './streak.js';
 export * from './drops.js';
 export * from './quiet.js';
 export * from './economy.js';
+export * from './stickerLayout.js';
