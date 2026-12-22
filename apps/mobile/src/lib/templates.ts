@@ -32,13 +32,56 @@ export function templateBadge(tpl: TemplateDto, nameOf: (id: string) => string |
   return t('templates.badge_never');
 }
 
+/** Children who already have the mission from a template, by what they have it on. */
+export interface TemplateHolders {
+  /** On a recurring series from it that goes on after today. */
+  series: string[];
+  /** On a one-off from it for today or later. */
+  once: string[];
+}
+
+/**
+ * Who already has the mission: exactly the assignments the template's page
+ * lists with a "Zmień" button (its active series and its one-offs from today
+ * on). Read from GET /templates/:id; the member lists cover old servers and
+ * one-offs past the page's limit.
+ */
+export function templateHolders(tpl: TemplateDto): TemplateHolders {
+  const uniq = (ids: string[]) => ids.filter((id, i) => ids.indexOf(id) === i);
+  const recurring = tpl.recurrence.kind !== 'once';
+  const series: string[] = [];
+  for (const s of tpl.activeSeries) series.push(...s.assignees);
+  if (recurring) series.push(...tpl.activeMembers);
+  const once: string[] = [];
+  for (const o of tpl.upcomingOnce ?? []) once.push(...o.assignees);
+  once.push(...(tpl.upcomingMembers ?? (recurring ? [] : tpl.activeMembers)));
+  return { series: uniq(series), once: uniq(once) };
+}
+
+/**
+ * Under the children in the "Zleć" form: the chosen ones who already have the
+ * mission would get it a second time. A note, not a block; null when none.
+ */
+export function alreadyHasNote(chosen: string[], holders: TemplateHolders, nameOf: (id: string) => string | undefined): string | null {
+  const dup = chosen.filter((id) => holders.series.indexOf(id) >= 0 || holders.once.indexOf(id) >= 0);
+  const names = dup.map(nameOf).filter((n): n is string => !!n);
+  if (names.length === 0) return null;
+  const onSeries = dup.some((id) => holders.series.indexOf(id) >= 0);
+  const button = onSeries ? t('parent_task.change_series_button') : t('parent_task.change_assigned_button');
+  return t('parent_tasks_assign.already_has_note', { count: names.length, names: nameList(names), button });
+}
+
 /**
  * A new assignment's form, filled from the template: today, the suggested
- * children (or the only child), its defaults. Shaped like a TaskDto because
- * that is what the task form is seeded with.
+ * children (or the only child), its defaults. Children who already have the
+ * mission are not suggested (a second "Zleć" to add a child must not give the
+ * first one the mission twice). Shaped like a TaskDto because that is what
+ * the task form is seeded with.
  */
 export function assignmentFromTemplate(t: TemplateDto, today: LocalDate, childIds: string[]): TaskDto {
-  const assignees = t.defaultAssignees.filter((id) => childIds.indexOf(id) >= 0);
+  const holders = templateHolders(t);
+  const free = childIds.filter((id) => holders.series.indexOf(id) < 0 && holders.once.indexOf(id) < 0);
+  const assignees = t.defaultAssignees.filter((id) => free.indexOf(id) >= 0);
   return {
     id: '',
     seriesId: '',
@@ -52,7 +95,7 @@ export function assignmentFromTemplate(t: TemplateDto, today: LocalDate, childId
     dueTime: t.dueTime,
     recurrence: t.recurrence,
     recurrenceText: t.recurrenceText,
-    assignees: assignees.length > 0 ? assignees : childIds.length === 1 ? [childIds[0]!] : [],
+    assignees: assignees.length > 0 ? assignees : childIds.length === 1 && free.length === 1 ? [free[0]!] : [],
     nextDate: null,
     hasHistory: false,
     templateId: t.id,

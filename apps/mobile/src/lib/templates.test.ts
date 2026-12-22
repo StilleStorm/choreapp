@@ -1,6 +1,6 @@
-import type { TemplateDto } from '@choreapp/shared';
+import type { TaskDto, TemplateDto } from '@choreapp/shared';
 import { describe, expect, it } from 'vitest';
-import { assignmentFromTemplate, recurrenceOf, recurrenceState, seriesFormStart, templateBadge } from './templates.js';
+import { alreadyHasNote, assignmentFromTemplate, recurrenceOf, recurrenceState, seriesFormStart, templateBadge, templateHolders } from './templates.js';
 
 const today = '2026-11-28';
 const names: Record<string, string> = { o: 'Ola', z: 'Zosia', k: 'Kuba' };
@@ -49,6 +49,36 @@ describe('template helpers', () => {
     expect(a).toMatchObject({ title: 'Wypuść kaczki', startDate: today, dueTime: '07:30', points: 20, assignees: ['o'], templateId: 't1' });
     expect(assignmentFromTemplate(tpl(), today, ['k']).assignees).toEqual(['k']);
     expect(assignmentFromTemplate(tpl(), today, ['o', 'z']).assignees).toEqual([]);
+  });
+
+  it('does not suggest children who already have the mission', () => {
+    // The tester's case: "Zleć" again to add Zosia; Ola got it a moment ago (and is the suggestion now).
+    const once = (assignees: string[]) => ({ id: 'x', assignees, startDate: today }) as TaskDto;
+    const given = tpl({ defaultAssignees: ['o'], activeMembers: ['o'], upcomingMembers: ['o'], upcoming: 1, lastDate: today, upcomingOnce: [once(['o'])] });
+    expect(assignmentFromTemplate(given, today, ['o', 'z']).assignees).toEqual([]);
+    // Recurring: a running series counts, and so does a day changed by hand (a one-off from it).
+    const daily = tpl({ recurrence: { kind: 'daily' }, defaultAssignees: ['o', 'z'], activeSeries: [once(['o'])], activeMembers: ['o'] });
+    expect(assignmentFromTemplate(daily, today, ['o', 'z']).assignees).toEqual(['z']);
+    expect(templateHolders({ ...daily, upcomingOnce: [once(['k'])], upcomingMembers: ['k'] })).toEqual({ series: ['o'], once: ['k'] });
+    // An older server without the detail lists: the member lists still tell.
+    expect(templateHolders(tpl({ activeMembers: ['z'] }))).toEqual({ series: [], once: ['z'] });
+    // The only child already has it: nothing picked for them.
+    expect(assignmentFromTemplate(tpl({ activeMembers: ['k'], upcomingMembers: ['k'] }), today, ['k']).assignees).toEqual([]);
+    // Nobody has it: suggestions as before.
+    expect(assignmentFromTemplate(tpl({ defaultAssignees: ['o'] }), today, ['o', 'z']).assignees).toEqual(['o']);
+  });
+
+  it('notes the chosen children who already have the mission', () => {
+    const holders = { series: ['o'], once: ['z', 'gone'] };
+    expect(alreadyHasNote(['k'], holders, nameOf)).toBeNull();
+    expect(alreadyHasNote([], holders, nameOf)).toBeNull();
+    expect(alreadyHasNote(['gone'], holders, nameOf)).toBeNull();
+    expect(alreadyHasNote(['z', 'k'], holders, nameOf)).toBe(
+      'Zosia już ma to zadanie. Zmienisz je przez „Zmień” przy zleceniu, a jeśli wyślesz, dostanie je jeszcze raz.',
+    );
+    expect(alreadyHasNote(['o', 'k', 'z'], holders, nameOf)).toBe(
+      'Ola i Zosia już mają to zadanie. Zmienisz je przez „Zmień” przy zleceniu, a jeśli wyślesz, dostaną je jeszcze raz.',
+    );
   });
 
   it('series editor starts tomorrow at the earliest', () => {
