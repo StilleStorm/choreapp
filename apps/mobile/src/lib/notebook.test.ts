@@ -17,6 +17,7 @@ vi.mock('./api.js', async (orig) => ({ ...(await orig<typeof import('./api.js')>
 const { ApiFailure } = await import('./api.js');
 const { notebook } = await import('./notebook.svelte.js');
 const { emptyPage } = await import('@choreapp/core');
+const { Preferences } = await import('@capacitor/preferences');
 
 const st = (item: string) => ({ item, x: 0.5, y: 0.5, w: 0.3, r: 0 });
 const withStickers = (...items: string[]) => ({ ...emptyPage(), stickers: items.map(st) });
@@ -101,6 +102,44 @@ describe('notebook on the phone', () => {
     await opening;
     expect(notebook.pages[0]!.stickers[0]!.item).toBe('mine');
     expect(notebook.dirty).toBe(true);
+  });
+
+  it('a change writes only that page and the index, never while a finger is on the page; other pages are not serialized', async () => {
+    const id = kid();
+    const drawn = { ...emptyPage(), ink: Array.from({ length: 60 }, (_, i) => ({ k: 'pen', c: 0, s: 0, p: [i, i, i + 9, i + 4, i + 20, i] })) };
+    seed(id, [
+      { id: 'p1', rev: 1, page: drawn },
+      { id: 'p2', rev: 1, page: withStickers('b') },
+      { id: 'p3', rev: 1, page: drawn },
+    ]);
+    get.mockResolvedValueOnce(null);
+    await notebook.open(id);
+    const set = vi.spyOn(Preferences, 'set');
+    const stringify = vi.spyOn(JSON, 'stringify');
+    vi.useFakeTimers();
+    try {
+      notebook.hold(true);
+      notebook.change(1, withStickers('b', 'c'));
+      await vi.advanceTimersByTimeAsync(5000);
+      expect(set).not.toHaveBeenCalled(); // a finger is still on the page
+      notebook.hold(false);
+      await vi.advanceTimersByTimeAsync(1000);
+      expect(set.mock.calls.map(([o]) => o.key).sort()).toEqual([`notebook2:${id}`, `notebook2:${id}:p2`]);
+      // One string for the page, one for the index; the other pages (the big ones) never.
+      const others: unknown[] = [notebook.pages[0], notebook.pages[2]];
+      expect(stringify.mock.calls.some(([v]) => others.includes(v))).toBe(false);
+      expect(stringify).toHaveBeenCalledTimes(2);
+      expect(index(id).pages.map((m: { id: string; dirty: boolean }) => [m.id, m.dirty])).toEqual([
+        ['p1', false],
+        ['p2', true],
+        ['p3', false],
+      ]);
+      expect(storedPage(id, 'p2')).toEqual(withStickers('b', 'c'));
+    } finally {
+      vi.useRealTimers();
+      stringify.mockRestore();
+      set.mockRestore();
+    }
   });
 
   it('sends only the changed page with the rev it was made on; then clean', async () => {

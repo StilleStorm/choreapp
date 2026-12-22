@@ -6,8 +6,11 @@
  * in order with their revision and whether they changed, pages taken out but
  * not yet told to the server, the server index tag) and each page on its own
  * (`notebook2:<memberId>:<pageId>`), so a change writes only that page. Edits
- * are written to the phone shortly after they happen (never during a finger
- * gesture: the screen calls `change` when the finger is lifted) and the
+ * are written to the phone shortly after they happen, in a quiet moment and
+ * never while a finger is on the page (`hold`); only the changed page is
+ * serialized, never the whole notebook and never through a deep copy (pages
+ * are plain objects replaced on every edit, `$state.raw`, so screens do not
+ * track thousands of points one by one). The
  * changed pages are sent on leaving the screen, when the app goes to the
  * background, after a minute of quiet and when the child part of the app
  * starts. For each page the server keeps the last save. Only the layout is
@@ -18,12 +21,15 @@ import { Preferences } from '@capacitor/preferences';
 import { emptyPage, normalizePage, type NotebookPage } from '@choreapp/core';
 import type { CollectionDto, NotebookIndexDto, NotebookPageDto, NotebookSavedDto } from '@choreapp/shared';
 import { ApiFailure, api } from './api.js';
+import { whenIdle } from './notebookDraw.js';
 
 const indexKey = (memberId: string) => `notebook2:${memberId}`;
 const pageKey = (memberId: string, pageId: string) => `notebook2:${memberId}:${pageId}`;
 /** The one-row notebook of the first 1.0.30 test builds (staging only); dropped on sight. */
 const oldKey = (memberId: string) => `notebook:${memberId}`;
 const SAVE_DELAY_MS = 800;
+/** A save that waited for a finger goes this long after it is lifted. */
+const AFTER_GESTURE_MS = 300;
 const IDLE_FLUSH_MS = 60_000;
 /** Pages fetched at once when another phone changed many. */
 const FETCH_AT_ONCE = 4;
@@ -76,7 +82,7 @@ async function readJson(key: string): Promise<unknown> {
 }
 async function write(key: string, value: unknown): Promise<void> {
   try {
-    await Preferences.set({ key, value: JSON.stringify(value) });
+    await Preferences.set({ key, value: typeof value === 'string' ? value : JSON.stringify(value) });
   } catch {
     /* storage full or unavailable: the copy in memory still goes to the server */
   }
@@ -92,7 +98,11 @@ async function drop(key: string): Promise<void> {
 class NotebookStore {
   /** Whose notebook is held (only the active child can edit theirs). */
   member = $state<string | null>(null);
-  pages = $state<NotebookPage[]>([emptyPage()]);
+  /**
+   * Plain pages, replaced (never changed in place) on every edit: no deep
+   * proxies over thousands of points, and a page is written as it is.
+   */
+  pages = $state.raw<NotebookPage[]>([emptyPage()]);
   /** The phone copy is in place (the screen can show it). */
   ready = $state(false);
   /** Page ids and their sync state, in the order of `pages`. */
@@ -105,6 +115,11 @@ class NotebookStore {
   /** Pages to write to the phone with the next save. */
   private unsaved = new Set<string>();
   private saveTimer: ReturnType<typeof setTimeout> | undefined;
+  /** A write to the phone is due (timer running, or waiting for a quiet moment or a lifted finger). */
+  private savePending = false;
+  /** A finger is on the page: writes wait (no long task in the middle of a line). */
+  private held = false;
+  private heldSave = false;
   private idleTimer: ReturnType<typeof setTimeout> | undefined;
   private sending: Promise<void> | null = null;
   private switching: Promise<void> | null = null;
@@ -126,8 +141,9 @@ class NotebookStore {
       return;
     }
     // Another child's unsaved edits are written to the phone before switching.
-    if (this.member && this.saveTimer) await this.persist();
+    if (this.member && this.savePending) await this.persist();
     this.switching = (async () => {
+      mark('nb:open-start');
       this.member = memberId;
       this.ready = false;
       clearTimeout(this.idleTimer);
@@ -145,6 +161,8 @@ class NotebookStore {
       if (!this.pages.length) this.startEmpty();
       this.edits++;
       this.ready = true;
+      // The phone copy is read and in place (the screen draws it next).
+      measure('nb:open-local', 'nb:open-start');
     })();
     await this.switching;
   }
@@ -155,9 +173,16 @@ class NotebookStore {
   }
 
   /** Writes the index and the pages changed since the last write to the phone. */
+  /**
+   * Writes the index and the pages changed since the last write to the phone:
+   * one JSON string per changed page, nothing else is copied or serialized.
+   * `nb:save-sync` is the part that holds the screen, `nb:save` the whole write.
+   */
   private async persist(): Promise<void> {
     clearTimeout(this.saveTimer);
     this.saveTimer = undefined;
+    this.savePending = false;
+    this.heldSave = false;
     const member = this.member;
     if (!member) return;
     mark('nb:save-start');
@@ -166,17 +191,42 @@ class NotebookStore {
     const writes: Promise<void>[] = [];
     for (const id of ids) {
       const i = this.metas.findIndex((m) => m.id === id);
-      if (i >= 0) writes.push(write(pageKey(member, id), $state.snapshot(this.pages[i])));
+      if (i >= 0) writes.push(write(pageKey(member, id), JSON.stringify(this.pages[i])));
     }
     const ix: StoredIndex = { v: 2, pages: this.metas.map((m) => ({ ...m })), deleted: [...this.deleted], tag: this.tag };
     writes.push(write(indexKey(member), ix));
+    measure('nb:save-sync', 'nb:save-start');
     await Promise.all(writes);
     measure('nb:save', 'nb:save-start');
   }
 
+  /** The delay is over: write in a quiet moment, and never while a finger is on the page. */
+  private saveWhenIdle() {
+    this.saveTimer = undefined;
+    whenIdle(() => {
+      if (!this.savePending || this.saveTimer) return;
+      if (this.held) this.heldSave = true;
+      else void this.persist();
+    });
+  }
+
+  /**
+   * A finger is on the page (true) or lifted (false); the page calls it, so a
+   * write never lands in the middle of a line.
+   */
+  hold(on: boolean): void {
+    this.held = on;
+    if (on || !this.heldSave) return;
+    this.heldSave = false;
+    clearTimeout(this.saveTimer);
+    this.saveTimer = setTimeout(() => this.saveWhenIdle(), AFTER_GESTURE_MS);
+  }
+
   private schedule(member: string) {
     clearTimeout(this.saveTimer);
-    this.saveTimer = setTimeout(() => void this.persist(), SAVE_DELAY_MS);
+    this.savePending = true;
+    this.heldSave = false;
+    this.saveTimer = setTimeout(() => this.saveWhenIdle(), SAVE_DELAY_MS);
     clearTimeout(this.idleTimer);
     this.idleTimer = setTimeout(() => void this.flush(member), IDLE_FLUSH_MS);
   }
@@ -333,7 +383,7 @@ class NotebookStore {
           const i = this.metas.indexOf(meta);
           if (i < 0) break;
           const edits = this.pageEdits.get(meta.id) ?? 0;
-          const page = $state.snapshot(this.pages[i]) as NotebookPage;
+          const page = this.pages[i]!;
           try {
             const r = await api.put<NotebookSavedDto>(`/v1/me/notebook/pages/${meta.id}`, { baseRev: meta.rev, page });
             if (this.member !== member) return;

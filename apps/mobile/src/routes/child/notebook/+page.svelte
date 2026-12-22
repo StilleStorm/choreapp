@@ -12,6 +12,7 @@
    */
   import {
     NOTEBOOK,
+    PAGE_RATIO,
     STAMP_SIZE,
     STICKER_SIZE,
     TEXT_SIZE,
@@ -37,6 +38,7 @@
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import NotebookPage, { type NotebookMode, type ObjectLayer } from '#lib/components/NotebookPage.svelte';
+  import { warmInk } from '#lib/components/NotebookInk.svelte';
   import NotebookToolIcon from '#lib/components/NotebookToolIcon.svelte';
   import PaperPicker from '#lib/components/PaperPicker.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
@@ -46,7 +48,7 @@
   import { errorMessage } from '#lib/messages.js';
   import { NOTEBOOK_STAMPS, type NotebookStamp } from '#lib/notebook-stamps/index.js';
   import { notebook } from '#lib/notebook.svelte.js';
-  import { DRAW_TOOLS, PALETTE, colorKey, colorOf, type DrawTool } from '#lib/notebookDraw.js';
+  import { DRAW_TOOLS, PALETTE, colorKey, colorOf, perfMark, whenIdle, type DrawTool } from '#lib/notebookDraw.js';
   import { lookOf, sharePage } from '#lib/notebookShare.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -96,17 +98,23 @@
   function setMode(m: NotebookMode) {
     selected = null;
     mode = m;
+    // A thing of the old mode keeps no focus ring (a closed sheet would give focus back to it).
+    const a = document.activeElement;
+    if (a instanceof HTMLElement && a.closest('.nb-page')) a.blur();
   }
   const layer = $derived<ObjectLayer | null>(mode === 'draw' ? null : mode);
 
   const reduce = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
   /** Which way the last page turn went, for the slide-in (none with reduced motion). */
   let turnDir = $state<1 | -1 | 0>(0);
+  /** A page was turned since the screen opened: the next page comes in two frames (NotebookPage `defer`). */
+  let turned = $state(false);
 
   // --- changes, undo, redo (per page, while it is open) ----------------------------
   const HISTORY = 60;
-  let past = $state<Page[]>([]);
-  let future = $state<Page[]>([]);
+  // Whole pages, replaced and never changed in place: raw (no deep proxies over the points).
+  let past = $state.raw<Page[]>([]);
+  let future = $state.raw<Page[]>([]);
   function setPage(next: Page) {
     past = [...past.slice(-(HISTORY - 1)), page];
     future = [];
@@ -131,12 +139,83 @@
 
   function go(to: number) {
     if (to < 0 || to >= pages.length || to === cur) return;
+    perfMark('nb:turn');
+    turned = true;
     turnDir = reduce ? 0 : to > cur ? 1 : -1;
     selected = null;
     past = [];
     future = [];
     pageNo = to;
   }
+
+  // --- the next and previous pages, ready ahead -------------------------------------
+  /** Sticker pictures of the pages around, loaded and decoded ahead (a few, the phone's memory is small). */
+  const warmed = new Map<string, HTMLImageElement>();
+  const WARM_IMAGES = 60;
+  function warmPictures(p: Page) {
+    for (const s of p.stickers) {
+      const url = items.get(s.item)?.imageUrl;
+      if (!url || warmed.has(url)) continue;
+      const img = new Image();
+      img.decoding = 'async';
+      img.src = url;
+      img.decode?.().catch(() => {});
+      warmed.set(url, img);
+      if (warmed.size > WARM_IMAGES) warmed.delete(warmed.keys().next().value!);
+    }
+  }
+  // When the phone is idle after a page shows: the lines' paths and sticker pictures of the pages next to it.
+  $effect(() => {
+    const at = cur;
+    const list = pages;
+    void items;
+    let stopped = false;
+    const timer = setTimeout(
+      () =>
+        whenIdle(() => {
+          if (stopped) return;
+          for (const n of [at + 1, at - 1]) {
+            const p = list[n];
+            if (!p) continue;
+            warmInk(p.ink);
+            warmPictures(p);
+          }
+        }),
+      400,
+    );
+    return () => {
+      stopped = true;
+      clearTimeout(timer);
+    };
+  });
+
+  // --- the page fits the screen ------------------------------------------------------
+  /**
+   * The screen is exactly as tall as the window (nothing under the tab bar, no
+   * scrolling); the page takes the room left between the buttons, as wide as
+   * that height allows. While the text sheet is open the keyboard makes the
+   * window shorter: the page keeps its size behind the sheet.
+   */
+  let screenEl = $state<HTMLElement | null>(null);
+  let stage = $state<HTMLElement | null>(null);
+  let screenTop = $state(0);
+  let fitW = $state(0);
+  $effect(() => {
+    const el = stage;
+    if (!el) return;
+    const keyboard = textOpen;
+    const fit = () => {
+      if (keyboard) return;
+      if (screenEl) screenTop = Math.max(0, Math.round(screenEl.getBoundingClientRect().top + window.scrollY));
+      const w = el.clientWidth;
+      const h = el.clientHeight;
+      if (w && h) fitW = Math.floor(Math.min(w, h / PAGE_RATIO));
+    };
+    const ro = new ResizeObserver(fit);
+    ro.observe(el);
+    fit();
+    return () => ro.disconnect();
+  });
 
   let pickerOpen = $state(false);
   function pick(item: ItemDto) {
@@ -315,6 +394,8 @@
     confirmDelete = false;
     pagesOpen = false;
     const at = cur;
+    perfMark('nb:turn');
+    turned = true;
     selected = null;
     past = [];
     future = [];
@@ -345,7 +426,7 @@
   );
 </script>
 
-<main class="screen nb-screen">
+<main class="screen nb-screen" bind:this={screenEl} style:--nb-top="{screenTop}px">
   <BackHeader title={t('child_notebook.title')} back="/child/profile">
     {#snippet action()}
       <button type="button" class="icon-btn" aria-label={t('child_notebook.undo')} disabled={!past.length} onclick={undo}><Icon name="undo" /></button>
@@ -358,34 +439,38 @@
     <div class="modes" role="radiogroup" aria-label={t('child_notebook.modes_aria')}>
       {#each MODES as m (m.id)}
         <button type="button" class="mode" role="radio" aria-checked={mode === m.id} onclick={() => setMode(m.id)}>
-          <Icon name={m.icon} size={20} />
-          <span class="one-line">{t(m.label)}</span>
+          <Icon name={m.icon} size={18} />
+          <span class="lbl">{t(m.label)}</span>
         </button>
       {/each}
     </div>
 
-    <div class="nb-stage">
-      {#key cur}
-        <div class="nb-turn" class:from-right={turnDir > 0} class:from-left={turnDir < 0}>
-          <NotebookPage
-            bind:this={pageView}
-            {page}
-            pageNo={cur}
-            {items}
-            stamps={stampsById}
-            {mode}
-            {tool}
-            {color}
-            {size}
-            {stamp}
-            bind:selected
-            bind:dark
-            onchange={setPage}
-            onswipe={(d) => go(cur + d)}
-            ontext={newTextAt}
-          />
-        </div>
-      {/key}
+    <div class="nb-stage" bind:this={stage}>
+      <div class="nb-fit" style:width={fitW ? `${fitW}px` : null}>
+        {#key cur}
+          <div class="nb-turn" class:from-right={turnDir > 0} class:from-left={turnDir < 0}>
+            <NotebookPage
+              bind:this={pageView}
+              {page}
+              pageNo={cur}
+              {items}
+              stamps={stampsById}
+              {mode}
+              {tool}
+              {color}
+              {size}
+              {stamp}
+              bind:selected
+              bind:dark
+              onchange={setPage}
+              onswipe={(d) => go(cur + d)}
+              ontext={newTextAt}
+              ongesture={(on) => notebook.hold(on)}
+              defer={turned}
+            />
+          </div>
+        {/key}
+      </div>
     </div>
 
     {#if selectedThing && layer}
@@ -416,12 +501,12 @@
         {:else}
           <button type="button" class="btn primary small grow" onclick={() => (pickerOpen = true)} disabled={!collection}>
             <Icon name="plus" size={18} />
-            <span class="one-line">{t('child_notebook.add_sticker')}</span>
+            <span class="lbl">{t('child_notebook.add_sticker')}</span>
           </button>
         {/if}
-        <button type="button" class="btn small grow" onclick={() => (paperOpen = true)}><Icon name="paper" size={18} /> <span class="one-line">{t('child_notebook.paper')}</span></button>
+        <button type="button" class="btn small grow" onclick={() => (paperOpen = true)}><Icon name="paper" size={18} /><span class="lbl">{t('child_notebook.paper')}</span></button>
         {#if canAddPage(pages)}
-          <button type="button" class="btn small grow" onclick={addPage}><Icon name="book" size={18} /> <span class="one-line">{t('child_notebook.add_page')}</span></button>
+          <button type="button" class="btn small grow" onclick={addPage}><Icon name="book" size={18} /><span class="lbl">{t('child_notebook.add_page')}</span></button>
         {/if}
       </div>
     {:else if mode === 'draw'}
@@ -430,17 +515,17 @@
           <span class="badge full">{t(full)}</span>
         {:else}
           <button type="button" class="btn small grow" aria-pressed={tool !== 'eraser'} onclick={() => (tool === 'eraser' ? (tool = pen) : (toolsOpen = true))}>
-            <NotebookToolIcon tool={pen} tip={colorOf(color, false)} size={26} />
-            <span class="one-line">{t(toolKey(pen))}</span>
+            <NotebookToolIcon tool={pen} tip={colorOf(color, false)} size={22} />
+            <span class="lbl">{t(toolKey(pen))}</span>
           </button>
         {/if}
         <button type="button" class="btn small grow" aria-pressed={tool === 'eraser'} onclick={toggleEraser}>
-          <NotebookToolIcon tool="eraser" size={26} />
-          <span class="one-line">{t('child_notebook.tool_eraser')}</span>
+          <NotebookToolIcon tool="eraser" size={22} />
+          <span class="lbl">{t('child_notebook.tool_eraser')}</span>
         </button>
         <button type="button" class="btn small grow" onclick={() => (colorsOpen = true)}>
           <span class="swatch small" style:background={colorOf(color, false)}></span>
-          <span class="one-line">{t('child_notebook.color')}</span>
+          <span class="lbl">{t('child_notebook.color')}</span>
         </button>
       </div>
     {:else if mode === 'stamps'}
@@ -452,12 +537,12 @@
           {#if stampDef}
             <svg class="stamp-preview" viewBox="0 0 100 100" color={stampDef.tint ? colorOf(color, false) : undefined} aria-hidden="true">{@html stampDef.svg}</svg>
           {/if}
-          <span class="one-line">{t('child_notebook.stamp_pick')}</span>
+          <span class="lbl">{t('child_notebook.stamp_pick')}</span>
         </button>
         {#if stampDef?.tint}
           <button type="button" class="btn small grow" onclick={() => (colorsOpen = true)}>
             <span class="swatch small" style:background={colorOf(color, false)}></span>
-            <span class="one-line">{t('child_notebook.color')}</span>
+            <span class="lbl">{t('child_notebook.color')}</span>
           </button>
         {/if}
       </div>
@@ -468,12 +553,12 @@
         {:else}
           <button type="button" class="btn primary small grow" onclick={() => newTextAt(0.5, 0.5)}>
             <Icon name="plus" size={18} />
-            <span class="one-line">{t('child_notebook.text_write')}</span>
+            <span class="lbl">{t('child_notebook.text_write')}</span>
           </button>
         {/if}
         <button type="button" class="btn small grow" onclick={() => (colorsOpen = true)}>
           <span class="swatch small" style:background={colorOf(color, dark)}></span>
-          <span class="one-line">{t('child_notebook.color')}</span>
+          <span class="lbl">{t('child_notebook.color')}</span>
         </button>
       </div>
     {/if}
@@ -504,8 +589,10 @@
           <span class="one-line">{t('child_notebook.share')}</span>
         </button>
       </div>
+    {:else}
+      <div class="pager" aria-hidden="true"></div>
     {/if}
-    <p class="muted small hint" class:share-error={!!shareError && !sharing} aria-live="polite">
+    <p class="muted small hint" class:tip={!sharing && !shareError} class:share-error={!!shareError && !sharing} aria-live="polite">
       {sharing ? t('child_notebook.share_preparing') : shareError || hint}
     </p>
   {:else if !error}
@@ -522,7 +609,7 @@
     {#each DRAW_TOOLS as k (k)}
       <button type="button" class="tile" role="radio" aria-checked={pen === k && tool !== 'eraser'} onclick={() => pickTool(k)}>
         <NotebookToolIcon tool={k} tip={colorOf(color, false)} size={40} />
-        <span class="one-line">{t(toolKey(k))}</span>
+        <span class="lbl">{t(toolKey(k))}</span>
       </button>
     {/each}
   </div>
@@ -582,15 +669,38 @@
 </Sheet>
 
 <style>
-  /* Tighter than other screens: the page, the buttons and the pager fit on a 640 px tall screen. */
+  /* Exactly the window's height (less a family line above it, --nb-top): the page takes the room the
+     header, modes, buttons, pager and hint leave, so nothing scrolls or goes under the tab bar. */
   .nb-screen {
     gap: 10px;
+    min-height: 0;
+    height: calc(100vh - var(--nb-top, 0px));
+    padding-bottom: calc(var(--safe-bottom) + var(--tabbar-h) + 10px);
   }
-  /* The page fits the screen with the header, modes, one row of buttons, the pager, the hint and the tab bar. */
-  .nb-stage {
+  .nb-screen > :global(*) {
+    flex: none;
+  }
+  .nb-screen > .nb-stage {
+    flex: 1 1 0;
+    /* Below this (a page 140 px wide) the screen scrolls rather than the page shrinking more. */
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  .nb-fit {
     width: 100%;
-    width: min(100%, max(150px, calc((100vh - 375px) / 1.4142)));
-    margin: 0 auto;
+  }
+  /* Short screens (a larger Android display size, small phones): tighter, and the hint goes
+     (share messages still show), so the page keeps a useful size. */
+  @media (max-height: 699px) {
+    .nb-screen {
+      gap: 8px;
+      padding-bottom: calc(var(--safe-bottom) + var(--tabbar-h) + 8px);
+    }
+    .hint.tip {
+      display: none;
+    }
   }
   .nb-turn.from-right {
     animation: from-right 0.28s ease-out;
@@ -616,11 +726,23 @@
     text-overflow: ellipsis;
     white-space: nowrap;
   }
-  /* --- modes: four equal buttons, icon over a short label ---------------------- */
+  /* Labels of buttons and tiles: up to two lines, a long word breaks (with a hyphen where the language
+     has rules) rather than being cut; the row keeps one height. */
+  .lbl {
+    display: block;
+    max-width: 100%;
+    min-width: 0;
+    text-align: center;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+  /* --- modes: four equal buttons, icon over a label (13 characters fit at 360 px) ----------- */
   .modes {
     display: flex;
-    gap: 4px;
-    padding: 3px;
+    gap: 2px;
+    padding: 2px;
     border-radius: 14px;
     background: var(--surface-2);
   }
@@ -628,48 +750,54 @@
     appearance: none;
     flex: 1 1 0;
     min-width: 0;
-    min-height: 44px;
+    /* One height for one or two label lines. */
+    height: 50px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 1px;
-    padding: 3px 2px;
+    padding: 3px 1px;
+    line-height: 1.08;
     border: 0;
     border-radius: 11px;
     background: transparent;
     color: var(--muted);
     font: inherit;
-    font-size: 0.72rem;
+    font-size: 0.66rem;
     font-weight: 700;
     cursor: pointer;
-  }
-  .mode .one-line {
-    max-width: 100%;
   }
   .mode[aria-checked='true'] {
     background: var(--accent);
     color: var(--accent-text);
   }
-  /* --- one row under the page, equal heights, one-line labels -------------------- */
+  /* --- one row under the page: equal buttons, icon over a label of up to two lines. One fixed
+     height for every mode and for the selection bar, so the page never changes size under the finger. */
   .row {
     display: flex;
     align-items: stretch;
     gap: 6px;
+    height: 56px;
   }
   .row .btn {
-    min-height: 44px;
+    min-height: 0;
   }
-  .grow {
+  .row .grow {
     flex: 1 1 0;
     min-width: 0;
-    gap: 6px;
+    flex-direction: column;
+    gap: 2px;
+    padding: 3px 4px;
+    font-size: 0.75rem;
+    line-height: 1.08;
   }
   .row .btn[aria-pressed='true'] {
     box-shadow: inset 0 0 0 2px var(--accent);
   }
   .bar {
     justify-content: center;
+    align-items: center;
     gap: 2px;
   }
   .tool {
@@ -688,7 +816,7 @@
   .full {
     flex: 1 1 0;
     justify-content: center;
-    min-height: 44px;
+    min-height: 0;
     white-space: normal;
     text-align: center;
   }
@@ -708,19 +836,30 @@
   }
   .stamp-preview {
     flex: 0 0 auto;
-    width: 26px;
-    height: 26px;
+    width: 22px;
+    height: 22px;
   }
+  /* Two lines kept for it in every mode (the page does not change size with the mode); a longer
+     hint is shortened. */
   .hint {
     margin: 0;
     text-align: center;
+    line-height: 1.3;
+    height: 2.6em;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
   }
   /* --- pager: "Strona 2 z 5" opens the pages sheet ------------------------------- */
+  /* Always there (empty with one page and no sharing): adding a second page does not resize the page. */
   .pager {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 6px;
+    height: 44px;
   }
   .pager .icon-btn[disabled] {
     visibility: hidden;
@@ -763,18 +902,18 @@
     justify-content: center;
     gap: 4px;
     min-height: 76px;
-    padding: 8px 4px;
+    padding: 8px 3px;
     border: 2px solid transparent;
     border-radius: 14px;
     background: var(--surface-2);
     color: var(--text);
     font: inherit;
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     font-weight: 700;
     cursor: pointer;
   }
-  .tile .one-line {
-    max-width: 100%;
+  .tile .lbl {
+    line-height: 1.1;
   }
   .tile[aria-checked='true'] {
     border-color: var(--accent);

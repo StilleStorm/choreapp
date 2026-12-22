@@ -42,6 +42,27 @@ export type DrawTool = InkTool | 'eraser';
 
 /** Opacity of a whole line (overlapping lines of see-through tools get darker, like real ones). */
 export const TOOL_OPACITY: Record<InkTool, number> = { pen: 1, felt: 1, marker: 0.45, crayon: 0.92, brush: 1, paint: 0.3 };
+/**
+ * On dark paper a see-through colour mixes with the dark page and turns muddy
+ * (yellow went olive): there the highlighter and the paints cover more, so
+ * their light colours stay clean. No blend modes (each would need its own
+ * layer on old phones) and no color-mix (Chrome 88).
+ */
+const TOOL_OPACITY_DARK: Record<InkTool, number> = { ...TOOL_OPACITY, marker: 0.85 };
+export const toolOpacity = (k: InkTool, dark: boolean): number => (dark ? TOOL_OPACITY_DARK : TOOL_OPACITY)[k];
+/** Paint is two see-through strokes: [width factor, opacity], a wide one and a narrower one on top. */
+export const paintLayers = (dark: boolean): readonly (readonly [number, number])[] =>
+  dark
+    ? [
+        [1, 0.5],
+        [0.55, 0.55],
+      ]
+    : [
+        [1, 0.22],
+        [0.55, 0.25],
+      ];
+/** The paint line being drawn: one stroke, 0.8 wide, standing in for both layers. */
+export const livePaintOpacity = (dark: boolean): number => (dark ? 0.75 : 0.4);
 
 /**
  * Is this page dark? `theme` paper takes the theme's card colour; the pastel
@@ -67,6 +88,13 @@ export const CRAYON_DOTS: readonly [number, number, number][] = [
   [7.5, 7.5, 0.6],
 ];
 export const CRAYON_TILE = 9;
+
+/** Runs `fn` when the phone has a quiet moment (at most `timeout` ms later; Chrome 88 has requestIdleCallback). */
+export function whenIdle(fn: () => void, timeout = 1500): void {
+  const ric = (globalThis as { requestIdleCallback?: (cb: () => void, o: { timeout: number }) => number }).requestIdleCallback;
+  if (typeof ric === 'function') ric(fn, { timeout });
+  else setTimeout(fn, 0);
+}
 
 /** User Timing marks for measuring on slow phones (no-ops where unsupported). */
 export function perfMark(name: string): void {

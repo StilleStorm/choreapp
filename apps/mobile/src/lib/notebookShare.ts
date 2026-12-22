@@ -28,7 +28,7 @@ import {
 } from '@choreapp/core';
 import type { ItemDto } from '@choreapp/shared';
 import type { NotebookStamp } from './notebook-stamps/index.js';
-import { CRAYON_DOTS, CRAYON_TILE, PALETTE, TOOL_OPACITY, colorOf, perfMark, perfMeasure } from './notebookDraw.js';
+import { CRAYON_DOTS, CRAYON_TILE, PALETTE, colorOf, paintLayers, perfMark, perfMeasure, toolOpacity } from './notebookDraw.js';
 
 /** Width of the shared image in pixels (height 1:√2). */
 export const SHARE_WIDTH = 1080;
@@ -158,7 +158,9 @@ function drawPaper(ctx: Ctx, page: NotebookPage, look: PageLook, W: number, H: n
   }
   ctx.restore();
 
-  // Binding holes along the top (as NotebookPage's ::after: whole 12 px holes, spread evenly).
+  // Binding holes along the top (as NotebookPage's ::after: whole 12 px holes, spread evenly;
+  // on dark paper deeper, with a light rim, so they show).
+  const [hole, rim] = look.dark ? ['rgba(0,0,0,0.7)', 'rgba(255,255,255,0.32)'] : ['rgba(0,0,0,0.42)', 'rgba(0,0,0,0.12)'];
   const sw = look.screenWidth;
   const span = 0.92 * sw;
   const n = Math.floor(span / 12);
@@ -167,9 +169,9 @@ function drawPaper(ctx: Ctx, page: NotebookPage, look: PageLook, W: number, H: n
     const cx = (0.04 * sw + i * (12 + gap) + 6) * f;
     const cy = (7 + 6) * f;
     const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, 6 * f);
-    g.addColorStop(0, 'rgba(0,0,0,0.42)');
-    g.addColorStop(4 / 6, 'rgba(0,0,0,0.42)');
-    g.addColorStop(4.5 / 6, 'rgba(0,0,0,0.12)');
+    g.addColorStop(0, hole);
+    g.addColorStop(4 / 6, hole);
+    g.addColorStop(4.5 / 6, rim);
     g.addColorStop(1, 'rgba(0,0,0,0)');
     ctx.fillStyle = g;
     ctx.fillRect(cx - 6 * f, cy - 6 * f, 12 * f, 12 * f);
@@ -274,7 +276,7 @@ function drawInk(ctx: Ctx, lines: readonly InkLine[], dark: boolean, W: number, 
       continue;
     }
     // Paint: two see-through strokes, a wide one and a narrower one on top.
-    const strokes: [number, number][] = l.k === 'paint' ? [[width, 0.22], [width * 0.55, 0.25]] : [[width, TOOL_OPACITY[l.k]]];
+    const strokes: [number, number][] = l.k === 'paint' ? paintLayers(dark).map(([f, o]) => [width * f, o]) : [[width, toolOpacity(l.k, dark)]];
     const square = l.k === 'marker';
     const style = l.k === 'crayon' ? crayon(l.c) : color;
     for (const [w, alpha] of strokes) {

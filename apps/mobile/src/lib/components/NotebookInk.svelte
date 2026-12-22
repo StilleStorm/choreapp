@@ -1,3 +1,29 @@
+<script lang="ts" module>
+  import { brushOutline, pathOf, TOOL_WIDTH, type InkLine } from '@choreapp/core';
+
+  /**
+   * Path data per finished line. Lines are never changed in place (a page is
+   * replaced on every edit), so a line's path is worked out once: coming back
+   * to a page, undo / redo and the neighbouring pages warmed up while the phone
+   * is idle (`warmInk`) draw without building the strings again.
+   */
+  const paths = new WeakMap<InkLine, string>();
+  const widthOf = (l: InkLine) => TOOL_WIDTH[l.k][l.s] ?? 10;
+  export const brushOf = (l: InkLine): readonly number[] => (l.w && l.w.length * 2 === l.p.length ? l.w : l.p.filter((_, i) => i % 2 === 0).map(() => widthOf(l)));
+  export function pathFor(l: InkLine): string {
+    let d = paths.get(l);
+    if (d === undefined) {
+      d = l.k === 'brush' ? (l.p.length >= 4 ? brushOutline(l.p, brushOf(l)) : '') : pathOf(l.p);
+      paths.set(l, d);
+    }
+    return d;
+  }
+  /** Works out the paths of a page's lines ahead of showing it (call when the phone is idle). */
+  export function warmInk(lines: readonly InkLine[]): void {
+    for (const l of lines) pathFor(l);
+  }
+</script>
+
 <script lang="ts">
   /**
    * Notesik drawing layer: the page's finished lines in one SVG (page grid
@@ -7,18 +33,18 @@
    * frame), so the finished lines are not painted again. A finished line is
    * one keyed element: adding or erasing a line touches only that element.
    * No SVG filters (too slow on old phones): see-through tools use opacity,
-   * the crayon a small dot pattern, the brush a filled outline.
+   * the crayon a small dot pattern, the brush a filled outline. On dark
+   * paper the highlighter and paints cover more (see `toolOpacity`).
    */
-  import { GRID_H, GRID_W, TOOL_WIDTH, brushOutline, pathOf, type InkLine, type InkTool } from '@choreapp/core';
-  import { CRAYON_DOTS, CRAYON_TILE, PALETTE, TOOL_OPACITY, colorOf } from '../notebookDraw.js';
+  import { GRID_H, GRID_W, type InkTool } from '@choreapp/core';
+  import { CRAYON_DOTS, CRAYON_TILE, PALETTE, colorOf, livePaintOpacity, paintLayers, toolOpacity } from '../notebookDraw.js';
 
   let { lines, dark, uid }: { lines: readonly InkLine[]; dark: boolean; /** Unique per page on screen (pattern ids). */ uid: string } = $props();
 
   let live = $state<SVGPathElement | null>(null);
   const viewBox = `0 0 ${GRID_W} ${GRID_H}`;
   const crayon = (c: number) => `url(#${uid}-cr${c})`;
-  const widthOf = (l: InkLine) => TOOL_WIDTH[l.k][l.s] ?? 10;
-  const brushOf = (l: InkLine) => (l.w && l.w.length * 2 === l.p.length ? l.w : l.p.filter((_, i) => i % 2 === 0).map(() => widthOf(l)));
+  const paint = $derived(paintLayers(dark));
 
   /** The line being drawn: its look is set once when the finger goes down. */
   export function liveStart(k: InkTool, c: number, s: number) {
@@ -36,7 +62,7 @@
       el.setAttribute('stroke', k === 'crayon' ? crayon(c) : color);
       el.setAttribute('stroke-width', String(k === 'paint' ? w * 0.8 : w));
     }
-    el.setAttribute('opacity', String(k === 'paint' ? 0.4 : TOOL_OPACITY[k]));
+    el.setAttribute('opacity', String(k === 'paint' ? livePaintOpacity(dark) : toolOpacity(k, dark)));
   }
   /** Path data of the line so far (called at most once per frame). */
   export function liveSet(d: string) {
@@ -64,23 +90,24 @@
       {@const w = brushOf(l)}
       {@const n = l.p.length}
       <g fill={color}>
-        {#if n >= 4}<path d={brushOutline(l.p, w)} />{/if}
+        {#if n >= 4}<path d={pathFor(l)} />{/if}
         <circle cx={l.p[0]} cy={l.p[1]} r={(w[0] ?? 10) / 2} />
         {#if n >= 4}<circle cx={l.p[n - 2]} cy={l.p[n - 1]} r={(w[w.length - 1] ?? 10) / 2} />{/if}
       </g>
     {:else if l.k === 'paint'}
-      {@const d = pathOf(l.p)}
-      <path {d} fill="none" stroke={color} stroke-width={widthOf(l)} stroke-linecap="round" stroke-linejoin="round" opacity="0.22" />
-      <path {d} fill="none" stroke={color} stroke-width={widthOf(l) * 0.55} stroke-linecap="round" stroke-linejoin="round" opacity="0.25" />
+      {@const d = pathFor(l)}
+      {#each paint as [f, o], j (j)}
+        <path {d} fill="none" stroke={color} stroke-width={widthOf(l) * f} stroke-linecap="round" stroke-linejoin="round" opacity={o} />
+      {/each}
     {:else}
       <path
-        d={pathOf(l.p)}
+        d={pathFor(l)}
         fill="none"
         stroke={l.k === 'crayon' ? crayon(l.c) : color}
         stroke-width={widthOf(l)}
         stroke-linecap={l.k === 'marker' ? 'square' : 'round'}
         stroke-linejoin="round"
-        opacity={TOOL_OPACITY[l.k]}
+        opacity={toolOpacity(l.k, dark)}
       />
     {/if}
   {/each}

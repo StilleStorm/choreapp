@@ -22,6 +22,11 @@
    * While a finger moves, only this component's copy changes; `onchange` gets
    * the result once the finger is lifted. Keys on a focused thing: arrows,
    * + and −, [ and ], Delete, Escape.
+   *
+   * A page shown by a page turn (`defer`) comes in two frames: paper,
+   * stickers and texts at once (the turn starts right away), the drawing and
+   * the stamps in the next frame. Timed as nb:turn → nb:turn-first,
+   * nb:turn-full (the screen marks nb:turn).
    */
   import {
     PAGE_RATIO,
@@ -54,7 +59,7 @@
     type StepAction,
   } from '@choreapp/core';
   import type { ItemDto } from '@choreapp/shared';
-  import { onDestroy } from 'svelte';
+  import { onDestroy, onMount } from 'svelte';
   import { itemName } from '../catalogNames.js';
   import { t, tMaybe } from '../i18n.svelte.js';
   import type { NotebookStamp } from '../notebook-stamps/index.js';
@@ -79,6 +84,8 @@
     onswipe,
     ontext,
     onfull,
+    ongesture,
+    defer = false,
   }: {
     page: NotebookPage;
     pageNo: number;
@@ -102,17 +109,37 @@
     ontext?: (x: number, y: number) => void;
     /** Something does not fit on the page any more. */
     onfull?: (what: 'ink' | 'stamps') => void;
+    /** A finger went down on the page (true) or the last one was lifted (false). */
+    ongesture?: (active: boolean) => void;
+    /** Shown by a page turn: the drawing and the stamps come one frame later. */
+    defer?: boolean;
   } = $props();
 
   const uid = `nb${++pages}`;
   let el = $state<HTMLElement | null>(null);
   let ink = $state<{ liveStart: (k: InkLine['k'], c: number, s: number) => void; liveSet: (d: string) => void; liveClear: () => void } | null>(null);
-  /** The page while a finger moves something or erases (null = as saved). */
-  let live = $state<NotebookPage | null>(null);
+  /** The page while a finger moves something or erases (null = as saved); replaced, never changed in place. */
+  let live = $state.raw<NotebookPage | null>(null);
   const shown = $derived(live ?? page);
   const layer = $derived<ObjectLayer | null>(mode === 'draw' ? null : mode);
   /** Page width in pixels (text sizes are fractions of it). */
   let pw = $state(300);
+
+  const NO_LINES: readonly InkLine[] = [];
+  /** The drawing and the stamps are on (after the first frame of a page turn). */
+  // svelte-ignore state_referenced_locally
+  let heavy = $state(!defer);
+  onMount(() => {
+    if (heavy) return;
+    requestAnimationFrame(() => {
+      perfMeasure('nb:turn-first', 'nb:turn');
+      // After the first frame is on screen.
+      setTimeout(() => {
+        heavy = true;
+        requestAnimationFrame(() => perfMeasure('nb:turn-full', 'nb:turn'));
+      }, 0);
+    });
+  });
 
   const TAP_PX = 6;
   const SWIPE_PX = 50;
@@ -282,6 +309,7 @@
     if (!el || (e.pointerType === 'mouse' && e.button !== 0)) return;
     const p = at(e);
     fingers.set(e.pointerId, p);
+    if (fingers.size === 1) ongesture?.(true);
     try {
       el.setPointerCapture(e.pointerId);
     } catch {
@@ -345,6 +373,7 @@
     const p = fingers.get(e.pointerId);
     if (!p) return;
     fingers.delete(e.pointerId);
+    if (!fingers.size) ongesture?.(false);
     const cur = g;
     if (!cur) return;
     if (cur.kind === 'stroke' || cur.kind === 'erase') {
@@ -390,11 +419,27 @@
       if (stampsFull(page)) return onfull?.('stamps');
       const def = stamps.get(stamp);
       emit({ ...page, stamps: [...page.stamps, newStamp(stamp, x, y, def?.tint ? color : undefined)] });
-    } else if (mode === 'texts') ontext?.(x, y);
+    } else if (mode === 'texts') {
+      // The text sheet opens on the click that follows the tap: opened on
+      // pointerup, that click landed on the sheet's backdrop and closed it.
+      textAt = { x, y };
+      clearTimeout(textTimer);
+      textTimer = setTimeout(openTextNow, 500);
+    }
+  }
+  let textAt: { x: number; y: number } | null = null;
+  let textTimer: ReturnType<typeof setTimeout> | undefined;
+  function openTextNow() {
+    clearTimeout(textTimer);
+    const a = textAt;
+    textAt = null;
+    if (a) ontext?.(a.x, a.y);
   }
 
   onDestroy(() => {
     if (frame) cancelAnimationFrame(frame);
+    clearTimeout(textTimer);
+    if (fingers.size) ongesture?.(false);
   });
 
   /**
@@ -445,9 +490,12 @@
   const stampName = (id: string) => tMaybe(`child_notebook.stamp.${id}`) ?? id;
 </script>
 
+<!-- The click only finishes a tap on paper in texts mode (keyboards use the Write button). -->
+<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
 <div
   class="nb-page card mode-{mode}"
   class:fixed={page.bg.c !== 'theme'}
+  class:dark
   role="region"
   aria-label={t('child_notebook.page_region_aria', { page: pageNo + 1 })}
   bind:this={el}
@@ -455,6 +503,7 @@
   onpointermove={move}
   onpointerup={up}
   onpointercancel={up}
+  onclick={() => textAt && openTextNow()}
 >
   <NotebookPaper paper={page.bg} />
   {#each shown.stickers as s, i (i)}
@@ -487,9 +536,9 @@
     {/if}
   {/each}
 
-  <NotebookInk bind:this={ink} lines={shown.ink} {dark} {uid} />
+  <NotebookInk bind:this={ink} lines={heavy ? shown.ink : NO_LINES} {dark} {uid} />
 
-  {#each shown.stamps as s, i (i)}
+  {#each heavy ? shown.stamps : [] as s, i (i)}
     {@const def = stamps.get(s.k)}
     {@const active = layer === 'stamps'}
     {#if def}
@@ -599,6 +648,10 @@
     pointer-events: none;
     z-index: 0;
   }
+  /* Dark paper: deeper holes with a light rim, or they disappear. */
+  .nb-page.dark::after {
+    background: radial-gradient(circle, rgba(0, 0, 0, 0.7) 0 4px, rgba(255, 255, 255, 0.32) 4.5px, transparent 6px) 0 0 / 12px 12px space no-repeat;
+  }
   .obj {
     appearance: none;
     position: absolute;
@@ -671,6 +724,10 @@
   .obj:focus-visible {
     outline: 3px solid var(--accent);
     outline-offset: 2px;
+  }
+  /* Things of another mode never show focus (a closed sheet gives focus back to what had it). */
+  .obj:not(.on):focus-visible {
+    outline: none;
   }
   .obj.moving {
     z-index: 6;
