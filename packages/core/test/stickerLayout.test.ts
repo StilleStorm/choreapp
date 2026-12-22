@@ -36,10 +36,12 @@ const page = (n: number): NotebookPage => ({ ...emptyPage(), stickers: Array.fro
 
 describe('placement limits', () => {
   it('keeps more than half of it on the page, the size within limits, and rounds', () => {
-    // Centre at least w/4 in from each edge (w/4 of the width = w/4/√2 of the height).
-    expect(clampPlacement(s({ x: -0.2, y: 1.4, w: 2, r: 12.6 }))).toEqual(s({ x: 0.175, y: 0.876, w: NOTEBOOK.maxW, r: 13 }));
+    // A sticker: centre at least 0.4 w in from each edge (0.4 w of the width = 0.4 w/√2 of the height).
+    expect(clampPlacement(s({ x: -0.2, y: 1.4, w: 2, r: 12.6 }))).toEqual(s({ x: 0.28, y: 0.802, w: NOTEBOOK.maxW, r: 13 }));
     expect(clampPlacement(s({ x: 0.123456, w: 0.01 }))).toEqual(s({ x: 0.123, w: NOTEBOOK.minW }));
-    expect(clampPlacement(s({ x: 0, y: 0, w: 0.2 }))).toEqual(s({ x: 0.05, y: 0.035, w: 0.2 }));
+    expect(clampPlacement(s({ x: 0, y: 0, w: 0.2 }))).toEqual(s({ x: 0.08, y: 0.057, w: 0.2 }));
+    // Stamps and texts: a quarter of their size.
+    expect(clampPlacement({ x: 0, y: 0, w: 0.2, r: 0 }, STAMP_SIZE)).toEqual({ x: 0.05, y: 0.035, w: 0.2, r: 0 });
   });
 
   it('turns stay within (-180, 180] and never give -0', () => {

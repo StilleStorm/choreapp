@@ -34,8 +34,16 @@ export const NOTEBOOK = {
 export interface SizeLimits {
   min: number;
   max: number;
+  /** How far in from each page edge the centre stays, as a fraction of the size (default 1/4). */
+  edge?: number;
 }
-export const STICKER_SIZE: SizeLimits = { min: NOTEBOOK.minW, max: NOTEBOOK.maxW };
+/**
+ * Stickers keep their centre 0.4 of their width in from the edges: at most a
+ * tenth of the square goes past an edge, and the pictures have see-through
+ * margins, so the sticker itself stays on the page (with 1/4 a picture drawn
+ * off-centre looked half gone).
+ */
+export const STICKER_SIZE: SizeLimits = { min: NOTEBOOK.minW, max: NOTEBOOK.maxW, edge: 0.4 };
 export const STAMP_SIZE: SizeLimits = { min: 0.05, max: 0.35 };
 /** Font size of a text as a fraction of the page width. */
 export const TEXT_SIZE: SizeLimits = { min: 0.035, max: 0.16 };
@@ -139,13 +147,13 @@ export function normalizeDeg(r: number): number {
 
 /**
  * Keeps the size within limits and enough of the thing on the page (the
- * centre at least a quarter of its size in from each edge, so even in a
- * corner more than half of it shows); rounds for storage (3 places, whole degrees).
+ * centre at least a quarter of its size in from each edge, stickers more, so
+ * even in a corner more than half of it shows); rounds for storage (3 places, whole degrees).
  */
 export function clampPlacement<T extends Placement>(s: T, lim: SizeLimits = STICKER_SIZE): T {
   const w = round3(clamp(s.w, lim.min, lim.max));
-  const mx = w / 4;
-  const my = w / 4 / PAGE_RATIO;
+  const mx = w * (lim.edge ?? 0.25);
+  const my = mx / PAGE_RATIO;
   return {
     ...s,
     x: round3(clamp(s.x, mx, 1 - mx)),
