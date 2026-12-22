@@ -226,6 +226,18 @@ describe('notesik', () => {
     expect(await status({ texts: Array.from({ length: 21 }, () => text()) })).toBe(400);
   });
 
+  it('eraser lines (1.0.31) are stored like any line and count towards the limits', async () => {
+    const { kid } = await setup();
+    const pen = { k: 'pen', c: 3, s: 1, p: [100, 100, 900, 100] };
+    const eraser = { k: 'eraser', c: 0, s: 2, p: [500, 50, 500, 150] };
+    expect((await put(kid.token, P1, { baseRev: 0, page: page({ ink: [pen, eraser] }) })).status).toBe(200);
+    const got = await getPage(kid.token, P1);
+    expect(got.body.page.ink).toEqual([pen, eraser]);
+    // Same checks as other lines.
+    expect((await put(kid.token, P2, { baseRev: 0, page: page({ ink: [{ ...eraser, s: 3 }] }) })).status).toBe(400);
+    expect((await put(kid.token, P2, { baseRev: 0, page: page({ ink: [...Array.from({ length: 200 }, () => pen), eraser] }) })).status).toBe(400);
+  });
+
   it('a page full of everything fits the size limit; a bigger body is refused (413)', async () => {
     const { kid, ids } = await setup();
     const fullPage = page({ stickers: Array.from({ length: 30 }, (_, i) => sticker(ids[i % 3]!, { x: 0.123, y: 0.456, w: 0.321, r: -123 })), ...fullDrawing() });

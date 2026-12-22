@@ -3,16 +3,20 @@ import {
   TOOL_WIDTH,
   brushOutline,
   brushWidth,
+  coveredBy,
   cutLine,
   finishLine,
   halfWidth,
   linesAt,
+  rubOut,
+  rubbedBy,
+  strokesTouch,
   pathOf,
   pointsLeft,
   simplifyIndexes,
   toGrid,
 } from '../src/notebookInk.js';
-import { GRID_H, NOTEBOOK, type InkLine } from '../src/stickerLayout.js';
+import { GRID_H, NOTEBOOK, inkPoints, normalizePage, type InkLine } from '../src/stickerLayout.js';
 
 const line = (p: number[], over: Partial<InkLine> = {}): InkLine => ({ k: 'pen', c: 0, s: 1, p, ...over });
 
@@ -72,6 +76,73 @@ describe('eraser', () => {
     expect(linesAt(lines, 505, 505, 4)).toEqual([2]);
     expect(halfWidth(line([0, 0], { k: 'brush', w: [10, 60] }))).toBe(30);
     expect(halfWidth(line([0, 0], { k: 'felt', s: 0 }))).toBe(TOOL_WIDTH.felt[0] / 2);
+  });
+});
+
+describe('the eraser rubs out where it passes (1.0.31)', () => {
+  const eraser = (p: number[], s = 1): InkLine => ({ k: 'eraser', c: 0, s, p });
+
+  it('knows which earlier lines an eraser line touches, widths included, also between far points', () => {
+    const pen = line([0, 0, 1000, 0]); // 7 wide
+    // A straight swipe across, its two points far from the pen line: the segments still cross.
+    expect(strokesTouch(eraser([500, -400, 500, 400]), pen)).toBe(true);
+    // Just out of reach: half the eraser (17) + half the pen (3.5).
+    expect(strokesTouch(eraser([0, 21, 1000, 21]), pen)).toBe(false);
+    expect(strokesTouch(eraser([0, 20, 1000, 20]), pen)).toBe(true);
+    // A tap (one point) is a dot.
+    expect(strokesTouch(eraser([300, 10]), pen)).toBe(true);
+    expect(strokesTouch(eraser([300, 30]), pen)).toBe(false);
+  });
+
+  it('rubs only lines drawn before it; eraser lines are never rubbed', () => {
+    const a = line([0, 0, 100, 0]);
+    const e1 = eraser([50, -50, 50, 50]);
+    const b = line([0, 10, 100, 10]);
+    const e2 = eraser([20, -50, 20, 50]);
+    expect(rubbedBy([a, e1, b, e2])).toEqual([[e1, e2], null, [e2], null]);
+    expect(rubbedBy([a, b])).toEqual([null, null]);
+  });
+
+  it('keeps an eraser line that rubs part of a line; the line stays whole underneath', () => {
+    const a = line([0, 500, 1000, 500]);
+    const e = eraser([500, 400, 500, 600]);
+    expect(rubOut([a], e)).toEqual([a, e]);
+  });
+
+  it('nothing under the eraser: nothing changes (the same list, nothing stored)', () => {
+    const lines = [line([0, 500, 1000, 500])];
+    expect(rubOut(lines, eraser([500, 900, 600, 900]))).toBe(lines);
+  });
+
+  it('a line wholly under the eraser goes, and so does an eraser line with nothing left to rub', () => {
+    const small = line([495, 500, 505, 500], { s: 0 });
+    const long = line([0, 700, 1000, 700]);
+    const first = eraser([495, 650, 495, 750]);
+    expect(coveredBy(small, eraser([490, 500, 510, 500], 2))).toBe(true);
+    expect(coveredBy(long, eraser([490, 700, 510, 700], 2))).toBe(false);
+    // The small line goes; the eraser line is not kept (it rubs nothing else).
+    expect(rubOut([small], eraser([490, 500, 510, 500], 2))).toEqual([]);
+    // `first` rubbed only `long`; once `long` is gone, `first` goes too.
+    const big = eraser([0, 700, 1000, 700], 2);
+    expect(coveredBy(long, big)).toBe(true);
+    expect(rubOut([long, first, small], big)).toEqual([small]);
+  });
+
+  it('a full page can always be rubbed out: over the limits, touched lines go whole', () => {
+    const lines = Array.from({ length: NOTEBOOK.inkLines }, (_, i) => line([0, i * 7, 1000, i * 7]));
+    const e = eraser([500, 0, 500, 30], 0);
+    const out = rubOut(lines, e);
+    expect(out.length).toBeLessThan(NOTEBOOK.inkLines);
+    expect(out.some((l) => l.k === 'eraser')).toBe(false);
+    expect(inkPoints(out)).toBeLessThanOrEqual(NOTEBOOK.inkPoints);
+    // Lines out of its reach stay.
+    expect(out).toContain(lines[NOTEBOOK.inkLines - 1]);
+  });
+
+  it('eraser lines are lines of the page: kept by normalizePage and counted in the limits', () => {
+    const page = normalizePage({ ink: [line([0, 0, 10, 10]), { k: 'eraser', c: 0, s: 2, p: [5, 5, 6, 6] }, { k: 'laser', c: 0, s: 0, p: [1, 1] }] });
+    expect(page.ink.map((l) => l.k)).toEqual(['pen', 'eraser']);
+    expect(pointsLeft(page.ink)).toBe(NOTEBOOK.inkPoints - 4);
   });
 });
 

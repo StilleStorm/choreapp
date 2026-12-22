@@ -16,9 +16,10 @@
    *    handle does the same with one finger, a tap selects and brings to the
    *    top; a tap on paper deselects, or puts a stamp / starts a text; a
    *    sideways swipe on paper turns the page;
-   *  - draw: one finger draws with the chosen tool, or the eraser takes whole
-   *    lines it touches. The line being drawn is painted once per frame on its
-   *    own layer; the page changes only when the finger is lifted.
+   *  - draw: one finger draws with the chosen tool, or the eraser rubs out
+   *    the drawing where it passes (1.0.31: an eraser line, see rubOut). The
+   *    line being drawn or rubbed is painted once per frame on its own layer;
+   *    the page changes only when the finger is lifted.
    * While a finger moves, only this component's copy changes; `onchange` gets
    * the result once the finger is lifted. Keys on a focused thing: arrows,
    * + and −, [ and ], Delete, Escape.
@@ -29,6 +30,7 @@
    * nb:turn-full (the screen marks nb:turn).
    */
   import {
+    NOTEBOOK,
     PAGE_RATIO,
     STAMP_SIZE,
     STICKER_SIZE,
@@ -44,10 +46,10 @@
     handle,
     hasContent,
     inkFull,
-    linesAt,
     newStamp,
     pinch,
     pointsLeft,
+    rubOut,
     stampsFull,
     step,
     toGrid,
@@ -121,7 +123,7 @@
   const uid = `nb${++pages}`;
   let el = $state<HTMLElement | null>(null);
   let ink = $state<{ liveStart: (k: InkLine['k'], c: number, s: number) => void; liveSet: (d: string) => void; liveClear: () => void } | null>(null);
-  /** The page while a finger moves something or erases (null = as saved); replaced, never changed in place. */
+  /** The page while a finger moves something (null = as saved); replaced, never changed in place. */
   let live = $state.raw<NotebookPage | null>(null);
   const shown = $derived(live ?? page);
   const layer = $derived<ObjectLayer | null>(readonly || mode === 'draw' ? null : mode);
@@ -146,8 +148,8 @@
 
   const TAP_PX = 6;
   const SWIPE_PX = 50;
-  /** The eraser's reach around the finger, in grid units (page width 1000). */
-  const ERASE_R = 14;
+  /** The most points a line being drawn or rubbed keeps before it is simplified. */
+  const RAW_POINTS = NOTEBOOK.inkPoints * 4;
   const LIMITS: Record<ObjectLayer, SizeLimits> = { stickers: STICKER_SIZE, stamps: STAMP_SIZE, texts: TEXT_SIZE };
 
   $effect(() => {
@@ -265,24 +267,20 @@
     strokeD += `L${x} ${y}`;
   }
   function startStroke(e: PointerEvent, p: Point) {
-    if (tool === 'eraser') {
-      g = { kind: 'erase', id: e.pointerId };
-      erase(p);
-      return;
-    }
-    if (inkFull(page)) {
+    // The eraser works on a full page too (over the limits it takes the lines it touches whole).
+    if (tool !== 'eraser' && inkFull(page)) {
       g = { kind: 'done' };
       onfull?.('ink');
       return;
     }
     perfMark('nb:stroke-start');
     const [x, y] = toGrid(p.x, p.y, width());
-    stroke = { k: tool, c: color, s: size, p: [x, y] };
+    stroke = { k: tool, c: tool === 'eraser' ? 0 : color, s: size, p: [x, y] };
     if (tool === 'brush') stroke.w = [TOOL_WIDTH.brush[size] ?? 22];
     strokeD = `M${x} ${y}`;
     lastT = e.timeStamp;
     ink?.liveStart(tool, color, size);
-    g = { kind: 'stroke', id: e.pointerId };
+    g = { kind: tool === 'eraser' ? 'erase' : 'stroke', id: e.pointerId };
     frame ||= requestAnimationFrame(paint);
   }
   function endStroke() {
@@ -291,20 +289,19 @@
     if (frame) cancelAnimationFrame(frame);
     frame = 0;
     if (!s) return;
+    if (s.k === 'eraser') {
+      // Simplified once, when the finger is lifted; the page changes only if something was rubbed.
+      const next = rubOut(page.ink, finishLine(s));
+      if (next !== page.ink) emit({ ...page, ink: [...next] });
+      ink?.liveClear();
+      return;
+    }
     // Simplify once, when the finger is lifted (never while drawing).
     const line = cutLine(finishLine(s), pointsLeft(page.ink));
     if (line.p.length >= 2) emit({ ...page, ink: [...page.ink, line] });
     ink?.liveClear();
     perfMeasure('nb:stroke-end', 'nb:stroke-start');
     if (inkFull({ ...page, ink: [...page.ink, line] })) onfull?.('ink');
-  }
-  function erase(p: Point) {
-    const base = live ?? page;
-    const [x, y] = toGrid(p.x, p.y, width());
-    const hit = linesAt(base.ink, x, y, ERASE_R);
-    if (!hit.length) return;
-    const gone = new Set(hit);
-    live = { ...base, ink: base.ink.filter((_, i) => !gone.has(i)) };
   }
 
   // --- fingers ----------------------------------------------------------------
@@ -350,11 +347,10 @@
       // All the points the screen saw since the last event (smooth lines on fast fingers).
       const list = typeof e.getCoalescedEvents === 'function' ? e.getCoalescedEvents() : [];
       const events = list.length ? list : [e];
-      if (g.kind === 'stroke') {
-        if (stroke && stroke.p.length >> 1 >= pointsLeft(page.ink) * 4 + 50) return; // far over what the page can keep
-        for (const ev of events) addPoint(ev);
-        frame ||= requestAnimationFrame(paint);
-      } else for (const ev of events) erase(at(ev));
+      // Far over what the page can keep.
+      if (stroke && stroke.p.length >> 1 >= (g.kind === 'erase' ? RAW_POINTS : pointsLeft(page.ink) * 4 + 50)) return;
+      for (const ev of events) addPoint(ev);
+      frame ||= requestAnimationFrame(paint);
       return;
     }
     const p = at(e);
@@ -382,12 +378,7 @@
     if (cur.kind === 'stroke' || cur.kind === 'erase') {
       if (cur.id !== e.pointerId) return;
       g = fingers.size ? { kind: 'done' } : null;
-      if (cur.kind === 'stroke') endStroke();
-      else if (live) {
-        const next = live;
-        live = null;
-        emit(next);
-      }
+      endStroke();
       return;
     }
     if (cur.kind === 'pinch') {

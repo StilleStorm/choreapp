@@ -21,6 +21,7 @@ import {
   PAGE_RATIO,
   TOOL_WIDTH,
   brushOutline,
+  isEraser,
   pathOf,
   type InkLine,
   type NoteText,
@@ -337,8 +338,30 @@ function dotPath(x: number, y: number, w: number, square: boolean): Path2D {
   return p;
 }
 
-/** The drawing, in the page grid (1000 × 1414) stretched over the image, as NotebookInk draws it. */
+/**
+ * The drawing, in the page grid (1000 × 1414) stretched over the image, as
+ * NotebookInk draws it. With eraser lines (1.0.31) the drawing is made on a
+ * layer of its own first, where each eraser line rubs out (destination-out)
+ * the lines drawn before it, the paper and stickers under it untouched.
+ */
 function drawInk(ctx: Ctx, lines: readonly InkLine[], dark: boolean, W: number, H: number): void {
+  if (lines.some(isEraser)) {
+    const layer = document.createElement('canvas');
+    layer.width = W;
+    layer.height = H;
+    const lctx = layer.getContext('2d');
+    if (lctx) {
+      drawLines(lctx, lines, dark, W, H);
+      ctx.drawImage(layer, 0, 0);
+      layer.width = layer.height = 0;
+      return;
+    }
+  }
+  drawLines(ctx, lines, dark, W, H);
+}
+
+/** The lines in order on one canvas (exported for tests). */
+export function drawLines(ctx: Ctx, lines: readonly InkLine[], dark: boolean, W: number, H: number): void {
   const crayons = new Map<number, CanvasPattern | string>();
   const crayon = (c: number) => {
     let p = crayons.get(c);
@@ -355,6 +378,19 @@ function drawInk(ctx: Ctx, lines: readonly InkLine[], dark: boolean, W: number, 
     const width = TOOL_WIDTH[l.k][l.s] ?? 10;
     const x0 = l.p[0]!;
     const y0 = l.p[1]!;
+    if (l.k === 'eraser') {
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = ctx.strokeStyle = '#000';
+      if (n < 4) ctx.fill(dotPath(x0, y0, width, false));
+      else {
+        ctx.lineWidth = width;
+        ctx.lineCap = 'round';
+        ctx.stroke(new Path2D(pathOf(l.p)));
+      }
+      ctx.globalCompositeOperation = 'source-over';
+      continue;
+    }
     if (l.k === 'brush') {
       const w = l.w && l.w.length * 2 === n ? l.w : l.p.filter((_, i) => i % 2 === 0).map(() => width);
       ctx.globalAlpha = 1;

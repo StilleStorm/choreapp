@@ -1,5 +1,6 @@
-import { describe, expect, it } from 'vitest';
-import { SHARE_FILE, SHARE_TYPE, SHARE_WIDTH, TEXT_LINE_HEIGHT, baselineFromMetrics, lineBaselines, wrapText } from './notebookShare.js';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import type { InkLine } from '@choreapp/core';
+import { SHARE_FILE, SHARE_TYPE, SHARE_WIDTH, TEXT_LINE_HEIGHT, baselineFromMetrics, drawLines, lineBaselines, wrapText } from './notebookShare.js';
 
 /** Every character is 10 px wide (code points, so an emoji counts once). */
 const measure = (s: string) => Array.from(s).length * 10;
@@ -53,5 +54,44 @@ describe('notesik sharing: texts at the height they have on the page', () => {
     expect(baselineFromMetrics(116, 56, 100)).toBeCloseTo(0.3);
     expect(baselineFromMetrics(50, 50, 100)).toBe(0);
     expect(baselineFromMetrics(10, 5, 0)).toBe(0);
+  });
+});
+
+describe('notesik sharing: the eraser (1.0.31)', () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('rubs out with destination-out, in order, so it takes only the lines drawn before it', () => {
+    vi.stubGlobal(
+      'Path2D',
+      class {
+        constructor(public d = '') {}
+        arc() {}
+        rect() {}
+      },
+    );
+    const ops: string[] = [];
+    let op = 'source-over';
+    const ctx = {
+      save() {},
+      restore() {},
+      scale() {},
+      set globalCompositeOperation(v: string) {
+        op = v;
+      },
+      get globalCompositeOperation() {
+        return op;
+      },
+      stroke: (p: { d: string }) => ops.push(`stroke ${op} ${p.d}`),
+      fill: () => ops.push(`fill ${op}`),
+    } as unknown as CanvasRenderingContext2D;
+    const lines: InkLine[] = [
+      { k: 'pen', c: 0, s: 1, p: [0, 0, 10, 0] },
+      { k: 'eraser', c: 0, s: 1, p: [5, -5, 5, 5] },
+      { k: 'pen', c: 0, s: 1, p: [0, 2, 10, 2] },
+      { k: 'eraser', c: 0, s: 0, p: [7, 7] },
+    ];
+    drawLines(ctx, lines, false, 1080, 1527);
+    expect(ops).toEqual(['stroke source-over M0 0L10 0 ', 'stroke destination-out M5 -5L5 5 ', 'stroke source-over M0 2L10 2 ', 'fill destination-out']);
+    expect(op).toBe('source-over');
   });
 });
