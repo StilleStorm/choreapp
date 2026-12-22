@@ -3877,6 +3877,23 @@
   "where_en": "Appearance panel, grey text when no frames have been bought",
   "file": "apps/mobile/src/routes/child/profile/+page.svelte:246"
  },
+ "child_profile.notebook_title": {
+  "pl": "Notesik",
+  "who": "child",
+  "where": "Profil dziecka, kafelek nad sekcją kolekcji naklejek – tytuł (otwiera notesik)",
+  "where_en": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+  "max": 20,
+  "file": "apps/mobile/src/routes/child/profile/+page.svelte",
+  "note": "„Notesik” = zdrobnienie od „notes”: zeszycik, do którego dziecko dowolnie wkleja naklejki ze swojej kolekcji (termin glosariusza `notebook`, ciepły, dziecięcy ton)."
+ },
+ "child_profile.notebook_hint": {
+  "pl": "Naklejaj naklejki, gdzie tylko chcesz",
+  "who": "child",
+  "where": "Profil dziecka, kafelek notesika – szary podpis pod tytułem",
+  "where_en": "Child's profile, sticker notebook tile – grey caption under the title",
+  "max": 50,
+  "file": "apps/mobile/src/routes/child/profile/+page.svelte"
+ },
  "child_album.new_badge": {
   "pl": "Nowa!",
   "who": "child",
@@ -3991,7 +4008,7 @@
   "who": "child",
   "where": "aria-label obszaru strony albumu oraz kropek nawigacji",
   "where_en": "aria-label of the album page area and of the navigation dots",
-  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:318; apps/mobile/src/routes/child/album/[name]/+page.svelte:350"
+  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:318; apps/mobile/src/routes/child/album/[name]/+page.svelte:350; apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_album.pager_aria": {
   "pl": "Strony albumu",
@@ -4005,7 +4022,7 @@
   "who": "child",
   "where": "aria-label strzałki w lewo",
   "where_en": "aria-label of the left arrow",
-  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:342"
+  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:342; apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_album.page_of": {
   "pl": "Strona {page} z {total}",
@@ -4017,14 +4034,14 @@
   "where": "Napis między strzałkami nawigacji stron (aria-live)",
   "where_en": "Text between the page navigation arrows (aria-live)",
   "max": 20,
-  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:346"
+  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:346; apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_album.next_page_aria": {
   "pl": "Następna strona",
   "who": "child",
   "where": "aria-label strzałki w prawo",
   "where_en": "aria-label of the right arrow",
-  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:355"
+  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:355; apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_album.hint": {
   "pl": "Brakujące naklejki wypadają za zadania, a część z nich kupisz w Sklepie.",
@@ -4061,5 +4078,309 @@
   "where_en": "Album cover, caption with an arrow at the bottom",
   "max": 24,
   "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:375"
+ },
+ "child_notebook.title": {
+  "pl": "Notesik",
+  "who": "child",
+  "where": "Ekran notesika, nagłówek z przyciskiem wstecz",
+  "where_en": "Sticker notebook screen, heading with a back button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "„Notesik” = zdrobnienie od „notes”: zeszycik, do którego dziecko dowolnie wkleja naklejki ze swojej kolekcji (termin glosariusza `notebook`, ciepły, dziecięcy ton)."
+ },
+ "child_notebook.add_sticker": {
+  "pl": "Naklej",
+  "who": "child",
+  "where": "Ekran notesika, główny przycisk pod stroną (otwiera wybór naklejki)",
+  "where_en": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Czasownik w trybie rozkazującym: przyklej naklejkę na stronę."
+ },
+ "child_notebook.paper": {
+  "pl": "Papier",
+  "who": "child",
+  "where": "Ekran notesika, przycisk pod stroną i tytuł arkusza wyboru papieru (wzór i kolor strony)",
+  "where_en": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte; apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.add_page": {
+  "pl": "Nowa strona",
+  "who": "child",
+  "where": "Ekran notesika, przycisk pod stroną (dodaje stronę na końcu)",
+  "where_en": "Sticker notebook screen, button under the page (adds a page at the end)",
+  "max": 16,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.page_full": {
+  "pl": "Ta strona jest już pełna",
+  "who": "child",
+  "where": "Ekran notesika, krótka informacja zamiast przycisku dodawania naklejki (30 naklejek na stronie)",
+  "where_en": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+  "max": 40,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.notebook_full": {
+  "pl": "Notesik jest już pełny",
+  "who": "child",
+  "where": "Ekran notesika, krótka informacja zamiast przycisku dodawania naklejki (200 naklejek w całym notesiku)",
+  "where_en": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+  "max": 40,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.hint": {
+  "pl": "Przesuwaj naklejki palcem. Dwoma palcami je obrócisz i zmienisz ich rozmiar.",
+  "who": "child",
+  "where": "Ekran notesika, szary tekst pod przyciskami",
+  "where_en": "Sticker notebook screen, grey text under the buttons",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.empty_page": {
+  "pl": "Pusta strona. Naklej coś!",
+  "who": "child",
+  "where": "Ekran notesika, napis na środku pustej strony",
+  "where_en": "Sticker notebook screen, text in the middle of an empty page",
+  "max": 40,
+  "file": "apps/mobile/src/lib/components/NotebookPage.svelte"
+ },
+ "child_notebook.sticker_aria": {
+  "pl": "Naklejka: {name}",
+  "vars": {
+   "name": "nazwa naklejki"
+  },
+  "who": "child",
+  "where": "aria-label naklejki na stronie notesika (dotknięcie zaznacza ją do zmiany)",
+  "where_en": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+  "file": "apps/mobile/src/lib/components/NotebookPage.svelte"
+ },
+ "child_notebook.page_region_aria": {
+  "pl": "Strona notesika {page}",
+  "vars": {
+   "page": "numer strony"
+  },
+  "who": "child",
+  "where": "aria-label obszaru strony notesika",
+  "where_en": "aria-label of the notebook page area",
+  "file": "apps/mobile/src/lib/components/NotebookPage.svelte"
+ },
+ "child_notebook.pager_aria": {
+  "pl": "Strony notesika",
+  "who": "child",
+  "where": "aria-label nawigacji stron pod notesikiem",
+  "where_en": "aria-label of the page navigation under the notebook",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.edit_aria": {
+  "pl": "Zmień naklejkę",
+  "who": "child",
+  "where": "aria-label paska przycisków, który pojawia się pod stroną, gdy naklejka jest zaznaczona",
+  "where_en": "aria-label of the button bar shown under the page while a sticker is selected",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.move_left": {
+  "pl": "Przesuń w lewo",
+  "who": "child",
+  "where": "aria-label przycisku ze strzałką na pasku zaznaczonej naklejki",
+  "where_en": "aria-label of an arrow button on the selected sticker's bar",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.move_right": {
+  "pl": "Przesuń w prawo",
+  "who": "child",
+  "where": "aria-label przycisku ze strzałką na pasku zaznaczonej naklejki",
+  "where_en": "aria-label of an arrow button on the selected sticker's bar",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.move_up": {
+  "pl": "Przesuń w górę",
+  "who": "child",
+  "where": "aria-label przycisku ze strzałką na pasku zaznaczonej naklejki",
+  "where_en": "aria-label of an arrow button on the selected sticker's bar",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.move_down": {
+  "pl": "Przesuń w dół",
+  "who": "child",
+  "where": "aria-label przycisku ze strzałką na pasku zaznaczonej naklejki",
+  "where_en": "aria-label of an arrow button on the selected sticker's bar",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.smaller": {
+  "pl": "Mniejsza",
+  "who": "child",
+  "where": "aria-label przycisku „−” na pasku zaznaczonej naklejki (zmniejsza ją)",
+  "where_en": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj żeński – „naklejka”"
+ },
+ "child_notebook.bigger": {
+  "pl": "Większa",
+  "who": "child",
+  "where": "aria-label przycisku „+” na pasku zaznaczonej naklejki (powiększa ją)",
+  "where_en": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj żeński – „naklejka”"
+ },
+ "child_notebook.rotate_left": {
+  "pl": "Obróć w lewo",
+  "who": "child",
+  "where": "aria-label przycisku obrotu na pasku zaznaczonej naklejki",
+  "where_en": "aria-label of a rotate button on the selected sticker's bar",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.rotate_right": {
+  "pl": "Obróć w prawo",
+  "who": "child",
+  "where": "aria-label przycisku obrotu na pasku zaznaczonej naklejki",
+  "where_en": "aria-label of a rotate button on the selected sticker's bar",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.remove": {
+  "pl": "Odklej",
+  "who": "child",
+  "where": "Przycisk na pasku zaznaczonej naklejki: zdejmuje ją ze strony (w kolekcji zostaje)",
+  "where_en": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.done": {
+  "pl": "Gotowe",
+  "who": "child",
+  "where": "Przycisk na pasku zaznaczonej naklejki: kończy zmiany (odznacza)",
+  "where_en": "Button on the selected sticker's bar: finishes editing (deselects)",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.picker_title": {
+  "pl": "Wybierz naklejkę",
+  "who": "child",
+  "where": "Tytuł arkusza z naklejkami dziecka pogrupowanymi w albumy",
+  "where_en": "Title of the sheet with the child's stickers grouped by album",
+  "max": 30,
+  "file": "apps/mobile/src/lib/components/StickerPicker.svelte"
+ },
+ "child_notebook.picker_hint": {
+  "pl": "Naklejka zostaje w albumie, więc możesz ją naklejać, ile razy chcesz.",
+  "who": "child",
+  "where": "Arkusz wyboru naklejki, szary tekst pod tytułem",
+  "where_en": "Sticker choice sheet, grey text under the title",
+  "file": "apps/mobile/src/lib/components/StickerPicker.svelte"
+ },
+ "child_notebook.picker_empty": {
+  "pl": "Nie masz jeszcze naklejek. Dostaniesz je za zrobione zadania!",
+  "who": "child",
+  "where": "Arkusz wyboru naklejki, pusty stan (dziecko nie ma żadnej naklejki)",
+  "where_en": "Sticker choice sheet, empty state (the child has no stickers yet)",
+  "file": "apps/mobile/src/lib/components/StickerPicker.svelte"
+ },
+ "child_notebook.paper_hint": {
+  "pl": "Papier zmieni się na tej stronie.",
+  "who": "child",
+  "where": "Arkusz „Papier”, szary tekst pod tytułem",
+  "where_en": "Paper sheet, grey text under the title",
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.paper_pattern": {
+  "pl": "Wzór",
+  "who": "child",
+  "where": "Arkusz „Papier”, nagłówek kafelków ze wzorem strony (linie, kratka…)",
+  "where_en": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+  "max": 20,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.paper_color": {
+  "pl": "Kolor",
+  "who": "child",
+  "where": "Arkusz „Papier”, nagłówek kafelków z kolorem strony",
+  "where_en": "Paper sheet, heading over the page colour tiles",
+  "max": 20,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.pattern_lines": {
+  "pl": "Linie",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka: papier w linie",
+  "where_en": "Paper sheet, tile caption: lined paper",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.pattern_grid": {
+  "pl": "Kratka",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka: papier w kratkę",
+  "where_en": "Paper sheet, tile caption: squared (grid) paper",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.pattern_dots": {
+  "pl": "Kropki",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka: papier w kropki",
+  "where_en": "Paper sheet, tile caption: dotted paper",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.pattern_plain": {
+  "pl": "Gładki",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka: papier bez wzoru",
+  "where_en": "Paper sheet, tile caption: plain paper without a pattern",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.color_theme": {
+  "pl": "Jak motyw",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka: kolor strony taki jak w wybranym motywie aplikacji",
+  "where_en": "Paper sheet, tile caption: page colour matching the chosen app theme",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.color_cream": {
+  "pl": "Kremowy",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka koloru",
+  "where_en": "Paper sheet, colour tile caption",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.color_pink": {
+  "pl": "Różowy",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka koloru",
+  "where_en": "Paper sheet, colour tile caption",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.color_mint": {
+  "pl": "Miętowy",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka koloru",
+  "where_en": "Paper sheet, colour tile caption",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.color_sky": {
+  "pl": "Błękitny",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka koloru",
+  "where_en": "Paper sheet, colour tile caption",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.color_lilac": {
+  "pl": "Liliowy",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka koloru",
+  "where_en": "Paper sheet, colour tile caption",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
  }
 }

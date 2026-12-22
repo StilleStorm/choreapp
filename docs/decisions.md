@@ -50,6 +50,7 @@ Specyfikacja: https://claude.ai/artifact/SK3JoeQcavgGKoMuXnsXkS. Poniżej to, cz
 - Brak rzadkiej albo legendarnej w puli: paczka za serię daje najlepszą dostępną rzadkość, a puste miejsca zamieniają się na 5 pkt.
 - Ceny przedmiotów: `price = NULL` oznacza tylko losowanie, `0` cenę rodziny dla danej rzadkości (domyślnie 30/80/200, zmiana w Nagrodach), `>0` stałą cenę.
 - Nagroda od rodzica: punkty schodzą przy wyborze. Rodzic oznacza ją jako wydaną albo anuluje, a anulowanie zwraca punkty wpisem w księdze. Zakupy są atomowe, saldo nie zejdzie poniżej zera.
+- Notesik (1.0.30, migracja 0022, darmowy): dziecko wkleja swoje naklejki na strony notesika (Profil → kafelek nad „Moja kolekcja”). Naklejka się nie zużywa – zostaje w albumie i można ją wkleić wiele razy. Zapisywany jest tylko układ (`notebook.data`: id naklejki + x, y, w, r oraz papier strony `bg: {p: lines|grid|dots|plain, c: theme|cream|pink|mint|sky|lilac}`, domyślnie linie + kolor motywu), nigdy adresy obrazków. Limity: 10 stron, 30 naklejek na stronę, 200 łącznie, 32 KB. Telefon trzyma kopię i wysyła cały notesik (`PUT /v1/me/notebook`, wygrywa ostatni zapis); `GET /v1/members/:id/notebook` z `If-None-Match` daje 304 bez zmian. Rodzic może już czytać notesik dziecka przez API (bez ekranu).
 
 ## Paczki i licencje
 
