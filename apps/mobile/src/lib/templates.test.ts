@@ -74,10 +74,10 @@ describe('template helpers', () => {
     expect(alreadyHasNote([], holders, nameOf)).toBeNull();
     expect(alreadyHasNote(['gone'], holders, nameOf)).toBeNull();
     expect(alreadyHasNote(['z', 'k'], holders, nameOf)).toBe(
-      'Zosia już ma to zadanie. Zmienisz je przez „Zmień” przy zleceniu, a jeśli wyślesz, dostanie je jeszcze raz.',
+      'Zosia już ma to zadanie. Zmienisz je przez „Zmień” przy zleceniu, a jeśli i tak zlecisz, dostanie je jeszcze raz.',
     );
     expect(alreadyHasNote(['o', 'k', 'z'], holders, nameOf)).toBe(
-      'Ola i Zosia już mają to zadanie. Zmienisz je przez „Zmień” przy zleceniu, a jeśli wyślesz, dostaną je jeszcze raz.',
+      'Ola i Zosia już mają to zadanie. Zmienisz je przez „Zmień” przy zleceniu, a jeśli i tak zlecisz, dostaną je jeszcze raz.',
     );
   });
 
