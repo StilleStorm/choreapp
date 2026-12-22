@@ -43,9 +43,9 @@ Język = pole `locale` (`no`→`nb`, `dk`→`da`; brak, `-` albo nieznany → `e
 
 Brak listy dla języka → utwórz ją i podepnij do ścieżki Alpha (to zmiana do przeglądu Google; zaproszenie i tak wyślij z `PENDING_REVIEW=1`). Nie zmieniaj nazw ani podziału istniejących list.
 
-## 4. Play Console (Chrome)
+## 4. Play Console (agent `play-konsola`)
 
-Aplikacja Zadania → Testowanie → Test zamknięty → **Alpha** (`app/4975179803181823657/tracks/4699891077768219877?tab=testers`) → „Edytuj listę e-mailową <lista>” → dopisz adres → Zapisz. Odczytaj liczbę adresów na liście po zapisie. Dopisanie do już podpiętej listy działa od razu.
+Klikania nie rób w głównej sesji: zleć je agentowi `play-konsola` (Sonnet 5.6, `.claude/agents/play-konsola.md`). Zlecenie: „dopisz <adres> do listy <dokładna nazwa>” (albo „utwórz listę …” dla nowego języka) i „podaj liczbę adresów na liście po zapisie”. Agent wraca z wynikiem; gdy przerwie (logowanie, 2FA, nieznane okno), przekaż sprawę Pjoterowi. Nie uruchamiaj go równolegle z długą pracą Studio Managera w Chrome.
 
 ## 5. Zaproszenie
 
