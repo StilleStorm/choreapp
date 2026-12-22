@@ -6,3 +6,4 @@ export * from './drops.js';
 export * from './quiet.js';
 export * from './economy.js';
 export * from './stickerLayout.js';
+export * from './notebookInk.js';

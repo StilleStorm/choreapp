@@ -37,7 +37,7 @@ async function busyFamily() {
   await legacyChildPhoto(fam, kid);
   await call('PUT', '/v1/me/avatar', { token: dad.token, raw: new Uint8Array([4, 5, 6]), contentType: 'image/png' });
   await call('POST', '/v1/devices', { token: kid.token, json: { pushToken: `tok-${Date.now()}-${op++}` } });
-  await call('PUT', '/v1/me/notebook', { token: kid.token, json: { baseRev: 0, pages: [{ stickers: [] }] } });
+  await call('PUT', '/v1/me/notebook/pages/page-0001', { token: kid.token, json: { baseRev: 0, page: { stickers: [] } } });
   return { fam, dad, kid };
 }
 
@@ -57,7 +57,7 @@ async function leftovers(memberId: string): Promise<Record<string, number>> {
     points_ledger: 'SELECT COUNT(*) AS n FROM points_ledger WHERE member_id = ?1 OR created_by = ?1',
     streak_award: 'SELECT COUNT(*) AS n FROM streak_award WHERE member_id = ?1',
     piggy: 'SELECT COUNT(*) AS n FROM piggy WHERE member_id = ?1',
-    notebook: 'SELECT COUNT(*) AS n FROM notebook WHERE member_id = ?1',
+    notebook_page: 'SELECT COUNT(*) AS n FROM notebook_page WHERE member_id = ?1',
     notification_outbox: 'SELECT COUNT(*) AS n FROM notification_outbox WHERE member_id = ?1',
     password_reset: 'SELECT COUNT(*) AS n FROM password_reset WHERE member_id = ?1',
     rate_limit: "SELECT COUNT(*) AS n FROM rate_limit WHERE key LIKE '%' || ?1",
@@ -80,7 +80,7 @@ describe('deleting a child', () => {
     const { fam, kid } = await busyFamily();
     const photo = await avatarPath(kid.token);
     expect(Object.keys(await leftovers(kid.id))).toEqual(
-      expect.arrayContaining(['member', 'session', 'device', 'task_assignee', 'completion', 'redemption', 'points_ledger', 'notebook']),
+      expect.arrayContaining(['member', 'session', 'device', 'task_assignee', 'completion', 'redemption', 'points_ledger', 'notebook_page']),
     );
     expect((await call('DELETE', `/v1/members/${kid.id}`, { token: fam.parentToken })).status).toBe(200);
     expect(await leftovers(kid.id)).toEqual({});

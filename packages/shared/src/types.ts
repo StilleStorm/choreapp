@@ -492,13 +492,32 @@ export interface AppReleaseDto {
   sha256?: string | null;
 }
 
-/** GET /v1/members/:id/notebook. No notebook yet = rev 0 and one empty page. */
-export interface NotebookDto {
+/** One page in the notebook's index: its revision and what is on it. */
+export interface NotebookPageInfo {
+  id: string;
   rev: number;
-  pages: NotebookPage[];
+  stickers: number;
+  /** Drawn points. */
+  ink: number;
+  stamps: number;
+  texts: number;
 }
 
-/** PUT /v1/me/notebook. `replaced`: someone saved in between (another phone), and this save won. */
+/** GET /v1/members/:id/notebook: the pages in order (no page saved yet = an empty list). ETag over the list. */
+export interface NotebookIndexDto {
+  /** The same as the ETag (without quotes), for the app to send back as If-None-Match. */
+  tag: string;
+  pages: NotebookPageInfo[];
+}
+
+/** GET /v1/members/:id/notebook/pages/:pageId. ETag = rev. Older saved pages may lack ink, stamps and texts. */
+export interface NotebookPageDto {
+  id: string;
+  rev: number;
+  page: NotebookPage;
+}
+
+/** PUT /v1/me/notebook/pages/:pageId. `replaced`: someone saved this page in between (another phone), and this save won. */
 export interface NotebookSavedDto {
   rev: number;
   replaced: boolean;
