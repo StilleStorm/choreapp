@@ -1,0 +1,55 @@
+{
+ "api_err.points_too_high": {
+  "decision": "use_naturalness",
+  "reason": "sens bez zmian, dodany podmiot „Số điểm” jak w pl (punkty)"
+ },
+ "api_label.ledger_drop_fallback": {
+  "decision": "use_naturalness",
+  "reason": "„wszystkie naklejki zebrane” – zgodne"
+ },
+ "api_label.ledger_refund": {
+  "decision": "use_naturalness",
+  "reason": "zwrot punktów – zgodne"
+ },
+ "tester_email.kids_own_phone_body": {
+  "decision": "use_naturalness",
+  "reason": "sens i obietnica (nowe wersje pobierają się same) zachowane"
+ },
+ "tester_email.kids_own_phone_text": {
+  "decision": "use_naturalness",
+  "reason": "jak body; zgodne"
+ },
+ "tester_email.feedback_html": {
+  "decision": "use_naturalness",
+  "reason": "„czytamy wszystko” zachowane"
+ },
+ "tester_email.signoff": {
+  "decision": "use_naturalness",
+  "reason": "ciepłe pożegnanie, bez treści merytorycznej – dopuszczalne"
+ },
+ "page_privacy.s2_row3_data": {
+  "decision": "fix",
+  "text": "Tên của trẻ, chọn trong ứng dụng (có thể là biệt danh; vui lòng không nhập họ)",
+  "reason": "pl „prosimy, żeby nie wpisywać nazwiska” to prośba; „khuyên không nên” to rada, „đề nghị” brzmi urzędowo – „vui lòng không” oddaje dokładnie"
+ },
+ "page_privacy.s5_p3": {
+  "decision": "fix",
+  "text": "Kết nối với máy chủ được mã hóa (HTTPS). Ảnh và hình chỉ truy cập được qua đường dẫn có chữ ký, hiệu lực tối đa 48 giờ.",
+  "reason": "„luôn” (zawsze) dodane do obietnicy, w pl go nie ma"
+ },
+ "page_privacy.s2_row8_data": {
+  "decision": "fix",
+  "text": "Cài đặt: múi giờ, giờ yên tĩnh, giờ nhắc nhở, giao diện ứng dụng",
+  "reason": "nazwa ustawienia w aplikacji: parent_settings.quiet_hours_label „Giờ yên tĩnh”"
+ },
+ "page_delete.in_app_p1": {
+  "decision": "fix",
+  "text": "<strong>Quản trị viên gia đình</strong> (người lớn đã tạo gia đình, hoặc người được chuyển giao vai trò này): nếu bạn muốn rời đi nhưng vẫn giữ gia đình, trước tiên hãy chuyển vai trò cho người lớn khác: <strong>Cài đặt → Phụ huynh và người giám hộ → Chuyển quyền quản trị viên</strong> (nút này cũng có trong cửa sổ <strong>Xóa gia đình</strong>). Sau đó xóa tài khoản của bạn bằng nút <strong>Xóa tài khoản</strong> ở cuối Cài đặt; gia đình vẫn còn, và các nhiệm vụ bạn đã tạo sẽ chuyển sang quản trị viên mới. Bạn cũng có thể xóa ngay cả gia đình bằng nút <strong>Xóa gia đình</strong> ở cuối Cài đặt. Nếu bạn là người lớn duy nhất, bạn chỉ có thể xóa cả gia đình.",
+  "reason": "cytat przycisku co do znaku: parent_settings.transfer_admin"
+ },
+ "tester_email.footer_unsubscribe": {
+  "decision": "fix",
+  "text": "Các bạn có tên trong danh sách người thử nghiệm ứng dụng {app_name}. Không muốn thử nghiệm nữa? Chỉ cần trả lời “hủy đăng ký”.",
+  "reason": "dodane „dostajecie ten mail, bo” – w pl tylko „Jesteście na liście testerów”"
+ }
+}

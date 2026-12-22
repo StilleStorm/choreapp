@@ -1,0 +1,68 @@
+{
+ "parent_settings_theme.hint": {
+  "decision": "use_naturalness",
+  "reason": "Sens jak w pl; „thiết bị” zgodnie z kartą (rodzic, ogólnie)."
+ },
+ "parent_today.late_other_day_hint": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany, „Chấp nhận” zgodne z przyciskiem."
+ },
+ "parent_today.less_question": {
+  "decision": "use_naturalness",
+  "reason": "Ta sama informacja i pytanie, {points} zachowane."
+ },
+ "parent_task.apply_to_series_question": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany („też”, „od jutra”)."
+ },
+ "parent_settings.password_changed": {
+  "decision": "use_naturalness",
+  "reason": "Wylogowanie: „thiết bị” – ujednolicone w tekstach rodzica."
+ },
+ "parent_settings.new_password_hint": {
+  "decision": "use_naturalness",
+  "reason": "Jak password_changed."
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "decision": "fix",
+  "text": "Giờ yên tĩnh phải có giờ bắt đầu và kết thúc khác nhau.",
+  "reason": "Propozycja gubi „godziny ciszy”; ta wersja zachowuje podmiot bez potrójnego „giờ”."
+ },
+ "parent_settings.add_adult_button": {
+  "decision": "use_naturalness",
+  "reason": "29 ≤ 32, zachowuje „rodzica lub opiekuna” i termin sekcji dorosłych. join.intro_as_parent musi cytować to samo: “Thêm phụ huynh/người giám hộ”."
+ },
+ "parent_settings.add_device_hint": {
+  "decision": "use_naturalness",
+  "reason": "Sens: inne urządzenia dziecka pozostają zalogowane."
+ },
+ "parent_settings.remove_adult_confirm": {
+  "decision": "fix",
+  "text": "Tài khoản của {name} sẽ bị xóa (email, mật khẩu, ảnh) và thiết bị của người này sẽ bị đăng xuất. Nhiệm vụ người này đã tạo sẽ chuyển sang bạn.",
+  "reason": "Propozycja dodaje „mọi” (wszystkie), czego nie ma w pl; „thiết bị” zostaje."
+ },
+ "parent_settings.delete_family_warning": {
+  "decision": "use_naturalness",
+  "reason": "Tylko „điện thoại” → „thiết bị”; reszta i <strong> bez zmian."
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "decision": "fix",
+  "text": "“{reward}” lại có thể đổi khi bạn cho hiện trong cửa hàng.",
+  "reason": "„có thể đổi lại” czyta się jak „można zwrócić/zamienić z powrotem”."
+ },
+ "parent_rewards.empty": {
+  "decision": "fix",
+  "text": "Các con chỉ thấy kệ phần thưởng sau khi bạn thêm phần thưởng đầu tiên.",
+  "reason": "Propozycja gubi, że półka jest teraz ukryta; „chỉ … sau khi” to zachowuje."
+ },
+ "parent_layout.tab_rewards": {
+  "decision": "fix",
+  "text": "Thưởng",
+  "reason": "„Phần thưởng” 11 > max 10; zapas z karty i glosariusza (6 znaków). Nagłówek ekranu zostaje „Phần thưởng”."
+ },
+ "parent_today.task_from_day": {
+  "decision": "fix",
+  "text": " · nhiệm vụ: {day}",
+  "reason": "relativeDay daje „Hôm qua”, „Hôm kia”, „3 ngày trước”; „nhiệm vụ ngày {day}” daje „ngày 3 ngày trước”."
+ }
+}

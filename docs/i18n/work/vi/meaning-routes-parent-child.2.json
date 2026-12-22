@@ -1,0 +1,55 @@
+{
+ "parent_rewards.savers_warning_delete": {
+  "decision": "use_naturalness",
+  "reason": "Sens i {savers_note} bez zmian."
+ },
+ "parent_rewards.savers_warning_hide": {
+  "decision": "use_naturalness",
+  "reason": "Sens i {savers_note} bez zmian."
+ },
+ "parent_kid.status_approved": {
+  "decision": "use_naturalness",
+  "reason": "Ustalenia karty: stan zatwierdzonej misji „Đã duyệt” (status approved)."
+ },
+ "parent_kid.reported_late": {
+  "decision": "use_naturalness",
+  "reason": "To samo znaczenie; „quá hạn” spójne z resztą partii."
+ },
+ "parent_kid.bonus_amount_hint": {
+  "decision": "use_naturalness",
+  "reason": "Sens pl zachowany: punkty tylko dodawane."
+ },
+ "child_shop.to_piggy_button": {
+  "decision": "use_naturalness",
+  "reason": "Przycisk nawigacji do skarbonki; 11 znaków, max 20."
+ },
+ "child_shop.replace_goal_overflow": {
+  "decision": "use_naturalness",
+  "reason": "Sens i {points} bez zmian."
+ },
+ "child_piggy.missing_explainer": {
+  "decision": "use_naturalness",
+  "reason": "Premia po rozbiciu i gaszenie monet zachowane."
+ },
+ "child_piggy.goal_change_keeps_points": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany."
+ },
+ "child_piggy.take_out_info": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany."
+ },
+ "child_piggy.take_all_info": {
+  "decision": "use_naturalness",
+  "reason": "Sens zachowany, bez premii."
+ },
+ "child_profile.homes_heading": {
+  "decision": "use_naturalness",
+  "reason": "Dopowiedzenie zgodne z kontekstem (domy na tym telefonie); 23 znaki, max 30."
+ },
+ "child_profile.favorite_album_label": {
+  "decision": "fix",
+  "text": "Album yêu thích – ",
+  "reason": "pl ma spację końcową i kod skleja {label}{album} (AlbumBook aria-label); w vi bez separatora zlewa się z nazwą albumu. Spacja końcowa zachowana."
+ }
+}

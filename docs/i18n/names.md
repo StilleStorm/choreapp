@@ -21,6 +21,7 @@
 | portugalski | 3 | Missões em família | Missões |
 | niderlandzki | 3 | Missies voor het hele gezin | Missies |
 | japoński | 4 | がんばりシール｜ミッションとごほうび | がんばりシール |
+| wietnamski | 5 | Xong rồi! Nhiệm vụ & hình dán | Xong rồi! |
 
 - `{app_name}` w tekstach = nazwa pod ikoną.
 - Francuski: przed „!” wąska twarda spacja U+202F.
@@ -34,3 +35,4 @@
   - japoński: 「できた！」 → **「がんばりシール」** (7; propozycja Pjotera, „naklejka za staranie”; wolna w Google Play JP, 0 wyników w TMview); sklep 「がんばりシール｜ミッションとごほうび」 (18; tytuł nie powtarza シール). Etykieta może być ucinana „…” pod ikoną – Pjoter: nie przeszkadza.
   - angielski: „I Did It!” → **„Missionaut”** (10); sklep „Missionaut: Stickers & Rewards” (30; dwukropek, bo z półpauzą 31 znaków – wyjątek od „–” w tytułach).
   - Przycisk dziecka zostaje bez zmian (»Klaret!«, 「できた！」, „I did it!”) – to już nie jest nazwa aplikacji. Włoski: zostaje „Fatto!” (słaba kolizja, decyzja Pjotera).
+- 22.12.2026: wietnamski – „Xong rồi!” / „Xong rồi! Nhiệm vụ & hình dán” ZATWIERDZONE przez Pjotera (czat ChoreApp) na podstawie rekomendacji działu (kandydatury i sprawdzenie kolizji w Google Play VN i TMview: `work/vi/names-proposal.md`). To ten sam tekst co przycisk dziecka „Zrobiłem!” – jak sv/nb/it. W zdaniu „ứng dụng {app_name}” tam, gdzie sam okrzyk czytałby się dwuznacznie (karta vi.md).

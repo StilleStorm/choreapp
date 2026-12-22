@@ -1,0 +1,1201 @@
+{
+ "app.name": {
+  "text": "Xong rồi!",
+  "who": "both",
+  "max": 12,
+  "where": "App name: Android home screen icon, activity title, WebView title, large heading on the welcome screen and the About screen"
+ },
+ "welcome.tagline": {
+  "text": "nhiệm vụ gia đình",
+  "who": "both",
+  "where": "Welcome screen, subtitle under the app name (lowercase)"
+ },
+ "welcome.swapped_logged_out": {
+  "text": "Đã đăng xuất tài khoản của con trên điện thoại này.",
+  "who": "both",
+  "where": "Welcome screen on a parent's phone lent to a child, when the child's session has ended; text above the return-to-parent button"
+ },
+ "welcome.kids_lead": {
+  "text": "<b>Dành cho các bạn nhỏ.</b> Làm nhiệm vụ, tích điểm và sưu tầm hình dán.",
+  "who": "child",
+  "where": "Welcome screen, paragraph above the orange button for children; the beginning is bold"
+ },
+ "welcome.kid_button": {
+  "text": "Có mã của bố mẹ",
+  "who": "child",
+  "max": 24,
+  "where": "Welcome screen, large orange button with a QR icon for the child"
+ },
+ "welcome.parents_lead": {
+  "text": "<b>Dành cho phụ huynh.</b> Bạn đặt nhiệm vụ và phần thưởng, rồi chỉ cần duyệt.",
+  "who": "parent",
+  "where": "Welcome screen, paragraph above the buttons for parents; the beginning is bold"
+ },
+ "welcome.parent_login_button": {
+  "text": "Phụ huynh đăng nhập",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, white parent login button"
+ },
+ "welcome.second_parent_button": {
+  "text": "Phụ huynh thứ hai? Có mã",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, dashed-border button with a QR icon (joining as a second parent)"
+ },
+ "welcome.new_family_button": {
+  "text": "Tạo gia đình mới",
+  "who": "parent",
+  "max": 28,
+  "where": "Welcome screen, link-style button below"
+ },
+ "auth.email_label": {
+  "text": "Email",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the email field in the login, registration, parent join and password reset forms"
+ },
+ "auth.password_label": {
+  "text": "Mật khẩu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label of the password field (login, registration, parent join)"
+ },
+ "auth.show_password": {
+  "text": "Hiện mật khẩu",
+  "who": "parent",
+  "where": "Eye-icon button inside a password field while the password is hidden (screen-reader label, not visible)"
+ },
+ "auth.hide_password": {
+  "text": "Ẩn mật khẩu",
+  "who": "parent",
+  "where": "Crossed-eye-icon button inside a password field while the password is shown (screen-reader label, not visible)"
+ },
+ "auth.password_hint": {
+  "text": "Ít nhất 8 ký tự.",
+  "who": "parent",
+  "where": "Hint under the new password field"
+ },
+ "auth.repeat_password_label": {
+  "text": "Nhập lại mật khẩu",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat-password field (registration, parent join)"
+ },
+ "auth.new_password_label": {
+  "text": "Mật khẩu mới",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the new password field (reset with an emailed code or a code from the admin)"
+ },
+ "auth.repeat_new_password_label": {
+  "text": "Nhập lại mật khẩu mới",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the repeat new password field"
+ },
+ "auth.your_name_label": {
+  "text": "Tên của bạn",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the parent's name field (registration, joining as a parent)"
+ },
+ "auth.password_too_short": {
+  "text": "Mật khẩu phải có ít nhất 8 ký tự.",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.passwords_differ": {
+  "text": "Mật khẩu nhập lại không khớp.",
+  "who": "parent",
+  "where": "Red error message above the form button"
+ },
+ "auth.code_six_digits": {
+  "text": "Mã gồm 6 số.",
+  "who": "both",
+  "where": "Red error message after entering a code of the wrong length"
+ },
+ "auth.code_input_aria": {
+  "text": "Mã 6 số",
+  "who": "both",
+  "where": "aria-label of the large 6-digit code field (screen reader)"
+ },
+ "login.title": {
+  "text": "Đăng nhập",
+  "who": "parent",
+  "max": 18,
+  "where": "Login screen heading (bar with a back button); one line in a narrow header bar next to a back arrow, a language button and the app icon"
+ },
+ "login.submit": {
+  "text": "Đăng nhập",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the login form"
+ },
+ "login.forgot_button": {
+  "text": "Quên mật khẩu?",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the login form"
+ },
+ "login.reset_hint": {
+  "text": "Mã đổi mật khẩu sẽ đến qua email. Bạn cũng có thể nhờ quản trị viên gia đình tạo mã đặt lại trong “Cài đặt”, rồi chọn “Có mã của bố mẹ”.",
+  "who": "parent",
+  "where": "Small grey text under the login buttons"
+ },
+ "register.title": {
+  "text": "Gia đình mới",
+  "who": "parent",
+  "max": 18,
+  "where": "Registration screen heading; one line in a narrow header bar next to a back arrow, a language button and the app icon"
+ },
+ "register.intro": {
+  "text": "Bạn là phụ huynh đầu tiên tạo gia đình. Sau đó, mời phụ huynh thứ hai và các con tham gia bằng mã QR.",
+  "who": "parent",
+  "where": "Grey paragraph above the registration form"
+ },
+ "register.family_name_label": {
+  "text": "Tên gia đình",
+  "who": "parent",
+  "max": 24,
+  "where": "Label of the family name field"
+ },
+ "register.family_name_placeholder": {
+  "text": "Ví dụ: Nhà Nguyễn",
+  "who": "parent",
+  "where": "Placeholder of the family name field"
+ },
+ "register.parent_name_placeholder": {
+  "text": "Ví dụ: Mẹ",
+  "who": "parent",
+  "where": "Placeholder of the parent's name field"
+ },
+ "register.submit": {
+  "text": "Tạo gia đình",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the registration form"
+ },
+ "register.privacy_consent": {
+  "text": "Khi tạo gia đình, bạn xác nhận đã đọc <link>chính sách quyền riêng tư</link>.",
+  "who": "parent",
+  "where": "Small grey text under the registration button; a fragment is a link to the privacy policy"
+ },
+ "join.too_many_attempts": {
+  "text": "Bạn đã thử nhập mã quá nhiều lần. Đợi 15 phút rồi thử lại nhé.",
+  "who": "both",
+  "where": "Red error message after too many wrong codes"
+ },
+ "join.not_invite_code": {
+  "text": "Đây không phải mã để tham gia gia đình.",
+  "who": "both",
+  "where": "Error message after scanning a foreign QR code"
+ },
+ "join.scanner_installing": {
+  "text": "Điện thoại đang tải trình quét mã. Thử lại sau giây lát hoặc nhập 6 số.",
+  "who": "both",
+  "where": "Error message when Google is still installing the scanner module"
+ },
+ "join.scanner_failed": {
+  "text": "Không mở được trình quét mã. Nhập 6 số hiện trên màn hình của người lớn.",
+  "who": "both",
+  "where": "Error message when the QR scanner failed to start"
+ },
+ "join.title_reset": {
+  "text": "Mật khẩu mới",
+  "who": "parent",
+  "max": 18,
+  "where": "Join screen heading after entering a password reset code; one line in a narrow header bar next to a back arrow, a language button and the app icon"
+ },
+ "join.title_welcome": {
+  "text": "Chào mừng bạn!",
+  "who": "both",
+  "max": 18,
+  "where": "Join screen heading after entering a valid invitation code; one line in a narrow header bar next to a back arrow, a language button and the app icon"
+ },
+ "join.title_add_home": {
+  "text": "Thêm nhà khác",
+  "who": "child",
+  "max": 18,
+  "where": "Screen heading when a logged-in child adds another home (e.g. at the other parent's); one line in a narrow header bar next to a back arrow, a language button and the app icon"
+ },
+ "join.title_as_parent": {
+  "text": "Phụ huynh thứ hai",
+  "who": "parent",
+  "max": 18,
+  "where": "Heading of the screen for joining as a second parent; one line in a narrow header bar next to a back arrow, a language button and the app icon"
+ },
+ "join.title_default": {
+  "text": "Tham gia gia đình",
+  "who": "child",
+  "max": 18,
+  "where": "Heading of the screen for a child joining; one line in a narrow header bar next to a back arrow, a language button and the app icon"
+ },
+ "join.intro_add_home": {
+  "text": "Bạn đang thêm nhà khác. Nhờ người lớn ở nhà đó mở “Cài đặt” → “Thêm con” để lấy mã nhé. Nhà hiện tại vẫn giữ nguyên trên điện thoại.",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child adding a home)"
+ },
+ "join.intro_as_parent": {
+  "text": "Nhờ người lớn đã có trong gia đình mở “Cài đặt” → “Thêm phụ huynh hoặc người giám hộ”. Màn hình sẽ hiện mã QR và 6 số. Sau khi nhập mã, bạn sẽ tạo tài khoản của mình (email và mật khẩu).",
+  "who": "parent",
+  "where": "Grey paragraph above the code field (second parent)"
+ },
+ "join.intro_child": {
+  "text": "Bố mẹ mở “Cài đặt” → “Thêm con” trong ứng dụng để hiện mã QR và 6 số.",
+  "who": "child",
+  "where": "Grey paragraph above the code field (child)"
+ },
+ "join.scan_button": {
+  "text": "Quét mã QR",
+  "who": "both",
+  "max": 24,
+  "where": "Large button with a QR icon (Android app only)"
+ },
+ "join.or_type_code": {
+  "text": "hoặc nhập mã",
+  "who": "both",
+  "where": "Small centred text between the scan button and the code field"
+ },
+ "join.code_placeholder": {
+  "text": "000 000",
+  "who": "both",
+  "where": "Placeholder of the 6-digit code field"
+ },
+ "join.next_button": {
+  "text": "Tiếp tục",
+  "who": "both",
+  "max": 16,
+  "where": "Button under the code field"
+ },
+ "join.family_label": {
+  "text": "Gia đình",
+  "who": "both",
+  "max": 16,
+  "where": "Small grey caption above the family name on the card shown after entering a code"
+ },
+ "join.already_here_warning": {
+  "text": "Điện thoại này đã tham gia “{family_name}”. Nếu tham gia lần nữa, bạn sẽ có một hồ sơ mới, trống ở đó. Để giữ điểm, nhờ bố mẹ vào “Cài đặt”, mở hồ sơ của bạn và bấm “Thêm thiết bị khác” để lấy mã nhé.",
+  "who": "child",
+  "where": "Red warning box when this phone is already in that family",
+  "vars": [
+   "family_name"
+  ]
+ },
+ "join.child_name_label": {
+  "text": "Bạn muốn được gọi là gì?",
+  "who": "child",
+  "max": 28,
+  "where": "Label of the child's name field"
+ },
+ "join.child_name_hint": {
+  "text": "Có thể là biệt danh. Đừng nhập họ nhé.",
+  "who": "child",
+  "where": "Small hint under the child's name field"
+ },
+ "join.avatar_later": {
+  "text": "Bạn sẽ chọn avatar và khung sau, trong “Cá nhân”.",
+  "who": "child",
+  "where": "Small grey text under the child's name field"
+ },
+ "join.parent_intro": {
+  "text": "Bạn tham gia với tư cách phụ huynh và sẽ đăng nhập bằng email, mật khẩu.",
+  "who": "parent",
+  "where": "Grey paragraph above the second parent's form"
+ },
+ "join.reconnect_intro": {
+  "text": "Chào <b>{name}</b>! Điện thoại này sẽ kết nối với hồ sơ của bạn. Điểm và hình dán vẫn còn nguyên.",
+  "who": "child",
+  "where": "Paragraph after entering a device reconnect code (name in bold)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.reconnect_add_device": {
+  "text": "Các thiết bị khác của bạn vẫn đăng nhập bình thường.",
+  "who": "child",
+  "where": "Small grey text under the greeting (adding another device)"
+ },
+ "join.reconnect_replace_device": {
+  "text": "Các thiết bị khác của bạn sẽ bị đăng xuất.",
+  "who": "child",
+  "where": "Small grey text under the greeting (moving to a new device)"
+ },
+ "join.reset_intro": {
+  "text": "Đặt mật khẩu mới cho <b>{name}</b>.",
+  "who": "parent",
+  "where": "Paragraph above the new password fields (reset code from the admin)",
+  "vars": [
+   "name"
+  ]
+ },
+ "join.submit_reset": {
+  "text": "Lưu mật khẩu",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button of the form (password reset)"
+ },
+ "join.submit_reconnect": {
+  "text": "Kết nối điện thoại",
+  "who": "child",
+  "max": 24,
+  "where": "Main button of the form (reconnecting a device)"
+ },
+ "join.submit_join": {
+  "text": "Tham gia",
+  "who": "both",
+  "max": 24,
+  "where": "Main button of the form (joining a family)"
+ },
+ "forgot.title": {
+  "text": "Quên mật khẩu",
+  "who": "parent",
+  "max": 22,
+  "where": "Password reset screen heading"
+ },
+ "forgot.intro": {
+  "text": "Nhập email bạn dùng để đăng nhập. Mã đổi mật khẩu sẽ được gửi đến email này.",
+  "who": "parent",
+  "where": "Grey paragraph above the email field"
+ },
+ "forgot.send_code": {
+  "text": "Gửi mã",
+  "who": "parent",
+  "max": 24,
+  "where": "Main button (step 1)"
+ },
+ "forgot.code_sent": {
+  "text": "Nếu <b>{email}</b> đã có tài khoản, mã 6 số sẽ đến email này trong giây lát. Mã có hiệu lực 15 phút.",
+  "who": "parent",
+  "where": "Paragraph at the top of step 2 (the address is bold)",
+  "vars": [
+   "email"
+  ]
+ },
+ "forgot.submit": {
+  "text": "Đổi mật khẩu và đăng nhập",
+  "who": "parent",
+  "max": 28,
+  "where": "Main button (step 2)"
+ },
+ "forgot.resend": {
+  "text": "Gửi lại mã",
+  "who": "parent",
+  "max": 28,
+  "where": "Link-style button under the form (step 2)"
+ },
+ "forgot.sender_hint": {
+  "text": "Mã sẽ đến từ địa chỉ {sender_email}. Kiểm tra cả thư mục Spam (Thư rác).",
+  "who": "parent",
+  "where": "Small grey text at the bottom of the screen",
+  "vars": [
+   "sender_email"
+  ]
+ },
+ "about.title": {
+  "text": "Về ứng dụng",
+  "who": "both",
+  "max": 28,
+  "where": "About screen heading"
+ },
+ "about.version": {
+  "text": "Phiên bản {version}",
+  "who": "both",
+  "where": "Small grey text under the app name",
+  "vars": [
+   "version"
+  ]
+ },
+ "about.made_by": {
+  "text": "Sản phẩm của {studio}",
+  "who": "both",
+  "where": "Line on the About card; for parents the studio name is a link to its website, for children plain text",
+  "vars": [
+   "studio"
+  ]
+ },
+ "about.contact": {
+  "text": "Liên hệ: {email}",
+  "who": "parent",
+  "where": "Line with an email address (mailto link)",
+  "vars": [
+   "email"
+  ]
+ },
+ "about.support_prompt": {
+  "text": "Bạn thích ứng dụng này? {support_link}",
+  "who": "parent",
+  "where": "Line with a link to support the creator (parent only)",
+  "vars": [
+   "support_link"
+  ]
+ },
+ "about.privacy_note": {
+  "text": "Ứng dụng không thu thập dữ liệu nào về trẻ em, ngoài tên được chọn trong ứng dụng.",
+  "who": "both",
+  "where": "Small grey text at the bottom of the card"
+ },
+ "about.licenses_row": {
+  "text": "Giấy phép và tác giả hình ảnh",
+  "who": "both",
+  "max": 32,
+  "where": "List row leading to the licences screen"
+ },
+ "about.privacy_row": {
+  "text": "Chính sách quyền riêng tư",
+  "who": "parent",
+  "max": 32,
+  "where": "List row with a link to the privacy policy (parent only)"
+ },
+ "licenses.title": {
+  "text": "Giấy phép hình ảnh",
+  "who": "both",
+  "max": 28,
+  "where": "Licences screen heading"
+ },
+ "licenses.intro": {
+  "text": "Mọi hình ảnh trong ứng dụng đều lấy từ những nguồn cho phép sử dụng, hoặc là hình ảnh riêng của studio. Một số hình dán, avatar và khung là hình minh họa gốc, được tạo với sự hỗ trợ của AI cho Stille Storm Studio: chúng không mô tả nhân vật hay biểu tượng nào từ phim hoạt hình, trò chơi hay phim ảnh đã có. Nguồn gốc cụ thể như sau:",
+  "who": "both",
+  "where": "Small grey paragraph above the list of licences"
+ },
+ "licenses.license_line": {
+  "text": "Giấy phép: {license}",
+  "who": "both",
+  "where": "Small line in a graphics pack row",
+  "vars": [
+   "license"
+  ]
+ },
+ "licenses.private": {
+  "text": "riêng (hình ảnh của studio)",
+  "who": "both",
+  "where": "Value of the licence placeholder when the artwork is the studio's own"
+ },
+ "update.title": {
+  "text": "Cập nhật",
+  "who": "both",
+  "max": 28,
+  "where": "Update screen heading"
+ },
+ "update.installed_version": {
+  "text": "Phiên bản đã cài: <b>{version}</b>",
+  "who": "both",
+  "where": "First line of the update card",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.play_only": {
+  "text": "Ứng dụng được cập nhật qua Google Play.",
+  "who": "both",
+  "where": "Grey text in the Google Play version"
+ },
+ "update.latest_version": {
+  "text": "Phiên bản mới nhất: <b>{version}</b>",
+  "who": "both",
+  "where": "Update card line (GitHub version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "update.retry": {
+  "text": "Thử lại",
+  "who": "both",
+  "max": 24,
+  "where": "Main button after a download error"
+ },
+ "update.download_install": {
+  "text": "Tải về và cài đặt",
+  "who": "both",
+  "max": 24,
+  "where": "Main button for downloading the update"
+ },
+ "update.explain_with_size": {
+  "text": "Ứng dụng sẽ tự tải phiên bản mới ({size}) và mở trình cài đặt. Điểm và hình dán của bạn vẫn còn nguyên.",
+  "who": "both",
+  "where": "Small grey text under the download button when the file size is known",
+  "vars": [
+   "size"
+  ]
+ },
+ "update.explain": {
+  "text": "Ứng dụng sẽ tự tải phiên bản mới và mở trình cài đặt. Điểm và hình dán của bạn vẫn còn nguyên.",
+  "who": "both",
+  "where": "Same as above, when the size is unknown"
+ },
+ "update.downloading": {
+  "text": "Đang tải… {percent}%",
+  "who": "both",
+  "where": "Text above the progress bar",
+  "vars": [
+   "percent"
+  ]
+ },
+ "update.progress_of": {
+  "text": "{done} / {total}",
+  "who": "both",
+  "where": "Small grey text under the progress bar, showing downloaded and total size",
+  "vars": [
+   "done",
+   "total"
+  ]
+ },
+ "update.permission_title": {
+  "text": "Cần cấp thêm một quyền",
+  "who": "both",
+  "where": "Bold heading of the install-permission step"
+ },
+ "update.permission_body": {
+  "text": "Điện thoại sẽ hỏi ứng dụng này có được tự cài bản cập nhật không. Ứng dụng sẽ mở phần cài đặt: bật <b>“Cho phép từ nguồn này”</b> rồi quay lại đây (bằng nút quay lại).",
+  "who": "both",
+  "where": "Paragraph with instructions for the install permission"
+ },
+ "update.ask_parent": {
+  "text": "Nếu chưa biết cách làm, nhờ bố mẹ giúp nhé.",
+  "who": "child",
+  "where": "Small grey text (child only)"
+ },
+ "update.open_settings": {
+  "text": "Mở cài đặt",
+  "who": "both",
+  "max": 24,
+  "where": "Main button that opens the Android settings"
+ },
+ "update.already_enabled": {
+  "text": "Đã bật rồi, cài ngay",
+  "who": "both",
+  "max": 28,
+  "where": "Second (ghost) button in the permission step"
+ },
+ "update.ready": {
+  "text": "Đã tải và kiểm tra xong.",
+  "who": "both",
+  "where": "Green text after the download"
+ },
+ "update.ready_hint": {
+  "text": "Trong cửa sổ hiện lên, chọn “Cài đặt” (hoặc “Cập nhật”).",
+  "who": "both",
+  "where": "Small grey text; refers to the buttons of the Android system installer"
+ },
+ "update.install": {
+  "text": "Cài đặt",
+  "who": "both",
+  "max": 24,
+  "where": "Main button to reopen the installer"
+ },
+ "update.up_to_date": {
+  "text": "Bạn đang dùng phiên bản mới nhất.",
+  "who": "both",
+  "where": "Green text when there is no update"
+ },
+ "update.no_info": {
+  "text": "Chưa có thông tin về phiên bản mới hơn.",
+  "who": "both",
+  "where": "Grey text when the server returned no release"
+ },
+ "err.network": {
+  "text": "Không có kết nối mạng. Thử lại sau ít phút.",
+  "who": "both",
+  "where": "API error message (code \"network\") in a red box or toast"
+ },
+ "err.server_error": {
+  "text": "Có gì đó chưa ổn ở phía máy chủ. Thử lại nhé.",
+  "who": "both",
+  "where": "API error message (code \"server_error\") in a red box or toast"
+ },
+ "err.unauthorized": {
+  "text": "Phiên đăng nhập đã hết hạn. Đăng nhập lại nhé.",
+  "who": "both",
+  "where": "API error message (code \"unauthorized\") in a red box or toast"
+ },
+ "err.forbidden": {
+  "text": "Bạn không có quyền làm điều này.",
+  "who": "both",
+  "where": "API error message (code \"forbidden\") in a red box or toast"
+ },
+ "err.parent_only": {
+  "text": "Chỉ bố mẹ mới làm được điều này.",
+  "who": "both",
+  "where": "API error message (code \"parent_only\") in a red box or toast"
+ },
+ "err.child_only": {
+  "text": "Thao tác này chỉ dành cho tài khoản của con.",
+  "who": "parent",
+  "where": "API error message (code \"child_only\") in a red box or toast"
+ },
+ "err.not_found": {
+  "text": "Không tìm thấy.",
+  "who": "both",
+  "where": "API error message (code \"not_found\") in a red box or toast"
+ },
+ "err.invalid_input": {
+  "text": "Kiểm tra xem mọi ô đã điền đúng chưa.",
+  "who": "both",
+  "where": "API error message (code \"invalid_input\") in a red box or toast"
+ },
+ "err.invalid_json": {
+  "text": "Dữ liệu không hợp lệ.",
+  "who": "both",
+  "where": "API error message (code \"invalid_json\") in a red box or toast"
+ },
+ "err.too_many_attempts": {
+  "text": "Thử quá nhiều lần. Đợi 15 phút rồi thử lại.",
+  "who": "both",
+  "where": "API error message (code \"too_many_attempts\") in a red box or toast"
+ },
+ "err.invalid_credentials": {
+  "text": "Email hoặc mật khẩu không đúng.",
+  "who": "parent",
+  "where": "API error message (code \"invalid_credentials\") in a red box or toast"
+ },
+ "err.email_taken": {
+  "text": "Email này đã được sử dụng.",
+  "who": "parent",
+  "where": "API error message (code \"email_taken\") in a red box or toast"
+ },
+ "err.wrong_password": {
+  "text": "Mật khẩu hiện tại không đúng.",
+  "who": "parent",
+  "where": "API error message (code \"wrong_password\") in a red box or toast"
+ },
+ "err.reset_code_invalid": {
+  "text": "Mã không đúng, đã hết hạn hoặc đã được dùng. Hãy yêu cầu mã mới.",
+  "who": "parent",
+  "where": "API error message (code \"reset_code_invalid\") in a red box or toast"
+ },
+ "err.invite_invalid": {
+  "text": "Mã không dùng được – có thể đã hết hạn. Xin bố mẹ mã mới rồi thử lại nhé.",
+  "who": "both",
+  "where": "API error message (code \"invite_invalid\") in a red box or toast"
+ },
+ "err.invite_expired": {
+  "text": "Mã này đã hết hạn hoặc đã được dùng – xin bố mẹ mã mới nhé.",
+  "who": "both",
+  "where": "API error message (code \"invite_expired\") in a red box or toast"
+ },
+ "err.name_required": {
+  "text": "Chưa nhập tên.",
+  "who": "both",
+  "where": "API error message (code \"name_required\") in a red box or toast"
+ },
+ "err.email_password_required": {
+  "text": "Vui lòng nhập email và mật khẩu.",
+  "who": "parent",
+  "where": "API error message (code \"email_password_required\") in a red box or toast"
+ },
+ "err.password_required": {
+  "text": "Vui lòng nhập mật khẩu mới.",
+  "who": "parent",
+  "where": "API error message (code \"password_required\") in a red box or toast"
+ },
+ "err.token_or_code": {
+  "text": "Quét mã QR hoặc nhập 6 số.",
+  "who": "both",
+  "where": "API error message (code \"token_or_code\") in a red box or toast"
+ },
+ "err.role_mismatch": {
+  "text": "Không thể tạo lời mời này.",
+  "who": "parent",
+  "where": "API error message (code \"role_mismatch\") in a red box or toast"
+ },
+ "err.member_not_found": {
+  "text": "Không tìm thấy người này.",
+  "who": "parent",
+  "where": "API error message (code \"member_not_found\") in a red box or toast"
+ },
+ "err.last_parent": {
+  "text": "Gia đình phải còn ít nhất một phụ huynh.",
+  "who": "parent",
+  "where": "API error message (code \"last_parent\") in a red box or toast"
+ },
+ "err.admin_only": {
+  "text": "Chỉ quản trị viên gia đình mới làm được điều này.",
+  "who": "parent",
+  "where": "API error message (code \"admin_only\") in a red box or toast"
+ },
+ "err.admin_cannot_be_removed": {
+  "text": "Không thể xóa quản trị viên gia đình.",
+  "who": "parent",
+  "where": "API error message (code \"admin_cannot_be_removed\") in a red box or toast"
+ },
+ "err.admin_must_delete_family": {
+  "text": "Quản trị viên cần chuyển vai trò cho người lớn khác trước, hoặc xóa cả gia đình.",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_delete_family\") in a red box or toast"
+ },
+ "err.admin_must_be_adult": {
+  "text": "Chỉ người lớn trong gia đình mới có thể làm quản trị viên.",
+  "who": "parent",
+  "where": "API error message (code \"admin_must_be_adult\") in a red box or toast"
+ },
+ "err.already_admin": {
+  "text": "Người này đã là quản trị viên.",
+  "who": "parent",
+  "where": "API error message (code \"already_admin\") in a red box or toast"
+ },
+ "err.child_photo_not_allowed": {
+  "text": "Ở đây bạn chọn avatar, không dùng ảnh nhé.",
+  "who": "child",
+  "where": "API error message (code \"child_photo_not_allowed\") in a red box or toast"
+ },
+ "err.unsupported_image_type": {
+  "text": "Không hỗ trợ định dạng ảnh này.",
+  "who": "both",
+  "where": "API error message (code \"unsupported_image_type\") in a red box or toast"
+ },
+ "err.empty_image": {
+  "text": "Ảnh bị trống.",
+  "who": "both",
+  "where": "API error message (code \"empty_image\") in a red box or toast"
+ },
+ "err.image_too_large": {
+  "text": "Ảnh quá lớn.",
+  "who": "both",
+  "where": "API error message (code \"image_too_large\") in a red box or toast"
+ },
+ "err.item_not_owned": {
+  "text": "Bạn chưa có cái này trong bộ sưu tập.",
+  "who": "child",
+  "where": "API error message (code \"item_not_owned\") in a red box or toast"
+ },
+ "err.album_not_found": {
+  "text": "Album này không còn nữa.",
+  "who": "child",
+  "where": "API error message (code \"album_not_found\") in a red box or toast"
+ },
+ "err.bad_signature": {
+  "text": "Liên kết tới tệp đã hết hạn.",
+  "who": "both",
+  "where": "API error message (code \"bad_signature\") in a red box or toast"
+ },
+ "err.invalid_recurrence": {
+  "text": "Kiểm tra lại cài đặt lặp lại.",
+  "who": "parent",
+  "where": "API error message (code \"invalid_recurrence\") in a red box or toast"
+ },
+ "err.assignee_not_child": {
+  "text": "Nhiệm vụ chỉ giao được cho các con trong gia đình.",
+  "who": "parent",
+  "where": "API error message (code \"assignee_not_child\") in a red box or toast"
+ },
+ "err.task_not_found": {
+  "text": "Nhiệm vụ này không còn nữa.",
+  "who": "both",
+  "where": "API error message (code \"task_not_found\") in a red box or toast"
+ },
+ "err.task_has_history": {
+  "text": "Nhiệm vụ này đã làm xong nên không sửa được nữa. Bạn có thể giao lại cho một ngày mới.",
+  "who": "parent",
+  "where": "API error message (code \"task_has_history\") in a red box or toast"
+ },
+ "err.task_ended": {
+  "text": "Nhiệm vụ này đã kết thúc.",
+  "who": "parent",
+  "where": "API error message (code \"task_ended\") in a red box or toast"
+ },
+ "err.not_one_off": {
+  "text": "Chỉ giao lại được nhiệm vụ không lặp lại.",
+  "who": "parent",
+  "where": "API error message (code \"not_one_off\") in a red box or toast"
+ },
+ "err.occurrence_not_found": {
+  "text": "Nhiệm vụ này không còn nữa.",
+  "who": "both",
+  "where": "API error message (code \"occurrence_not_found\") in a red box or toast"
+ },
+ "err.template_not_found": {
+  "text": "Mẫu nhiệm vụ này không còn nữa.",
+  "who": "parent",
+  "where": "API error message (code \"template_not_found\") in a red box or toast"
+ },
+ "err.not_recurring": {
+  "text": "Đây không phải nhiệm vụ lặp lại.",
+  "who": "parent",
+  "where": "API error message (code \"not_recurring\") in a red box or toast"
+ },
+ "err.past_day": {
+  "text": "Không thể sửa ngày đã qua. Chọn hôm nay hoặc một ngày sau đó.",
+  "who": "parent",
+  "where": "API error message (code \"past_day\") in a red box or toast"
+ },
+ "err.not_assigned": {
+  "text": "Nhiệm vụ này không phải của bạn.",
+  "who": "child",
+  "where": "API error message (code \"not_assigned\") in a red box or toast"
+ },
+ "err.not_reportable": {
+  "text": "Lúc này chưa báo xong nhiệm vụ này được.",
+  "who": "child",
+  "where": "API error message (code \"not_reportable\") in a red box or toast"
+ },
+ "err.future_task": {
+  "text": "Nhiệm vụ này dành cho ngày khác. Chỉ báo xong được nhiệm vụ hôm nay và nhiệm vụ trễ hạn.",
+  "who": "child",
+  "where": "API error message (code \"future_task\") in a red box or toast"
+ },
+ "err.already_reported": {
+  "text": "Bạn đã báo xong nhiệm vụ này rồi.",
+  "who": "child",
+  "where": "API error message (code \"already_reported\") in a red box or toast"
+ },
+ "err.move_to_today": {
+  "text": "Nhiệm vụ đã trễ hạn: chuyển sang hôm nay để được tính nhé.",
+  "who": "child",
+  "where": "API error message (code \"move_to_today\") in a red box or toast"
+ },
+ "err.move_to_today_future": {
+  "text": "Chuyển nhiệm vụ này sang hôm nay để được tính nhé.",
+  "who": "child",
+  "where": "API error message (code \"move_to_today_future\") in a red box or toast"
+ },
+ "err.date_in_past": {
+  "text": "Không thể thêm nhiệm vụ cho ngày đã qua. Hãy thêm cho hôm nay.",
+  "who": "parent",
+  "where": "API error message (code \"date_in_past\") in a red box or toast"
+ },
+ "err.points_too_high": {
+  "text": "Không được nhiều hơn điểm của nhiệm vụ.",
+  "who": "parent",
+  "where": "API error message (code \"points_too_high\") in a red box or toast"
+ },
+ "err.already_done": {
+  "text": "Nhiệm vụ này đã xong rồi.",
+  "who": "both",
+  "where": "API error message (code \"already_done\") in a red box or toast"
+ },
+ "err.not_pending": {
+  "text": "Đã có người kiểm tra nhiệm vụ này rồi.",
+  "who": "parent",
+  "where": "API error message (code \"not_pending\") in a red box or toast"
+ },
+ "err.insufficient_points": {
+  "text": "Chưa đủ điểm.",
+  "who": "child",
+  "where": "API error message (code \"insufficient_points\") in a red box or toast"
+ },
+ "err.already_owned": {
+  "text": "Bạn đã có cái này trong bộ sưu tập rồi.",
+  "who": "child",
+  "where": "API error message (code \"already_owned\") in a red box or toast"
+ },
+ "err.not_for_sale": {
+  "text": "Cái này không đổi được.",
+  "who": "child",
+  "where": "API error message (code \"not_for_sale\") in a red box or toast"
+ },
+ "err.reward_inactive": {
+  "text": "Phần thưởng này tạm thời chưa đổi được.",
+  "who": "child",
+  "where": "API error message (code \"reward_inactive\") in a red box or toast"
+ },
+ "err.goal_not_found": {
+  "text": "Không có phần thưởng này.",
+  "who": "child",
+  "where": "API error message (code \"goal_not_found\") in a red box or toast"
+ },
+ "err.goal_unavailable": {
+  "text": "Phần thưởng này không còn trong cửa hàng. Chọn mục tiêu mới hoặc lấy điểm ra nhé.",
+  "who": "child",
+  "where": "API error message (code \"goal_unavailable\") in a red box or toast"
+ },
+ "err.goal_too_small": {
+  "text": "Mục tiêu của heo đất phải từ 30 điểm trở lên.",
+  "who": "child",
+  "where": "API error message (code \"goal_too_small\") in a red box or toast"
+ },
+ "err.no_goal": {
+  "text": "Chọn mục tiêu cho heo đất trước nhé.",
+  "who": "child",
+  "where": "API error message (code \"no_goal\") in a red box or toast"
+ },
+ "err.piggy_full": {
+  "text": "Không bỏ thêm được nhiều vậy: heo đất gần đủ điểm cho mục tiêu rồi.",
+  "who": "child",
+  "where": "API error message (code \"piggy_full\") in a red box or toast"
+ },
+ "err.not_enough_saved": {
+  "text": "Trong heo đất không có nhiều điểm như vậy.",
+  "who": "child",
+  "where": "API error message (code \"not_enough_saved\") in a red box or toast"
+ },
+ "err.goal_not_reached": {
+  "text": "Chưa đủ đâu. Bỏ thêm ít điểm vào heo đất nhé!",
+  "who": "child",
+  "where": "API error message (code \"goal_not_reached\") in a red box or toast"
+ },
+ "err.piggy_changed": {
+  "text": "Heo đất vừa thay đổi. Thử lại nhé.",
+  "who": "child",
+  "where": "API error message (code \"piggy_changed\") in a red box or toast"
+ },
+ "err.pack_builtin": {
+  "text": "Không thể sửa gói hình dán có sẵn, chỉ có thể tắt.",
+  "who": "parent",
+  "where": "API error message (code \"pack_builtin\") in a red box or toast"
+ },
+ "err.feature_disabled": {
+  "text": "Tính năng này không có trong bản miễn phí.",
+  "who": "parent",
+  "where": "API error message (code \"feature_disabled\") in a red box or toast"
+ },
+ "err.conflict": {
+  "text": "Đã lưu rồi.",
+  "who": "both",
+  "where": "API error message (code \"conflict\") in a red box or toast"
+ },
+ "err.generic": {
+  "text": "Đã có lỗi xảy ra.",
+  "who": "both",
+  "where": "API error message with an unknown code (when the server gave no text)"
+ },
+ "err.unexpected": {
+  "text": "Đã xảy ra lỗi không mong muốn.",
+  "who": "both",
+  "where": "Error message not related to the API"
+ },
+ "updater_err.network": {
+  "text": "Không tải được bản cập nhật. Kiểm tra kết nối mạng rồi thử lại.",
+  "who": "both",
+  "where": "Update download/install error (native code \"network\"), red box on the update screen"
+ },
+ "updater_err.size_mismatch": {
+  "text": "Tệp tải về chưa đầy đủ. Thử lại nhé.",
+  "who": "both",
+  "where": "Update download/install error (native code \"size_mismatch\"), red box on the update screen"
+ },
+ "updater_err.checksum_mismatch": {
+  "text": "Tệp tải về bị lỗi. Thử lại nhé.",
+  "who": "both",
+  "where": "Update download/install error (native code \"checksum_mismatch\"), red box on the update screen"
+ },
+ "updater_err.wrong_package": {
+  "text": "Tệp tải về không phải bản cập nhật của ứng dụng này.",
+  "who": "both",
+  "where": "Update download/install error (native code \"wrong_package\"), red box on the update screen"
+ },
+ "updater_err.install_failed": {
+  "text": "Không mở được trình cài đặt. Thử lại nhé.",
+  "who": "both",
+  "where": "Update download/install error (native code \"install_failed\"), red box on the update screen"
+ },
+ "updater_err.no_file": {
+  "text": "Cần tải bản cập nhật trước.",
+  "who": "both",
+  "where": "Update download/install error (native code \"no_file\"), red box on the update screen"
+ },
+ "updater_err.busy": {
+  "text": "Bản cập nhật đang tải rồi.",
+  "who": "both",
+  "where": "Update download/install error (native code \"busy\"), red box on the update screen"
+ },
+ "updater_err.unknown": {
+  "text": "Có lỗi khi cập nhật. Thử lại nhé.",
+  "who": "both",
+  "where": "Update error with an unknown code"
+ },
+ "fmt.parent_acc_mama": {
+  "text": "bố mẹ",
+  "who": "child",
+  "where": "Accusative form for the \"waiting for ...\" sentence (components), when the only parent is called by a mother-type name"
+ },
+ "fmt.parent_acc_tata": {
+  "text": "bố mẹ",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when the only parent is called by a father-type name"
+ },
+ "fmt.parent_acc_both": {
+  "text": "bố mẹ",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\", when both a mother and a father exist"
+ },
+ "fmt.parent_acc_generic": {
+  "text": "bố mẹ",
+  "who": "child",
+  "where": "Accusative form for \"waiting for ...\" in all other cases"
+ },
+ "fmt.points": {
+  "plural": {
+   "other": "{count} điểm"
+  },
+  "who": "both",
+  "where": "Number of points, used in many places (points())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.devices": {
+  "plural": {
+   "other": "{count} thiết bị"
+  },
+  "who": "parent",
+  "where": "Status of a child's devices in parent's Settings (devices())",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.no_device": {
+  "text": "Chưa có điện thoại",
+  "who": "parent",
+  "max": 20,
+  "where": "Status of a child without a device in parent's Settings (deviceStatus)"
+ },
+ "fmt.streak_hint": {
+  "plural": {
+   "other": "Hôm nay còn {count} nhiệm vụ. Làm xong để chuỗi ngày dài thêm nhé!"
+  },
+  "who": "child",
+  "where": "Text under the streak counter when missions remain today (streakHint)",
+  "vars": [
+   "count"
+  ]
+ },
+ "fmt.days": {
+  "plural": {
+   "other": "{count} ngày"
+  },
+  "who": "both",
+  "where": "Number of days, e.g. streak length (days())",
+  "vars": [
+   "count"
+  ]
+ },
+ "templates.name_list": {
+  "text": "{names_but_last} và {last_name}",
+  "who": "parent",
+  "where": "List of children's names joined with a conjunction (nameList), in the statuses of the missions menu and the piggy bank",
+  "vars": [
+   "last_name",
+   "names_but_last"
+  ]
+ },
+ "templates.badge_running": {
+  "text": "Đang lặp lại: {names}",
+  "who": "parent",
+  "where": "Short status under a missions menu item: the recurring mission is running for the children",
+  "vars": [
+   "names"
+  ]
+ },
+ "templates.badge_assigned_names": {
+  "text": "Đã giao cho {when}: {names}",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day to the children",
+  "vars": [
+   "names",
+   "when"
+  ]
+ },
+ "templates.badge_assigned": {
+  "text": "Đã giao cho {when}",
+  "who": "parent",
+  "where": "Status under a menu item: assigned for a day (without names)",
+  "vars": [
+   "when"
+  ]
+ },
+ "templates.badge_not_assigned": {
+  "text": "Chưa giao",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a recurring menu item that is not running"
+ },
+ "templates.badge_last": {
+  "text": "Lần gần nhất: {date}",
+  "who": "parent",
+  "where": "Status under a one-time menu item that was assigned in the past",
+  "vars": [
+   "date"
+  ]
+ },
+ "templates.badge_never": {
+  "text": "Chưa giao lần nào",
+  "who": "parent",
+  "max": 24,
+  "where": "Status under a menu item that was never assigned"
+ },
+ "push.channel_name": {
+  "text": "Nhiệm vụ và phần thưởng",
+  "who": "both",
+  "max": 40,
+  "where": "Name of the notification channel in Android system settings"
+ },
+ "push.channel_description": {
+  "text": "Nhiệm vụ mới, kết quả duyệt, lời nhắc",
+  "who": "both",
+  "where": "Description of the notification channel in Android system settings"
+ },
+ "push.fallback_title": {
+  "text": "Thông báo",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner when a push notification has no title"
+ },
+ "update_notice.title": {
+  "text": "Ứng dụng có phiên bản mới",
+  "who": "both",
+  "max": 30,
+  "where": "Title of the in-app banner about an available update"
+ },
+ "update_notice.body": {
+  "text": "Phiên bản {version} đã sẵn sàng. Nhấn để tải về.",
+  "who": "both",
+  "where": "Body of the update banner (tapping opens the update screen)",
+  "vars": [
+   "version"
+  ]
+ },
+ "pack_reason.first_task": {
+  "text": "Thưởng cho nhiệm vụ đầu tiên hôm nay!",
+  "who": "child",
+  "where": "Caption when opening a sticker pack: what it was earned for"
+ },
+ "pack_reason.bonus_task": {
+  "text": "Thưởng thêm cho nhiệm vụ!",
+  "who": "child",
+  "where": "Caption when opening a sticker pack"
+ },
+ "pack_reason.streak_days": {
+  "text": "Gói hình dán cho chuỗi {days} ngày!",
+  "who": "child",
+  "where": "Caption when opening a pack earned for a streak",
+  "vars": [
+   "days"
+  ]
+ },
+ "pack_reason.streak": {
+  "text": "Gói hình dán cho chuỗi ngày!",
+  "who": "child",
+  "where": "Caption of a streak pack without the number of days"
+ },
+ "pack_reason.shop": {
+  "text": "Đổi ở cửa hàng",
+  "who": "child",
+  "where": "Caption of a pack bought in the shop"
+ },
+ "pack_reason.piggy": {
+  "text": "Từ heo đất!",
+  "who": "child",
+  "where": "Caption of a pack from the piggy bank"
+ },
+ "piggy.saver_item": {
+  "text": "{name} ({saved}/{cost} điểm)",
+  "who": "parent",
+  "where": "Item in the list of children saving up for a reward (in piggy.savers_note)",
+  "vars": [
+   "cost",
+   "name",
+   "saved"
+  ]
+ },
+ "piggy.savers_note": {
+  "plural": {
+   "other": "{names} đang để dành điểm trong heo đất cho phần thưởng này."
+  },
+  "who": "parent",
+  "where": "Parent's warning when editing a reward that children are saving up for",
+  "vars": [
+   "count",
+   "names"
+  ]
+ }
+}

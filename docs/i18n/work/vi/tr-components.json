@@ -1,0 +1,675 @@
+{
+ "album_book.aria_label": {
+  "text": "{label}{album}: {owned} trên {total} hình dán",
+  "note": "{label} pochodzi z routes/child/profile: po wietnamsku przymiotnik stoi po rzeczowniku, więc przedrostek najlepiej zakończyć dwukropkiem lub półpauzą („Album yêu thích – ”), żeby nie zlał się z nazwą albumu"
+ },
+ "album_book.aria_new_suffix": {
+  "text": ", có hình dán mới"
+ },
+ "album_book.new_badge": {
+  "text": "Mới!"
+ },
+ "avatar_picker.load_error": {
+  "text": "Không tải được ảnh này."
+ },
+ "avatar_picker.choose_photo_aria": {
+  "text": "Chọn ảnh"
+ },
+ "avatar_picker.change_photo": {
+  "text": "Đổi ảnh"
+ },
+ "avatar_picker.add_photo": {
+  "text": "Thêm ảnh"
+ },
+ "back_header.back_aria": {
+  "text": "Quay lại"
+ },
+ "back_notice.press_again_to_exit": {
+  "text": "Nhấn lần nữa để thoát"
+ },
+ "busy_duck.loading_sr": {
+  "text": "Đang tải…"
+ },
+ "day_edit_form.err_title_required": {
+  "text": "Hãy nhập tên nhiệm vụ."
+ },
+ "day_edit_form.err_choose_who": {
+  "text": "Hãy chọn đổi cho con nào."
+ },
+ "day_edit_form.err_date_past": {
+  "text": "Hãy chọn ngày từ hôm nay trở đi."
+ },
+ "day_edit_form.title_move_today": {
+  "text": "Chuyển sang hôm nay"
+ },
+ "day_edit_form.title_this_day": {
+  "text": "Chỉ sửa ngày này"
+ },
+ "day_edit_form.for_whom_label": {
+  "text": "Cho ai"
+ },
+ "day_edit_form.name_label": {
+  "text": "Tên"
+ },
+ "day_edit_form.day_label": {
+  "text": "Ngày"
+ },
+ "day_edit_form.due_time_checkbox": {
+  "text": "Đặt giờ hạn chót"
+ },
+ "day_edit_form.time_label": {
+  "text": "Giờ"
+ },
+ "day_edit_form.points_label": {
+  "text": "Điểm"
+ },
+ "day_edit_form.points_small": {
+  "text": "Ít · 5"
+ },
+ "day_edit_form.points_medium": {
+  "text": "Vừa · 10"
+ },
+ "day_edit_form.points_large": {
+  "text": "Nhiều · 20"
+ },
+ "day_edit_form.cancel": {
+  "text": "Hủy"
+ },
+ "day_edit_form.save": {
+  "text": "Lưu"
+ },
+ "icon_picker.default_label": {
+  "text": "Biểu tượng"
+ },
+ "icon_picker.choose": {
+  "text": "Chọn"
+ },
+ "icon_picker.change": {
+  "text": "Đổi"
+ },
+ "icon_picker.sheet_title": {
+  "text": "Chọn biểu tượng"
+ },
+ "invite_sheet.title_add_child": {
+  "text": "Thêm con"
+ },
+ "invite_sheet.title_add_parent": {
+  "text": "Thêm phụ huynh"
+ },
+ "invite_sheet.title_add_device": {
+  "text": "Thêm thiết bị cho {name}"
+ },
+ "invite_sheet.title_new_phone": {
+  "text": "Điện thoại mới của {name}"
+ },
+ "invite_sheet.title_password_reset": {
+  "text": "Đặt lại mật khẩu cho {name}"
+ },
+ "invite_sheet.done_title": {
+  "text": "Hoàn tất!",
+  "note": "celowo nie „Xong rồi!” – to przycisk dziecka i kandydatura nazwy; u rodzica „Hoàn tất!”"
+ },
+ "invite_sheet.done_joined": {
+  "text": "Thành viên mới đã tham gia gia đình."
+ },
+ "invite_sheet.done_device": {
+  "text": "Đã kết nối thiết bị."
+ },
+ "invite_sheet.done_new_phone": {
+  "text": "Đã kết nối điện thoại mới."
+ },
+ "invite_sheet.done_password": {
+  "text": "Đã đổi mật khẩu."
+ },
+ "invite_sheet.close": {
+  "text": "Đóng"
+ },
+ "invite_sheet.hint_join_child": {
+  "text": "Trên điện thoại của con, mở ứng dụng, chọn “Có mã của bố mẹ” rồi quét mã QR hoặc nhập mã số.",
+  "note": "cytuje welcome.kid_button"
+ },
+ "invite_sheet.hint_join_parent": {
+  "text": "Phụ huynh thứ hai chọn “Phụ huynh thứ hai? Có mã”, rồi đặt email và mật khẩu của mình.",
+  "note": "cytuje welcome.second_parent_button – brak w „Ustaleniach” karty; przyjęto „Phụ huynh thứ hai? Có mã” (wzór z glosariusza parent) – redaktor wyrównuje z partią routes-other-lib-core"
+ },
+ "invite_sheet.hint_add_device": {
+  "text": "Trên thiết bị mới, chọn “Có mã của bố mẹ”. Các thiết bị khác vẫn đăng nhập, điểm vẫn giữ nguyên.",
+  "note": "cytuje welcome.kid_button"
+ },
+ "invite_sheet.hint_new_phone": {
+  "text": "Trên điện thoại mới, chọn “Có mã của bố mẹ”. Các thiết bị khác sẽ bị đăng xuất, điểm vẫn giữ nguyên.",
+  "note": "cytuje welcome.kid_button"
+ },
+ "invite_sheet.hint_reset": {
+  "text": "{name} chọn “Có mã của bố mẹ” trên điện thoại của mình rồi đặt mật khẩu mới.",
+  "note": "cytuje welcome.kid_button; dorosły wybiera przycisk „Có mã của bố mẹ” (dosł. „mam kod od rodziców”) – brzmi dziwnie dla rodzica, ale tak jest w pl"
+ },
+ "invite_sheet.code_aria": {
+  "text": "Mã"
+ },
+ "invite_sheet.code_revoked": {
+  "text": "Mã này đã bị hủy."
+ },
+ "invite_sheet.code_expired": {
+  "text": "Mã đã hết hạn."
+ },
+ "invite_sheet.new_code": {
+  "text": "Mã mới"
+ },
+ "invite_sheet.valid_for": {
+  "text": "Còn hiệu lực {time} · chỉ dùng một lần"
+ },
+ "invite_sheet.retry": {
+  "text": "Thử lại"
+ },
+ "item_image.locked_aria": {
+  "text": "Chưa có"
+ },
+ "notice_banner.close_aria": {
+  "text": "Đóng thông báo"
+ },
+ "occurrence_sheet.extra_stickers": {
+  "plural": {
+   "other": "{count} hình dán"
+  }
+ },
+ "occurrence_sheet.extra_bonus_points": {
+  "text": "+{count} điểm thưởng thêm"
+ },
+ "occurrence_sheet.done_msg": {
+  "text": "{name} đã xong! +{points} điểm"
+ },
+ "occurrence_sheet.done_msg_extras": {
+  "text": "{name} đã xong! +{points} điểm và {extras}"
+ },
+ "occurrence_sheet.date_due": {
+  "text": "{date}, trước {time}"
+ },
+ "occurrence_sheet.points": {
+  "text": "{points} điểm"
+ },
+ "occurrence_sheet.points_recurring": {
+  "text": "{points} điểm · lặp lại"
+ },
+ "occurrence_sheet.approve": {
+  "text": "Duyệt"
+ },
+ "occurrence_sheet.mark_done": {
+  "text": "Đã xong"
+ },
+ "occurrence_sheet.confirm_done": {
+  "text": "Đánh dấu {name} đã xong? {name} sẽ nhận {points} điểm."
+ },
+ "occurrence_sheet.cancel": {
+  "text": "Hủy"
+ },
+ "occurrence_sheet.confirm_done_yes": {
+  "text": "Có, đã xong"
+ },
+ "occurrence_sheet.delete_day_choose": {
+  "text": "Xóa nhiệm vụ trong ngày này? Chọn xóa cho con nào."
+ },
+ "occurrence_sheet.delete_day_confirm": {
+  "text": "Chỉ xóa nhiệm vụ trong ngày này?"
+ },
+ "occurrence_sheet.delete": {
+  "text": "Xóa"
+ },
+ "occurrence_sheet.end_series_confirm": {
+  "text": "Dừng lặp lại từ ngày mai? Nhiệm vụ hôm nay và trước đó vẫn giữ nguyên.",
+  "note": "seria = schedule → „lặp lại” (glosariusz), nie „chuỗi”"
+ },
+ "occurrence_sheet.end_series": {
+  "text": "Dừng lặp lại"
+ },
+ "occurrence_sheet.move_hint_future": {
+  "text": "Muốn đánh dấu đã xong, hãy chuyển nhiệm vụ này sang hôm nay."
+ },
+ "occurrence_sheet.move_hint_late": {
+  "text": "Muốn chấp nhận nhiệm vụ quá hạn, hãy chuyển nó sang hôm nay.",
+  "note": "„zaliczyć po terminie” = pass_late → „chấp nhận”; zaległe = „quá hạn” (też state_badge.overdue)"
+ },
+ "occurrence_sheet.move_today": {
+  "text": "Chuyển sang hôm nay"
+ },
+ "occurrence_sheet.edit_this_day": {
+  "text": "Chỉ sửa ngày này"
+ },
+ "occurrence_sheet.edit_task": {
+  "text": "Sửa nhiệm vụ"
+ },
+ "occurrence_sheet.edit_series": {
+  "text": "Sửa lặp lại (từ ngày mai)"
+ },
+ "occurrence_sheet.delete_this_day": {
+  "text": "Chỉ xóa ngày này"
+ },
+ "occurrence_sheet.delete_task": {
+  "text": "Xóa nhiệm vụ"
+ },
+ "occurrence_sheet.template_link": {
+  "text": "Mẫu trong “Nhiệm vụ”",
+  "note": "cytuje zakładkę rodzica „Nhiệm vụ” (parent_layout.tab_*)"
+ },
+ "parent_return.button": {
+  "text": "Chuyển sang bố mẹ"
+ },
+ "parent_return.no_screen_lock": {
+  "text": "Điện thoại này chưa đặt khóa màn hình, nên cần nhập mật khẩu ứng dụng của phụ huynh."
+ },
+ "parent_return.password_label": {
+  "text": "Mật khẩu phụ huynh"
+ },
+ "parent_return.cancel": {
+  "text": "Hủy"
+ },
+ "parent_return.submit": {
+  "text": "Chuyển",
+  "note": "pl „Wróć”; vi powtarza czasownik z tytułu arkusza „Chuyển sang bố mẹ”"
+ },
+ "piggy_break.title_sticker": {
+  "text": "Hình dán là của bạn rồi!"
+ },
+ "piggy_break.title_avatar": {
+  "text": "Avatar là của bạn rồi!"
+ },
+ "piggy_break.title_frame": {
+  "text": "Khung là của bạn rồi!"
+ },
+ "piggy_break.dialog_aria": {
+  "text": "Đập heo đất"
+ },
+ "piggy_break.broken_alt": {
+  "text": "Heo đất đã vỡ"
+ },
+ "piggy_break.piggy_alt": {
+  "text": "Heo đất"
+ },
+ "piggy_break.final_hit": {
+  "text": "Choang!",
+  "note": "onomatopeja tłuczonej ceramiki; bez wersalików (karta: CAPS w UI nie)"
+ },
+ "piggy_break.hit": {
+  "text": "Cốc!"
+ },
+ "piggy_break.title_reward": {
+  "text": "Phần thưởng là của bạn rồi!"
+ },
+ "piggy_break.parent_notified": {
+  "text": "Đã báo cho bố mẹ rồi."
+ },
+ "piggy_break.set_in_profile": {
+  "text": "Vào “Cá nhân” để dùng nhé.",
+  "note": "cytuje child_layout.tab_profile („Cá nhân”)"
+ },
+ "piggy_break.bonus": {
+  "plural": {
+   "other": "Thưởng thêm +{count} điểm vì đã để dành!"
+  }
+ },
+ "piggy_break.surplus": {
+  "text": "Heo đất còn dư {points} điểm, trả lại cho bạn nhé."
+ },
+ "piggy_break.done": {
+  "text": "Tuyệt vời!"
+ },
+ "piggy_coins.aria": {
+  "text": "Thưởng thêm: +{bonus} điểm"
+ },
+ "piggy_tile.title": {
+  "text": "Heo đất"
+ },
+ "piggy_tile.intro": {
+  "text": "Bỏ điểm vào heo đất để dành cho phần thưởng mơ ước và nhận thưởng thêm!"
+ },
+ "piggy_tile.choose_goal": {
+  "text": "Chọn mục tiêu ›"
+ },
+ "piggy_tile.goal_gone": {
+  "text": "Phần thưởng này không còn trong cửa hàng"
+ },
+ "piggy_tile.inside": {
+  "text": "Bên trong: {points} điểm"
+ },
+ "piggy_tile.choose_new_goal": {
+  "text": "Chọn mục tiêu mới ›"
+ },
+ "piggy_tile.progress": {
+  "text": "{saved}/{cost} điểm"
+ },
+ "piggy_tile.break_cta": {
+  "text": "🔨 Đập nào!"
+ },
+ "qr_code.aria": {
+  "text": "Mã QR"
+ },
+ "recurrence_fields.label": {
+  "text": "Lặp lại"
+ },
+ "recurrence_fields.once": {
+  "text": "Một lần"
+ },
+ "recurrence_fields.daily": {
+  "text": "Hằng ngày"
+ },
+ "recurrence_fields.days": {
+  "text": "Một số ngày trong tuần"
+ },
+ "recurrence_fields.every_n": {
+  "text": "Vài tuần một lần"
+ },
+ "recurrence_fields.monthly": {
+  "text": "Hằng tháng"
+ },
+ "recurrence_fields.interval_label": {
+  "text": "Mấy tuần một lần"
+ },
+ "recurrence_fields.interval_option": {
+  "plural": {
+   "other": "{count} tuần một lần"
+  }
+ },
+ "recurrence_fields.day_mon": {
+  "text": "T2",
+  "note": "skrót kalendarzy VN (karta: T2 … T7, CN); Intl go nie daje"
+ },
+ "recurrence_fields.day_tue": {
+  "text": "T3"
+ },
+ "recurrence_fields.day_wed": {
+  "text": "T4"
+ },
+ "recurrence_fields.day_thu": {
+  "text": "T5"
+ },
+ "recurrence_fields.day_fri": {
+  "text": "T6"
+ },
+ "recurrence_fields.day_sat": {
+  "text": "T7"
+ },
+ "recurrence_fields.day_sun": {
+  "text": "CN"
+ },
+ "recurrence_fields.days_aria": {
+  "text": "Ngày trong tuần"
+ },
+ "recurrence_fields.month_day_label": {
+  "text": "Ngày trong tháng"
+ },
+ "recurrence_fields.month_day_option": {
+  "text": "Ngày {day}",
+  "note": "vi bez kropki porządkowej; „Ngày 15”"
+ },
+ "recurrence_fields.month_day_hint": {
+  "text": "Tháng nào ít ngày hơn, nhiệm vụ sẽ rơi vào ngày cuối tháng."
+ },
+ "sheet.close_aria": {
+  "text": "Đóng"
+ },
+ "shield_meter.aria": {
+  "text": "Khiên: {held} trên {max}"
+ },
+ "shield_meter.full": {
+  "text": "đã đủ khiên"
+ },
+ "shield_meter.next": {
+  "text": "khiên tiếp theo: {progress}/{every} ngày"
+ },
+ "shield_saved_notice.title": {
+  "text": "Khiên đã giữ được chuỗi ngày! 🛡️"
+ },
+ "shield_saved_notice.body": {
+  "text": "Hôm {date} chưa suôn sẻ lắm, nhưng chuỗi ngày vẫn tiếp tục.",
+  "note": "zakłada {date} z Intl vi-VN bez słowa „ngày” („12 tháng 12”) – stąd „Hôm {date}”"
+ },
+ "shield_saved_notice.close_aria": {
+  "text": "Đóng"
+ },
+ "state_badge.upcoming": {
+  "text": "Sắp tới"
+ },
+ "state_badge.todo": {
+  "text": "Cần làm"
+ },
+ "state_badge.overdue": {
+  "text": "Quá hạn"
+ },
+ "state_badge.reported": {
+  "text": "Chờ duyệt"
+ },
+ "state_badge.approved": {
+  "text": "Đã xong"
+ },
+ "state_badge.closed": {
+  "text": "Anh chị em đã làm xong"
+ },
+ "tab_bar.nav_aria": {
+  "text": "Điều hướng"
+ },
+ "task_card.parent_label_default": {
+  "text": "bố mẹ",
+  "note": "bez odmiany; wstawiane do task_card.waiting_for „Chờ {parent} duyệt”"
+ },
+ "task_card.done_default": {
+  "text": "Xong rồi!"
+ },
+ "task_card.overdue_flag": {
+  "text": "Quá hạn · {relative_day}"
+ },
+ "task_card.due_time": {
+  "text": "trước {time}"
+ },
+ "task_card.to_fix": {
+  "text": "↩ Cần làm lại"
+ },
+ "task_card.to_fix_comment": {
+  "text": "↩ Cần làm lại: {comment}"
+ },
+ "task_card.sending": {
+  "text": "Đang gửi…"
+ },
+ "task_card.waiting_for": {
+  "text": "Chờ {parent} duyệt"
+ },
+ "task_card.done": {
+  "text": "Xong ✓"
+ },
+ "task_card.done_by_sibling": {
+  "text": "Anh chị em đã làm xong"
+ },
+ "task_form.hint_series_edit": {
+  "text": "Thay đổi chỉ áp dụng từ nay về sau. Nhiệm vụ đã xong vẫn giữ nguyên."
+ },
+ "task_form.err_title_required": {
+  "text": "Hãy nhập tên nhiệm vụ."
+ },
+ "task_form.err_no_assignee": {
+  "text": "Hãy chọn ai làm nhiệm vụ này."
+ },
+ "task_form.err_no_days": {
+  "text": "Hãy chọn ít nhất một ngày trong tuần."
+ },
+ "task_form.err_date_before_tomorrow": {
+  "text": "Hãy chọn ngày từ ngày mai trở đi."
+ },
+ "task_form.err_past_day": {
+  "text": "Không thể thêm nhiệm vụ vào ngày đã qua. Hãy thêm vào hôm nay."
+ },
+ "task_form.name_label": {
+  "text": "Tên"
+ },
+ "task_form.name_placeholder": {
+  "text": "Ví dụ: Dọn phòng"
+ },
+ "task_form.description_label": {
+  "text": "Mô tả (không bắt buộc)"
+ },
+ "task_form.description_placeholder": {
+  "text": "Chi tiết, ví dụ: “dọn cả bàn học”"
+ },
+ "task_form.who_label": {
+  "text": "Ai làm"
+ },
+ "task_form.no_children": {
+  "text": "Hãy thêm con trong “Cài đặt” trước.",
+  "note": "cytuje parent_layout.tab_settings („Cài đặt”)"
+ },
+ "task_form.shared_label": {
+  "text": "Cách làm"
+ },
+ "task_form.shared_each": {
+  "text": "Mỗi con tự làm"
+ },
+ "task_form.shared_any": {
+  "text": "Một con là đủ"
+ },
+ "task_form.shared_each_hint": {
+  "text": "Con nào cũng làm nhiệm vụ và nhận điểm."
+ },
+ "task_form.shared_any_hint": {
+  "text": "Nhiệm vụ biến mất khi bạn duyệt cho một con."
+ },
+ "task_form.date_label_once": {
+  "text": "Ngày"
+ },
+ "task_form.date_label_from": {
+  "text": "Bắt đầu từ"
+ },
+ "task_form.due_time_checkbox": {
+  "text": "Đặt giờ hạn chót"
+ },
+ "task_form.time_label": {
+  "text": "Giờ"
+ },
+ "task_form.time_hint": {
+  "text": "Sau giờ này, nhiệm vụ sẽ quá hạn."
+ },
+ "task_form.points_label": {
+  "text": "Điểm"
+ },
+ "task_form.points_small": {
+  "text": "Ít · 5"
+ },
+ "task_form.points_medium": {
+  "text": "Vừa · 10"
+ },
+ "task_form.points_large": {
+  "text": "Nhiều · 20"
+ },
+ "template_form.err_title_required": {
+  "text": "Hãy nhập tên nhiệm vụ."
+ },
+ "template_form.err_no_days": {
+  "text": "Hãy chọn ít nhất một ngày trong tuần."
+ },
+ "template_form.name_label": {
+  "text": "Tên"
+ },
+ "template_form.name_placeholder": {
+  "text": "Ví dụ: Dọn phòng"
+ },
+ "template_form.description_label": {
+  "text": "Mô tả (không bắt buộc)"
+ },
+ "template_form.description_placeholder": {
+  "text": "Chi tiết, ví dụ: “dọn cả bàn học”"
+ },
+ "template_form.defaults_title": {
+  "text": "Mặc định"
+ },
+ "template_form.defaults_note": {
+  "text": "Bạn có thể đổi khi giao nhiệm vụ."
+ },
+ "template_form.due_time_checkbox": {
+  "text": "Đặt giờ hạn chót"
+ },
+ "template_form.time_label": {
+  "text": "Giờ"
+ },
+ "template_form.points_label": {
+  "text": "Điểm"
+ },
+ "template_form.points_small": {
+  "text": "Ít · 5"
+ },
+ "template_form.points_medium": {
+  "text": "Vừa · 10"
+ },
+ "template_form.points_large": {
+  "text": "Nhiều · 20"
+ },
+ "theme_avatar_grid.item_aria": {
+  "text": "{album}: {name}"
+ },
+ "theme_avatar_grid.own_theme": {
+  "text": "Giao diện đang dùng",
+  "note": "pl „Twój motyw”; bez kalki „của bạn”"
+ },
+ "theme_avatar_grid.other_themes": {
+  "text": "Giao diện khác"
+ },
+ "theme_avatar_grid.theme_avatars": {
+  "text": "Avatar theo giao diện"
+ },
+ "theme_picker.preview_title": {
+  "text": "Dọn phòng",
+  "note": "przykładowy tytuł karty zadania; samo „Phòng” (pokój) na karcie brzmi dziwnie"
+ },
+ "theme_picker.selected": {
+  "text": "Đang dùng"
+ },
+ "pack_stage.next_pack": {
+  "text": "Gói tiếp theo ({count})"
+ },
+ "pack_stage.super": {
+  "text": "Tuyệt vời!"
+ },
+ "pack_stage.dialog_aria": {
+  "text": "Gói hình dán. {caption}"
+ },
+ "pack_stage.brand_title": {
+  "text": "{app_name}"
+ },
+ "pack_stage.brand_tagline": {
+  "text": "nhiệm vụ cả nhà",
+  "note": "„nhiệm vụ gia đình” = 17 > max 16"
+ },
+ "pack_stage.open_hint": {
+  "text": "Vuốt ngón tay theo mép trên của gói"
+ },
+ "pack_stage.open_hint_tap": {
+  "text": "hoặc bấm vào gói vài lần"
+ },
+ "pack_stage.open_sr": {
+  "text": "Mở gói"
+ },
+ "pack_stage.sticker_n_of": {
+  "text": "Hình dán {index}/{total}"
+ },
+ "pack_stage.new_sticker": {
+  "text": "Hình dán mới!"
+ },
+ "pack_stage.rarity_album": {
+  "text": "{rarity} · album {album}"
+ },
+ "pack_stage.to_album": {
+  "text": "Xem album"
+ },
+ "pack_stage.done": {
+  "text": "Xong rồi!"
+ },
+ "pack_stage.next": {
+  "text": "Tiếp nào!"
+ },
+ "pack_stage.new_stickers": {
+  "text": "Hình dán mới!",
+  "note": "= pack_stage.new_sticker; wietnamski nie ma liczby mnogiej, zdanie naturalne w obu przypadkach"
+ },
+ "pack_stage.skip_aria": {
+  "text": "Bỏ qua (bấm giữ hoặc dùng trình đọc màn hình)"
+ },
+ "pack_stage.skip": {
+  "text": "Bỏ qua"
+ }
+}

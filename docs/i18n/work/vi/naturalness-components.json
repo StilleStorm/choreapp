@@ -1,0 +1,9 @@
+{
+  "album_book.aria_label": {"verdict": "change", "proposed": "{label}{album}: có {owned} trong số {total} hình dán", "reason": "„{owned} trên {total}” to kalka „of” (brzmi jak ocena 8 trên 10); „có … trong số …” naturalne dla kolekcji; nie „/” – TalkBack vi czyta 3/10 jak datę"},
+  "shield_meter.aria": {"verdict": "change", "proposed": "Khiên: {held} trong số {max}", "reason": "spójnie z album_book.aria_label; „trên” = kalka „of”"},
+  "day_edit_form.err_choose_who": {"verdict": "change", "proposed": "Hãy chọn ít nhất một con.", "reason": "„chọn đổi cho con nào” – niezgrabna składnia; prosty komunikat walidacji"},
+  "invite_sheet.hint_join_parent": {"verdict": "change", "proposed": "Phụ huynh thứ hai chọn “Phụ huynh thứ hai? Có mã” rồi nhập email và đặt mật khẩu của mình.", "reason": "„đặt email” nienaturalne (email się wpisuje, hasło ustawia); bez przecinka przed „rồi”, spójnie z hint_join_child"},
+  "occurrence_sheet.delete_day_choose": {"verdict": "change", "proposed": "Xóa nhiệm vụ trong ngày này? Chọn con ở bên dưới.", "reason": "„Chọn xóa cho con nào” – kalka szyku, niezgrabne; chipy są pod spodem"},
+  "occurrence_sheet.edit_series": {"verdict": "change", "proposed": "Sửa từ ngày mai trở đi", "reason": "„Sửa lặp lại” czyta się jak „edytuj wielokrotnie”; para z „Chỉ sửa ngày này” jasna, 22 ≤ 28"},
+  "recurrence_fields.month_day_hint": {"verdict": "change", "proposed": "Nếu tháng không có ngày này, nhiệm vụ sẽ chuyển sang ngày cuối tháng.", "reason": "„Tháng nào ít ngày hơn … rơi vào” – mętne (ít hơn niż co?); jasny warunek"}
+}

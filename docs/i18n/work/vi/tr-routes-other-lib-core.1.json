@@ -1,0 +1,676 @@
+{
+ "app.name": {
+  "text": "Xong rồi!",
+  "note": "do zatwierdzenia (names-proposal.md)"
+ },
+ "welcome.tagline": {
+  "text": "nhiệm vụ gia đình"
+ },
+ "welcome.swapped_logged_out": {
+  "text": "Đã đăng xuất tài khoản của con trên điện thoại này."
+ },
+ "welcome.kids_lead": {
+  "text": "<b>Dành cho các bạn nhỏ.</b> Làm nhiệm vụ, tích điểm và sưu tầm hình dán."
+ },
+ "welcome.kid_button": {
+  "text": "Có mã của bố mẹ"
+ },
+ "welcome.parents_lead": {
+  "text": "<b>Dành cho phụ huynh.</b> Bạn đặt nhiệm vụ và phần thưởng, rồi chỉ cần duyệt."
+ },
+ "welcome.parent_login_button": {
+  "text": "Phụ huynh đăng nhập"
+ },
+ "welcome.second_parent_button": {
+  "text": "Phụ huynh thứ hai? Có mã"
+ },
+ "welcome.new_family_button": {
+  "text": "Tạo gia đình mới"
+ },
+ "auth.email_label": {
+  "text": "Email"
+ },
+ "auth.password_label": {
+  "text": "Mật khẩu"
+ },
+ "auth.show_password": {
+  "text": "Hiện mật khẩu"
+ },
+ "auth.hide_password": {
+  "text": "Ẩn mật khẩu"
+ },
+ "auth.password_hint": {
+  "text": "Ít nhất 8 ký tự."
+ },
+ "auth.repeat_password_label": {
+  "text": "Nhập lại mật khẩu"
+ },
+ "auth.new_password_label": {
+  "text": "Mật khẩu mới"
+ },
+ "auth.repeat_new_password_label": {
+  "text": "Nhập lại mật khẩu mới"
+ },
+ "auth.your_name_label": {
+  "text": "Tên của bạn"
+ },
+ "auth.password_too_short": {
+  "text": "Mật khẩu phải có ít nhất 8 ký tự."
+ },
+ "auth.passwords_differ": {
+  "text": "Mật khẩu nhập lại không khớp."
+ },
+ "auth.code_six_digits": {
+  "text": "Mã gồm 6 số."
+ },
+ "auth.code_input_aria": {
+  "text": "Mã 6 số"
+ },
+ "login.title": {
+  "text": "Đăng nhập",
+  "note": "„Phụ huynh đăng nhập” = 19 > 17; „kto” niesie przycisk welcome.parent_login_button – żaden inny ekran nie ma tytułu „Đăng nhập”"
+ },
+ "login.submit": {
+  "text": "Đăng nhập"
+ },
+ "login.forgot_button": {
+  "text": "Quên mật khẩu?",
+  "note": "w VN standardowo pytanie „Quên mật khẩu?”, nie 1. osoba"
+ },
+ "login.reset_hint": {
+  "text": "Mã đổi mật khẩu sẽ đến qua email. Bạn cũng có thể nhờ quản trị viên gia đình tạo mã đặt lại trong “Cài đặt”, rồi chọn “Có mã của bố mẹ”.",
+  "note": "cytuje welcome.kid_button i parent_layout.tab_settings; nowy termin: administrator rodziny = „quản trị viên (gia đình)” – brak w glosariuszu, powtarza się w err.admin_*"
+ },
+ "register.title": {
+  "text": "Gia đình mới"
+ },
+ "register.intro": {
+  "text": "Bạn là phụ huynh đầu tiên tạo gia đình. Sau đó, mời phụ huynh thứ hai và các con tham gia bằng mã QR."
+ },
+ "register.family_name_label": {
+  "text": "Tên gia đình"
+ },
+ "register.family_name_placeholder": {
+  "text": "Ví dụ: Nhà Nguyễn"
+ },
+ "register.parent_name_placeholder": {
+  "text": "Ví dụ: Mẹ"
+ },
+ "register.submit": {
+  "text": "Tạo gia đình"
+ },
+ "register.privacy_consent": {
+  "text": "Khi tạo gia đình, bạn xác nhận đã đọc <link>chính sách quyền riêng tư</link>."
+ },
+ "join.too_many_attempts": {
+  "text": "Bạn đã thử nhập mã quá nhiều lần. Đợi 15 phút rồi thử lại nhé."
+ },
+ "join.not_invite_code": {
+  "text": "Đây không phải mã để tham gia gia đình.",
+  "note": "glosariusz odradza „mã mời” w tekstach dziecka – opisowo"
+ },
+ "join.scanner_installing": {
+  "text": "Điện thoại đang tải trình quét mã. Thử lại sau giây lát hoặc nhập 6 số."
+ },
+ "join.scanner_failed": {
+  "text": "Không mở được trình quét mã. Nhập 6 số hiện trên màn hình của người lớn.",
+  "note": "who: both (dziecko i drugi rodzic) – „người lớn” zamiast „bố mẹ/phụ huynh”"
+ },
+ "join.title_reset": {
+  "text": "Mật khẩu mới"
+ },
+ "join.title_welcome": {
+  "text": "Chào mừng bạn!"
+ },
+ "join.title_add_home": {
+  "text": "Thêm nhà khác"
+ },
+ "join.title_as_parent": {
+  "text": "Phụ huynh thứ hai",
+  "note": "17 znaków; „Tham gia làm phụ huynh” = 22 > 17; spójne z welcome.second_parent_button"
+ },
+ "join.title_default": {
+  "text": "Tham gia gia đình"
+ },
+ "join.intro_add_home": {
+  "text": "Bạn đang thêm nhà khác. Nhờ người lớn ở nhà đó mở “Cài đặt” → “Thêm con” để lấy mã nhé. Nhà hiện tại vẫn giữ nguyên trên điện thoại.",
+  "note": "cytuje parent_layout.tab_settings, parent_settings.add_child"
+ },
+ "join.intro_as_parent": {
+  "text": "Nhờ người lớn đã có trong gia đình mở “Cài đặt” → “Thêm phụ huynh hoặc người giám hộ”. Màn hình sẽ hiện mã QR và 6 số. Sau khi nhập mã, bạn sẽ tạo tài khoản của mình (email và mật khẩu).",
+  "note": "cytuje parent_layout.tab_settings, parent_settings.add_adult_button"
+ },
+ "join.intro_child": {
+  "text": "Bố mẹ mở “Cài đặt” → “Thêm con” trong ứng dụng để hiện mã QR và 6 số.",
+  "note": "cytuje parent_layout.tab_settings, parent_settings.add_child"
+ },
+ "join.scan_button": {
+  "text": "Quét mã QR"
+ },
+ "join.or_type_code": {
+  "text": "hoặc nhập mã"
+ },
+ "join.code_placeholder": {
+  "text": "000 000"
+ },
+ "join.next_button": {
+  "text": "Tiếp tục"
+ },
+ "join.family_label": {
+  "text": "Gia đình"
+ },
+ "join.already_here_warning": {
+  "text": "Điện thoại này đã tham gia “{family_name}”. Nếu tham gia lần nữa, bạn sẽ có một hồ sơ mới, trống ở đó. Để giữ điểm, nhờ bố mẹ vào “Cài đặt”, mở hồ sơ của bạn và bấm “Thêm thiết bị khác” để lấy mã nhé.",
+  "note": "cytuje parent_layout.tab_settings, parent_settings.add_device_button; „w domu {family_name}” bez „nhà”, bo rodzice wpisują „Nhà Nguyễn”"
+ },
+ "join.child_name_label": {
+  "text": "Bạn muốn được gọi là gì?"
+ },
+ "join.child_name_hint": {
+  "text": "Có thể là biệt danh. Đừng nhập họ nhé."
+ },
+ "join.avatar_later": {
+  "text": "Bạn sẽ chọn avatar và khung sau, trong “Cá nhân”.",
+  "note": "cytuje zakładkę dziecka profilu (child_layout.tab_*) „Cá nhân”"
+ },
+ "join.parent_intro": {
+  "text": "Bạn tham gia với tư cách phụ huynh và sẽ đăng nhập bằng email, mật khẩu."
+ },
+ "join.reconnect_intro": {
+  "text": "Chào <b>{name}</b>! Điện thoại này sẽ kết nối với hồ sơ của bạn. Điểm và hình dán vẫn còn nguyên.",
+  "note": "urządzenie u dziecka = „điện thoại” (karta: konkretnie); tablet rzadki"
+ },
+ "join.reconnect_add_device": {
+  "text": "Các thiết bị khác của bạn vẫn đăng nhập bình thường."
+ },
+ "join.reconnect_replace_device": {
+  "text": "Các thiết bị khác của bạn sẽ bị đăng xuất."
+ },
+ "join.reset_intro": {
+  "text": "Đặt mật khẩu mới cho <b>{name}</b>."
+ },
+ "join.submit_reset": {
+  "text": "Lưu mật khẩu"
+ },
+ "join.submit_reconnect": {
+  "text": "Kết nối điện thoại"
+ },
+ "join.submit_join": {
+  "text": "Tham gia"
+ },
+ "forgot.title": {
+  "text": "Quên mật khẩu"
+ },
+ "forgot.intro": {
+  "text": "Nhập email bạn dùng để đăng nhập. Mã đổi mật khẩu sẽ được gửi đến email này."
+ },
+ "forgot.send_code": {
+  "text": "Gửi mã"
+ },
+ "forgot.code_sent": {
+  "text": "Nếu <b>{email}</b> đã có tài khoản, mã 6 số sẽ đến email này trong giây lát. Mã có hiệu lực 15 phút."
+ },
+ "forgot.submit": {
+  "text": "Đổi mật khẩu và đăng nhập"
+ },
+ "forgot.resend": {
+  "text": "Gửi lại mã"
+ },
+ "forgot.sender_hint": {
+  "text": "Mã sẽ đến từ địa chỉ {sender_email}. Kiểm tra cả thư mục Spam (Thư rác)."
+ },
+ "about.title": {
+  "text": "Về ứng dụng"
+ },
+ "about.version": {
+  "text": "Phiên bản {version}"
+ },
+ "about.made_by": {
+  "text": "Sản phẩm của {studio}",
+  "note": "bez „bởi” (kalka strony biernej)"
+ },
+ "about.contact": {
+  "text": "Liên hệ: {email}"
+ },
+ "about.support_prompt": {
+  "text": "Bạn thích ứng dụng này? {support_link}"
+ },
+ "about.privacy_note": {
+  "text": "Ứng dụng không thu thập dữ liệu nào về trẻ em, ngoài tên được chọn trong ứng dụng."
+ },
+ "about.licenses_row": {
+  "text": "Giấy phép và tác giả hình ảnh"
+ },
+ "about.privacy_row": {
+  "text": "Chính sách quyền riêng tư"
+ },
+ "licenses.title": {
+  "text": "Giấy phép hình ảnh"
+ },
+ "licenses.intro": {
+  "text": "Mọi hình ảnh trong ứng dụng đều lấy từ những nguồn cho phép sử dụng, hoặc là hình ảnh riêng của studio. Một số hình dán, avatar và khung là hình minh họa gốc, được tạo với sự hỗ trợ của AI cho Stille Storm Studio: chúng không mô tả nhân vật hay biểu tượng nào từ phim hoạt hình, trò chơi hay phim ảnh đã có. Nguồn gốc cụ thể như sau:",
+  "note": "„naszymi własnymi” oddane jako „riêng của studio” (karta: bez 1. os. poza public) – do decyzji arbitra, czy „chúng tôi”"
+ },
+ "licenses.license_line": {
+  "text": "Giấy phép: {license}"
+ },
+ "licenses.private": {
+  "text": "riêng (hình ảnh của studio)"
+ },
+ "update.title": {
+  "text": "Cập nhật"
+ },
+ "update.installed_version": {
+  "text": "Phiên bản đã cài: <b>{version}</b>"
+ },
+ "update.play_only": {
+  "text": "Ứng dụng được cập nhật qua Google Play."
+ },
+ "update.latest_version": {
+  "text": "Phiên bản mới nhất: <b>{version}</b>"
+ },
+ "update.retry": {
+  "text": "Thử lại"
+ },
+ "update.download_install": {
+  "text": "Tải về và cài đặt"
+ },
+ "update.explain_with_size": {
+  "text": "Ứng dụng sẽ tự tải phiên bản mới ({size}) và mở trình cài đặt. Điểm và hình dán của bạn vẫn còn nguyên."
+ },
+ "update.explain": {
+  "text": "Ứng dụng sẽ tự tải phiên bản mới và mở trình cài đặt. Điểm và hình dán của bạn vẫn còn nguyên."
+ },
+ "update.downloading": {
+  "text": "Đang tải… {percent}%"
+ },
+ "update.progress_of": {
+  "text": "{done} / {total}"
+ },
+ "update.permission_title": {
+  "text": "Cần cấp thêm một quyền"
+ },
+ "update.permission_body": {
+  "text": "Điện thoại sẽ hỏi ứng dụng này có được tự cài bản cập nhật không. Ứng dụng sẽ mở phần cài đặt: bật <b>“Cho phép từ nguồn này”</b> rồi quay lại đây (bằng nút quay lại).",
+  "note": "„Cho phép từ nguồn này” = nazwa przełącznika Androida vi – sprawdzić na telefonie (Xiaomi/MIUI może mieć inne brzmienie)"
+ },
+ "update.ask_parent": {
+  "text": "Nếu chưa biết cách làm, nhờ bố mẹ giúp nhé."
+ },
+ "update.open_settings": {
+  "text": "Mở cài đặt"
+ },
+ "update.already_enabled": {
+  "text": "Đã bật rồi, cài ngay",
+  "note": "„cài đặt” = i „instalować”, i „ustawienia” – obok „Mở cài đặt” celowo samo „cài”"
+ },
+ "update.ready": {
+  "text": "Đã tải và kiểm tra xong."
+ },
+ "update.ready_hint": {
+  "text": "Trong cửa sổ hiện lên, chọn “Cài đặt” (hoặc “Cập nhật”).",
+  "note": "przyciski instalatora Androida vi: „Cài đặt” / „Cập nhật” – sprawdzić na urządzeniu"
+ },
+ "update.install": {
+  "text": "Cài đặt",
+  "note": "homonim z zakładką „Cài đặt” (Ustawienia); na ekranie aktualizacji jednoznaczne i zgodne z przyciskiem instalatora Androida"
+ },
+ "update.up_to_date": {
+  "text": "Bạn đang dùng phiên bản mới nhất."
+ },
+ "update.no_info": {
+  "text": "Chưa có thông tin về phiên bản mới hơn."
+ },
+ "err.network": {
+  "text": "Không có kết nối mạng. Thử lại sau ít phút."
+ },
+ "err.server_error": {
+  "text": "Có gì đó chưa ổn ở phía máy chủ. Thử lại nhé."
+ },
+ "err.unauthorized": {
+  "text": "Phiên đăng nhập đã hết hạn. Đăng nhập lại nhé."
+ },
+ "err.forbidden": {
+  "text": "Bạn không có quyền làm điều này."
+ },
+ "err.parent_only": {
+  "text": "Chỉ bố mẹ mới làm được điều này.",
+  "note": "who: both, czyta też dziecko – „bố mẹ” (karta); rodzicowi też zrozumiałe"
+ },
+ "err.child_only": {
+  "text": "Thao tác này chỉ dành cho tài khoản của con."
+ },
+ "err.not_found": {
+  "text": "Không tìm thấy."
+ },
+ "err.invalid_input": {
+  "text": "Kiểm tra xem mọi ô đã điền đúng chưa."
+ },
+ "err.invalid_json": {
+  "text": "Dữ liệu không hợp lệ."
+ },
+ "err.too_many_attempts": {
+  "text": "Thử quá nhiều lần. Đợi 15 phút rồi thử lại."
+ },
+ "err.invalid_credentials": {
+  "text": "Email hoặc mật khẩu không đúng."
+ },
+ "err.email_taken": {
+  "text": "Email này đã được sử dụng."
+ },
+ "err.wrong_password": {
+  "text": "Mật khẩu hiện tại không đúng."
+ },
+ "err.reset_code_invalid": {
+  "text": "Mã không đúng, đã hết hạn hoặc đã được dùng. Hãy yêu cầu mã mới."
+ },
+ "err.invite_invalid": {
+  "text": "Mã không dùng được – có thể đã hết hạn. Xin bố mẹ mã mới rồi thử lại nhé."
+ },
+ "err.invite_expired": {
+  "text": "Mã này đã hết hạn hoặc đã được dùng – xin bố mẹ mã mới nhé."
+ },
+ "err.name_required": {
+  "text": "Chưa nhập tên."
+ },
+ "err.email_password_required": {
+  "text": "Vui lòng nhập email và mật khẩu."
+ },
+ "err.password_required": {
+  "text": "Vui lòng nhập mật khẩu mới."
+ },
+ "err.token_or_code": {
+  "text": "Quét mã QR hoặc nhập 6 số."
+ },
+ "err.role_mismatch": {
+  "text": "Không thể tạo lời mời này."
+ },
+ "err.member_not_found": {
+  "text": "Không tìm thấy người này."
+ },
+ "err.last_parent": {
+  "text": "Gia đình phải còn ít nhất một phụ huynh."
+ },
+ "err.admin_only": {
+  "text": "Chỉ quản trị viên gia đình mới làm được điều này."
+ },
+ "err.admin_cannot_be_removed": {
+  "text": "Không thể xóa quản trị viên gia đình."
+ },
+ "err.admin_must_delete_family": {
+  "text": "Quản trị viên cần chuyển vai trò cho người lớn khác trước, hoặc xóa cả gia đình."
+ },
+ "err.admin_must_be_adult": {
+  "text": "Chỉ người lớn trong gia đình mới có thể làm quản trị viên."
+ },
+ "err.already_admin": {
+  "text": "Người này đã là quản trị viên."
+ },
+ "err.child_photo_not_allowed": {
+  "text": "Ở đây bạn chọn avatar, không dùng ảnh nhé."
+ },
+ "err.unsupported_image_type": {
+  "text": "Không hỗ trợ định dạng ảnh này."
+ },
+ "err.empty_image": {
+  "text": "Ảnh bị trống."
+ },
+ "err.image_too_large": {
+  "text": "Ảnh quá lớn."
+ },
+ "err.item_not_owned": {
+  "text": "Bạn chưa có cái này trong bộ sưu tập."
+ },
+ "err.album_not_found": {
+  "text": "Album này không còn nữa."
+ },
+ "err.bad_signature": {
+  "text": "Liên kết tới tệp đã hết hạn."
+ },
+ "err.invalid_recurrence": {
+  "text": "Kiểm tra lại cài đặt lặp lại."
+ },
+ "err.assignee_not_child": {
+  "text": "Nhiệm vụ chỉ giao được cho các con trong gia đình.",
+  "note": "nowy termin: zlecić/przypisać = „giao (nhiệm vụ)” – brak w glosariuszu, powtarza się (err.*, templates.badge_*)"
+ },
+ "err.task_not_found": {
+  "text": "Nhiệm vụ này không còn nữa."
+ },
+ "err.task_has_history": {
+  "text": "Nhiệm vụ này đã làm xong nên không sửa được nữa. Bạn có thể giao lại cho một ngày mới."
+ },
+ "err.task_ended": {
+  "text": "Nhiệm vụ này đã kết thúc."
+ },
+ "err.not_one_off": {
+  "text": "Chỉ giao lại được nhiệm vụ không lặp lại."
+ },
+ "err.occurrence_not_found": {
+  "text": "Nhiệm vụ này không còn nữa."
+ },
+ "err.template_not_found": {
+  "text": "Mẫu nhiệm vụ này không còn nữa.",
+  "note": "„menu” = lista szablonów (glosariusz template_list) → „mẫu nhiệm vụ”"
+ },
+ "err.not_recurring": {
+  "text": "Đây không phải nhiệm vụ lặp lại."
+ },
+ "err.past_day": {
+  "text": "Không thể sửa ngày đã qua. Chọn hôm nay hoặc một ngày sau đó."
+ },
+ "err.not_assigned": {
+  "text": "Nhiệm vụ này không phải của bạn."
+ },
+ "err.not_reportable": {
+  "text": "Lúc này chưa báo xong nhiệm vụ này được.",
+  "note": "nowy termin: zgłosić (dziecko) = „báo xong” – brak w glosariuszu, powtarza się w err.future_task, err.already_reported"
+ },
+ "err.future_task": {
+  "text": "Nhiệm vụ này dành cho ngày khác. Chỉ báo xong được nhiệm vụ hôm nay và nhiệm vụ trễ hạn.",
+  "note": "zaległe = „trễ hạn”"
+ },
+ "err.already_reported": {
+  "text": "Bạn đã báo xong nhiệm vụ này rồi."
+ },
+ "err.move_to_today": {
+  "text": "Nhiệm vụ đã trễ hạn: chuyển sang hôm nay để được tính nhé.",
+  "note": "who: child, ale przenosi zwykle rodzic? – sprawdzić, kto widzi ten błąd"
+ },
+ "err.move_to_today_future": {
+  "text": "Chuyển nhiệm vụ này sang hôm nay để được tính nhé."
+ },
+ "err.date_in_past": {
+  "text": "Không thể thêm nhiệm vụ cho ngày đã qua. Hãy thêm cho hôm nay."
+ },
+ "err.points_too_high": {
+  "text": "Không được nhiều hơn điểm của nhiệm vụ."
+ },
+ "err.already_done": {
+  "text": "Nhiệm vụ này đã xong rồi."
+ },
+ "err.not_pending": {
+  "text": "Đã có người kiểm tra nhiệm vụ này rồi."
+ },
+ "err.insufficient_points": {
+  "text": "Chưa đủ điểm."
+ },
+ "err.already_owned": {
+  "text": "Bạn đã có cái này trong bộ sưu tập rồi."
+ },
+ "err.not_for_sale": {
+  "text": "Cái này không đổi được.",
+  "note": "„kupić” → „đổi” (glosariusz shop)"
+ },
+ "err.reward_inactive": {
+  "text": "Phần thưởng này tạm thời chưa đổi được."
+ },
+ "err.goal_not_found": {
+  "text": "Không có phần thưởng này."
+ },
+ "err.goal_unavailable": {
+  "text": "Phần thưởng này không còn trong cửa hàng. Chọn mục tiêu mới hoặc lấy điểm ra nhé."
+ },
+ "err.goal_too_small": {
+  "text": "Mục tiêu của heo đất phải từ 30 điểm trở lên."
+ },
+ "err.no_goal": {
+  "text": "Chọn mục tiêu cho heo đất trước nhé."
+ },
+ "err.piggy_full": {
+  "text": "Không bỏ thêm được nhiều vậy: heo đất gần đủ điểm cho mục tiêu rồi."
+ },
+ "err.not_enough_saved": {
+  "text": "Trong heo đất không có nhiều điểm như vậy."
+ },
+ "err.goal_not_reached": {
+  "text": "Chưa đủ đâu. Bỏ thêm ít điểm vào heo đất nhé!"
+ },
+ "err.piggy_changed": {
+  "text": "Heo đất vừa thay đổi. Thử lại nhé."
+ },
+ "err.pack_builtin": {
+  "text": "Không thể sửa gói hình dán có sẵn, chỉ có thể tắt."
+ },
+ "err.feature_disabled": {
+  "text": "Tính năng này không có trong bản miễn phí."
+ },
+ "err.conflict": {
+  "text": "Đã lưu rồi."
+ },
+ "err.generic": {
+  "text": "Đã có lỗi xảy ra."
+ },
+ "err.unexpected": {
+  "text": "Đã xảy ra lỗi không mong muốn."
+ },
+ "updater_err.network": {
+  "text": "Không tải được bản cập nhật. Kiểm tra kết nối mạng rồi thử lại."
+ },
+ "updater_err.size_mismatch": {
+  "text": "Tệp tải về chưa đầy đủ. Thử lại nhé."
+ },
+ "updater_err.checksum_mismatch": {
+  "text": "Tệp tải về bị lỗi. Thử lại nhé."
+ },
+ "updater_err.wrong_package": {
+  "text": "Tệp tải về không phải bản cập nhật của ứng dụng này."
+ },
+ "updater_err.install_failed": {
+  "text": "Không mở được trình cài đặt. Thử lại nhé."
+ },
+ "updater_err.no_file": {
+  "text": "Cần tải bản cập nhật trước."
+ },
+ "updater_err.busy": {
+  "text": "Bản cập nhật đang tải rồi."
+ },
+ "updater_err.unknown": {
+  "text": "Có lỗi khi cập nhật. Thử lại nhé."
+ },
+ "fmt.parent_acc_mama": {
+  "text": "bố mẹ",
+  "note": "według pl_suggested („rodzic”); vi nie odmienia – w zdaniu „Chờ bố mẹ duyệt”; do usunięcia przy PRZEBUDOWIE"
+ },
+ "fmt.parent_acc_tata": {
+  "text": "bố mẹ",
+  "note": "według pl_suggested („rodzic”); vi nie odmienia – w zdaniu „Chờ bố mẹ duyệt”; do usunięcia przy PRZEBUDOWIE"
+ },
+ "fmt.parent_acc_both": {
+  "text": "bố mẹ",
+  "note": "według pl_suggested („rodzic”); vi nie odmienia – w zdaniu „Chờ bố mẹ duyệt”; do usunięcia przy PRZEBUDOWIE"
+ },
+ "fmt.parent_acc_generic": {
+  "text": "bố mẹ",
+  "note": "vi nie odmienia; neutralnie „bố mẹ” (tekst dziecka)"
+ },
+ "fmt.points": {
+  "plural": {
+   "other": "{count} điểm"
+  }
+ },
+ "fmt.devices": {
+  "plural": {
+   "other": "{count} thiết bị"
+  }
+ },
+ "fmt.no_device": {
+  "text": "Chưa có điện thoại"
+ },
+ "fmt.streak_hint": {
+  "plural": {
+   "other": "Hôm nay còn {count} nhiệm vụ. Làm xong để chuỗi ngày dài thêm nhé!"
+  }
+ },
+ "fmt.days": {
+  "plural": {
+   "other": "{count} ngày"
+  }
+ },
+ "templates.name_list": {
+  "text": "{names_but_last} và {last_name}"
+ },
+ "templates.badge_running": {
+  "text": "Đang lặp lại: {names}",
+  "note": "„Trwa” dla powtarzanego zadania = „Đang lặp lại” (glosariusz schedule)"
+ },
+ "templates.badge_assigned_names": {
+  "text": "Đã giao cho {when}: {names}",
+  "note": "{when} = templates.when_today/when_tomorrow („hôm nay”/„ngày mai”, małą literą) albo data"
+ },
+ "templates.badge_assigned": {
+  "text": "Đã giao cho {when}"
+ },
+ "templates.badge_not_assigned": {
+  "text": "Chưa giao"
+ },
+ "templates.badge_last": {
+  "text": "Lần gần nhất: {date}"
+ },
+ "templates.badge_never": {
+  "text": "Chưa giao lần nào"
+ },
+ "push.channel_name": {
+  "text": "Nhiệm vụ và phần thưởng"
+ },
+ "push.channel_description": {
+  "text": "Nhiệm vụ mới, kết quả duyệt, lời nhắc"
+ },
+ "push.fallback_title": {
+  "text": "Thông báo"
+ },
+ "update_notice.title": {
+  "text": "Ứng dụng có phiên bản mới"
+ },
+ "update_notice.body": {
+  "text": "Phiên bản {version} đã sẵn sàng. Nhấn để tải về."
+ },
+ "pack_reason.first_task": {
+  "text": "Thưởng cho nhiệm vụ đầu tiên hôm nay!"
+ },
+ "pack_reason.bonus_task": {
+  "text": "Thưởng thêm cho nhiệm vụ!"
+ },
+ "pack_reason.streak_days": {
+  "text": "Gói hình dán cho chuỗi {days} ngày!"
+ },
+ "pack_reason.streak": {
+  "text": "Gói hình dán cho chuỗi ngày!"
+ },
+ "pack_reason.shop": {
+  "text": "Đổi ở cửa hàng",
+  "note": "„Kupione” → „đổi” (glosariusz shop)"
+ },
+ "pack_reason.piggy": {
+  "text": "Từ heo đất!"
+ },
+ "piggy.saver_item": {
+  "text": "{name} ({saved}/{cost} điểm)",
+  "note": "bez skrótu „pkt” – glosariusz points zakazuje „pts”"
+ },
+ "piggy.savers_note": {
+  "plural": {
+   "other": "{names} đang để dành điểm trong heo đất cho phần thưởng này."
+  }
+ }
+}

@@ -228,17 +228,21 @@ def cmd_merge(code):
     disputes = {}
     stats = {"use_naturalness": 0, "fix": 0, "keep_translator": 0, "dispute": 0, "nat_unanswered": 0, "arbiter": 0}
     final = {f: {} for f in FILES}
-    for file, name, keys in all_parts():
+    for file in FILES:
         src = source(file)
-        tr = load(w / f"tr-{name}.json")
-        kmp = w / f"blind-{name}-keymap.json"
-        km = load(kmp) if kmp.exists() else {}
-
-        def review(kind):
-            p = w / f"{kind}-{name}.json"
-            return {km.get(k, k): v for k, v in (load(p) if p.exists() else {}).items()}
-
-        nat, mean = review("naturalness"), review("meaning")
+        keys = list(src)
+        # Partie bierzemy z plików roboczych, nie z dzisiejszego podziału źródła: klucze dopisane
+        # do źródła po `split` przesuwają granice partii (wtedy brakowałoby kluczy z sąsiedniej partii).
+        names = sorted(p.name[3:-5] for p in w.glob(f"tr-{file}*.json")
+                       if p.name[3:-5] == file or re.fullmatch(re.escape(file) + r"\.\d+", p.name[3:-5]))
+        tr, nat, mean = {}, {}, {}
+        for name in names:
+            tr.update(load(w / f"tr-{name}.json"))
+            kmp = w / f"blind-{name}-keymap.json"
+            km = load(kmp) if kmp.exists() else {}
+            for kind, into in (("naturalness", nat), ("meaning", mean)):
+                p = w / f"{kind}-{name}.json"
+                into.update({km.get(k, k): v for k, v in (load(p) if p.exists() else {}).items()})
         for k in keys:
             if k not in tr:
                 continue
