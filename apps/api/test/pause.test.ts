@@ -197,6 +197,54 @@ describe('pause: streaks', () => {
     expect(s.todayLeft).toBe(0);
     expect(s.shields.used).toEqual([]);
   });
+
+  it('a pause that leaves only done tasks on today does not add today to the streak (QA 1.0.31 r1)', async () => {
+    const { fam, ola } = await setup();
+    rewardRng.rng = () => 0.99;
+    await daily(fam, [ola.id], { title: 'A' });
+    await daily(fam, [ola.id], { title: 'B', icon: 'broom' });
+    const [a] = (await call('GET', '/v1/agenda', { token: ola.token })).body.items;
+    const rep = await call('POST', `/v1/occurrences/${a.occurrenceId}/report`, { token: ola.token, json: { clientOpId: opId() } });
+    await call('POST', `/v1/completions/${rep.body.completionId}/approve`, { token: fam.parentToken });
+    const streak = async () => (await call('GET', `/v1/members/${ola.id}/points`, { token: fam.parentToken })).body.streak;
+    expect((await streak()).todayLeft).toBe(1);
+    // The pause takes out B, the only open task: A (done) stays, but the day is neutral.
+    const created = await pause(fam, [ola.id], day(0), day(2));
+    const s = await streak();
+    expect(s.current).toBe(0);
+    expect(s.longest).toBe(0);
+    expect(s.todayLeft).toBe(0);
+    expect((await call('GET', `/v1/members/${ola.id}/stats`, { token: fam.parentToken })).body.streak.current).toBe(0);
+    // Cancelled: today counts again (A done, B open → not complete yet, the hint is back).
+    expect((await call('DELETE', `/v1/pauses/${created.body[0].id}`, { token: fam.parentToken })).status).toBe(200);
+    expect((await streak()).todayLeft).toBe(1);
+  });
+
+  it('the streak continues across a past pause; done days inside it do not count', async () => {
+    const { fam, ola } = await setup();
+    const t = await postTask(fam.parentToken, { title: 'Zęby', icon: 'tooth', assignees: [ola.id], startDate: day(-5), recurrence: { kind: 'daily' }, points: 10 });
+    await env.DB.prepare('UPDATE task SET created_at = ? WHERE id = ?').bind(zonedToEpoch(day(-5), '06:00', TZ), t.body.id).run();
+    // Done on time on -5, -4, -3 (in the pause, before it was entered) and -1; -2 missed (ill).
+    for (const n of [-5, -4, -3, -2, -1]) {
+      await env.DB.prepare('INSERT OR IGNORE INTO occurrence (id, task_id, date) VALUES (?, ?, ?)').bind(crypto.randomUUID(), t.body.id, day(n)).run();
+      if (n === -2) continue;
+      const occ = (await env.DB.prepare('SELECT id FROM occurrence WHERE task_id = ? AND date = ?').bind(t.body.id, day(n)).first<{ id: string }>())!;
+      const at = zonedToEpoch(day(n), '17:00', TZ);
+      await env.DB.prepare(
+        "INSERT INTO completion (id, occurrence_id, member_id, status, reported_at, reviewed_at, reviewed_by) VALUES (?, ?, ?, 'approved', ?, ?, ?)",
+      )
+        .bind(crypto.randomUUID(), occ.id, ola.id, at, at + 60_000, fam.parentId)
+        .run();
+    }
+    const streak = async () => (await call('GET', `/v1/members/${ola.id}/points`, { token: fam.parentToken })).body.streak;
+    expect((await streak()).current).toBe(1);
+    expect((await pause(fam, [ola.id], day(-3), day(-2))).status).toBe(201);
+    // -5, -4, (pause: -3 done, -2 missed), -1: three days, not four, and not broken.
+    const s = await streak();
+    expect(s.current).toBe(3);
+    expect(s.longest).toBe(3);
+    expect(s.shields.used).toEqual([]);
+  });
 });
 
 describe('pause: shortening and cancelling', () => {

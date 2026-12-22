@@ -527,3 +527,54 @@ describe('late but the same day: the parent decides', () => {
     expect(tasksLeftToday(occs, today, n)).toBe(1);
   });
 });
+
+describe('pause ("Pauza") days are neutral', () => {
+  const now = at('2026-11-26', '12:00');
+
+  it('a paused day with only done tasks left does not extend the streak', () => {
+    // The pause took out the open task; the one already done stays on the day.
+    const occs = [...perfectDays('2026-11-23', 3), occ('2026-11-24', [done('2026-11-24', '09:00')], { paused: true })];
+    expect(dayResults(occs, { now }).get('2026-11-24')).toBe('empty');
+    expect(computeStreak(occs, { now }).current).toBe(3);
+    expect(computeStreak(occs, { now }).longest).toBe(3);
+    expect(computeStreak(occs, { now, strict: true }).current).toBe(3);
+  });
+
+  it('a paused day does not break the streak (a missed task that stays on it is neutral)', () => {
+    const occs = [...perfectDays('2026-11-23', 3), occ('2026-11-24', [], { dueTime: '08:00', paused: true })];
+    expect(computeStreak(occs, { now }).current).toBe(3);
+    expect(computeStreak(occs, { now }).shields.used).toEqual([]);
+  });
+
+  it('the streak continues across a pause', () => {
+    const occs = [
+      ...perfectDays('2026-11-21', 3),
+      occ('2026-11-22', [done('2026-11-22')], { paused: true }),
+      occ('2026-11-23', [], { dueTime: '08:00', paused: true }),
+      ...perfectDays('2026-11-25', 2),
+    ];
+    const r = computeStreak(occs, { now });
+    expect(r.current).toBe(5);
+    expect(r.currentStart).toBe('2026-11-19');
+    expect(r.longest).toBe(5);
+  });
+
+  it('a paused day neither earns nor uses a shield', () => {
+    // 6 complete days, a paused done day, then the 7th complete day earns the shield.
+    const occs = [
+      ...perfectDays('2026-11-06', 6),
+      occ('2026-11-07', [done('2026-11-07')], { paused: true }),
+      ...perfectDays('2026-11-08', 1),
+    ];
+    const r = computeStreak(occs, { now });
+    expect(r.current).toBe(7);
+    expect(r.shields).toEqual({ held: 1, progress: 0, used: [] });
+    const missedInPause = [...occs, occ('2026-11-09', [], { dueTime: '08:00', paused: true })];
+    expect(computeStreak(missedInPause, { now }).shields).toEqual({ held: 1, progress: 0, used: [] });
+  });
+
+  it('nothing is left for the streak hint on a paused today', () => {
+    const today = '2026-11-26';
+    expect(tasksLeftToday([occ(today, [], { paused: true }), occ(today, [done(today, '09:00')], { paused: true })], today, now)).toBe(0);
+  });
+});
