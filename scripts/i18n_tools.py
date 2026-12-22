@@ -27,7 +27,7 @@ VAR = re.compile(r"\{[a-zA-Z_][a-zA-Z0-9_]*\}")
 KANJI = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff々〆]")
 # kategorie Intl.PluralRules (cardinal)
 PLURALS = {
-    "ja": ["other"], "en": ["one", "other"], "de": ["one", "other"], "nl": ["one", "other"],
+    "ja": ["other"], "vi": ["other"], "en": ["one", "other"], "de": ["one", "other"], "nl": ["one", "other"],
     "sv": ["one", "other"], "nb": ["one", "other"], "da": ["one", "other"], "fi": ["one", "other"],
     "it": ["one", "many", "other"], "es": ["one", "many", "other"], "pt": ["one", "many", "other"],
     "fr": ["one", "many", "other"], "pl": ["one", "few", "many", "other"],

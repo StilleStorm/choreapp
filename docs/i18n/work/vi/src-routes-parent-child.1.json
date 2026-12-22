@@ -1,0 +1,2016 @@
+{
+ "parent_layout.tab_today": {
+  "pl": "Dziś",
+  "who": "parent",
+  "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną",
+  "where_en": "Parent's bottom tab bar, label under the icon",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/+layout.svelte:44"
+ },
+ "parent_layout.tab_week": {
+  "pl": "Tydzień",
+  "who": "parent",
+  "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną",
+  "where_en": "Parent's bottom tab bar, label under the icon",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/+layout.svelte:45"
+ },
+ "parent_layout.tab_tasks": {
+  "pl": "Zadania",
+  "who": "parent",
+  "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną",
+  "where_en": "Parent's bottom tab bar, label under the icon",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/+layout.svelte:46"
+ },
+ "parent_layout.tab_kids": {
+  "pl": "Dzieci",
+  "who": "parent",
+  "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną",
+  "where_en": "Parent's bottom tab bar, label under the icon",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/+layout.svelte:47"
+ },
+ "parent_layout.tab_rewards": {
+  "pl": "Nagrody",
+  "who": "parent",
+  "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną",
+  "where_en": "Parent's bottom tab bar, label under the icon",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/+layout.svelte:48"
+ },
+ "parent_layout.tab_settings": {
+  "pl": "Ustawienia",
+  "who": "parent",
+  "where": "Dolny pasek zakładek rodzica, etykieta pod ikoną (6 zakładek, wąsko)",
+  "where_en": "Parent's bottom tab bar, label under the icon (6 tabs, narrow space)",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/+layout.svelte:49"
+ },
+ "child_layout.tab_today": {
+  "pl": "Dziś",
+  "who": "child",
+  "where": "Dolny pasek zakładek dziecka, etykieta pod ikoną",
+  "where_en": "Child's bottom tab bar, label under the icon",
+  "max": 10,
+  "file": "apps/mobile/src/routes/child/+layout.svelte:42"
+ },
+ "child_layout.tab_week": {
+  "pl": "Tydzień",
+  "who": "child",
+  "where": "Dolny pasek zakładek dziecka, etykieta pod ikoną",
+  "where_en": "Child's bottom tab bar, label under the icon",
+  "max": 10,
+  "file": "apps/mobile/src/routes/child/+layout.svelte:43"
+ },
+ "child_layout.tab_points": {
+  "pl": "Punkty",
+  "who": "child",
+  "where": "Dolny pasek zakładek dziecka, etykieta pod ikoną",
+  "where_en": "Child's bottom tab bar, label under the icon",
+  "max": 10,
+  "file": "apps/mobile/src/routes/child/+layout.svelte:44"
+ },
+ "child_layout.tab_shop": {
+  "pl": "Sklep",
+  "who": "child",
+  "where": "Dolny pasek zakładek dziecka, etykieta pod ikoną",
+  "where_en": "Child's bottom tab bar, label under the icon",
+  "max": 10,
+  "file": "apps/mobile/src/routes/child/+layout.svelte:45"
+ },
+ "child_layout.tab_profile": {
+  "pl": "Profil",
+  "who": "child",
+  "where": "Dolny pasek zakładek dziecka, etykieta pod ikoną",
+  "where_en": "Child's bottom tab bar, label under the icon",
+  "max": 10,
+  "file": "apps/mobile/src/routes/child/+layout.svelte:46"
+ },
+ "parent_kids.title": {
+  "pl": "Dzieci",
+  "who": "parent",
+  "where": "Ekran Dzieci rodzica, nagłówek ekranu",
+  "where_en": "Parent's Children screen, screen heading",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/kids/+page.svelte:23"
+ },
+ "parent_kids.balance": {
+  "pl": "{points} pkt",
+  "vars": {
+   "points": "saldo punktów"
+  },
+  "who": "parent",
+  "where": "Karta dziecka na liście, saldo punktów (liczba pogrubiona)",
+  "where_en": "Child card in the list, points balance (bold number)",
+  "file": "apps/mobile/src/routes/parent/kids/+page.svelte:34",
+  "note": "„pkt” = skrót od „punkty”; w wielu językach skrót nie odmienia się"
+ },
+ "parent_kids.streak_days": {
+  "plural": {
+   "one": "{count} dzień",
+   "few": "{count} dni",
+   "many": "{count} dni"
+  },
+  "vars": {
+   "count": "długość obecnej serii w dniach"
+  },
+  "who": "parent",
+  "where": "Karta dziecka, obok ikony płomienia: obecna seria dni z rzędu",
+  "where_en": "Child card, next to the flame icon: current streak of consecutive days",
+  "file": "apps/mobile/src/routes/parent/kids/+page.svelte:35",
+  "note": "W kodzie zawsze „dni” bez odmiany (np. „1 dni”); poprawny wariant liczby mnogiej"
+ },
+ "parent_kids.streak_record": {
+  "pl": "rekord {count}",
+  "vars": {
+   "count": "najdłuższa seria (dni)"
+  },
+  "who": "parent",
+  "where": "Karta dziecka, szary tekst: najdłuższa seria",
+  "where_en": "Child card, grey text: longest streak",
+  "file": "apps/mobile/src/routes/parent/kids/+page.svelte:36"
+ },
+ "parent_kids.empty": {
+  "pl": "Nie ma jeszcze dzieci.",
+  "who": "parent",
+  "where": "Ekran Dzieci, pusty stan",
+  "where_en": "Children screen, empty state",
+  "file": "apps/mobile/src/routes/parent/kids/+page.svelte:44"
+ },
+ "parent_kids.add_child_button": {
+  "pl": "Dodaj dziecko",
+  "who": "parent",
+  "where": "Ekran Dzieci, przycisk w pustym stanie (prowadzi do Ustawień)",
+  "where_en": "Children screen, button in the empty state (leads to Settings)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/kids/+page.svelte:45"
+ },
+ "parent_tasks.title": {
+  "pl": "Zadania",
+  "who": "parent",
+  "where": "Ekran Zadania (menu szablonów), nagłówek",
+  "where_en": "Missions screen (template menu), heading",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:30"
+ },
+ "parent_tasks.new_button": {
+  "pl": "Nowe",
+  "who": "parent",
+  "where": "Ekran Zadania, mały przycisk z plusem w nagłówku",
+  "where_en": "Missions screen, small button with a plus in the header",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:31"
+ },
+ "parent_tasks.empty": {
+  "pl": "Nie ma jeszcze zadań.",
+  "who": "parent",
+  "where": "Ekran Zadania, pusty stan",
+  "where_en": "Missions screen, empty state",
+  "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:40"
+ },
+ "parent_tasks.add_first_button": {
+  "pl": "Dodaj pierwsze zadanie",
+  "who": "parent",
+  "where": "Ekran Zadania, przycisk w pustym stanie",
+  "where_en": "Missions screen, button in the empty state",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:41"
+ },
+ "parent_tasks.row_meta": {
+  "pl": "{recurrence} · {badge}",
+  "vars": {
+   "recurrence": "opis powtarzania (np. „codziennie”), generowany poza tym plikiem",
+   "badge": "status szablonu (templateBadge z lib/templates)"
+  },
+  "who": "parent",
+  "where": "Wiersz szablonu na liście, szary podpis pod tytułem (dla jednorazowych tylko {badge})",
+  "where_en": "Template row in the list, grey caption under the title (for one-time missions only the badge)",
+  "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:50",
+  "note": "Tylko układ; teksty składowe pochodzą z lib"
+ },
+ "parent_tasks.section_recurring": {
+  "pl": "Powtarzające się",
+  "who": "parent",
+  "where": "Ekran Zadania, tytuł sekcji listy",
+  "where_en": "Missions screen, list section title",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:64"
+ },
+ "parent_tasks.section_one_off": {
+  "pl": "Jednorazowe",
+  "who": "parent",
+  "where": "Ekran Zadania, tytuł sekcji listy",
+  "where_en": "Missions screen, list section title",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/tasks/+page.svelte:72"
+ },
+ "parent_settings_theme.title": {
+  "pl": "Wygląd aplikacji",
+  "who": "parent",
+  "where": "Ekran wyboru motywu rodzica, nagłówek z przyciskiem wstecz",
+  "where_en": "Parent's theme picker screen, heading with a back button",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/theme/+page.svelte:8"
+ },
+ "parent_settings_theme.hint": {
+  "pl": "Motyw widzisz tylko Ty, na każdym telefonie, na którym się zalogujesz.",
+  "who": "parent",
+  "where": "Ekran wyboru motywu rodzica, szary opis pod nagłówkiem",
+  "where_en": "Parent's theme picker screen, grey description under the heading",
+  "file": "apps/mobile/src/routes/parent/settings/theme/+page.svelte:9"
+ },
+ "parent_settings_theme.apply_button": {
+  "pl": "Zatwierdź",
+  "who": "parent",
+  "where": "Przycisk pod podglądem każdego motywu",
+  "where_en": "Button under each theme preview",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/settings/theme/+page.svelte:10"
+ },
+ "parent_tasks_new.title": {
+  "pl": "Nowe zadanie",
+  "who": "parent",
+  "where": "Ekran nowego szablonu zadania, nagłówek",
+  "where_en": "New mission template screen, heading",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/new/+page.svelte:27"
+ },
+ "parent_tasks_new.submit_button": {
+  "pl": "Dodaj szablon",
+  "who": "parent",
+  "where": "Formularz nowego zadania, główny przycisk (potem od razu wybór komu zlecić)",
+  "where_en": "New mission form, main button (then immediately the choice of whom to assign it to)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/new/+page.svelte:30"
+ },
+ "parent_tasks_new.submit_hint": {
+  "pl": "Zaraz potem wybierzesz, komu i na kiedy je zlecić.",
+  "who": "parent",
+  "where": "Formularz nowego zadania, podpowiedź przy przycisku",
+  "where_en": "New mission form, hint next to the button",
+  "file": "apps/mobile/src/routes/parent/tasks/new/+page.svelte:31",
+  "note": "„je” = zadanie (rodzaj nijaki)"
+ },
+ "parent_tasks_new.save_only_button": {
+  "pl": "Tylko zapisz w menu",
+  "who": "parent",
+  "where": "Formularz nowego zadania, drugi przycisk (zapis bez zlecania)",
+  "where_en": "New mission form, second button (save without assigning)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/new/+page.svelte:32"
+ },
+ "parent_tasks_assign.title": {
+  "pl": "Zleć zadanie",
+  "who": "parent",
+  "where": "Ekran zlecania zadania z szablonu, nagłówek",
+  "where_en": "Screen for assigning a mission from a template, heading",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/assign/+page.svelte:43"
+ },
+ "parent_tasks_assign.saved_info": {
+  "pl": "Zapisane w menu. Teraz wybierz, kto i kiedy.",
+  "who": "parent",
+  "where": "Ramka informacyjna po utworzeniu szablonu",
+  "where_en": "Info box shown after a template is created",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/assign/+page.svelte:44"
+ },
+ "parent_tasks_assign.submit_button": {
+  "pl": "Zleć",
+  "who": "parent",
+  "where": "Formularz zlecania, główny przycisk („przydziel zadanie”)",
+  "where_en": "Assignment form, main button (assigns the mission)",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/assign/+page.svelte:47"
+ },
+ "child_themes.title": {
+  "pl": "Wygląd aplikacji",
+  "who": "child",
+  "where": "Ekran motywów dziecka, nagłówek z przyciskiem wstecz",
+  "where_en": "Child's theme screen, heading with a back button",
+  "max": 28,
+  "file": "apps/mobile/src/routes/child/themes/+page.svelte:9"
+ },
+ "child_themes.button_says_heading": {
+  "pl": "Przycisk mówi",
+  "who": "child",
+  "where": "Karta wyboru formy napisu na przycisku „zrobione”",
+  "where_en": "Card for choosing the wording form of the \"done\" button label",
+  "max": 30,
+  "file": "apps/mobile/src/routes/child/themes/+page.svelte:12"
+ },
+ "child_themes.done_masculine": {
+  "pl": "Zrobiłem!",
+  "who": "child",
+  "where": "Przełącznik segmentowy: forma męska napisu na przycisku zgłoszenia zadania",
+  "where_en": "Segmented control: masculine form of the mission-submit button label",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/themes/+page.svelte:14",
+  "note": "Wybór rodzaju gramatycznego dziecka. W językach bez rodzaju w czasowniku oba warianty mogą być identyczne – wtedy przełącznik do rozważenia"
+ },
+ "child_themes.done_feminine": {
+  "pl": "Zrobiłam!",
+  "who": "child",
+  "where": "Przełącznik segmentowy: forma żeńska napisu na przycisku zgłoszenia zadania",
+  "where_en": "Segmented control: feminine form of the mission-submit button label",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/themes/+page.svelte:15",
+  "note": "Jw.; para z done_masculine"
+ },
+ "child_themes.pick_theme_heading": {
+  "pl": "Wybierz motyw",
+  "who": "child",
+  "where": "Ekran motywów dziecka, tytuł sekcji nad siatką motywów",
+  "where_en": "Child's theme screen, section title above the theme grid",
+  "max": 30,
+  "file": "apps/mobile/src/routes/child/themes/+page.svelte:19"
+ },
+ "child_week.title": {
+  "pl": "Tydzień",
+  "who": "child",
+  "where": "Ekran Tydzień dziecka, nagłówek",
+  "where_en": "Child's Week screen, heading",
+  "max": 24,
+  "file": "apps/mobile/src/routes/child/week/+page.svelte:33"
+ },
+ "child_week.subtitle": {
+  "pl": "Co czeka w kolejnych dniach",
+  "who": "child",
+  "where": "Ekran Tydzień dziecka, podtytuł pod nagłówkiem",
+  "where_en": "Child's Week screen, subtitle under the heading",
+  "file": "apps/mobile/src/routes/child/week/+page.svelte:34"
+ },
+ "child_week.day_title": {
+  "pl": "{weekday} {date}",
+  "vars": {
+   "weekday": "pełna nazwa dnia tygodnia (z lib/format)",
+   "date": "dzień i miesiąc (z lib/format)"
+  },
+  "who": "child",
+  "where": "Nagłówek dnia: nazwa dnia tygodnia wielką literą + data szara",
+  "where_en": "Day header: weekday name in capitals plus the date in grey",
+  "file": "apps/mobile/src/routes/child/week/+page.svelte:43"
+ },
+ "child_week.free_day": {
+  "pl": "Wolne!",
+  "who": "child",
+  "where": "Pusty dzień w tygodniu (brak zadań)",
+  "where_en": "Empty day in the week (no missions)",
+  "max": 16,
+  "file": "apps/mobile/src/routes/child/week/+page.svelte:45"
+ },
+ "child_week.due_time": {
+  "pl": "do {time}",
+  "vars": {
+   "time": "godzina HH:MM"
+  },
+  "who": "child",
+  "where": "Wiersz zadania, szary: godzina, do której zrobić",
+  "where_en": "Mission row, grey text: time by which to do it",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/week/+page.svelte:52"
+ },
+ "child_week.points_badge": {
+  "pl": "+{points}",
+  "vars": {
+   "points": "punkty za zadanie"
+  },
+  "who": "child",
+  "where": "Wiersz zadania, plakietka z liczbą punktów",
+  "where_en": "Mission row, badge with the points value",
+  "file": "apps/mobile/src/routes/child/week/+page.svelte:53"
+ },
+ "parent_today.toast_approved": {
+  "pl": "{name}: +{points} pkt{extras}",
+  "vars": {
+   "name": "imię dziecka",
+   "points": "przyznane punkty",
+   "extras": "opcjonalnie „ i ” + lista dodatków (parent_today.toast_extras_*) połączona przecinkami, albo pusto"
+  },
+  "who": "parent",
+  "where": "Toast po zatwierdzeniu zgłoszenia",
+  "where_en": "Toast after a submission is approved",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:62",
+  "note": "Zdanie składane z kawałków; lepiej przebudować na pełne warianty zdań"
+ },
+ "parent_today.toast_extras_joiner": {
+  "pl": " i {list}",
+  "vars": {
+   "list": "dodatki rozdzielone „, ”"
+  },
+  "who": "parent",
+  "where": "Toast po zatwierdzeniu: łącznik przed listą dodatków (naklejki, bonus)",
+  "where_en": "Toast after approval: connector word before the list of extras (stickers, bonus)",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:62",
+  "note": "PRZEBUDOWA: lista łączona spójnikiem i przecinkiem w kodzie"
+ },
+ "parent_today.toast_extra_stickers": {
+  "plural": {
+   "one": "naklejka",
+   "few": "{count} naklejki",
+   "many": "{count} naklejek"
+  },
+  "vars": {
+   "count": "liczba naklejek"
+  },
+  "who": "parent",
+  "where": "Toast po zatwierdzeniu, dodatek: ile naklejek dostało dziecko",
+  "where_en": "Toast after approval, extra: how many stickers the child received",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:60",
+  "note": "W kodzie: 1 → „naklejka”, inaczej zawsze „{n} naklejki” (błąd dla 5+); poprawiony wariant"
+ },
+ "parent_today.toast_extra_bonus": {
+  "pl": "+{points} pkt bonusu",
+  "vars": {
+   "points": "punkty bonusu"
+  },
+  "who": "parent",
+  "where": "Toast po zatwierdzeniu, dodatek: punkty bonusowe zamiast naklejki",
+  "where_en": "Toast after approval, extra: bonus points instead of a sticker",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:61"
+ },
+ "parent_today.toast_sent_back": {
+  "pl": "Wróciło do poprawki.",
+  "who": "parent",
+  "where": "Toast po odesłaniu zadania do poprawki",
+  "where_en": "Toast after a mission is sent back for correction",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:100"
+ },
+ "parent_today.toast_task_not_found": {
+  "pl": "Nie znalazłem tego zadania. Odśwież ekran.",
+  "who": "parent",
+  "where": "Toast, gdy nie da się otworzyć zadania do przeniesienia",
+  "where_en": "Toast when the mission to be moved cannot be opened",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:129",
+  "note": "Forma męska „znalazłem” – mówi aplikacja (1. os.)"
+ },
+ "parent_today.title": {
+  "pl": "Dziś",
+  "who": "parent",
+  "where": "Ekran Dziś rodzica, nagłówek",
+  "where_en": "Parent's Today screen, heading",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:139"
+ },
+ "parent_today.section_to_review": {
+  "pl": "Do sprawdzenia",
+  "vars": {
+   "count": "liczba zgłoszeń (w nawiasie, tylko gdy > 0)"
+  },
+  "who": "parent",
+  "where": "Ekran Dziś, tytuł sekcji zgłoszeń; gdy są, dopisywane „ ({count})”",
+  "where_en": "Today screen, title of the submissions section; when there are some, the count is appended in parentheses",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:146"
+ },
+ "parent_today.no_approvals": {
+  "pl": "Nic nie czeka na sprawdzenie.",
+  "who": "parent",
+  "where": "Ekran Dziś, pusty stan sekcji Do sprawdzenia",
+  "where_en": "Today screen, empty state of the to-review section",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:150"
+ },
+ "parent_today.reported_at": {
+  "pl": "zgłosił(a) {time}",
+  "vars": {
+   "time": "godzina zgłoszenia"
+  },
+  "who": "parent",
+  "where": "Karta zgłoszenia, szary tekst pod imieniem dziecka",
+  "where_en": "Submission card, grey text under the child's name",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:160",
+  "note": "„zgłosił(a)” – forma neutralna płciowo z nawiasem"
+ },
+ "parent_today.task_from_day": {
+  "pl": " · zadanie z {day}",
+  "vars": {
+   "day": "względny dzień (np. „wczoraj”, z lib/format relativeDay)"
+  },
+  "who": "parent",
+  "where": "Karta zgłoszenia, dopisek gdy zadanie z innego dnia",
+  "where_en": "Submission card, note shown when the mission is from another day",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:160",
+  "note": "„z wczoraj” – przyimek + wynik relativeDay; zależność gramatyczna od formatu dnia"
+ },
+ "parent_today.late_badge": {
+  "pl": "po terminie",
+  "who": "parent",
+  "where": "Karta zgłoszenia, czerwona plakietka",
+  "where_en": "Submission card, red badge",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:163"
+ },
+ "parent_today.late_other_day_hint": {
+  "pl": "Zgłoszone za późno na tamten dzień. Żeby zaliczyć zadanie po terminie, przenieś je na dziś.",
+  "who": "parent",
+  "where": "Karta spóźnionego zgłoszenia (po 05:00 następnego dnia), szary tekst",
+  "where_en": "Late submission card (after 05:00 the next day), grey text",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:172"
+ },
+ "parent_today.reject_button": {
+  "pl": "Odrzuć",
+  "who": "parent",
+  "where": "Karta spóźnionego zgłoszenia, czerwony przycisk z X",
+  "where_en": "Late submission card, red button with an X",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:175; apps/mobile/src/routes/parent/today/+page.svelte:184"
+ },
+ "parent_today.move_to_today_button": {
+  "pl": "Przenieś na dziś",
+  "who": "parent",
+  "where": "Karta spóźnionego zgłoszenia, główny przycisk",
+  "where_en": "Late submission card, main button",
+  "max": 20,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:177"
+ },
+ "parent_today.late_same_day_hint": {
+  "pl": "Spóźnione, ale tego samego dnia. Zaliczone nie przerwie serii.",
+  "who": "parent",
+  "where": "Karta zgłoszenia spóźnionego tego samego dnia, szary tekst",
+  "where_en": "Card of a submission late on the same day, grey text",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:180"
+ },
+ "parent_today.less_button": {
+  "pl": "Za mniej",
+  "who": "parent",
+  "where": "Karta spóźnionego zgłoszenia, środkowy z trzech przycisków (zalicz za mniej punktów)",
+  "where_en": "Late submission card, middle of three buttons (accept for fewer points)",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:186"
+ },
+ "parent_today.pass_button": {
+  "pl": "Zalicz",
+  "who": "parent",
+  "where": "Karta spóźnionego zgłoszenia, zielony przycisk z ptaszkiem (trzy przyciski w rzędzie)",
+  "where_en": "Late submission card, green button with a checkmark (three buttons in a row)",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:188"
+ },
+ "parent_today.redo_button": {
+  "pl": "Do poprawki",
+  "who": "parent",
+  "where": "Karta zgłoszenia, czerwony przycisk z X (odesłanie do poprawki)",
+  "where_en": "Submission card, red button with an X (send back for correction)",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:194"
+ },
+ "parent_today.approve_button": {
+  "pl": "Zatwierdź",
+  "who": "parent",
+  "where": "Karta zgłoszenia, zielony przycisk z ptaszkiem",
+  "where_en": "Submission card, green button with a checkmark",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:197"
+ },
+ "parent_today.child_done_count": {
+  "pl": "{done} z {total} zrobione",
+  "vars": {
+   "done": "liczba zrobionych dziś",
+   "total": "liczba zadań na dziś"
+  },
+  "who": "parent",
+  "where": "Ekran Dziś, nagłówek sekcji dziecka, po prawej",
+  "where_en": "Today screen, child section header, on the right",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:216"
+ },
+ "parent_today.child_no_tasks": {
+  "pl": "Brak zadań na dziś.",
+  "who": "parent",
+  "where": "Ekran Dziś, pusta lista zadań dziecka",
+  "where_en": "Today screen, child's empty mission list",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:236"
+ },
+ "parent_today.no_children": {
+  "pl": "Dodaj dziecko w Ustawieniach, a potem pierwsze zadanie.",
+  "who": "parent",
+  "where": "Ekran Dziś, pusty stan bez dzieci",
+  "where_en": "Today screen, empty state when there are no children",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:243"
+ },
+ "parent_today.go_to_settings_button": {
+  "pl": "Przejdź do ustawień",
+  "who": "parent",
+  "where": "Ekran Dziś, przycisk w pustym stanie",
+  "where_en": "Today screen, button in the empty state",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:244"
+ },
+ "parent_today.reject_sheet_title": {
+  "pl": "Do poprawki",
+  "who": "parent",
+  "where": "Wysuwany panel odsyłania do poprawki, tytuł",
+  "where_en": "Slide-up panel for sending back for correction, title",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:250"
+ },
+ "parent_today.sheet_task_line": {
+  "pl": "{name}: {task}",
+  "vars": {
+   "name": "imię dziecka",
+   "task": "tytuł zadania"
+  },
+  "who": "parent",
+  "where": "Panele „Do poprawki”/„Zalicz za mniej”: imię (pogrubione) i tytuł zadania",
+  "where_en": "\"Send back\" and \"accept for fewer points\" panels: child's name (bold) and mission title",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:252; apps/mobile/src/routes/parent/today/+page.svelte:264"
+ },
+ "parent_today.reject_comment_label": {
+  "pl": "Co poprawić? (opcjonalnie)",
+  "who": "parent",
+  "where": "Panel „Do poprawki”, etykieta pola tekstowego",
+  "where_en": "Send-back panel, label of the text field",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:254"
+ },
+ "parent_today.reject_comment_placeholder": {
+  "pl": "np. Pod łóżkiem dalej są klocki",
+  "who": "parent",
+  "where": "Panel „Do poprawki”, placeholder pola komentarza (max 300 znaków wpisu)",
+  "where_en": "Send-back panel, placeholder of the comment field (max 300 characters of input)",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:255"
+ },
+ "parent_today.reject_submit_button": {
+  "pl": "Odeślij do poprawki",
+  "who": "parent",
+  "where": "Panel „Do poprawki”, czerwony przycisk na całą szerokość",
+  "where_en": "Send-back panel, full-width red button",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:257"
+ },
+ "parent_today.less_sheet_title": {
+  "pl": "Zalicz za mniej",
+  "who": "parent",
+  "where": "Wysuwany panel zaliczenia za mniej punktów, tytuł",
+  "where_en": "Slide-up panel for accepting for fewer points, title",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:261"
+ },
+ "parent_today.less_question": {
+  "pl": "Ile punktów? Zadanie jest za {points} pkt.",
+  "vars": {
+   "points": "pełna liczba punktów za zadanie"
+  },
+  "who": "parent",
+  "where": "Panel „Zalicz za mniej”, szary tekst",
+  "where_en": "Accept-for-fewer-points panel, grey text",
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:265"
+ },
+ "parent_today.less_chip": {
+  "pl": "{points} pkt",
+  "vars": {
+   "points": "proponowana liczba punktów (może być 0)"
+  },
+  "who": "parent",
+  "where": "Panel „Zalicz za mniej”, chipy wyboru liczby punktów",
+  "where_en": "Accept-for-fewer-points panel, chips for choosing the number of points",
+  "max": 8,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:268"
+ },
+ "parent_today.less_submit_button": {
+  "pl": "Zalicz za {points} pkt",
+  "vars": {
+   "points": "wybrana liczba punktów"
+  },
+  "who": "parent",
+  "where": "Panel „Zalicz za mniej”, zielony przycisk",
+  "where_en": "Accept-for-fewer-points panel, green button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/today/+page.svelte:272"
+ },
+ "parent_week.title": {
+  "pl": "Tydzień",
+  "who": "parent",
+  "where": "Ekran Tydzień rodzica, nagłówek",
+  "where_en": "Parent's Week screen, heading",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:64"
+ },
+ "parent_week.prev_week_aria": {
+  "pl": "Poprzedni tydzień",
+  "who": "parent",
+  "where": "Ekran Tydzień, aria-label przycisku strzałki w lewo",
+  "where_en": "Week screen, aria-label of the left arrow button",
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:66"
+ },
+ "parent_week.next_week_aria": {
+  "pl": "Następny tydzień",
+  "who": "parent",
+  "where": "Ekran Tydzień, aria-label przycisku strzałki w prawo",
+  "where_en": "Week screen, aria-label of the right arrow button",
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:68"
+ },
+ "parent_week.no_children": {
+  "pl": "Dodaj dzieci w Ustawieniach, żeby zobaczyć tydzień.",
+  "who": "parent",
+  "where": "Ekran Tydzień, pusty stan bez dzieci",
+  "where_en": "Week screen, empty state when there are no children",
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:76"
+ },
+ "parent_week.cell_aria": {
+  "pl": "{name}, {date}: zrobione {done} z {total}",
+  "vars": {
+   "name": "imię dziecka",
+   "date": "pełna data (lib/format longDate)",
+   "done": "zrobione",
+   "total": "wszystkie"
+  },
+  "who": "parent",
+  "where": "Siatka tygodnia, aria-label komórki dnia dziecka (widoczne „{done}/{total}”)",
+  "where_en": "Week grid, aria-label of a child's day cell (the visible text is done/total)",
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:105"
+ },
+ "parent_week.legend_all_done": {
+  "pl": "wszystko zrobione",
+  "who": "parent",
+  "where": "Legenda pod siatką tygodnia (kolorowy kwadracik + tekst)",
+  "where_en": "Legend under the week grid (coloured square plus text)",
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:120"
+ },
+ "parent_week.legend_waiting": {
+  "pl": "czeka na sprawdzenie",
+  "who": "parent",
+  "where": "Legenda pod siatką tygodnia",
+  "where_en": "Legend under the week grid",
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:121"
+ },
+ "parent_week.legend_overdue": {
+  "pl": "zaległe",
+  "who": "parent",
+  "where": "Legenda pod siatką tygodnia",
+  "where_en": "Legend under the week grid",
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:122"
+ },
+ "parent_week.day_sheet_title": {
+  "pl": "{name}: {date}",
+  "vars": {
+   "name": "imię dziecka",
+   "date": "pełna data"
+  },
+  "who": "parent",
+  "where": "Wysuwany panel dnia dziecka, tytuł",
+  "where_en": "Slide-up panel for a child's day, title",
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:130"
+ },
+ "parent_week.day_sheet_empty": {
+  "pl": "Brak zadań.",
+  "who": "parent",
+  "where": "Panel dnia dziecka, pusta lista",
+  "where_en": "Child's day panel, empty list",
+  "file": "apps/mobile/src/routes/parent/week/+page.svelte:147"
+ },
+ "parent_task.fallback_title": {
+  "pl": "Zadanie",
+  "who": "parent",
+  "where": "Ekran szablonu zadania, nagłówek zanim wczyta się tytuł",
+  "where_en": "Mission template screen, heading before the title has loaded",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:85"
+ },
+ "parent_task.head_meta": {
+  "pl": "{recurrence} · {points} pkt{due}",
+  "vars": {
+   "recurrence": "opis powtarzania (z API)",
+   "points": "punkty",
+   "due": "opcjonalnie parent_task.due_suffix albo pusto"
+  },
+  "who": "parent",
+  "where": "Karta szablonu, szary tekst pod tytułem",
+  "where_en": "Template card, grey text under the title",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:94"
+ },
+ "parent_task.due_suffix": {
+  "pl": " · do {time}",
+  "vars": {
+   "time": "godzina HH:MM"
+  },
+  "who": "parent",
+  "where": "Dopisek godziny w opisie szablonu/serii",
+  "where_en": "Time note in the template/series description",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:94; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:118"
+ },
+ "parent_task.assign_button": {
+  "pl": "Zleć",
+  "who": "parent",
+  "where": "Ekran szablonu, główny przycisk z plusem",
+  "where_en": "Template screen, main button with a plus",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:101"
+ },
+ "parent_task.active_series_heading": {
+  "pl": "Aktywne serie",
+  "who": "parent",
+  "where": "Ekran szablonu, tytuł sekcji",
+  "where_en": "Template screen, section title",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:105"
+ },
+ "parent_task.series_meta": {
+  "pl": "{recurrence}{due} · {points} pkt",
+  "vars": {
+   "recurrence": "opis powtarzania",
+   "due": "opcjonalnie parent_task.due_suffix",
+   "points": "punkty"
+  },
+  "who": "parent",
+  "where": "Karta serii, szary tekst pod imionami dzieci",
+  "where_en": "Series card, grey text under the children's names",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:118"
+ },
+ "parent_task.series_assignees": {
+  "pl": "{names}",
+  "vars": {
+   "names": "lista imion złączona w lib/templates nameList"
+  },
+  "who": "parent",
+  "where": "Karta serii, imiona przypisanych dzieci",
+  "where_en": "Series card, names of the assigned children",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:117",
+  "note": "PRZEBUDOWA: lista imion łączona spójnikiem (nameList w lib/templates.js)"
+ },
+ "parent_task.stop_series_confirm": {
+  "pl": "Zatrzymać tę serię od jutra? Dzisiejsze i wcześniejsze zadania zostają.",
+  "who": "parent",
+  "where": "Karta serii, pytanie potwierdzające",
+  "where_en": "Series card, confirmation question",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:122"
+ },
+ "parent_task.cancel_button": {
+  "pl": "Anuluj",
+  "who": "parent",
+  "where": "Ekran szablonu, przycisk anulowania (potwierdzenia, edycja)",
+  "where_en": "Template screen, cancel button (confirmations, editing)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:124; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:146; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:150; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:169"
+ },
+ "parent_task.stop_button": {
+  "pl": "Zatrzymaj",
+  "who": "parent",
+  "where": "Karta serii, przycisk zatrzymania (i potwierdzenie)",
+  "where_en": "Series card, stop button (and confirmation)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:125; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:130"
+ },
+ "parent_task.change_series_button": {
+  "pl": "Zmień",
+  "who": "parent",
+  "where": "Karta serii, mały przycisk z ołówkiem",
+  "where_en": "Series card, small button with a pencil",
+  "max": 12,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:129"
+ },
+ "parent_task.assigned_once_heading": {
+  "pl": "Zlecone",
+  "who": "parent",
+  "where": "Strona szablonu zadania, nagłówek sekcji z listą jednorazowych zadań z tego szablonu, które dzieci już dostały (na dziś lub później)",
+  "where_en": "Task template page, heading of the section listing one-off tasks from this template that children have already been given (for today or later)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte"
+ },
+ "parent_task.change_assigned_button": {
+  "pl": "Zmień",
+  "who": "parent",
+  "where": "Karta zleconego jednorazowego zadania na stronie szablonu, mały przycisk z ołówkiem; otwiera edycję tego zadania",
+  "where_en": "Card of an assigned one-off task on the template page, small button with a pencil; opens editing of that task",
+  "max": 12,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte"
+ },
+ "parent_task.apply_to_series_question": {
+  "pl": "Zmienić też aktywne serie od jutra?",
+  "who": "parent",
+  "where": "Karta potwierdzenia po edycji szablonu",
+  "where_en": "Confirmation card after editing a template",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:142"
+ },
+ "parent_task.apply_to_series_hint": {
+  "pl": "Zmienią się tylko poprawione pola. Dzisiejsze zadania zostają bez zmian.",
+  "who": "parent",
+  "where": "Karta potwierdzenia po edycji szablonu, szary tekst",
+  "where_en": "Confirmation card after editing a template, grey text",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:143"
+ },
+ "parent_task.apply_yes_button": {
+  "pl": "Tak, od jutra",
+  "who": "parent",
+  "where": "Karta potwierdzenia edycji, główny przycisk",
+  "where_en": "Edit confirmation card, main button",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:144"
+ },
+ "parent_task.apply_template_only_button": {
+  "pl": "Tylko szablon",
+  "who": "parent",
+  "where": "Karta potwierdzenia edycji, drugi przycisk",
+  "where_en": "Edit confirmation card, second button",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:145"
+ },
+ "parent_task.edit_template": {
+  "pl": "Edytuj szablon",
+  "who": "parent",
+  "where": "Ekran szablonu: przycisk z ołówkiem i tytuł sekcji formularza edycji",
+  "where_en": "Template screen: button with a pencil and the title of the edit form section",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:149; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:152"
+ },
+ "parent_task.save_template_button": {
+  "pl": "Zapisz szablon",
+  "who": "parent",
+  "where": "Formularz edycji szablonu, główny przycisk",
+  "where_en": "Template edit form, main button",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:150"
+ },
+ "parent_task.end_series_too_question": {
+  "pl": "Zakończyć też serie od jutra?",
+  "who": "parent",
+  "where": "Potwierdzenie usunięcia z menu, gdy są aktywne serie",
+  "where_en": "Delete confirmation from the menu when there are active series",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:161"
+ },
+ "parent_task.end_series_too_hint": {
+  "pl": "Zadanie zniknie z menu. Dzisiejsze i zrobione zadania zostają.",
+  "who": "parent",
+  "where": "Potwierdzenie usunięcia z menu, szary tekst",
+  "where_en": "Delete confirmation from the menu, grey text",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:162"
+ },
+ "parent_task.end_series_yes_button": {
+  "pl": "Tak, zakończ serie",
+  "who": "parent",
+  "where": "Potwierdzenie usunięcia, czerwony przycisk",
+  "where_en": "Delete confirmation, red button",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:163"
+ },
+ "parent_task.remove_only_button": {
+  "pl": "Nie, tylko usuń z menu",
+  "who": "parent",
+  "where": "Potwierdzenie usunięcia, drugi przycisk",
+  "where_en": "Delete confirmation, second button",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:164"
+ },
+ "parent_task.remove_confirm": {
+  "pl": "Usunąć z menu? Zlecone zadania zostaną u dzieci.",
+  "who": "parent",
+  "where": "Potwierdzenie usunięcia, gdy brak aktywnych serii",
+  "where_en": "Delete confirmation when there are no active series",
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:166"
+ },
+ "parent_task.remove_button": {
+  "pl": "Usuń z menu",
+  "who": "parent",
+  "where": "Ekran szablonu: przycisk z koszem i czerwony przycisk potwierdzenia",
+  "where_en": "Template screen: button with a trash can and the red confirmation button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:167; apps/mobile/src/routes/parent/tasks/[id]/+page.svelte:173"
+ },
+ "parent_task_edit.title_series": {
+  "pl": "Zmień serię",
+  "who": "parent",
+  "where": "Ekran edycji zleconego zadania (powtarzającego), nagłówek",
+  "where_en": "Edit screen of an assigned mission (recurring), heading",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:63"
+ },
+ "parent_task_edit.title_task": {
+  "pl": "Zmień zadanie",
+  "who": "parent",
+  "where": "Ekran edycji zleconego zadania (jednorazowego), nagłówek",
+  "where_en": "Edit screen of an assigned mission (one-time), heading",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:63"
+ },
+ "parent_task_edit.done_locked_info": {
+  "pl": "To zadanie jest już zrobione, więc nie można go zmienić. Możesz zlecić je jeszcze raz z menu zadań.",
+  "who": "parent",
+  "where": "Ramka informacyjna, gdy zadanie ma historię",
+  "where_en": "Info box shown when the mission has history",
+  "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:67"
+ },
+ "parent_task_edit.assign_again_button": {
+  "pl": "Zleć ponownie",
+  "who": "parent",
+  "where": "Przycisk pod ramką informacyjną",
+  "where_en": "Button under the info box",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:69"
+ },
+ "parent_task_edit.save_button": {
+  "pl": "Zapisz zmiany",
+  "who": "parent",
+  "where": "Formularz edycji zadania, główny przycisk",
+  "where_en": "Mission edit form, main button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:74"
+ },
+ "parent_task_edit.series_date_hint": {
+  "pl": "Zmiany od jutra. Dzisiejsze zadanie zmienisz w zakładce Dziś.",
+  "who": "parent",
+  "where": "Formularz edycji serii, podpowiedź przy dacie",
+  "where_en": "Series edit form, hint next to the date",
+  "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:76",
+  "note": "„Dziś” = nazwa zakładki (parent_layout.tab_today)"
+ },
+ "parent_task_edit.end_series_confirm": {
+  "pl": "Zakończyć serię od jutra? Dzisiejsze i wcześniejsze zadania zostają.",
+  "who": "parent",
+  "where": "Karta potwierdzenia zakończenia serii",
+  "where_en": "Confirmation card for ending a series",
+  "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:86"
+ },
+ "parent_task_edit.cancel_button": {
+  "pl": "Anuluj",
+  "who": "parent",
+  "where": "Karta potwierdzenia, przycisk anulowania",
+  "where_en": "Confirmation card, cancel button",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:88"
+ },
+ "parent_task_edit.end_series_button": {
+  "pl": "Zakończ serię",
+  "who": "parent",
+  "where": "Przycisk z koszem i czerwony przycisk potwierdzenia",
+  "where_en": "Button with a trash can and the red confirmation button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:89; apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:94"
+ },
+ "parent_task_edit.template_link": {
+  "pl": "Szablon w menu zadań",
+  "who": "parent",
+  "where": "Przycisk-link na dole ekranu edycji do szablonu",
+  "where_en": "Link-style button at the bottom of the edit screen leading to the template",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/tasks/edit/[id]/+page.svelte:100"
+ },
+ "parent_settings.err_password_too_short": {
+  "pl": "Hasło musi mieć co najmniej 8 znaków.",
+  "who": "parent",
+  "where": "Panel zmiany hasła, komunikat błędu (czerwona ramka)",
+  "where_en": "Change-password panel, error message (red frame)",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:190"
+ },
+ "parent_settings.err_passwords_differ": {
+  "pl": "Hasła nie są takie same.",
+  "who": "parent",
+  "where": "Panel zmiany hasła, komunikat błędu",
+  "where_en": "Change-password panel, error message",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:194"
+ },
+ "parent_settings.email_changed": {
+  "pl": "E-mail został zmieniony.",
+  "who": "parent",
+  "where": "Panel zmiany e-maila, komunikat po sukcesie",
+  "where_en": "Change-email panel, message after success",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:201"
+ },
+ "parent_settings.password_changed": {
+  "pl": "Hasło zostało zmienione. Inne telefony zostały wylogowane.",
+  "who": "parent",
+  "where": "Panel zmiany hasła, komunikat po sukcesie",
+  "where_en": "Change-password panel, message after success",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:204"
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "pl": "Godziny ciszy muszą się zaczynać i kończyć o różnych godzinach.",
+  "who": "parent",
+  "where": "Formularz ustawień rodziny, błąd walidacji",
+  "where_en": "Family settings form, validation error",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:325"
+ },
+ "parent_settings.title": {
+  "pl": "Ustawienia",
+  "who": "parent",
+  "where": "Ekran Ustawienia rodzica, nagłówek",
+  "where_en": "Parent's Settings screen, heading",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:346"
+ },
+ "parent_settings.family_subtitle": {
+  "pl": "Rodzina {family_name}",
+  "vars": {
+   "family_name": "nazwa rodziny wpisana przez rodzica (np. „Kowalscy”)"
+  },
+  "who": "parent",
+  "where": "Ekran Ustawienia, podtytuł pod nagłówkiem",
+  "where_en": "Settings screen, subtitle under the heading",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:347"
+ },
+ "parent_settings.section_children": {
+  "pl": "Dzieci",
+  "who": "parent",
+  "where": "Ekran Ustawienia, tytuł sekcji",
+  "where_en": "Settings screen, section title",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:352"
+ },
+ "parent_settings.no_children": {
+  "pl": "Nie ma jeszcze dzieci.",
+  "who": "parent",
+  "where": "Ekran Ustawienia, pusta lista dzieci",
+  "where_en": "Settings screen, empty list of children",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:364"
+ },
+ "parent_settings.add_child": {
+  "pl": "Dodaj dziecko",
+  "who": "parent",
+  "where": "Ekran Ustawienia: przycisk z plusem; tytuł panelu dodawania dziecka",
+  "where_en": "Settings screen: button with a plus; title of the add-child panel",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:367; apps/mobile/src/routes/parent/settings/+page.svelte:505"
+ },
+ "parent_settings.section_adults": {
+  "pl": "Rodzice i opiekunowie",
+  "who": "parent",
+  "where": "Ekran Ustawienia, tytuł sekcji dorosłych",
+  "where_en": "Settings screen, title of the adults section",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:371"
+ },
+ "parent_settings.you_suffix": {
+  "pl": "{name} (Ty)",
+  "vars": {
+   "name": "imię dorosłego"
+  },
+  "who": "parent",
+  "where": "Lista dorosłych, własne imię z dopiskiem",
+  "where_en": "Adults list, own name with a note",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:377"
+ },
+ "parent_settings.admin_label": {
+  "pl": "Administrator",
+  "who": "parent",
+  "where": "Lista dorosłych, szary podpis pod imieniem (może być „ · e-mail”)",
+  "where_en": "Adults list, grey caption under the name (may include an email after a separator)",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:378",
+  "note": "Rola niezależna od płci"
+ },
+ "parent_settings.add_adult_button": {
+  "pl": "Dodaj rodzica lub opiekuna",
+  "who": "parent",
+  "where": "Ekran Ustawienia, przycisk z plusem pod listą dorosłych",
+  "where_en": "Settings screen, button with a plus under the list of adults",
+  "max": 32,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:384"
+ },
+ "parent_settings.transfer_admin": {
+  "pl": "Przekaż rolę administratora",
+  "who": "parent",
+  "where": "Przycisk z kluczem (Ustawienia i panel usuwania) oraz tytuł panelu przekazania roli",
+  "where_en": "Button with a key (Settings and the removal panel) and the title of the role-transfer panel",
+  "max": 32,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:386; apps/mobile/src/routes/parent/settings/+page.svelte:682; apps/mobile/src/routes/parent/settings/+page.svelte:741"
+ },
+ "parent_settings.section_family": {
+  "pl": "Rodzina i powiadomienia",
+  "who": "parent",
+  "where": "Ekran Ustawienia (tylko administrator), tytuł sekcji formularza",
+  "where_en": "Settings screen (admin only), title of the form section",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:392"
+ },
+ "parent_settings.family_name_label": {
+  "pl": "Nazwa rodziny",
+  "who": "parent",
+  "where": "Formularz rodziny, etykieta pola (max 40 znaków wpisu)",
+  "where_en": "Family form, field label (max 40 characters of input)",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:395"
+ },
+ "parent_settings.reminder_label": {
+  "pl": "Codzienne przypomnienie o zadaniach",
+  "who": "parent",
+  "where": "Formularz rodziny, etykieta pola godziny",
+  "where_en": "Family form, label of the time field",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:399"
+ },
+ "parent_settings.reminder_hint": {
+  "pl": "Dzieci z niezrobionymi zadaniami dostaną jedno przypomnienie dziennie.",
+  "who": "parent",
+  "where": "Formularz rodziny, podpowiedź pod polem godziny",
+  "where_en": "Family form, hint under the time field",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:401"
+ },
+ "parent_settings.quiet_hours_label": {
+  "pl": "Godziny ciszy",
+  "who": "parent",
+  "where": "Formularz rodziny, etykieta pola wyboru (checkbox)",
+  "where_en": "Family form, label of the checkbox",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:405"
+ },
+ "parent_settings.quiet_from_label": {
+  "pl": "Od",
+  "who": "parent",
+  "where": "Godziny ciszy, etykieta pola godziny początku",
+  "where_en": "Quiet hours, label of the start time field",
+  "max": 8,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:409"
+ },
+ "parent_settings.quiet_to_label": {
+  "pl": "Do",
+  "who": "parent",
+  "where": "Godziny ciszy, etykieta pola godziny końca",
+  "where_en": "Quiet hours, label of the end time field",
+  "max": 8,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:410"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "pl": "W tych godzinach nikt nie dostaje powiadomień. Wstrzymane przyjdą rano jako jedno zbiorcze.",
+  "who": "parent",
+  "where": "Godziny ciszy, szara podpowiedź",
+  "where_en": "Quiet hours, grey hint",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:412",
+  "note": "„Wstrzymane” = wstrzymane powiadomienia"
+ },
+ "parent_settings.saved_button": {
+  "pl": "Zapisano ✓",
+  "who": "parent",
+  "where": "Formularz rodziny, przycisk po udanym zapisie",
+  "where_en": "Family form, button after a successful save",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:415"
+ },
+ "parent_settings.save_button": {
+  "pl": "Zapisz",
+  "who": "parent",
+  "where": "Przycisk zapisu (formularz rodziny, panel członka, panel loginu)",
+  "where_en": "Save button (family form, member panel, login panel)",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:415; apps/mobile/src/routes/parent/settings/+page.svelte:567; apps/mobile/src/routes/parent/settings/+page.svelte:677"
+ },
+ "parent_settings.section_account": {
+  "pl": "Konto",
+  "who": "parent",
+  "where": "Ekran Ustawienia, tytuł sekcji",
+  "where_en": "Settings screen, section title",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:421"
+ },
+ "parent_settings.change_email": {
+  "pl": "Zmień e-mail",
+  "who": "parent",
+  "where": "Wiersz w sekcji Konto oraz tytuł panelu zmiany e-maila",
+  "where_en": "Row in the Account section and title of the change-email panel",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:426; apps/mobile/src/routes/parent/settings/+page.svelte:650"
+ },
+ "parent_settings.change_password": {
+  "pl": "Zmień hasło",
+  "who": "parent",
+  "where": "Wiersz w sekcji Konto oraz tytuł panelu zmiany hasła",
+  "where_en": "Row in the Account section and title of the change-password panel",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:433; apps/mobile/src/routes/parent/settings/+page.svelte:650"
+ },
+ "parent_settings.switch_to_child": {
+  "pl": "Przełącz na konto dziecka",
+  "who": "parent",
+  "where": "Wiersz w sekcji Konto oraz tytuł panelu przełączania",
+  "where_en": "Row in the Account section and title of the switching panel",
+  "max": 32,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:440; apps/mobile/src/routes/parent/settings/+page.svelte:621",
+  "note": "Nazwa przywołana też w parent_settings.add_child_no_phone_info (cytat w „ ”) – tłumaczyć spójnie"
+ },
+ "parent_settings.switch_to_child_sub": {
+  "pl": "Dla dziecka bez własnego telefonu",
+  "who": "parent",
+  "where": "Wiersz „Przełącz na konto dziecka”, szary podpis",
+  "where_en": "Row for switching to the child's account, grey caption",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:441"
+ },
+ "parent_settings.app_look": {
+  "pl": "Wygląd aplikacji",
+  "who": "parent",
+  "where": "Wiersz w sekcji Konto (pod nim nazwa wybranego motywu)",
+  "where_en": "Row in the Account section (the name of the chosen theme appears under it)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:449"
+ },
+ "parent_settings.app_version": {
+  "pl": "Wersja aplikacji",
+  "who": "parent",
+  "where": "Wiersz w sekcji Konto (tylko wersja z samoaktualizacją)",
+  "where_en": "Row in the Account section (self-updating version only)",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:457"
+ },
+ "parent_settings.support_sub": {
+  "pl": "Aplikacja jest darmowa i bez reklam",
+  "who": "parent",
+  "where": "Wiersz wsparcia (etykieta z lib/support), szary podpis",
+  "where_en": "Support row (label from lib/support), grey caption",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:464"
+ },
+ "parent_settings.about": {
+  "pl": "O aplikacji",
+  "who": "parent",
+  "where": "Wiersz w sekcji Konto",
+  "where_en": "Row in the Account section",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:470"
+ },
+ "parent_settings.logout": {
+  "pl": "Wyloguj się",
+  "who": "parent",
+  "where": "Osobny wiersz pod sekcją Konto oraz czerwony przycisk w panelu potwierdzenia",
+  "where_en": "Separate row below the Account section and the red button in the confirmation panel",
+  "max": 20,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:481; apps/mobile/src/routes/parent/settings/+page.svelte:714"
+ },
+ "parent_settings.delete_family": {
+  "pl": "Usuń rodzinę",
+  "who": "parent",
+  "where": "Czerwony wiersz na dole (administrator) i przycisk potwierdzenia w panelu usuwania",
+  "where_en": "Red row at the bottom (admin) and the confirm button in the removal panel",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:491; apps/mobile/src/routes/parent/settings/+page.svelte:758"
+ },
+ "parent_settings.delete_account": {
+  "pl": "Usuń konto",
+  "who": "parent",
+  "where": "Czerwony wiersz na dole (nie-administrator), tytuł panelu i przycisk potwierdzenia",
+  "where_en": "Red row at the bottom (non-admin), panel title and confirm button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:491; apps/mobile/src/routes/parent/settings/+page.svelte:720; apps/mobile/src/routes/parent/settings/+page.svelte:758"
+ },
+ "parent_settings.add_child_question": {
+  "pl": "Czy dziecko ma swój telefon albo tablet?",
+  "who": "parent",
+  "where": "Panel „Dodaj dziecko”, krok 1, szary tekst",
+  "where_en": "Add-child panel, step 1, grey text",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:507"
+ },
+ "parent_settings.has_phone": {
+  "pl": "Ma swój telefon",
+  "who": "parent",
+  "where": "Panel „Dodaj dziecko”, krok 1, opcja",
+  "where_en": "Add-child panel, step 1, option",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:512"
+ },
+ "parent_settings.has_phone_sub": {
+  "pl": "Połączysz go kodem QR albo 6 cyframi",
+  "who": "parent",
+  "where": "Opcja „Ma swój telefon”, szary podpis",
+  "where_en": "Option for a child who has their own phone, grey caption",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:513",
+  "note": "„go” = telefon"
+ },
+ "parent_settings.no_phone": {
+  "pl": "Nie ma telefonu",
+  "who": "parent",
+  "where": "Panel „Dodaj dziecko”, krok 1, opcja",
+  "where_en": "Add-child panel, step 1, option",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:520"
+ },
+ "parent_settings.no_phone_sub": {
+  "pl": "Będzie korzystać z Twojego telefonu",
+  "who": "parent",
+  "where": "Opcja „Nie ma telefonu”, szary podpis",
+  "where_en": "Option for a child without a phone, grey caption",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:521",
+  "note": "Bezokolicznik „korzystać” – unika rodzaju dziecka"
+ },
+ "parent_settings.child_name_label": {
+  "pl": "Jak nazywać dziecko?",
+  "who": "parent",
+  "where": "Panel „Dodaj dziecko”, krok 2, etykieta pola imienia (max 40 znaków)",
+  "where_en": "Add-child panel, step 2, label of the name field (max 40 characters)",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:529"
+ },
+ "parent_settings.nickname_hint": {
+  "pl": "Może być pseudonim. Nie wpisuj nazwiska.",
+  "who": "parent",
+  "where": "Podpowiedź pod polem imienia dziecka (dodawanie i edycja)",
+  "where_en": "Hint under the child's name field (adding and editing)",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:531; apps/mobile/src/routes/parent/settings/+page.svelte:565",
+  "note": "Prywatność dziecka (polityka Google Play Families)"
+ },
+ "parent_settings.add_child_no_phone_info": {
+  "pl": "Dziecko będzie korzystać z aplikacji na Twoim telefonie („Przełącz na konto dziecka”). Telefon możesz dodać później w jego profilu.",
+  "who": "parent",
+  "where": "Panel „Dodaj dziecko”, krok 2, szary tekst",
+  "where_en": "Add-child panel, step 2, grey text",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:533",
+  "note": "Cytuje nazwę przycisku parent_settings.switch_to_child"
+ },
+ "parent_settings.back_button": {
+  "pl": "Wstecz",
+  "who": "parent",
+  "where": "Panel „Dodaj dziecko”, krok 2, przycisk powrotu",
+  "where_en": "Add-child panel, step 2, back button",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:536"
+ },
+ "parent_settings.add_button": {
+  "pl": "Dodaj",
+  "who": "parent",
+  "where": "Panel „Dodaj dziecko”, krok 2, główny przycisk",
+  "where_en": "Add-child panel, step 2, main button",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:537"
+ },
+ "parent_settings.child_added": {
+  "pl": "{name} jest w rodzinie.",
+  "vars": {
+   "name": "imię dziecka"
+  },
+  "who": "parent",
+  "where": "Panel „Dodaj dziecko”, krok 3, imię pogrubione",
+  "where_en": "Add-child panel, step 3, name in bold",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:543"
+ },
+ "parent_settings.child_added_hint": {
+  "pl": "{device_status}. Przełącz telefon na konto dziecka, żeby mogło zobaczyć swoje zadania.",
+  "vars": {
+   "device_status": "status urządzeń dla 0 urządzeń (lib/format deviceStatus(0), np. „Bez telefonu”)"
+  },
+  "who": "parent",
+  "where": "Panel „Dodaj dziecko”, krok 3, szary tekst",
+  "where_en": "Add-child panel, step 3, grey text",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:544",
+  "note": "„mogło” – rodzaj nijaki od „dziecko”"
+ },
+ "parent_settings.switch_now_button": {
+  "pl": "Przełącz teraz",
+  "who": "parent",
+  "where": "Panel „Dodaj dziecko”, krok 3, główny przycisk",
+  "where_en": "Add-child panel, step 3, main button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:548"
+ },
+ "parent_settings.close_button": {
+  "pl": "Zamknij",
+  "who": "parent",
+  "where": "Przycisk zamknięcia panelu (dodawanie dziecka, zmiana loginu)",
+  "where_en": "Panel close button (add child, change login)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:550; apps/mobile/src/routes/parent/settings/+page.svelte:653"
+ },
+ "parent_settings.choose_avatar_button": {
+  "pl": "Albo wybierz awatar",
+  "who": "parent",
+  "where": "Panel własnego profilu dorosłego, mały przycisk pod wyborem zdjęcia",
+  "where_en": "Adult's own profile panel, small button under the photo picker",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:559"
+ },
+ "parent_settings.name_label_child": {
+  "pl": "Nazwa",
+  "who": "parent",
+  "where": "Panel członka (dziecko), etykieta pola imienia/pseudonimu",
+  "where_en": "Member panel (child), label of the name/nickname field",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:563"
+ },
+ "parent_settings.name_label_adult": {
+  "pl": "Imię",
+  "who": "parent",
+  "where": "Panel członka (dorosły), etykieta pola imienia",
+  "where_en": "Member panel (adult), label of the name field",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:563"
+ },
+ "parent_settings.others_edit_by_admin": {
+  "pl": "Profile innych dorosłych zmienia administrator rodziny.",
+  "who": "parent",
+  "where": "Panel innego dorosłego (bez uprawnień), szary tekst",
+  "where_en": "Panel of another adult (no permissions), grey text",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:569"
+ },
+ "parent_settings.add_device_button": {
+  "pl": "Dodaj kolejne urządzenie",
+  "who": "parent",
+  "where": "Panel dziecka, przycisk z plusem",
+  "where_en": "Child panel, button with a plus",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:576"
+ },
+ "parent_settings.add_device_hint": {
+  "pl": "Telefon albo tablet. Pozostałe urządzenia dziecka zostaną zalogowane.",
+  "who": "parent",
+  "where": "Panel dziecka, szary tekst pod przyciskiem",
+  "where_en": "Child panel, grey text under the button",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:578"
+ },
+ "parent_settings.move_confirm": {
+  "pl": "Wszystkie pozostałe urządzenia {name} zostaną wylogowane (teraz: {devices}). Punkty, naklejki i zadania zostają.",
+  "pl_suggested": "{name}: wszystkie pozostałe urządzenia zostaną wylogowane (teraz: {devices}). Punkty, naklejki i zadania zostają.",
+  "vars": {
+   "name": "imię dziecka",
+   "devices": "liczba urządzeń z rzeczownikiem (lib/format devices(), np. „2 urządzenia”)"
+  },
+  "who": "parent",
+  "where": "Panel dziecka, czerwona ramka ostrzeżenia przed przeniesieniem na nowy telefon",
+  "where_en": "Child panel, red warning box before moving to a new phone",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:581",
+  "note": "PRZEBUDOWA: odmiana imienia – imię stoi w dopełniaczu („urządzenia Ani”), kod wstawia mianownik"
+ },
+ "parent_settings.cancel_button": {
+  "pl": "Anuluj",
+  "who": "parent",
+  "where": "Przycisk anulowania w panelach Ustawień (przeniesienie, usunięcie, rola admina, wylogowanie, usuwanie konta)",
+  "where_en": "Cancel button in Settings panels (transfer, removal, admin role, logout, account deletion)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:584; apps/mobile/src/routes/parent/settings/+page.svelte:609; apps/mobile/src/routes/parent/settings/+page.svelte:700; apps/mobile/src/routes/parent/settings/+page.svelte:712; apps/mobile/src/routes/parent/settings/+page.svelte:756"
+ },
+ "parent_settings.move_button": {
+  "pl": "Przenieś",
+  "who": "parent",
+  "where": "Panel dziecka, przycisk potwierdzenia przeniesienia",
+  "where_en": "Child panel, confirm button for the transfer",
+  "max": 14,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:585"
+ },
+ "parent_settings.move_to_new_phone": {
+  "pl": "Przenieś na nowy telefon",
+  "who": "parent",
+  "where": "Panel dziecka, przycisk z ikoną telefonu",
+  "where_en": "Child panel, button with a phone icon",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:589"
+ },
+ "parent_settings.move_hint": {
+  "pl": "Dziecko zachowa punkty, naklejki i historię. Wszystkie inne urządzenia zostaną wylogowane.",
+  "who": "parent",
+  "where": "Panel dziecka, szary tekst pod przyciskiem przeniesienia",
+  "where_en": "Child panel, grey text under the transfer button",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:591"
+ },
+ "parent_settings.password_reset_code": {
+  "pl": "Kod do zmiany hasła",
+  "who": "parent",
+  "where": "Panel innego dorosłego (widzi administrator), przycisk z kluczem",
+  "where_en": "Panel of another adult (seen by the admin), button with a key",
+  "max": 28,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:595"
+ },
+ "parent_settings.remove_child_confirm": {
+  "pl": "Profil {name} zostanie usunięty razem z punktami, naklejkami, historią zadań i zdjęciem. Wszystkie urządzenia zostaną wylogowane. Tego nie da się cofnąć.",
+  "pl_suggested": "Profil dziecka {name} zostanie usunięty razem z punktami, naklejkami, historią zadań i zdjęciem. Wszystkie urządzenia zostaną wylogowane. Tego nie da się cofnąć.",
+  "vars": {
+   "name": "imię dziecka"
+  },
+  "who": "parent",
+  "where": "Panel dziecka, czerwona ramka potwierdzenia usunięcia",
+  "where_en": "Child panel, red box confirming removal",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:603",
+  "note": "PRZEBUDOWA: odmiana imienia – „Profil Ani” wymaga dopełniacza, kod wstawia mianownik"
+ },
+ "parent_settings.remove_adult_confirm": {
+  "pl": "Konto {name} zostanie usunięte (e-mail, hasło, zdjęcie), a telefon wylogowany. Założone przez tę osobę zadania przejdą na Ciebie.",
+  "pl_suggested": "Konto osoby {name} zostanie usunięte (e-mail, hasło, zdjęcie), a telefon wylogowany. Założone przez tę osobę zadania przejdą na Ciebie.",
+  "vars": {
+   "name": "imię dorosłego"
+  },
+  "who": "parent",
+  "where": "Panel dorosłego, czerwona ramka potwierdzenia usunięcia",
+  "where_en": "Adult panel, red box confirming removal",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:605",
+  "note": "PRZEBUDOWA: odmiana imienia – „Konto Marka” wymaga dopełniacza, kod wstawia mianownik"
+ },
+ "parent_settings.remove_from_family": {
+  "pl": "Usuń z rodziny",
+  "who": "parent",
+  "where": "Panel członka: przycisk z koszem i czerwony przycisk potwierdzenia",
+  "where_en": "Member panel: button with a trash can and the red confirm button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:610; apps/mobile/src/routes/parent/settings/+page.svelte:614"
+ },
+ "parent_settings.switch_info": {
+  "pl": "Dziecko korzysta z aplikacji na Twoim telefonie i widzi tylko swoje ekrany. Twoje konto pozostaje zalogowane. Aby wrócić, wybierz w profilu dziecka „Wróć do rodzica” i odblokuj telefon (odcisk palca, twarz, PIN albo wzór) lub podaj swoje hasło.",
+  "who": "parent",
+  "where": "Panel „Przełącz na konto dziecka”, szary opis nad listą dzieci",
+  "where_en": "Switch-to-child-account panel, grey description above the list of children",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:623",
+  "note": "„Wróć do rodzica” = nazwa przycisku w profilu dziecka (child_profile) – tłumaczyć spójnie"
+ },
+ "parent_settings.avatar_sheet_title": {
+  "pl": "Awatar",
+  "who": "parent",
+  "where": "Panel wyboru awatara motywu, tytuł",
+  "where_en": "Theme avatar picker panel, title",
+  "max": 20,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:638"
+ },
+ "parent_settings.no_avatar_button": {
+  "pl": "Bez awatara (zdjęcie albo inicjały)",
+  "who": "parent",
+  "where": "Panel wyboru awatara, przycisk zdjęcia awatara",
+  "where_en": "Avatar picker panel, button for the avatar photo",
+  "max": 36,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:643"
+ },
+ "parent_settings.new_email_label": {
+  "pl": "Nowy e-mail",
+  "who": "parent",
+  "where": "Panel zmiany e-maila, etykieta pola",
+  "where_en": "Change-email panel, field label",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:658"
+ },
+ "parent_settings.new_password_label": {
+  "pl": "Nowe hasło",
+  "who": "parent",
+  "where": "Panel zmiany hasła, etykieta pola",
+  "where_en": "Change-password panel, field label",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:663"
+ },
+ "parent_settings.new_password_hint": {
+  "pl": "Co najmniej 8 znaków. Inne telefony zostaną wylogowane.",
+  "who": "parent",
+  "where": "Panel zmiany hasła, podpowiedź pod polem",
+  "where_en": "Change-password panel, hint under the field",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:665"
+ },
+ "parent_settings.repeat_password_label": {
+  "pl": "Powtórz nowe hasło",
+  "who": "parent",
+  "where": "Panel zmiany hasła, etykieta pola",
+  "where_en": "Change-password panel, field label",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:668"
+ },
+ "parent_settings.current_password_label": {
+  "pl": "Obecne hasło",
+  "who": "parent",
+  "where": "Panel zmiany e-maila/hasła, etykieta pola",
+  "where_en": "Change-email/password panel, field label",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:673"
+ },
+ "parent_settings.new_admin_label": {
+  "pl": "Nowy administrator",
+  "who": "parent",
+  "where": "Panel przekazania roli, etykieta listy rozwijanej",
+  "where_en": "Role-transfer panel, label of the dropdown",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:685",
+  "note": "Rodzaj męski generyczny; osoba może być kobietą"
+ },
+ "parent_settings.admin_option": {
+  "pl": "{name} ({email})",
+  "vars": {
+   "name": "imię dorosłego",
+   "email": "e-mail"
+  },
+  "who": "parent",
+  "where": "Panel przekazania roli, opcja listy (e-mail w nawiasie tylko gdy jest)",
+  "where_en": "Role-transfer panel, dropdown option (email in brackets only if present)",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:687"
+ },
+ "parent_settings.transfer_admin_warning": {
+  "pl": "{name} będzie zmieniać ustawienia rodziny, zarządzać dorosłymi i usuwać członków. Ty zostaniesz zwykłym rodzicem i nie cofniesz tego sam.",
+  "vars": {
+   "name": "imię wybranego dorosłego, albo parent_settings.this_person gdy brak"
+  },
+  "who": "parent",
+  "where": "Panel przekazania roli, czerwona ramka ostrzeżenia",
+  "where_en": "Role-transfer panel, red warning box",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:691",
+  "note": "„sam” – forma męska (do czytającego rodzica); w PL brak wariantu żeńskiego. Imię w mianowniku – OK"
+ },
+ "parent_settings.this_person": {
+  "pl": "Ta osoba",
+  "who": "parent",
+  "where": "Zastępstwo imienia w ostrzeżeniu o przekazaniu roli",
+  "where_en": "Name placeholder in the role-transfer warning",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:691"
+ },
+ "parent_settings.your_password_label": {
+  "pl": "Twoje hasło",
+  "who": "parent",
+  "where": "Panel przekazania roli, etykieta pola hasła",
+  "where_en": "Role-transfer panel, label of the password field",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:695"
+ },
+ "parent_settings.transfer_admin_button": {
+  "pl": "Przekaż rolę",
+  "who": "parent",
+  "where": "Panel przekazania roli, główny przycisk",
+  "where_en": "Role-transfer panel, main button",
+  "max": 20,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:702"
+ },
+ "parent_settings.logout_sheet_title": {
+  "pl": "Wylogować się?",
+  "who": "parent",
+  "where": "Panel potwierdzenia wylogowania, tytuł",
+  "where_en": "Logout confirmation panel, title",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:708"
+ },
+ "parent_settings.logout_info": {
+  "pl": "Żeby wrócić, zalogujesz się ponownie e-mailem i hasłem. Zadania, punkty i nagrody zostają bez zmian.",
+  "who": "parent",
+  "where": "Panel potwierdzenia wylogowania, szary tekst",
+  "where_en": "Logout confirmation panel, grey text",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:710"
+ },
+ "parent_settings.delete_family_sheet_title": {
+  "pl": "Usuń całą rodzinę",
+  "who": "parent",
+  "where": "Panel usuwania (administrator), tytuł",
+  "where_en": "Removal panel (admin), title",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:720"
+ },
+ "parent_settings.delete_family_warning": {
+  "pl": "Usuniesz rodzinę {family_name} i wszystko, co w niej jest: profile dzieci, zadania, punkty, naklejki, nagrody, własne paczki i zdjęcia, a także konta wszystkich dorosłych. <strong>Twoje konto też zostanie usunięte</strong> i nie zalogujesz się już tym e-mailem. Wszystkie telefony zostaną wylogowane.",
+  "pl_suggested": "Usuniesz rodzinę „{family_name}” i wszystko, co w niej jest: profile dzieci, zadania, punkty, naklejki, nagrody, własne paczki i zdjęcia, a także konta wszystkich dorosłych. <strong>Twoje konto też zostanie usunięte</strong> i nie zalogujesz się już tym e-mailem. Wszystkie telefony zostaną wylogowane.",
+  "vars": {
+   "family_name": "nazwa rodziny"
+  },
+  "who": "parent",
+  "where": "Panel usuwania rodziny, czerwona ramka ostrzeżenia (fragment pogrubiony)",
+  "where_en": "Family removal panel, red warning box (bold fragment)",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:724",
+  "note": "Zawiera <strong> – zachować znacznik. „rodzinę Kowalscy” – nazwa rodziny w bierniku, kod wstawia tekst wpisany przez rodzica bez odmiany"
+ },
+ "parent_settings.delete_account_warning": {
+  "pl": "Usuniesz swoje konto: e-mail, hasło, imię i zdjęcie. Rodzina i dzieci zostają, a założone przez Ciebie zadania przejdą na administratora.",
+  "who": "parent",
+  "where": "Panel usuwania konta (nie-administrator), czerwona ramka ostrzeżenia",
+  "where_en": "Account removal panel (non-admin), red warning box",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:728"
+ },
+ "parent_settings.cannot_undo": {
+  "pl": "Tego nie da się cofnąć.",
+  "who": "parent",
+  "where": "Panel usuwania, pogrubione zdanie na końcu ramki ostrzeżenia",
+  "where_en": "Removal panel, bold sentence at the end of the warning box",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:731"
+ },
+ "parent_settings.leave_only_hint": {
+  "pl": "Chcesz tylko odejść, a rodzinę zostawić? Najpierw przekaż rolę administratora innemu dorosłemu, potem usuń swoje konto.",
+  "who": "parent",
+  "where": "Panel usuwania rodziny (gdy są inni dorośli), szary tekst",
+  "where_en": "Family removal panel (when other adults exist), grey text",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:734"
+ },
+ "parent_settings.type_family_name_label": {
+  "pl": "Wpisz nazwę rodziny: {family_name}",
+  "vars": {
+   "family_name": "nazwa rodziny do przepisania"
+  },
+  "who": "parent",
+  "where": "Panel usuwania rodziny, etykieta pola potwierdzenia",
+  "where_en": "Family removal panel, label of the confirmation field",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:746"
+ },
+ "parent_settings.password_label": {
+  "pl": "Hasło",
+  "who": "parent",
+  "where": "Panel usuwania, etykieta pola hasła",
+  "where_en": "Removal panel, label of the password field",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte:751"
+ },
+ "parent_rewards.toast_delivered": {
+  "pl": "Oznaczone jako wydane.",
+  "who": "parent",
+  "where": "Toast po oznaczeniu nagrody jako wydanej",
+  "where_en": "Toast after a reward is marked as handed over",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:55"
+ },
+ "parent_rewards.toast_cancelled": {
+  "pl": "Anulowane, {name} dostaje {points} pkt z powrotem.",
+  "vars": {
+   "name": "imię dziecka",
+   "points": "zwrócone punkty"
+  },
+  "who": "parent",
+  "where": "Toast po anulowaniu wymiany nagrody",
+  "where_en": "Toast after a reward redemption is cancelled",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:55"
+ },
+ "parent_rewards.toast_restored_visible": {
+  "pl": "{reward} znowu jest w sklepie.",
+  "vars": {
+   "reward": "nazwa nagrody wpisana przez rodzica"
+  },
+  "who": "parent",
+  "where": "Toast po przywróceniu wykorzystanej nagrody jednorazowej (widocznej)",
+  "where_en": "Toast after a used one-time reward is restored (visible)",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:106"
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "pl": "{reward} znowu do wzięcia (gdy ją pokażesz w sklepie).",
+  "vars": {
+   "reward": "nazwa nagrody"
+  },
+  "who": "parent",
+  "where": "Toast po przywróceniu ukrytej nagrody jednorazowej",
+  "where_en": "Toast after a hidden one-time reward is restored",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:106",
+  "note": "„ją” = nagroda (rodzaj żeński)"
+ },
+ "parent_rewards.toast_prices_saved": {
+  "pl": "Ceny zapisane.",
+  "who": "parent",
+  "where": "Toast po zapisaniu cen w sklepie",
+  "where_en": "Toast after shop prices are saved",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:142"
+ },
+ "parent_rewards.pack_source_own": {
+  "pl": "własne",
+  "who": "parent",
+  "where": "Domyślne źródło prywatnej paczki naklejek (zapisywane, widoczne np. w licencjach)",
+  "where_en": "Default source of a private sticker pack (stored, visible e.g. in licences)",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:174",
+  "note": "Wartość zapisywana na serwerze; może się pokazać na ekranie licencji"
+ },
+ "parent_rewards.title": {
+  "pl": "Nagrody",
+  "who": "parent",
+  "where": "Ekran Nagrody rodzica, nagłówek",
+  "where_en": "Parent's Rewards screen, heading",
+  "max": 24,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:186"
+ },
+ "parent_rewards.section_to_deliver": {
+  "pl": "Do wydania",
+  "vars": {
+   "count": "liczba próśb (w nawiasie, tylko gdy > 0)"
+  },
+  "who": "parent",
+  "where": "Tytuł sekcji próśb o nagrody; gdy są, dopisywane „ ({count})”",
+  "where_en": "Title of the reward requests section; when there are some, the count is appended in parentheses",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:190"
+ },
+ "parent_rewards.request_meta": {
+  "pl": "{name} · {points} pkt · {date}",
+  "vars": {
+   "name": "imię dziecka",
+   "points": "koszt",
+   "date": "data i godzina (lib/format dateTime)"
+  },
+  "who": "parent",
+  "where": "Karta prośby o nagrodę, szary tekst",
+  "where_en": "Reward request card, grey text",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:197"
+ },
+ "parent_rewards.cancel_refund_button": {
+  "pl": "Anuluj i zwróć",
+  "who": "parent",
+  "where": "Karta prośby, czerwony przycisk (anuluje i zwraca punkty)",
+  "where_en": "Request card, red button (cancels and refunds the points)",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:201"
+ },
+ "parent_rewards.delivered_button": {
+  "pl": "Wydane",
+  "who": "parent",
+  "where": "Karta prośby, zielony przycisk z ptaszkiem",
+  "where_en": "Request card, green button with a checkmark",
+  "max": 16,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:202"
+ },
+ "parent_rewards.no_requests": {
+  "pl": "Nikt nie czeka na nagrodę.",
+  "who": "parent",
+  "where": "Pusty stan sekcji Do wydania",
+  "where_en": "Empty state of the section of rewards to hand over",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:206"
+ },
+ "parent_rewards.section_your_rewards": {
+  "pl": "Nagrody od Was",
+  "who": "parent",
+  "where": "Tytuł sekcji nagród rodziców",
+  "where_en": "Title of the parents' rewards section",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:212",
+  "note": "„Was” wielką literą – grzecznościowo do rodziców"
+ },
+ "parent_rewards.add_button": {
+  "pl": "Dodaj",
+  "who": "parent",
+  "where": "Mały przycisk z plusem obok tytułu sekcji nagród",
+  "where_en": "Small button with a plus next to the rewards section title",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:213"
+ },
+ "parent_rewards.one_time_used": {
+  "pl": "jednorazowa · wykorzystana",
+  "who": "parent",
+  "where": "Wiersz nagrody, szary podpis",
+  "where_en": "Reward row, grey caption",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:222",
+  "note": "Rodzaj żeński – „nagroda”"
+ },
+ "parent_rewards.one_time": {
+  "pl": "jednorazowa",
+  "who": "parent",
+  "where": "Wiersz nagrody, szary podpis",
+  "where_en": "Reward row, grey caption",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:222"
+ },
+ "parent_rewards.savers": {
+  "pl": "w skarbonce: {names}",
+  "vars": {
+   "names": "imiona dzieci rozdzielone „, ”"
+  },
+  "who": "parent",
+  "where": "Wiersz nagrody, szary podpis: kto na nią zbiera",
+  "where_en": "Reward row, grey caption: who is saving up for it",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:223",
+  "note": "Lista imion łączona przecinkiem"
+ },
+ "parent_rewards.hidden_badge": {
+  "pl": "ukryta",
+  "who": "parent",
+  "where": "Wiersz nagrody, plakietka nagrody niewidocznej w sklepie",
+  "where_en": "Reward row, badge for a reward not visible in the shop",
+  "max": 10,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:225"
+ },
+ "parent_rewards.cost_badge": {
+  "pl": "{points} pkt",
+  "vars": {
+   "points": "koszt w punktach"
+  },
+  "who": "parent",
+  "where": "Wiersz nagrody, plakietka z kosztem",
+  "where_en": "Reward row, badge with the cost",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:226"
+ },
+ "parent_rewards.restore_button": {
+  "pl": "Przywróć",
+  "who": "parent",
+  "where": "Wiersz wykorzystanej nagrody jednorazowej, mały przycisk",
+  "where_en": "Row of a used one-time reward, small button",
+  "max": 12,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:229"
+ },
+ "parent_rewards.empty": {
+  "pl": "Półka z nagrodami jest u dzieci ukryta, dopóki nie dodasz pierwszej nagrody.",
+  "who": "parent",
+  "where": "Pusty stan listy nagród",
+  "where_en": "Empty state of the rewards list",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:233"
+ },
+ "parent_rewards.section_recent": {
+  "pl": "Ostatnio",
+  "who": "parent",
+  "where": "Tytuł sekcji ostatnich wymian",
+  "where_en": "Title of the recent redemptions section",
+  "max": 30,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:240"
+ },
+ "parent_rewards.recent_row": {
+  "pl": "{name}: {reward}",
+  "vars": {
+   "name": "imię dziecka",
+   "reward": "nazwa nagrody"
+  },
+  "who": "parent",
+  "where": "Wiersz ostatniej wymiany",
+  "where_en": "Recent redemption row",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:245"
+ },
+ "parent_rewards.status_delivered": {
+  "pl": "wydana",
+  "who": "parent",
+  "where": "Plakietka statusu ostatniej wymiany",
+  "where_en": "Status badge of a recent redemption",
+  "max": 12,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:246"
+ },
+ "parent_rewards.status_cancelled": {
+  "pl": "anulowana",
+  "who": "parent",
+  "where": "Plakietka statusu ostatniej wymiany",
+  "where_en": "Status badge of a recent redemption",
+  "max": 12,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:246"
+ },
+ "parent_rewards.section_prices": {
+  "pl": "Ceny w sklepie (naklejki, awatary, ramki)",
+  "who": "parent",
+  "where": "Tytuł sekcji formularza cen przedmiotów",
+  "where_en": "Title of the item price form section",
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:254"
+ },
+ "parent_rewards.price_common": {
+  "pl": "Zwykła",
+  "who": "parent",
+  "where": "Formularz cen, etykieta pola (rzadkość: zwykła)",
+  "where_en": "Price form, field label (common rarity)",
+  "max": 12,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:256",
+  "note": "Rzadkość przedmiotu, rodzaj żeński („naklejka”); spójnie z nazwami rzadkości w lib"
+ },
+ "parent_rewards.price_rare": {
+  "pl": "Rzadka",
+  "who": "parent",
+  "where": "Formularz cen, etykieta pola",
+  "where_en": "Price form, field label",
+  "max": 12,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:257"
+ },
+ "parent_rewards.price_legendary": {
+  "pl": "Legendarna",
+  "who": "parent",
+  "where": "Formularz cen, etykieta pola",
+  "where_en": "Price form, field label",
+  "max": 12,
+  "file": "apps/mobile/src/routes/parent/rewards/+page.svelte:258"
+ }
+}
