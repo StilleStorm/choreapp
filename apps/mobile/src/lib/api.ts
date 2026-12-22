@@ -38,10 +38,12 @@ interface RequestOptions {
   public?: boolean;
   /** Use this session instead of the active one (other homes on a child's phone). */
   token?: string;
+  /** Extra request headers (If-None-Match for the notebook). */
+  headers?: Record<string, string>;
 }
 
 export async function request<T>(method: string, path: string, opts: RequestOptions = {}): Promise<T> {
-  const headers: Record<string, string> = {};
+  const headers: Record<string, string> = { ...opts.headers };
   const auth = opts.public ? null : (opts.token ?? token);
   if (auth) headers.Authorization = `Bearer ${auth}`;
   let body: BodyInit | undefined;
@@ -58,6 +60,8 @@ export async function request<T>(method: string, path: string, opts: RequestOpti
   } catch {
     throw new ApiFailure(0, 'network');
   }
+  // Not modified (a conditional GET): the caller's copy is current.
+  if (res.status === 304) return null as T;
   const text = await res.text();
   let data: unknown = null;
   try {
@@ -74,7 +78,7 @@ export async function request<T>(method: string, path: string, opts: RequestOpti
 }
 
 export const api = {
-  get: <T>(path: string) => request<T>('GET', path),
+  get: <T>(path: string, opts: Omit<RequestOptions, 'json' | 'raw'> = {}) => request<T>('GET', path, opts),
   post: <T>(path: string, json?: unknown, opts: Omit<RequestOptions, 'json'> = {}) =>
     request<T>('POST', path, { ...opts, json: json ?? {} }),
   patch: <T>(path: string, json: unknown) => request<T>('PATCH', path, { json }),
