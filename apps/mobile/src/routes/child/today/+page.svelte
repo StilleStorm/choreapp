@@ -206,6 +206,9 @@
   }
   .big-emoji {
     font-size: 2.5rem;
+    /* The icon is a block image: centre it like the text under it. */
+    display: flex;
+    justify-content: center;
   }
   .free-title {
     font-family: var(--font-display);
