@@ -41,6 +41,11 @@ export interface MemberDto {
   connected?: boolean;
   /** Children, for adults: how many of the child's own devices are logged in (an adult's phone switched into the account doesn't count). */
   devices?: number;
+  /**
+   * Children, for adults and the child itself: an adult lets the child share notebook pages
+   * (an image made on the phone, sent with the system share sheet). Missing: not allowed.
+   */
+  notebookShare?: boolean;
 }
 
 export interface SessionDto {

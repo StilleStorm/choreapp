@@ -37,6 +37,8 @@ export interface MemberRow {
   locale: string;
   /** A child's Japanese writing (migration 0021); NULL until chosen. */
   ja_script?: string | null;
+  /** A child may share notebook pages (migration 0024; 0 or 1, set by an adult). */
+  notebook_share?: number;
   last_reminder_date: string | null;
   created_at: number;
   removed_at: number | null;
@@ -156,7 +158,7 @@ export async function memberDto(env: Env, origin: string, m: MemberRow, includeE
     locale: m.locale,
     ...(JA_SCRIPTS.includes(m.ja_script as JaScript) ? { jaScript: m.ja_script as JaScript } : {}),
     connected: m.devices > 0,
-    ...(m.role === 'child' && includeEmail ? { devices: m.devices } : {}),
+    ...(m.role === 'child' && includeEmail ? { devices: m.devices, notebookShare: m.notebook_share === 1 } : {}),
     ...(includeEmail && m.email ? { email: m.email } : {}),
   };
 }

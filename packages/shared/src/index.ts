@@ -135,7 +135,13 @@ export const updateFamilyBody = z.object({
   priceLegendary: z.number().int().min(1).max(10_000).optional(),
 });
 
-export const updateMemberBody = z.object({ name: name.optional(), locale: locale.optional(), jaScript: jaScript.optional() });
+/** An adult changes a member of the family. `notebookShare` is a child's setting (adults only, never the child). */
+export const updateMemberBody = z.object({
+  name: name.optional(),
+  locale: locale.optional(),
+  jaScript: jaScript.optional(),
+  notebookShare: z.boolean().optional(),
+});
 
 export const createInviteBody = z.object({
   role: z.enum(['parent', 'child']),

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { NOTEBOOK } from '@choreapp/core';
-import { addChild, call, env, registerFamily } from './helpers.js';
+import { addChild, call, env, legacyChildPhoto, registerFamily } from './helpers.js';
 
 /** A built-in pack with `n` items of a kind. */
 async function pack(n: number, kind = 'sticker'): Promise<string[]> {
@@ -282,5 +282,63 @@ describe('notesik', () => {
       headers: { Origin: 'https://localhost', 'Access-Control-Request-Method': 'GET', 'Access-Control-Request-Headers': 'if-none-match' },
     });
     expect(r.headers.get('Access-Control-Allow-Headers')?.toLowerCase()).toContain('if-none-match');
+  });
+});
+
+describe('sharing notebook pages (an adult decides)', () => {
+  it('is off by default; an adult turns it on and off, the child only reads it', async () => {
+    const fam = await registerFamily();
+    const kid = await addChild(fam, 'Ola');
+    const meOf = async (token: string) => (await call('GET', '/v1/me', { token })).body.me;
+    const asParent = async () =>
+      (await call('GET', '/v1/members', { token: fam.parentToken })).body.find((m: { id: string }) => m.id === kid.id);
+    expect((await meOf(kid.token)).notebookShare).toBe(false);
+    expect((await asParent()).notebookShare).toBe(false);
+
+    const on = await call('PATCH', `/v1/members/${kid.id}`, { token: fam.parentToken, json: { notebookShare: true } });
+    expect(on.status).toBe(200);
+    expect(on.body.notebookShare).toBe(true);
+    expect((await meOf(kid.token)).notebookShare).toBe(true);
+    expect((await asParent()).notebookShare).toBe(true);
+
+    // The child cannot change it: not through the adults' route, not through their own profile.
+    expect((await call('PATCH', `/v1/members/${kid.id}`, { token: kid.token, json: { notebookShare: false } })).status).toBe(403);
+    const self = await call('PATCH', '/v1/me', { token: kid.token, json: { notebookShare: false } });
+    expect(self.status).toBe(200);
+    expect((await meOf(kid.token)).notebookShare).toBe(true);
+    // Nor on an adult's phone switched into the child's account.
+    const swap = await call('POST', `/v1/members/${kid.id}/session`, { token: fam.parentToken });
+    expect((await call('PATCH', `/v1/members/${kid.id}`, { token: swap.body.token, json: { notebookShare: false } })).status).toBe(403);
+    // A brother or sister does not see it.
+    const sister = await addChild(fam, 'Ala');
+    const members = (await call('GET', '/v1/members', { token: sister.token })).body as { id: string; notebookShare?: boolean }[];
+    expect(members.find((m) => m.id === kid.id)?.notebookShare).toBeUndefined();
+
+    const off = await call('PATCH', `/v1/members/${kid.id}`, { token: fam.parentToken, json: { notebookShare: false } });
+    expect(off.body.notebookShare).toBe(false);
+    expect((await meOf(kid.token)).notebookShare).toBe(false);
+  });
+
+  it('is only for children, takes only true or false, and stays in the family', async () => {
+    const fam = await registerFamily();
+    const kid = await addChild(fam, 'Ola');
+    const adult = await call('PATCH', `/v1/members/${fam.parentId}`, { token: fam.parentToken, json: { name: 'Tata', notebookShare: true } });
+    expect(adult.status).toBe(400);
+    // Nothing of a refused change is saved.
+    expect((await call('GET', '/v1/me', { token: fam.parentToken })).body.me.name).toBe('Mama');
+    expect((await call('PATCH', `/v1/members/${kid.id}`, { token: fam.parentToken, json: { notebookShare: 1 } })).status).toBe(400);
+    expect((await call('PATCH', `/v1/members/${kid.id}`, { token: fam.parentToken, json: { notebookShare: 'yes' } })).status).toBe(400);
+    const other = await registerFamily('Nowakowie');
+    expect((await call('PATCH', `/v1/members/${kid.id}`, { token: other.parentToken, json: { notebookShare: true } })).status).toBe(404);
+    expect((await call('GET', '/v1/me', { token: kid.token })).body.me.notebookShare).toBe(false);
+  });
+
+  it('serves pictures with CORS, so the phone can draw them into the shared image', async () => {
+    const fam = await registerFamily();
+    const kid = await addChild(fam, 'Ola');
+    const path = await legacyChildPhoto(fam, kid);
+    const r = await call('GET', path, { headers: { Origin: 'https://localhost' } });
+    expect(r.status).toBe(200);
+    expect(r.headers.get('Access-Control-Allow-Origin')).toBe('*');
   });
 });
