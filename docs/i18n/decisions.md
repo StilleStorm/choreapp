@@ -446,3 +446,10 @@ Klucz `task_card.waiting_for` (etykieta na karcie misji dziecka po zgłoszeniu).
 - Poprawki pl po recenzji na ślepo: `already_has_note` „a jeśli i tak zlecisz” (przycisk „Zleć” – tłumacze pisali „wyślesz/send”); `child_notebook.smaller/bigger` „Zmniejsz/Powiększ” (czasowniki jak reszta paska).
 - Nowy termin glosariusza `notebook` (notesik): en sticker book, de Stickerheft, nl plakboek (stickerboek za bliskie „stickeralbum”), ja 自由帳 itd. – zawsze inne słowo niż album; zakazy `_avoid` przy album dotyczą tylko znaczenia „album”.
 - Narzędzie: reguła „polskie znaki” dla lt pomija ą/ę (litewskie), „Wisła” to nazwa własna; regex lt „bonus” pomija `{bonus}`. Zastane, ZOSTAJE celowo: lt `child_today.greeting` „Labas!” bez `{name}` – imię wymagałoby wołacza, którego aplikacja nie odmienia.
+
+## 2026-12-22 · mała zmiana runda 2: rysowanie, pieczątki, napisy, udostępnianie, polityka (1.0.30, redaktor)
+- 125 kluczy × 17 języków (tryby, 7 narzędzi, 13 kolorów, grubości, 54 nazwy pieczątek, arkusz stron, udostępnianie strony za zgodą rodzica, `page_privacy.s3_item5` nowy, `page_privacy.s2_row6_data` rozszerzony o notesik). 2 tłumaczy, 4 recenzentów naturalności, 1 recenzent znaczenia; 2125 wpisów: 69 zmian po recenzji znaczenia (po naturalności: 56 propozycji), 0 sporów. Pliki: `work/small-2026-12-22b/`.
+- Poprawki pl po recenzji: pieczątki „Piłka nożna” (było „Piłka” – myliło się z koszykówką), „Pad do gier” (nie pilot), „Ufo” (czytniki ekranu literują „UFO”). Limity: `tool_*` 14 znaków, `mode_*` 13 (pełne słowa: it Evidenziatore, fr Autocollants) – układ przycisków dopasowany.
+- Nowy termin glosariusza `stamp` (pieczątka) – inne słowo niż naklejka; ja スタンプ dozwolone dla pieczątki (zakaz przy naklejce dotyczy znaczenia „naklejka”).
+- Do kart języków: nazwy pieczątek nazywają przedmiot; skróty jako nazwy zwykłą pisownią (Ufo/Ovni); cofnij/ponów jako czynność, nie nawigacja (ja); etykiety trybów it jako rzeczowniki; łączenie dopisków w tabeli polityki spójnikiem (samt/sekä/e…).
+- Polityka (pl, data 22.12.2026) przetłumaczona przed wdrożeniem produkcji – wymóg z 1.0.30.
