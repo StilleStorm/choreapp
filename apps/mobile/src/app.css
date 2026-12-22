@@ -206,6 +206,63 @@ img {
   flex: 1;
 }
 
+/* On/off switch of the parent's settings (sticker packs, notesik sharing): a real checkbox, invisible,
+   over the drawn track. Chrome 88: no accent-color, no inset. */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 28px;
+  flex: none;
+}
+.switch input {
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  position: absolute;
+  left: 0;
+  top: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+.switch > span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 14px;
+  background: var(--border);
+  transition: background 0.15s;
+}
+.switch > span::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.15s;
+}
+.switch input:checked + span {
+  background: var(--success);
+}
+.switch input:checked + span::after {
+  transform: translateX(20px);
+}
+.switch input:focus-visible + span {
+  box-shadow: 0 0 0 3px var(--accent-soft), 0 0 0 5px var(--accent);
+}
+.switch input:disabled {
+  cursor: default;
+}
+.switch input:disabled + span {
+  opacity: 0.6;
+}
+
 /* Buttons ------------------------------------------------------------------ */
 
 .btn {

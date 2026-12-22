@@ -426,6 +426,16 @@
   );
 </script>
 
+<!-- The colour in a row button: drawn like the icons next to it (an SVG of the same size, which
+     shrinks with them when the row is tight), so the label stays level with the neighbours'. -->
+{#snippet colorDot(fill: string, size: number)}
+  <svg class="color-dot" width={size} height={size} viewBox="0 0 22 22" aria-hidden="true">
+    <circle cx="11" cy="11" r="11" fill="rgba(0,0,0,0.25)" />
+    <circle cx="11" cy="11" r="10" fill="#fff" />
+    <circle cx="11" cy="11" r="8" fill={fill} />
+  </svg>
+{/snippet}
+
 <main class="screen nb-screen" bind:this={screenEl} style:--nb-top="{screenTop}px">
   <BackHeader title={t('child_notebook.title')} back="/child/profile">
     {#snippet action()}
@@ -524,7 +534,7 @@
           <span class="lbl">{t('child_notebook.tool_eraser')}</span>
         </button>
         <button type="button" class="btn small grow" onclick={() => (colorsOpen = true)}>
-          <span class="swatch small" style:background={colorOf(color, false)}></span>
+          {@render colorDot(colorOf(color, false), 22)}
           <span class="lbl">{t('child_notebook.color')}</span>
         </button>
       </div>
@@ -541,7 +551,7 @@
         </button>
         {#if stampDef?.tint}
           <button type="button" class="btn small grow" onclick={() => (colorsOpen = true)}>
-            <span class="swatch small" style:background={colorOf(color, false)}></span>
+            {@render colorDot(colorOf(color, false), 22)}
             <span class="lbl">{t('child_notebook.color')}</span>
           </button>
         {/if}
@@ -557,7 +567,7 @@
           </button>
         {/if}
         <button type="button" class="btn small grow" onclick={() => (colorsOpen = true)}>
-          <span class="swatch small" style:background={colorOf(color, dark)}></span>
+          {@render colorDot(colorOf(color, dark), 18)}
           <span class="lbl">{t('child_notebook.color')}</span>
         </button>
       </div>
@@ -834,8 +844,9 @@
     width: 20px;
     height: 20px;
   }
+  /* Like the icons: shrinks with them when the row is tight. */
   .stamp-preview {
-    flex: 0 0 auto;
+    flex: 0 1 auto;
     width: 22px;
     height: 22px;
   }
