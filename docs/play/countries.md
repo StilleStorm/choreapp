@@ -21,8 +21,9 @@ Zasada: kraj trafia na listę, gdy jeden z 17 języków aplikacji jest tam języ
 | portugalski | pt-PT, pt-BR | Portugalia, Brazylia |
 | niderlandzki | nl-NL | Holandia, Belgia |
 | japoński | ja-JP | Japonia |
+| wietnamski | vi | Wietnam (dodany w 1.0.30, zgoda Pjotera 22.12.2026) |
 
-Razem około 55 krajów.
+Razem około 55 krajów (od 1.0.30 z Wietnamem).
 
 ## Świadomie poza listą (do decyzji)
 - Indie, Filipiny, Nigeria, Kenia i inne kraje, gdzie angielski jest urzędowy, ale nie domowy – duże rynki, inne realia i przepisy; proponuję później.

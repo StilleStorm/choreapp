@@ -453,3 +453,10 @@ Klucz `task_card.waiting_for` (etykieta na karcie misji dziecka po zgłoszeniu).
 - Nowy termin glosariusza `stamp` (pieczątka) – inne słowo niż naklejka; ja スタンプ dozwolone dla pieczątki (zakaz przy naklejce dotyczy znaczenia „naklejka”).
 - Do kart języków: nazwy pieczątek nazywają przedmiot; skróty jako nazwy zwykłą pisownią (Ufo/Ovni); cofnij/ponów jako czynność, nie nawigacja (ja); etykiety trybów it jako rzeczowniki; łączenie dopisków w tabeli polityki spójnikiem (samt/sekä/e…).
 - Polityka (pl, data 22.12.2026) przetłumaczona przed wdrożeniem produkcji – wymóg z 1.0.30.
+
+## 2026-12-22 – mała zmiana: notatki wydania 1.0.30 (Google Play, mail do testerów) + temat maila vi
+- Teksty w 17 językach: `docs/play/release-notes/1.0.30.json` i `1.0.30-email/<kod>.txt` (pl + 17, pierwszy raz z vi). Pliki robocze: `work/notes-1.0.30/`.
+- Tłumacze 2 (A: en de uk es fr cs sk lt; B: nb sv da fi it pt nl ja vi), recenzenci naturalności 5 (fale), recenzent znaczenia 1, arbiter 0. Zmiany po przeglądzie naturalności 27; znaczenie: accept 21, keep_translator 8, fix 6, spory 0.
+- vi `tester_email.subject`: „Đã có phiên bản mới {version} của ứng dụng {app_name}” – nazwa „Xong rồi!” stoi na końcu, więc bez podwójnego „!”.
+- Ustalenia do kart: farby i pędzel = „malować” (cs malovat, sk maľovať, nb/da male, sv måla, fi maalata), nie „rysować”; klawisz nie „sam przeskakuje” – zdanie z rodzicem jako podmiotem albo „przenosi do” (it porta, pt leva, nl „ga je”); uk – czasownik aplikacji „доручити”, nie „призначити”; en „place stickers”, nie „stick in stickers”; ja – ostrzeżenie o ponownym zleceniu tymi samymi słowami co w aplikacji.
+- W notes.play (limit 500) fr, sv, da, it, nl skróciły listę narzędzi (bez flamastrów) – zgodnie ze źródłem.
