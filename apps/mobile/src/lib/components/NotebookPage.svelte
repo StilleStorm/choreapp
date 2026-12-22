@@ -711,10 +711,12 @@
     font-weight: 700;
     line-height: 1.15;
     text-align: center;
-    white-space: pre-wrap;
   }
+  /* pre-wrap only on the text itself: on the button it kept the template's whitespace after the span
+     as an empty second line, which lifted the text half a line above its centre (QA 22.12). */
   .txt .t {
     display: block;
+    white-space: pre-wrap;
     pointer-events: none;
   }
   .obj.sel {

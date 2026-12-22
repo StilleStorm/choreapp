@@ -496,7 +496,9 @@ export async function renderPage(
   const canvas = document.createElement('canvas');
   canvas.width = W;
   canvas.height = H;
-  const ctx = canvas.getContext('2d');
+  // A canvas kept in memory, not on the GPU: reading a GPU canvas back for the image held the main thread
+  // ~1.5 s on a full page (Złomek, WebView 126, QA 22.12). Older WebViews ignore the option.
+  const ctx = canvas.getContext('2d', { willReadFrequently: true } as CanvasRenderingContext2DSettings);
   if (!ctx) throw new Error('canvas');
   try {
     // Layers bottom to top, as on screen: paper, stickers, drawing, stamps, texts.
