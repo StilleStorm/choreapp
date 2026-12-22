@@ -104,6 +104,12 @@
  "parent_tasks_assign.submit_button": {
   "text": "Giv udfordring"
  },
+ "parent_tasks_assign.already_has_note": {
+  "plural": {
+   "one": "{names} har allerede denne udfordring. Du kan rette den med »{button}« ved den udfordring der allerede er givet. Giver du den alligevel, får barnet den én gang til.",
+   "other": "{names} har allerede denne udfordring. Du kan rette den med »{button}« ved den udfordring der allerede er givet. Giver du den alligevel, får børnene den én gang til."
+  }
+ },
  "child_themes.title": {
   "text": "Appens udseende"
  },
@@ -538,6 +544,12 @@
  },
  "parent_settings.others_edit_by_admin": {
   "text": "Andre voksnes profiler ændres af familiens administrator."
+ },
+ "parent_settings.notebook_share_label": {
+  "text": "Lad barnet dele sider fra klistermærkebogen"
+ },
+ "parent_settings.notebook_share_hint": {
+  "text": "Barnet får en »Del«-knap i klistermærkebogen. Siden bliver gemt som et billede på barnets telefon uden barnets eller familiens navn og bliver sendt til den app barnet vælger (fx en beskedapp). Intet går gennem vores server."
  },
  "parent_settings.add_device_button": {
   "text": "Tilføj endnu en enhed"
@@ -1397,6 +1409,12 @@
  "child_profile.frames_hint": {
   "text": "Rammer finder du i butikken."
  },
+ "child_profile.notebook_title": {
+  "text": "Klistermærkebog"
+ },
+ "child_profile.notebook_hint": {
+  "text": "Sæt klistermærker lige hvor du vil"
+ },
  "child_album.new_badge": {
   "text": "Nyt!"
  },
@@ -1462,5 +1480,482 @@
  },
  "child_album.cover_hint": {
   "text": "Tryk for at åbne"
+ },
+ "child_notebook.title": {
+  "text": "Klistermærkebog"
+ },
+ "child_notebook.add_sticker": {
+  "text": "Klistr på"
+ },
+ "child_notebook.paper": {
+  "text": "Papir"
+ },
+ "child_notebook.add_page": {
+  "text": "Ny side"
+ },
+ "child_notebook.page_full": {
+  "text": "Denne side er fuld"
+ },
+ "child_notebook.notebook_full": {
+  "text": "Klistermærkebogen er fuld"
+ },
+ "child_notebook.hint": {
+  "text": "Flyt klistermærkerne med fingeren. Med to fingre kan du dreje dem og gøre dem større eller mindre."
+ },
+ "child_notebook.empty_page": {
+  "text": "Tom side. Klistr noget på!"
+ },
+ "child_notebook.sticker_aria": {
+  "text": "Klistermærke: {name}"
+ },
+ "child_notebook.page_region_aria": {
+  "text": "Side {page} i klistermærkebogen"
+ },
+ "child_notebook.pager_aria": {
+  "text": "Sider i klistermærkebogen"
+ },
+ "child_notebook.edit_aria": {
+  "text": "Tilpas klistermærket"
+ },
+ "child_notebook.move_left": {
+  "text": "Flyt til venstre"
+ },
+ "child_notebook.move_right": {
+  "text": "Flyt til højre"
+ },
+ "child_notebook.move_up": {
+  "text": "Flyt op"
+ },
+ "child_notebook.move_down": {
+  "text": "Flyt ned"
+ },
+ "child_notebook.smaller": {
+  "text": "Gør mindre"
+ },
+ "child_notebook.bigger": {
+  "text": "Gør større"
+ },
+ "child_notebook.rotate_left": {
+  "text": "Drej til venstre"
+ },
+ "child_notebook.rotate_right": {
+  "text": "Drej til højre"
+ },
+ "child_notebook.remove": {
+  "text": "Tag af"
+ },
+ "child_notebook.done": {
+  "text": "Færdig"
+ },
+ "child_notebook.picker_title": {
+  "text": "Vælg et klistermærke"
+ },
+ "child_notebook.picker_hint": {
+  "text": "Klistermærket bliver i albummet, så du kan sætte det på lige så mange gange du vil."
+ },
+ "child_notebook.picker_empty": {
+  "text": "Du har ingen klistermærker endnu. Du får dem når du klarer udfordringer!"
+ },
+ "child_notebook.paper_hint": {
+  "text": "Papiret skifter på denne side."
+ },
+ "child_notebook.paper_pattern": {
+  "text": "Mønster"
+ },
+ "child_notebook.paper_color": {
+  "text": "Farve"
+ },
+ "child_notebook.pattern_lines": {
+  "text": "Linjeret"
+ },
+ "child_notebook.pattern_grid": {
+  "text": "Ternet"
+ },
+ "child_notebook.pattern_dots": {
+  "text": "Prikket"
+ },
+ "child_notebook.pattern_plain": {
+  "text": "Ulinjeret"
+ },
+ "child_notebook.color_theme": {
+  "text": "Temafarve"
+ },
+ "child_notebook.color_cream": {
+  "text": "Creme"
+ },
+ "child_notebook.color_pink": {
+  "text": "Lyserød"
+ },
+ "child_notebook.color_mint": {
+  "text": "Mint"
+ },
+ "child_notebook.color_sky": {
+  "text": "Lyseblå"
+ },
+ "child_notebook.color_lilac": {
+  "text": "Lyslilla"
+ },
+ "child_notebook.modes_aria": {
+  "text": "Hvad vil du lave i klistermærkebogen?"
+ },
+ "child_notebook.mode_stickers": {
+  "text": "Klistermærker"
+ },
+ "child_notebook.mode_draw": {
+  "text": "Tegn"
+ },
+ "child_notebook.mode_stamps": {
+  "text": "Stempler"
+ },
+ "child_notebook.mode_text": {
+  "text": "Tekst"
+ },
+ "child_notebook.undo": {
+  "text": "Fortryd"
+ },
+ "child_notebook.redo": {
+  "text": "Gentag"
+ },
+ "child_notebook.tools_title": {
+  "text": "Hvad vil du tegne med?"
+ },
+ "child_notebook.tool_pen": {
+  "text": "Kuglepen"
+ },
+ "child_notebook.tool_felt": {
+  "text": "Tusch"
+ },
+ "child_notebook.tool_marker": {
+  "text": "Overstreger"
+ },
+ "child_notebook.tool_crayon": {
+  "text": "Farvekridt"
+ },
+ "child_notebook.tool_brush": {
+  "text": "Pensel"
+ },
+ "child_notebook.tool_paint": {
+  "text": "Vandfarver"
+ },
+ "child_notebook.tool_eraser": {
+  "text": "Viskelæder"
+ },
+ "child_notebook.size_title": {
+  "text": "Tykkelse"
+ },
+ "child_notebook.size_thin": {
+  "text": "Tynd streg"
+ },
+ "child_notebook.size_medium": {
+  "text": "Mellemtyk streg"
+ },
+ "child_notebook.size_thick": {
+  "text": "Tyk streg"
+ },
+ "child_notebook.color": {
+  "text": "Farve"
+ },
+ "child_notebook.ink_black": {
+  "text": "Sort"
+ },
+ "child_notebook.ink_white": {
+  "text": "Hvid"
+ },
+ "child_notebook.ink_grey": {
+  "text": "Grå"
+ },
+ "child_notebook.ink_brown": {
+  "text": "Brun"
+ },
+ "child_notebook.ink_red": {
+  "text": "Rød"
+ },
+ "child_notebook.ink_orange": {
+  "text": "Orange"
+ },
+ "child_notebook.ink_yellow": {
+  "text": "Gul"
+ },
+ "child_notebook.ink_lime": {
+  "text": "Lysegrøn"
+ },
+ "child_notebook.ink_green": {
+  "text": "Grøn"
+ },
+ "child_notebook.ink_sky": {
+  "text": "Lyseblå"
+ },
+ "child_notebook.ink_blue": {
+  "text": "Blå"
+ },
+ "child_notebook.ink_purple": {
+  "text": "Lilla"
+ },
+ "child_notebook.ink_pink": {
+  "text": "Lyserød"
+ },
+ "child_notebook.draw_full": {
+  "text": "Der er ikke plads til flere tegninger på siden"
+ },
+ "child_notebook.stamps_full": {
+  "text": "Der er allerede mange stempler på siden"
+ },
+ "child_notebook.texts_full": {
+  "text": "Der er allerede mange tekster på siden"
+ },
+ "child_notebook.draw_hint": {
+  "text": "Tegn med fingeren på siden. Skift farve og værktøj med knapperne."
+ },
+ "child_notebook.eraser_hint": {
+  "text": "Tryk på en streg, så forsvinder hele stregen."
+ },
+ "child_notebook.stamps_hint": {
+  "text": "Tryk på siden for at sætte et stempel. Tryk på et stempel for at flytte det."
+ },
+ "child_notebook.text_hint": {
+  "text": "Tryk på siden og skriv noget med tastaturet."
+ },
+ "child_notebook.stamps_title": {
+  "text": "Stempler"
+ },
+ "child_notebook.stamps_picker_hint": {
+  "text": "Stemplerne slipper aldrig op. Vælg et og tryk på siden."
+ },
+ "child_notebook.stamp_pick": {
+  "text": "Stempel"
+ },
+ "child_notebook.stamp_cat_faces": {
+  "text": "Ansigter"
+ },
+ "child_notebook.stamp_cat_symbols": {
+  "text": "Symboler"
+ },
+ "child_notebook.stamp_cat_nature": {
+  "text": "Natur"
+ },
+ "child_notebook.stamp_cat_adventure": {
+  "text": "Eventyr"
+ },
+ "child_notebook.stamp_cat_animals": {
+  "text": "Dyr"
+ },
+ "child_notebook.stamp_cat_food": {
+  "text": "Mad"
+ },
+ "child_notebook.stamp_aria": {
+  "text": "Stempel: {name}"
+ },
+ "child_notebook.text_title": {
+  "text": "Tekst"
+ },
+ "child_notebook.text_placeholder": {
+  "text": "Skriv noget…"
+ },
+ "child_notebook.text_write": {
+  "text": "Skriv"
+ },
+ "child_notebook.text_edit": {
+  "text": "Ret teksten"
+ },
+ "child_notebook.text_aria": {
+  "text": "Tekst: {text}"
+ },
+ "child_notebook.edit_stamp_aria": {
+  "text": "Tilpas stemplet"
+ },
+ "child_notebook.edit_text_aria": {
+  "text": "Tilpas teksten"
+ },
+ "child_notebook.delete": {
+  "text": "Slet"
+ },
+ "child_notebook.pages_title": {
+  "text": "Sider"
+ },
+ "child_notebook.pages_aria": {
+  "text": "Alle sider"
+ },
+ "child_notebook.share": {
+  "text": "Del"
+ },
+ "child_notebook.share_aria": {
+  "text": "Del denne side"
+ },
+ "child_notebook.share_sheet_title": {
+  "text": "Del siden"
+ },
+ "child_notebook.share_preparing": {
+  "text": "Laver billedet…"
+ },
+ "child_notebook.share_error": {
+  "text": "Billedet kunne ikke laves. Prøv igen."
+ },
+ "child_notebook.delete_page": {
+  "text": "Slet denne side"
+ },
+ "child_notebook.delete_page_confirm": {
+  "text": "Sikker? Tryk en gang til"
+ },
+ "child_notebook.stamp.face-happy": {
+  "text": "Smil"
+ },
+ "child_notebook.stamp.face-laugh": {
+  "text": "Latter"
+ },
+ "child_notebook.stamp.face-wow": {
+  "text": "Wow"
+ },
+ "child_notebook.stamp.face-cool": {
+  "text": "Sej"
+ },
+ "child_notebook.stamp.face-tongue": {
+  "text": "Rækker tunge"
+ },
+ "child_notebook.stamp.face-love": {
+  "text": "Forelsket"
+ },
+ "child_notebook.stamp.face-wink": {
+  "text": "Blink"
+ },
+ "child_notebook.stamp.face-surprised": {
+  "text": "Overrasket"
+ },
+ "child_notebook.stamp.face-sleepy": {
+  "text": "Søvnig"
+ },
+ "child_notebook.stamp.face-hero": {
+  "text": "Superhelt"
+ },
+ "child_notebook.stamp.star": {
+  "text": "Stjerne"
+ },
+ "child_notebook.stamp.heart": {
+  "text": "Hjerte"
+ },
+ "child_notebook.stamp.bolt": {
+  "text": "Lyn"
+ },
+ "child_notebook.stamp.sparkle": {
+  "text": "Glitter"
+ },
+ "child_notebook.stamp.fire": {
+  "text": "Ild"
+ },
+ "child_notebook.stamp.check": {
+  "text": "Flueben"
+ },
+ "child_notebook.stamp.exclaim": {
+  "text": "Udråbstegn"
+ },
+ "child_notebook.stamp.note": {
+  "text": "Noder"
+ },
+ "child_notebook.stamp.confetti": {
+  "text": "Konfetti"
+ },
+ "child_notebook.stamp.crown": {
+  "text": "Krone"
+ },
+ "child_notebook.stamp.trophy": {
+  "text": "Pokal"
+ },
+ "child_notebook.stamp.medal": {
+  "text": "Medalje"
+ },
+ "child_notebook.stamp.thumbs-up": {
+  "text": "Tommel op"
+ },
+ "child_notebook.stamp.sun": {
+  "text": "Sol"
+ },
+ "child_notebook.stamp.moon": {
+  "text": "Måne"
+ },
+ "child_notebook.stamp.cloud": {
+  "text": "Sky"
+ },
+ "child_notebook.stamp.rainbow": {
+  "text": "Regnbue"
+ },
+ "child_notebook.stamp.flower": {
+  "text": "Blomst"
+ },
+ "child_notebook.stamp.leaf": {
+  "text": "Blad"
+ },
+ "child_notebook.stamp.tree": {
+  "text": "Træ"
+ },
+ "child_notebook.stamp.snowflake": {
+  "text": "Snefnug"
+ },
+ "child_notebook.stamp.rocket": {
+  "text": "Raket"
+ },
+ "child_notebook.stamp.planet": {
+  "text": "Planet"
+ },
+ "child_notebook.stamp.ufo": {
+  "text": "Ufo"
+ },
+ "child_notebook.stamp.race-car": {
+  "text": "Racerbil"
+ },
+ "child_notebook.stamp.finish-flag": {
+  "text": "Målflag"
+ },
+ "child_notebook.stamp.soccer": {
+  "text": "Fodbold"
+ },
+ "child_notebook.stamp.basketball": {
+  "text": "Basketball"
+ },
+ "child_notebook.stamp.dino": {
+  "text": "Dinosaur"
+ },
+ "child_notebook.stamp.robot": {
+  "text": "Robot"
+ },
+ "child_notebook.stamp.dragon": {
+  "text": "Drage"
+ },
+ "child_notebook.stamp.shield": {
+  "text": "Skjold"
+ },
+ "child_notebook.stamp.treasure-map": {
+  "text": "Skattekort"
+ },
+ "child_notebook.stamp.gamepad": {
+  "text": "Controller"
+ },
+ "child_notebook.stamp.cat": {
+  "text": "Kat"
+ },
+ "child_notebook.stamp.dog": {
+  "text": "Hund"
+ },
+ "child_notebook.stamp.paw": {
+  "text": "Pote"
+ },
+ "child_notebook.stamp.fox": {
+  "text": "Ræv"
+ },
+ "child_notebook.stamp.fish": {
+  "text": "Fisk"
+ },
+ "child_notebook.stamp.butterfly": {
+  "text": "Sommerfugl"
+ },
+ "child_notebook.stamp.pizza": {
+  "text": "Pizza"
+ },
+ "child_notebook.stamp.ice-cream": {
+  "text": "Is"
+ },
+ "child_notebook.stamp.cupcake": {
+  "text": "Cupcake"
+ },
+ "child_notebook.stamp.watermelon": {
+  "text": "Vandmelon"
  }
 }

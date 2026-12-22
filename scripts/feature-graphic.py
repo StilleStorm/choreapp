@@ -36,11 +36,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 I18N = os.path.join(ROOT, 'docs', 'i18n')
 OUT = os.path.join(ROOT, 'docs', 'play', 'feature-graphic')
 TEMPLATE = os.path.join(OUT, 'template.html')
-LANGS = ['pl', 'en', 'de', 'uk', 'es', 'fr', 'cs', 'sk', 'lt', 'nb', 'sv', 'da', 'fi', 'it', 'pt', 'nl', 'ja']
+LANGS = ['pl', 'en', 'de', 'uk', 'es', 'fr', 'cs', 'sk', 'lt', 'nb', 'sv', 'da', 'fi', 'it', 'pt', 'nl', 'ja', 'vi']
 KEYS = {'name': 'app.name', 'tagline': 'welcome.tagline', 'lines': 'store.feature_graphic_line'}
 W, H = 1024, 500
 FONTS = os.path.join(ROOT, 'apps', 'mobile', 'static', 'fonts')
-FONT_FILES = ['Inter-700-latin.woff2', 'Inter-700-latin-ext.woff2', 'cyrillic/Inter-700-cyrillic.woff2',
+FONT_FILES = ['Inter-700-latin.woff2', 'Inter-700-latin-ext.woff2', 'vi/Inter-700-vietnamese.woff2', 'cyrillic/Inter-700-cyrillic.woff2',
               'ja/ZenMaruGothic-700-ja.woff2', 'ja/NotoSansJP-700-ja-supplement.woff2']
 
 

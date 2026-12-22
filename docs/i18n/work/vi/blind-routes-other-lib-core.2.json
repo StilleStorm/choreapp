@@ -1,0 +1,1276 @@
+{
+ "album.complete": {
+  "text": "Đủ bộ rồi!",
+  "who": "child",
+  "max": 20,
+  "where": "Text under the album progress bar when everything is collected"
+ },
+ "album.to_go": {
+  "text": "Còn {count} hình dán nữa là đủ bộ!",
+  "who": "child",
+  "where": "Text under the album progress bar",
+  "vars": [
+   "count"
+  ]
+ },
+ "rarity.common": {
+  "text": "Thường",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "rarity.rare": {
+  "text": "Hiếm",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "rarity.legendary": {
+  "text": "Huyền thoại",
+  "who": "child",
+  "max": 12,
+  "where": "Rarity label of a sticker/avatar/frame (chip)"
+ },
+ "item_kind.sticker": {
+  "text": "Hình dán",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "item_kind.avatar": {
+  "text": "Avatar",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "item_kind.frame": {
+  "text": "Khung",
+  "who": "child",
+  "max": 12,
+  "where": "Label of a collection item kind"
+ },
+ "pending.busy_label": {
+  "text": "Chờ một chút…",
+  "who": "both",
+  "where": "Hidden screen-reader text while a button is sending or something is loading (a spinning duck instead of the label)"
+ },
+ "support.label": {
+  "text": "Ủng hộ nhà phát triển (Suppi)",
+  "who": "parent",
+  "where": "Text of the tip link for the creator (About, parent's Settings)"
+ },
+ "unlock.reason": {
+  "text": "Quay lại tài khoản phụ huynh",
+  "who": "parent",
+  "where": "System unlock dialog (fingerprint/face/PIN) when a parent returns from child mode: description"
+ },
+ "unlock.cancel": {
+  "text": "Hủy",
+  "who": "parent",
+  "max": 16,
+  "where": "Cancel button in the system unlock dialog"
+ },
+ "unlock.android_title": {
+  "text": "Chuyển sang bố mẹ",
+  "who": "parent",
+  "max": 32,
+  "where": "Title of the Android system biometric dialog"
+ },
+ "unlock.android_subtitle": {
+  "text": "Mở khóa như khi mở điện thoại",
+  "who": "parent",
+  "max": 40,
+  "where": "Subtitle of the Android system biometric dialog"
+ },
+ "done_label.m": {
+  "text": "Xong rồi!",
+  "who": "child",
+  "max": 14,
+  "where": "Large \"done\" button on the child's mission card (masculine form, default)"
+ },
+ "done_label.f": {
+  "text": "Xong rồi!",
+  "who": "child",
+  "max": 14,
+  "where": "Large \"done\" button (feminine form)"
+ },
+ "task_icon.group_home": {
+  "text": "Nhà cửa",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_kitchen": {
+  "text": "Nhà bếp",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_hygiene": {
+  "text": "Vệ sinh cá nhân",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_clothes": {
+  "text": "Quần áo",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_school": {
+  "text": "Học tập",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_hobbies": {
+  "text": "Sở thích",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_sport": {
+  "text": "Vận động",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_pets": {
+  "text": "Thú cưng",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_nature": {
+  "text": "Thiên nhiên",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_other": {
+  "text": "Khác",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.group_rewards": {
+  "text": "Phần thưởng",
+  "who": "parent",
+  "max": 16,
+  "where": "Group heading in the mission/reward icon picker"
+ },
+ "task_icon.broom": {
+  "text": "Quét nhà",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"broom\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.bucket": {
+  "text": "Lau nhà",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"bucket\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.sponge": {
+  "text": "Rửa bát",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"sponge\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.plate": {
+  "text": "Bày bát đũa",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"plate\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.bed": {
+  "text": "Dọn giường",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"bed\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.basket": {
+  "text": "Giặt quần áo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"basket\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.trash": {
+  "text": "Đổ rác",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"trash\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.recycle": {
+  "text": "Phân loại rác",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"recycle\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.window": {
+  "text": "Lau cửa sổ",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"window\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.couch": {
+  "text": "Dọn phòng khách",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"couch\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.toilet": {
+  "text": "Dọn nhà tắm",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"toilet\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.paper": {
+  "text": "Gom giấy vụn",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of the \"paper\" icon in the icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.toolbox": {
+  "text": "Sửa đồ",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.house": {
+  "text": "Nhà",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.cart": {
+  "text": "Đi chợ",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.package": {
+  "text": "Dọn dẹp",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.teddy": {
+  "text": "Dọn đồ chơi",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.puzzle": {
+  "text": "Sắp xếp đồ",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title"
+ },
+ "task_icon.cooking": {
+  "text": "Nấu ăn",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.pot": {
+  "text": "Nấu cơm",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.bread": {
+  "text": "Bữa sáng",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.salad": {
+  "text": "Ăn rau",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.apple": {
+  "text": "Ăn trái cây",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.carrot": {
+  "text": "Cà rốt",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.milk": {
+  "text": "Uống nước",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.tea": {
+  "text": "Trà",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.knife": {
+  "text": "Cắt rau củ",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title"
+ },
+ "task_icon.toothbrush": {
+  "text": "Đánh răng",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.tooth": {
+  "text": "Răng miệng",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.shower": {
+  "text": "Tắm vòi sen",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.bath": {
+  "text": "Tắm bồn",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.soap": {
+  "text": "Rửa tay",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.lotion": {
+  "text": "Bôi kem",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.pill": {
+  "text": "Uống thuốc",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title"
+ },
+ "task_icon.tshirt": {
+  "text": "Mặc quần áo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.socks": {
+  "text": "Tất",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.jeans": {
+  "text": "Quần",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.coat": {
+  "text": "Áo khoác",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.sneaker": {
+  "text": "Giày",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.cap": {
+  "text": "Mũ",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title"
+ },
+ "task_icon.books": {
+  "text": "Học bài",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.book": {
+  "text": "Đọc sách",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.pencil": {
+  "text": "Tập viết",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.notebook": {
+  "text": "Vở",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.backpack": {
+  "text": "Soạn cặp sách",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.abacus": {
+  "text": "Toán",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.ruler": {
+  "text": "Thước kẻ",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.globe": {
+  "text": "Địa lý",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.testtube": {
+  "text": "Thí nghiệm",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.laptop": {
+  "text": "Máy tính",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.memo": {
+  "text": "Ghi chép",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title"
+ },
+ "task_icon.palette": {
+  "text": "Vẽ tranh",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.crayon": {
+  "text": "Tô màu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.paintbrush": {
+  "text": "Vẽ màu nước",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.scissors": {
+  "text": "Cắt dán",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.piano": {
+  "text": "Đàn piano",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.guitar": {
+  "text": "Đàn guitar",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.violin": {
+  "text": "Đàn violin",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.drum": {
+  "text": "Đánh trống",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.microphone": {
+  "text": "Ca hát",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.chess": {
+  "text": "Cờ vua",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.yarn": {
+  "text": "Đan móc",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title"
+ },
+ "task_icon.soccer": {
+  "text": "Bóng đá",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.basketball": {
+  "text": "Bóng rổ",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.bicycle": {
+  "text": "Đạp xe",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.skate": {
+  "text": "Trượt băng",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.kite": {
+  "text": "Chơi ngoài trời",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.goggles": {
+  "text": "Đi bơi",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.hike": {
+  "text": "Đi dạo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title"
+ },
+ "task_icon.dog": {
+  "text": "Chó",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.cat": {
+  "text": "Mèo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.hamster": {
+  "text": "Chuột hamster",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.rabbit": {
+  "text": "Thỏ",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.fish": {
+  "text": "Cá",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.bird": {
+  "text": "Chim",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.bone": {
+  "text": "Cho thú cưng ăn",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.paws": {
+  "text": "Dắt chó đi dạo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title"
+ },
+ "task_icon.plant": {
+  "text": "Cây hoa",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.seedling": {
+  "text": "Làm vườn",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.leaves": {
+  "text": "Quét lá",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.snow": {
+  "text": "Xúc tuyết",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.droplet": {
+  "text": "Tưới cây",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.tree": {
+  "text": "Rừng",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title"
+ },
+ "task_icon.alarm": {
+  "text": "Thức dậy",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.hourglass": {
+  "text": "Thời gian",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.bulb": {
+  "text": "Ý tưởng",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.gift": {
+  "text": "Món quà",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.hug": {
+  "text": "Giúp đỡ",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.phone": {
+  "text": "Gọi điện",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.star": {
+  "text": "Ngôi sao",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.sparkles": {
+  "text": "Điều thú vị",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.party": {
+  "text": "Bữa tiệc",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.rocket": {
+  "text": "Thử thách",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title"
+ },
+ "task_icon.game": {
+  "text": "Chơi game",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.icecream": {
+  "text": "Kem",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.pizza": {
+  "text": "Pizza",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.movie": {
+  "text": "Xem phim",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.popcorn": {
+  "text": "Ra rạp xem phim",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.ticket": {
+  "text": "Đi chơi",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.money": {
+  "text": "Tiền tiêu vặt",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.coin": {
+  "text": "Đồng xu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.mobile": {
+  "text": "Chơi điện thoại",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.tv": {
+  "text": "Xem hoạt hình",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.balloon": {
+  "text": "Trò vui",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.donut": {
+  "text": "Đồ ngọt",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.candy": {
+  "text": "Kẹo",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.rollercoaster": {
+  "text": "Khu vui chơi",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.camping": {
+  "text": "Cắm trại",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.toy": {
+  "text": "Đồ chơi",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.bookgift": {
+  "text": "Sách mới",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.burger": {
+  "text": "Hamburger",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.bubbletea": {
+  "text": "Trà sữa",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.crown": {
+  "text": "Được chọn món",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.latenight": {
+  "text": "Đi ngủ muộn hơn",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.dogwalk": {
+  "text": "Đi dạo cùng cún",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.art": {
+  "text": "Lớp mỹ thuật",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.ferris": {
+  "text": "Đi dã ngoại",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.music": {
+  "text": "Nghe nhạc",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "task_icon.match": {
+  "text": "Xem trận đấu",
+  "who": "parent",
+  "max": 20,
+  "where": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title"
+ },
+ "theme.kawaii.title": {
+  "text": "Kawaii màu pastel",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.kawaii.done_label": {
+  "text": "Hoan hô, xong!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.manga.title": {
+  "text": "Manga shonen",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.manga.done_label": {
+  "text": "Nhiệm vụ xong!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.pixel.title": {
+  "text": "RPG pixel",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.pixel.done_label": {
+  "text": "Qua màn!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.neon.title": {
+  "text": "Mecha neon",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.neon.done_label": {
+  "text": "Xong 100%!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.forest.title": {
+  "text": "Khu rừng ấm áp",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.forest.done_label": {
+  "text": "Xong xuôi",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.magical.title": {
+  "text": "Cô gái phép thuật",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.magical.done_label": {
+  "text": "Tèn ten!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.shoujo.title": {
+  "text": "Manga shoujo",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.shoujo.done_label": {
+  "text": "Làm xong rồi",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.notebook.title": {
+  "text": "Vở học trò",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.notebook.done_label": {
+  "text": "Đã xong!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.guild.title": {
+  "text": "Bang hội isekai",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.guild.done_label": {
+  "text": "Trả nhiệm vụ!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ink.title": {
+  "text": "Ninja và mực tàu",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ink.done_label": {
+  "text": "Nhanh gọn!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.retro90.title": {
+  "text": "Anime retro thập niên 90",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.retro90.done_label": {
+  "text": "Xong hết rồi!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.space.title": {
+  "text": "Phiêu lưu vũ trụ",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.space.done_label": {
+  "text": "Báo cáo: xong!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.sport.title": {
+  "text": "Anime thể thao",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.sport.done_label": {
+  "text": "Ghi bàn!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.monsters.title": {
+  "text": "Sưu tầm quái vật",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.monsters.done_label": {
+  "text": "Cho ăn nào!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ghosts.title": {
+  "text": "Ma rùng rợn mà dễ thương",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ghosts.done_label": {
+  "text": "Ma chạy rồi!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.idols.title": {
+  "text": "Thần tượng trên sân khấu",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.idols.done_label": {
+  "text": "Diễn xong!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.lanterns.title": {
+  "text": "Lễ hội đèn lồng",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.lanterns.done_label": {
+  "text": "Thắp đèn!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.waves.title": {
+  "text": "Sóng và tranh khắc gỗ",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.waves.done_label": {
+  "text": "Xong rồi",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.detective.title": {
+  "text": "Thám tử nhí",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.detective.done_label": {
+  "text": "Phá án xong!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.bento.title": {
+  "text": "Quán cà phê và bento",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.bento.done_label": {
+  "text": "Lên món!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.ducks.title": {
+  "text": "Vịt và ngỗng",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.ducks.done_label": {
+  "text": "Cạc cạc!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.capybara.title": {
+  "text": "Capybara thảnh thơi",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.capybara.done_label": {
+  "text": "Xong, nghỉ nào",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.axolotl.title": {
+  "text": "Axolotl và ếch con",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.axolotl.done_label": {
+  "text": "Tõm!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.comic.title": {
+  "text": "Truyện tranh pop-art",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.comic.done_label": {
+  "text": "Bùm!",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.minimal.title": {
+  "text": "Tối giản cho tuổi teen",
+  "who": "both",
+  "max": 30,
+  "where": "Theme name in the theme picker list (child's Profile / parent's Settings)"
+ },
+ "theme.minimal.done_label": {
+  "text": "Đã xong",
+  "who": "child",
+  "max": 14,
+  "where": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)"
+ },
+ "theme.neutral.title": {
+  "text": "Mặc định",
+  "who": "parent",
+  "max": 30,
+  "where": "Name of the default adults' theme in the theme list"
+ },
+ "theme.neutral.done_label": {
+  "text": "Duyệt",
+  "who": "parent",
+  "max": 14,
+  "where": "Button text in the default adults' theme"
+ },
+ "core.recurrence_once": {
+  "text": "Một lần",
+  "who": "parent",
+  "max": 24,
+  "where": "Recurrence description in the parent's mission list (describeRecurrence)"
+ },
+ "core.recurrence_daily": {
+  "text": "Hằng ngày",
+  "who": "parent",
+  "max": 24,
+  "where": "Recurrence description: every day (also weekly with all 7 days)"
+ },
+ "core.recurrence_weekly": {
+  "text": "Hằng tuần: {days}",
+  "who": "parent",
+  "where": "Recurrence description: selected weekdays",
+  "vars": [
+   "days"
+  ]
+ },
+ "core.recurrence_every_n_weeks": {
+  "text": "Mỗi {interval} tuần: {days}",
+  "who": "parent",
+  "where": "Recurrence description: every N weeks on selected weekdays",
+  "vars": [
+   "days",
+   "interval"
+  ]
+ },
+ "core.recurrence_monthly_late": {
+  "text": "Hằng tháng: ngày {day} (hoặc ngày cuối tháng)",
+  "who": "parent",
+  "where": "Monthly recurrence description for days 29-31",
+  "vars": [
+   "day"
+  ]
+ },
+ "core.recurrence_monthly": {
+  "text": "Hằng tháng: ngày {day}",
+  "who": "parent",
+  "where": "Monthly recurrence description",
+  "vars": [
+   "day"
+  ]
+ },
+ "album.page_range_one": {
+  "text": "hình dán số {number}",
+  "who": "child",
+  "max": 24,
+  "where": "Header of a page in the opened sticker album when the page holds a single sticker slot",
+  "vars": [
+   "number"
+  ]
+ },
+ "album.page_range": {
+  "text": "hình dán {from}–{to}",
+  "who": "child",
+  "max": 24,
+  "where": "Header of a page in the opened sticker album: the range of sticker slot numbers on that page",
+  "vars": [
+   "from",
+   "to"
+  ]
+ },
+ "lang.title": {
+  "text": "Ngôn ngữ",
+  "who": "both",
+  "max": 20,
+  "where": "Row label and sheet title of the app language picker (parent settings, child profile, welcome screen)"
+ },
+ "lang.hint": {
+  "text": "Mỗi người trong gia đình có thể chọn ngôn ngữ riêng.",
+  "who": "both",
+  "where": "Short explanation under the list of languages in the language picker sheet"
+ },
+ "lang.report_error": {
+  "text": "Báo lỗi bản dịch",
+  "who": "parent",
+  "max": 40,
+  "where": "Link in the parent's settings under the language choice; opens an e-mail to the developers"
+ },
+ "lang.script_title": {
+  "text": "Cách viết",
+  "who": "child",
+  "max": 20,
+  "where": "Heading of the writing-system choice in the child's profile; shown only in Japanese (kana / kanji with furigana / kanji)"
+ }
+}

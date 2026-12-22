@@ -20,14 +20,15 @@ const testEnv = Object.assign(Object.create(env), { EMAIL: fakeEmail }) as typeo
 export interface Res<T = any> {
   status: number;
   body: T;
+  headers: Headers;
 }
 
 export async function call<T = any>(
   method: string,
   path: string,
-  opts: { token?: string; json?: unknown; raw?: BodyInit; contentType?: string; ip?: string } = {},
+  opts: { token?: string; json?: unknown; raw?: BodyInit; contentType?: string; ip?: string; headers?: Record<string, string> } = {},
 ): Promise<Res<T>> {
-  const headers = new Headers();
+  const headers = new Headers(opts.headers);
   if (opts.token) headers.set('Authorization', `Bearer ${opts.token}`);
   if (opts.json !== undefined) headers.set('Content-Type', 'application/json');
   if (opts.contentType) headers.set('Content-Type', opts.contentType);
@@ -44,7 +45,7 @@ export async function call<T = any>(
   } catch {
     /* not JSON */
   }
-  return { status: res.status, body };
+  return { status: res.status, body, headers: res.headers };
 }
 
 let counter = 0;

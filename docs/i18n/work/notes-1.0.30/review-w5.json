@@ -1,0 +1,31 @@
+{
+ "ja": {
+  "n1": {
+   "verdict": "change",
+   "final": "新機能：子どもの「自由帳」が登場！\n• 「マイページ」タブに「自由帳」が加わりました。コレクションのシールを貼ったり（シールはシール帳に残ります）、クレヨン・カラーペン・絵の具で描いたり、スタンプを押したり、文字を入れたりできます。最大50ページです。\n• 「設定」で、自由帳のページを送れるようにできます（最初はオフ）。\n• ベトナム語に対応しました。\n• すでに出しているミッションをもう一度出そうとすると、注意メッセージが表示されます。\n• パスワード入力欄でキーボードの「次へ」を押すと、次の入力欄に移ります。",
+   "reason": "設定 quoted as 「設定」 (card: always in 「」); 「子どもがすでに持っているミッション」 is unnatural, use 「すでに出しているミッション」 as in the app warning"
+  },
+  "n2": {
+   "verdict": "change",
+   "final": "新機能「自由帳」が登場しました！お子さまの「マイページ」タブから開けます。コレクションのシールを貼ったり（シールはシール帳に残ります）、クレヨン・カラーペン・筆・絵の具で描いたり、スタンプを押したり、キーボードで文字を入れたりでき、最大50ページまで使えます。\n「設定」で、お子さまごとに「自由帳のページを送れるようにする」をオンにできます（最初はオフです）。\nベトナム語にも対応しました。また、すでに出しているミッションをもう一度出そうとすると、注意メッセージが表示されるようになりました（ご報告ありがとうございます！）。パスワード入力欄では、キーボードの「次へ」で次の入力欄に移れます。",
+   "reason": "say whose tab (お子さまの「マイページ」); 送れるようにする…送れるようになります was redundant; ミッション wording aligned with app warning (すでに出している)"
+  }
+ },
+ "vi": {
+  "n1": {
+   "verdict": "change",
+   "final": "Mới: sổ dán hình cho con!\n• Khi vào “Cá nhân”, con sẽ thấy “Sổ dán hình”. Trong sổ, con có thể dán hình dán từ bộ sưu tập (hình vẫn còn trong album), vẽ bằng bút sáp, bút lông màu và màu nước, đóng dấu và viết chữ. Tối đa 50 trang.\n• Bạn có thể cho phép con chia sẻ trang trong sổ dán hình (mặc định tắt).\n• Ứng dụng nay đã có tiếng Việt.\n• Khi giao lại nhiệm vụ mà con đã có, bạn sẽ thấy cảnh báo.\n• Phím “Tiếp” trong ô mật khẩu chuyển sang ô tiếp theo.",
+   "reason": "“đóng con dấu” → natural verb “đóng dấu”; colon + bare verb list read loosely, split into a sentence; “đã có” matches the app warning"
+  },
+  "n2": {
+   "verdict": "change",
+   "final": "Mới: sổ dán hình cho con! Khi vào “Cá nhân”, con sẽ thấy “Sổ dán hình”. Trong sổ, con có thể dán hình dán từ bộ sưu tập của mình (hình vẫn còn trong album), vẽ bằng bút sáp, bút lông màu, cọ và màu nước, đóng dấu và gõ chữ – tối đa 50 trang.\nĐể con chia sẻ được trang trong sổ, hãy bật “Cho phép con chia sẻ trang trong sổ dán hình” cho từng con trong “Cài đặt”. Tùy chọn này mặc định đang tắt.\nỨng dụng nay đã có tiếng Việt. Khi giao lại nhiệm vụ mà con đã có, các bạn sẽ thấy cảnh báo (cảm ơn các bạn đã góp ý!). Phím “Tiếp” trong ô mật khẩu giờ sẽ chuyển sang ô tiếp theo.",
+   "reason": "“đóng dấu”; “vẽ bằng cọ vẽ” repetitive; “các bạn bật … ở phần của từng con” and “Mặc định tùy chọn này tắt” sounded translated; run-on last sentence split"
+  },
+  "n3": {
+   "verdict": "ok",
+   "final": "Đã có phiên bản mới {version} của ứng dụng {app_name}",
+   "reason": "renders “Đã có phiên bản mới 1.0.30 của ứng dụng Xong rồi!” – natural, single “!”"
+  }
+ }
+}

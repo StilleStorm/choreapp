@@ -1,0 +1,32 @@
+{
+ "_about": "Release notes for version 1.0.30 (Christmas-time feature update). Two texts per language plus one subject-line fix for Vietnamese. Names of screens, tiles and settings in quotes MUST be the exact strings the app shows in that language (look them up in docs/i18n/translations/<lang>/): tab child_layout.tab_profile, tile child_profile.notebook_title, setting parent_settings.notebook_share_label (it sits in the parent's Settings, in the child's card). The notebook is the child's free sticker book: stickers from the child's collection are placed on pages and are NOT used up (they stay in the album); drawing tools crayons, felt-tips, brush and paints; stamps; typed text; up to 50 pages; several paper types. The new language is Vietnamese; do NOT mention countries. Do not mention Christmas/holidays (the app is sold in Japan and Vietnam too).",
+ "notes.play": {
+  "pl": "Nowość: Notesik dla dzieci!\n• W zakładce „Profil” dziecko ma „Notesik”: nakleja naklejki ze swojej kolekcji (zostają w albumie), rysuje kredkami, flamastrami i farbami, stawia pieczątki i pisze. Do 50 stron.\n• Rodzic może pozwolić dziecku udostępniać strony notesika (domyślnie wyłączone).\n• Nowy język: wietnamski.\n• Ponowne zlecenie zadania ostrzega, gdy dziecko już je ma.\n• Klawisz „Dalej” w polu hasła przechodzi do następnego pola.",
+  "who": "parent",
+  "max": 500,
+  "where": "Google Play, pole „Co nowego” wersji testowej. Zwykły tekst, punkty od „•”, bez formatowania.",
+  "where_en": "Google Play 'What's new' field of a closed-test release. Plain text, first line a headline, then lines starting with a bullet, no formatting. Hard limit 500 characters. Readers are parents who test the app. Polish is ~410 characters; longer languages must stay under 500 (shorten the tool list before anything else)."
+ },
+ "notes.email": {
+  "pl": "Nowość: Notesik dla dzieci! Dziecko znajdzie go w zakładce „Profil”. Nakleja w nim naklejki ze swojej kolekcji (w albumie zostają), rysuje kredkami, flamastrami, pędzlem i farbami, stawia pieczątki i pisze z klawiatury – nawet na 50 stronach.\nUdostępnianie stron notesika włączacie w Ustawieniach, na karcie dziecka; domyślnie jest wyłączone.\nAplikacja mówi też po wietnamsku. Przy ponownym zlecaniu zadania zobaczycie ostrzeżenie, jeśli dziecko już je ma (dziękujemy za zgłoszenie!), a klawisz „Dalej” w polu hasła przechodzi do następnego pola.",
+  "who": "parent",
+  "max": 650,
+  "where": "E-mail do testerów, akapit „co nowego” między powitaniem a linkami. Zwracamy się do testerów (rodziców) w liczbie mnogiej, ciepło.",
+  "where_en": "E-mail to testers, the 'what's new' paragraph between the greeting and the links. Addressed to the testers (parents), warm tone; three short paragraphs."
+ },
+ "tester_email.subject": {
+  "pl": "Nowa wersja Zadań ({version}) już czeka!",
+  "pl_suggested": "Nowa wersja aplikacji {app_name} ({version}) już czeka!",
+  "vars": {
+   "version": "numer wersji, np. 1.0.30",
+   "app_name": "nazwa aplikacji w danym języku"
+  },
+  "who": "public",
+  "max": 80,
+  "only": [
+   "vi"
+  ],
+  "where": "E-mail do testerów – temat wiadomości. TYLKO wietnamski: obecny tekst „Đã có phiên bản mới của ứng dụng {app_name} ({version})!” daje dwa wykrzykniki, bo nazwa aplikacji to „Xong rồi!”. Przepisz tak, żeby po wstawieniu nazwy nie było podwójnego „!” ani „!” tuż przed nawiasem.",
+  "where_en": "Tester e-mail subject line. VIETNAMESE ONLY: the current text 'Đã có phiên bản mới của ứng dụng {app_name} ({version})!' renders as '…ứng dụng Xong rồi! (1.0.30)!' because the app name itself ends with '!'. Rewrite so the rendered subject has no double '!' and reads naturally."
+ }
+}

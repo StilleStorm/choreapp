@@ -184,7 +184,21 @@
    "やること（jako termin）",
    "クエスト"
   ],
-  "note_ja": "główny termin, identyczny we wszystkich trybach (katakana, brak kanji); wykonanie: 「クリア」 (dziecko: 「ミッション クリア！」), rodzic w statusach także 「完了」; licznik: {count}個 / kana {count}こ (rodzic może 「{count}件」); おてつだい tylko opisowo w sklepie – patrz karta"
+  "note_ja": "główny termin, identyczny we wszystkich trybach (katakana, brak kanji); wykonanie: 「クリア」 (dziecko: 「ミッション クリア！」), rodzic w statusach także 「完了」; licznik: {count}個 / kana {count}こ (rodzic może 「{count}件」); おてつだい tylko opisowo w sklepie – patrz karta",
+  "vi": "nhiệm vụ",
+  "vi_avoid": [
+   "việc nhà",
+   "việc vặt",
+   "công việc (jako termin)",
+   "nghĩa vụ",
+   "bổn phận",
+   "trách nhiệm (jako termin)",
+   "bài tập về nhà",
+   "task",
+   "thử thách (jako termin)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "główny termin; „hoàn thành / làm xong nhiệm vụ”, „Thêm nhiệm vụ”; liczba bez „các”: „3 nhiệm vụ”; dzieci znają z gier („nhiệm vụ hằng ngày”); nigdy „việc nhà” – także w sklepie"
  },
  "mission": {
   "pl": "misja",
@@ -255,7 +269,15 @@
    "課題",
    "クエスト（jako termin）"
   ],
-  "note_ja": "identyczne z task (jak it); ton zabawy daje kontekst: 「ミッション クリア！」, 「新しいミッション」/ kana 「あたらしい ミッション」"
+  "note_ja": "identyczne z task (jak it); ton zabawy daje kontekst: 「ミッション クリア！」, 「新しいミッション」/ kana 「あたらしい ミッション」",
+  "vi": "nhiệm vụ",
+  "vi_avoid": [
+   "sứ mệnh",
+   "sứ mạng",
+   "quest"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "identyczne z task; „sứ mệnh” = misja w sensie wzniosłym (misja firmy) – brzmi patetycznie; ton zabawy daje kontekst: „Nhiệm vụ mới!”"
  },
  "done_button": {
   "pl": "Zrobiłem! / Zrobiłam!",
@@ -402,7 +424,19 @@
    "ぼく できた",
    "わたし できた"
   ],
-  "note_ja": "okrzyk dziecka na dużym przycisku: „udało się, zrobiłem/am to sam/a”; bez płci, bez kanji (pole kana zbędne); W=4,0 (max 12 → ≤6); w motywach z max 14 dopuszczalne 「できたよ！」; cytowane jako 「できた！」をおしてね; od 19.12.2026 nie jest już nazwą aplikacji (nazwa: 「がんばりシール」)"
+  "note_ja": "okrzyk dziecka na dużym przycisku: „udało się, zrobiłem/am to sam/a”; bez płci, bez kanji (pole kana zbędne); W=4,0 (max 12 → ≤6); w motywach z max 14 dopuszczalne 「できたよ！」; cytowane jako 「できた！」をおしてね; od 19.12.2026 nie jest już nazwą aplikacji (nazwa: 「がんばりシール」)",
+  "vi": "Xong rồi!",
+  "vi_avoid": [
+   "Hoàn thành",
+   "Đã hoàn thành",
+   "Hoàn tất",
+   "Xong",
+   "Con làm xong rồi!",
+   "Tôi đã làm xong",
+   "Mình làm xong rồi! (za długie)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "okrzyk dziecka „gotowe, zrobione!”; bez zaimka i płci (done_label.m = done_label.f); 9 znaków (max 14); cytowany: bấm “Xong rồi!”; propozycja nazwy aplikacji (names-proposal.md)"
  },
  "approve": {
   "pl": "zatwierdzić",
@@ -536,7 +570,17 @@
    "受け付ける（= pass_late）",
    "認証"
   ],
-  "note_ja": "tylko rodzic (承/認 = 6. klasa, brzmi urzędowo dla dziecka): przycisk 「承認する」/「承認」, stan 「承認済み」, toast 「承認しました」; dziecko widzi 「OK！」/「OKが出たよ！」 (kana 「OKが でたよ！」); CELOWO inne niż pass_late"
+  "note_ja": "tylko rodzic (承/認 = 6. klasa, brzmi urzędowo dla dziecka): przycisk 「承認する」/「承認」, stan 「承認済み」, toast 「承認しました」; dziecko widzi 「OK！」/「OKが出たよ！」 (kana 「OKが でたよ！」); CELOWO inne niż pass_late",
+  "vi": "duyệt",
+  "vi_avoid": [
+   "phê duyệt",
+   "chấp nhận (= pass_late)",
+   "xác nhận (jako termin)",
+   "thông qua",
+   "đồng ý (jako przycisk)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "przycisk rodzica „Duyệt”, stan i toast „Đã duyệt”; dziecko: „Bố mẹ duyệt rồi!” („duyệt” potocznie: „Mẹ duyệt!”); CELOWO inne niż pass_late"
  },
  "reject": {
   "pl": "odrzucić / do poprawki",
@@ -676,7 +720,18 @@
    "やり直させる",
    "やりなおしさせる"
   ],
-  "note_ja": "łagodnie, bez karania: przycisk rodzica 「やり直し」, stan 「やり直し」, wysyłka 「やり直しにする」; dziecko: text 「もう一回やってみよう！」 / kana 「もう いっかい やって みよう！」"
+  "note_ja": "łagodnie, bez karania: przycisk rodzica 「やり直し」, stan 「やり直し」, wysyłka 「やり直しにする」; dziecko: text 「もう一回やってみよう！」 / kana 「もう いっかい やって みよう！」",
+  "vi": "làm lại",
+  "vi_avoid": [
+   "từ chối",
+   "bác bỏ",
+   "không đạt",
+   "không duyệt",
+   "loại",
+   "trả về"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "łagodnie, bez karania: przycisk rodzica „Cho làm lại”, nagłówek i stan „Cần làm lại”; dziecko: „Thử lại nhé!”"
  },
  "points": {
   "pl": "punkty",
@@ -816,7 +871,18 @@
    "pts",
    "P（samo）"
   ],
-  "note_ja": "licznik wbudowany: {count}ポイント; ciasne chipy/ceny: 「{points}pt」 (półszerokie, bez kropki i spacji, jak 楽天ポイント); czasownik 「ためる」 (nie 集める), 「ゲット」 w tekstach dziecka; to nie są prawdziwe pieniądze"
+  "note_ja": "licznik wbudowany: {count}ポイント; ciasne chipy/ceny: 「{points}pt」 (półszerokie, bez kropki i spacji, jak 楽天ポイント); czasownik 「ためる」 (nie 集める), 「ゲット」 w tekstach dziecka; to nie są prawdziwe pieniądze",
+  "vi": "điểm",
+  "vi_avoid": [
+   "điểm số (= oceny szkolne)",
+   "xu",
+   "tiền",
+   "coin",
+   "đ (= đồng)",
+   "pts"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "„{count} điểm” (bez skrótu; cena „{points} điểm” mieści się w max 8); czasowniki: „tích điểm”, „được +20 điểm”, „đổi điểm”; nie „thu thập điểm”; to nie pieniądze"
  },
  "sticker": {
   "pl": "naklejka",
@@ -962,7 +1028,17 @@
    "ワッペン",
    "カード"
   ],
-  "note_ja": "jak japońska シール帳 kultura dzieci; licznik: {count}枚 / kana {count}まい (枚 = 6. klasa – OK w wariancie 漢字); 「シールを集める」 OK; NIE myl z シールド (dlatego shield = たて)"
+  "note_ja": "jak japońska シール帳 kultura dzieci; licznik: {count}枚 / kana {count}まい (枚 = 6. klasa – OK w wariancie 漢字); 「シールを集める」 OK; NIE myl z シールド (dlatego shield = たて)",
+  "vi": "hình dán",
+  "vi_avoid": [
+   "nhãn dán (= etykieta)",
+   "tem",
+   "decal",
+   "miếng dán",
+   "sticker (w UI)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "rodzime słowo dzieci („bộ hình dán”, „sưu tầm hình dán”); „3 hình dán” bez klasyfikatora; „sticker” wolno raz w opisie sklepu jako słowo wyszukiwane („hình dán (sticker)”) – pilot, do decyzji redaktora"
  },
  "album": {
   "pl": "album",
@@ -1073,7 +1149,16 @@
    "台紙",
    "コレクションブック"
   ],
-  "note_ja": "książka na naklejki (シール帳 – popularne słowo dzieci); 帳 = 3. klasa; nazwy albumów z katalogu: 『…』 w zdaniu, sama nazwa bez cudzysłowu; licznik 冊 rzadko potrzebny (lepiej przebudować)"
+  "note_ja": "książka na naklejki (シール帳 – popularne słowo dzieci); 帳 = 3. klasa; nazwy albumów z katalogu: 『…』 w zdaniu, sama nazwa bez cudzysłowu; licznik 冊 rzadko potrzebny (lepiej przebudować)",
+  "vi": "album",
+  "vi_avoid": [
+   "an-bum",
+   "sổ",
+   "tập",
+   "bộ sưu tập (= collection)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "album na hình dán: „album hình dán”; nazwy albumów z katalogu w zdaniu w “”"
  },
  "pack": {
   "pl": "paczka / booster",
@@ -1220,7 +1305,18 @@
    "福袋",
    "袋"
   ],
-  "note_ja": "paczka losowych naklejek jak パック kart kolekcjonerskich; pełniej 「シールパック」; 「パックを あける！」 (text: 「パックをあける！」 / 「パックを開ける」 rodzic); nagroda za serię, nigdy za pieniądze; licznik {count}個 / {count}こ; NIGDY ガチャ (skojarzenie z płatnym losowaniem)"
+  "note_ja": "paczka losowych naklejek jak パック kart kolekcjonerskich; pełniej 「シールパック」; 「パックを あける！」 (text: 「パックをあける！」 / 「パックを開ける」 rodzic); nagroda za serię, nigdy za pieniądze; licznik {count}個 / {count}こ; NIGDY ガチャ (skojarzenie z płatnym losowaniem)",
+  "vi": "gói hình dán",
+  "vi_avoid": [
+   "túi mù",
+   "hộp mù",
+   "gacha",
+   "booster",
+   "quay thưởng",
+   "hộp quà bí ẩn"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "krótko „gói” („Mở gói nào!”, „2 gói”); nagroda za serię, nigdy za pieniądze; „túi mù/hộp mù” (blind box) kojarzy się z płatnym losowaniem – nigdy"
  },
  "piggy_bank": {
   "pl": "skarbonka",
@@ -1353,7 +1449,17 @@
    "金庫",
    "バンク"
   ],
-  "note_ja": "oszczędzanie punktów na cel (wszystkie kanji z 教育漢字: 貯5, 金1, 箱3); rozbicie na końcu: 「貯金箱をわる」 / kana 「ちょきんばこを わる」 (割る = 6. klasa, ale czasownik prościej kaną: 「わる」 w obu wariantach); 「ポイントを入れる」/「出す」"
+  "note_ja": "oszczędzanie punktów na cel (wszystkie kanji z 教育漢字: 貯5, 金1, 箱3); rozbicie na końcu: 「貯金箱をわる」 / kana 「ちょきんばこを わる」 (割る = 6. klasa, ale czasownik prościej kaną: 「わる」 w obu wariantach); 「ポイントを入れる」/「出す」",
+  "vi": "heo đất",
+  "vi_avoid": [
+   "lợn đất (nie mieszać)",
+   "ống heo",
+   "két sắt",
+   "ngân hàng",
+   "quỹ"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "tradycyjna wietnamska skarbonka, którą się rozbija: koniec = „đập heo đất”; „bỏ điểm vào heo đất”, „lấy điểm ra”; cel = „mục tiêu”"
  },
  "reward": {
   "pl": "nagroda",
@@ -1491,7 +1597,18 @@
    "景品",
    "プレゼント（jako termin）"
   ],
-  "note_ja": "zawsze kaną – także u rodzica (褒 poza 教育漢字 i sztywne w kanji); nagroda ustalona przez rodzinę, „kupowana” za punkty: 「ごほうびと交換」/ kana 「ごほうびと こうかん」; licznik {count}個 / {count}こ"
+  "note_ja": "zawsze kaną – także u rodzica (褒 poza 教育漢字 i sztywne w kanji); nagroda ustalona przez rodzinę, „kupowana” za punkty: 「ごほうびと交換」/ kana 「ごほうびと こうかん」; licznik {count}個 / {count}こ",
+  "vi": "phần thưởng",
+  "vi_avoid": [
+   "tiền thưởng",
+   "tiền công",
+   "thù lao",
+   "giải thưởng",
+   "quà tặng (jako termin)",
+   "reward"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "nagroda ustalona przez rodzinę, za punkty: „đổi điểm lấy phần thưởng”; „quà” tylko w luźnym zdaniu dziecka, nie jako termin; zakładka rodzica „Phần thưởng” (11 > max 10 – prośba o max, zapas „Thưởng”)"
  },
  "shop": {
   "pl": "sklep / sklepik",
@@ -1635,7 +1752,17 @@
    "マーケット",
    "購入（w tekstach dziecka）"
   ],
-  "note_ja": "wymiana punktów na nagrody i naklejki, bez prawdziwych pieniędzy; zakładka 「ショップ」 (W=4); czasownik dla dziecka 「交換する」/「こうかんする」 albo 「ゲット」, nie 「買う」 tam, gdzie mogłoby sugerować pieniądze (w sklepie Google: „ポイントで交換、お金は使いません”)"
+  "note_ja": "wymiana punktów na nagrody i naklejki, bez prawdziwych pieniędzy; zakładka 「ショップ」 (W=4); czasownik dla dziecka 「交換する」/「こうかんする」 albo 「ゲット」, nie 「買う」 tam, gdzie mogłoby sugerować pieniądze (w sklepie Google: „ポイントで交換、お金は使いません”)",
+  "vi": "cửa hàng",
+  "vi_avoid": [
+   "chợ",
+   "siêu thị",
+   "tiệm (regionalne)",
+   "store",
+   "mua (gdy sugeruje pieniądze)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "zakładka „Cửa hàng” (8); czasownik „đổi” („Đổi ngay!”, „đổi {cost} điểm”), nie „mua”; w sklepie Google: „đổi bằng điểm, không dùng tiền”"
  },
  "streak": {
   "pl": "seria",
@@ -1768,7 +1895,17 @@
    "繰り返し（= schedule）",
    "シリーズ"
   ],
-  "note_ja": "dni z rzędu, jak Duolingo JP: pełnie 「連続記録」, krótko 「{count}日連続」 (kana 「{count}日 れんぞく」 – 日 zostaje kanji po liczbie); 連4, 続4, 記2, 録4; NIGDY dla schedule"
+  "note_ja": "dni z rzędu, jak Duolingo JP: pełnie 「連続記録」, krótko 「{count}日連続」 (kana 「{count}日 れんぞく」 – 日 zostaje kanji po liczbie); 連4, 続4, 記2, 録4; NIGDY dla schedule",
+  "vi": "chuỗi ngày",
+  "vi_avoid": [
+   "streak",
+   "lặp lại (= schedule)",
+   "combo",
+   "liên hoàn",
+   "series"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "jak Duolingo vi („chuỗi”); krótko „{count} ngày liên tiếp”; NIGDY dla schedule"
  },
  "bonus": {
   "pl": "bonus / premia",
@@ -1883,7 +2020,16 @@
    "おまけ（jako termin）",
    "プレミアム"
   ],
-  "note_ja": "「ボーナス +{points}ポイント」; rodzic: 「ボーナスを あげる」 → text 「ボーナスをあげる」"
+  "note_ja": "「ボーナス +{points}ポイント」; rodzic: 「ボーナスを あげる」 → text 「ボーナスをあげる」",
+  "vi": "thưởng thêm",
+  "vi_avoid": [
+   "tiền thưởng",
+   "hoa hồng",
+   "khuyến mãi",
+   "bonus (w tekstach dziecka)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "„Thưởng thêm +{points} điểm”; rodzic: „tặng thưởng thêm”"
  },
  "theme": {
   "pl": "motyw",
@@ -2012,7 +2158,17 @@
    "デザイン（jako termin）",
    "モチーフ"
   ],
-  "note_ja": "wygląd aplikacji, jak Android JP 「テーマ」; 「25種類のテーマ」 (rodzic) / dziecko 「テーマを えらぼう」"
+  "note_ja": "wygląd aplikacji, jak Android JP 「テーマ」; 「25種類のテーマ」 (rodzic) / dziecko 「テーマを えらぼう」",
+  "vi": "giao diện",
+  "vi_avoid": [
+   "theme",
+   "skin",
+   "chủ đề (= temat)",
+   "hình nền (= tapeta)",
+   "mô-típ"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "wygląd aplikacji: „25 giao diện”, „Chọn giao diện”, „Đổi giao diện”"
  },
  "avatar": {
   "pl": "awatar",
@@ -2119,7 +2275,15 @@
    "アイコン（= ikona zadania）",
    "プロフィール画像"
   ],
-  "note_ja": "licznik {count}個 / {count}こ; 「アバターを かえる」"
+  "note_ja": "licznik {count}個 / {count}こ; 「アバターを かえる」",
+  "vi": "avatar",
+  "vi_avoid": [
+   "hình đại diện (o kolekcji)",
+   "nhân vật (jako termin)",
+   "biểu tượng (= ikona)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "zapożyczenie używane przez dzieci i gry („đổi avatar”, „3 avatar”); zdjęcie profilowe rodzica, jeśli kiedyś: „ảnh đại diện”"
  },
  "frame": {
   "pl": "ramka",
@@ -2239,7 +2403,15 @@
    "額縁",
    "ふち"
   ],
-  "note_ja": "ozdobna ramka wokół awatara (枠 poza 教育漢字 → フレーム); nazwy w katalogu z prefiksem 「フレーム：…」 (dwukropek pełnej szerokości)"
+  "note_ja": "ozdobna ramka wokół awatara (枠 poza 教育漢字 → フレーム); nazwy w katalogu z prefiksem 「フレーム：…」 (dwukropek pełnej szerokości)",
+  "vi": "khung",
+  "vi_avoid": [
+   "viền",
+   "khung ảnh (= ramka na zdjęcie)",
+   "frame"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "ozdobna ramka wokół awatara: „khung avatar”; nazwy w katalogu z prefiksem „Khung: …”"
  },
  "rarity_common": {
   "pl": "zwykła",
@@ -2362,7 +2534,16 @@
    "コモン",
    "N（samo）"
   ],
-  "note_ja": "konwencja japońskich gier: ノーマル／レア／レジェンド; bez kanji (普 poza 教育漢字), bez rodzaju; chip i cena tak samo"
+  "note_ja": "konwencja japońskich gier: ノーマル／レア／レジェンド; bez kanji (普 poza 教育漢字), bez rodzaju; chip i cena tak samo",
+  "vi": "Thường",
+  "vi_avoid": [
+   "Phổ biến",
+   "Phổ thông",
+   "Common",
+   "Bình thường (w chipie)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "konwencja gier VN: Thường / Hiếm / Huyền thoại; wielka litera tylko na chipie"
  },
  "rarity_rare": {
   "pl": "rzadka",
@@ -2469,7 +2650,15 @@
    "R（samo）",
    "スーパーレア（chyba że osobna kategoria）"
   ],
-  "note_ja": "「レア」 W=2; 「レアシール」 bez spacji"
+  "note_ja": "「レア」 W=2; 「レアシール」 bez spacji",
+  "vi": "Hiếm",
+  "vi_avoid": [
+   "Quý hiếm (chyba że osobna kategoria)",
+   "Rare",
+   "Hiếm có"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "„hình dán hiếm” w zdaniu małą literą"
  },
  "rarity_legendary": {
   "pl": "legendarna",
@@ -2572,7 +2761,15 @@
    "LR",
    "SSR"
   ],
-  "note_ja": "「レジェンド」 W=5 – sprawdzić max chipów (max 12 → ≤6 ✓); bez 伝説 (説 OK w 教育漢字, ale gry używają レジェンド)"
+  "note_ja": "「レジェンド」 W=5 – sprawdzić max chipów (max 12 → ≤6 ✓); bez 伝説 (説 OK w 教育漢字, ale gry używają レジェンド)",
+  "vi": "Huyền thoại",
+  "vi_avoid": [
+   "Truyền thuyết",
+   "Legend",
+   "Siêu hiếm"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "11 znaków – sprawdzić max chipów; jak w grach (Liên Quân: „Huyền thoại”)"
  },
  "family": {
   "pl": "rodzina",
@@ -2676,7 +2873,16 @@
    "一家",
    "世帯（poza tekstami prawnymi）"
   ],
-  "note_ja": "家2, 族3; 「家族の名前」 (nazwa rodziny), 「家族：{family_name}」 – nie doklejać 家 do zmiennej; w sklepie 「家族で」"
+  "note_ja": "家2, 族3; 「家族の名前」 (nazwa rodziny), 「家族：{family_name}」 – nie doklejać 家 do zmiennej; w sklepie 「家族で」",
+  "vi": "gia đình",
+  "vi_avoid": [
+   "hộ gia đình (= gospodarstwo domowe, urzędowe)",
+   "họ (= nazwisko/ród)",
+   "family",
+   "nhà (= home)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "„Tạo gia đình mới”, „Gia đình: {family_name}”; nazwa rodziny = „tên gia đình” (nazwisko = „họ”)"
  },
  "home": {
   "pl": "dom",
@@ -2803,7 +3009,16 @@
    "世帯",
    "住所"
   ],
-  "note_ja": "dziecko może należeć do kilku domów: 「ママのおうち／パパのおうち」 (kana 「ママの おうち」); ciepłe 「おうち」 we wszystkich trybach dziecka i w etykietach rodzica związanych z domami; w zdaniach rodzica dopuszczalne 「家」 (いえ): 「2つの家で暮らす家族」"
+  "note_ja": "dziecko może należeć do kilku domów: 「ママのおうち／パパのおうち」 (kana 「ママの おうち」); ciepłe 「おうち」 we wszystkich trybach dziecka i w etykietach rodzica związanych z domami; w zdaniach rodzica dopuszczalne 「家」 (いえ): 「2つの家で暮らす家族」",
+  "vi": "nhà",
+  "vi_avoid": [
+   "hộ",
+   "căn hộ",
+   "địa chỉ",
+   "gia đình (= family)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "dziecko może należeć do kilku domów: „nhà mẹ / nhà bố”, „Thêm nhà khác”; w sklepie „sống ở hai nhà”"
  },
  "parent": {
   "pl": "rodzic",
@@ -2926,7 +3141,17 @@
    "父母",
    "お母さん（jako ogólny termin）"
   ],
-  "note_ja": "rodzic/prawo: 保護者 (prawnie 法定代理人 – tylko w polityce); DO DZIECKA: 「おうちの人」 (kana 「おうちの ひと」) albo 「ママかパパ」 – standard japońskich materiałów szkolnych, bez płci i roli; przycisk dziecka „Mam kod od rodzica”: 「おうちの人のコード」 (propozycja)"
+  "note_ja": "rodzic/prawo: 保護者 (prawnie 法定代理人 – tylko w polityce); DO DZIECKA: 「おうちの人」 (kana 「おうちの ひと」) albo 「ママかパパ」 – standard japońskich materiałów szkolnych, bez płci i roli; przycisk dziecka „Mam kod od rodzica”: 「おうちの人のコード」 (propozycja)",
+  "vi": "phụ huynh",
+  "vi_avoid": [
+   "cha mẹ (poza tekstami prawnymi)",
+   "ba mẹ (nie mieszać)",
+   "má",
+   "người giám hộ (poza prawem i sekcją dorosłych)",
+   "mẹ (jako ogólny termin)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "rola w tekstach rodzica: „phụ huynh”, „Phụ huynh thứ hai?”; DO DZIECKA: „bố mẹ” (konkretnie „mẹ”, „bố”), ogólnie o dorosłych „người lớn”; prawo: „cha, mẹ hoặc người giám hộ”, „người đại diện theo pháp luật”"
  },
  "adult": {
   "pl": "dorosły",
@@ -3043,7 +3268,15 @@
    "アダルト",
    "おとなの方"
   ],
-  "note_ja": "dorosły członek rodziny (nie tylko rodzic); dziecko: text 「大人」 (大1, 人1; czytanie おとな – jednoznaczne) / kana 「おとな」, często lepiej 「おうちの人」; rodzic: 「保護者やほかの大人」"
+  "note_ja": "dorosły członek rodziny (nie tylko rodzic); dziecko: text 「大人」 (大1, 人1; czytanie おとな – jednoznaczne) / kana 「おとな」, często lepiej 「おうちの人」; rodzic: 「保護者やほかの大人」",
+  "vi": "người lớn",
+  "vi_avoid": [
+   "người trưởng thành",
+   "thành niên",
+   "người lớn tuổi (= starszy)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "dorosły członek rodziny (nie tylko rodzic); do dziecka często lepiej niż „bố mẹ”: „Nhờ người lớn giúp nhé”"
  },
  "child": {
   "pl": "dziecko",
@@ -3187,7 +3420,18 @@
    "お子さま（tylko public/mail: dopuszczalne grzecznie）",
    "児童"
   ],
-  "note_ja": "pisownia 子ども (jak こども家庭庁, materiały szkolne); w polityce prywatności i mailach do rodzica grzecznie 「お子さま」; licznik {count}人 (kanji zostaje też w kana)"
+  "note_ja": "pisownia 子ども (jak こども家庭庁, materiały szkolne); w polityce prywatności i mailach do rodzica grzecznie 「お子さま」; licznik {count}人 (kanji zostaje też w kana)",
+  "vi": "con",
+  "vi_avoid": [
+   "trẻ con (lekceważące)",
+   "nhóc",
+   "cháu",
+   "đứa trẻ",
+   "em (jako zwrot)",
+   "bé (w UI)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "u rodzica: „con”, „con bạn”, „Thêm con”, zakładka „Các con”; prawo i public: „trẻ em” (do 16 lat – Luật Trẻ em); sklep: „trẻ”, „bé” dopuszczalne; rodzeństwo: „anh chị em”"
  },
  "today": {
   "pl": "Dziś",
@@ -3299,7 +3543,15 @@
    "こんにち",
    "トゥデイ"
   ],
-  "note_ja": "zakładka/ekran 「今日」 (W=2), kana 「きょう」 (W=3); 今2, 日1; czytanie zawsze きょう"
+  "note_ja": "zakładka/ekran 「今日」 (W=2), kana 「きょう」 (W=3); 今2, 日1; czytanie zawsze きょう",
+  "vi": "Hôm nay",
+  "vi_avoid": [
+   "Ngày hôm nay (w zakładce)",
+   "Bữa nay (regionalne)",
+   "Today"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "zakładka/ekran „Hôm nay”; w zdaniu małą: „nhiệm vụ hôm nay”"
  },
  "invite_code": {
   "pl": "kod",
@@ -3422,7 +3674,16 @@
    "招待状",
    "キー"
   ],
-  "note_ja": "jednorazowy kod: 「6けたのコード」 (dziecko; 桁 poza 教育漢字), 「6桁のコード」 (rodzic), 「QRコード」; przycisk dziecka 「おうちの人のコード」"
+  "note_ja": "jednorazowy kod: 「6けたのコード」 (dziecko; 桁 poza 教育漢字), 「6桁のコード」 (rodzic), 「QRコード」; przycisk dziecka 「おうちの人のコード」",
+  "vi": "mã",
+  "vi_avoid": [
+   "mật khẩu",
+   "mã PIN",
+   "code",
+   "mã mời (w tekstach dziecka)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "jednorazowy kod: „mã 6 số”, „mã QR”, „Nhập mã”; przycisk dziecka „Có mã của bố mẹ”"
  },
  "device": {
   "pl": "urządzenie",
@@ -3552,7 +3813,16 @@
    "端末（jako termin; dopuszczalne w tekstach prawnych）",
    "ガジェット"
   ],
-  "note_ja": "jak Google JP 「デバイス」; dziecko: konkretnie 「スマホ」/「タブレット」 (np. 「このスマホ」); licznik {count}台 (rodzic)"
+  "note_ja": "jak Google JP 「デバイス」; dziecko: konkretnie 「スマホ」/「タブレット」 (np. 「このスマホ」); licznik {count}台 (rodzic)",
+  "vi": "thiết bị",
+  "vi_avoid": [
+   "máy móc",
+   "dụng cụ",
+   "đồ dùng",
+   "device"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "jak Google vi; dziecko: konkretnie „điện thoại”, „máy tính bảng” („điện thoại này”); „{count} thiết bị”"
  },
  "profile": {
   "pl": "profil",
@@ -3632,7 +3902,15 @@
    "プロファイル",
    "個人ページ"
   ],
-  "note_ja": "「プロフィール」 W=6 – w zakładkach dziecka (max 10 → ≤5) użyć 「マイページ」; w nagłówkach i tekstach 「プロフィール」"
+  "note_ja": "「プロフィール」 W=6 – w zakładkach dziecka (max 10 → ≤5) użyć 「マイページ」; w nagłówkach i tekstach 「プロフィール」",
+  "vi": "hồ sơ",
+  "vi_avoid": [
+   "profile",
+   "lý lịch",
+   "tiểu sử"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "„Hồ sơ của con” (rodzic); zakładka dziecka „Cá nhân” (jak w aplikacjach VN)"
  },
  "collection": {
   "pl": "kolekcja",
@@ -3727,7 +4005,15 @@
    "しゅうしゅう",
    "アーカイブ"
   ],
-  "note_ja": "「シールの コレクション」 (kana) / 「シールのコレクション」; postęp 「{owned}／{total}」"
+  "note_ja": "「シールの コレクション」 (kana) / 「シールのコレクション」; postęp 「{owned}／{total}」",
+  "vi": "bộ sưu tập",
+  "vi_avoid": [
+   "thu thập (= zbieranie danych)",
+   "kho",
+   "collection"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "„bộ sưu tập hình dán”; czasownik „sưu tầm”; postęp „{owned}/{total}”"
  },
  "pass_late": {
   "pl": "zaliczyć / Zalicz",
@@ -3864,7 +4150,16 @@
    "合格",
    "許す"
   ],
-  "note_ja": "przyjęcie zgłoszenia po terminie – CELOWO inne niż approve: przycisk 「受け付ける」 (W=5, max 10 ✓), 「{points}ptで受け付ける」, stan 「受付済み」; tylko rodzic; dziecko widzi 「OK！」 / 「おくれても OK！」"
+  "note_ja": "przyjęcie zgłoszenia po terminie – CELOWO inne niż approve: przycisk 「受け付ける」 (W=5, max 10 ✓), 「{points}ptで受け付ける」, stan 「受付済み」; tylko rodzic; dziecko widzi 「OK！」 / 「おくれても OK！」",
+  "vi": "chấp nhận",
+  "vi_avoid": [
+   "duyệt (= approve)",
+   "cho qua",
+   "đạt",
+   "OK (u rodzica)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "przyjęcie zgłoszenia po terminie – CELOWO inne niż approve: przycisk „Chấp nhận” (9, max 10), stan „Đã chấp nhận”; tylko rodzic; dziecko widzi „Bố mẹ duyệt rồi!” albo „Trễ một chút nhưng vẫn được!” (do przeglądu)"
  },
  "template_list": {
   "pl": "menu (lista szablonów misji)",
@@ -3994,7 +4289,16 @@
    "カタログ",
    "リスト"
   ],
-  "note_ja": "zakładka rodzica z szablonami (W=5); pojedynczy szablon 「テンプレート」; 「テンプレートから追加」"
+  "note_ja": "zakładka rodzica z szablonami (W=5); pojedynczy szablon 「テンプレート」; 「テンプレートから追加」",
+  "vi": "Nhiệm vụ",
+  "vi_avoid": [
+   "menu",
+   "thực đơn",
+   "danh mục",
+   "danh sách mẫu (jako zakładka)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "zakładka rodzica z szablonami „Nhiệm vụ”; pojedynczy szablon „mẫu” / „mẫu nhiệm vụ”; „Thêm từ mẫu”"
  },
  "schedule": {
   "pl": "seria (powtarzanie zadania)",
@@ -4127,7 +4431,16 @@
    "シリーズ",
    "定期便"
   ],
-  "note_ja": "cykliczne przypisanie misji; rodzic: 「繰り返し」 (常用), 「毎週月曜に繰り返す」, 「繰り返しをやめる」; dziecko wariant 漢字: 「くり返し」 (繰 poza 教育漢字 – utrwalony zapis mieszany), kana 「くりかえし」; NIGDY streak"
+  "note_ja": "cykliczne przypisanie misji; rodzic: 「繰り返し」 (常用), 「毎週月曜に繰り返す」, 「繰り返しをやめる」; dziecko wariant 漢字: 「くり返し」 (繰 poza 教育漢字 – utrwalony zapis mieszany), kana 「くりかえし」; NIGDY streak",
+  "vi": "lặp lại",
+  "vi_avoid": [
+   "chuỗi (= streak)",
+   "lịch trình (jako termin)",
+   "series",
+   "định kỳ (w tekstach dziecka)"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "cykliczne przypisanie misji: „Lặp lại mỗi thứ Hai”, „Dừng lặp lại”, „Đang lặp lại”; NIGDY streak"
  },
  "shield": {
   "pl": "tarcza",
@@ -4239,7 +4552,16 @@
    "ガード",
    "まもり"
   ],
-  "note_ja": "chroni serię: 「たてが連続記録を守ったよ！」 / kana 「たてが れんぞく きろくを まもったよ！」; dziecko zawsze kaną (盾 poza 教育漢字); rodzic: 「盾」 dopuszczalne, ale spójniej też 「たて」"
+  "note_ja": "chroni serię: 「たてが連続記録を守ったよ！」 / kana 「たてが れんぞく きろくを まもったよ！」; dziecko zawsze kaną (盾 poza 教育漢字); rodzic: 「盾」 dopuszczalne, ale spójniej też 「たて」",
+  "vi": "khiên",
+  "vi_avoid": [
+   "lá chắn",
+   "giáp",
+   "bảo hiểm",
+   "shield"
+  ],
+  "vi_status": "pilot",
+  "note_vi": "chroni serię: „Khiên đã giữ được chuỗi ngày!”; słowo z gier, nie myli się z niczym"
  },
  "_forbidden": {
   "en": [
@@ -4516,6 +4838,108 @@
    "あなた",
    "貴方",
    "シールド"
+  ],
+  "vi": [
+   "(?i)việc nhà",
+   "(?i)việc vặt",
+   "(?i)bổn phận",
+   "(?i)nghĩa vụ(?! pháp lý)(?! theo (?:quy định|pháp luật))",
+   "(?i)bài tập về nhà",
+   "(?i)giúp việc",
+   "(?i)lao động",
+   "(?i)tiền công",
+   "(?i)trả công",
+   "(?i)(?<!\\{)\\btask\\b(?!\\})",
+   "(?i)(?<!\\{)\\bstreak\\b(?!\\})",
+   "(?i)gacha",
+   "(?i)(?<!\\{)\\bbooster\\b(?!\\})",
+   "(?i)(?<!\\{)\\breward\\b(?!\\})",
+   "(?i)nhãn dán",
+   "(?i)túi mù",
+   "(?i)hộp mù",
+   "(?i)quay thưởng",
+   "(?i)xổ số",
+   "(?i)\\bmày\\b(?! mò)",
+   "(?i)quý khách"
   ]
+ },
+ "notebook": {
+  "pl": "notesik",
+  "note": "notes dziecka na naklejki (1.0.30): strony, na które dziecko nakleja zdobyte naklejki; INNE słowo niż album (album = kolekcja). Zakazy `_avoid` przy album dotyczą znaczenia „album”.",
+  "en": "sticker book",
+  "en_status": "approved",
+  "de": "Stickerheft",
+  "de_status": "approved",
+  "uk": "блокнот",
+  "uk_status": "approved",
+  "es": "cuaderno",
+  "es_status": "approved",
+  "fr": "carnet",
+  "fr_status": "approved",
+  "cs": "notýsek",
+  "cs_status": "approved",
+  "sk": "notesík",
+  "sk_status": "approved",
+  "lt": "lipdukų knygelė",
+  "lt_status": "approved",
+  "nb": "klistrebok",
+  "nb_status": "approved",
+  "sv": "klistermärkesbok",
+  "sv_status": "approved",
+  "da": "klistermærkebog",
+  "da_status": "approved",
+  "fi": "tarrakirja",
+  "fi_status": "approved",
+  "it": "quaderno",
+  "it_status": "approved",
+  "pt": "caderno",
+  "pt_status": "approved",
+  "nl": "plakboek",
+  "nl_status": "approved",
+  "ja": "自由帳",
+  "ja_kana": "じゆうちょう",
+  "ja_status": "approved",
+  "vi": "sổ dán hình",
+  "vi_status": "approved"
+ },
+ "stamp": {
+  "pl": "pieczątka",
+  "note": "mini-naklejka notesika (1.0.30): wbudowany, nielimitowany obrazek (gwiazdka, buźka, rakieta…), który dziecko stawia na stronie; INNE słowo niż naklejka (sticker z kolekcji). Zakazy `_avoid` przy naklejce dotyczą tylko znaczenia „naklejka” (np. ja スタンプ = pieczątka – OK).",
+  "en": "stamp",
+  "en_status": "approved",
+  "de": "Stempel",
+  "de_status": "approved",
+  "uk": "штамп",
+  "uk_status": "approved",
+  "es": "sello",
+  "es_status": "approved",
+  "fr": "tampon",
+  "fr_status": "approved",
+  "cs": "razítko",
+  "cs_status": "approved",
+  "sk": "pečiatka",
+  "sk_status": "approved",
+  "lt": "antspaudas",
+  "lt_status": "approved",
+  "nb": "stempel",
+  "nb_status": "approved",
+  "sv": "stämpel",
+  "sv_status": "approved",
+  "da": "stempel",
+  "da_status": "approved",
+  "fi": "leima",
+  "fi_status": "approved",
+  "it": "timbro",
+  "it_status": "approved",
+  "pt": "carimbo",
+  "pt_status": "approved",
+  "nl": "stempel",
+  "nl_status": "approved",
+  "ja": "スタンプ",
+  "ja_status": "approved",
+  "ja_kana": "スタンプ",
+  "ja_kana_status": "approved",
+  "vi": "con dấu",
+  "vi_status": "approved"
  }
 }

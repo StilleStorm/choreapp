@@ -283,6 +283,23 @@
   "max": 16,
   "file": "apps/mobile/src/routes/parent/tasks/[id]/assign/+page.svelte:47"
  },
+ "parent_tasks_assign.already_has_note": {
+  "plural": {
+   "one": "{names} już ma to zadanie. Zmienisz je przez „{button}” przy zleceniu, a jeśli i tak zlecisz, dostanie je jeszcze raz.",
+   "few": "{names} już mają to zadanie. Zmienisz je przez „{button}” przy zleceniu, a jeśli i tak zlecisz, dostaną je jeszcze raz.",
+   "many": "{names} już mają to zadanie. Zmienisz je przez „{button}” przy zleceniu, a jeśli i tak zlecisz, dostaną je jeszcze raz."
+  },
+  "vars": {
+   "count": "liczba wymienionych dzieci (nie jest wypisywana; wybiera formę: jedno dziecko albo kilkoro)",
+   "names": "imię dziecka albo lista imion złączona w lib/format nameList",
+   "button": "tekst przycisku edycji zlecenia z ekranu szablonu (parent_task.change_series_button albo parent_task.change_assigned_button), cytowany dosłownie"
+  },
+  "who": "parent",
+  "where": "Formularz zlecania zadania z szablonu, łagodna ramka informacyjna pod wyborem dzieci; pojawia się, gdy rodzic zaznaczy dziecko, które już ma to zadanie (trwająca seria albo zlecenie na dziś lub później). Nie blokuje wysłania",
+  "where_en": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+  "file": "apps/mobile/src/lib/templates.ts:71; apps/mobile/src/lib/components/TaskForm.svelte:115",
+  "note": "Rodzic klika „Zleć” drugi raz, żeby dodać kolejne dziecko; zlecenie (przycisk „Zleć” = parent_tasks_assign.submit_button) z zaznaczonym dzieckiem da mu zadanie drugi raz. Cudzysłów wokół {button} według zwyczaju języka; {button} musi brzmieć jak przycisk na ekranie szablonu"
+ },
  "child_themes.title": {
   "pl": "Wygląd aplikacji",
   "who": "child",
@@ -1477,6 +1494,23 @@
   "where": "Panel innego dorosłego (bez uprawnień), szary tekst",
   "where_en": "Panel of another adult (no permissions), grey text",
   "file": "apps/mobile/src/routes/parent/settings/+page.svelte:569"
+ },
+ "parent_settings.notebook_share_label": {
+  "pl": "Pozwól udostępniać strony notesika",
+  "who": "parent",
+  "where": "Panel dziecka w Ustawieniach, etykieta pola wyboru (włącz/wyłącz); domyślnie wyłączone, zmiana zapisuje się od razu",
+  "where_en": "Child panel in Settings, label of an on/off checkbox; off by default, saved at once",
+  "max": 48,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte",
+  "note": "Rodzic pozwala dziecku (nie: prosi dziecko). „Notesik” = termin glosariusza `notebook`."
+ },
+ "parent_settings.notebook_share_hint": {
+  "pl": "Dziecko zobaczy w notesiku przycisk „Udostępnij”. Strona zapisze się na jego telefonie jako obrazek, bez imienia dziecka i nazwy rodziny, i trafi do aplikacji, którą dziecko wybierze (np. komunikatora). Nic nie przechodzi przez nasz serwer.",
+  "who": "parent",
+  "where": "Panel dziecka w Ustawieniach, szary tekst pod polem wyboru „Pozwól udostępniać strony notesika”",
+  "where_en": "Child panel in Settings, grey text under the checkbox that lets the child share notebook pages",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte",
+  "note": "Obietnica prywatności: obrazek powstaje na telefonie dziecka, wysyła go system Androida, serwer go nie widzi. Nie obiecywać więcej. „Udostępnij” = ten sam wyraz co przycisk child_notebook.share."
  },
  "parent_settings.add_device_button": {
   "pl": "Dodaj kolejne urządzenie",
@@ -3877,6 +3911,23 @@
   "where_en": "Appearance panel, grey text when no frames have been bought",
   "file": "apps/mobile/src/routes/child/profile/+page.svelte:246"
  },
+ "child_profile.notebook_title": {
+  "pl": "Notesik",
+  "who": "child",
+  "where": "Profil dziecka, kafelek nad sekcją kolekcji naklejek – tytuł (otwiera notesik)",
+  "where_en": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+  "max": 20,
+  "file": "apps/mobile/src/routes/child/profile/+page.svelte",
+  "note": "„Notesik” = zdrobnienie od „notes”: zeszycik, do którego dziecko dowolnie wkleja naklejki ze swojej kolekcji (termin glosariusza `notebook`, ciepły, dziecięcy ton)."
+ },
+ "child_profile.notebook_hint": {
+  "pl": "Naklejaj naklejki, gdzie tylko chcesz",
+  "who": "child",
+  "where": "Profil dziecka, kafelek notesika – szary podpis pod tytułem",
+  "where_en": "Child's profile, sticker notebook tile – grey caption under the title",
+  "max": 50,
+  "file": "apps/mobile/src/routes/child/profile/+page.svelte"
+ },
  "child_album.new_badge": {
   "pl": "Nowa!",
   "who": "child",
@@ -3991,7 +4042,7 @@
   "who": "child",
   "where": "aria-label obszaru strony albumu oraz kropek nawigacji",
   "where_en": "aria-label of the album page area and of the navigation dots",
-  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:318; apps/mobile/src/routes/child/album/[name]/+page.svelte:350"
+  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:318; apps/mobile/src/routes/child/album/[name]/+page.svelte:350; apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_album.pager_aria": {
   "pl": "Strony albumu",
@@ -4005,7 +4056,7 @@
   "who": "child",
   "where": "aria-label strzałki w lewo",
   "where_en": "aria-label of the left arrow",
-  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:342"
+  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:342; apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_album.page_of": {
   "pl": "Strona {page} z {total}",
@@ -4017,14 +4068,14 @@
   "where": "Napis między strzałkami nawigacji stron (aria-live)",
   "where_en": "Text between the page navigation arrows (aria-live)",
   "max": 20,
-  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:346"
+  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:346; apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_album.next_page_aria": {
   "pl": "Następna strona",
   "who": "child",
   "where": "aria-label strzałki w prawo",
   "where_en": "aria-label of the right arrow",
-  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:355"
+  "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:355; apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_album.hint": {
   "pl": "Brakujące naklejki wypadają za zadania, a część z nich kupisz w Sklepie.",
@@ -4061,5 +4112,1319 @@
   "where_en": "Album cover, caption with an arrow at the bottom",
   "max": 24,
   "file": "apps/mobile/src/routes/child/album/[name]/+page.svelte:375"
+ },
+ "child_notebook.title": {
+  "pl": "Notesik",
+  "who": "child",
+  "where": "Ekran notesika, nagłówek z przyciskiem wstecz",
+  "where_en": "Sticker notebook screen, heading with a back button",
+  "max": 24,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "„Notesik” = zdrobnienie od „notes”: zeszycik, do którego dziecko dowolnie wkleja naklejki ze swojej kolekcji (termin glosariusza `notebook`, ciepły, dziecięcy ton)."
+ },
+ "child_notebook.add_sticker": {
+  "pl": "Naklej",
+  "who": "child",
+  "where": "Ekran notesika, główny przycisk pod stroną (otwiera wybór naklejki)",
+  "where_en": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Czasownik w trybie rozkazującym: przyklej naklejkę na stronę."
+ },
+ "child_notebook.paper": {
+  "pl": "Papier",
+  "who": "child",
+  "where": "Ekran notesika, przycisk pod stroną i tytuł arkusza wyboru papieru (wzór i kolor strony)",
+  "where_en": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte; apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.add_page": {
+  "pl": "Nowa strona",
+  "who": "child",
+  "where": "Ekran notesika, przycisk pod stroną (dodaje stronę na końcu)",
+  "where_en": "Sticker notebook screen, button under the page (adds a page at the end)",
+  "max": 16,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.page_full": {
+  "pl": "Ta strona jest już pełna",
+  "who": "child",
+  "where": "Ekran notesika, krótka informacja zamiast przycisku dodawania naklejki (30 naklejek na stronie)",
+  "where_en": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+  "max": 40,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.notebook_full": {
+  "pl": "Notesik jest już pełny",
+  "who": "child",
+  "where": "Ekran notesika, krótka informacja zamiast przycisku dodawania naklejki (200 naklejek w całym notesiku)",
+  "where_en": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+  "max": 40,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.hint": {
+  "pl": "Przesuwaj naklejki palcem. Dwoma palcami je obrócisz i zmienisz ich rozmiar.",
+  "who": "child",
+  "where": "Ekran notesika, szary tekst pod przyciskami",
+  "where_en": "Sticker notebook screen, grey text under the buttons",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.empty_page": {
+  "pl": "Pusta strona. Naklej coś!",
+  "who": "child",
+  "where": "Ekran notesika, napis na środku pustej strony",
+  "where_en": "Sticker notebook screen, text in the middle of an empty page",
+  "max": 40,
+  "file": "apps/mobile/src/lib/components/NotebookPage.svelte",
+  "note": "Widać tylko w trybie naklejek."
+ },
+ "child_notebook.sticker_aria": {
+  "pl": "Naklejka: {name}",
+  "vars": {
+   "name": "nazwa naklejki"
+  },
+  "who": "child",
+  "where": "aria-label naklejki na stronie notesika (dotknięcie zaznacza ją do zmiany)",
+  "where_en": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+  "file": "apps/mobile/src/lib/components/NotebookPage.svelte"
+ },
+ "child_notebook.page_region_aria": {
+  "pl": "Strona notesika {page}",
+  "vars": {
+   "page": "numer strony"
+  },
+  "who": "child",
+  "where": "aria-label obszaru strony notesika",
+  "where_en": "aria-label of the notebook page area",
+  "file": "apps/mobile/src/lib/components/NotebookPage.svelte"
+ },
+ "child_notebook.pager_aria": {
+  "pl": "Strony notesika",
+  "who": "child",
+  "where": "aria-label nawigacji stron pod notesikiem",
+  "where_en": "aria-label of the page navigation under the notebook",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.edit_aria": {
+  "pl": "Zmień naklejkę",
+  "who": "child",
+  "where": "aria-label paska przycisków, który pojawia się pod stroną, gdy naklejka jest zaznaczona",
+  "where_en": "aria-label of the button bar shown under the page while a sticker is selected",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.move_left": {
+  "pl": "Przesuń w lewo",
+  "who": "child",
+  "where": "aria-label przycisku ze strzałką na pasku zaznaczonej naklejki",
+  "where_en": "aria-label of an arrow button on the selected sticker's bar",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.move_right": {
+  "pl": "Przesuń w prawo",
+  "who": "child",
+  "where": "aria-label przycisku ze strzałką na pasku zaznaczonej naklejki",
+  "where_en": "aria-label of an arrow button on the selected sticker's bar",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.move_up": {
+  "pl": "Przesuń w górę",
+  "who": "child",
+  "where": "aria-label przycisku ze strzałką na pasku zaznaczonej naklejki",
+  "where_en": "aria-label of an arrow button on the selected sticker's bar",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.move_down": {
+  "pl": "Przesuń w dół",
+  "who": "child",
+  "where": "aria-label przycisku ze strzałką na pasku zaznaczonej naklejki",
+  "where_en": "aria-label of an arrow button on the selected sticker's bar",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.smaller": {
+  "pl": "Zmniejsz",
+  "who": "child",
+  "where": "aria-label przycisku „−” na pasku zaznaczonej naklejki, pieczątki lub napisu (zmniejsza ją)",
+  "where_en": "aria-label of the minus button on the bar of a selected sticker, stamp or text (makes it smaller)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Bez dopełnienia (pasuje do naklejki, pieczątki i napisu)."
+ },
+ "child_notebook.bigger": {
+  "pl": "Powiększ",
+  "who": "child",
+  "where": "aria-label przycisku „+” na pasku zaznaczonej naklejki, pieczątki lub napisu (powiększa ją)",
+  "where_en": "aria-label of the plus button on the bar of a selected sticker, stamp or text (makes it bigger)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Bez dopełnienia (pasuje do naklejki, pieczątki i napisu)."
+ },
+ "child_notebook.rotate_left": {
+  "pl": "Obróć w lewo",
+  "who": "child",
+  "where": "aria-label przycisku obrotu na pasku zaznaczonej naklejki, pieczątki lub napisu",
+  "where_en": "aria-label of a rotate button on the bar of a selected sticker, stamp or text",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.rotate_right": {
+  "pl": "Obróć w prawo",
+  "who": "child",
+  "where": "aria-label przycisku obrotu na pasku zaznaczonej naklejki, pieczątki lub napisu",
+  "where_en": "aria-label of a rotate button on the bar of a selected sticker, stamp or text",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.remove": {
+  "pl": "Odklej",
+  "who": "child",
+  "where": "aria-label przycisku z koszem na pasku zaznaczonej naklejki: zdejmuje ją ze strony (w kolekcji zostaje)",
+  "where_en": "aria-label of the trash button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.done": {
+  "pl": "Gotowe",
+  "who": "child",
+  "where": "aria-label przycisku z ptaszkiem na pasku zaznaczonej naklejki, pieczątki lub napisu (kończy zmiany); napis na przycisku w arkuszach „Napis” i narzędzi",
+  "where_en": "aria-label of the tick button on the bar of a selected sticker, stamp or text (finishes editing); button text in the text and tools sheets",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.picker_title": {
+  "pl": "Wybierz naklejkę",
+  "who": "child",
+  "where": "Tytuł arkusza z naklejkami dziecka pogrupowanymi w albumy",
+  "where_en": "Title of the sheet with the child's stickers grouped by album",
+  "max": 30,
+  "file": "apps/mobile/src/lib/components/StickerPicker.svelte"
+ },
+ "child_notebook.picker_hint": {
+  "pl": "Naklejka zostaje w albumie, więc możesz ją naklejać, ile razy chcesz.",
+  "who": "child",
+  "where": "Arkusz wyboru naklejki, szary tekst pod tytułem",
+  "where_en": "Sticker choice sheet, grey text under the title",
+  "file": "apps/mobile/src/lib/components/StickerPicker.svelte"
+ },
+ "child_notebook.picker_empty": {
+  "pl": "Nie masz jeszcze naklejek. Dostaniesz je za zrobione zadania!",
+  "who": "child",
+  "where": "Arkusz wyboru naklejki, pusty stan (dziecko nie ma żadnej naklejki)",
+  "where_en": "Sticker choice sheet, empty state (the child has no stickers yet)",
+  "file": "apps/mobile/src/lib/components/StickerPicker.svelte"
+ },
+ "child_notebook.paper_hint": {
+  "pl": "Papier zmieni się na tej stronie.",
+  "who": "child",
+  "where": "Arkusz „Papier”, szary tekst pod tytułem",
+  "where_en": "Paper sheet, grey text under the title",
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.paper_pattern": {
+  "pl": "Wzór",
+  "who": "child",
+  "where": "Arkusz „Papier”, nagłówek kafelków ze wzorem strony (linie, kratka…)",
+  "where_en": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+  "max": 20,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.paper_color": {
+  "pl": "Kolor",
+  "who": "child",
+  "where": "Arkusz „Papier”, nagłówek kafelków z kolorem strony",
+  "where_en": "Paper sheet, heading over the page colour tiles",
+  "max": 20,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.pattern_lines": {
+  "pl": "Linie",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka: papier w linie",
+  "where_en": "Paper sheet, tile caption: lined paper",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.pattern_grid": {
+  "pl": "Kratka",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka: papier w kratkę",
+  "where_en": "Paper sheet, tile caption: squared (grid) paper",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.pattern_dots": {
+  "pl": "Kropki",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka: papier w kropki",
+  "where_en": "Paper sheet, tile caption: dotted paper",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.pattern_plain": {
+  "pl": "Gładki",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka: papier bez wzoru",
+  "where_en": "Paper sheet, tile caption: plain paper without a pattern",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.color_theme": {
+  "pl": "Jak motyw",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka: kolor strony taki jak w wybranym motywie aplikacji",
+  "where_en": "Paper sheet, tile caption: page colour matching the chosen app theme",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte"
+ },
+ "child_notebook.color_cream": {
+  "pl": "Kremowy",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka koloru",
+  "where_en": "Paper sheet, colour tile caption",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.color_pink": {
+  "pl": "Różowy",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka koloru",
+  "where_en": "Paper sheet, colour tile caption",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.color_mint": {
+  "pl": "Miętowy",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka koloru",
+  "where_en": "Paper sheet, colour tile caption",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.color_sky": {
+  "pl": "Błękitny",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka koloru",
+  "where_en": "Paper sheet, colour tile caption",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.color_lilac": {
+  "pl": "Liliowy",
+  "who": "child",
+  "where": "Arkusz „Papier”, podpis kafelka koloru",
+  "where_en": "Paper sheet, colour tile caption",
+  "max": 10,
+  "file": "apps/mobile/src/lib/components/PaperPicker.svelte",
+  "note": "Rodzaj męski – „papier”"
+ },
+ "child_notebook.modes_aria": {
+  "pl": "Co robisz w notesiku",
+  "who": "child",
+  "where": "aria-label przełącznika trybów nad stroną notesika (naklejki, rysowanie, pieczątki, napisy)",
+  "where_en": "aria-label of the mode switch above the notebook page (stickers, drawing, stamps, texts)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.mode_stickers": {
+  "pl": "Naklejki",
+  "who": "child",
+  "where": "Ekran notesika, przełącznik trybów nad stroną (ikona nad krótkim podpisem, 4 przyciski w rzędzie): przyklejanie i przesuwanie naklejek",
+  "where_en": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): sticking and moving stickers",
+  "max": 13,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.mode_draw": {
+  "pl": "Rysuj",
+  "who": "child",
+  "where": "Ekran notesika, przełącznik trybów nad stroną (ikona nad krótkim podpisem, 4 przyciski w rzędzie): rysowanie palcem (kredki, flamastry, pędzel…)",
+  "where_en": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): drawing with a finger (crayons, felt-tips, brush…)",
+  "max": 13,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Czasownik w trybie rozkazującym, krótko."
+ },
+ "child_notebook.mode_stamps": {
+  "pl": "Pieczątki",
+  "who": "child",
+  "where": "Ekran notesika, przełącznik trybów nad stroną (ikona nad krótkim podpisem, 4 przyciski w rzędzie): stawianie małych obrazków (gwiazdki, buźki…) stuknięciem",
+  "where_en": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): putting little built-in pictures (stars, faces…) with a tap",
+  "max": 13,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Pieczątki = wbudowane mini-obrazki, nieograniczone, nie zużywają naklejek z kolekcji (termin dziecięcy: stempelki)."
+ },
+ "child_notebook.mode_text": {
+  "pl": "Napis",
+  "who": "child",
+  "where": "Ekran notesika, przełącznik trybów nad stroną (ikona nad krótkim podpisem, 4 przyciski w rzędzie): pisanie krótkiego tekstu z klawiatury telefonu",
+  "where_en": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): writing a short text with the phone keyboard",
+  "max": 13,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.undo": {
+  "pl": "Cofnij",
+  "who": "child",
+  "where": "aria-label przycisku ze strzałką w nagłówku notesika: cofa ostatnią zmianę strony",
+  "where_en": "aria-label of the arrow button in the notebook header: undoes the last change of the page",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.redo": {
+  "pl": "Ponów",
+  "who": "child",
+  "where": "aria-label przycisku ze strzałką w nagłówku notesika: przywraca cofniętą zmianę",
+  "where_en": "aria-label of the arrow button in the notebook header: redoes the undone change",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.tools_title": {
+  "pl": "Czym rysujesz",
+  "who": "child",
+  "where": "Tytuł arkusza z narzędziami do rysowania (kafelki: długopis, flamaster…, potem grubość)",
+  "where_en": "Title of the sheet with drawing tools (tiles: pen, felt-tip…, then thickness)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.tool_pen": {
+  "pl": "Długopis",
+  "who": "child",
+  "where": "Notesik, tryb rysowania: nazwa narzędzia na przycisku pod stroną i na kafelku w arkuszu narzędzi (cienka, równa linia)",
+  "where_en": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (thin, even line)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.tool_felt": {
+  "pl": "Flamaster",
+  "who": "child",
+  "where": "Notesik, tryb rysowania: nazwa narzędzia na przycisku pod stroną i na kafelku w arkuszu narzędzi (gruba, pełna linia, okrągła końcówka)",
+  "where_en": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (thick solid line, round tip)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.tool_marker": {
+  "pl": "Zakreślacz",
+  "who": "child",
+  "where": "Notesik, tryb rysowania: nazwa narzędzia na przycisku pod stroną i na kafelku w arkuszu narzędzi (szeroka, półprzezroczysta linia, jak do zaznaczania tekstu)",
+  "where_en": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (wide see-through line, like a highlighter)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.tool_crayon": {
+  "pl": "Kredka",
+  "who": "child",
+  "where": "Notesik, tryb rysowania: nazwa narzędzia na przycisku pod stroną i na kafelku w arkuszu narzędzi (linia z ziarnistą fakturą, kredka świecowa/ołówkowa)",
+  "where_en": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (grainy line, wax or coloured pencil crayon)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.tool_brush": {
+  "pl": "Pędzelek",
+  "who": "child",
+  "where": "Notesik, tryb rysowania: nazwa narzędzia na przycisku pod stroną i na kafelku w arkuszu narzędzi (linia grubsza przy wolnym ruchu, cieńsza przy szybkim)",
+  "where_en": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (line thicker when drawn slowly, thinner when fast)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.tool_paint": {
+  "pl": "Farbki",
+  "who": "child",
+  "where": "Notesik, tryb rysowania: nazwa narzędzia na przycisku pod stroną i na kafelku w arkuszu narzędzi (akwarela: miękka, przezroczysta, nakładane warstwy ciemnieją)",
+  "where_en": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (watercolours: soft, see-through, overlapping layers get darker)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.tool_eraser": {
+  "pl": "Gumka",
+  "who": "child",
+  "where": "Notesik, tryb rysowania: przycisk pod stroną włączający gumkę (dotknięta linia znika w całości)",
+  "where_en": "Notebook, drawing mode: button under the page that turns on the eraser (a touched line disappears whole)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.size_title": {
+  "pl": "Grubość",
+  "who": "child",
+  "where": "Arkusz narzędzi do rysowania: nagłówek nad trzema kropkami różnej wielkości",
+  "where_en": "Drawing tools sheet: heading over three dots of different sizes",
+  "max": 20,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Grubość linii."
+ },
+ "child_notebook.size_thin": {
+  "pl": "Cienko",
+  "who": "child",
+  "where": "aria-label najmniejszej kropki w arkuszu narzędzi (cienka linia)",
+  "where_en": "aria-label of the smallest dot in the tools sheet (thin line)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Przysłówek: jak rysować."
+ },
+ "child_notebook.size_medium": {
+  "pl": "Średnio",
+  "who": "child",
+  "where": "aria-label średniej kropki w arkuszu narzędzi (średnia grubość linii)",
+  "where_en": "aria-label of the middle dot in the tools sheet (medium line)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.size_thick": {
+  "pl": "Grubo",
+  "who": "child",
+  "where": "aria-label największej kropki w arkuszu narzędzi (gruba linia)",
+  "where_en": "aria-label of the biggest dot in the tools sheet (thick line)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.color": {
+  "pl": "Kolor",
+  "who": "child",
+  "where": "Notesik: przycisk z kółkiem koloru pod stroną (rysowanie, pieczątki, napisy) i tytuł arkusza z 12 kolorami; także aria-label przycisku koloru na pasku zaznaczonej pieczątki lub napisu",
+  "where_en": "Notebook: button with a colour dot under the page (drawing, stamps, texts) and title of the sheet with 12 colours; also aria-label of the colour button on the bar of a selected stamp or text",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.ink_black": {
+  "pl": "Czarny",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika (pierwszy kolor na jasnej stronie)",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet (the first colour on a light page)",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_white": {
+  "pl": "Biały",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika (pierwszy kolor na ciemnej stronie: rysuje na biało)",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet (the first colour on a dark page: draws white)",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_grey": {
+  "pl": "Szary",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_brown": {
+  "pl": "Brązowy",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_red": {
+  "pl": "Czerwony",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_orange": {
+  "pl": "Pomarańczowy",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_yellow": {
+  "pl": "Żółty",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_lime": {
+  "pl": "Jasnozielony",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_green": {
+  "pl": "Zielony",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_sky": {
+  "pl": "Błękitny",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_blue": {
+  "pl": "Niebieski",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_purple": {
+  "pl": "Fioletowy",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.ink_pink": {
+  "pl": "Różowy",
+  "who": "child",
+  "where": "aria-label kółka koloru w arkuszu „Kolor” notesika",
+  "where_en": "aria-label of a colour dot in the notebook colour sheet",
+  "file": "apps/mobile/src/lib/notebookDraw.ts; apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Rodzaj męski – „kolor”."
+ },
+ "child_notebook.draw_full": {
+  "pl": "Na tej stronie nie zmieści się już więcej rysunków",
+  "who": "child",
+  "where": "Notesik, tryb rysowania: krótka informacja zamiast przycisku narzędzia, gdy strona ma najwięcej linii",
+  "where_en": "Notebook, drawing mode: short notice in place of the tool button when the page holds the most lines it can",
+  "max": 50,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.stamps_full": {
+  "pl": "Ta strona ma już dużo pieczątek",
+  "who": "child",
+  "where": "Notesik, tryb pieczątek: krótka informacja pod stroną (60 pieczątek na stronie)",
+  "where_en": "Notebook, stamps mode: short notice under the page (60 stamps on the page)",
+  "max": 50,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.texts_full": {
+  "pl": "Ta strona ma już dużo napisów",
+  "who": "child",
+  "where": "Notesik, tryb napisów: krótka informacja zamiast przycisku „Napisz” (20 napisów na stronie)",
+  "where_en": "Notebook, text mode: short notice in place of the write button (20 texts on the page)",
+  "max": 50,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.draw_hint": {
+  "pl": "Rysuj palcem po stronie. Kolor i narzędzie zmienisz przyciskami.",
+  "who": "child",
+  "where": "Notesik, tryb rysowania: szary tekst pod stroną",
+  "where_en": "Notebook, drawing mode: grey text under the page",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.eraser_hint": {
+  "pl": "Dotknij linii, a zniknie cała.",
+  "who": "child",
+  "where": "Notesik, włączona gumka: szary tekst pod stroną",
+  "where_en": "Notebook, eraser on: grey text under the page",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.stamps_hint": {
+  "pl": "Stuknij w stronę, żeby postawić pieczątkę. Stuknij pieczątkę, żeby ją przesunąć.",
+  "who": "child",
+  "where": "Notesik, tryb pieczątek: szary tekst pod stroną",
+  "where_en": "Notebook, stamps mode: grey text under the page",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.text_hint": {
+  "pl": "Stuknij w stronę i napisz coś z klawiatury.",
+  "who": "child",
+  "where": "Notesik, tryb napisów: szary tekst pod stroną",
+  "where_en": "Notebook, text mode: grey text under the page",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.stamps_title": {
+  "pl": "Pieczątki",
+  "who": "child",
+  "where": "Tytuł arkusza z pieczątkami (zakładki kategorii, siatka obrazków)",
+  "where_en": "Title of the stamps sheet (category tabs, grid of pictures)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.stamps_picker_hint": {
+  "pl": "Pieczątek nigdy nie zabraknie. Wybierz jedną i stukaj w stronę.",
+  "who": "child",
+  "where": "Arkusz pieczątek, szary tekst pod tytułem",
+  "where_en": "Stamps sheet, grey text under the title",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp_pick": {
+  "pl": "Pieczątka",
+  "who": "child",
+  "where": "Notesik, tryb pieczątek: przycisk pod stroną z obrazkiem wybranej pieczątki (otwiera arkusz pieczątek)",
+  "where_en": "Notebook, stamps mode: button under the page showing the chosen stamp (opens the stamps sheet)",
+  "max": 12,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.stamp_cat_faces": {
+  "pl": "Buźki",
+  "who": "child",
+  "where": "aria-label zakładki kategorii w arkuszu pieczątek (zakładka pokazuje pierwszą pieczątkę kategorii): buźki",
+  "where_en": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): faces",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp_cat_symbols": {
+  "pl": "Znaczki",
+  "who": "child",
+  "where": "aria-label zakładki kategorii w arkuszu pieczątek (zakładka pokazuje pierwszą pieczątkę kategorii): znaczki",
+  "where_en": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): symbols (star, heart, bolt…)",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp_cat_nature": {
+  "pl": "Przyroda",
+  "who": "child",
+  "where": "aria-label zakładki kategorii w arkuszu pieczątek (zakładka pokazuje pierwszą pieczątkę kategorii): przyroda",
+  "where_en": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): nature",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp_cat_adventure": {
+  "pl": "Przygoda",
+  "who": "child",
+  "where": "aria-label zakładki kategorii w arkuszu pieczątek (zakładka pokazuje pierwszą pieczątkę kategorii): przygoda",
+  "where_en": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): adventure (rocket, treasure, crown…)",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp_cat_animals": {
+  "pl": "Zwierzaki",
+  "who": "child",
+  "where": "aria-label zakładki kategorii w arkuszu pieczątek (zakładka pokazuje pierwszą pieczątkę kategorii): zwierzaki",
+  "where_en": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): animals",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp_cat_food": {
+  "pl": "Jedzenie",
+  "who": "child",
+  "where": "aria-label zakładki kategorii w arkuszu pieczątek (zakładka pokazuje pierwszą pieczątkę kategorii): jedzenie",
+  "where_en": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): food",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp_aria": {
+  "pl": "Pieczątka: {name}",
+  "vars": {
+   "name": "nazwa pieczątki"
+  },
+  "who": "child",
+  "where": "aria-label pieczątki na stronie notesika (dotknięcie w trybie pieczątek zaznacza ją)",
+  "where_en": "aria-label of a stamp on a notebook page (a tap in stamps mode selects it)",
+  "file": "apps/mobile/src/lib/components/NotebookPage.svelte"
+ },
+ "child_notebook.text_title": {
+  "pl": "Napis",
+  "who": "child",
+  "where": "Tytuł arkusza z polem tekstowym (krótki napis na stronę, do 40 znaków, 1–2 linie) i aria-label tego pola",
+  "where_en": "Title of the sheet with the text field (a short text for the page, up to 40 characters, 1–2 lines) and aria-label of that field",
+  "max": 24,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.text_placeholder": {
+  "pl": "Napisz coś…",
+  "who": "child",
+  "where": "Arkusz „Napis”: podpowiedź w pustym polu tekstowym",
+  "where_en": "Text sheet: placeholder in the empty text field",
+  "max": 30,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.text_write": {
+  "pl": "Napisz",
+  "who": "child",
+  "where": "Notesik, tryb napisów: główny przycisk pod stroną (otwiera pole tekstowe, napis trafia na środek strony)",
+  "where_en": "Notebook, text mode: main button under the page (opens the text field; the text goes to the middle of the page)",
+  "max": 14,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Czasownik w trybie rozkazującym."
+ },
+ "child_notebook.text_edit": {
+  "pl": "Zmień napis",
+  "who": "child",
+  "where": "aria-label przycisku z ołówkiem na pasku zaznaczonego napisu (otwiera pole z tym napisem)",
+  "where_en": "aria-label of the pencil button on the bar of a selected text (opens the field with that text)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.text_aria": {
+  "pl": "Napis: {text}",
+  "vars": {
+   "text": "treść napisu wpisana przez dziecko"
+  },
+  "who": "child",
+  "where": "aria-label napisu na stronie notesika (dotknięcie w trybie napisów zaznacza go)",
+  "where_en": "aria-label of a text on a notebook page (a tap in text mode selects it)",
+  "file": "apps/mobile/src/lib/components/NotebookPage.svelte"
+ },
+ "child_notebook.edit_stamp_aria": {
+  "pl": "Zmień pieczątkę",
+  "who": "child",
+  "where": "aria-label paska przycisków pod stroną, gdy pieczątka jest zaznaczona",
+  "where_en": "aria-label of the button bar under the page while a stamp is selected",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.edit_text_aria": {
+  "pl": "Zmień napis",
+  "who": "child",
+  "where": "aria-label paska przycisków pod stroną, gdy napis jest zaznaczony",
+  "where_en": "aria-label of the button bar under the page while a text is selected",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.delete": {
+  "pl": "Usuń",
+  "who": "child",
+  "where": "aria-label przycisku z koszem na pasku zaznaczonej pieczątki lub napisu (usuwa go ze strony)",
+  "where_en": "aria-label of the trash button on the bar of a selected stamp or text (removes it from the page)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.pages_title": {
+  "pl": "Strony",
+  "who": "child",
+  "where": "Tytuł arkusza z numerami wszystkich stron notesika (przejście do strony, nowa strona, usunięcie strony)",
+  "where_en": "Title of the sheet with numbers of all notebook pages (go to a page, new page, delete the page)",
+  "max": 24,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.pages_aria": {
+  "pl": "Wszystkie strony",
+  "who": "child",
+  "where": "aria-label przycisku „Strona 2 z 5” pod notesikiem (otwiera arkusz ze wszystkimi stronami)",
+  "where_en": "aria-label of the page counter button under the notebook (opens the sheet with all pages)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.share": {
+  "pl": "Udostępnij",
+  "who": "child",
+  "where": "Przycisk z ikoną udostępniania pod stroną notesika (gdy notesik ma jedną stronę); otwiera systemowy arkusz udostępniania. Widoczny tylko, gdy rodzic pozwolił",
+  "where_en": "Button with a share icon under the notebook page (when the notebook has one page); opens the system share sheet. Shown only when a parent allowed it",
+  "max": 16,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.share_aria": {
+  "pl": "Udostępnij tę stronę",
+  "who": "child",
+  "where": "aria-label przycisku udostępniania pod notesikiem (ikona obok strzałek stron albo przycisk „Udostępnij”)",
+  "where_en": "aria-label of the share button under the notebook (an icon next to the page arrows, or the Share button)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Musi zawierać wyraz z przycisku child_notebook.share (czytnik ekranu)."
+ },
+ "child_notebook.share_sheet_title": {
+  "pl": "Udostępnij stronę",
+  "who": "child",
+  "where": "Tytuł systemowego arkusza udostępniania Androida (lista aplikacji, do których dziecko wysyła obrazek strony notesika)",
+  "where_en": "Title of Android's system share sheet (the list of apps the child sends the notebook page picture to)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/notebookShare.ts; apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.share_preparing": {
+  "pl": "Przygotowuję obrazek…",
+  "who": "child",
+  "where": "Szary tekst pod notesikiem, gdy po dotknięciu „Udostępnij” strona zamienia się w obrazek (chwilę, kręci się kaczka)",
+  "where_en": "Grey text under the notebook while the page is being turned into a picture after tapping Share (a moment, a spinning duck)",
+  "max": 40,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.share_error": {
+  "pl": "Nie udało się przygotować obrazka. Spróbuj jeszcze raz.",
+  "who": "child",
+  "where": "Czerwony tekst pod notesikiem przez kilka sekund, gdy obrazka strony nie udało się zrobić albo wysłać",
+  "where_en": "Red text under the notebook for a few seconds when the page picture could not be made or sent",
+  "max": 70,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.delete_page": {
+  "pl": "Usuń tę stronę",
+  "who": "child",
+  "where": "Arkusz stron notesika: czerwony przycisk usuwający stronę, na której dziecko jest",
+  "where_en": "Notebook pages sheet: red button that deletes the page the child is on",
+  "max": 30,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.delete_page_confirm": {
+  "pl": "Na pewno? Stuknij jeszcze raz",
+  "who": "child",
+  "where": "Arkusz stron notesika: ten sam przycisk po pierwszym stuknięciu (drugie stuknięcie usuwa stronę ze wszystkim, co na niej jest)",
+  "where_en": "Notebook pages sheet: the same button after the first tap (a second tap deletes the page with everything on it)",
+  "max": 30,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.stamp.face-happy": {
+  "pl": "Uśmiech",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „face-happy” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.face-laugh": {
+  "pl": "Śmiech",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „face-laugh” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.face-wow": {
+  "pl": "Wow",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „face-wow” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.face-cool": {
+  "pl": "Fajny",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „face-cool” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.face-tongue": {
+  "pl": "Języczek",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „face-tongue” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.face-love": {
+  "pl": "Zakochany",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „face-love” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.face-wink": {
+  "pl": "Oczko",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „face-wink” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.face-surprised": {
+  "pl": "Zdziwiony",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „face-surprised” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.face-sleepy": {
+  "pl": "Śpioch",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „face-sleepy” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.face-hero": {
+  "pl": "Superbohater",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „face-hero” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.star": {
+  "pl": "Gwiazdka",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „star” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.heart": {
+  "pl": "Serduszko",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „heart” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.bolt": {
+  "pl": "Piorun",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „bolt” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.sparkle": {
+  "pl": "Iskierka",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „sparkle” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.fire": {
+  "pl": "Ogień",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „fire” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.check": {
+  "pl": "Ptaszek",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „check” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.exclaim": {
+  "pl": "Wykrzyknik",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „exclaim” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.note": {
+  "pl": "Nutki",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „note” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.confetti": {
+  "pl": "Konfetti",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „confetti” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.crown": {
+  "pl": "Korona",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „crown” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.trophy": {
+  "pl": "Puchar",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „trophy” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.medal": {
+  "pl": "Medal",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „medal” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.thumbs-up": {
+  "pl": "Super",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „thumbs-up” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.sun": {
+  "pl": "Słońce",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „sun” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.moon": {
+  "pl": "Księżyc",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „moon” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.cloud": {
+  "pl": "Chmurka",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „cloud” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.rainbow": {
+  "pl": "Tęcza",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „rainbow” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.flower": {
+  "pl": "Kwiatek",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „flower” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.leaf": {
+  "pl": "Listek",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „leaf” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.tree": {
+  "pl": "Drzewo",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „tree” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.snowflake": {
+  "pl": "Śnieżynka",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „snowflake” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.rocket": {
+  "pl": "Rakieta",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „rocket” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.planet": {
+  "pl": "Planeta",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „planet” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.ufo": {
+  "pl": "Ufo",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „ufo” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.race-car": {
+  "pl": "Wyścigówka",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „race-car” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.finish-flag": {
+  "pl": "Meta",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „finish-flag” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.soccer": {
+  "pl": "Piłka nożna",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „soccer” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.basketball": {
+  "pl": "Koszykówka",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „basketball” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.dino": {
+  "pl": "Dinozaur",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „dino” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.robot": {
+  "pl": "Robot",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „robot” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.dragon": {
+  "pl": "Smok",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „dragon” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.shield": {
+  "pl": "Tarcza",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „shield” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.treasure-map": {
+  "pl": "Mapa skarbów",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „treasure-map” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.gamepad": {
+  "pl": "Pad do gier",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „gamepad” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.cat": {
+  "pl": "Kotek",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „cat” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.dog": {
+  "pl": "Piesek",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „dog” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.paw": {
+  "pl": "Łapka",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „paw” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.fox": {
+  "pl": "Lisek",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „fox” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.fish": {
+  "pl": "Rybka",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „fish” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.butterfly": {
+  "pl": "Motylek",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „butterfly” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.pizza": {
+  "pl": "Pizza",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „pizza” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.ice-cream": {
+  "pl": "Lody",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „ice-cream” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.cupcake": {
+  "pl": "Babeczka",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „cupcake” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
+ },
+ "child_notebook.stamp.watermelon": {
+  "pl": "Arbuz",
+  "who": "child",
+  "where": "Notesik › arkusz pieczątek: nazwa pieczątki dla czytnika ekranu (aria-label obrazka)",
+  "where_en": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+  "max": 24,
+  "note": "Mini-naklejka (pieczątka) „watermelon” – krótka nazwa rzeczy na obrazku.",
+  "file": "apps/mobile/src/lib/components/StampPicker.svelte"
  }
 }

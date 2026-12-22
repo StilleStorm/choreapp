@@ -1,0 +1,91 @@
+{
+ "welcome.swapped_logged_out": {
+  "decision": "fix",
+  "text": "Đã đăng xuất tài khoản của con trên thiết bị này.",
+  "reason": "wylogowanie/urządzenie u rodzica: „thiết bị”"
+ },
+ "login.reset_hint": {
+  "decision": "use_naturalness",
+  "reason": "sens zachowany, jeden termin „mã đổi mật khẩu”, cytaty zgodne"
+ },
+ "register.intro": {
+  "decision": "fix",
+  "text": "Bạn tạo gia đình với tư cách phụ huynh đầu tiên. Sau đó, bạn có thể mời phụ huynh thứ hai và các con tham gia bằng mã QR.",
+  "reason": "propozycja gubi „zakładasz rodzinę”; reszta jak w propozycji"
+ },
+ "join.intro_add_home": {
+  "decision": "use_naturalness",
+  "reason": "sens zachowany"
+ },
+ "join.intro_as_parent": {
+  "decision": "fix",
+  "text": "Nhờ người lớn đã có trong gia đình mở “Cài đặt” → “Thêm phụ huynh hoặc người giám hộ” để lấy mã. Màn hình sẽ hiện mã QR và 6 số. Sau khi nhập mã, bạn sẽ tạo tài khoản của mình (email và mật khẩu).",
+  "reason": "zgubione „o kod”. SCALANIE: cytat wyrównać do ostatecznego parent_settings.add_adult_button (partia routes-parent-child.1 może skrócić do ≤32)"
+ },
+ "join.intro_child": {
+  "decision": "use_naturalness",
+  "reason": "prośba zamiast opisu, informacja ta sama"
+ },
+ "join.already_here_warning": {
+  "decision": "use_naturalness",
+  "reason": "sens i cytaty zachowane"
+ },
+ "join.parent_intro": {
+  "decision": "use_naturalness",
+  "reason": "tylko spójnik"
+ },
+ "forgot.sender_hint": {
+  "decision": "use_naturalness",
+  "reason": "sens i zmienna zachowane"
+ },
+ "licenses.intro": {
+  "decision": "fix",
+  "text": "Mọi hình ảnh trong ứng dụng đều lấy từ những nguồn cho phép sử dụng, hoặc là hình ảnh riêng của studio. Một số hình dán, avatar và khung là hình minh họa gốc, được tạo với sự hỗ trợ của AI cho Stille Storm Studio – không khắc họa nhân vật hay biểu tượng nào từ phim hoạt hình, trò chơi hay phim ảnh có sẵn. Nguồn gốc cụ thể như sau:",
+  "reason": "tekst prawny: pl „nie przedstawiają”; „mô phỏng” = nie naśladują (szersza obietnica)"
+ },
+ "licenses.private": {
+  "decision": "use_naturalness",
+  "reason": "„riêng” oddaje „prywatna/własne”"
+ },
+ "pack_reason.shop": {
+  "decision": "fix",
+  "text": "Đã đổi ở cửa hàng",
+  "reason": "pl „Kupione” – bez „Đã” czyta się jak polecenie „wymień w sklepie”"
+ },
+ "err.too_many_attempts": {
+  "decision": "use_naturalness",
+  "reason": "sens zachowany"
+ },
+ "err.task_has_history": {
+  "decision": "use_naturalness",
+  "reason": "„na nowy dzień” = „vào ngày khác”"
+ },
+ "err.piggy_full": {
+  "decision": "use_naturalness",
+  "reason": "sens zachowany"
+ },
+ "err.generic": {
+  "decision": "use_naturalness",
+  "reason": "wzorzec z karty dla tekstów widocznych dla dziecka; „Thử lại nhé” nieszkodliwe"
+ },
+ "err.unexpected": {
+  "decision": "use_naturalness",
+  "reason": "jak err.generic"
+ },
+ "updater_err.busy": {
+  "decision": "use_naturalness",
+  "reason": "sens zachowany"
+ },
+ "fmt.parent_acc_mama": {
+  "decision": "use_naturalness",
+  "reason": "pl „mamę” = „mẹ”; klucz nieużywany w kodzie (format.ts używa tylko parent_acc_both)"
+ },
+ "fmt.parent_acc_tata": {
+  "decision": "use_naturalness",
+  "reason": "pl „tatę” = „bố”; klucz nieużywany w kodzie"
+ },
+ "fmt.no_device": {
+  "decision": "use_naturalness",
+  "reason": "u rodzica „thiết bị”, spójnie z fmt.devices"
+ }
+}

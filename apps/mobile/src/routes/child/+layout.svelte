@@ -6,6 +6,7 @@
   import { doneLabel } from '#lib/doneLabel.svelte.js';
   import { t } from '#lib/i18n.svelte.js';
   import { offline } from '#lib/offline.svelte.js';
+  import { notebook, watchNotebook } from '#lib/notebook.svelte.js';
   import { packs } from '#lib/packs.svelte.js';
   import { session } from '#lib/session.svelte.js';
   import type { LayoutProps } from './$types';
@@ -38,6 +39,14 @@
     document.addEventListener('visibilitychange', onVisible);
     return () => document.removeEventListener('visibilitychange', onVisible);
   });
+
+  // Notesik edits left unsaved on this phone (offline, app closed) go when the child part starts;
+  // edits on screen go when the app is hidden or goes to the background.
+  $effect(() => {
+    const id = session.me && !session.isParent ? session.me.id : null;
+    if (id) void notebook.resume(id);
+  });
+  $effect(() => watchNotebook(() => session.me?.id));
 
   const tabs = $derived<Tab[]>([
     { href: '/child/today', label: t('child_layout.tab_today'), icon: 'today' },

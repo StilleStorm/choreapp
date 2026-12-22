@@ -1,0 +1,960 @@
+{
+ "notify.digest_title": {
+  "plural": {
+   "other": "Bạn có {count} thông báo mới"
+  },
+  "who": "both",
+  "where": "Push notification title: morning digest of notifications held back during quiet hours",
+  "vars": [
+   "count"
+  ]
+ },
+ "notify.digest_body_more": {
+  "text": "{titles} và thông báo khác",
+  "who": "both",
+  "where": "Push notification body of the digest when more than 3 notifications were held back (with 3 or fewer the body is just the titles)",
+  "vars": [
+   "titles"
+  ]
+ },
+ "notify.task_new_title": {
+  "text": "Nhiệm vụ mới!",
+  "who": "child",
+  "where": "Push notification title: a parent added a mission for the child; body = mission title"
+ },
+ "notify.report_title": {
+  "text": "{name} đã xong nhiệm vụ!",
+  "who": "parent",
+  "where": "Push notification title to parents: a child reported a mission as done",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.report_body": {
+  "text": "{title}. Hãy kiểm tra và duyệt.",
+  "who": "parent",
+  "where": "Push notification body to parents: submission waiting for approval",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.approved_title": {
+  "text": "Bố mẹ duyệt rồi! +{points} điểm",
+  "who": "child",
+  "where": "Push notification title to the child: a parent approved the mission",
+  "vars": [
+   "points"
+  ]
+ },
+ "notify.approved_body_new_sticker": {
+  "text": "{title} · bạn có hình dán mới!",
+  "who": "child",
+  "where": "Push notification body after approval when the child got a sticker; without a sticker the body is just the mission title",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_title": {
+  "text": "Cần làm lại: {title}",
+  "who": "child",
+  "where": "Push notification title to the child: a parent sent the submission back",
+  "vars": [
+   "title"
+  ]
+ },
+ "notify.rejected_body_default": {
+  "text": "Bố mẹ nhờ bạn sửa lại nhé.",
+  "who": "child",
+  "where": "Push notification body on rejection when the parent wrote no comment (otherwise the body is the parent's comment)"
+ },
+ "notify.reward_title": {
+  "text": "{name} đã chọn phần thưởng",
+  "who": "parent",
+  "where": "Push notification title to parents: a child chose a reward",
+  "vars": [
+   "name"
+  ]
+ },
+ "notify.reward_body": {
+  "text": "{reward} ({cost} điểm). Đánh dấu sau khi đã trao cho con.",
+  "who": "parent",
+  "where": "Push notification body to parents: reward waiting to be handed over",
+  "vars": [
+   "cost",
+   "reward"
+  ]
+ },
+ "notify.bonus_title": {
+  "text": "Thưởng thêm! +{amount} điểm",
+  "who": "child",
+  "where": "Push notification title to the child: a parent gave bonus points",
+  "vars": [
+   "amount"
+  ]
+ },
+ "notify.bonus_body": {
+  "text": "Lý do: {reason}",
+  "who": "child",
+  "where": "Push notification body of the bonus",
+  "vars": [
+   "reason"
+  ]
+ },
+ "notify.reminder_title": {
+  "text": "Nhiệm vụ hôm nay",
+  "who": "child",
+  "where": "Push notification title: daily reminder about unfinished missions (at the family's reminder time)"
+ },
+ "notify.reminder_body": {
+  "plural": {
+   "other": "Còn {count} nhiệm vụ nữa. Bạn làm được mà!"
+  },
+  "who": "child",
+  "where": "Push notification body of the daily reminder",
+  "vars": [
+   "count"
+  ]
+ },
+ "api_err.date_in_past": {
+  "text": "Không thể thêm nhiệm vụ cho ngày đã qua. Hãy thêm cho hôm nay.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code date_in_past) when adding a mission with a past date"
+ },
+ "api_err.task_has_history": {
+  "text": "Nhiệm vụ này đã xong nên không sửa được nữa. Hãy cập nhật ứng dụng để giao lại nhiệm vụ.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code task_has_history) when editing a mission that already has completions (relevant to older app versions)"
+ },
+ "api_err.invite_invalid": {
+  "text": "Mã không dùng được – có thể đã hết hạn. Nhờ bố mẹ tạo mã mới rồi thử lại nhé.",
+  "who": "child",
+  "where": "Error message (HTTP 404, code invite_invalid) when checking/using an invitation code (QR or 6 digits)"
+ },
+ "api_err.invite_expired": {
+  "text": "Mã này đã hết hạn hoặc đã dùng rồi – nhờ bố mẹ tạo mã mới nhé.",
+  "who": "child",
+  "where": "Error message (HTTP 410, code invite_expired): the invitation code expired or was already used"
+ },
+ "api_err.points_too_high": {
+  "text": "Không được nhiều hơn số điểm của nhiệm vụ.",
+  "who": "parent",
+  "where": "Error message (HTTP 400, code points_too_high): accepting for fewer points with more points than the mission is worth"
+ },
+ "api_err.feature_disabled": {
+  "text": "Bản miễn phí không có gói hình dán tự tạo. Các gói đã thêm trước đó vẫn dùng được.",
+  "who": "parent",
+  "where": "Error message (HTTP 403, code feature_disabled) when trying to add a custom pack/sticker image while the feature is turned off"
+ },
+ "api_err.move_to_today": {
+  "text": "Để chấp nhận nhiệm vụ quá hạn, hãy chuyển nhiệm vụ sang hôm nay.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today) when approving/accepting a mission from a past day"
+ },
+ "api_err.move_to_today_future": {
+  "text": "Để chấp nhận nhiệm vụ này, hãy chuyển nhiệm vụ sang hôm nay.",
+  "who": "parent",
+  "where": "Error message (HTTP 409, code move_to_today_future) when a parent marks done a mission scheduled for a future day"
+ },
+ "email_reset.subject": {
+  "text": "[{app_name}] Mã đổi mật khẩu",
+  "who": "parent",
+  "where": "Password reset email, subject line",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.intro": {
+  "text": "Có người đã yêu cầu đổi mật khẩu cho tài khoản trên ứng dụng {app_name} (nhiệm vụ và phần thưởng cho gia đình).",
+  "who": "parent",
+  "where": "Password reset email, first paragraph (text and HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "email_reset.code_line": {
+  "text": "Mã của bạn: {code}",
+  "who": "parent",
+  "where": "Password reset email, line with the code (in HTML the code is bold and enlarged)",
+  "vars": [
+   "code"
+  ]
+ },
+ "email_reset.validity": {
+  "text": "Mã có hiệu lực trong 15 phút.",
+  "who": "parent",
+  "where": "Password reset email, paragraph about how long the code is valid"
+ },
+ "email_reset.not_you": {
+  "text": "Nếu không phải bạn yêu cầu, hãy bỏ qua email này.",
+  "who": "parent",
+  "where": "Password reset email, security paragraph"
+ },
+ "email_reset.reply_footer": {
+  "text": "Nếu bạn trả lời email này, thư sẽ đến tay nhà phát triển ứng dụng {app_name}.",
+  "who": "parent",
+  "where": "Password reset email, footer (grey and smaller in HTML)",
+  "vars": [
+   "app_name"
+  ]
+ },
+ "api_label.ledger_bonus": {
+  "text": "Bố mẹ thưởng thêm: {note}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: bonus from a parent",
+  "vars": [
+   "note"
+  ]
+ },
+ "api_label.ledger_task_fallback": {
+  "text": "Nhiệm vụ",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points for a mission when it has no title (normally the mission title is shown)"
+ },
+ "api_label.ledger_drop_fallback": {
+  "text": "Thưởng thêm: đã có đủ hình dán",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a sticker when the child already has them all"
+ },
+ "api_label.ledger_streak_fallback": {
+  "text": "Thưởng thêm: chuỗi ngày",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: points instead of a streak pack"
+ },
+ "api_label.ledger_shop": {
+  "text": "Cửa hàng: {item}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: purchase in the shop",
+  "vars": [
+   "item"
+  ]
+ },
+ "api_label.ledger_shop_item_fallback": {
+  "text": "vật phẩm",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: fallback item name in the shop purchase entry when the item has no name"
+ },
+ "api_label.ledger_reward": {
+  "text": "Phần thưởng: {reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: chosen reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.ledger_piggy_in": {
+  "text": "Bỏ vào heo đất",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: deposit into the piggy bank"
+ },
+ "api_label.ledger_piggy_out": {
+  "text": "Lấy ra từ heo đất",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: withdrawal from the piggy bank"
+ },
+ "api_label.ledger_piggy_bonus": {
+  "text": "Thưởng thêm vì để dành điểm",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: piggy bank bonus"
+ },
+ "api_label.ledger_refund": {
+  "text": "Hoàn điểm: {reward}",
+  "who": "both",
+  "where": "Points history entry label (label field in LedgerEntryDto), child's points operations list: refund of points for a cancelled reward",
+  "vars": [
+   "reward"
+  ]
+ },
+ "api_label.licenses_builtin_pack": {
+  "text": "Biểu tượng nhiệm vụ và phần thưởng (có sẵn)",
+  "who": "both",
+  "where": "Licences screen: name of the built-in icon pack (first item of the list from GET /licenses)"
+ },
+ "api_label.licenses_builtin_attribution": {
+  "text": "Fluent Emoji © Microsoft Corporation, giấy phép MIT",
+  "who": "both",
+  "where": "Licences screen: attribution of the built-in pack"
+ },
+ "api_label.licenses_dicebear_remix": {
+  "text": "phỏng theo DiceBear",
+  "who": "both",
+  "max": 28,
+  "where": "Licences screen and the parent's pack detail: stands in parentheses inside the attribution line of an avatar pack, right after the author's name, as in: Avatar set – Jan Kowalski (…), CC0 1.0. It says the pack is a remix of / adapted from the DiceBear avatar library, in the Creative Commons sense of remixed or adapted material."
+ },
+ "api_label.licenses_builtin_source": {
+  "text": "hình ảnh gốc tạo bằng AI (OpenAI gpt-image-1.5) theo yêu cầu của Stille Storm Studio",
+  "who": "both",
+  "where": "Licences screen (a grey line of its own under the pack name and the licence line) and the parent's pack detail (in the grey description, right after a label meaning source and a colon): says where the artwork of the studio's own built-in packs comes from (sticker sets, two avatar packs, the deluxe frames). Meaning: the artwork is original, it was generated with the help of an AI tool, and it was commissioned by the studio that publishes the app."
+ },
+ "api_label.licenses_builtin_source_illustrations": {
+  "text": "hình minh họa tạo theo yêu cầu của Stille Storm Studio (OpenAI gpt-image-1.5)",
+  "who": "both",
+  "where": "Licences screen (a grey line of its own under the pack name and the licence line) and the parent's pack detail (in the grey description, right after a label meaning source and a colon): the source of the built-in pack of theme avatars (avatar illustrations that belong to the app's visual themes). Meaning: the illustrations were generated on commission for the studio that publishes the app; the parentheses name the tool that generated them."
+ },
+ "api_label.licenses_builtin_source_own": {
+  "text": "tự thiết kế (do chính ứng dụng vẽ)",
+  "who": "both",
+  "where": "Licences screen (a grey line of its own under the pack name and the licence line) and the parent's pack detail (in the grey description, right after a label meaning source and a colon): the source of the built-in pack of avatar frames. Meaning: the frames are the studio's own work, not taken from an outside source, and they are not image files: the app itself draws them (in code)."
+ },
+ "page_common.html_title": {
+  "text": "{title} – {app_name}",
+  "who": "public",
+  "where": "Privacy policy and account deletion pages: browser tab title (<title>)",
+  "vars": [
+   "app_name",
+   "title"
+  ]
+ },
+ "page_privacy.html_title": {
+  "text": "Chính sách quyền riêng tư",
+  "who": "public",
+  "where": "Privacy policy page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_privacy.title": {
+  "text": "Chính sách quyền riêng tư của ứng dụng {app_name}",
+  "who": "public",
+  "where": "Privacy policy page: H1 heading of the page"
+ },
+ "page_privacy.updated": {
+  "text": "Cập nhật lần cuối: {updated_date}",
+  "who": "public",
+  "where": "Privacy policy page: grey subtitle under the H1",
+  "vars": [
+   "updated_date"
+  ]
+ },
+ "page_privacy.intro_summary": {
+  "text": "<strong>Tóm tắt:</strong> chúng tôi chỉ thu thập những gì cần để ứng dụng hoạt động trong gia đình bạn. Trẻ em không cung cấp email, mật khẩu hay tên thật. Không có quảng cáo, công cụ phân tích hay theo dõi. Chúng tôi không bán dữ liệu và không chia sẻ cho bất kỳ ai, ngoài các công ty vận hành kỹ thuật cho ứng dụng.",
+  "who": "public",
+  "where": "Privacy policy page: summary paragraph in a highlighted box"
+ },
+ "page_privacy.s1_heading": {
+  "text": "1. Bên kiểm soát dữ liệu",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s1_p1": {
+  "text": "Bên kiểm soát dữ liệu cá nhân là {controller}. Mọi vấn đề liên quan đến dữ liệu, vui lòng liên hệ: <a href=\"mailto:{contact_email}\">{contact_email}</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email",
+   "controller"
+  ]
+ },
+ "page_privacy.s2_heading": {
+  "text": "2. Chúng tôi thu thập dữ liệu gì và để làm gì",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s2_table_header_1": {
+  "text": "Dữ liệu",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 1"
+ },
+ "page_privacy.s2_table_header_2": {
+  "text": "Của ai",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 2"
+ },
+ "page_privacy.s2_table_header_3": {
+  "text": "Mục đích",
+  "who": "public",
+  "max": 20,
+  "where": "Privacy policy page, data table: header of column 3"
+ },
+ "page_privacy.s2_row1_data": {
+  "text": "Địa chỉ email và mật khẩu (chúng tôi chỉ lưu mã băm PBKDF2 của mật khẩu, không bao giờ lưu chính mật khẩu)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'data'"
+ },
+ "page_privacy.s2_row1_whose": {
+  "text": "người lớn",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'whose'"
+ },
+ "page_privacy.s2_row1_purpose": {
+  "text": "đăng nhập, đặt lại mật khẩu khi quên",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 1, column 'purpose'"
+ },
+ "page_privacy.s2_row2_data": {
+  "text": "Tên của người lớn, tên gia đình",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'data'"
+ },
+ "page_privacy.s2_row2_whose": {
+  "text": "người lớn",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'whose'"
+ },
+ "page_privacy.s2_row2_purpose": {
+  "text": "hiển thị cho các thành viên gia đình trong ứng dụng",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 2, column 'purpose'"
+ },
+ "page_privacy.s2_row3_data": {
+  "text": "Tên của trẻ, chọn trong ứng dụng (có thể là biệt danh; chúng tôi đề nghị không nhập họ)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'data'"
+ },
+ "page_privacy.s2_row3_whose": {
+  "text": "trẻ em",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'whose'"
+ },
+ "page_privacy.s2_row3_purpose": {
+  "text": "hiển thị cho các thành viên gia đình trong ứng dụng",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 3, column 'purpose'"
+ },
+ "page_privacy.s2_row4_data": {
+  "text": "Ảnh đại diện (không bắt buộc; điện thoại tự thu nhỏ còn 256 pixel)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'data'"
+ },
+ "page_privacy.s2_row4_whose": {
+  "text": "chỉ người lớn",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'whose'"
+ },
+ "page_privacy.s2_row4_purpose": {
+  "text": "hình hồ sơ để gia đình nhìn thấy",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 4, column 'purpose'"
+ },
+ "page_privacy.s2_row5_data": {
+  "text": "Avatar và khung đã chọn (hình có sẵn trong ứng dụng)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'data'"
+ },
+ "page_privacy.s2_row5_whose": {
+  "text": "mọi người",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'whose'"
+ },
+ "page_privacy.s2_row5_purpose": {
+  "text": "hình hồ sơ để gia đình nhìn thấy",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 5, column 'purpose'"
+ },
+ "page_privacy.s2_row6_data": {
+  "text": "Nhiệm vụ, báo cáo đã làm xong, lượt duyệt, nhận xét của phụ huynh, điểm, hình dán, phần thưởng và tình trạng trao phần thưởng",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'data'"
+ },
+ "page_privacy.s2_row6_whose": {
+  "text": "gia đình",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'whose'"
+ },
+ "page_privacy.s2_row6_purpose": {
+  "text": "để ứng dụng hoạt động",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 6, column 'purpose'"
+ },
+ "page_privacy.s2_row7_data": {
+  "text": "Hình ảnh phụ huynh thêm vào gói hình dán tự tạo",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'data'"
+ },
+ "page_privacy.s2_row7_whose": {
+  "text": "người lớn",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'whose'"
+ },
+ "page_privacy.s2_row7_purpose": {
+  "text": "hình dán và phần thưởng trong gia đình",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 7, column 'purpose'"
+ },
+ "page_privacy.s2_row8_data": {
+  "text": "Cài đặt: múi giờ, giờ yên lặng, giờ nhắc nhở, giao diện ứng dụng",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'data'"
+ },
+ "page_privacy.s2_row8_whose": {
+  "text": "gia đình",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'whose'"
+ },
+ "page_privacy.s2_row8_purpose": {
+  "text": "để ứng dụng hoạt động",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 8, column 'purpose'"
+ },
+ "page_privacy.s2_row9_data": {
+  "text": "Token thông báo đẩy (Firebase Cloud Messaging) và số phiên bản ứng dụng",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'data'"
+ },
+ "page_privacy.s2_row9_whose": {
+  "text": "mọi người",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'whose'"
+ },
+ "page_privacy.s2_row9_purpose": {
+  "text": "gửi thông báo về nhiệm vụ và phần thưởng",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 9, column 'purpose'"
+ },
+ "page_privacy.s2_row10_data": {
+  "text": "Mã phiên đăng nhập (ngẫu nhiên; chúng tôi chỉ lưu mã băm của mã này)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'data'"
+ },
+ "page_privacy.s2_row10_whose": {
+  "text": "mọi người",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'whose'"
+ },
+ "page_privacy.s2_row10_purpose": {
+  "text": "duy trì trạng thái đăng nhập",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 10, column 'purpose'"
+ },
+ "page_privacy.s2_row11_data": {
+  "text": "Địa chỉ IP",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'data'"
+ },
+ "page_privacy.s2_row11_whose": {
+  "text": "mọi người",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'whose'"
+ },
+ "page_privacy.s2_row11_purpose": {
+  "text": "chống dò mật khẩu và mã (bộ đếm số lần thử tự xóa sau 15–60 phút) và nhật ký kỹ thuật của máy chủ (vài ngày)",
+  "who": "public",
+  "where": "Privacy policy page, table of collected data: row 11, column 'purpose'"
+ },
+ "page_privacy.s2_p1": {
+  "text": "Chúng tôi không thu thập vị trí, danh bạ, số điện thoại, mã nhận dạng quảng cáo hay dữ liệu về việc bạn dùng ứng dụng khác. Ứng dụng không có quảng cáo hay công cụ phân tích.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s2_p2": {
+  "text": "Trình quét của Google (Google ML Kit / dịch vụ Google Play) quét mã QR để tham gia gia đình ngay trên điện thoại; ứng dụng không có quyền truy cập máy ảnh hay ảnh chụp từ máy ảnh.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s3_heading": {
+  "text": "3. Trẻ em",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s3_item1": {
+  "text": "Hồ sơ của trẻ do cha, mẹ hoặc người giám hộ tạo và quản lý. Trẻ tham gia bằng mã QR dùng một lần hoặc mã 6 số do người lớn cung cấp; cha, mẹ hoặc người giám hộ là người đồng ý và giám sát.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item2": {
+  "text": "Chúng tôi không thu thập email, mật khẩu, họ, ngày sinh hay vị trí của trẻ. Trẻ chỉ chọn tên (có thể là biệt danh), avatar và khung từ những hình có sẵn trong ứng dụng. Trẻ không thể thêm ảnh.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item3": {
+  "text": "Chỉ gia đình của trẻ trong ứng dụng mới xem được dữ liệu của trẻ. Dữ liệu này không công khai và không đến tay bất kỳ ai khác.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s3_item4": {
+  "text": "Cha, mẹ hoặc người giám hộ có thể đổi tên của trẻ hoặc xóa hồ sơ của trẻ cùng toàn bộ dữ liệu bất cứ lúc nào (Cài đặt → chọn con → Xóa khỏi gia đình).",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_heading": {
+  "text": "4. Cơ sở pháp lý (theo GDPR của EU)",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s4_item1": {
+  "text": "Thực hiện hợp đồng, tức là cung cấp dịch vụ bạn đang dùng (điểm b khoản 1 Điều 6 GDPR): tài khoản, gia đình, nhiệm vụ, thông báo.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item2": {
+  "text": "Lợi ích hợp pháp (điểm f khoản 1 Điều 6 GDPR): bảo mật, chống lạm dụng, nhật ký kỹ thuật.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s4_item3": {
+  "text": "Chúng tôi xử lý dữ liệu của trẻ theo yêu cầu và dưới sự giám sát của cha, mẹ hoặc người giám hộ – người tạo hồ sơ cho trẻ.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_heading": {
+  "text": "5. Dữ liệu nằm ở đâu và ai xử lý",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s5_p1": {
+  "text": "Chúng tôi không bán dữ liệu và không chia sẻ dữ liệu cho công ty khác vì mục đích tiếp thị. Chúng tôi chỉ dùng các nhà cung cấp vận hành kỹ thuật cho ứng dụng theo yêu cầu của chúng tôi:",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_item1": {
+  "text": "<strong>Cloudflare, Inc.</strong>: máy chủ ứng dụng, cơ sở dữ liệu và tệp (Cloudflare Workers, D1, R2). Cơ sở dữ liệu và tệp được lưu trữ ở châu Âu (khu vực Tây Âu). Cloudflare cũng gửi email chứa mã đổi mật khẩu (Cloudflare Email Sending).",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item2": {
+  "text": "<strong>Google (Firebase Cloud Messaging)</strong>: gửi thông báo đẩy đến điện thoại. Thông báo chứa đoạn văn bản ngắn, ví dụ tên nhiệm vụ và tên người.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_item3": {
+  "text": "<strong>Google ML Kit / dịch vụ Google Play</strong>: trình quét mã QR chạy ngay trên điện thoại.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s5_p2": {
+  "text": "Nếu nhà cung cấp xử lý dữ liệu bên ngoài Khu vực Kinh tế châu Âu (EEA), việc này dựa trên các điều khoản hợp đồng tiêu chuẩn hoặc quyết định của Ủy ban châu Âu về mức độ bảo vệ tương xứng.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s5_p3": {
+  "text": "Kết nối với máy chủ luôn được mã hóa (HTTPS). Ảnh và hình chỉ truy cập được qua đường dẫn có chữ ký, hiệu lực tối đa 48 giờ.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s6_heading": {
+  "text": "6. Chúng tôi lưu dữ liệu trong bao lâu",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s6_item1": {
+  "text": "Dữ liệu tài khoản và gia đình: chừng nào tài khoản còn tồn tại. Khi tài khoản hoặc gia đình bị xóa, dữ liệu bị xóa ngay, kể cả ảnh.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item2": {
+  "text": "Mã mời và mã đổi mật khẩu: có hiệu lực 15 phút, sau đó không dùng được nữa.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item3": {
+  "text": "Bộ đếm số lần thử đăng nhập (kèm địa chỉ IP hoặc email): từ 15 phút đến 1 giờ.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item4": {
+  "text": "Nhật ký kỹ thuật của máy chủ tại Cloudflare: vài ngày.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s6_item5": {
+  "text": "Token thông báo: đến khi đăng xuất, xóa tài khoản hoặc khi Google vô hiệu hóa token.",
+  "who": "public",
+  "where": "Privacy policy page: list item"
+ },
+ "page_privacy.s7_heading": {
+  "text": "7. Xóa tài khoản",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s7_p1": {
+  "text": "Bạn có thể xóa tài khoản trong ứng dụng: Cài đặt → Tài khoản → Xóa tài khoản. Quản trị viên gia đình có thể chuyển vai trò quản trị viên cho người lớn khác rồi chỉ xóa tài khoản của mình, hoặc xóa cả gia đình cùng toàn bộ dữ liệu. Bạn cũng có thể gửi email đến <a href=\"mailto:{contact_email}\">{contact_email}</a> từ địa chỉ email của tài khoản. Chi tiết: <a href=\"/delete-account\">cách xóa tài khoản</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_heading": {
+  "text": "8. Quyền của bạn",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s8_p1": {
+  "text": "Bạn có quyền truy cập, chỉnh sửa và xóa dữ liệu của mình, yêu cầu hạn chế xử lý, nhận dữ liệu để chuyển đi nơi khác và phản đối việc xử lý. Cha, mẹ hoặc người giám hộ thực hiện các quyền này thay cho trẻ. Phần lớn thay đổi bạn có thể tự làm trong ứng dụng; với các yêu cầu khác, hãy gửi email đến <a href=\"mailto:{contact_email}\">{contact_email}</a>, chúng tôi sẽ trả lời trong vòng 30 ngày.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_privacy.s8_p2": {
+  "text": "Bạn cũng có quyền khiếu nại với cơ quan giám sát của Ba Lan – Chủ tịch Văn phòng Bảo vệ dữ liệu cá nhân (Prezes Urzędu Ochrony Danych Osobowych, UODO), ul. Stawki 2, 00-193 Warszawa, Ba Lan, <a href=\"https://uodo.gov.pl\">uodo.gov.pl</a>.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_privacy.s9_heading": {
+  "text": "9. Thay đổi",
+  "who": "public",
+  "where": "Privacy policy page: section heading (H2)"
+ },
+ "page_privacy.s9_p1": {
+  "text": "Chúng tôi sẽ thông báo trong ứng dụng khi chính sách này có thay đổi quan trọng. Ngày cập nhật gần nhất ở đầu trang.",
+  "who": "public",
+  "where": "Privacy policy page: paragraph"
+ },
+ "page_delete.html_title": {
+  "text": "Xóa tài khoản",
+  "who": "public",
+  "where": "Account deletion page: browser tab title (inserted into page_common.html_title)"
+ },
+ "page_delete.title": {
+  "text": "Cách xóa tài khoản trong ứng dụng {app_name}",
+  "who": "public",
+  "where": "Account deletion page: H1 heading of the page"
+ },
+ "page_delete.subtitle": {
+  "text": "Ứng dụng {app_name}, {controller}",
+  "who": "public",
+  "where": "Account deletion page: grey subtitle under the H1",
+  "vars": [
+   "controller"
+  ]
+ },
+ "page_delete.in_app_heading": {
+  "text": "Trong ứng dụng (xóa ngay)",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.in_app_item1": {
+  "text": "Đăng nhập bằng tài khoản người lớn.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item2": {
+  "text": "Mở <strong>Cài đặt</strong> và cuộn xuống mục <strong>Tài khoản</strong>.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item3": {
+  "text": "Nhấn <strong>Xóa tài khoản</strong>.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_item4": {
+  "text": "Nhập mật khẩu và xác nhận.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.in_app_p1": {
+  "text": "<strong>Quản trị viên gia đình</strong> (người lớn đã tạo gia đình, hoặc người được chuyển giao vai trò này): nếu bạn muốn rời đi nhưng vẫn giữ gia đình, trước tiên hãy chuyển vai trò cho người lớn khác: <strong>Cài đặt → Phụ huynh và người giám hộ → Chuyển vai trò quản trị viên</strong> (nút này cũng có trong cửa sổ <strong>Xóa gia đình</strong>). Sau đó xóa tài khoản của bạn bằng nút <strong>Xóa tài khoản</strong> ở cuối Cài đặt; gia đình vẫn còn, và các nhiệm vụ bạn đã tạo sẽ chuyển sang quản trị viên mới. Bạn cũng có thể xóa ngay cả gia đình bằng nút <strong>Xóa gia đình</strong> ở cuối Cài đặt. Nếu bạn là người lớn duy nhất, bạn chỉ có thể xóa cả gia đình.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.in_app_p2": {
+  "text": "Hồ sơ của trẻ do quản trị viên gia đình xóa: <strong>Cài đặt → nhấn vào tên của con → Xóa khỏi gia đình</strong>. Trẻ không có tài khoản riêng bằng email.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.by_email_heading": {
+  "text": "Qua email (trong vòng 30 ngày)",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.by_email_p1": {
+  "text": "Nếu bạn không vào được ứng dụng, hãy gửi email đến <a href=\"mailto:{contact_email}?subject=X%C3%B3a%20t%C3%A0i%20kho%E1%BA%A3n\">{contact_email}</a> từ địa chỉ email bạn dùng để đăng nhập, yêu cầu xóa tài khoản (hoặc cả gia đình, nếu bạn là quản trị viên). Chúng tôi sẽ xóa dữ liệu trong vòng 30 ngày và xác nhận qua email.",
+  "who": "public",
+  "where": "Account deletion page: paragraph",
+  "vars": [
+   "contact_email"
+  ]
+ },
+ "page_delete.what_deleted_heading": {
+  "text": "Những gì sẽ bị xóa",
+  "who": "public",
+  "where": "Account deletion page: section heading (H2)"
+ },
+ "page_delete.what_deleted_item1": {
+  "text": "<strong>Tài khoản người lớn:</strong> email, mã băm mật khẩu, tên, ảnh đại diện, phiên đăng nhập, token thông báo, mã mời và mã đổi mật khẩu. Các nhiệm vụ người này đã tạo vẫn ở lại trong gia đình (chuyển cho quản trị viên, kể cả quản trị viên mới nếu người xóa tài khoản đã chuyển giao vai trò), nhưng không còn dữ liệu của người đó.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item2": {
+  "text": "<strong>Cả gia đình (quản trị viên):</strong> tất cả thành viên và dữ liệu của họ, nhiệm vụ, báo cáo đã làm xong, điểm, hình dán, phần thưởng, gói hình dán tự tạo, mọi ảnh và hình, cài đặt của gia đình.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_item3": {
+  "text": "<strong>Hồ sơ của trẻ:</strong> tên, avatar và khung, điểm, hình dán, lịch sử nhiệm vụ và phần thưởng, phiên đăng nhập và token thông báo.",
+  "who": "public",
+  "where": "Account deletion page: list item"
+ },
+ "page_delete.what_deleted_p1": {
+  "text": "Xóa trong ứng dụng có hiệu lực ngay và không thể khôi phục. Chúng tôi không giữ bản sao dữ liệu đã xóa. Nhật ký kỹ thuật ngắn hạn của máy chủ (địa chỉ IP, thời gian truy cập) tự biến mất sau vài ngày.",
+  "who": "public",
+  "where": "Account deletion page: paragraph"
+ },
+ "page_delete.what_deleted_p2": {
+  "text": "<a href=\"/privacy\">Chính sách quyền riêng tư</a>",
+  "who": "public",
+  "where": "Account deletion page: link to the privacy policy at the end of the page"
+ },
+ "page_delete.mailto_subject": {
+  "text": "Xóa tài khoản",
+  "who": "public",
+  "where": "Account deletion page: default email subject in the mailto link (URL-encoded)"
+ },
+ "tester_email.subject": {
+  "text": "Đã có phiên bản mới của ứng dụng {app_name} ({version})!",
+  "who": "public",
+  "where": "Email to testers (Google Play): subject line",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.header_tagline": {
+  "text": "nhiệm vụ gia đình · phiên bản {version}",
+  "who": "public",
+  "max": 40,
+  "where": "Email to testers (Google Play): HTML header, caption under the app name (small font)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.greeting": {
+  "text": "Chào cả nhà!",
+  "who": "public",
+  "where": "Email to testers (Google Play): greeting (HTML and text)"
+ },
+ "tester_email.intro_html": {
+  "text": "Ứng dụng {app_name} vừa có phiên bản mới. Cảm ơn các bạn đã cùng chúng tôi thử nghiệm!",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (HTML)"
+ },
+ "tester_email.intro_text": {
+  "text": "Ứng dụng {app_name} vừa có phiên bản mới ({version}). Cảm ơn các bạn đã cùng chúng tôi thử nghiệm!",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph (text version)",
+  "vars": [
+   "version"
+  ]
+ },
+ "tester_email.whats_new_heading": {
+  "text": "Có gì mới",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the box listing what is new (with a colon in the text version); list items are release notes from a file"
+ },
+ "tester_email.parents_heading": {
+  "text": "Dành cho phụ huynh",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for parents (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.parents_not_yet_heading": {
+  "text": "Chưa tham gia thử nghiệm?",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_join_html": {
+  "text": "Hãy tham gia và cài ứng dụng từ Google Play bằng chính tài khoản Google đã nhận email này.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who have not joined yet (HTML)"
+ },
+ "tester_email.parents_join_text": {
+  "text": "Chưa tham gia thử nghiệm? Hãy tham gia tại đây (bằng chính tài khoản Google đã nhận email này):",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the opt-in link (text version; the link is on the next line)"
+ },
+ "tester_email.join_button": {
+  "text": "Tham gia thử nghiệm",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): orange button, the Google Play opt-in link"
+ },
+ "tester_email.pending_review": {
+  "text": "Google vẫn đang xét duyệt phiên bản này. Các bạn có thể tham gia thử nghiệm ngay bây giờ; nếu Google Play báo ứng dụng không khả dụng, hãy quay lại sau vài giờ.",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note under the button, only when the version is awaiting review (PENDING_REVIEW=1)"
+ },
+ "tester_email.parents_already_heading": {
+  "text": "Đã tham gia thử nghiệm?",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the parents' section, for testers who have not joined the test yet"
+ },
+ "tester_email.parents_update_html": {
+  "text": "Hãy cập nhật ứng dụng trên Google Play.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for testers who already joined (HTML)"
+ },
+ "tester_email.parents_update_text": {
+  "text": "Đã tham gia thử nghiệm? Hãy cập nhật ứng dụng trên Google Play:",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the store link (text version)"
+ },
+ "tester_email.store_button": {
+  "text": "Mở trên Google Play",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the app's Google Play page"
+ },
+ "tester_email.kids_heading": {
+  "text": "Dành cho các con",
+  "who": "public",
+  "max": 30,
+  "where": "Email to testers (Google Play): heading of the section for children (HTML with an emoji; in the text version in capitals)"
+ },
+ "tester_email.kids_intro": {
+  "text": "Google Play không cho trẻ em (tài khoản Google của người chưa thành niên) tham gia thử nghiệm. Trong thời gian thử nghiệm, con có thể dùng ứng dụng {app_name} theo một trong hai cách:",
+  "who": "public",
+  "where": "Email to testers (Google Play): introduction paragraph of the children's section (HTML and text)"
+ },
+ "tester_email.kids_no_phone_heading": {
+  "text": "Con chưa có điện thoại riêng",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_body": {
+  "text": "Hãy dùng ứng dụng từ Google Play trên điện thoại của phụ huynh: trong Cài đặt, chọn “Chuyển sang tài khoản của con” rồi đưa điện thoại cho con. Để quay lại tài khoản phụ huynh, hãy mở khóa bằng vân tay, mã PIN hoặc hình mở khóa, giống như khi mở khóa điện thoại.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_no_phone_text": {
+  "text": "Con chưa có điện thoại riêng: hãy dùng ứng dụng từ Google Play trên điện thoại của phụ huynh. Trong Cài đặt, chọn “Chuyển sang tài khoản của con” rồi đưa điện thoại cho con. Để quay lại tài khoản phụ huynh, hãy mở khóa bằng vân tay, mã PIN hoặc hình mở khóa, giống như khi mở khóa điện thoại.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph (text version)"
+ },
+ "tester_email.kids_own_phone_heading": {
+  "text": "Con đã có điện thoại riêng",
+  "who": "public",
+  "where": "Email to testers (Google Play): bold subheading in the children's section, for a child without their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_body": {
+  "text": "Hãy cài ứng dụng lên điện thoại đó từ đường liên kết này. Android sẽ hỏi có cho phép cài ứng dụng ngoài cửa hàng không; các phiên bản sau, ứng dụng sẽ tự tải về.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph under the subheading for a child with their own phone (HTML)"
+ },
+ "tester_email.kids_own_phone_text": {
+  "text": "Con đã có điện thoại riêng: hãy cài ứng dụng lên điện thoại đó từ đường liên kết này (Android sẽ hỏi có cho phép cài ứng dụng ngoài cửa hàng không; các phiên bản sau, ứng dụng sẽ tự tải về):",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph with the APK link (text version)"
+ },
+ "tester_email.kids_apk_button": {
+  "text": "Tải về điện thoại của con",
+  "who": "public",
+  "max": 28,
+  "where": "Email to testers (Google Play): white button, link to the APK file"
+ },
+ "tester_email.kids_after_launch": {
+  "text": "Sau khi chính thức ra mắt, ứng dụng {app_name} trên Google Play cũng sẽ cài được trên điện thoại của con.",
+  "who": "public",
+  "where": "Email to testers (Google Play): small grey note at the end of the children's section (HTML and text)"
+ },
+ "tester_email.feedback_html": {
+  "text": "Có gì chưa ổn hoặc có ý tưởng mới? Hãy trả lời email này, chúng tôi đọc hết mọi thư.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (HTML)"
+ },
+ "tester_email.feedback_text": {
+  "text": "Có gì chưa ổn hoặc có ý tưởng mới? Chỉ cần trả lời email này.",
+  "who": "public",
+  "where": "Email to testers (Google Play): paragraph encouraging feedback (text version)"
+ },
+ "tester_email.signoff": {
+  "text": "Gửi cái ôm thật chặt đến cả nhà!",
+  "who": "public",
+  "where": "Email to testers (Google Play): farewell line before the studio signature (HTML and text)"
+ },
+ "tester_email.footer_unsubscribe": {
+  "text": "Các bạn nhận được email này vì có tên trong danh sách người thử nghiệm ứng dụng {app_name}. Không muốn thử nghiệm nữa? Chỉ cần trả lời “hủy đăng ký”.",
+  "who": "public",
+  "where": "Email to testers (Google Play): footer (small grey font, HTML only)"
+ }
+}

@@ -1,0 +1,1765 @@
+{
+ "cs": {
+  "child_profile.notebook_title": {
+   "text": "Notýsek",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Nalepuj samolepky, kam chceš",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Notýsek",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Nalepit",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Papír",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Nová strana",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Tato strana je už plná",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "Notýsek je už plný",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Samolepky posouvej prstem. Dvěma prsty je otočíš a změníš jejich velikost.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Prázdná strana. Nalep sem něco!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Samolepka: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Strana notýsku {page}",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Strany notýsku",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Upravit samolepku",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Posunout doleva",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Posunout doprava",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Posunout nahoru",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Posunout dolů",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Menší",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Větší",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Otočit doleva",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Otočit doprava",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Odlepit",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Hotovo",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Vyber si samolepku",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "Samolepka ti zůstane v albu, takže ji můžeš lepit, kolikrát chceš.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Zatím nemáš žádné samolepky. Dostaneš je za splněné úkoly!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "Papír se změní na této straně.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Vzor",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Barva",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Linky",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Čtverečky",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Tečky",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Čistý",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Jako motiv",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Krémový",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Růžový",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Mátový",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Blankytný",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Šeříkový",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "one": "{names} už tento úkol má. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho odešlete, dostane ho podruhé.",
+    "few": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho odešlete, dostanou ho podruhé.",
+    "many": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho odešlete, dostanou ho podruhé.",
+    "other": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho odešlete, dostanou ho podruhé."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ },
+ "sk": {
+  "child_profile.notebook_title": {
+   "text": "Notesík",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Nalepuj nálepky, kam len chceš",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Notesík",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Nalepiť",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Papier",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Nová strana",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Táto strana je už plná",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "Notesík je už plný",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Nálepky posúvaj prstom. Dvoma prstami ich otočíš a zmeníš ich veľkosť.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Prázdna strana. Nalep sem niečo!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Nálepka: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Strana notesíka {page}",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Strany notesíka",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Upraviť nálepku",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Posunúť doľava",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Posunúť doprava",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Posunúť hore",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Posunúť dole",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Menšia",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Väčšia",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Otočiť doľava",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Otočiť doprava",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Odlepiť",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Hotovo",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Vyber si nálepku",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "Nálepka ti zostane v albume, takže ju môžeš lepiť, koľkokrát chceš.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Zatiaľ nemáš žiadne nálepky. Dostaneš ich za splnené úlohy!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "Papier sa zmení na tejto strane.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Vzor",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Farba",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Linajky",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Štvorčeky",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Bodky",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Čistý",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Ako motív",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Krémový",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Ružový",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Mätový",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Blankytný",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Orgovánový",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "one": "{names} už túto úlohu má. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju odošlete, dostane ju druhýkrát.",
+    "few": "{names} už túto úlohu majú. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju odošlete, dostanú ju druhýkrát.",
+    "many": "{names} už túto úlohu majú. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju odošlete, dostanú ju druhýkrát.",
+    "other": "{names} už túto úlohu majú. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju odošlete, dostanú ju druhýkrát."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ },
+ "lt": {
+  "child_profile.notebook_title": {
+   "text": "Lipdukų knygelė",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Klijuok lipdukus, kur tik nori",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Lipdukų knygelė",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Priklijuoti",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Popierius",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Naujas puslapis",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Šis puslapis jau pilnas",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "Knygelė jau pilna",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Stumdyk lipdukus pirštu. Dviem pirštais juos pasuksi ir pakeisi jų dydį.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Tuščias puslapis. Priklijuok ką nors!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Lipdukas: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Knygelės puslapis {page}",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Knygelės puslapiai",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Keisti lipduką",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Pastumti į kairę",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Pastumti į dešinę",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Pastumti aukštyn",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Pastumti žemyn",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Mažesnis",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Didesnis",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Pasukti į kairę",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Pasukti į dešinę",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Atklijuoti",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Baigta",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Pasirink lipduką",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "Lipdukas lieka albume, tad gali jį klijuoti tiek kartų, kiek nori.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Dar neturi lipdukų. Jų gausi už atliktas užduotis!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "Popierius pasikeis šiame puslapyje.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Raštas",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Spalva",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Linijos",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Langeliai",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Taškeliai",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Be rašto",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Kaip tema",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Kreminis",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Rožinis",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Mėtinis",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Žydras",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Alyvinis",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "one": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei išsiųsite, vaikas ją gaus dar kartą.",
+    "few": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei išsiųsite, vaikai ją gaus dar kartą.",
+    "many": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei išsiųsite, vaikai ją gaus dar kartą.",
+    "other": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei išsiųsite, vaikai ją gaus dar kartą."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ },
+ "nb": {
+  "child_profile.notebook_title": {
+   "text": "Klistrebok",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Klistre klistremerker akkurat der du vil",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Klistrebok",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Klistre på",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Papir",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Ny side",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Denne siden er full",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "Klistreboken er full",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Flytt klistremerkene med fingeren. Med to fingre kan du vri på dem og gjøre dem større eller mindre.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Tom side. Klistre på noe!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Klistremerke: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Side {page} i klistreboken",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Sider i klistreboken",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Endre klistremerket",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Flytt til venstre",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Flytt til høyre",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Flytt opp",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Flytt ned",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Mindre",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Større",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Drei til venstre",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Drei til høyre",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Ta av",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Ferdig",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Velg klistremerke",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "Klistremerket blir værende i albumet, så du kan klistre det på så mange ganger du vil.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Du har ingen klistremerker ennå. Du får dem når du klarer oppdrag!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "Papiret endres på denne siden.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Mønster",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Farge",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Linjert",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Rutete",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Prikkete",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Blankt",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Temafarge",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Krem",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Rosa",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Mint",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Lyseblå",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Lyselilla",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "one": "{names} har allerede dette oppdraget. Du kan endre det med «{button}» ved oppdraget du allerede har gitt. Gir du det likevel, får barnet det én gang til.",
+    "other": "{names} har allerede dette oppdraget. Du kan endre det med «{button}» ved oppdraget du allerede har gitt. Gir du det likevel, får barna det én gang til."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ },
+ "sv": {
+  "child_profile.notebook_title": {
+   "text": "Klistermärkesbok",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Klistra klistermärken precis var du vill",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Klistermärkesbok",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Klistra in",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Papper",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Ny sida",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Den här sidan är full",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "Klistermärkesboken är full",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Flytta klistermärkena med fingret. Med två fingrar kan du vrida dem och göra dem större eller mindre.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Tom sida. Klistra in något!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Klistermärke: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Sida {page} i klistermärkesboken",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Sidor i klistermärkesboken",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Ändra klistermärket",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Flytta åt vänster",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Flytta åt höger",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Flytta upp",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Flytta ner",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Mindre",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Större",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Vrid åt vänster",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Vrid åt höger",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Ta loss",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Klar",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Välj klistermärke",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "Klistermärket finns kvar i albumet, så du kan klistra in det hur många gånger du vill.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Du har inga klistermärken än. Du får dem när du klarar uppdrag!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "Papperet ändras på den här sidan.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Mönster",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Färg",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Linjerat",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Rutat",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Prickigt",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Olinjerat",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Temafärg",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Krämvit",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Rosa",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Mint",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Ljusblå",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Ljuslila",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "one": "{names} har redan det här uppdraget. Vill du ändra det, trycker du på ”{button}” vid uppdraget du redan har gett. Ger du det ändå, får barnet det en gång till.",
+    "other": "{names} har redan det här uppdraget. Vill du ändra det, trycker du på ”{button}” vid uppdraget du redan har gett. Ger du det ändå, får barnen det en gång till."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ },
+ "da": {
+  "child_profile.notebook_title": {
+   "text": "Klistermærkebog",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Sæt klistermærker lige hvor du vil",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Klistermærkebog",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Klistr på",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Papir",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Ny side",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Denne side er fuld",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "Klistermærkebogen er fuld",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Flyt klistermærkerne med fingeren. Med to fingre kan du dreje dem og gøre dem større eller mindre.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Tom side. Klistr noget på!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Klistermærke: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Side {page} i klistermærkebogen",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Sider i klistermærkebogen",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Tilpas klistermærket",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Flyt til venstre",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Flyt til højre",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Flyt op",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Flyt ned",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Mindre",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Større",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Drej til venstre",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Drej til højre",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Tag af",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Færdig",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Vælg et klistermærke",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "Klistermærket bliver i albummet, så du kan sætte det på lige så mange gange du vil.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Du har ingen klistermærker endnu. Du får dem når du klarer udfordringer!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "Papiret skifter på denne side.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Mønster",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Farve",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Linjeret",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Ternet",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Prikket",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Ulinjeret",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Temafarve",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Creme",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Lyserød",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Mint",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Lyseblå",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Lyslilla",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "one": "{names} har allerede denne udfordring. Du kan rette den med »{button}« ved den udfordring der allerede er givet. Giver du den alligevel, får barnet den én gang til.",
+    "other": "{names} har allerede denne udfordring. Du kan rette den med »{button}« ved den udfordring der allerede er givet. Giver du den alligevel, får børnene den én gang til."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ },
+ "fi": {
+  "child_profile.notebook_title": {
+   "text": "Tarrakirja",
+   "who": "child",
+   "where": "Child's profile, tile above the sticker collection section – title (opens the sticker notebook)",
+   "max": 20
+  },
+  "child_profile.notebook_hint": {
+   "text": "Liimaa tarrat ihan mihin haluat",
+   "who": "child",
+   "where": "Child's profile, sticker notebook tile – grey caption under the title",
+   "max": 50
+  },
+  "child_notebook.title": {
+   "text": "Tarrakirja",
+   "who": "child",
+   "where": "Sticker notebook screen, heading with a back button",
+   "max": 24
+  },
+  "child_notebook.add_sticker": {
+   "text": "Liimaa tarra",
+   "who": "child",
+   "where": "Sticker notebook screen, main button under the page (opens the sticker choice)",
+   "max": 14
+  },
+  "child_notebook.paper": {
+   "text": "Paperi",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page and title of the sheet for choosing the paper (page pattern and colour)",
+   "max": 14
+  },
+  "child_notebook.add_page": {
+   "text": "Uusi sivu",
+   "who": "child",
+   "where": "Sticker notebook screen, button under the page (adds a page at the end)",
+   "max": 16
+  },
+  "child_notebook.page_full": {
+   "text": "Tämä sivu on jo täynnä",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (30 stickers on the page)",
+   "max": 40
+  },
+  "child_notebook.notebook_full": {
+   "text": "Tarrakirja on jo täynnä",
+   "who": "child",
+   "where": "Sticker notebook screen, short notice in place of the add-sticker button (200 stickers in the whole notebook)",
+   "max": 40
+  },
+  "child_notebook.hint": {
+   "text": "Siirrä tarroja sormella. Kahdella sormella voit kääntää niitä ja muuttaa niiden kokoa.",
+   "who": "child",
+   "where": "Sticker notebook screen, grey text under the buttons",
+   "max": null
+  },
+  "child_notebook.empty_page": {
+   "text": "Tyhjä sivu. Liimaa jotain!",
+   "who": "child",
+   "where": "Sticker notebook screen, text in the middle of an empty page",
+   "max": 40
+  },
+  "child_notebook.sticker_aria": {
+   "text": "Tarra: {name}",
+   "who": "child",
+   "where": "aria-label of a sticker on a notebook page (a tap selects it for editing)",
+   "max": null
+  },
+  "child_notebook.page_region_aria": {
+   "text": "Tarrakirjan sivu {page}",
+   "who": "child",
+   "where": "aria-label of the notebook page area",
+   "max": null
+  },
+  "child_notebook.pager_aria": {
+   "text": "Tarrakirjan sivut",
+   "who": "child",
+   "where": "aria-label of the page navigation under the notebook",
+   "max": null
+  },
+  "child_notebook.edit_aria": {
+   "text": "Muokkaa tarraa",
+   "who": "child",
+   "where": "aria-label of the button bar shown under the page while a sticker is selected",
+   "max": null
+  },
+  "child_notebook.move_left": {
+   "text": "Siirrä vasemmalle",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_right": {
+   "text": "Siirrä oikealle",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_up": {
+   "text": "Siirrä ylös",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.move_down": {
+   "text": "Siirrä alas",
+   "who": "child",
+   "where": "aria-label of an arrow button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.smaller": {
+   "text": "Pienemmäksi",
+   "who": "child",
+   "where": "aria-label of the minus button on the selected sticker's bar (makes it smaller)",
+   "max": null
+  },
+  "child_notebook.bigger": {
+   "text": "Isommaksi",
+   "who": "child",
+   "where": "aria-label of the plus button on the selected sticker's bar (makes it bigger)",
+   "max": null
+  },
+  "child_notebook.rotate_left": {
+   "text": "Käännä vasemmalle",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.rotate_right": {
+   "text": "Käännä oikealle",
+   "who": "child",
+   "where": "aria-label of a rotate button on the selected sticker's bar",
+   "max": null
+  },
+  "child_notebook.remove": {
+   "text": "Irrota",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: takes it off the page (it stays in the collection)",
+   "max": 12
+  },
+  "child_notebook.done": {
+   "text": "Valmis",
+   "who": "child",
+   "where": "Button on the selected sticker's bar: finishes editing (deselects)",
+   "max": 12
+  },
+  "child_notebook.picker_title": {
+   "text": "Valitse tarra",
+   "who": "child",
+   "where": "Title of the sheet with the child's stickers grouped by album",
+   "max": 30
+  },
+  "child_notebook.picker_hint": {
+   "text": "Tarra jää albumiin, joten voit liimata sen niin monta kertaa kuin haluat.",
+   "who": "child",
+   "where": "Sticker choice sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.picker_empty": {
+   "text": "Sinulla ei ole vielä tarroja. Saat niitä, kun teet tehtäviä!",
+   "who": "child",
+   "where": "Sticker choice sheet, empty state (the child has no stickers yet)",
+   "max": null
+  },
+  "child_notebook.paper_hint": {
+   "text": "Paperi vaihtuu tällä sivulla.",
+   "who": "child",
+   "where": "Paper sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.paper_pattern": {
+   "text": "Kuvio",
+   "who": "child",
+   "where": "Paper sheet, heading over the page pattern tiles (lines, grid…)",
+   "max": 20
+  },
+  "child_notebook.paper_color": {
+   "text": "Väri",
+   "who": "child",
+   "where": "Paper sheet, heading over the page colour tiles",
+   "max": 20
+  },
+  "child_notebook.pattern_lines": {
+   "text": "Viivat",
+   "who": "child",
+   "where": "Paper sheet, tile caption: lined paper",
+   "max": 10
+  },
+  "child_notebook.pattern_grid": {
+   "text": "Ruudut",
+   "who": "child",
+   "where": "Paper sheet, tile caption: squared (grid) paper",
+   "max": 10
+  },
+  "child_notebook.pattern_dots": {
+   "text": "Pilkut",
+   "who": "child",
+   "where": "Paper sheet, tile caption: dotted paper",
+   "max": 10
+  },
+  "child_notebook.pattern_plain": {
+   "text": "Tyhjä",
+   "who": "child",
+   "where": "Paper sheet, tile caption: plain paper without a pattern",
+   "max": 10
+  },
+  "child_notebook.color_theme": {
+   "text": "Teemaväri",
+   "who": "child",
+   "where": "Paper sheet, tile caption: page colour matching the chosen app theme",
+   "max": 10
+  },
+  "child_notebook.color_cream": {
+   "text": "Kerma",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_pink": {
+   "text": "Pinkki",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_mint": {
+   "text": "Minttu",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_sky": {
+   "text": "Taivas",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "child_notebook.color_lilac": {
+   "text": "Liila",
+   "who": "child",
+   "where": "Paper sheet, colour tile caption",
+   "max": 10
+  },
+  "parent_tasks_assign.already_has_note": {
+   "plural": {
+    "one": "{names} on jo saanut tämän tehtävän. Voit muuttaa sitä jo annetun tehtävän kohdalta painikkeesta ”{button}”. Jos annat sen silti, lapsi saa tehtävän toisen kerran.",
+    "other": "{names} ovat jo saaneet tämän tehtävän. Voit muuttaa sitä jo annetun tehtävän kohdalta painikkeesta ”{button}”. Jos annat sen silti, lapset saavat tehtävän toisen kerran."
+   },
+   "who": "parent",
+   "where": "Form for assigning a mission from a template, gentle info box under the child picker; shown when the parent picks a child who already has this mission (a running series or an assignment for today or later). Sending is still allowed",
+   "max": null
+  }
+ }
+}

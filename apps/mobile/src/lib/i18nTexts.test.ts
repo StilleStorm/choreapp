@@ -81,6 +81,14 @@ describe('texts of lib tables, other languages', () => {
     expect(doneLabel.for(undefined)).toBe('Я зробила!');
   });
 
+  it('Vietnamese: no grammatical gender, so no choice of done label; Buy Me a Coffee', async () => {
+    await i18n.use('vi', false);
+    expect(doneLabel.hasForms).toBe(false);
+    expect(doneLabel.for(undefined)).toBe('Xong rồi!');
+    expect(supportUrl()).toContain('buymeacoffee.com');
+    expect(recurrenceText({ kind: 'weekly', interval: 1, days: [1, 3] })).toMatch(/T2, T4$/);
+  });
+
   it('Japanese joins weekdays its own way', async () => {
     await i18n.use('ja', false);
     expect(recurrenceText({ kind: 'weekly', interval: 1, days: [1, 3] })).toBe('毎週：月・水');

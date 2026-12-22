@@ -39,6 +39,7 @@ The files are data only. Nothing reads them yet: the seeding script (`scripts/de
 | pt | Alice, Miguel | Mãe, Pai | Família Silva | Silva |
 | nl | Emma, Lucas | Mama, Papa | Familie De Vries | De Vries |
 | ja | ひまり, はると (Himari, Haruto) | ママ, パパ | 田中家 (Tanaka-ke) | 田中 (Tanaka) |
+| vi | Ngọc, Khôi | Mẹ, Bố | Gia đình Nguyễn | Nguyễn |
 
 ## How the files were made
 

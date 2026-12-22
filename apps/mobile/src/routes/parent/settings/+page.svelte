@@ -146,6 +146,25 @@
     if (selected?.id === child.id) selected = session.member(child.id) ?? selected;
   }
 
+  /**
+   * Sharing notebook pages: a child's setting that only adults change (any
+   * adult, like the rest of a child's profile). Off by default; saved at once.
+   */
+  async function setNotebookShare(child: MemberDto, box: HTMLInputElement) {
+    const on = box.checked;
+    memberError = '';
+    await busy.run(async () => {
+      try {
+        await api.patch<MemberDto>(`/v1/members/${child.id}`, { notebookShare: on });
+        await session.refresh();
+        if (selected?.id === child.id) selected = session.member(child.id) ?? selected;
+      } catch (e) {
+        box.checked = !on;
+        memberError = errorMessage(e);
+      }
+    }, 'notebook-share');
+  }
+
   // Theme avatars: adults may wear them too, instead of a photo.
   let avatarsOpen = $state(false);
   let themeAvatars = $state<ItemDto[]>([]);
@@ -603,6 +622,21 @@
       <div class="list">
         <LanguagePicker value={child.locale ?? 'pl'} onpick={(code) => setChildLanguage(child, code)} />
       </div>
+      <div class="share-setting">
+        <label class="inline">
+          <span class="grow">{t('parent_settings.notebook_share_label')}</span>
+          <span class="switch">
+            <input
+              type="checkbox"
+              checked={child.notebookShare === true}
+              disabled={busy.is('notebook-share')}
+              onchange={(e) => setNotebookShare(child, e.currentTarget)}
+            />
+            <span></span>
+          </span>
+        </label>
+        <p class="hint muted small">{t('parent_settings.notebook_share_hint')}</p>
+      </div>
       <p class="device-status"><Icon name="phone" size={18} /> {deviceStatus(deviceCount(selected))}</p>
       <button class="btn block" onclick={() => openInvite('child', selected, true)}>
         <Icon name="plus" /> {t('parent_settings.add_device_button')}
@@ -823,6 +857,22 @@
   .separate,
   .danger-zone {
     margin-top: 24px;
+  }
+  /* The checkbox lines up with the first line of its label; the hint under the label. */
+  /* The label, and the same on/off switch as the sticker packs (app.css), on the right. */
+  .share-setting .inline {
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .share-setting .grow {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .share-setting .hint {
+    margin: 2px 0 0;
   }
   .device-status {
     display: flex;

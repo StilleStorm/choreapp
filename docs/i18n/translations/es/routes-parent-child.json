@@ -105,6 +105,13 @@
  "parent_tasks_assign.submit_button": {
   "text": "Asignar"
  },
+ "parent_tasks_assign.already_has_note": {
+  "plural": {
+   "one": "{names} ya tiene esta misión. Puedes cambiarla con “{button}” en la página de la misión. Si la asignas de todos modos, la recibirá dos veces.",
+   "many": "{names} ya tienen esta misión. Puedes cambiarla con “{button}” en la página de la misión. Si la asignas de todos modos, la recibirán dos veces.",
+   "other": "{names} ya tienen esta misión. Puedes cambiarla con “{button}” en la página de la misión. Si la asignas de todos modos, la recibirán dos veces."
+  }
+ },
  "child_themes.title": {
   "text": "Aspecto de la app"
  },
@@ -540,6 +547,12 @@
  },
  "parent_settings.others_edit_by_admin": {
   "text": "Los perfiles de los demás adultos los cambia el admin de la familia."
+ },
+ "parent_settings.notebook_share_label": {
+  "text": "Permitir compartir páginas del cuaderno"
+ },
+ "parent_settings.notebook_share_hint": {
+  "text": "El niño o la niña verá el botón “Compartir” en su cuaderno. La página se guarda en su teléfono como imagen, sin su nombre ni el de la familia, y va a la app que elija (por ejemplo, una de mensajería). Nada pasa por nuestro servidor."
  },
  "parent_settings.add_device_button": {
   "text": "Añadir otro dispositivo"
@@ -1404,6 +1417,12 @@
  "child_profile.frames_hint": {
   "text": "Puedes comprar marcos en la Tienda."
  },
+ "child_profile.notebook_title": {
+  "text": "Mi cuaderno"
+ },
+ "child_profile.notebook_hint": {
+  "text": "Pega tus stickers donde quieras"
+ },
  "child_album.new_badge": {
   "text": "¡Nuevo!"
  },
@@ -1469,5 +1488,482 @@
  },
  "child_album.cover_hint": {
   "text": "Toca para abrir"
+ },
+ "child_notebook.title": {
+  "text": "Mi cuaderno"
+ },
+ "child_notebook.add_sticker": {
+  "text": "Pegar sticker"
+ },
+ "child_notebook.paper": {
+  "text": "Papel"
+ },
+ "child_notebook.add_page": {
+  "text": "Nueva página"
+ },
+ "child_notebook.page_full": {
+  "text": "Esta página ya está llena"
+ },
+ "child_notebook.notebook_full": {
+  "text": "Tu cuaderno ya está lleno"
+ },
+ "child_notebook.hint": {
+  "text": "Mueve los stickers con el dedo. Con dos dedos puedes girarlos y cambiar su tamaño."
+ },
+ "child_notebook.empty_page": {
+  "text": "Página vacía. ¡Pega algo!"
+ },
+ "child_notebook.sticker_aria": {
+  "text": "Sticker: {name}"
+ },
+ "child_notebook.page_region_aria": {
+  "text": "Página {page} del cuaderno"
+ },
+ "child_notebook.pager_aria": {
+  "text": "Páginas del cuaderno"
+ },
+ "child_notebook.edit_aria": {
+  "text": "Editar sticker"
+ },
+ "child_notebook.move_left": {
+  "text": "Mover a la izquierda"
+ },
+ "child_notebook.move_right": {
+  "text": "Mover a la derecha"
+ },
+ "child_notebook.move_up": {
+  "text": "Mover hacia arriba"
+ },
+ "child_notebook.move_down": {
+  "text": "Mover hacia abajo"
+ },
+ "child_notebook.smaller": {
+  "text": "Reducir"
+ },
+ "child_notebook.bigger": {
+  "text": "Agrandar"
+ },
+ "child_notebook.rotate_left": {
+  "text": "Girar a la izquierda"
+ },
+ "child_notebook.rotate_right": {
+  "text": "Girar a la derecha"
+ },
+ "child_notebook.remove": {
+  "text": "Despegar"
+ },
+ "child_notebook.done": {
+  "text": "Listo"
+ },
+ "child_notebook.picker_title": {
+  "text": "Elige un sticker"
+ },
+ "child_notebook.picker_hint": {
+  "text": "El sticker se queda en tu álbum, así que puedes pegarlo todas las veces que quieras."
+ },
+ "child_notebook.picker_empty": {
+  "text": "Aún no tienes stickers. ¡Los ganas al completar misiones!"
+ },
+ "child_notebook.paper_hint": {
+  "text": "Cambia el papel de esta página."
+ },
+ "child_notebook.paper_pattern": {
+  "text": "Diseño"
+ },
+ "child_notebook.paper_color": {
+  "text": "Color"
+ },
+ "child_notebook.pattern_lines": {
+  "text": "Rayas"
+ },
+ "child_notebook.pattern_grid": {
+  "text": "Cuadros"
+ },
+ "child_notebook.pattern_dots": {
+  "text": "Puntos"
+ },
+ "child_notebook.pattern_plain": {
+  "text": "Liso"
+ },
+ "child_notebook.color_theme": {
+  "text": "Del tema"
+ },
+ "child_notebook.color_cream": {
+  "text": "Crema"
+ },
+ "child_notebook.color_pink": {
+  "text": "Rosa"
+ },
+ "child_notebook.color_mint": {
+  "text": "Menta"
+ },
+ "child_notebook.color_sky": {
+  "text": "Celeste"
+ },
+ "child_notebook.color_lilac": {
+  "text": "Lila"
+ },
+ "child_notebook.modes_aria": {
+  "text": "¿Qué haces en tu cuaderno?"
+ },
+ "child_notebook.mode_stickers": {
+  "text": "Stickers"
+ },
+ "child_notebook.mode_draw": {
+  "text": "Dibujar"
+ },
+ "child_notebook.mode_stamps": {
+  "text": "Sellos"
+ },
+ "child_notebook.mode_text": {
+  "text": "Texto"
+ },
+ "child_notebook.undo": {
+  "text": "Deshacer"
+ },
+ "child_notebook.redo": {
+  "text": "Rehacer"
+ },
+ "child_notebook.tools_title": {
+  "text": "¿Con qué dibujas?"
+ },
+ "child_notebook.tool_pen": {
+  "text": "Bolígrafo"
+ },
+ "child_notebook.tool_felt": {
+  "text": "Marcador"
+ },
+ "child_notebook.tool_marker": {
+  "text": "Resaltador"
+ },
+ "child_notebook.tool_crayon": {
+  "text": "Lápiz"
+ },
+ "child_notebook.tool_brush": {
+  "text": "Pincel"
+ },
+ "child_notebook.tool_paint": {
+  "text": "Acuarela"
+ },
+ "child_notebook.tool_eraser": {
+  "text": "Goma"
+ },
+ "child_notebook.size_title": {
+  "text": "Grosor"
+ },
+ "child_notebook.size_thin": {
+  "text": "Fino"
+ },
+ "child_notebook.size_medium": {
+  "text": "Medio"
+ },
+ "child_notebook.size_thick": {
+  "text": "Grueso"
+ },
+ "child_notebook.color": {
+  "text": "Color"
+ },
+ "child_notebook.ink_black": {
+  "text": "Negro"
+ },
+ "child_notebook.ink_white": {
+  "text": "Blanco"
+ },
+ "child_notebook.ink_grey": {
+  "text": "Gris"
+ },
+ "child_notebook.ink_brown": {
+  "text": "Marrón"
+ },
+ "child_notebook.ink_red": {
+  "text": "Rojo"
+ },
+ "child_notebook.ink_orange": {
+  "text": "Naranja"
+ },
+ "child_notebook.ink_yellow": {
+  "text": "Amarillo"
+ },
+ "child_notebook.ink_lime": {
+  "text": "Verde claro"
+ },
+ "child_notebook.ink_green": {
+  "text": "Verde"
+ },
+ "child_notebook.ink_sky": {
+  "text": "Celeste"
+ },
+ "child_notebook.ink_blue": {
+  "text": "Azul"
+ },
+ "child_notebook.ink_purple": {
+  "text": "Morado"
+ },
+ "child_notebook.ink_pink": {
+  "text": "Rosa"
+ },
+ "child_notebook.draw_full": {
+  "text": "Ya no caben más dibujos en esta página"
+ },
+ "child_notebook.stamps_full": {
+  "text": "Esta página ya tiene muchos sellos"
+ },
+ "child_notebook.texts_full": {
+  "text": "Esta página ya tiene muchos textos"
+ },
+ "child_notebook.draw_hint": {
+  "text": "Dibuja con el dedo en la página. Con los botones cambias el color y la herramienta."
+ },
+ "child_notebook.eraser_hint": {
+  "text": "Toca una línea y desaparece entera."
+ },
+ "child_notebook.stamps_hint": {
+  "text": "Toca la página para poner un sello. Toca un sello para moverlo."
+ },
+ "child_notebook.text_hint": {
+  "text": "Toca la página y escribe algo con el teclado."
+ },
+ "child_notebook.stamps_title": {
+  "text": "Sellos"
+ },
+ "child_notebook.stamps_picker_hint": {
+  "text": "Los sellos nunca se acaban. Elige uno y toca la página."
+ },
+ "child_notebook.stamp_pick": {
+  "text": "Sello"
+ },
+ "child_notebook.stamp_cat_faces": {
+  "text": "Caritas"
+ },
+ "child_notebook.stamp_cat_symbols": {
+  "text": "Símbolos"
+ },
+ "child_notebook.stamp_cat_nature": {
+  "text": "Naturaleza"
+ },
+ "child_notebook.stamp_cat_adventure": {
+  "text": "Aventura"
+ },
+ "child_notebook.stamp_cat_animals": {
+  "text": "Animales"
+ },
+ "child_notebook.stamp_cat_food": {
+  "text": "Comida"
+ },
+ "child_notebook.stamp_aria": {
+  "text": "Sello: {name}"
+ },
+ "child_notebook.text_title": {
+  "text": "Texto"
+ },
+ "child_notebook.text_placeholder": {
+  "text": "Escribe algo…"
+ },
+ "child_notebook.text_write": {
+  "text": "Escribir"
+ },
+ "child_notebook.text_edit": {
+  "text": "Editar texto"
+ },
+ "child_notebook.text_aria": {
+  "text": "Texto: {text}"
+ },
+ "child_notebook.edit_stamp_aria": {
+  "text": "Editar sello"
+ },
+ "child_notebook.edit_text_aria": {
+  "text": "Editar texto"
+ },
+ "child_notebook.delete": {
+  "text": "Borrar"
+ },
+ "child_notebook.pages_title": {
+  "text": "Páginas"
+ },
+ "child_notebook.pages_aria": {
+  "text": "Todas las páginas"
+ },
+ "child_notebook.share": {
+  "text": "Compartir"
+ },
+ "child_notebook.share_aria": {
+  "text": "Compartir esta página"
+ },
+ "child_notebook.share_sheet_title": {
+  "text": "Compartir página"
+ },
+ "child_notebook.share_preparing": {
+  "text": "Preparando la imagen…"
+ },
+ "child_notebook.share_error": {
+  "text": "No se pudo preparar la imagen. Inténtalo otra vez."
+ },
+ "child_notebook.delete_page": {
+  "text": "Borrar esta página"
+ },
+ "child_notebook.delete_page_confirm": {
+  "text": "¿De verdad? Toca otra vez"
+ },
+ "child_notebook.stamp.face-happy": {
+  "text": "Sonrisa"
+ },
+ "child_notebook.stamp.face-laugh": {
+  "text": "Risa"
+ },
+ "child_notebook.stamp.face-wow": {
+  "text": "Guau"
+ },
+ "child_notebook.stamp.face-cool": {
+  "text": "Genial"
+ },
+ "child_notebook.stamp.face-tongue": {
+  "text": "Sacando la lengua"
+ },
+ "child_notebook.stamp.face-love": {
+  "text": "Enamorado"
+ },
+ "child_notebook.stamp.face-wink": {
+  "text": "Guiño"
+ },
+ "child_notebook.stamp.face-surprised": {
+  "text": "Sorpresa"
+ },
+ "child_notebook.stamp.face-sleepy": {
+  "text": "Dormilón"
+ },
+ "child_notebook.stamp.face-hero": {
+  "text": "Superhéroe"
+ },
+ "child_notebook.stamp.star": {
+  "text": "Estrella"
+ },
+ "child_notebook.stamp.heart": {
+  "text": "Corazón"
+ },
+ "child_notebook.stamp.bolt": {
+  "text": "Rayo"
+ },
+ "child_notebook.stamp.sparkle": {
+  "text": "Destello"
+ },
+ "child_notebook.stamp.fire": {
+  "text": "Fuego"
+ },
+ "child_notebook.stamp.check": {
+  "text": "Visto bueno"
+ },
+ "child_notebook.stamp.exclaim": {
+  "text": "Signo de exclamación"
+ },
+ "child_notebook.stamp.note": {
+  "text": "Notas musicales"
+ },
+ "child_notebook.stamp.confetti": {
+  "text": "Confeti"
+ },
+ "child_notebook.stamp.crown": {
+  "text": "Corona"
+ },
+ "child_notebook.stamp.trophy": {
+  "text": "Trofeo"
+ },
+ "child_notebook.stamp.medal": {
+  "text": "Medalla"
+ },
+ "child_notebook.stamp.thumbs-up": {
+  "text": "Pulgar arriba"
+ },
+ "child_notebook.stamp.sun": {
+  "text": "Sol"
+ },
+ "child_notebook.stamp.moon": {
+  "text": "Luna"
+ },
+ "child_notebook.stamp.cloud": {
+  "text": "Nube"
+ },
+ "child_notebook.stamp.rainbow": {
+  "text": "Arcoíris"
+ },
+ "child_notebook.stamp.flower": {
+  "text": "Flor"
+ },
+ "child_notebook.stamp.leaf": {
+  "text": "Hoja"
+ },
+ "child_notebook.stamp.tree": {
+  "text": "Árbol"
+ },
+ "child_notebook.stamp.snowflake": {
+  "text": "Copo de nieve"
+ },
+ "child_notebook.stamp.rocket": {
+  "text": "Cohete"
+ },
+ "child_notebook.stamp.planet": {
+  "text": "Planeta"
+ },
+ "child_notebook.stamp.ufo": {
+  "text": "Ovni"
+ },
+ "child_notebook.stamp.race-car": {
+  "text": "Auto de carreras"
+ },
+ "child_notebook.stamp.finish-flag": {
+  "text": "Bandera de meta"
+ },
+ "child_notebook.stamp.soccer": {
+  "text": "Balón de fútbol"
+ },
+ "child_notebook.stamp.basketball": {
+  "text": "Balón de básquet"
+ },
+ "child_notebook.stamp.dino": {
+  "text": "Dinosaurio"
+ },
+ "child_notebook.stamp.robot": {
+  "text": "Robot"
+ },
+ "child_notebook.stamp.dragon": {
+  "text": "Dragón"
+ },
+ "child_notebook.stamp.shield": {
+  "text": "Escudo"
+ },
+ "child_notebook.stamp.treasure-map": {
+  "text": "Mapa del tesoro"
+ },
+ "child_notebook.stamp.gamepad": {
+  "text": "Control de videojuegos"
+ },
+ "child_notebook.stamp.cat": {
+  "text": "Gatito"
+ },
+ "child_notebook.stamp.dog": {
+  "text": "Perrito"
+ },
+ "child_notebook.stamp.paw": {
+  "text": "Huella"
+ },
+ "child_notebook.stamp.fox": {
+  "text": "Zorro"
+ },
+ "child_notebook.stamp.fish": {
+  "text": "Pez"
+ },
+ "child_notebook.stamp.butterfly": {
+  "text": "Mariposa"
+ },
+ "child_notebook.stamp.pizza": {
+  "text": "Pizza"
+ },
+ "child_notebook.stamp.ice-cream": {
+  "text": "Helado"
+ },
+ "child_notebook.stamp.cupcake": {
+  "text": "Cupcake"
+ },
+ "child_notebook.stamp.watermelon": {
+  "text": "Sandía"
  }
 }

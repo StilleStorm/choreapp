@@ -23,11 +23,12 @@ FILES = ["api", "catalog", "components", "routes-other-lib-core", "routes-parent
 PART_SIZE = 340          # powyżej tylu wpisów plik jest dzielony na równe partie
 SKIP_NOTE = "PRZEBUDOWA: zastąpić Intl"
 PL_CHARS = re.compile(r"[ąćęłńśźżĄĆĘŁŃŚŹŻ]")
+PL_ONLY_CHARS = re.compile(r"[ćłńśźżĆŁŃŚŹŻ]")   # litewski ma też ą/ę
 VAR = re.compile(r"\{[a-zA-Z_][a-zA-Z0-9_]*\}")
 KANJI = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff々〆]")
 # kategorie Intl.PluralRules (cardinal)
 PLURALS = {
-    "ja": ["other"], "en": ["one", "other"], "de": ["one", "other"], "nl": ["one", "other"],
+    "ja": ["other"], "vi": ["other"], "en": ["one", "other"], "de": ["one", "other"], "nl": ["one", "other"],
     "sv": ["one", "other"], "nb": ["one", "other"], "da": ["one", "other"], "fi": ["one", "other"],
     "it": ["one", "many", "other"], "es": ["one", "many", "other"], "pt": ["one", "many", "other"],
     "fr": ["one", "many", "other"], "pl": ["one", "few", "many", "other"],
@@ -228,17 +229,21 @@ def cmd_merge(code):
     disputes = {}
     stats = {"use_naturalness": 0, "fix": 0, "keep_translator": 0, "dispute": 0, "nat_unanswered": 0, "arbiter": 0}
     final = {f: {} for f in FILES}
-    for file, name, keys in all_parts():
+    for file in FILES:
         src = source(file)
-        tr = load(w / f"tr-{name}.json")
-        kmp = w / f"blind-{name}-keymap.json"
-        km = load(kmp) if kmp.exists() else {}
-
-        def review(kind):
-            p = w / f"{kind}-{name}.json"
-            return {km.get(k, k): v for k, v in (load(p) if p.exists() else {}).items()}
-
-        nat, mean = review("naturalness"), review("meaning")
+        keys = list(src)
+        # Partie bierzemy z plików roboczych, nie z dzisiejszego podziału źródła: klucze dopisane
+        # do źródła po `split` przesuwają granice partii (wtedy brakowałoby kluczy z sąsiedniej partii).
+        names = sorted(p.name[3:-5] for p in w.glob(f"tr-{file}*.json")
+                       if p.name[3:-5] == file or re.fullmatch(re.escape(file) + r"\.\d+", p.name[3:-5]))
+        tr, nat, mean = {}, {}, {}
+        for name in names:
+            tr.update(load(w / f"tr-{name}.json"))
+            kmp = w / f"blind-{name}-keymap.json"
+            km = load(kmp) if kmp.exists() else {}
+            for kind, into in (("naturalness", nat), ("meaning", mean)):
+                p = w / f"{kind}-{name}.json"
+                into.update({km.get(k, k): v for k, v in (load(p) if p.exists() else {}).items()})
         for k in keys:
             if k not in tr:
                 continue
@@ -308,7 +313,7 @@ def check_set(code, label, src, tr, forbidden, complete=True):
             w = len(t) if k.startswith("store.") else width(t, code)
             if "max" in s and w > s["max"] and (code, k) not in LONG_OK:
                 bad(k, f"{lab}: za długie {w} > {s['max']}: {t}")
-            if PL_CHARS.search(VAR.sub("", t)) and "uodo" not in t.lower():
+            if (PL_ONLY_CHARS if code == "lt" else PL_CHARS).search(VAR.sub("", t)) and "uodo" not in t.lower() and "wisła" not in t.lower():
                 bad(k, f"{lab}: polskie znaki: {t}")
             for r in forbidden:
                 if r.search(t):

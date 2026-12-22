@@ -104,6 +104,12 @@
  "parent_tasks_assign.submit_button": {
   "text": "Zuweisen"
  },
+ "parent_tasks_assign.already_has_note": {
+  "plural": {
+   "one": "{names} hat diese Mission schon. Ändern kannst du sie mit „{button}“ auf der Seite der Mission. Wenn du sie trotzdem zuweist, bekommt das Kind sie doppelt.",
+   "other": "{names} haben diese Mission schon. Ändern kannst du sie mit „{button}“ auf der Seite der Mission. Wenn du sie trotzdem zuweist, bekommen die Kinder sie doppelt."
+  }
+ },
  "child_themes.title": {
   "text": "Aussehen der App"
  },
@@ -538,6 +544,12 @@
  },
  "parent_settings.others_edit_by_admin": {
   "text": "Die Profile anderer Erwachsener ändert der Admin der Familie."
+ },
+ "parent_settings.notebook_share_label": {
+  "text": "Teilen von Stickerheft-Seiten erlauben"
+ },
+ "parent_settings.notebook_share_hint": {
+  "text": "Dein Kind sieht im Stickerheft den Knopf „Teilen“. Die Seite wird auf seinem Handy als Bild gespeichert – ohne den Namen des Kindes oder der Familie – und geht an die App, die es auswählt (z. B. einen Messenger). Nichts läuft über unseren Server."
  },
  "parent_settings.add_device_button": {
   "text": "Weiteres Gerät hinzufügen"
@@ -1397,6 +1409,12 @@
  "child_profile.frames_hint": {
   "text": "Rahmen bekommst du im Shop."
  },
+ "child_profile.notebook_title": {
+  "text": "Stickerheft"
+ },
+ "child_profile.notebook_hint": {
+  "text": "Kleb deine Sticker, wohin du willst"
+ },
  "child_album.new_badge": {
   "text": "Neu!"
  },
@@ -1462,5 +1480,482 @@
  },
  "child_album.cover_hint": {
   "text": "Zum Öffnen tippen"
+ },
+ "child_notebook.title": {
+  "text": "Stickerheft"
+ },
+ "child_notebook.add_sticker": {
+  "text": "Einkleben"
+ },
+ "child_notebook.paper": {
+  "text": "Papier"
+ },
+ "child_notebook.add_page": {
+  "text": "Neue Seite"
+ },
+ "child_notebook.page_full": {
+  "text": "Diese Seite ist schon voll"
+ },
+ "child_notebook.notebook_full": {
+  "text": "Dein Stickerheft ist schon voll"
+ },
+ "child_notebook.hint": {
+  "text": "Schieb die Sticker mit dem Finger. Mit zwei Fingern kannst du sie drehen und größer oder kleiner machen."
+ },
+ "child_notebook.empty_page": {
+  "text": "Leere Seite. Kleb etwas ein!"
+ },
+ "child_notebook.sticker_aria": {
+  "text": "Sticker: {name}"
+ },
+ "child_notebook.page_region_aria": {
+  "text": "Stickerheft, Seite {page}"
+ },
+ "child_notebook.pager_aria": {
+  "text": "Seiten im Stickerheft"
+ },
+ "child_notebook.edit_aria": {
+  "text": "Sticker bearbeiten"
+ },
+ "child_notebook.move_left": {
+  "text": "Nach links schieben"
+ },
+ "child_notebook.move_right": {
+  "text": "Nach rechts schieben"
+ },
+ "child_notebook.move_up": {
+  "text": "Nach oben schieben"
+ },
+ "child_notebook.move_down": {
+  "text": "Nach unten schieben"
+ },
+ "child_notebook.smaller": {
+  "text": "Verkleinern"
+ },
+ "child_notebook.bigger": {
+  "text": "Vergrößern"
+ },
+ "child_notebook.rotate_left": {
+  "text": "Nach links drehen"
+ },
+ "child_notebook.rotate_right": {
+  "text": "Nach rechts drehen"
+ },
+ "child_notebook.remove": {
+  "text": "Abziehen"
+ },
+ "child_notebook.done": {
+  "text": "Fertig"
+ },
+ "child_notebook.picker_title": {
+  "text": "Such dir einen Sticker aus"
+ },
+ "child_notebook.picker_hint": {
+  "text": "Der Sticker bleibt in deinem Album. Du kannst ihn also so oft einkleben, wie du willst."
+ },
+ "child_notebook.picker_empty": {
+  "text": "Du hast noch keine Sticker. Die bekommst du für geschaffte Missionen!"
+ },
+ "child_notebook.paper_hint": {
+  "text": "Hier änderst du das Papier dieser Seite."
+ },
+ "child_notebook.paper_pattern": {
+  "text": "Muster"
+ },
+ "child_notebook.paper_color": {
+  "text": "Farbe"
+ },
+ "child_notebook.pattern_lines": {
+  "text": "Liniert"
+ },
+ "child_notebook.pattern_grid": {
+  "text": "Kariert"
+ },
+ "child_notebook.pattern_dots": {
+  "text": "Gepunktet"
+ },
+ "child_notebook.pattern_plain": {
+  "text": "Blanko"
+ },
+ "child_notebook.color_theme": {
+  "text": "Design"
+ },
+ "child_notebook.color_cream": {
+  "text": "Creme"
+ },
+ "child_notebook.color_pink": {
+  "text": "Rosa"
+ },
+ "child_notebook.color_mint": {
+  "text": "Mint"
+ },
+ "child_notebook.color_sky": {
+  "text": "Hellblau"
+ },
+ "child_notebook.color_lilac": {
+  "text": "Flieder"
+ },
+ "child_notebook.modes_aria": {
+  "text": "Was machst du im Stickerheft?"
+ },
+ "child_notebook.mode_stickers": {
+  "text": "Sticker"
+ },
+ "child_notebook.mode_draw": {
+  "text": "Malen"
+ },
+ "child_notebook.mode_stamps": {
+  "text": "Stempel"
+ },
+ "child_notebook.mode_text": {
+  "text": "Text"
+ },
+ "child_notebook.undo": {
+  "text": "Rückgängig"
+ },
+ "child_notebook.redo": {
+  "text": "Wiederholen"
+ },
+ "child_notebook.tools_title": {
+  "text": "Womit malst du?"
+ },
+ "child_notebook.tool_pen": {
+  "text": "Kuli"
+ },
+ "child_notebook.tool_felt": {
+  "text": "Filzstift"
+ },
+ "child_notebook.tool_marker": {
+  "text": "Textmarker"
+ },
+ "child_notebook.tool_crayon": {
+  "text": "Buntstift"
+ },
+ "child_notebook.tool_brush": {
+  "text": "Pinsel"
+ },
+ "child_notebook.tool_paint": {
+  "text": "Wasserfarben"
+ },
+ "child_notebook.tool_eraser": {
+  "text": "Radiergummi"
+ },
+ "child_notebook.size_title": {
+  "text": "Dicke"
+ },
+ "child_notebook.size_thin": {
+  "text": "Dünn"
+ },
+ "child_notebook.size_medium": {
+  "text": "Mittel"
+ },
+ "child_notebook.size_thick": {
+  "text": "Dick"
+ },
+ "child_notebook.color": {
+  "text": "Farbe"
+ },
+ "child_notebook.ink_black": {
+  "text": "Schwarz"
+ },
+ "child_notebook.ink_white": {
+  "text": "Weiß"
+ },
+ "child_notebook.ink_grey": {
+  "text": "Grau"
+ },
+ "child_notebook.ink_brown": {
+  "text": "Braun"
+ },
+ "child_notebook.ink_red": {
+  "text": "Rot"
+ },
+ "child_notebook.ink_orange": {
+  "text": "Orange"
+ },
+ "child_notebook.ink_yellow": {
+  "text": "Gelb"
+ },
+ "child_notebook.ink_lime": {
+  "text": "Hellgrün"
+ },
+ "child_notebook.ink_green": {
+  "text": "Grün"
+ },
+ "child_notebook.ink_sky": {
+  "text": "Hellblau"
+ },
+ "child_notebook.ink_blue": {
+  "text": "Blau"
+ },
+ "child_notebook.ink_purple": {
+  "text": "Lila"
+ },
+ "child_notebook.ink_pink": {
+  "text": "Rosa"
+ },
+ "child_notebook.draw_full": {
+  "text": "Auf dieser Seite ist kein Platz mehr zum Malen"
+ },
+ "child_notebook.stamps_full": {
+  "text": "Auf dieser Seite sind schon viele Stempel"
+ },
+ "child_notebook.texts_full": {
+  "text": "Auf dieser Seite steht schon viel Text"
+ },
+ "child_notebook.draw_hint": {
+  "text": "Mal mit dem Finger auf die Seite. Farbe und Werkzeug wechselst du mit den Knöpfen."
+ },
+ "child_notebook.eraser_hint": {
+  "text": "Tippe auf eine Linie, dann verschwindet sie ganz."
+ },
+ "child_notebook.stamps_hint": {
+  "text": "Tippe auf die Seite, um einen Stempel zu setzen. Tippe auf einen Stempel, um ihn zu verschieben."
+ },
+ "child_notebook.text_hint": {
+  "text": "Tippe auf die Seite und schreib etwas mit der Tastatur."
+ },
+ "child_notebook.stamps_title": {
+  "text": "Stempel"
+ },
+ "child_notebook.stamps_picker_hint": {
+  "text": "Stempel gehen dir nie aus. Such dir einen aus und tippe auf die Seite."
+ },
+ "child_notebook.stamp_pick": {
+  "text": "Stempel"
+ },
+ "child_notebook.stamp_cat_faces": {
+  "text": "Gesichter"
+ },
+ "child_notebook.stamp_cat_symbols": {
+  "text": "Zeichen"
+ },
+ "child_notebook.stamp_cat_nature": {
+  "text": "Natur"
+ },
+ "child_notebook.stamp_cat_adventure": {
+  "text": "Abenteuer"
+ },
+ "child_notebook.stamp_cat_animals": {
+  "text": "Tiere"
+ },
+ "child_notebook.stamp_cat_food": {
+  "text": "Essen"
+ },
+ "child_notebook.stamp_aria": {
+  "text": "Stempel: {name}"
+ },
+ "child_notebook.text_title": {
+  "text": "Text"
+ },
+ "child_notebook.text_placeholder": {
+  "text": "Schreib etwas …"
+ },
+ "child_notebook.text_write": {
+  "text": "Schreiben"
+ },
+ "child_notebook.text_edit": {
+  "text": "Text bearbeiten"
+ },
+ "child_notebook.text_aria": {
+  "text": "Text: {text}"
+ },
+ "child_notebook.edit_stamp_aria": {
+  "text": "Stempel bearbeiten"
+ },
+ "child_notebook.edit_text_aria": {
+  "text": "Text bearbeiten"
+ },
+ "child_notebook.delete": {
+  "text": "Löschen"
+ },
+ "child_notebook.pages_title": {
+  "text": "Seiten"
+ },
+ "child_notebook.pages_aria": {
+  "text": "Alle Seiten"
+ },
+ "child_notebook.share": {
+  "text": "Teilen"
+ },
+ "child_notebook.share_aria": {
+  "text": "Diese Seite teilen"
+ },
+ "child_notebook.share_sheet_title": {
+  "text": "Seite teilen"
+ },
+ "child_notebook.share_preparing": {
+  "text": "Das Bild entsteht …"
+ },
+ "child_notebook.share_error": {
+  "text": "Mit dem Bild hat es nicht geklappt. Versuch es noch mal."
+ },
+ "child_notebook.delete_page": {
+  "text": "Diese Seite löschen"
+ },
+ "child_notebook.delete_page_confirm": {
+  "text": "Sicher? Noch mal tippen"
+ },
+ "child_notebook.stamp.face-happy": {
+  "text": "Lächeln"
+ },
+ "child_notebook.stamp.face-laugh": {
+  "text": "Lachen"
+ },
+ "child_notebook.stamp.face-wow": {
+  "text": "Wow"
+ },
+ "child_notebook.stamp.face-cool": {
+  "text": "Cool"
+ },
+ "child_notebook.stamp.face-tongue": {
+  "text": "Zunge raus"
+ },
+ "child_notebook.stamp.face-love": {
+  "text": "Verliebt"
+ },
+ "child_notebook.stamp.face-wink": {
+  "text": "Zwinkern"
+ },
+ "child_notebook.stamp.face-surprised": {
+  "text": "Überrascht"
+ },
+ "child_notebook.stamp.face-sleepy": {
+  "text": "Schlafmütze"
+ },
+ "child_notebook.stamp.face-hero": {
+  "text": "Superheld"
+ },
+ "child_notebook.stamp.star": {
+  "text": "Stern"
+ },
+ "child_notebook.stamp.heart": {
+  "text": "Herz"
+ },
+ "child_notebook.stamp.bolt": {
+  "text": "Blitz"
+ },
+ "child_notebook.stamp.sparkle": {
+  "text": "Glitzer"
+ },
+ "child_notebook.stamp.fire": {
+  "text": "Feuer"
+ },
+ "child_notebook.stamp.check": {
+  "text": "Häkchen"
+ },
+ "child_notebook.stamp.exclaim": {
+  "text": "Ausrufezeichen"
+ },
+ "child_notebook.stamp.note": {
+  "text": "Noten"
+ },
+ "child_notebook.stamp.confetti": {
+  "text": "Konfetti"
+ },
+ "child_notebook.stamp.crown": {
+  "text": "Krone"
+ },
+ "child_notebook.stamp.trophy": {
+  "text": "Pokal"
+ },
+ "child_notebook.stamp.medal": {
+  "text": "Medaille"
+ },
+ "child_notebook.stamp.thumbs-up": {
+  "text": "Daumen hoch"
+ },
+ "child_notebook.stamp.sun": {
+  "text": "Sonne"
+ },
+ "child_notebook.stamp.moon": {
+  "text": "Mond"
+ },
+ "child_notebook.stamp.cloud": {
+  "text": "Wolke"
+ },
+ "child_notebook.stamp.rainbow": {
+  "text": "Regenbogen"
+ },
+ "child_notebook.stamp.flower": {
+  "text": "Blume"
+ },
+ "child_notebook.stamp.leaf": {
+  "text": "Blatt"
+ },
+ "child_notebook.stamp.tree": {
+  "text": "Baum"
+ },
+ "child_notebook.stamp.snowflake": {
+  "text": "Schneeflocke"
+ },
+ "child_notebook.stamp.rocket": {
+  "text": "Rakete"
+ },
+ "child_notebook.stamp.planet": {
+  "text": "Planet"
+ },
+ "child_notebook.stamp.ufo": {
+  "text": "Ufo"
+ },
+ "child_notebook.stamp.race-car": {
+  "text": "Rennauto"
+ },
+ "child_notebook.stamp.finish-flag": {
+  "text": "Zielflagge"
+ },
+ "child_notebook.stamp.soccer": {
+  "text": "Fußball"
+ },
+ "child_notebook.stamp.basketball": {
+  "text": "Basketball"
+ },
+ "child_notebook.stamp.dino": {
+  "text": "Dino"
+ },
+ "child_notebook.stamp.robot": {
+  "text": "Roboter"
+ },
+ "child_notebook.stamp.dragon": {
+  "text": "Drache"
+ },
+ "child_notebook.stamp.shield": {
+  "text": "Schutzschild"
+ },
+ "child_notebook.stamp.treasure-map": {
+  "text": "Schatzkarte"
+ },
+ "child_notebook.stamp.gamepad": {
+  "text": "Controller"
+ },
+ "child_notebook.stamp.cat": {
+  "text": "Katze"
+ },
+ "child_notebook.stamp.dog": {
+  "text": "Hund"
+ },
+ "child_notebook.stamp.paw": {
+  "text": "Pfote"
+ },
+ "child_notebook.stamp.fox": {
+  "text": "Fuchs"
+ },
+ "child_notebook.stamp.fish": {
+  "text": "Fisch"
+ },
+ "child_notebook.stamp.butterfly": {
+  "text": "Schmetterling"
+ },
+ "child_notebook.stamp.pizza": {
+  "text": "Pizza"
+ },
+ "child_notebook.stamp.ice-cream": {
+  "text": "Eis"
+ },
+ "child_notebook.stamp.cupcake": {
+  "text": "Cupcake"
+ },
+ "child_notebook.stamp.watermelon": {
+  "text": "Wassermelone"
  }
 }

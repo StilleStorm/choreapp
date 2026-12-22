@@ -376,9 +376,12 @@ export const account = new Hono<AppBindings>()
     if (!m || m.family_id !== auth.familyId || m.removed_at) throw notFound();
     // Children are everyone's; another adult's profile is the administrator's.
     if (m.role === 'parent' && m.id !== auth.memberId) await assertFamilyAdmin(c.env.DB, auth);
+    // Sharing notebook pages is a child's setting, decided by an adult (the child cannot reach this route).
+    if (b.notebookShare !== undefined && m.role !== 'child') throw badRequest('invalid_input');
     if (b.name !== undefined) await run(c.env.DB, 'UPDATE member SET name = ? WHERE id = ?', b.name, m.id);
     if (b.locale !== undefined) await run(c.env.DB, 'UPDATE member SET locale = ? WHERE id = ?', b.locale, m.id);
     if (b.jaScript !== undefined) await run(c.env.DB, 'UPDATE member SET ja_script = ? WHERE id = ?', b.jaScript, m.id);
+    if (b.notebookShare !== undefined) await run(c.env.DB, 'UPDATE member SET notebook_share = ? WHERE id = ?', b.notebookShare ? 1 : 0, m.id);
     return c.json(await memberDto(c.env, new URL(c.req.url).origin, (await loadMember(c.env, m.id))!, true));
   })
 

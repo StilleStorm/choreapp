@@ -8,12 +8,13 @@
   the texts in the URL: template.html?d=<base64url of JSON {lang, name, tagline, lines:[..], sizes?}>.
   The page fits each text element to the text column (shrinks the font size step by step, down to a floor)
   and writes the result (JSON) to the data-fit attribute of the body. With "sizes" given it only applies them (second pass).
-  Fonts are the app's own bundled files (apps/mobile/static/fonts): Inter 700 for Latin and Cyrillic,
+  Fonts are the app's own bundled files (apps/mobile/static/fonts): Inter 700 for Latin, Vietnamese and Cyrillic,
   Zen Maru Gothic 700 (+ the Noto Sans JP supplement) for Japanese.
 -->
 <style>
 @font-face { font-family: 'FG Latin'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/Inter-700-latin.woff2') format('woff2'); }
 @font-face { font-family: 'FG LatinExt'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/Inter-700-latin-ext.woff2') format('woff2'); }
+@font-face { font-family: 'FG Vi'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/vi/Inter-700-vietnamese.woff2') format('woff2'); }
 @font-face { font-family: 'FG Cyrillic'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/cyrillic/Inter-700-cyrillic.woff2') format('woff2'); }
 @font-face { font-family: 'FG Ja'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/ja/ZenMaruGothic-700-ja.woff2') format('woff2'); }
 @font-face { font-family: 'FG JaSup'; font-weight: 700; src: url('../../../apps/mobile/static/fonts/ja/NotoSansJP-700-ja-supplement.woff2') format('woff2'); }
@@ -23,7 +24,7 @@ html, body { width: 1024px; height: 500px; overflow: hidden; background: #f7891c
 body {
   position: relative;
   /* each file is a subset, so the browser falls through the list glyph by glyph */
-  font-family: 'FG Latin', 'FG LatinExt', 'FG Cyrillic', 'FG Ja', 'FG JaSup', sans-serif;
+  font-family: 'FG Latin', 'FG LatinExt', 'FG Vi', 'FG Cyrillic', 'FG Ja', 'FG JaSup', sans-serif;
   font-weight: 700;
   font-synthesis: none;
   font-kerning: normal;

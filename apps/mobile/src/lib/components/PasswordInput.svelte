@@ -18,7 +18,8 @@
 
 <span class="password">
   <input type={shown ? 'text' : 'password'} bind:value {required} {minlength} {autocomplete} autocapitalize="off" autocorrect="off" spellcheck="false" />
-  <button type="button" class="toggle" aria-pressed={shown} aria-label={shown ? t('auth.hide_password') : t('auth.show_password')} onclick={() => (shown = !shown)}>
+  <!-- tabindex -1: the keyboard's "next" goes to the following field, not here; TalkBack still reaches the button. -->
+  <button type="button" class="toggle" tabindex="-1" aria-pressed={shown} aria-label={shown ? t('auth.hide_password') : t('auth.show_password')} onclick={() => (shown = !shown)}>
     <Icon name={shown ? 'eye-off' : 'eye'} size={22} />
   </button>
 </span>

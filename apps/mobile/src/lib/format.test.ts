@@ -103,6 +103,18 @@ describe('other languages', () => {
     expect([1, 2, 5, 21].map(days)).toEqual(['1 день', '2 дні', '5 днів', '21 день']);
   });
 
+  it('Vietnamese: one plural form, Intl dates, relative days in lower case', async () => {
+    await i18n.use('vi', false);
+    expect([0, 1, 2, 1000].map(points)).toEqual(['0 điểm', '1 điểm', '2 điểm', '1000 điểm']);
+    expect(days(3)).toBe('3 ngày');
+    expect(longDate('2026-12-22')).toBe('Thứ Ba, 22 tháng 12');
+    expect(nameList(['An', 'Bình', 'Chi'])).toBe('An, Bình và Chi');
+    // Intl writes "Hôm qua", "Ngày mai"; the label is also used inside sentences ("Quá hạn · hôm qua").
+    expect([-2, -1, 0, 1].map((n) => relativeDay(`2026-12-${22 + n}`, '2026-12-22'))).toEqual(['hôm kia', 'hôm qua', 'hôm nay', 'ngày mai']);
+    expect(relativeDay('2026-12-19', '2026-12-22')).toBe('3 ngày trước');
+    expect(t('task_card.overdue_flag', { relative_day: relativeDay('2026-12-21', '2026-12-22') })).toBe('Quá hạn · hôm qua');
+  });
+
   it('Portuguese: zero is plural', async () => {
     await i18n.use('pt', false);
     expect(points(0)).toMatch(/pontos/);
@@ -130,7 +142,12 @@ describe('other languages', () => {
     await i18n.use('ja', false);
     expect(WEEK.map(weekdayShort).join('')).toBe('月火水木金土日');
     // No language leaves a dot in the grid, and none comes out empty.
-    for (const l of ['cs', 'sk', 'lt', 'uk', 'es', 'fr', 'it', 'nl', 'nb', 'sv', 'da', 'fi']) {
+    // Vietnamese: the calendars' short form, not Intl's "Thứ 2".
+    await i18n.use('vi', false);
+    expect(WEEK.map(weekdayShort).join(' ')).toBe('T2 T3 T4 T5 T6 T7 CN');
+    expect(ISO_DAYS.map(isoWeekdayShort).join(' ')).toBe('T2 T3 T4 T5 T6 T7 CN');
+    expect(isoWeekdayLong(7)).toBe('Chủ Nhật');
+    for (const l of ['cs', 'sk', 'lt', 'uk', 'es', 'fr', 'it', 'nl', 'nb', 'sv', 'da', 'fi', 'vi']) {
       await i18n.use(l, false);
       for (const d of WEEK) expect(weekdayShort(d), l).toMatch(/^[^.]+$/);
     }

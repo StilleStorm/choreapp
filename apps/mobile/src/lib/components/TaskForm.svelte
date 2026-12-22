@@ -18,6 +18,7 @@
     onsubmit,
     minDate,
     dateHint,
+    assigneeNote,
   }: {
     initial?: TaskDto | null;
     busy?: boolean;
@@ -27,6 +28,8 @@
     minDate?: string;
     /** Hint under the date; undefined = the default for editing a series, null = none. */
     dateHint?: string | null;
+    /** A note under the children for the ones chosen (the "Zleć" form: who already has the mission); null = none. */
+    assigneeNote?: (assignees: string[]) => string | null;
   } = $props();
 
   // The form is seeded once from `initial`; later prop changes don't reset typing.
@@ -48,6 +51,7 @@
   function toggleChild(id: string) {
     assignees = assignees.includes(id) ? assignees.filter((a) => a !== id) : [...assignees, id];
   }
+  const note = $derived(assigneeNote ? assigneeNote(assignees) : null);
   const hint = $derived(
     dateHint !== undefined
       ? dateHint
@@ -108,6 +112,7 @@
         </button>
       {/each}
     </div>
+    {#if note}<p class="info-box" role="status">{note}</p>{/if}
   </div>
 
   {#if assignees.length > 1}

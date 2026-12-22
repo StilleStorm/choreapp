@@ -1,7 +1,7 @@
 /**
  * Request schemas and response types shared by the API and the app.
  */
-import { isLocalDate, isLocalTime, isValidTimeZone } from '@choreapp/core';
+import { GRID_H, GRID_W, INK_COLORS, INK_SIZES, INK_TOOLS, NOTEBOOK, PAPER_COLORS, PAPER_PATTERNS, STAMP_ID, STAMP_SIZE, TEXT_SIZE, isLocalDate, isLocalTime, isValidTimeZone } from '@choreapp/core';
 import { isLocale } from '@choreapp/i18n';
 import { z } from 'zod';
 
@@ -135,7 +135,13 @@ export const updateFamilyBody = z.object({
   priceLegendary: z.number().int().min(1).max(10_000).optional(),
 });
 
-export const updateMemberBody = z.object({ name: name.optional(), locale: locale.optional(), jaScript: jaScript.optional() });
+/** An adult changes a member of the family. `notebookShare` is a child's setting (adults only, never the child). */
+export const updateMemberBody = z.object({
+  name: name.optional(),
+  locale: locale.optional(),
+  jaScript: jaScript.optional(),
+  notebookShare: z.boolean().optional(),
+});
 
 export const createInviteBody = z.object({
   role: z.enum(['parent', 'child']),
@@ -293,6 +299,94 @@ export const approveBody = z.object({ points: z.number().int().min(0).max(1000).
 export type ApproveBody = z.infer<typeof approveBody>;
 
 export const rejectBody = z.object({ comment: z.string().trim().max(300).nullable().optional() });
+
+// ---------------------------------------------------------------------------
+// Notesik (the child's notebook, 1.0.30): stored and sent one page at a time
+// ---------------------------------------------------------------------------
+
+export { NOTEBOOK, PAPER_COLORS, PAPER_PATTERNS };
+
+/** A page's paper. Pages saved before paper could be chosen get the default (lines, theme colour). */
+export const notebookPaper = z.object({ p: z.enum(PAPER_PATTERNS), c: z.enum(PAPER_COLORS) });
+
+/** Layout only: which sticker (item id) and where. Pictures come from the collection, never URLs. */
+export const notebookSticker = z.object({
+  item: id,
+  x: z.number().min(0).max(1),
+  y: z.number().min(0).max(1),
+  w: z.number().min(NOTEBOOK.minW).max(NOTEBOOK.maxW),
+  r: z.number().min(-180).max(180),
+});
+
+const isGridPoints = (p: unknown[]) => {
+  if (p.length < 2 || p.length % 2) return false;
+  for (let i = 0; i < p.length; i++) {
+    const v = p[i];
+    if (!Number.isInteger(v) || (v as number) < 0 || (v as number) > (i % 2 ? GRID_H : GRID_W)) return false;
+  }
+  return true;
+};
+const isWidths = (w: unknown[]) => w.every((v) => Number.isInteger(v) && (v as number) >= 1 && (v as number) <= 120);
+
+/**
+ * A drawn line: tool, palette colour, size and whole-number points on the page
+ * grid. The point lists are checked in one loop (thousands of numbers; a
+ * schema per number would cost the Worker far more time).
+ */
+export const notebookInk = z
+  .object({
+    k: z.enum(INK_TOOLS),
+    c: z.number().int().min(0).max(INK_COLORS - 1),
+    s: z.number().int().min(0).max(INK_SIZES - 1),
+    p: z.array(z.unknown()).max(NOTEBOOK.inkPoints * 2).refine(isGridPoints, 'bad_points'),
+    w: z.array(z.unknown()).max(NOTEBOOK.inkPoints).refine(isWidths, 'bad_widths').optional(),
+  })
+  .refine((l) => !l.w || l.w.length * 2 === l.p.length, 'bad_widths')
+  .transform((l) => l as { k: (typeof INK_TOOLS)[number]; c: number; s: number; p: number[]; w?: number[] });
+
+/** A built-in stamp by id (the app has the pictures; ids are not checked against a list). */
+export const notebookStamp = z.object({
+  k: z.string().regex(STAMP_ID),
+  x: z.number().min(0).max(1),
+  y: z.number().min(0).max(1),
+  s: z.number().min(STAMP_SIZE.min).max(STAMP_SIZE.max),
+  r: z.number().min(-180).max(180),
+  c: z.number().int().min(0).max(INK_COLORS - 1).optional(),
+});
+
+export const notebookText = z.object({
+  t: z
+    .string()
+    .min(1)
+    .max(NOTEBOOK.textLen)
+    .refine((t) => !/[\u0000-\u0009\u000b-\u001f\u007f]/.test(t), 'bad_text'),
+  x: z.number().min(0).max(1),
+  y: z.number().min(0).max(1),
+  s: z.number().min(TEXT_SIZE.min).max(TEXT_SIZE.max),
+  r: z.number().min(-180).max(180),
+  c: z.number().int().min(0).max(INK_COLORS - 1),
+});
+
+export const notebookPage = z
+  .object({
+    bg: notebookPaper.default({ p: 'lines', c: 'theme' }),
+    stickers: z.array(notebookSticker).max(NOTEBOOK.perPage),
+    ink: z.array(notebookInk).max(NOTEBOOK.inkLines).default([]),
+    stamps: z.array(notebookStamp).max(NOTEBOOK.stamps).default([]),
+    texts: z.array(notebookText).max(NOTEBOOK.texts).default([]),
+  })
+  .refine((p) => p.ink.reduce((n, l) => n + l.p.length / 2, 0) <= NOTEBOOK.inkPoints, 'too_many_points');
+export type NotebookPageInput = z.infer<typeof notebookPage>;
+
+/** Page ids are made by the app (a page may be started without the internet). */
+export const NOTEBOOK_PAGE_ID = /^[A-Za-z0-9_-]{8,40}$/;
+
+/** PUT /v1/me/notebook/pages/:pageId: one page, with the revision it was edited from (0 = new). */
+export const notebookPageBody = z.object({
+  baseRev: z.number().int().min(0),
+  page: notebookPage,
+});
+export type NotebookPageBody = z.infer<typeof notebookPageBody>;
 
 // ---------------------------------------------------------------------------
 // Shop, rewards, packs

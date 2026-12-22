@@ -13,7 +13,7 @@ function rateLimitKeys(memberId: string, email: string | null): string[] {
 }
 
 /**
- * Deletes one member and everything that is theirs: points, stickers, reports,
+ * Deletes one member and everything that is theirs: points, stickers, notebook, reports,
  * reward requests, phones, sessions, codes. Where an adult appears only as the
  * actor (reviewed a report, delivered a reward, created a task) the reference
  * is cleared or handed to the family administrator. The administrator
@@ -33,6 +33,7 @@ export async function eraseMember(env: Env, memberId: string): Promise<void> {
   await db.batch([
     s('DELETE FROM points_ledger WHERE member_id = ?', memberId),
     s('DELETE FROM piggy WHERE member_id = ?', memberId),
+    s('DELETE FROM notebook_page WHERE member_id = ?', memberId),
     s('DELETE FROM streak_award WHERE member_id = ?', memberId),
     s('DELETE FROM member_item WHERE member_id = ?', memberId),
     s('DELETE FROM completion WHERE member_id = ?', memberId),
@@ -76,6 +77,7 @@ export async function eraseFamily(env: Env, familyId: string): Promise<void> {
   await db.batch([
     s(`DELETE FROM points_ledger WHERE member_id IN ${MEMBERS}`),
     s(`DELETE FROM piggy WHERE member_id IN ${MEMBERS}`),
+    s(`DELETE FROM notebook_page WHERE member_id IN ${MEMBERS}`),
     s(`DELETE FROM streak_award WHERE member_id IN ${MEMBERS}`),
     s(`DELETE FROM member_item WHERE member_id IN ${MEMBERS}`),
     s(`DELETE FROM completion WHERE member_id IN ${MEMBERS}`),

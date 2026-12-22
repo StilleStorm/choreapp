@@ -105,6 +105,11 @@
  "parent_tasks_assign.submit_button": {
   "text": "ミッションを出す"
  },
+ "parent_tasks_assign.already_has_note": {
+  "plural": {
+   "other": "{names}には、このミッションをすでに出しています。変更するときは、出しているミッションの「{button}」をタップしてください。このまま出すと、同じミッションがもう1つ増えます。"
+  }
+ },
  "child_themes.title": {
   "text": "アプリの見た目",
   "kana": "アプリの みため"
@@ -544,6 +549,12 @@
  },
  "parent_settings.others_edit_by_admin": {
   "text": "ほかの大人のプロフィールは、家族の管理者だけが変更できます。"
+ },
+ "parent_settings.notebook_share_label": {
+  "text": "自由帳のページを送れるようにする"
+ },
+ "parent_settings.notebook_share_hint": {
+  "text": "子どもの自由帳に「送る」ボタンが表示されます。ページは子どものスマホに画像として保存され、子どもの名前や家族の名前は入りません。画像は子どもが選んだアプリ（メッセージアプリなど）に送られます。私たちのサーバーを通ることはありません。"
  },
  "parent_settings.add_device_button": {
   "text": "デバイスをもう1台追加"
@@ -1491,6 +1502,14 @@
   "text": "フレームは「ショップ」でゲットできるよ。",
   "kana": "フレームは 「ショップ」で ゲットできるよ。"
  },
+ "child_profile.notebook_title": {
+  "text": "自由帳",
+  "kana": "じゆうちょう"
+ },
+ "child_profile.notebook_hint": {
+  "text": "シールを好きなところにはろう",
+  "kana": "シールを すきな ところに はろう"
+ },
  "child_album.new_badge": {
   "text": "NEW"
  },
@@ -1571,5 +1590,641 @@
  "child_album.cover_hint": {
   "text": "おしてひらこう",
   "kana": "おして ひらこう"
+ },
+ "child_notebook.title": {
+  "text": "自由帳",
+  "kana": "じゆうちょう"
+ },
+ "child_notebook.add_sticker": {
+  "text": "シールをはる",
+  "kana": "シールを はる"
+ },
+ "child_notebook.paper": {
+  "text": "紙をえらぶ",
+  "kana": "かみを えらぶ"
+ },
+ "child_notebook.add_page": {
+  "text": "ページをふやす",
+  "kana": "ページを ふやす"
+ },
+ "child_notebook.page_full": {
+  "text": "このページはもういっぱいだよ",
+  "kana": "この ページは もう いっぱいだよ"
+ },
+ "child_notebook.notebook_full": {
+  "text": "自由帳はもういっぱいだよ",
+  "kana": "じゆうちょうは もう いっぱいだよ"
+ },
+ "child_notebook.hint": {
+  "text": "シールは指で動かせるよ。2本の指で、回したり大きさを変えたりできるよ。",
+  "kana": "シールは ゆびで うごかせるよ。2ほんの ゆびで、まわしたり おおきさを かえたり できるよ。"
+ },
+ "child_notebook.empty_page": {
+  "text": "からっぽのページ。シールをはろう！",
+  "kana": "からっぽの ページ。シールを はろう！"
+ },
+ "child_notebook.sticker_aria": {
+  "text": "シール：{name}",
+  "kana": "シール：{name}"
+ },
+ "child_notebook.page_region_aria": {
+  "text": "自由帳の{page}ページ",
+  "kana": "じゆうちょうの {page}ページ"
+ },
+ "child_notebook.pager_aria": {
+  "text": "自由帳のページ",
+  "kana": "じゆうちょうの ページ"
+ },
+ "child_notebook.edit_aria": {
+  "text": "シールの場所・向き・大きさ",
+  "kana": "シールの ばしょ・むき・おおきさ"
+ },
+ "child_notebook.move_left": {
+  "text": "左に動かす",
+  "kana": "ひだりに うごかす"
+ },
+ "child_notebook.move_right": {
+  "text": "右に動かす",
+  "kana": "みぎに うごかす"
+ },
+ "child_notebook.move_up": {
+  "text": "上に動かす",
+  "kana": "うえに うごかす"
+ },
+ "child_notebook.move_down": {
+  "text": "下に動かす",
+  "kana": "したに うごかす"
+ },
+ "child_notebook.smaller": {
+  "text": "小さくする",
+  "kana": "ちいさく する"
+ },
+ "child_notebook.bigger": {
+  "text": "大きくする",
+  "kana": "おおきく する"
+ },
+ "child_notebook.rotate_left": {
+  "text": "左に回す",
+  "kana": "ひだりに まわす"
+ },
+ "child_notebook.rotate_right": {
+  "text": "右に回す",
+  "kana": "みぎに まわす"
+ },
+ "child_notebook.remove": {
+  "text": "はがす",
+  "kana": "はがす"
+ },
+ "child_notebook.done": {
+  "text": "これでOK",
+  "kana": "これで OK"
+ },
+ "child_notebook.picker_title": {
+  "text": "シールを選ぼう",
+  "kana": "シールを えらぼう"
+ },
+ "child_notebook.picker_hint": {
+  "text": "シールはシール帳に残るから、何回でもはれるよ。",
+  "kana": "シールは シールちょうに のこるから、なんかいでも はれるよ。"
+ },
+ "child_notebook.picker_empty": {
+  "text": "まだシールがないよ。ミッションをクリアするともらえるよ！",
+  "kana": "まだ シールが ないよ。ミッションを クリアすると もらえるよ！"
+ },
+ "child_notebook.paper_hint": {
+  "text": "このページの紙が変わるよ。",
+  "kana": "この ページの かみが かわるよ。"
+ },
+ "child_notebook.paper_pattern": {
+  "text": "模様",
+  "kana": "もよう"
+ },
+ "child_notebook.paper_color": {
+  "text": "色",
+  "kana": "いろ"
+ },
+ "child_notebook.pattern_lines": {
+  "text": "横線",
+  "kana": "よこせん"
+ },
+ "child_notebook.pattern_grid": {
+  "text": "マス目",
+  "kana": "マスめ"
+ },
+ "child_notebook.pattern_dots": {
+  "text": "ドット",
+  "kana": "ドット"
+ },
+ "child_notebook.pattern_plain": {
+  "text": "無地",
+  "kana": "むじ"
+ },
+ "child_notebook.color_theme": {
+  "text": "テーマ色",
+  "kana": "テーマいろ"
+ },
+ "child_notebook.color_cream": {
+  "text": "クリーム",
+  "kana": "クリーム"
+ },
+ "child_notebook.color_pink": {
+  "text": "ピンク",
+  "kana": "ピンク"
+ },
+ "child_notebook.color_mint": {
+  "text": "ミント",
+  "kana": "ミント"
+ },
+ "child_notebook.color_sky": {
+  "text": "水色",
+  "kana": "みずいろ"
+ },
+ "child_notebook.color_lilac": {
+  "text": "ラベンダー",
+  "kana": "ラベンダー"
+ },
+ "child_notebook.modes_aria": {
+  "text": "自由帳で何をする？",
+  "kana": "じゆうちょうで なにを する？"
+ },
+ "child_notebook.mode_stickers": {
+  "text": "シール",
+  "kana": "シール"
+ },
+ "child_notebook.mode_draw": {
+  "text": "お絵かき",
+  "kana": "おえかき"
+ },
+ "child_notebook.mode_stamps": {
+  "text": "スタンプ",
+  "kana": "スタンプ"
+ },
+ "child_notebook.mode_text": {
+  "text": "文字",
+  "kana": "もじ"
+ },
+ "child_notebook.undo": {
+  "text": "1つもどす",
+  "kana": "1つ もどす"
+ },
+ "child_notebook.redo": {
+  "text": "1つすすめる",
+  "kana": "1つ すすめる"
+ },
+ "child_notebook.tools_title": {
+  "text": "どれでかく？",
+  "kana": "どれで かく？"
+ },
+ "child_notebook.tool_pen": {
+  "text": "ペン",
+  "kana": "ペン"
+ },
+ "child_notebook.tool_felt": {
+  "text": "カラーペン",
+  "kana": "カラーペン"
+ },
+ "child_notebook.tool_marker": {
+  "text": "マーカー",
+  "kana": "マーカー"
+ },
+ "child_notebook.tool_crayon": {
+  "text": "クレヨン",
+  "kana": "クレヨン"
+ },
+ "child_notebook.tool_brush": {
+  "text": "筆",
+  "kana": "ふで"
+ },
+ "child_notebook.tool_paint": {
+  "text": "絵の具",
+  "kana": "えのぐ"
+ },
+ "child_notebook.tool_eraser": {
+  "text": "消しゴム",
+  "kana": "けしゴム"
+ },
+ "child_notebook.size_title": {
+  "text": "太さ",
+  "kana": "ふとさ"
+ },
+ "child_notebook.size_thin": {
+  "text": "細い",
+  "kana": "ほそい"
+ },
+ "child_notebook.size_medium": {
+  "text": "ふつう",
+  "kana": "ふつう"
+ },
+ "child_notebook.size_thick": {
+  "text": "太い",
+  "kana": "ふとい"
+ },
+ "child_notebook.color": {
+  "text": "色",
+  "kana": "いろ"
+ },
+ "child_notebook.ink_black": {
+  "text": "黒",
+  "kana": "くろ"
+ },
+ "child_notebook.ink_white": {
+  "text": "白",
+  "kana": "しろ"
+ },
+ "child_notebook.ink_grey": {
+  "text": "灰色",
+  "kana": "はいいろ"
+ },
+ "child_notebook.ink_brown": {
+  "text": "茶色",
+  "kana": "ちゃいろ"
+ },
+ "child_notebook.ink_red": {
+  "text": "赤",
+  "kana": "あか"
+ },
+ "child_notebook.ink_orange": {
+  "text": "オレンジ",
+  "kana": "オレンジ"
+ },
+ "child_notebook.ink_yellow": {
+  "text": "黄色",
+  "kana": "きいろ"
+ },
+ "child_notebook.ink_lime": {
+  "text": "黄緑",
+  "kana": "きみどり"
+ },
+ "child_notebook.ink_green": {
+  "text": "緑",
+  "kana": "みどり"
+ },
+ "child_notebook.ink_sky": {
+  "text": "水色",
+  "kana": "みずいろ"
+ },
+ "child_notebook.ink_blue": {
+  "text": "青",
+  "kana": "あお"
+ },
+ "child_notebook.ink_purple": {
+  "text": "むらさき",
+  "kana": "むらさき"
+ },
+ "child_notebook.ink_pink": {
+  "text": "ピンク",
+  "kana": "ピンク"
+ },
+ "child_notebook.draw_full": {
+  "text": "このページには、もう絵をかけないよ",
+  "kana": "この ページには、もう えを かけないよ"
+ },
+ "child_notebook.stamps_full": {
+  "text": "このページはスタンプでいっぱいだよ",
+  "kana": "この ページは スタンプで いっぱいだよ"
+ },
+ "child_notebook.texts_full": {
+  "text": "このページは文字でいっぱいだよ",
+  "kana": "この ページは もじで いっぱいだよ"
+ },
+ "child_notebook.draw_hint": {
+  "text": "指でページに絵をかこう。色と道具はボタンでかえられるよ。",
+  "kana": "ゆびで ページに えを かこう。いろと どうぐは ボタンで かえられるよ。"
+ },
+ "child_notebook.eraser_hint": {
+  "text": "線にさわると、その線がぜんぶ消えるよ。",
+  "kana": "せんに さわると、その せんが ぜんぶ きえるよ。"
+ },
+ "child_notebook.stamps_hint": {
+  "text": "ページにさわるとスタンプをおせるよ。スタンプにさわると、動かせるよ。",
+  "kana": "ページに さわると スタンプを おせるよ。スタンプに さわると、うごかせるよ。"
+ },
+ "child_notebook.text_hint": {
+  "text": "ページにさわって、キーボードで字を書こう。",
+  "kana": "ページに さわって、キーボードで じを かこう。"
+ },
+ "child_notebook.stamps_title": {
+  "text": "スタンプ",
+  "kana": "スタンプ"
+ },
+ "child_notebook.stamps_picker_hint": {
+  "text": "スタンプはなくならないよ。1つえらんで、ページにおしてね。",
+  "kana": "スタンプは なくならないよ。1つ えらんで、ページに おしてね。"
+ },
+ "child_notebook.stamp_pick": {
+  "text": "スタンプ",
+  "kana": "スタンプ"
+ },
+ "child_notebook.stamp_cat_faces": {
+  "text": "顔",
+  "kana": "かお"
+ },
+ "child_notebook.stamp_cat_symbols": {
+  "text": "マーク",
+  "kana": "マーク"
+ },
+ "child_notebook.stamp_cat_nature": {
+  "text": "自然",
+  "kana": "しぜん"
+ },
+ "child_notebook.stamp_cat_adventure": {
+  "text": "ぼうけん",
+  "kana": "ぼうけん"
+ },
+ "child_notebook.stamp_cat_animals": {
+  "text": "動物",
+  "kana": "どうぶつ"
+ },
+ "child_notebook.stamp_cat_food": {
+  "text": "食べ物",
+  "kana": "たべもの"
+ },
+ "child_notebook.stamp_aria": {
+  "text": "スタンプ：{name}",
+  "kana": "スタンプ：{name}"
+ },
+ "child_notebook.text_title": {
+  "text": "文字",
+  "kana": "もじ"
+ },
+ "child_notebook.text_placeholder": {
+  "text": "ここに書いてね",
+  "kana": "ここに かいてね"
+ },
+ "child_notebook.text_write": {
+  "text": "書く",
+  "kana": "かく"
+ },
+ "child_notebook.text_edit": {
+  "text": "文字を直す",
+  "kana": "もじを なおす"
+ },
+ "child_notebook.text_aria": {
+  "text": "文字：{text}",
+  "kana": "もじ：{text}"
+ },
+ "child_notebook.edit_stamp_aria": {
+  "text": "えらんだスタンプ",
+  "kana": "えらんだ スタンプ"
+ },
+ "child_notebook.edit_text_aria": {
+  "text": "えらんだ文字",
+  "kana": "えらんだ もじ"
+ },
+ "child_notebook.delete": {
+  "text": "消す",
+  "kana": "けす"
+ },
+ "child_notebook.pages_title": {
+  "text": "ページ",
+  "kana": "ページ"
+ },
+ "child_notebook.pages_aria": {
+  "text": "ぜんぶのページ",
+  "kana": "ぜんぶの ページ"
+ },
+ "child_notebook.share": {
+  "text": "送る",
+  "kana": "おくる"
+ },
+ "child_notebook.share_aria": {
+  "text": "このページを送る",
+  "kana": "この ページを おくる"
+ },
+ "child_notebook.share_sheet_title": {
+  "text": "ページを送る",
+  "kana": "ページを おくる"
+ },
+ "child_notebook.share_preparing": {
+  "text": "画像を作っているよ…",
+  "kana": "がぞうを つくっているよ…"
+ },
+ "child_notebook.share_error": {
+  "text": "画像を作れなかったよ。もう一回やってみてね。",
+  "kana": "がぞうを つくれなかったよ。もう いっかい やってみてね。"
+ },
+ "child_notebook.delete_page": {
+  "text": "このページを消す",
+  "kana": "この ページを けす"
+ },
+ "child_notebook.delete_page_confirm": {
+  "text": "消す？　もう一回おしてね",
+  "kana": "けす？ もう いっかい おしてね"
+ },
+ "child_notebook.stamp.face-happy": {
+  "text": "にこにこ",
+  "kana": "にこにこ"
+ },
+ "child_notebook.stamp.face-laugh": {
+  "text": "わっはっは",
+  "kana": "わっはっは"
+ },
+ "child_notebook.stamp.face-wow": {
+  "text": "すごい！",
+  "kana": "すごい！"
+ },
+ "child_notebook.stamp.face-cool": {
+  "text": "クール",
+  "kana": "クール"
+ },
+ "child_notebook.stamp.face-tongue": {
+  "text": "あっかんべー",
+  "kana": "あっかんべー"
+ },
+ "child_notebook.stamp.face-love": {
+  "text": "メロメロ",
+  "kana": "メロメロ"
+ },
+ "child_notebook.stamp.face-wink": {
+  "text": "ウインク",
+  "kana": "ウインク"
+ },
+ "child_notebook.stamp.face-surprised": {
+  "text": "おどろき",
+  "kana": "おどろき"
+ },
+ "child_notebook.stamp.face-sleepy": {
+  "text": "ねむねむ",
+  "kana": "ねむねむ"
+ },
+ "child_notebook.stamp.face-hero": {
+  "text": "ヒーロー",
+  "kana": "ヒーロー"
+ },
+ "child_notebook.stamp.star": {
+  "text": "星",
+  "kana": "ほし"
+ },
+ "child_notebook.stamp.heart": {
+  "text": "ハート",
+  "kana": "ハート"
+ },
+ "child_notebook.stamp.bolt": {
+  "text": "かみなり",
+  "kana": "かみなり"
+ },
+ "child_notebook.stamp.sparkle": {
+  "text": "キラキラ",
+  "kana": "キラキラ"
+ },
+ "child_notebook.stamp.fire": {
+  "text": "ほのお",
+  "kana": "ほのお"
+ },
+ "child_notebook.stamp.check": {
+  "text": "チェック",
+  "kana": "チェック"
+ },
+ "child_notebook.stamp.exclaim": {
+  "text": "びっくりマーク",
+  "kana": "びっくりマーク"
+ },
+ "child_notebook.stamp.note": {
+  "text": "おんぷ",
+  "kana": "おんぷ"
+ },
+ "child_notebook.stamp.confetti": {
+  "text": "紙ふぶき",
+  "kana": "かみふぶき"
+ },
+ "child_notebook.stamp.crown": {
+  "text": "おうかん",
+  "kana": "おうかん"
+ },
+ "child_notebook.stamp.trophy": {
+  "text": "トロフィー",
+  "kana": "トロフィー"
+ },
+ "child_notebook.stamp.medal": {
+  "text": "メダル",
+  "kana": "メダル"
+ },
+ "child_notebook.stamp.thumbs-up": {
+  "text": "いいね",
+  "kana": "いいね"
+ },
+ "child_notebook.stamp.sun": {
+  "text": "太陽",
+  "kana": "たいよう"
+ },
+ "child_notebook.stamp.moon": {
+  "text": "月",
+  "kana": "つき"
+ },
+ "child_notebook.stamp.cloud": {
+  "text": "雲",
+  "kana": "くも"
+ },
+ "child_notebook.stamp.rainbow": {
+  "text": "にじ",
+  "kana": "にじ"
+ },
+ "child_notebook.stamp.flower": {
+  "text": "花",
+  "kana": "はな"
+ },
+ "child_notebook.stamp.leaf": {
+  "text": "葉っぱ",
+  "kana": "はっぱ"
+ },
+ "child_notebook.stamp.tree": {
+  "text": "木",
+  "kana": "き"
+ },
+ "child_notebook.stamp.snowflake": {
+  "text": "雪のけっしょう",
+  "kana": "ゆきの けっしょう"
+ },
+ "child_notebook.stamp.rocket": {
+  "text": "ロケット",
+  "kana": "ロケット"
+ },
+ "child_notebook.stamp.planet": {
+  "text": "わくせい",
+  "kana": "わくせい"
+ },
+ "child_notebook.stamp.ufo": {
+  "text": "ユーフォー",
+  "kana": "ユーフォー"
+ },
+ "child_notebook.stamp.race-car": {
+  "text": "レーシングカー",
+  "kana": "レーシングカー"
+ },
+ "child_notebook.stamp.finish-flag": {
+  "text": "ゴールの旗",
+  "kana": "ゴールの はた"
+ },
+ "child_notebook.stamp.soccer": {
+  "text": "サッカーボール",
+  "kana": "サッカーボール"
+ },
+ "child_notebook.stamp.basketball": {
+  "text": "バスケットボール",
+  "kana": "バスケットボール"
+ },
+ "child_notebook.stamp.dino": {
+  "text": "きょうりゅう",
+  "kana": "きょうりゅう"
+ },
+ "child_notebook.stamp.robot": {
+  "text": "ロボット",
+  "kana": "ロボット"
+ },
+ "child_notebook.stamp.dragon": {
+  "text": "ドラゴン",
+  "kana": "ドラゴン"
+ },
+ "child_notebook.stamp.shield": {
+  "text": "たて",
+  "kana": "たて"
+ },
+ "child_notebook.stamp.treasure-map": {
+  "text": "宝の地図",
+  "kana": "たからの ちず"
+ },
+ "child_notebook.stamp.gamepad": {
+  "text": "コントローラー",
+  "kana": "コントローラー"
+ },
+ "child_notebook.stamp.cat": {
+  "text": "ネコ",
+  "kana": "ネコ"
+ },
+ "child_notebook.stamp.dog": {
+  "text": "イヌ",
+  "kana": "イヌ"
+ },
+ "child_notebook.stamp.paw": {
+  "text": "肉球",
+  "kana": "にくきゅう"
+ },
+ "child_notebook.stamp.fox": {
+  "text": "キツネ",
+  "kana": "キツネ"
+ },
+ "child_notebook.stamp.fish": {
+  "text": "魚",
+  "kana": "さかな"
+ },
+ "child_notebook.stamp.butterfly": {
+  "text": "チョウチョ",
+  "kana": "チョウチョ"
+ },
+ "child_notebook.stamp.pizza": {
+  "text": "ピザ",
+  "kana": "ピザ"
+ },
+ "child_notebook.stamp.ice-cream": {
+  "text": "アイス",
+  "kana": "アイス"
+ },
+ "child_notebook.stamp.cupcake": {
+  "text": "カップケーキ",
+  "kana": "カップケーキ"
+ },
+ "child_notebook.stamp.watermelon": {
+  "text": "スイカ",
+  "kana": "スイカ"
  }
 }

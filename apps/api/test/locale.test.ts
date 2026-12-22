@@ -240,7 +240,7 @@ describe('public pages: language', () => {
     const de = await get('/privacy?lang=de');
     expect(de.html).toContain('<html lang="de">');
     expect(de.html).toContain('Datenschutzerklärung');
-    expect(de.html).toContain('25. November 2026');
+    expect(de.html).toContain('22. Dezember 2026');
     expect(de.html).toContain('hello@stillestormstudio.com');
     expect(de.html).not.toMatch(/\{\w+\}/);
     // Links to the other page keep the language; the switcher offers every language.
@@ -248,6 +248,13 @@ describe('public pages: language', () => {
     expect(de.html).toContain('<a href="/privacy?lang=pl" lang="pl" hreflang="pl">Polski</a>');
     expect(de.html).toContain('<strong lang="de">Deutsch</strong>');
     for (const l of LOCALE_CODES) if (l !== 'de') expect(de.html).toContain(`href="/privacy?lang=${l}"`);
+
+    // Vietnamese: the app name is filled in, the phone's vi-VN picks the language.
+    const vi = await get('/privacy', 'vi-VN,vi;q=0.9');
+    expect(vi.html).toContain('<html lang="vi">');
+    expect(vi.html).toContain('Xong rồi!');
+    expect(vi.html).not.toMatch(/\{\w+\}/);
+    expect((await get('/delete-account?lang=vi')).html).toContain('Cách xóa tài khoản trong ứng dụng Xong rồi!');
 
     const ja = await get('/delete-account', 'ja-JP,ja;q=0.9,en;q=0.8');
     expect(ja.html).toContain('<html lang="ja">');

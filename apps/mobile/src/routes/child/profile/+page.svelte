@@ -174,6 +174,16 @@
 
   {#if error}<div class="error-box">{error}</div>{/if}
 
+  <!-- Notesik: the child's own sticker notebook (stickers from the collection, never used up). -->
+  <a class="card nb-tile" href="/child/notebook">
+    <span class="nb-icon" aria-hidden="true"><Icon name="book" size={28} /></span>
+    <span class="nb-body">
+      <span class="nb-title">{t('child_profile.notebook_title')}</span>
+      <span class="nb-sub">{t('child_profile.notebook_hint')}</span>
+    </span>
+    <Icon name="chevron" />
+  </a>
+
   <section class="section">
     <div class="inline">
       <h2 class="section-title grow">{t('child_profile.my_collection')}</h2>
@@ -333,6 +343,43 @@
   }
   .grow {
     flex: 1;
+  }
+  .nb-tile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    color: var(--text);
+    text-decoration: none;
+    border: var(--card-border, 0);
+  }
+  .nb-icon {
+    flex: none;
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+  }
+  .nb-body {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .nb-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.05rem;
+  }
+  .nb-sub {
+    font-size: 0.85rem;
+    color: var(--muted);
+    line-height: 1.25;
   }
   .homes {
     display: flex;

@@ -106,6 +106,14 @@
  "parent_tasks_assign.submit_button": {
   "text": "Zadat"
  },
+ "parent_tasks_assign.already_has_note": {
+  "plural": {
+   "one": "{names} už tento úkol má. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostane ho podruhé.",
+   "few": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostanou ho podruhé.",
+   "many": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostanou ho podruhé.",
+   "other": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostanou ho podruhé."
+  }
+ },
  "child_themes.title": {
   "text": "Vzhled aplikace"
  },
@@ -542,6 +550,12 @@
  },
  "parent_settings.others_edit_by_admin": {
   "text": "Profily ostatních dospělých upravuje správce rodiny."
+ },
+ "parent_settings.notebook_share_label": {
+  "text": "Povolit sdílení stran z notýsku"
+ },
+ "parent_settings.notebook_share_hint": {
+  "text": "Dítě uvidí v notýsku tlačítko „Sdílet“. Strana se v jeho telefonu uloží jako obrázek – bez jména dítěte a názvu rodiny – a pošle se do aplikace, kterou si dítě vybere (třeba do aplikace na zprávy). Přes náš server nic neprochází."
  },
  "parent_settings.add_device_button": {
   "text": "Přidat další zařízení"
@@ -1411,6 +1425,12 @@
  "child_profile.frames_hint": {
   "text": "Rámečky si koupíš v Obchodě."
  },
+ "child_profile.notebook_title": {
+  "text": "Notýsek"
+ },
+ "child_profile.notebook_hint": {
+  "text": "Nalepuj samolepky, kam chceš"
+ },
  "child_album.new_badge": {
   "text": "Nová!"
  },
@@ -1476,5 +1496,482 @@
  },
  "child_album.cover_hint": {
   "text": "Klepni a otevři"
+ },
+ "child_notebook.title": {
+  "text": "Notýsek"
+ },
+ "child_notebook.add_sticker": {
+  "text": "Nalepit"
+ },
+ "child_notebook.paper": {
+  "text": "Papír"
+ },
+ "child_notebook.add_page": {
+  "text": "Nová strana"
+ },
+ "child_notebook.page_full": {
+  "text": "Tato strana je už plná"
+ },
+ "child_notebook.notebook_full": {
+  "text": "Notýsek je už plný"
+ },
+ "child_notebook.hint": {
+  "text": "Samolepky posouvej prstem. Dvěma prsty je otočíš a změníš jejich velikost."
+ },
+ "child_notebook.empty_page": {
+  "text": "Prázdná strana. Nalep sem něco!"
+ },
+ "child_notebook.sticker_aria": {
+  "text": "Samolepka: {name}"
+ },
+ "child_notebook.page_region_aria": {
+  "text": "Strana notýsku {page}"
+ },
+ "child_notebook.pager_aria": {
+  "text": "Strany notýsku"
+ },
+ "child_notebook.edit_aria": {
+  "text": "Upravit samolepku"
+ },
+ "child_notebook.move_left": {
+  "text": "Posunout doleva"
+ },
+ "child_notebook.move_right": {
+  "text": "Posunout doprava"
+ },
+ "child_notebook.move_up": {
+  "text": "Posunout nahoru"
+ },
+ "child_notebook.move_down": {
+  "text": "Posunout dolů"
+ },
+ "child_notebook.smaller": {
+  "text": "Zmenšit"
+ },
+ "child_notebook.bigger": {
+  "text": "Zvětšit"
+ },
+ "child_notebook.rotate_left": {
+  "text": "Otočit doleva"
+ },
+ "child_notebook.rotate_right": {
+  "text": "Otočit doprava"
+ },
+ "child_notebook.remove": {
+  "text": "Odlepit"
+ },
+ "child_notebook.done": {
+  "text": "Hotovo"
+ },
+ "child_notebook.picker_title": {
+  "text": "Vyber si samolepku"
+ },
+ "child_notebook.picker_hint": {
+  "text": "Samolepka ti zůstane v albu, takže ji můžeš lepit, kolikrát chceš."
+ },
+ "child_notebook.picker_empty": {
+  "text": "Zatím nemáš žádné samolepky. Dostaneš je za splněné úkoly!"
+ },
+ "child_notebook.paper_hint": {
+  "text": "Papír se změní na této straně."
+ },
+ "child_notebook.paper_pattern": {
+  "text": "Vzor"
+ },
+ "child_notebook.paper_color": {
+  "text": "Barva"
+ },
+ "child_notebook.pattern_lines": {
+  "text": "Linky"
+ },
+ "child_notebook.pattern_grid": {
+  "text": "Čtverečky"
+ },
+ "child_notebook.pattern_dots": {
+  "text": "Tečky"
+ },
+ "child_notebook.pattern_plain": {
+  "text": "Čistý"
+ },
+ "child_notebook.color_theme": {
+  "text": "Jako motiv"
+ },
+ "child_notebook.color_cream": {
+  "text": "Krémový"
+ },
+ "child_notebook.color_pink": {
+  "text": "Růžový"
+ },
+ "child_notebook.color_mint": {
+  "text": "Mátový"
+ },
+ "child_notebook.color_sky": {
+  "text": "Blankytný"
+ },
+ "child_notebook.color_lilac": {
+  "text": "Lila"
+ },
+ "child_notebook.modes_aria": {
+  "text": "Co děláš v notýsku"
+ },
+ "child_notebook.mode_stickers": {
+  "text": "Samolepky"
+ },
+ "child_notebook.mode_draw": {
+  "text": "Kreslit"
+ },
+ "child_notebook.mode_stamps": {
+  "text": "Razítka"
+ },
+ "child_notebook.mode_text": {
+  "text": "Nápis"
+ },
+ "child_notebook.undo": {
+  "text": "Zpět"
+ },
+ "child_notebook.redo": {
+  "text": "Znovu"
+ },
+ "child_notebook.tools_title": {
+  "text": "Čím kreslíš?"
+ },
+ "child_notebook.tool_pen": {
+  "text": "Propiska"
+ },
+ "child_notebook.tool_felt": {
+  "text": "Fixa"
+ },
+ "child_notebook.tool_marker": {
+  "text": "Zvýrazňovač"
+ },
+ "child_notebook.tool_crayon": {
+  "text": "Pastelka"
+ },
+ "child_notebook.tool_brush": {
+  "text": "Štětec"
+ },
+ "child_notebook.tool_paint": {
+  "text": "Vodovky"
+ },
+ "child_notebook.tool_eraser": {
+  "text": "Guma"
+ },
+ "child_notebook.size_title": {
+  "text": "Tloušťka"
+ },
+ "child_notebook.size_thin": {
+  "text": "Tenká čára"
+ },
+ "child_notebook.size_medium": {
+  "text": "Střední čára"
+ },
+ "child_notebook.size_thick": {
+  "text": "Tlustá čára"
+ },
+ "child_notebook.color": {
+  "text": "Barva"
+ },
+ "child_notebook.ink_black": {
+  "text": "Černá"
+ },
+ "child_notebook.ink_white": {
+  "text": "Bílá"
+ },
+ "child_notebook.ink_grey": {
+  "text": "Šedá"
+ },
+ "child_notebook.ink_brown": {
+  "text": "Hnědá"
+ },
+ "child_notebook.ink_red": {
+  "text": "Červená"
+ },
+ "child_notebook.ink_orange": {
+  "text": "Oranžová"
+ },
+ "child_notebook.ink_yellow": {
+  "text": "Žlutá"
+ },
+ "child_notebook.ink_lime": {
+  "text": "Světle zelená"
+ },
+ "child_notebook.ink_green": {
+  "text": "Zelená"
+ },
+ "child_notebook.ink_sky": {
+  "text": "Blankytná"
+ },
+ "child_notebook.ink_blue": {
+  "text": "Modrá"
+ },
+ "child_notebook.ink_purple": {
+  "text": "Fialová"
+ },
+ "child_notebook.ink_pink": {
+  "text": "Růžová"
+ },
+ "child_notebook.draw_full": {
+  "text": "Na tuto stranu se už víc kreseb nevejde"
+ },
+ "child_notebook.stamps_full": {
+  "text": "Na této straně už je hodně razítek"
+ },
+ "child_notebook.texts_full": {
+  "text": "Na této straně už je hodně nápisů"
+ },
+ "child_notebook.draw_hint": {
+  "text": "Kresli prstem na stranu. Barvu a nástroj změníš tlačítky."
+ },
+ "child_notebook.eraser_hint": {
+  "text": "Klepni na čáru a celá zmizí."
+ },
+ "child_notebook.stamps_hint": {
+  "text": "Klepni na stranu a přidáš razítko. Klepni na razítko a můžeš ho posunout."
+ },
+ "child_notebook.text_hint": {
+  "text": "Klepni na stranu a napiš něco na klávesnici."
+ },
+ "child_notebook.stamps_title": {
+  "text": "Razítka"
+ },
+ "child_notebook.stamps_picker_hint": {
+  "text": "Razítka ti nikdy nedojdou. Vyber si jedno a klepej na stranu."
+ },
+ "child_notebook.stamp_pick": {
+  "text": "Razítko"
+ },
+ "child_notebook.stamp_cat_faces": {
+  "text": "Smajlíci"
+ },
+ "child_notebook.stamp_cat_symbols": {
+  "text": "Značky"
+ },
+ "child_notebook.stamp_cat_nature": {
+  "text": "Příroda"
+ },
+ "child_notebook.stamp_cat_adventure": {
+  "text": "Dobrodružství"
+ },
+ "child_notebook.stamp_cat_animals": {
+  "text": "Zvířátka"
+ },
+ "child_notebook.stamp_cat_food": {
+  "text": "Jídlo"
+ },
+ "child_notebook.stamp_aria": {
+  "text": "Razítko: {name}"
+ },
+ "child_notebook.text_title": {
+  "text": "Nápis"
+ },
+ "child_notebook.text_placeholder": {
+  "text": "Napiš něco…"
+ },
+ "child_notebook.text_write": {
+  "text": "Napsat"
+ },
+ "child_notebook.text_edit": {
+  "text": "Upravit nápis"
+ },
+ "child_notebook.text_aria": {
+  "text": "Nápis: {text}"
+ },
+ "child_notebook.edit_stamp_aria": {
+  "text": "Upravit razítko"
+ },
+ "child_notebook.edit_text_aria": {
+  "text": "Upravit nápis"
+ },
+ "child_notebook.delete": {
+  "text": "Smazat"
+ },
+ "child_notebook.pages_title": {
+  "text": "Strany"
+ },
+ "child_notebook.pages_aria": {
+  "text": "Všechny strany"
+ },
+ "child_notebook.share": {
+  "text": "Sdílet"
+ },
+ "child_notebook.share_aria": {
+  "text": "Sdílet tuto stranu"
+ },
+ "child_notebook.share_sheet_title": {
+  "text": "Sdílet stranu"
+ },
+ "child_notebook.share_preparing": {
+  "text": "Připravuji obrázek…"
+ },
+ "child_notebook.share_error": {
+  "text": "Obrázek se nepodařilo připravit. Zkus to znovu."
+ },
+ "child_notebook.delete_page": {
+  "text": "Smazat tuto stranu"
+ },
+ "child_notebook.delete_page_confirm": {
+  "text": "Opravdu? Klepni ještě jednou"
+ },
+ "child_notebook.stamp.face-happy": {
+  "text": "Úsměv"
+ },
+ "child_notebook.stamp.face-laugh": {
+  "text": "Smích"
+ },
+ "child_notebook.stamp.face-wow": {
+  "text": "Páni"
+ },
+ "child_notebook.stamp.face-cool": {
+  "text": "Pohodář"
+ },
+ "child_notebook.stamp.face-tongue": {
+  "text": "Vyplazený jazyk"
+ },
+ "child_notebook.stamp.face-love": {
+  "text": "Zamilovaný"
+ },
+ "child_notebook.stamp.face-wink": {
+  "text": "Mrknutí"
+ },
+ "child_notebook.stamp.face-surprised": {
+  "text": "Překvapený"
+ },
+ "child_notebook.stamp.face-sleepy": {
+  "text": "Ospalec"
+ },
+ "child_notebook.stamp.face-hero": {
+  "text": "Superhrdina"
+ },
+ "child_notebook.stamp.star": {
+  "text": "Hvězdička"
+ },
+ "child_notebook.stamp.heart": {
+  "text": "Srdíčko"
+ },
+ "child_notebook.stamp.bolt": {
+  "text": "Blesk"
+ },
+ "child_notebook.stamp.sparkle": {
+  "text": "Jiskřička"
+ },
+ "child_notebook.stamp.fire": {
+  "text": "Oheň"
+ },
+ "child_notebook.stamp.check": {
+  "text": "Fajfka"
+ },
+ "child_notebook.stamp.exclaim": {
+  "text": "Vykřičník"
+ },
+ "child_notebook.stamp.note": {
+  "text": "Noty"
+ },
+ "child_notebook.stamp.confetti": {
+  "text": "Konfety"
+ },
+ "child_notebook.stamp.crown": {
+  "text": "Koruna"
+ },
+ "child_notebook.stamp.trophy": {
+  "text": "Pohár"
+ },
+ "child_notebook.stamp.medal": {
+  "text": "Medaile"
+ },
+ "child_notebook.stamp.thumbs-up": {
+  "text": "Palec nahoru"
+ },
+ "child_notebook.stamp.sun": {
+  "text": "Sluníčko"
+ },
+ "child_notebook.stamp.moon": {
+  "text": "Měsíc"
+ },
+ "child_notebook.stamp.cloud": {
+  "text": "Mráček"
+ },
+ "child_notebook.stamp.rainbow": {
+  "text": "Duha"
+ },
+ "child_notebook.stamp.flower": {
+  "text": "Kytička"
+ },
+ "child_notebook.stamp.leaf": {
+  "text": "Lístek"
+ },
+ "child_notebook.stamp.tree": {
+  "text": "Strom"
+ },
+ "child_notebook.stamp.snowflake": {
+  "text": "Sněhová vločka"
+ },
+ "child_notebook.stamp.rocket": {
+  "text": "Raketa"
+ },
+ "child_notebook.stamp.planet": {
+  "text": "Planeta"
+ },
+ "child_notebook.stamp.ufo": {
+  "text": "Ufo"
+ },
+ "child_notebook.stamp.race-car": {
+  "text": "Závodní auto"
+ },
+ "child_notebook.stamp.finish-flag": {
+  "text": "Cílová vlajka"
+ },
+ "child_notebook.stamp.soccer": {
+  "text": "Fotbalový míč"
+ },
+ "child_notebook.stamp.basketball": {
+  "text": "Basketbalový míč"
+ },
+ "child_notebook.stamp.dino": {
+  "text": "Dinosaurus"
+ },
+ "child_notebook.stamp.robot": {
+  "text": "Robot"
+ },
+ "child_notebook.stamp.dragon": {
+  "text": "Drak"
+ },
+ "child_notebook.stamp.shield": {
+  "text": "Štít"
+ },
+ "child_notebook.stamp.treasure-map": {
+  "text": "Mapa pokladu"
+ },
+ "child_notebook.stamp.gamepad": {
+  "text": "Herní ovladač"
+ },
+ "child_notebook.stamp.cat": {
+  "text": "Kočička"
+ },
+ "child_notebook.stamp.dog": {
+  "text": "Pejsek"
+ },
+ "child_notebook.stamp.paw": {
+  "text": "Tlapka"
+ },
+ "child_notebook.stamp.fox": {
+  "text": "Liška"
+ },
+ "child_notebook.stamp.fish": {
+  "text": "Rybička"
+ },
+ "child_notebook.stamp.butterfly": {
+  "text": "Motýlek"
+ },
+ "child_notebook.stamp.pizza": {
+  "text": "Pizza"
+ },
+ "child_notebook.stamp.ice-cream": {
+  "text": "Zmrzlina"
+ },
+ "child_notebook.stamp.cupcake": {
+  "text": "Dortík"
+ },
+ "child_notebook.stamp.watermelon": {
+  "text": "Meloun"
  }
 }

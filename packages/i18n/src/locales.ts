@@ -36,6 +36,7 @@ export const LOCALES: readonly LocaleInfo[] = [
   { code: 'pt', name: 'Português', intl: 'pt-PT', plural: 'pt-PT', play: 'pt-PT', script: 'latin', status: 'stable' },
   { code: 'nl', name: 'Nederlands', intl: 'nl-NL', play: 'nl-NL', script: 'latin', status: 'stable' },
   { code: 'ja', name: '日本語', intl: 'ja-JP', play: 'ja-JP', script: 'cjk', status: 'stable' },
+  { code: 'vi', name: 'Tiếng Việt', intl: 'vi-VN', play: 'vi', script: 'latin', status: 'stable' },
 ];
 
 export const LOCALE_CODES: readonly string[] = LOCALES.map((l) => l.code);

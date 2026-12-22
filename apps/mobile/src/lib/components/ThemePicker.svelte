@@ -6,6 +6,7 @@
   import { session } from '#lib/session.svelte.js';
   import { themeTitle } from '#lib/themes/pickable.js';
   import type { ThemeInfo } from '#lib/themes/themes.js';
+  import { themeFont } from '#lib/themes/viFonts.js';
 
   /** Picks the signed-in person's own theme (saved on the server, so it follows them to every phone). */
   let { themes, buttonLabel }: { themes: ThemeInfo[]; buttonLabel: (theme: ThemeInfo) => string } = $props();
@@ -46,7 +47,7 @@
         style:color={theme.preview.text}
         style:border={theme.preview.border}
         style:border-radius="min({theme.preview.radius}, 14px)"
-        style:font-family={theme.preview.font}
+        style:font-family={themeFont(theme.preview.font)}
       >
         <span class="mini-title">{t('theme_picker.preview_title')}</span>
         <span class="mini-btn" style:background={theme.preview.accent}>{buttonLabel(theme)}</span>

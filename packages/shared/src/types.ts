@@ -1,5 +1,5 @@
 /** Response shapes returned by the API. */
-import type { ChildTaskState, LocalDate, LocalTime, Rarity, Recurrence } from '@choreapp/core';
+import type { ChildTaskState, LocalDate, LocalTime, NotebookPage, Rarity, Recurrence } from '@choreapp/core';
 
 export type Role = 'parent' | 'child';
 
@@ -41,6 +41,11 @@ export interface MemberDto {
   connected?: boolean;
   /** Children, for adults: how many of the child's own devices are logged in (an adult's phone switched into the account doesn't count). */
   devices?: number;
+  /**
+   * Children, for adults and the child itself: an adult lets the child share notebook pages
+   * (an image made on the phone, sent with the system share sheet). Missing: not allowed.
+   */
+  notebookShare?: boolean;
 }
 
 export interface SessionDto {
@@ -490,4 +495,35 @@ export interface AppReleaseDto {
   size?: number | null;
   /** SHA-256 of the APK (hex), checked after the download when known. */
   sha256?: string | null;
+}
+
+/** One page in the notebook's index: its revision and what is on it. */
+export interface NotebookPageInfo {
+  id: string;
+  rev: number;
+  stickers: number;
+  /** Drawn points. */
+  ink: number;
+  stamps: number;
+  texts: number;
+}
+
+/** GET /v1/members/:id/notebook: the pages in order (no page saved yet = an empty list). ETag over the list. */
+export interface NotebookIndexDto {
+  /** The same as the ETag (without quotes), for the app to send back as If-None-Match. */
+  tag: string;
+  pages: NotebookPageInfo[];
+}
+
+/** GET /v1/members/:id/notebook/pages/:pageId. ETag = rev. Older saved pages may lack ink, stamps and texts. */
+export interface NotebookPageDto {
+  id: string;
+  rev: number;
+  page: NotebookPage;
+}
+
+/** PUT /v1/me/notebook/pages/:pageId. `replaced`: someone saved this page in between (another phone), and this save won. */
+export interface NotebookSavedDto {
+  rev: number;
+  replaced: boolean;
 }

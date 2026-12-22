@@ -1,0 +1,757 @@
+{
+ "parent_layout.tab_today": {
+  "text": "Hôm nay"
+ },
+ "parent_layout.tab_week": {
+  "text": "Tuần này"
+ },
+ "parent_layout.tab_tasks": {
+  "text": "Nhiệm vụ"
+ },
+ "parent_layout.tab_kids": {
+  "text": "Các con"
+ },
+ "parent_layout.tab_rewards": {
+  "text": "Phần thưởng",
+  "note": "max 11 – prośba; zapas: Thưởng"
+ },
+ "parent_layout.tab_settings": {
+  "text": "Cài đặt"
+ },
+ "child_layout.tab_today": {
+  "text": "Hôm nay"
+ },
+ "child_layout.tab_week": {
+  "text": "Tuần này"
+ },
+ "child_layout.tab_points": {
+  "text": "Điểm"
+ },
+ "child_layout.tab_shop": {
+  "text": "Cửa hàng"
+ },
+ "child_layout.tab_profile": {
+  "text": "Cá nhân"
+ },
+ "parent_kids.title": {
+  "text": "Các con"
+ },
+ "parent_kids.balance": {
+  "text": "{points} điểm"
+ },
+ "parent_kids.streak_days": {
+  "plural": {
+   "other": "{count} ngày"
+  }
+ },
+ "parent_kids.streak_record": {
+  "text": "kỷ lục {count}"
+ },
+ "parent_kids.empty": {
+  "text": "Chưa thêm con nào."
+ },
+ "parent_kids.add_child_button": {
+  "text": "Thêm con",
+  "note": "cytuje parent_settings.add_child"
+ },
+ "parent_tasks.title": {
+  "text": "Nhiệm vụ"
+ },
+ "parent_tasks.new_button": {
+  "text": "Tạo mới"
+ },
+ "parent_tasks.empty": {
+  "text": "Chưa có nhiệm vụ nào."
+ },
+ "parent_tasks.add_first_button": {
+  "text": "Thêm nhiệm vụ đầu tiên"
+ },
+ "parent_tasks.row_meta": {
+  "text": "{recurrence} · {badge}"
+ },
+ "parent_tasks.section_recurring": {
+  "text": "Lặp lại"
+ },
+ "parent_tasks.section_one_off": {
+  "text": "Một lần"
+ },
+ "parent_settings_theme.title": {
+  "text": "Giao diện",
+  "note": "„Wygląd aplikacji” = termin motyw (giao diện); ten sam tytuł w child_themes.title i parent_settings.app_look"
+ },
+ "parent_settings_theme.hint": {
+  "text": "Chỉ bạn thấy giao diện này, trên mọi điện thoại bạn đăng nhập."
+ },
+ "parent_settings_theme.apply_button": {
+  "text": "Áp dụng"
+ },
+ "parent_tasks_new.title": {
+  "text": "Nhiệm vụ mới"
+ },
+ "parent_tasks_new.submit_button": {
+  "text": "Thêm mẫu"
+ },
+ "parent_tasks_new.submit_hint": {
+  "text": "Sau đó bạn sẽ chọn giao cho ai và vào ngày nào."
+ },
+ "parent_tasks_new.save_only_button": {
+  "text": "Chỉ lưu thành mẫu",
+  "note": "„menu” = mẫu w zakładce “Nhiệm vụ” (glosariusz template_list); nie tłumaczę słowa „menu”"
+ },
+ "parent_tasks_assign.title": {
+  "text": "Giao nhiệm vụ",
+  "note": "nowy termin: zlecić = „giao” (giao nhiệm vụ, Giao, Đã giao, Giao lại) – propozycja do glosariusza"
+ },
+ "parent_tasks_assign.saved_info": {
+  "text": "Đã lưu thành mẫu. Giờ chọn giao cho ai và khi nào."
+ },
+ "parent_tasks_assign.submit_button": {
+  "text": "Giao"
+ },
+ "child_themes.title": {
+  "text": "Giao diện"
+ },
+ "child_themes.button_says_heading": {
+  "text": "Chữ trên nút"
+ },
+ "child_themes.done_masculine": {
+  "text": "Xong rồi!",
+  "note": "vi bez rodzaju: m = f; przełącznik ukryć dla vi (karta, „Do etapu kodu”)"
+ },
+ "child_themes.done_feminine": {
+  "text": "Xong rồi!",
+  "note": "jw.; identyczne z done_masculine"
+ },
+ "child_themes.pick_theme_heading": {
+  "text": "Chọn giao diện"
+ },
+ "child_week.title": {
+  "text": "Tuần này"
+ },
+ "child_week.subtitle": {
+  "text": "Nhiệm vụ những ngày tới"
+ },
+ "child_week.day_title": {
+  "text": "{weekday} {date}"
+ },
+ "child_week.free_day": {
+  "text": "Nghỉ ngơi thôi!"
+ },
+ "child_week.due_time": {
+  "text": "trước {time}"
+ },
+ "child_week.points_badge": {
+  "text": "+{points}"
+ },
+ "parent_today.toast_approved": {
+  "text": "{name}: +{points} điểm{extras}"
+ },
+ "parent_today.toast_extras_joiner": {
+  "text": " và {list}"
+ },
+ "parent_today.toast_extra_stickers": {
+  "plural": {
+   "other": "{count} hình dán"
+  }
+ },
+ "parent_today.toast_extra_bonus": {
+  "text": "thưởng thêm +{points} điểm"
+ },
+ "parent_today.toast_sent_back": {
+  "text": "Đã cho làm lại."
+ },
+ "parent_today.toast_task_not_found": {
+  "text": "Không tìm thấy nhiệm vụ này. Hãy làm mới màn hình."
+ },
+ "parent_today.title": {
+  "text": "Hôm nay"
+ },
+ "parent_today.section_to_review": {
+  "text": "Chờ duyệt"
+ },
+ "parent_today.no_approvals": {
+  "text": "Không có gì chờ duyệt."
+ },
+ "parent_today.reported_at": {
+  "text": "báo xong lúc {time}"
+ },
+ "parent_today.task_from_day": {
+  "text": " · nhiệm vụ ngày {day}",
+  "note": "{day} z relativeDay musi być małą literą w środku zdania („ngày hôm qua”); Intl daje „Hôm qua”"
+ },
+ "parent_today.late_badge": {
+  "text": "trễ hạn"
+ },
+ "parent_today.late_other_day_hint": {
+  "text": "Báo xong quá trễ cho ngày đó. Để chấp nhận nhiệm vụ trễ hạn, hãy chuyển sang hôm nay."
+ },
+ "parent_today.reject_button": {
+  "text": "Cho làm lại",
+  "note": "wg Ustaleń karty (reject_button = Cho làm lại); en „Send back”"
+ },
+ "parent_today.move_to_today_button": {
+  "text": "Chuyển sang hôm nay"
+ },
+ "parent_today.late_same_day_hint": {
+  "text": "Trễ nhưng vẫn trong ngày. Chấp nhận thì chuỗi ngày không bị đứt."
+ },
+ "parent_today.less_button": {
+  "text": "Bớt điểm"
+ },
+ "parent_today.pass_button": {
+  "text": "Chấp nhận"
+ },
+ "parent_today.redo_button": {
+  "text": "Cho làm lại"
+ },
+ "parent_today.approve_button": {
+  "text": "Duyệt"
+ },
+ "parent_today.child_done_count": {
+  "text": "Xong {done}/{total}"
+ },
+ "parent_today.child_no_tasks": {
+  "text": "Hôm nay không có nhiệm vụ."
+ },
+ "parent_today.no_children": {
+  "text": "Thêm con trong “Cài đặt”, rồi thêm nhiệm vụ đầu tiên.",
+  "note": "cytuje parent_layout.tab_settings"
+ },
+ "parent_today.go_to_settings_button": {
+  "text": "Mở Cài đặt"
+ },
+ "parent_today.reject_sheet_title": {
+  "text": "Cần làm lại"
+ },
+ "parent_today.sheet_task_line": {
+  "text": "{name}: {task}",
+  "note": "fałszywy alarm check: nazwa zmiennej {task}"
+ },
+ "parent_today.reject_comment_label": {
+  "text": "Cần sửa gì? (không bắt buộc)"
+ },
+ "parent_today.reject_comment_placeholder": {
+  "text": "Ví dụ: Gầm giường vẫn còn đồ chơi"
+ },
+ "parent_today.reject_submit_button": {
+  "text": "Cho làm lại"
+ },
+ "parent_today.less_sheet_title": {
+  "text": "Chấp nhận, bớt điểm"
+ },
+ "parent_today.less_question": {
+  "text": "Cho bao nhiêu điểm? Nhiệm vụ này được {points} điểm."
+ },
+ "parent_today.less_chip": {
+  "text": "{points} điểm"
+ },
+ "parent_today.less_submit_button": {
+  "text": "Chấp nhận, +{points} điểm"
+ },
+ "parent_week.title": {
+  "text": "Tuần"
+ },
+ "parent_week.prev_week_aria": {
+  "text": "Tuần trước"
+ },
+ "parent_week.next_week_aria": {
+  "text": "Tuần sau"
+ },
+ "parent_week.no_children": {
+  "text": "Thêm con trong “Cài đặt” để xem cả tuần.",
+  "note": "cytuje parent_layout.tab_settings"
+ },
+ "parent_week.cell_aria": {
+  "text": "{name}, {date}: xong {done} trên {total}"
+ },
+ "parent_week.legend_all_done": {
+  "text": "xong hết"
+ },
+ "parent_week.legend_waiting": {
+  "text": "chờ duyệt"
+ },
+ "parent_week.legend_overdue": {
+  "text": "quá hạn"
+ },
+ "parent_week.day_sheet_title": {
+  "text": "{name}: {date}"
+ },
+ "parent_week.day_sheet_empty": {
+  "text": "Không có nhiệm vụ."
+ },
+ "parent_task.fallback_title": {
+  "text": "Nhiệm vụ"
+ },
+ "parent_task.head_meta": {
+  "text": "{recurrence} · {points} điểm{due}"
+ },
+ "parent_task.due_suffix": {
+  "text": " · trước {time}"
+ },
+ "parent_task.assign_button": {
+  "text": "Giao nhiệm vụ"
+ },
+ "parent_task.active_series_heading": {
+  "text": "Đang lặp lại",
+  "note": "seria (powtarzanie) = lặp lại wg glosariusza schedule, nigdy „chuỗi”"
+ },
+ "parent_task.series_meta": {
+  "text": "{recurrence}{due} · {points} điểm"
+ },
+ "parent_task.series_assignees": {
+  "text": "{names}"
+ },
+ "parent_task.stop_series_confirm": {
+  "text": "Dừng lặp lại từ ngày mai? Nhiệm vụ hôm nay và trước đó vẫn giữ nguyên."
+ },
+ "parent_task.cancel_button": {
+  "text": "Hủy"
+ },
+ "parent_task.stop_button": {
+  "text": "Dừng"
+ },
+ "parent_task.change_series_button": {
+  "text": "Sửa"
+ },
+ "parent_task.assigned_once_heading": {
+  "text": "Đã giao"
+ },
+ "parent_task.change_assigned_button": {
+  "text": "Sửa"
+ },
+ "parent_task.apply_to_series_question": {
+  "text": "Sửa luôn các nhiệm vụ đang lặp lại, từ ngày mai?"
+ },
+ "parent_task.apply_to_series_hint": {
+  "text": "Chỉ những thông tin bạn vừa sửa mới thay đổi. Nhiệm vụ hôm nay giữ nguyên."
+ },
+ "parent_task.apply_yes_button": {
+  "text": "Có, từ ngày mai"
+ },
+ "parent_task.apply_template_only_button": {
+  "text": "Chỉ sửa mẫu"
+ },
+ "parent_task.edit_template": {
+  "text": "Sửa mẫu"
+ },
+ "parent_task.save_template_button": {
+  "text": "Lưu mẫu"
+ },
+ "parent_task.end_series_too_question": {
+  "text": "Dừng lặp lại luôn từ ngày mai?"
+ },
+ "parent_task.end_series_too_hint": {
+  "text": "Mẫu sẽ không còn trong mục “Nhiệm vụ”. Nhiệm vụ hôm nay và nhiệm vụ đã xong vẫn giữ nguyên.",
+  "note": "cytuje parent_layout.tab_tasks"
+ },
+ "parent_task.end_series_yes_button": {
+  "text": "Có, dừng lặp lại"
+ },
+ "parent_task.remove_only_button": {
+  "text": "Không, chỉ xóa mẫu"
+ },
+ "parent_task.remove_confirm": {
+  "text": "Xóa mẫu này? Nhiệm vụ đã giao cho các con vẫn giữ nguyên."
+ },
+ "parent_task.remove_button": {
+  "text": "Xóa mẫu"
+ },
+ "parent_task_edit.title_series": {
+  "text": "Sửa nhiệm vụ lặp lại"
+ },
+ "parent_task_edit.title_task": {
+  "text": "Sửa nhiệm vụ"
+ },
+ "parent_task_edit.done_locked_info": {
+  "text": "Nhiệm vụ này đã xong nên không sửa được nữa. Bạn có thể giao lại từ mục “Nhiệm vụ”.",
+  "note": "cytuje parent_layout.tab_tasks"
+ },
+ "parent_task_edit.assign_again_button": {
+  "text": "Giao lại"
+ },
+ "parent_task_edit.save_button": {
+  "text": "Lưu thay đổi"
+ },
+ "parent_task_edit.series_date_hint": {
+  "text": "Thay đổi áp dụng từ ngày mai. Nhiệm vụ hôm nay sửa trong mục “Hôm nay”.",
+  "note": "cytuje parent_layout.tab_today"
+ },
+ "parent_task_edit.end_series_confirm": {
+  "text": "Dừng lặp lại từ ngày mai? Nhiệm vụ hôm nay và trước đó vẫn giữ nguyên."
+ },
+ "parent_task_edit.cancel_button": {
+  "text": "Hủy"
+ },
+ "parent_task_edit.end_series_button": {
+  "text": "Dừng lặp lại"
+ },
+ "parent_task_edit.template_link": {
+  "text": "Xem mẫu nhiệm vụ"
+ },
+ "parent_settings.err_password_too_short": {
+  "text": "Mật khẩu phải có ít nhất 8 ký tự."
+ },
+ "parent_settings.err_passwords_differ": {
+  "text": "Mật khẩu không khớp."
+ },
+ "parent_settings.email_changed": {
+  "text": "Đã đổi email."
+ },
+ "parent_settings.password_changed": {
+  "text": "Đã đổi mật khẩu. Các điện thoại khác đã bị đăng xuất."
+ },
+ "parent_settings.err_quiet_hours_same": {
+  "text": "Giờ bắt đầu và giờ kết thúc của giờ yên tĩnh phải khác nhau."
+ },
+ "parent_settings.title": {
+  "text": "Cài đặt"
+ },
+ "parent_settings.family_subtitle": {
+  "text": "Gia đình: {family_name}",
+  "note": "dwukropek, bo rodzic może wpisać „Nhà Nguyễn” (karta, Zmienne)"
+ },
+ "parent_settings.section_children": {
+  "text": "Các con"
+ },
+ "parent_settings.no_children": {
+  "text": "Chưa thêm con nào."
+ },
+ "parent_settings.add_child": {
+  "text": "Thêm con"
+ },
+ "parent_settings.section_adults": {
+  "text": "Phụ huynh và người giám hộ"
+ },
+ "parent_settings.you_suffix": {
+  "text": "{name} (bạn)"
+ },
+ "parent_settings.admin_label": {
+  "text": "Quản trị viên"
+ },
+ "parent_settings.add_adult_button": {
+  "text": "Thêm phụ huynh hoặc người giám hộ",
+  "note": "brzmienie z Ustaleń karty (33 znaki) – prośba o max 33"
+ },
+ "parent_settings.transfer_admin": {
+  "text": "Chuyển quyền quản trị viên"
+ },
+ "parent_settings.section_family": {
+  "text": "Gia đình và thông báo"
+ },
+ "parent_settings.family_name_label": {
+  "text": "Tên gia đình"
+ },
+ "parent_settings.reminder_label": {
+  "text": "Lời nhắc nhiệm vụ hằng ngày"
+ },
+ "parent_settings.reminder_hint": {
+  "text": "Con nào chưa làm xong nhiệm vụ sẽ nhận một lời nhắc mỗi ngày."
+ },
+ "parent_settings.quiet_hours_label": {
+  "text": "Giờ yên tĩnh",
+  "note": "nowy termin: godziny ciszy = „giờ yên tĩnh” (Android ma „Không làm phiền” – to inna funkcja)"
+ },
+ "parent_settings.quiet_from_label": {
+  "text": "Từ"
+ },
+ "parent_settings.quiet_to_label": {
+  "text": "Đến"
+ },
+ "parent_settings.quiet_hours_hint": {
+  "text": "Trong những giờ này, không ai nhận thông báo. Thông báo tạm hoãn sẽ gộp thành một và đến vào buổi sáng."
+ },
+ "parent_settings.saved_button": {
+  "text": "Đã lưu ✓"
+ },
+ "parent_settings.save_button": {
+  "text": "Lưu"
+ },
+ "parent_settings.section_account": {
+  "text": "Tài khoản"
+ },
+ "parent_settings.change_email": {
+  "text": "Đổi email"
+ },
+ "parent_settings.change_password": {
+  "text": "Đổi mật khẩu"
+ },
+ "parent_settings.switch_to_child": {
+  "text": "Chuyển sang tài khoản của con"
+ },
+ "parent_settings.switch_to_child_sub": {
+  "text": "Cho con chưa có điện thoại riêng"
+ },
+ "parent_settings.app_look": {
+  "text": "Giao diện"
+ },
+ "parent_settings.app_version": {
+  "text": "Phiên bản ứng dụng"
+ },
+ "parent_settings.support_sub": {
+  "text": "Ứng dụng miễn phí và không có quảng cáo"
+ },
+ "parent_settings.about": {
+  "text": "Về ứng dụng"
+ },
+ "parent_settings.logout": {
+  "text": "Đăng xuất"
+ },
+ "parent_settings.delete_family": {
+  "text": "Xóa gia đình"
+ },
+ "parent_settings.delete_account": {
+  "text": "Xóa tài khoản"
+ },
+ "parent_settings.add_child_question": {
+  "text": "Con có điện thoại hoặc máy tính bảng riêng không?"
+ },
+ "parent_settings.has_phone": {
+  "text": "Có điện thoại riêng"
+ },
+ "parent_settings.has_phone_sub": {
+  "text": "Kết nối bằng mã QR hoặc mã 6 số"
+ },
+ "parent_settings.no_phone": {
+  "text": "Không có điện thoại"
+ },
+ "parent_settings.no_phone_sub": {
+  "text": "Sẽ dùng điện thoại của bạn"
+ },
+ "parent_settings.child_name_label": {
+  "text": "Gọi con là gì?"
+ },
+ "parent_settings.nickname_hint": {
+  "text": "Có thể dùng biệt danh. Đừng nhập họ của con."
+ },
+ "parent_settings.add_child_no_phone_info": {
+  "text": "Con sẽ dùng ứng dụng trên điện thoại của bạn (“Chuyển sang tài khoản của con”). Bạn có thể thêm điện thoại sau, trong hồ sơ của con.",
+  "note": "cytuje parent_settings.switch_to_child"
+ },
+ "parent_settings.back_button": {
+  "text": "Quay lại"
+ },
+ "parent_settings.add_button": {
+  "text": "Thêm"
+ },
+ "parent_settings.child_added": {
+  "text": "Đã thêm {name} vào gia đình."
+ },
+ "parent_settings.child_added_hint": {
+  "text": "{device_status}. Chuyển điện thoại sang tài khoản của con để con xem nhiệm vụ của mình."
+ },
+ "parent_settings.switch_now_button": {
+  "text": "Chuyển ngay"
+ },
+ "parent_settings.close_button": {
+  "text": "Đóng"
+ },
+ "parent_settings.choose_avatar_button": {
+  "text": "Hoặc chọn avatar"
+ },
+ "parent_settings.name_label_child": {
+  "text": "Tên gọi"
+ },
+ "parent_settings.name_label_adult": {
+  "text": "Tên"
+ },
+ "parent_settings.others_edit_by_admin": {
+  "text": "Chỉ quản trị viên gia đình mới sửa được hồ sơ của người lớn khác."
+ },
+ "parent_settings.add_device_button": {
+  "text": "Thêm thiết bị khác"
+ },
+ "parent_settings.add_device_hint": {
+  "text": "Điện thoại hoặc máy tính bảng. Các thiết bị khác của con vẫn giữ đăng nhập."
+ },
+ "parent_settings.move_confirm": {
+  "text": "Mọi thiết bị khác của {name} sẽ bị đăng xuất (hiện có {devices}). Điểm, hình dán và nhiệm vụ vẫn giữ nguyên.",
+  "note": "vi nie odmienia imienia – PRZEBUDOWA zbędna; {devices} np. „2 thiết bị”"
+ },
+ "parent_settings.cancel_button": {
+  "text": "Hủy"
+ },
+ "parent_settings.move_button": {
+  "text": "Chuyển"
+ },
+ "parent_settings.move_to_new_phone": {
+  "text": "Chuyển sang điện thoại mới"
+ },
+ "parent_settings.move_hint": {
+  "text": "Con vẫn giữ điểm, hình dán và lịch sử. Mọi thiết bị khác sẽ bị đăng xuất."
+ },
+ "parent_settings.password_reset_code": {
+  "text": "Mã đổi mật khẩu"
+ },
+ "parent_settings.remove_child_confirm": {
+  "text": "Hồ sơ của {name} sẽ bị xóa cùng điểm, hình dán, lịch sử nhiệm vụ và ảnh. Mọi thiết bị sẽ bị đăng xuất. Không thể hoàn tác.",
+  "note": "vi nie odmienia imienia – PRZEBUDOWA zbędna"
+ },
+ "parent_settings.remove_adult_confirm": {
+  "text": "Tài khoản của {name} sẽ bị xóa (email, mật khẩu, ảnh) và điện thoại sẽ bị đăng xuất. Nhiệm vụ người này đã tạo sẽ chuyển sang bạn.",
+  "note": "vi nie odmienia imienia – PRZEBUDOWA zbędna"
+ },
+ "parent_settings.remove_from_family": {
+  "text": "Xóa khỏi gia đình"
+ },
+ "parent_settings.switch_info": {
+  "text": "Con dùng ứng dụng trên điện thoại của bạn và chỉ thấy các màn hình của mình. Tài khoản của bạn vẫn đăng nhập. Để quay lại, vào mục “Cá nhân” của con, chọn “Chuyển sang bố mẹ” rồi mở khóa điện thoại (vân tay, khuôn mặt, mã PIN hoặc hình mở khóa) hoặc nhập mật khẩu của bạn.",
+  "note": "cytuje parent_return.button i child_layout.tab_profile („w profilu dziecka” = zakładka “Cá nhân”)"
+ },
+ "parent_settings.avatar_sheet_title": {
+  "text": "Avatar"
+ },
+ "parent_settings.no_avatar_button": {
+  "text": "Không dùng avatar (ảnh/chữ cái đầu)"
+ },
+ "parent_settings.new_email_label": {
+  "text": "Email mới"
+ },
+ "parent_settings.new_password_label": {
+  "text": "Mật khẩu mới"
+ },
+ "parent_settings.new_password_hint": {
+  "text": "Ít nhất 8 ký tự. Các điện thoại khác sẽ bị đăng xuất."
+ },
+ "parent_settings.repeat_password_label": {
+  "text": "Nhập lại mật khẩu mới"
+ },
+ "parent_settings.current_password_label": {
+  "text": "Mật khẩu hiện tại"
+ },
+ "parent_settings.new_admin_label": {
+  "text": "Quản trị viên mới"
+ },
+ "parent_settings.admin_option": {
+  "text": "{name} ({email})"
+ },
+ "parent_settings.transfer_admin_warning": {
+  "text": "{name} sẽ có quyền đổi cài đặt gia đình, quản lý người lớn và xóa thành viên. Bạn sẽ trở thành phụ huynh bình thường và không thể tự lấy lại quyền này."
+ },
+ "parent_settings.this_person": {
+  "text": "Người này"
+ },
+ "parent_settings.your_password_label": {
+  "text": "Mật khẩu của bạn"
+ },
+ "parent_settings.transfer_admin_button": {
+  "text": "Chuyển quyền"
+ },
+ "parent_settings.logout_sheet_title": {
+  "text": "Đăng xuất?"
+ },
+ "parent_settings.logout_info": {
+  "text": "Để quay lại, bạn đăng nhập lại bằng email và mật khẩu. Nhiệm vụ, điểm và phần thưởng vẫn giữ nguyên."
+ },
+ "parent_settings.delete_family_sheet_title": {
+  "text": "Xóa cả gia đình"
+ },
+ "parent_settings.delete_family_warning": {
+  "text": "Bạn sẽ xóa gia đình “{family_name}” và mọi thứ trong đó: hồ sơ của các con, nhiệm vụ, điểm, hình dán, phần thưởng, gói hình dán riêng và ảnh, cùng tài khoản của tất cả người lớn. <strong>Tài khoản của bạn cũng sẽ bị xóa</strong> và bạn sẽ không thể đăng nhập bằng email này nữa. Mọi điện thoại sẽ bị đăng xuất."
+ },
+ "parent_settings.delete_account_warning": {
+  "text": "Bạn sẽ xóa tài khoản của mình: email, mật khẩu, tên và ảnh. Gia đình và các con vẫn giữ nguyên, còn nhiệm vụ bạn đã tạo sẽ chuyển sang quản trị viên."
+ },
+ "parent_settings.cannot_undo": {
+  "text": "Không thể hoàn tác."
+ },
+ "parent_settings.leave_only_hint": {
+  "text": "Chỉ muốn rời đi mà vẫn giữ gia đình? Hãy chuyển quyền quản trị viên cho người lớn khác trước, rồi xóa tài khoản của bạn."
+ },
+ "parent_settings.type_family_name_label": {
+  "text": "Nhập tên gia đình: {family_name}"
+ },
+ "parent_settings.password_label": {
+  "text": "Mật khẩu"
+ },
+ "parent_rewards.toast_delivered": {
+  "text": "Đã đánh dấu là đã trao.",
+  "note": "nowy termin: wydać nagrodę = „trao” (Đã trao, Chờ trao, đã trao)"
+ },
+ "parent_rewards.toast_cancelled": {
+  "text": "Đã hủy, {name} được hoàn lại {points} điểm."
+ },
+ "parent_rewards.toast_restored_visible": {
+  "text": "“{reward}” đã có lại trong cửa hàng.",
+  "note": "nazwa nagrody w “” – na początku zdania bez cudzysłowu czyta się jak część zdania; fałszywy alarm check: nazwa zmiennej {reward}"
+ },
+ "parent_rewards.toast_restored_hidden": {
+  "text": "“{reward}” lại có thể đổi (khi bạn hiện nó trong cửa hàng).",
+  "note": "fałszywy alarm check: nazwa zmiennej {reward}"
+ },
+ "parent_rewards.toast_prices_saved": {
+  "text": "Đã lưu giá."
+ },
+ "parent_rewards.pack_source_own": {
+  "text": "tự tạo"
+ },
+ "parent_rewards.title": {
+  "text": "Phần thưởng"
+ },
+ "parent_rewards.section_to_deliver": {
+  "text": "Chờ trao"
+ },
+ "parent_rewards.request_meta": {
+  "text": "{name} · {points} điểm · {date}"
+ },
+ "parent_rewards.cancel_refund_button": {
+  "text": "Hủy và hoàn điểm"
+ },
+ "parent_rewards.delivered_button": {
+  "text": "Đã trao"
+ },
+ "parent_rewards.no_requests": {
+  "text": "Không có ai chờ nhận phần thưởng."
+ },
+ "parent_rewards.section_your_rewards": {
+  "text": "Phần thưởng của gia đình"
+ },
+ "parent_rewards.add_button": {
+  "text": "Thêm"
+ },
+ "parent_rewards.one_time_used": {
+  "text": "một lần · đã dùng"
+ },
+ "parent_rewards.one_time": {
+  "text": "một lần"
+ },
+ "parent_rewards.savers": {
+  "text": "đang để dành trong heo đất: {names}"
+ },
+ "parent_rewards.hidden_badge": {
+  "text": "đang ẩn"
+ },
+ "parent_rewards.cost_badge": {
+  "text": "{points} điểm"
+ },
+ "parent_rewards.restore_button": {
+  "text": "Khôi phục"
+ },
+ "parent_rewards.empty": {
+  "text": "Các con chưa thấy kệ phần thưởng cho đến khi bạn thêm phần thưởng đầu tiên."
+ },
+ "parent_rewards.section_recent": {
+  "text": "Gần đây"
+ },
+ "parent_rewards.recent_row": {
+  "text": "{name}: {reward}",
+  "note": "fałszywy alarm check: nazwa zmiennej {reward}"
+ },
+ "parent_rewards.status_delivered": {
+  "text": "đã trao"
+ },
+ "parent_rewards.status_cancelled": {
+  "text": "đã hủy"
+ },
+ "parent_rewards.section_prices": {
+  "text": "Giá trong cửa hàng (hình dán, avatar, khung)"
+ },
+ "parent_rewards.price_common": {
+  "text": "Thường"
+ },
+ "parent_rewards.price_rare": {
+  "text": "Hiếm"
+ },
+ "parent_rewards.price_legendary": {
+  "text": "Huyền thoại"
+ }
+}

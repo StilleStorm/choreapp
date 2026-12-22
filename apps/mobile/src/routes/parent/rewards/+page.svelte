@@ -423,45 +423,6 @@
     color: inherit;
     text-decoration: none;
   }
-  .switch {
-    position: relative;
-    width: 48px;
-    height: 28px;
-    flex: none;
-  }
-  .switch input {
-    opacity: 0;
-    width: 100%;
-    height: 100%;
-    margin: 0;
-    position: absolute;
-    cursor: pointer;
-    z-index: 1;
-  }
-  .switch span {
-    position: absolute;
-    inset: 0;
-    border-radius: 14px;
-    background: var(--border);
-    transition: background 0.15s;
-  }
-  .switch span::after {
-    content: '';
-    position: absolute;
-    top: 3px;
-    left: 3px;
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    background: #fff;
-    transition: transform 0.15s;
-  }
-  .switch input:checked + span {
-    background: var(--success);
-  }
-  .switch input:checked + span::after {
-    transform: translateX(20px);
-  }
   .danger-text {
     color: var(--danger);
   }

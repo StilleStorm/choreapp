@@ -1,0 +1,15 @@
+{
+  "parent_settings_theme.hint": {"verdict": "change", "proposed": "Chỉ mình bạn thấy giao diện này, trên mọi thiết bị bạn đăng nhập.", "reason": "parent, ogólnie o urządzeniach = „thiết bị” (karta); „Chỉ mình bạn” naturalniej"},
+  "parent_today.late_other_day_hint": {"verdict": "change", "proposed": "Báo xong đã quá trễ so với ngày đó. Để chấp nhận, hãy chuyển nhiệm vụ sang hôm nay.", "reason": "„trễ cho ngày đó” to kalka (too late for); „chấp nhận nhiệm vụ trễ hạn” powtarza oczywiste"},
+  "parent_today.less_question": {"verdict": "change", "proposed": "Nhiệm vụ này được {points} điểm. Bạn muốn cho bao nhiêu?", "reason": "najpierw informacja, potem pytanie (karta: szyk pl); bez powtórzenia „điểm”"},
+  "parent_task.apply_to_series_question": {"verdict": "change", "proposed": "Sửa luôn nhiệm vụ đang lặp lại từ ngày mai?", "reason": "przecinek przed „từ ngày mai” to kalka szyku; „các” zbędne"},
+  "parent_settings.password_changed": {"verdict": "change", "proposed": "Đã đổi mật khẩu. Các thiết bị khác đã bị đăng xuất.", "reason": "parent: „thiết bị” (karta, spójnie z move_confirm/remove_child_confirm)"},
+  "parent_settings.new_password_hint": {"verdict": "change", "proposed": "Ít nhất 8 ký tự. Các thiết bị khác sẽ bị đăng xuất.", "reason": "parent: „thiết bị” – spójność w partii"},
+  "parent_settings.err_quiet_hours_same": {"verdict": "change", "proposed": "Giờ bắt đầu và giờ kết thúc phải khác nhau.", "reason": "„giờ” trzy razy w zdaniu; kontekst pola wystarcza"},
+  "parent_settings.add_adult_button": {"verdict": "change", "proposed": "Thêm phụ huynh/người giám hộ", "reason": "33 > max 32; tekst z Ustaleń trzeba skrócić – redaktor: zaktualizować Ustalenia (zapas: „Thêm người lớn”)"},
+  "parent_settings.add_device_hint": {"verdict": "change", "proposed": "Điện thoại hoặc máy tính bảng. Các thiết bị khác của con vẫn đăng nhập bình thường.", "reason": "„vẫn giữ đăng nhập” nienaturalne (kalka „stay logged in”)"},
+  "parent_settings.remove_adult_confirm": {"verdict": "change", "proposed": "Tài khoản của {name} sẽ bị xóa (email, mật khẩu, ảnh) và mọi thiết bị của người này sẽ bị đăng xuất. Nhiệm vụ người này đã tạo sẽ chuyển sang bạn.", "reason": "„điện thoại sẽ bị đăng xuất” – niejasne czyj; parent: „thiết bị”"},
+  "parent_settings.delete_family_warning": {"verdict": "change", "proposed": "Bạn sẽ xóa gia đình “{family_name}” và mọi thứ trong đó: hồ sơ của các con, nhiệm vụ, điểm, hình dán, phần thưởng, gói hình dán riêng và ảnh, cùng tài khoản của tất cả người lớn. <strong>Tài khoản của bạn cũng sẽ bị xóa</strong> và bạn sẽ không thể đăng nhập bằng email này nữa. Mọi thiết bị sẽ bị đăng xuất.", "reason": "parent: „thiết bị” zamiast „điện thoại” (spójnie z remove_child_confirm)"},
+  "parent_rewards.toast_restored_hidden": {"verdict": "change", "proposed": "“{reward}” có thể đổi lại khi bạn cho hiện trong cửa hàng.", "reason": "„hiện nó” i nawias brzmią sztywno, kalka składni"},
+  "parent_rewards.empty": {"verdict": "change", "proposed": "Các con sẽ thấy kệ phần thưởng khi bạn thêm phần thưởng đầu tiên.", "reason": "„chưa thấy … cho đến khi” to kalka „won't see until”; pozytywnie naturalniej"}
+}

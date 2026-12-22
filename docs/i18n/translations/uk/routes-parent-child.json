@@ -106,6 +106,14 @@
  "parent_tasks_assign.submit_button": {
   "text": "Доручити"
  },
+ "parent_tasks_assign.already_has_note": {
+  "plural": {
+   "one": "{names} вже має цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, дитина отримає її двічі.",
+   "few": "{names} вже мають цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, діти отримають її двічі.",
+   "many": "{names} вже мають цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, діти отримають її двічі.",
+   "other": "{names} вже мають цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, діти отримають її двічі."
+  }
+ },
  "child_themes.title": {
   "text": "Моя тема"
  },
@@ -542,6 +550,12 @@
  },
  "parent_settings.others_edit_by_admin": {
   "text": "Профілі інших дорослих змінює адміністратор родини."
+ },
+ "parent_settings.notebook_share_label": {
+  "text": "Дозволити ділитися сторінками блокнота"
+ },
+ "parent_settings.notebook_share_hint": {
+  "text": "Дитина побачить у блокноті кнопку «Поділитися». Сторінка збережеться на її телефоні як картинка — без імені дитини й назви родини — і потрапить у застосунок, який вибере дитина (наприклад, месенджер). Нічого не проходить через наш сервер."
  },
  "parent_settings.add_device_button": {
   "text": "Додати ще один пристрій"
@@ -1411,6 +1425,12 @@
  "child_profile.frames_hint": {
   "text": "Рамки можна купити в «Крамниці»."
  },
+ "child_profile.notebook_title": {
+  "text": "Блокнот"
+ },
+ "child_profile.notebook_hint": {
+  "text": "Наліплюй наліпки, де тільки хочеш"
+ },
  "child_album.new_badge": {
   "text": "Нова!"
  },
@@ -1476,5 +1496,482 @@
  },
  "child_album.cover_hint": {
   "text": "Торкнися, щоб відкрити"
+ },
+ "child_notebook.title": {
+  "text": "Блокнот"
+ },
+ "child_notebook.add_sticker": {
+  "text": "Наліпити"
+ },
+ "child_notebook.paper": {
+  "text": "Папір"
+ },
+ "child_notebook.add_page": {
+  "text": "Нова сторінка"
+ },
+ "child_notebook.page_full": {
+  "text": "Ця сторінка вже заповнена"
+ },
+ "child_notebook.notebook_full": {
+  "text": "Блокнот уже заповнений"
+ },
+ "child_notebook.hint": {
+  "text": "Пересувай наліпки пальцем. Двома пальцями їх можна повертати, збільшувати й зменшувати."
+ },
+ "child_notebook.empty_page": {
+  "text": "Порожня сторінка. Наліпи щось!"
+ },
+ "child_notebook.sticker_aria": {
+  "text": "Наліпка: {name}"
+ },
+ "child_notebook.page_region_aria": {
+  "text": "Сторінка блокнота {page}"
+ },
+ "child_notebook.pager_aria": {
+  "text": "Сторінки блокнота"
+ },
+ "child_notebook.edit_aria": {
+  "text": "Змінити наліпку"
+ },
+ "child_notebook.move_left": {
+  "text": "Посунути ліворуч"
+ },
+ "child_notebook.move_right": {
+  "text": "Посунути праворуч"
+ },
+ "child_notebook.move_up": {
+  "text": "Посунути вгору"
+ },
+ "child_notebook.move_down": {
+  "text": "Посунути вниз"
+ },
+ "child_notebook.smaller": {
+  "text": "Зменшити"
+ },
+ "child_notebook.bigger": {
+  "text": "Збільшити"
+ },
+ "child_notebook.rotate_left": {
+  "text": "Повернути ліворуч"
+ },
+ "child_notebook.rotate_right": {
+  "text": "Повернути праворуч"
+ },
+ "child_notebook.remove": {
+  "text": "Відліпити"
+ },
+ "child_notebook.done": {
+  "text": "Готово"
+ },
+ "child_notebook.picker_title": {
+  "text": "Обери наліпку"
+ },
+ "child_notebook.picker_hint": {
+  "text": "Наліпка залишається в альбомі, тож можеш наліплювати її стільки разів, скільки хочеш."
+ },
+ "child_notebook.picker_empty": {
+  "text": "У тебе ще немає наліпок. Ти отримаєш їх за виконані місії!"
+ },
+ "child_notebook.paper_hint": {
+  "text": "Папір зміниться на цій сторінці."
+ },
+ "child_notebook.paper_pattern": {
+  "text": "Візерунок"
+ },
+ "child_notebook.paper_color": {
+  "text": "Колір"
+ },
+ "child_notebook.pattern_lines": {
+  "text": "Лінійка"
+ },
+ "child_notebook.pattern_grid": {
+  "text": "Клітинка"
+ },
+ "child_notebook.pattern_dots": {
+  "text": "Крапки"
+ },
+ "child_notebook.pattern_plain": {
+  "text": "Чистий"
+ },
+ "child_notebook.color_theme": {
+  "text": "Тема"
+ },
+ "child_notebook.color_cream": {
+  "text": "Кремовий"
+ },
+ "child_notebook.color_pink": {
+  "text": "Рожевий"
+ },
+ "child_notebook.color_mint": {
+  "text": "М’ятний"
+ },
+ "child_notebook.color_sky": {
+  "text": "Блакитний"
+ },
+ "child_notebook.color_lilac": {
+  "text": "Бузковий"
+ },
+ "child_notebook.modes_aria": {
+  "text": "Що хочеш робити в блокноті?"
+ },
+ "child_notebook.mode_stickers": {
+  "text": "Наліпки"
+ },
+ "child_notebook.mode_draw": {
+  "text": "Малювати"
+ },
+ "child_notebook.mode_stamps": {
+  "text": "Штампи"
+ },
+ "child_notebook.mode_text": {
+  "text": "Напис"
+ },
+ "child_notebook.undo": {
+  "text": "Скасувати"
+ },
+ "child_notebook.redo": {
+  "text": "Повторити"
+ },
+ "child_notebook.tools_title": {
+  "text": "Чим малюєш?"
+ },
+ "child_notebook.tool_pen": {
+  "text": "Ручка"
+ },
+ "child_notebook.tool_felt": {
+  "text": "Фломастер"
+ },
+ "child_notebook.tool_marker": {
+  "text": "Маркер"
+ },
+ "child_notebook.tool_crayon": {
+  "text": "Олівець"
+ },
+ "child_notebook.tool_brush": {
+  "text": "Пензлик"
+ },
+ "child_notebook.tool_paint": {
+  "text": "Фарби"
+ },
+ "child_notebook.tool_eraser": {
+  "text": "Гумка"
+ },
+ "child_notebook.size_title": {
+  "text": "Товщина"
+ },
+ "child_notebook.size_thin": {
+  "text": "Тонка лінія"
+ },
+ "child_notebook.size_medium": {
+  "text": "Середня лінія"
+ },
+ "child_notebook.size_thick": {
+  "text": "Товста лінія"
+ },
+ "child_notebook.color": {
+  "text": "Колір"
+ },
+ "child_notebook.ink_black": {
+  "text": "Чорний"
+ },
+ "child_notebook.ink_white": {
+  "text": "Білий"
+ },
+ "child_notebook.ink_grey": {
+  "text": "Сірий"
+ },
+ "child_notebook.ink_brown": {
+  "text": "Коричневий"
+ },
+ "child_notebook.ink_red": {
+  "text": "Червоний"
+ },
+ "child_notebook.ink_orange": {
+  "text": "Помаранчевий"
+ },
+ "child_notebook.ink_yellow": {
+  "text": "Жовтий"
+ },
+ "child_notebook.ink_lime": {
+  "text": "Світло-зелений"
+ },
+ "child_notebook.ink_green": {
+  "text": "Зелений"
+ },
+ "child_notebook.ink_sky": {
+  "text": "Блакитний"
+ },
+ "child_notebook.ink_blue": {
+  "text": "Синій"
+ },
+ "child_notebook.ink_purple": {
+  "text": "Фіолетовий"
+ },
+ "child_notebook.ink_pink": {
+  "text": "Рожевий"
+ },
+ "child_notebook.draw_full": {
+  "text": "На цій сторінці більше немає місця для малюнків"
+ },
+ "child_notebook.stamps_full": {
+  "text": "На цій сторінці вже багато штампів"
+ },
+ "child_notebook.texts_full": {
+  "text": "На цій сторінці вже багато написів"
+ },
+ "child_notebook.draw_hint": {
+  "text": "Малюй пальцем на сторінці. Колір та інструмент зміниш кнопками."
+ },
+ "child_notebook.eraser_hint": {
+  "text": "Торкнися лінії — і вона зникне вся."
+ },
+ "child_notebook.stamps_hint": {
+  "text": "Торкнися сторінки, щоб поставити штамп. Торкнися штампа, щоб його пересунути."
+ },
+ "child_notebook.text_hint": {
+  "text": "Торкнися сторінки й напиши щось на клавіатурі."
+ },
+ "child_notebook.stamps_title": {
+  "text": "Штампи"
+ },
+ "child_notebook.stamps_picker_hint": {
+  "text": "Штампи ніколи не закінчаться. Обери один і торкайся сторінки."
+ },
+ "child_notebook.stamp_pick": {
+  "text": "Штамп"
+ },
+ "child_notebook.stamp_cat_faces": {
+  "text": "Смайлики"
+ },
+ "child_notebook.stamp_cat_symbols": {
+  "text": "Значки"
+ },
+ "child_notebook.stamp_cat_nature": {
+  "text": "Природа"
+ },
+ "child_notebook.stamp_cat_adventure": {
+  "text": "Пригоди"
+ },
+ "child_notebook.stamp_cat_animals": {
+  "text": "Тварини"
+ },
+ "child_notebook.stamp_cat_food": {
+  "text": "Їжа"
+ },
+ "child_notebook.stamp_aria": {
+  "text": "Штамп: {name}"
+ },
+ "child_notebook.text_title": {
+  "text": "Напис"
+ },
+ "child_notebook.text_placeholder": {
+  "text": "Напиши щось…"
+ },
+ "child_notebook.text_write": {
+  "text": "Написати"
+ },
+ "child_notebook.text_edit": {
+  "text": "Змінити напис"
+ },
+ "child_notebook.text_aria": {
+  "text": "Напис: {text}"
+ },
+ "child_notebook.edit_stamp_aria": {
+  "text": "Змінити штамп"
+ },
+ "child_notebook.edit_text_aria": {
+  "text": "Змінити напис"
+ },
+ "child_notebook.delete": {
+  "text": "Видалити"
+ },
+ "child_notebook.pages_title": {
+  "text": "Сторінки"
+ },
+ "child_notebook.pages_aria": {
+  "text": "Усі сторінки"
+ },
+ "child_notebook.share": {
+  "text": "Поділитися"
+ },
+ "child_notebook.share_aria": {
+  "text": "Поділитися цією сторінкою"
+ },
+ "child_notebook.share_sheet_title": {
+  "text": "Поділитися сторінкою"
+ },
+ "child_notebook.share_preparing": {
+  "text": "Готую картинку…"
+ },
+ "child_notebook.share_error": {
+  "text": "Не вдалося підготувати картинку. Спробуй ще раз."
+ },
+ "child_notebook.delete_page": {
+  "text": "Видалити цю сторінку"
+ },
+ "child_notebook.delete_page_confirm": {
+  "text": "Точно? Торкнися ще раз"
+ },
+ "child_notebook.stamp.face-happy": {
+  "text": "Усмішка"
+ },
+ "child_notebook.stamp.face-laugh": {
+  "text": "Сміх"
+ },
+ "child_notebook.stamp.face-wow": {
+  "text": "Вау"
+ },
+ "child_notebook.stamp.face-cool": {
+  "text": "Крутий"
+ },
+ "child_notebook.stamp.face-tongue": {
+  "text": "Показує язика"
+ },
+ "child_notebook.stamp.face-love": {
+  "text": "Закоханий"
+ },
+ "child_notebook.stamp.face-wink": {
+  "text": "Підморгування"
+ },
+ "child_notebook.stamp.face-surprised": {
+  "text": "Здивований"
+ },
+ "child_notebook.stamp.face-sleepy": {
+  "text": "Сонько"
+ },
+ "child_notebook.stamp.face-hero": {
+  "text": "Супергерой"
+ },
+ "child_notebook.stamp.star": {
+  "text": "Зірочка"
+ },
+ "child_notebook.stamp.heart": {
+  "text": "Сердечко"
+ },
+ "child_notebook.stamp.bolt": {
+  "text": "Блискавка"
+ },
+ "child_notebook.stamp.sparkle": {
+  "text": "Іскорка"
+ },
+ "child_notebook.stamp.fire": {
+  "text": "Вогонь"
+ },
+ "child_notebook.stamp.check": {
+  "text": "Галочка"
+ },
+ "child_notebook.stamp.exclaim": {
+  "text": "Знак оклику"
+ },
+ "child_notebook.stamp.note": {
+  "text": "Нотки"
+ },
+ "child_notebook.stamp.confetti": {
+  "text": "Конфеті"
+ },
+ "child_notebook.stamp.crown": {
+  "text": "Корона"
+ },
+ "child_notebook.stamp.trophy": {
+  "text": "Кубок"
+ },
+ "child_notebook.stamp.medal": {
+  "text": "Медаль"
+ },
+ "child_notebook.stamp.thumbs-up": {
+  "text": "Клас"
+ },
+ "child_notebook.stamp.sun": {
+  "text": "Сонце"
+ },
+ "child_notebook.stamp.moon": {
+  "text": "Місяць"
+ },
+ "child_notebook.stamp.cloud": {
+  "text": "Хмаринка"
+ },
+ "child_notebook.stamp.rainbow": {
+  "text": "Веселка"
+ },
+ "child_notebook.stamp.flower": {
+  "text": "Квіточка"
+ },
+ "child_notebook.stamp.leaf": {
+  "text": "Листочок"
+ },
+ "child_notebook.stamp.tree": {
+  "text": "Дерево"
+ },
+ "child_notebook.stamp.snowflake": {
+  "text": "Сніжинка"
+ },
+ "child_notebook.stamp.rocket": {
+  "text": "Ракета"
+ },
+ "child_notebook.stamp.planet": {
+  "text": "Планета"
+ },
+ "child_notebook.stamp.ufo": {
+  "text": "НЛО"
+ },
+ "child_notebook.stamp.race-car": {
+  "text": "Гоночна машинка"
+ },
+ "child_notebook.stamp.finish-flag": {
+  "text": "Фініш"
+ },
+ "child_notebook.stamp.soccer": {
+  "text": "Футбольний м’яч"
+ },
+ "child_notebook.stamp.basketball": {
+  "text": "Баскетбольний м’яч"
+ },
+ "child_notebook.stamp.dino": {
+  "text": "Динозавр"
+ },
+ "child_notebook.stamp.robot": {
+  "text": "Робот"
+ },
+ "child_notebook.stamp.dragon": {
+  "text": "Дракон"
+ },
+ "child_notebook.stamp.shield": {
+  "text": "Щит"
+ },
+ "child_notebook.stamp.treasure-map": {
+  "text": "Карта скарбів"
+ },
+ "child_notebook.stamp.gamepad": {
+  "text": "Джойстик"
+ },
+ "child_notebook.stamp.cat": {
+  "text": "Котик"
+ },
+ "child_notebook.stamp.dog": {
+  "text": "Песик"
+ },
+ "child_notebook.stamp.paw": {
+  "text": "Лапка"
+ },
+ "child_notebook.stamp.fox": {
+  "text": "Лисичка"
+ },
+ "child_notebook.stamp.fish": {
+  "text": "Рибка"
+ },
+ "child_notebook.stamp.butterfly": {
+  "text": "Метелик"
+ },
+ "child_notebook.stamp.pizza": {
+  "text": "Піца"
+ },
+ "child_notebook.stamp.ice-cream": {
+  "text": "Морозиво"
+ },
+ "child_notebook.stamp.cupcake": {
+  "text": "Кекс"
+ },
+ "child_notebook.stamp.watermelon": {
+  "text": "Кавун"
  }
 }

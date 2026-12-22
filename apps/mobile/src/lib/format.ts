@@ -53,10 +53,13 @@ export function weekdayName(date: LocalDate): string {
 /**
  * Intl's short weekday. pt-PT gives the whole word ("segunda") where every other language gives
  * an abbreviation, so Portuguese is cut to its usual three letters with a dot ("seg.").
+ * Vietnamese: Intl's "Thứ 2" … "CN" become the calendars' own short form "T2" … "CN".
  */
 function shortWeekday(instant: number): string {
   const short = formatDate({ timeZone: 'UTC', weekday: 'short' }, instant);
-  return intlTag().startsWith('pt') ? short.slice(0, 3) + '.' : short;
+  if (intlTag().startsWith('pt')) return short.slice(0, 3) + '.';
+  if (intlTag().startsWith('vi')) return short.replace(/^Thứ\s*(\d)$/, 'T$1');
+  return short;
 }
 
 /**
@@ -112,6 +115,8 @@ export function relativeDay(date: LocalDate, today: LocalDate): string {
   const diff = Math.round((utc(date) - utc(today)) / 86_400_000);
   if (diff > 1) return dayMonth(date);
   const text = new Intl.RelativeTimeFormat(intlTag(), { numeric: 'auto' }).format(diff, 'day');
+  // Vietnamese Intl capitalises "Hôm qua", "Ngày mai"; the label also stands inside sentences.
+  if (intlTag().startsWith('vi')) return text.charAt(0).toLocaleLowerCase('vi') + text.slice(1);
   const ja = jaChild();
   const written = ja && writtenRelativeDay(ja, text);
   return written ? jaShown(written) : text;

@@ -1,0 +1,1757 @@
+{
+ "album.complete": {
+  "pl": "Komplet!",
+  "who": "child",
+  "where": "Tekst pod paskiem postępu albumu, gdy zebrane wszystko",
+  "where_en": "Text under the album progress bar when everything is collected",
+  "max": 20,
+  "file": "apps/mobile/src/lib/album.ts:83"
+ },
+ "album.to_go": {
+  "pl": "Jeszcze {count} do kompletu!",
+  "vars": {
+   "count": "ile naklejek brakuje"
+  },
+  "who": "child",
+  "where": "Tekst pod paskiem postępu albumu",
+  "where_en": "Text under the album progress bar",
+  "file": "apps/mobile/src/lib/album.ts:84",
+  "note": "Po polsku bez odmiany rzeczownika; w innych językach może wymagać plural."
+ },
+ "rarity.common": {
+  "pl": "Zwykła",
+  "who": "child",
+  "where": "Etykieta rzadkości naklejki/awatara/ramki (chip)",
+  "where_en": "Rarity label of a sticker/avatar/frame (chip)",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:3",
+  "note": "Rodzaj żeński (zgoda z „naklejka/ramka”)."
+ },
+ "rarity.rare": {
+  "pl": "Rzadka",
+  "who": "child",
+  "where": "Etykieta rzadkości naklejki/awatara/ramki (chip)",
+  "where_en": "Rarity label of a sticker/avatar/frame (chip)",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:3",
+  "note": "Rodzaj żeński (zgoda z „naklejka/ramka”)."
+ },
+ "rarity.legendary": {
+  "pl": "Legendarna",
+  "who": "child",
+  "where": "Etykieta rzadkości naklejki/awatara/ramki (chip)",
+  "where_en": "Rarity label of a sticker/avatar/frame (chip)",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:3",
+  "note": "Rodzaj żeński (zgoda z „naklejka/ramka”)."
+ },
+ "item_kind.sticker": {
+  "pl": "Naklejka",
+  "who": "child",
+  "where": "Etykieta rodzaju przedmiotu kolekcji",
+  "where_en": "Label of a collection item kind",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:4"
+ },
+ "item_kind.avatar": {
+  "pl": "Awatar",
+  "who": "child",
+  "where": "Etykieta rodzaju przedmiotu kolekcji",
+  "where_en": "Label of a collection item kind",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:4"
+ },
+ "item_kind.frame": {
+  "pl": "Ramka",
+  "who": "child",
+  "where": "Etykieta rodzaju przedmiotu kolekcji",
+  "where_en": "Label of a collection item kind",
+  "max": 12,
+  "file": "apps/mobile/src/lib/rarity.ts:4"
+ },
+ "pending.busy_label": {
+  "pl": "Chwileczkę…",
+  "who": "both",
+  "where": "Ukryty tekst dla czytnika ekranu w przycisku i przy ładowaniu (kaczka zamiast etykiety)",
+  "where_en": "Hidden screen-reader text while a button is sending or something is loading (a spinning duck instead of the label)",
+  "file": "apps/mobile/src/lib/pending.ts:10"
+ },
+ "support.label": {
+  "pl": "Wesprzyj twórcę (Suppi)",
+  "who": "parent",
+  "where": "Tekst linku do napiwku dla twórcy (O aplikacji, Ustawienia rodzica)",
+  "where_en": "Text of the tip link for the creator (About, parent's Settings)",
+  "file": "apps/mobile/src/lib/support.ts:9",
+  "note": "Wersja pl: Suppi. Inne języki: Buy Me a Coffee (decyzja Pjotera 15.12.2026) – etykieta w stylu „Postaw autorowi kawę”, bez nazwy Suppi; adres URL tylko w kodzie (support.ts), poda Pjoter – NIE wpisywać adresu w tekst."
+ },
+ "unlock.reason": {
+  "pl": "Wróć do konta rodzica",
+  "who": "parent",
+  "where": "Systemowe okno odblokowania (odcisk/twarz/PIN) przy powrocie rodzica z trybu dziecka: opis",
+  "where_en": "System unlock dialog (fingerprint/face/PIN) when a parent returns from child mode: description",
+  "file": "apps/mobile/src/lib/unlock.ts:17"
+ },
+ "unlock.cancel": {
+  "pl": "Anuluj",
+  "who": "parent",
+  "where": "Przycisk anulowania w systemowym oknie odblokowania",
+  "where_en": "Cancel button in the system unlock dialog",
+  "max": 16,
+  "file": "apps/mobile/src/lib/unlock.ts:18"
+ },
+ "unlock.android_title": {
+  "pl": "Wróć do rodzica",
+  "who": "parent",
+  "where": "Tytuł systemowego okna biometrii Androida",
+  "where_en": "Title of the Android system biometric dialog",
+  "max": 32,
+  "file": "apps/mobile/src/lib/unlock.ts:20"
+ },
+ "unlock.android_subtitle": {
+  "pl": "Odblokuj tak jak telefon",
+  "who": "parent",
+  "where": "Podtytuł systemowego okna biometrii Androida",
+  "where_en": "Subtitle of the Android system biometric dialog",
+  "max": 40,
+  "file": "apps/mobile/src/lib/unlock.ts:21"
+ },
+ "done_label.m": {
+  "pl": "Zrobiłem!",
+  "who": "child",
+  "where": "Duży przycisk „zrobione” na karcie zadania dziecka (forma męska, domyślna)",
+  "where_en": "Large \"done\" button on the child's mission card (masculine form, default)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/doneLabel.svelte.ts:26",
+  "note": "Forma wybierana przez dziecko (Zrobiłem/Zrobiłam). Motywy z własnym tekstem (theme.*.done_label) mają pierwszeństwo, chyba że to „Zrobiłam!/Zrobiłem!”."
+ },
+ "done_label.f": {
+  "pl": "Zrobiłam!",
+  "who": "child",
+  "where": "Duży przycisk „zrobione” (forma żeńska)",
+  "where_en": "Large \"done\" button (feminine form)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/doneLabel.svelte.ts:26",
+  "note": "Kod rozpoznaje tę formę regexem /^zrobił(am|em)!?$/i — przy przebudowie zastąpić flagą."
+ },
+ "task_icon.group_home": {
+  "pl": "Dom",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_kitchen": {
+  "pl": "Kuchnia",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_hygiene": {
+  "pl": "Higiena",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_clothes": {
+  "pl": "Ubrania",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_school": {
+  "pl": "Szkoła",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_hobbies": {
+  "pl": "Pasje",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_sport": {
+  "pl": "Ruch",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_pets": {
+  "pl": "Zwierzaki",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_nature": {
+  "pl": "Natura",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_other": {
+  "pl": "Inne",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.group_rewards": {
+  "pl": "Nagrody",
+  "who": "parent",
+  "where": "Nagłówek grupy w wybieraku ikon zadań/nagród",
+  "where_en": "Group heading in the mission/reward icon picker",
+  "max": 16,
+  "file": "apps/mobile/src/lib/taskIcons.ts:9"
+ },
+ "task_icon.broom": {
+  "pl": "Zamiatanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „broom” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"broom\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:12"
+ },
+ "task_icon.bucket": {
+  "pl": "Mycie podłogi",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bucket” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"bucket\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:13"
+ },
+ "task_icon.sponge": {
+  "pl": "Zmywanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „sponge” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"sponge\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:14"
+ },
+ "task_icon.plate": {
+  "pl": "Nakrycie stołu",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „plate” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"plate\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:15"
+ },
+ "task_icon.bed": {
+  "pl": "Ścielenie łóżka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bed” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"bed\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:16"
+ },
+ "task_icon.basket": {
+  "pl": "Pranie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „basket” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"basket\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:17"
+ },
+ "task_icon.trash": {
+  "pl": "Śmieci",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „trash” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"trash\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:18"
+ },
+ "task_icon.recycle": {
+  "pl": "Segregacja",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „recycle” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"recycle\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:19"
+ },
+ "task_icon.window": {
+  "pl": "Okna",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „window” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"window\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:20"
+ },
+ "task_icon.couch": {
+  "pl": "Salon",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „couch” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"couch\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:21"
+ },
+ "task_icon.toilet": {
+  "pl": "Łazienka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „toilet” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"toilet\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:22"
+ },
+ "task_icon.paper": {
+  "pl": "Papier",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „paper” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of the \"paper\" icon in the icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:23"
+ },
+ "task_icon.toolbox": {
+  "pl": "Majsterkowanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „toolbox” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:24"
+ },
+ "task_icon.house": {
+  "pl": "Dom",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „house” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:25"
+ },
+ "task_icon.cart": {
+  "pl": "Zakupy",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „cart” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:26"
+ },
+ "task_icon.package": {
+  "pl": "Porządki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „package” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:27"
+ },
+ "task_icon.teddy": {
+  "pl": "Zabawki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „teddy” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:28"
+ },
+ "task_icon.puzzle": {
+  "pl": "Układanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „puzzle” w wybieraku ikon (grupa Dom); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Home group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:29"
+ },
+ "task_icon.cooking": {
+  "pl": "Gotowanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „cooking” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:30"
+ },
+ "task_icon.pot": {
+  "pl": "Obiad",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „pot” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:31"
+ },
+ "task_icon.bread": {
+  "pl": "Śniadanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bread” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:32"
+ },
+ "task_icon.salad": {
+  "pl": "Warzywa",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „salad” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:33"
+ },
+ "task_icon.apple": {
+  "pl": "Owoce",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „apple” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:34"
+ },
+ "task_icon.carrot": {
+  "pl": "Marchewka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „carrot” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:35"
+ },
+ "task_icon.milk": {
+  "pl": "Picie wody",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „milk” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:36"
+ },
+ "task_icon.tea": {
+  "pl": "Herbata",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „tea” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:37"
+ },
+ "task_icon.knife": {
+  "pl": "Krojenie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „knife” w wybieraku ikon (grupa Kuchnia); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Kitchen group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:38"
+ },
+ "task_icon.toothbrush": {
+  "pl": "Mycie zębów",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „toothbrush” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:39"
+ },
+ "task_icon.tooth": {
+  "pl": "Zęby",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „tooth” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:40"
+ },
+ "task_icon.shower": {
+  "pl": "Prysznic",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „shower” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:41"
+ },
+ "task_icon.bath": {
+  "pl": "Kąpiel",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bath” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:42"
+ },
+ "task_icon.soap": {
+  "pl": "Mycie rąk",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „soap” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:43"
+ },
+ "task_icon.lotion": {
+  "pl": "Krem",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „lotion” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:44"
+ },
+ "task_icon.pill": {
+  "pl": "Lekarstwo",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „pill” w wybieraku ikon (grupa Higiena); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hygiene group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:45"
+ },
+ "task_icon.tshirt": {
+  "pl": "Ubranie się",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „tshirt” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:46"
+ },
+ "task_icon.socks": {
+  "pl": "Skarpetki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „socks” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:47"
+ },
+ "task_icon.jeans": {
+  "pl": "Spodnie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „jeans” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:48"
+ },
+ "task_icon.coat": {
+  "pl": "Kurtka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „coat” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:49"
+ },
+ "task_icon.sneaker": {
+  "pl": "Buty",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „sneaker” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:50"
+ },
+ "task_icon.cap": {
+  "pl": "Czapka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „cap” w wybieraku ikon (grupa Ubrania); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Clothes group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:51"
+ },
+ "task_icon.books": {
+  "pl": "Lekcje",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „books” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:52"
+ },
+ "task_icon.book": {
+  "pl": "Czytanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „book” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:53"
+ },
+ "task_icon.pencil": {
+  "pl": "Pisanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „pencil” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:54"
+ },
+ "task_icon.notebook": {
+  "pl": "Zeszyt",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „notebook” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:55"
+ },
+ "task_icon.backpack": {
+  "pl": "Plecak",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „backpack” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:56"
+ },
+ "task_icon.abacus": {
+  "pl": "Matematyka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „abacus” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:57"
+ },
+ "task_icon.ruler": {
+  "pl": "Linijka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „ruler” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:58"
+ },
+ "task_icon.globe": {
+  "pl": "Geografia",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „globe” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:59"
+ },
+ "task_icon.testtube": {
+  "pl": "Eksperyment",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „testtube” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:60"
+ },
+ "task_icon.laptop": {
+  "pl": "Komputer",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „laptop” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:61"
+ },
+ "task_icon.memo": {
+  "pl": "Notatki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „memo” w wybieraku ikon (grupa Szkoła); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (School group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:62"
+ },
+ "task_icon.palette": {
+  "pl": "Rysowanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „palette” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:63"
+ },
+ "task_icon.crayon": {
+  "pl": "Kolorowanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „crayon” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:64"
+ },
+ "task_icon.paintbrush": {
+  "pl": "Malowanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „paintbrush” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:65"
+ },
+ "task_icon.scissors": {
+  "pl": "Wycinanki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „scissors” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:66"
+ },
+ "task_icon.piano": {
+  "pl": "Pianino",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „piano” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:67"
+ },
+ "task_icon.guitar": {
+  "pl": "Gitara",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „guitar” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:68"
+ },
+ "task_icon.violin": {
+  "pl": "Skrzypce",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „violin” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:69"
+ },
+ "task_icon.drum": {
+  "pl": "Bębny",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „drum” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:70"
+ },
+ "task_icon.microphone": {
+  "pl": "Śpiew",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „microphone” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:71"
+ },
+ "task_icon.chess": {
+  "pl": "Szachy",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „chess” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:72"
+ },
+ "task_icon.yarn": {
+  "pl": "Robótki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „yarn” w wybieraku ikon (grupa Pasje); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Hobbies group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:73"
+ },
+ "task_icon.soccer": {
+  "pl": "Piłka nożna",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „soccer” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:74"
+ },
+ "task_icon.basketball": {
+  "pl": "Koszykówka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „basketball” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:75"
+ },
+ "task_icon.bicycle": {
+  "pl": "Rower",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bicycle” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:76"
+ },
+ "task_icon.skate": {
+  "pl": "Łyżwy",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „skate” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:77"
+ },
+ "task_icon.kite": {
+  "pl": "Na dworze",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „kite” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:78"
+ },
+ "task_icon.goggles": {
+  "pl": "Basen",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „goggles” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:79"
+ },
+ "task_icon.hike": {
+  "pl": "Spacer",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „hike” w wybieraku ikon (grupa Ruch); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Sport and movement group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:80"
+ },
+ "task_icon.dog": {
+  "pl": "Pies",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „dog” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:81"
+ },
+ "task_icon.cat": {
+  "pl": "Kot",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „cat” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:82"
+ },
+ "task_icon.hamster": {
+  "pl": "Chomik",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „hamster” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:83"
+ },
+ "task_icon.rabbit": {
+  "pl": "Królik",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „rabbit” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:84"
+ },
+ "task_icon.fish": {
+  "pl": "Rybki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „fish” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:85"
+ },
+ "task_icon.bird": {
+  "pl": "Ptaszek",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bird” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:86"
+ },
+ "task_icon.bone": {
+  "pl": "Karmienie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bone” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:87"
+ },
+ "task_icon.paws": {
+  "pl": "Wyprowadzanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „paws” w wybieraku ikon (grupa Zwierzaki); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Pets group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:88"
+ },
+ "task_icon.plant": {
+  "pl": "Kwiatki",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „plant” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:89"
+ },
+ "task_icon.seedling": {
+  "pl": "Ogród",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „seedling” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:90"
+ },
+ "task_icon.leaves": {
+  "pl": "Liście",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „leaves” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:91"
+ },
+ "task_icon.snow": {
+  "pl": "Odśnieżanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „snow” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:92"
+ },
+ "task_icon.droplet": {
+  "pl": "Podlewanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „droplet” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:93"
+ },
+ "task_icon.tree": {
+  "pl": "Las",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „tree” w wybieraku ikon (grupa Natura); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Nature group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:94"
+ },
+ "task_icon.alarm": {
+  "pl": "Pobudka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „alarm” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:95"
+ },
+ "task_icon.hourglass": {
+  "pl": "Czas",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „hourglass” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:96"
+ },
+ "task_icon.bulb": {
+  "pl": "Pomysł",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bulb” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:97"
+ },
+ "task_icon.gift": {
+  "pl": "Prezent",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „gift” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:98"
+ },
+ "task_icon.hug": {
+  "pl": "Pomoc",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „hug” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:99"
+ },
+ "task_icon.phone": {
+  "pl": "Telefon",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „phone” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:100"
+ },
+ "task_icon.star": {
+  "pl": "Gwiazdka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „star” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:101"
+ },
+ "task_icon.sparkles": {
+  "pl": "Coś fajnego",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „sparkles” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:102"
+ },
+ "task_icon.party": {
+  "pl": "Impreza",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „party” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:103"
+ },
+ "task_icon.rocket": {
+  "pl": "Wyzwanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „rocket” w wybieraku ikon (grupa Inne); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Other group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:104"
+ },
+ "task_icon.game": {
+  "pl": "Granie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „game” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:105"
+ },
+ "task_icon.icecream": {
+  "pl": "Lody",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „icecream” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:106"
+ },
+ "task_icon.pizza": {
+  "pl": "Pizza",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „pizza” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:107"
+ },
+ "task_icon.movie": {
+  "pl": "Film",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „movie” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:108"
+ },
+ "task_icon.popcorn": {
+  "pl": "Kino",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „popcorn” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:109"
+ },
+ "task_icon.ticket": {
+  "pl": "Wyjście",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „ticket” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:110"
+ },
+ "task_icon.money": {
+  "pl": "Kieszonkowe",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „money” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:111"
+ },
+ "task_icon.coin": {
+  "pl": "Moneta",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „coin” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:112"
+ },
+ "task_icon.mobile": {
+  "pl": "Telefon",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „mobile” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:113"
+ },
+ "task_icon.tv": {
+  "pl": "Bajka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „tv” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:114"
+ },
+ "task_icon.balloon": {
+  "pl": "Atrakcja",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „balloon” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:115"
+ },
+ "task_icon.donut": {
+  "pl": "Słodycz",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „donut” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:116"
+ },
+ "task_icon.candy": {
+  "pl": "Cukierek",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „candy” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:117"
+ },
+ "task_icon.rollercoaster": {
+  "pl": "Wesołe miasteczko",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „rollercoaster” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:118"
+ },
+ "task_icon.camping": {
+  "pl": "Biwak",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „camping” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:119"
+ },
+ "task_icon.toy": {
+  "pl": "Zabawka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „toy” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:120"
+ },
+ "task_icon.bookgift": {
+  "pl": "Książka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bookgift” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:121"
+ },
+ "task_icon.burger": {
+  "pl": "Burger",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „burger” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:122"
+ },
+ "task_icon.bubbletea": {
+  "pl": "Bubble tea",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „bubbletea” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:123"
+ },
+ "task_icon.crown": {
+  "pl": "Wybór obiadu",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „crown” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:124"
+ },
+ "task_icon.latenight": {
+  "pl": "Późniejsze spanie",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „latenight” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:125"
+ },
+ "task_icon.dogwalk": {
+  "pl": "Spacer z psem",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „dogwalk” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:126"
+ },
+ "task_icon.art": {
+  "pl": "Zajęcia plastyczne",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „art” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:127"
+ },
+ "task_icon.ferris": {
+  "pl": "Wycieczka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „ferris” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:128"
+ },
+ "task_icon.music": {
+  "pl": "Muzyka",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „music” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:129"
+ },
+ "task_icon.match": {
+  "pl": "Mecz",
+  "who": "parent",
+  "where": "Etykieta/podpis ikony „match” w wybieraku ikon (grupa Nagrody); może posłużyć jako domyślny tytuł",
+  "where_en": "Label/caption of an icon in the mission/reward icon picker (Rewards group); may serve as a default title",
+  "max": 20,
+  "file": "apps/mobile/src/lib/taskIcons.ts:130"
+ },
+ "theme.kawaii.title": {
+  "pl": "Pastelowe kawaii",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:14",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.kawaii.done_label": {
+  "pl": "Zrobiłam!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie kawaii",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:25",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.manga.title": {
+  "pl": "Manga shonen",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:30",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.manga.done_label": {
+  "pl": "Zrobione!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie manga",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:41",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.pixel.title": {
+  "pl": "Pikselowe RPG",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:46",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.pixel.done_label": {
+  "pl": "ZROBIONE",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie pixel",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:57",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.neon.title": {
+  "pl": "Neonowy mecha",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:62",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.neon.done_label": {
+  "pl": "WYKONANO",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie neon",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:73",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.forest.title": {
+  "pl": "Przytulny las",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:78",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.forest.done_label": {
+  "pl": "Zrobione",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie forest",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:89",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.magical.title": {
+  "pl": "Czarodziejka (magical girl)",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:94",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.magical.done_label": {
+  "pl": "Gotowe!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie magical",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:105",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.shoujo.title": {
+  "pl": "Manga shoujo",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:110",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.shoujo.done_label": {
+  "pl": "Zrobione",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie shoujo",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:121",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.notebook.title": {
+  "pl": "Szkolny zeszyt",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:126",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.notebook.done_label": {
+  "pl": "Zrobione!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie notebook",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:137",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.guild.title": {
+  "pl": "Gildia isekai",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:142",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.guild.done_label": {
+  "pl": "Wykonano",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie guild",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:153",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.ink.title": {
+  "pl": "Ninja i tusz",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:158",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.ink.done_label": {
+  "pl": "Wykonane",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie ink",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:169",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.retro90.title": {
+  "pl": "Retro anime lat 90.",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:174",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.retro90.done_label": {
+  "pl": "Gotowe!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie retro90",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:185",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.space.title": {
+  "pl": "Kosmiczna opera",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:190",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.space.done_label": {
+  "pl": "Wykonano",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie space",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:201",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.sport.title": {
+  "pl": "Sportowe anime",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:206",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.sport.done_label": {
+  "pl": "Zaliczone!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie sport",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:217",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.monsters.title": {
+  "pl": "Potworki do kolekcji",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:222",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.monsters.done_label": {
+  "pl": "Nakarm!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie monsters",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:233",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.ghosts.title": {
+  "pl": "Straszne, ale słodkie duszki",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:238",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.ghosts.done_label": {
+  "pl": "Przegonione!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie ghosts",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:249",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.idols.title": {
+  "pl": "Idolki na scenie",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:254",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.idols.done_label": {
+  "pl": "Zagrane!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie idols",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:265",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.lanterns.title": {
+  "pl": "Festiwal lampionów",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:270",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.lanterns.done_label": {
+  "pl": "Zapal!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie lanterns",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:281",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.waves.title": {
+  "pl": "Fale i drzeworyt",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:286",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.waves.done_label": {
+  "pl": "Zrobione",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie waves",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:297",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.detective.title": {
+  "pl": "Mała detektyw",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:302",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.detective.done_label": {
+  "pl": "ROZWIĄZANE",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie detective",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:313",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.bento.title": {
+  "pl": "Kawiarenka i bento",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:318",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.bento.done_label": {
+  "pl": "Podane!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie bento",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:329",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.ducks.title": {
+  "pl": "Kaczki i gęsi",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:334",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.ducks.done_label": {
+  "pl": "Kwak!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie ducks",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:345",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.capybara.title": {
+  "pl": "Kapibara na luzie",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:350",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.capybara.done_label": {
+  "pl": "Zrobione",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie capybara",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:361",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.axolotl.title": {
+  "pl": "Aksolotl i żabki",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:366",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.axolotl.done_label": {
+  "pl": "Chlup!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie axolotl",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:377",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.comic.title": {
+  "pl": "Komiks pop-art",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:382",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.comic.done_label": {
+  "pl": "BAM!",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie comic",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:393",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.minimal.title": {
+  "pl": "Minimal dla nastolatka",
+  "who": "both",
+  "where": "Nazwa motywu na liście wyboru motywów (Profil dziecka / Ustawienia rodzica)",
+  "where_en": "Theme name in the theme picker list (child's Profile / parent's Settings)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/themes.ts:398",
+  "note": "Plik generowany przez scripts/gen-themes.mjs z makiet — tłumaczenie trzeba podpiąć poza nim."
+ },
+ "theme.minimal.done_label": {
+  "pl": "Zrobione",
+  "who": "child",
+  "where": "Tekst dużego przycisku „zrobione” w motywie minimal",
+  "where_en": "Text of the large \"done\" mission button in one of the app's visual themes (theme named in the key)",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/themes.ts:409",
+  "note": "Tekst w klimacie motywu (gra słów/onomatopeja), tłumaczyć swobodnie; WIELKIE LITERY celowe, jeśli są."
+ },
+ "theme.neutral.title": {
+  "pl": "Domyślny",
+  "who": "parent",
+  "where": "Nazwa domyślnego motywu dorosłych na liście motywów",
+  "where_en": "Name of the default adults' theme in the theme list",
+  "max": 30,
+  "file": "apps/mobile/src/lib/themes/pickable.ts:7"
+ },
+ "theme.neutral.done_label": {
+  "pl": "Zatwierdź",
+  "who": "parent",
+  "where": "Tekst przycisku w domyślnym motywie dorosłych",
+  "where_en": "Button text in the default adults' theme",
+  "max": 14,
+  "file": "apps/mobile/src/lib/themes/pickable.ts:18"
+ },
+ "core.recurrence_once": {
+  "pl": "Jednorazowo",
+  "who": "parent",
+  "where": "Opis powtarzania na liście zadań rodzica (describeRecurrence)",
+  "where_en": "Recurrence description in the parent's mission list (describeRecurrence)",
+  "max": 24,
+  "file": "packages/core/src/recurrence.ts:191"
+ },
+ "core.recurrence_daily": {
+  "pl": "Codziennie",
+  "who": "parent",
+  "where": "Opis powtarzania: codziennie (także tygodniowe z 7 dniami)",
+  "where_en": "Recurrence description: every day (also weekly with all 7 days)",
+  "max": 24,
+  "file": "packages/core/src/recurrence.ts:193; packages/core/src/recurrence.ts:196"
+ },
+ "core.recurrence_weekly": {
+  "pl": "Co tydzień: {days}",
+  "vars": {
+   "days": "skróty dni core.weekday_short_* połączone „, ”"
+  },
+  "who": "parent",
+  "where": "Opis powtarzania: wybrane dni tygodnia",
+  "where_en": "Recurrence description: selected weekdays",
+  "file": "packages/core/src/recurrence.ts:196"
+ },
+ "core.recurrence_every_n_weeks": {
+  "pl": "Co {interval} tyg.: {days}",
+  "vars": {
+   "interval": "liczba tygodni (2-12)",
+   "days": "skróty dni połączone „, ”"
+  },
+  "who": "parent",
+  "where": "Opis powtarzania: co N tygodni w wybrane dni",
+  "where_en": "Recurrence description: every N weeks on selected weekdays",
+  "file": "packages/core/src/recurrence.ts:197",
+  "note": "Skrót „tyg.” omija odmianę; w innych językach może wymagać plural."
+ },
+ "core.recurrence_monthly_late": {
+  "pl": "Co miesiąc, {day}. (lub ostatni dzień)",
+  "vars": {
+   "day": "dzień miesiąca (29-31)"
+  },
+  "who": "parent",
+  "where": "Opis powtarzania miesięcznego dla dni 29-31",
+  "where_en": "Monthly recurrence description for days 29-31",
+  "file": "packages/core/src/recurrence.ts:200",
+  "note": "„{day}.” = liczebnik porządkowy z kropką (polski zapis)."
+ },
+ "core.recurrence_monthly": {
+  "pl": "Co miesiąc, {day}.",
+  "vars": {
+   "day": "dzień miesiąca (1-28)"
+  },
+  "who": "parent",
+  "where": "Opis powtarzania miesięcznego",
+  "where_en": "Monthly recurrence description",
+  "file": "packages/core/src/recurrence.ts:200",
+  "note": "„{day}.” = liczebnik porządkowy z kropką."
+ },
+ "album.page_range_one": {
+  "pl": "naklejka {number}",
+  "vars": {
+   "number": "numer miejsca na naklejkę"
+  },
+  "who": "child",
+  "where": "Nagłówek strony otwartego albumu, gdy na stronie jest jedno miejsce na naklejkę",
+  "where_en": "Header of a page in the opened sticker album when the page holds a single sticker slot",
+  "max": 24,
+  "file": "apps/mobile/src/lib/album.ts:49"
+ },
+ "album.page_range": {
+  "pl": "naklejki {from}–{to}",
+  "vars": {
+   "from": "numer pierwszego miejsca na stronie",
+   "to": "numer ostatniego miejsca na stronie"
+  },
+  "who": "child",
+  "where": "Nagłówek strony otwartego albumu: zakres numerów miejsc na naklejki na tej stronie",
+  "where_en": "Header of a page in the opened sticker album: the range of sticker slot numbers on that page",
+  "max": 24,
+  "file": "apps/mobile/src/lib/album.ts:49"
+ },
+ "lang.title": {
+  "pl": "Język",
+  "who": "both",
+  "where": "Etykieta wiersza i tytuł arkusza wyboru języka aplikacji (ustawienia rodzica, profil dziecka, ekran powitalny)",
+  "where_en": "Row label and sheet title of the app language picker (parent settings, child profile, welcome screen)",
+  "max": 20,
+  "file": "apps/mobile/src/lib/components/LanguagePicker.svelte"
+ },
+ "lang.hint": {
+  "pl": "Każda osoba w rodzinie może mieć swój język.",
+  "who": "both",
+  "where": "Krótkie wyjaśnienie pod listą języków w arkuszu wyboru języka",
+  "where_en": "Short explanation under the list of languages in the language picker sheet",
+  "file": "apps/mobile/src/lib/components/LanguagePicker.svelte"
+ },
+ "lang.report_error": {
+  "pl": "Zgłoś błąd tłumaczenia",
+  "who": "parent",
+  "where": "Link w ustawieniach rodzica pod wyborem języka; otwiera wiadomość e-mail do twórców",
+  "where_en": "Link in the parent's settings under the language choice; opens an e-mail to the developers",
+  "max": 40,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte"
+ },
+ "lang.script_title": {
+  "pl": "Sposób zapisu",
+  "who": "child",
+  "where": "Nagłówek wyboru pisma w profilu dziecka; widoczny tylko w języku japońskim (かな / 漢字＋ふりがな / 漢字)",
+  "where_en": "Heading of the writing-system choice in the child's profile; shown only in Japanese (kana / kanji with furigana / kanji)",
+  "max": 20,
+  "file": "apps/mobile/src/routes/child/profile/+page.svelte",
+  "note": "W językach innych niż japoński nigdy niewidoczny; tłumaczenie dla porządku."
+ }
+}

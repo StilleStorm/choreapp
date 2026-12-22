@@ -1,0 +1,3656 @@
+{
+ "en": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Sticker book",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Stick your stickers anywhere you like",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Sticker book",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Add sticker",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Paper",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "New page",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "This page is full",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Your sticker book is full",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Drag stickers with your finger. Use two fingers to turn them or make them bigger or smaller.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "change",
+   "final": "Empty page. Stick something here!",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Sticker: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Sticker book page {page}",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Sticker book pages",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Edit sticker",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Move left",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Move right",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Move up",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Move down",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Make smaller",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Make bigger",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Rotate left",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Rotate right",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Peel off",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Done",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Pick a sticker",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "The sticker stays in your album, so you can stick it on as many times as you like.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "You don’t have any stickers yet. You get them for finishing missions!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "This changes the paper on this page.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Pattern",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Color",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Lines",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Grid",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Dots",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Plain",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Theme",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Cream",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Pink",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Mint",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Sky blue",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Lilac",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "final": {
+    "plural": {
+     "one": "{names} already has this mission. You can change it with “{button}” on the mission page. If you assign it anyway, they’ll get it twice.",
+     "other": "{names} already have this mission. You can change it with “{button}” on the mission page. If you assign it anyway, they’ll each get it twice."
+    }
+   },
+   "reason": "propozycja naturalności zachowuje sens; czasownik jak przycisk „Zleć” (pl po korekcie)"
+  }
+ },
+ "de": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Stickerheft",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Kleb deine Sticker, wohin du willst",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Stickerheft",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Einkleben",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Papier",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Neue Seite",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Diese Seite ist schon voll",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Dein Stickerheft ist schon voll",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Schieb die Sticker mit dem Finger. Mit zwei Fingern kannst du sie drehen und größer oder kleiner machen.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Leere Seite. Kleb etwas ein!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Sticker: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Stickerheft, Seite {page}",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Seiten im Stickerheft",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Sticker bearbeiten",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Nach links schieben",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Nach rechts schieben",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Nach oben schieben",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Nach unten schieben",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Verkleinern",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Vergrößern",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Nach links drehen",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Nach rechts drehen",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Abziehen",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Fertig",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Such dir einen Sticker aus",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "Der Sticker bleibt in deinem Album. Du kannst ihn also so oft einkleben, wie du willst.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Du hast noch keine Sticker. Die bekommst du für geschaffte Missionen!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "change",
+   "final": "Hier änderst du das Papier dieser Seite.",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Muster",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Farbe",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Liniert",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Kariert",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Gepunktet",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Blanko",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Design",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Creme",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Rosa",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Mint",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Hellblau",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Flieder",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "final": {
+    "plural": {
+     "one": "{names} hat diese Mission schon. Ändern kannst du sie mit „{button}“ auf der Seite der Mission. Wenn du sie trotzdem zuweist, bekommt das Kind sie doppelt.",
+     "other": "{names} haben diese Mission schon. Ändern kannst du sie mit „{button}“ auf der Seite der Mission. Wenn du sie trotzdem zuweist, bekommen die Kinder sie doppelt."
+    }
+   },
+   "reason": "propozycja naturalności zachowuje sens; czasownik jak przycisk „Zleć” (pl po korekcie)"
+  }
+ },
+ "uk": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Блокнот",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Наліплюй наліпки, де тільки хочеш",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Блокнот",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Наліпити",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Папір",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Нова сторінка",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Ця сторінка вже заповнена",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Блокнот уже заповнений",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Пересувай наліпки пальцем. Двома пальцями їх можна повертати, збільшувати й зменшувати.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Порожня сторінка. Наліпи щось!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Наліпка: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Сторінка блокнота {page}",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Сторінки блокнота",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Змінити наліпку",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Посунути ліворуч",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Посунути праворуч",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Посунути вгору",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Посунути вниз",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Зменшити",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Збільшити",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Повернути ліворуч",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Повернути праворуч",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Відліпити",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Готово",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Обери наліпку",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "Наліпка залишається в альбомі, тож можеш наліплювати її стільки разів, скільки хочеш.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "У тебе ще немає наліпок. Ти отримаєш їх за виконані місії!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "Папір зміниться на цій сторінці.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Візерунок",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Колір",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Лінійка",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Клітинка",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Крапки",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Чистий",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "change",
+   "final": "Тема",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Кремовий",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Рожевий",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "М’ятний",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Блакитний",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Бузковий",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "final": {
+    "plural": {
+     "one": "{names} вже має цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, дитина отримає її двічі.",
+     "few": "{names} вже мають цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, діти отримають її двічі.",
+     "many": "{names} вже мають цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, діти отримають її двічі.",
+     "other": "{names} вже мають цю місію. Змінити її можна кнопкою «{button}» на сторінці місії. Якщо все одно доручите, діти отримають її двічі."
+    }
+   },
+   "reason": "propozycja naturalności zachowuje sens; czasownik jak przycisk „Zleć” (pl po korekcie)"
+  }
+ },
+ "es": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Mi cuaderno",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Pega tus stickers donde quieras",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Mi cuaderno",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Pegar sticker",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Papel",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Nueva página",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Esta página ya está llena",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Tu cuaderno ya está lleno",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Mueve los stickers con el dedo. Con dos dedos puedes girarlos y cambiar su tamaño.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Página vacía. ¡Pega algo!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Sticker: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Página {page} del cuaderno",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Páginas del cuaderno",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Editar sticker",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Mover a la izquierda",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Mover a la derecha",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Mover hacia arriba",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Mover hacia abajo",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Reducir",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Agrandar",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Girar a la izquierda",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Girar a la derecha",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Despegar",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Listo",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Elige un sticker",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "El sticker se queda en tu álbum, así que puedes pegarlo todas las veces que quieras.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Aún no tienes stickers. ¡Los ganas al completar misiones!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "change",
+   "final": "Cambia el papel de esta página.",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Diseño",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Color",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Rayas",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Cuadros",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Puntos",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Liso",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Del tema",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Crema",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Rosa",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Menta",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Celeste",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Lila",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "final": {
+    "plural": {
+     "one": "{names} ya tiene esta misión. Puedes cambiarla con “{button}” en la página de la misión. Si la asignas de todos modos, la recibirá dos veces.",
+     "many": "{names} ya tienen esta misión. Puedes cambiarla con “{button}” en la página de la misión. Si la asignas de todos modos, la recibirán dos veces.",
+     "other": "{names} ya tienen esta misión. Puedes cambiarla con “{button}” en la página de la misión. Si la asignas de todos modos, la recibirán dos veces."
+    }
+   },
+   "reason": "propozycja naturalności zachowuje sens; czasownik jak przycisk „Zleć” (pl po korekcie)"
+  }
+ },
+ "fr": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Mon carnet",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Colle tes autocollants où tu veux",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Mon carnet",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Coller",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Papier",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Nouvelle page",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Cette page est pleine",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Ton carnet est plein",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "change",
+   "final": "Fais glisser les autocollants avec le doigt. Avec deux doigts, tu peux les tourner et changer leur taille.",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Page vide. Colle quelque chose !",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Autocollant : {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Page {page} du carnet",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Pages du carnet",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Modifier l’autocollant",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Déplacer vers la gauche",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Déplacer vers la droite",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Déplacer vers le haut",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Déplacer vers le bas",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Réduire",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Agrandir",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Tourner vers la gauche",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Tourner vers la droite",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Décoller",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Terminé",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Choisis un autocollant",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "L’autocollant reste dans ton album : tu peux le coller autant de fois que tu veux.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Tu n’as pas encore d’autocollants. Tu en gagnes en réussissant des missions !",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "change",
+   "final": "Change le papier de cette page.",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Motif",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Couleur",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Lignes",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Carreaux",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Points",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Uni",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Thème",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Crème",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Rose",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Menthe",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Bleu ciel",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Lilas",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "final": {
+    "plural": {
+     "one": "{names} a déjà cette mission. Vous pouvez la modifier avec « {button} » sur la page de la mission. Si vous l’attribuez quand même, l’enfant la recevra deux fois.",
+     "many": "{names} ont déjà cette mission. Vous pouvez la modifier avec « {button} » sur la page de la mission. Si vous l’attribuez quand même, les enfants la recevront deux fois.",
+     "other": "{names} ont déjà cette mission. Vous pouvez la modifier avec « {button} » sur la page de la mission. Si vous l’attribuez quand même, les enfants la recevront deux fois."
+    }
+   },
+   "reason": "propozycja naturalności zachowuje sens; czasownik jak przycisk „Zleć” (pl po korekcie)"
+  }
+ },
+ "cs": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Notýsek",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Nalepuj samolepky, kam chceš",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Notýsek",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Nalepit",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Papír",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Nová strana",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Tato strana je už plná",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Notýsek je už plný",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Samolepky posouvej prstem. Dvěma prsty je otočíš a změníš jejich velikost.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Prázdná strana. Nalep sem něco!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Samolepka: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Strana notýsku {page}",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Strany notýsku",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Upravit samolepku",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Posunout doleva",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Posunout doprava",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Posunout nahoru",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Posunout dolů",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Zmenšit",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Zvětšit",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Otočit doleva",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Otočit doprava",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Odlepit",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Hotovo",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Vyber si samolepku",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "Samolepka ti zůstane v albu, takže ji můžeš lepit, kolikrát chceš.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Zatím nemáš žádné samolepky. Dostaneš je za splněné úkoly!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "Papír se změní na této straně.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Vzor",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Barva",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Linky",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Čtverečky",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Tečky",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Čistý",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Jako motiv",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Krémový",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Růžový",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Mátový",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Blankytný",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "change",
+   "final": "Lila",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "final": {
+    "plural": {
+     "one": "{names} už tento úkol má. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostane ho podruhé.",
+     "few": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostanou ho podruhé.",
+     "many": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostanou ho podruhé.",
+     "other": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostanou ho podruhé."
+    }
+   },
+   "reason": "propozycja naturalności zachowuje sens; czasownik jak przycisk „Zleć” (pl po korekcie)"
+  }
+ },
+ "sk": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Notesík",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Nalepuj nálepky, kam len chceš",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Notesík",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Nalepiť",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Papier",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Nová strana",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Táto strana je už plná",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Notesík je už plný",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Nálepky posúvaj prstom. Dvoma prstami ich otočíš a zmeníš ich veľkosť.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Prázdna strana. Nalep sem niečo!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Nálepka: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Strana notesíka {page}",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Strany notesíka",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Upraviť nálepku",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Posunúť doľava",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Posunúť doprava",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Posunúť hore",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Posunúť dole",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Zmenšiť",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Zväčšiť",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Otočiť doľava",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Otočiť doprava",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Odlepiť",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Hotovo",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Vyber si nálepku",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "Nálepka ti zostane v albume, takže ju môžeš lepiť, koľkokrát chceš.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Zatiaľ nemáš žiadne nálepky. Dostaneš ich za splnené úlohy!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "Papier sa zmení na tejto strane.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Vzor",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Farba",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Linajky",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Štvorčeky",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Bodky",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Čistý",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Ako motív",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Krémový",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Ružový",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Mätový",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Blankytný",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Orgovánový",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "final": {
+    "plural": {
+     "one": "{names} už túto úlohu má. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju aj tak priradíte, dostane ju druhýkrát.",
+     "few": "{names} už túto úlohu majú. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju aj tak priradíte, dostanú ju druhýkrát.",
+     "many": "{names} už túto úlohu majú. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju aj tak priradíte, dostanú ju druhýkrát.",
+     "other": "{names} už túto úlohu majú. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju aj tak priradíte, dostanú ju druhýkrát."
+    }
+   },
+   "reason": "propozycja naturalności zachowuje sens; czasownik jak przycisk „Zleć” (pl po korekcie)"
+  }
+ },
+ "lt": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Lipdukų knygelė",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Klijuok lipdukus, kur tik nori",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Lipdukų knygelė",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Priklijuoti",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Popierius",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Naujas puslapis",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Šis puslapis jau pilnas",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Knygelė jau pilna",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Stumdyk lipdukus pirštu. Dviem pirštais juos pasuksi ir pakeisi jų dydį.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Tuščias puslapis. Priklijuok ką nors!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Lipdukas: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Knygelės puslapis {page}",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Knygelės puslapiai",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Keisti lipduką",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Pastumti į kairę",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Pastumti į dešinę",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Pastumti aukštyn",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Pastumti žemyn",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Sumažinti",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Padidinti",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Pasukti į kairę",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Pasukti į dešinę",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Atklijuoti",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Baigta",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Pasirink lipduką",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "Lipdukas lieka albume, tad gali jį klijuoti tiek kartų, kiek nori.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Dar neturi lipdukų. Jų gausi už atliktas užduotis!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "Popierius pasikeis šiame puslapyje.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Raštas",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Spalva",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Linijos",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Langeliai",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Taškeliai",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Be rašto",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Kaip tema",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Kreminis",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Rožinis",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Mėtinis",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Žydras",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Alyvinis",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "final": {
+    "plural": {
+     "one": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei vis tiek skirsite, vaikas ją gaus dar kartą.",
+     "few": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei vis tiek skirsite, vaikai ją gaus dar kartą.",
+     "many": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei vis tiek skirsite, vaikai ją gaus dar kartą.",
+     "other": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei vis tiek skirsite, vaikai ją gaus dar kartą."
+    }
+   },
+   "reason": "propozycja naturalności zachowuje sens; czasownik jak przycisk „Zleć” (pl po korekcie)"
+  }
+ },
+ "nb": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Klistrebok",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Klistre klistremerker akkurat der du vil",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Klistrebok",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Klistre på",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Papir",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Ny side",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Denne siden er full",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Klistreboken er full",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Flytt klistremerkene med fingeren. Med to fingre kan du vri på dem og gjøre dem større eller mindre.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Tom side. Klistre på noe!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Klistremerke: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Side {page} i klistreboken",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Sider i klistreboken",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Endre klistremerket",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Flytt til venstre",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Flytt til høyre",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Flytt opp",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Flytt ned",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Gjør mindre",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Gjør større",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Drei til venstre",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Drei til høyre",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Ta av",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Ferdig",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Velg klistremerke",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "Klistremerket blir værende i albumet, så du kan klistre det på så mange ganger du vil.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Du har ingen klistremerker ennå. Du får dem når du klarer oppdrag!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "Papiret endres på denne siden.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Mønster",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Farge",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Linjert",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Rutete",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Prikkete",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Blankt",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Temafarge",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Krem",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Rosa",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Mint",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Lyseblå",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Lyselilla",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok",
+   "final": {
+    "plural": {
+     "one": "{names} har allerede dette oppdraget. Du kan endre det med «{button}» ved oppdraget du allerede har gitt. Gir du det likevel, får barnet det én gang til.",
+     "other": "{names} har allerede dette oppdraget. Du kan endre det med «{button}» ved oppdraget du allerede har gitt. Gir du det likevel, får barna det én gang til."
+    }
+   },
+   "reason": ""
+  }
+ },
+ "sv": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Klistermärkesbok",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Klistra klistermärken precis var du vill",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Klistermärkesbok",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Klistra in",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Papper",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Ny sida",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Den här sidan är full",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Klistermärkesboken är full",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Flytta klistermärkena med fingret. Med två fingrar kan du vrida dem och göra dem större eller mindre.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Tom sida. Klistra in något!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Klistermärke: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Sida {page} i klistermärkesboken",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Sidor i klistermärkesboken",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Ändra klistermärket",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Flytta åt vänster",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Flytta åt höger",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Flytta upp",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Flytta ner",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Gör mindre",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Gör större",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Vrid åt vänster",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Vrid åt höger",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Ta loss",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Klar",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Välj klistermärke",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "Klistermärket finns kvar i albumet, så du kan klistra in det hur många gånger du vill.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Du har inga klistermärken än. Du får dem när du klarar uppdrag!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "Papperet ändras på den här sidan.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Mönster",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Färg",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Linjerat",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Rutat",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Prickigt",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Olinjerat",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Temafärg",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Krämvit",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Rosa",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Mint",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Ljusblå",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Ljuslila",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok",
+   "final": {
+    "plural": {
+     "one": "{names} har redan det här uppdraget. Vill du ändra det, trycker du på ”{button}” vid uppdraget du redan har gett. Ger du det ändå, får barnet det en gång till.",
+     "other": "{names} har redan det här uppdraget. Vill du ändra det, trycker du på ”{button}” vid uppdraget du redan har gett. Ger du det ändå, får barnen det en gång till."
+    }
+   },
+   "reason": ""
+  }
+ },
+ "da": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Klistermærkebog",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Sæt klistermærker lige hvor du vil",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Klistermærkebog",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Klistr på",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Papir",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Ny side",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Denne side er fuld",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Klistermærkebogen er fuld",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Flyt klistermærkerne med fingeren. Med to fingre kan du dreje dem og gøre dem større eller mindre.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Tom side. Klistr noget på!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Klistermærke: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Side {page} i klistermærkebogen",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Sider i klistermærkebogen",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Tilpas klistermærket",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Flyt til venstre",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Flyt til højre",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Flyt op",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Flyt ned",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Gør mindre",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Gør større",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Drej til venstre",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Drej til højre",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Tag af",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Færdig",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Vælg et klistermærke",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "Klistermærket bliver i albummet, så du kan sætte det på lige så mange gange du vil.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Du har ingen klistermærker endnu. Du får dem når du klarer udfordringer!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "Papiret skifter på denne side.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Mønster",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Farve",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Linjeret",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Ternet",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Prikket",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Ulinjeret",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Temafarve",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Creme",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Lyserød",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Mint",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Lyseblå",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Lyslilla",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok",
+   "final": {
+    "plural": {
+     "one": "{names} har allerede denne udfordring. Du kan rette den med »{button}« ved den udfordring der allerede er givet. Giver du den alligevel, får barnet den én gang til.",
+     "other": "{names} har allerede denne udfordring. Du kan rette den med »{button}« ved den udfordring der allerede er givet. Giver du den alligevel, får børnene den én gang til."
+    }
+   },
+   "reason": ""
+  }
+ },
+ "fi": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Tarrakirja",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Liimaa tarrat ihan mihin haluat",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Tarrakirja",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Liimaa tarra",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Paperi",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Uusi sivu",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Tämä sivu on jo täynnä",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Tarrakirja on jo täynnä",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Siirrä tarroja sormella. Kahdella sormella voit kääntää niitä ja muuttaa niiden kokoa.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Tyhjä sivu. Liimaa jotain!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Tarra: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Tarrakirjan sivu {page}",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Tarrakirjan sivut",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Muokkaa tarraa",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Siirrä vasemmalle",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Siirrä oikealle",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Siirrä ylös",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Siirrä alas",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Pienennä",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Suurenna",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Käännä vasemmalle",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Käännä oikealle",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Irrota",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Valmis",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Valitse tarra",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "Tarra jää albumiin, joten voit liimata sen niin monta kertaa kuin haluat.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Sinulla ei ole vielä tarroja. Saat niitä, kun teet tehtäviä!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "Paperi vaihtuu tällä sivulla.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Kuvio",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Väri",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Viivat",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Ruudut",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Pilkut",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Tyhjä",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Teemaväri",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Kerma",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Pinkki",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Minttu",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Taivas",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Liila",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok",
+   "final": {
+    "plural": {
+     "one": "{names} on jo saanut tämän tehtävän. Voit muuttaa sitä jo annetun tehtävän kohdalta painikkeesta ”{button}”. Jos annat sen silti, lapsi saa tehtävän toisen kerran.",
+     "other": "{names} ovat jo saaneet tämän tehtävän. Voit muuttaa sitä jo annetun tehtävän kohdalta painikkeesta ”{button}”. Jos annat sen silti, lapset saavat tehtävän toisen kerran."
+    }
+   },
+   "reason": ""
+  }
+ },
+ "it": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Quaderno",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Attacca le figurine dove vuoi",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Quaderno",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Attacca",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Carta",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Nuova pagina",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Questa pagina è piena",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Il quaderno è pieno",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "change",
+   "final": "Sposta le figurine con un dito. Con due dita puoi girarle, ingrandirle o rimpicciolirle.",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Pagina vuota. Attacca qualcosa!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Figurina: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Quaderno, pagina {page}",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Pagine del quaderno",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Modifica la figurina",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Sposta a sinistra",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Sposta a destra",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Sposta su",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Sposta giù",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Rimpicciolisci",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Ingrandisci",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Ruota a sinistra",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Ruota a destra",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Stacca",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Fine",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Scegli una figurina",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "La figurina resta nell’album, quindi puoi attaccarla tutte le volte che vuoi.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Non hai ancora figurine: arrivano con le missioni completate!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "La carta cambia su questa pagina.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Tipo di foglio",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Colore",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Righe",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Quadretti",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Puntini",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Semplice",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Del tema",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Crema",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Rosa",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Menta",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Azzurro",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Lilla",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok",
+   "final": {
+    "plural": {
+     "one": "{names} ha già questa missione. Per cambiarla, tocca «{button}» sulla missione già assegnata. Se la assegni lo stesso, la riceverà una seconda volta.",
+     "many": "{names} hanno già questa missione. Per cambiarla, tocca «{button}» sulla missione già assegnata. Se la assegni lo stesso, la riceveranno una seconda volta.",
+     "other": "{names} hanno già questa missione. Per cambiarla, tocca «{button}» sulla missione già assegnata. Se la assegni lo stesso, la riceveranno una seconda volta."
+    }
+   },
+   "reason": ""
+  }
+ },
+ "pt": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Caderno",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Para colar stickers à vontade",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Caderno",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Colar",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Papel",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Nova página",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Esta página já está cheia",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "O caderno já está cheio",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "change",
+   "final": "Para mudar um sticker de lugar, basta um dedo. Com dois dedos, ele gira e muda de tamanho.",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Página vazia. Vamos colar algo!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Sticker: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Caderno, página {page}",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Páginas do caderno",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Ajustar sticker",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Mover para a esquerda",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Mover para a direita",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Mover para cima",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Mover para baixo",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Reduzir",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Aumentar",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Girar para a esquerda",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Girar para a direita",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Descolar",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Pronto",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Escolher sticker",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "O sticker continua no álbum, por isso pode ser colado quantas vezes quiser.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Ainda não há stickers. Vêm com as missões cumpridas!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "O papel muda nesta página.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Tipo de folha",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Cor",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Linhas",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Quadrados",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Bolinhas",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Liso",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Do tema",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Creme",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Rosa",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Menta",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Celeste",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Lilás",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok",
+   "final": {
+    "plural": {
+     "one": "{names} já tem esta missão. Para alterar, toque em “{button}” na missão já atribuída. Se atribuir mesmo assim, vai receber a mesma missão outra vez.",
+     "many": "{names} já têm esta missão. Para alterar, toque em “{button}” na missão já atribuída. Se atribuir mesmo assim, vão receber a mesma missão outra vez.",
+     "other": "{names} já têm esta missão. Para alterar, toque em “{button}” na missão já atribuída. Se atribuir mesmo assim, vão receber a mesma missão outra vez."
+    }
+   },
+   "reason": ""
+  }
+ },
+ "nl": {
+  "child_profile.notebook_title": {
+   "verdict": "change",
+   "final": "Plakboek",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Plak stickers waar je maar wilt",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "change",
+   "final": "Plakboek",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Plakken",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "Papier",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Nieuwe bladzijde",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Deze bladzijde is vol",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "change",
+   "final": "Je plakboek is vol",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Verschuif stickers met je vinger. Met twee vingers kun je ze draaien en groter of kleiner maken.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Lege bladzijde. Plak er iets op!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Sticker: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "change",
+   "final": "Plakboek, bladzijde {page}",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "change",
+   "final": "Bladzijden van het plakboek",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Sticker aanpassen",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Naar links schuiven",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Naar rechts schuiven",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Omhoog schuiven",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Omlaag schuiven",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "final": "Kleiner maken",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "final": "Groter maken",
+   "reason": "pl po korekcie: czasownik (Zmniejsz/Powiększ), w formie jak pozostałe przyciski paska"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Naar links draaien",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Naar rechts draaien",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Eraf halen",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Klaar",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Kies een sticker",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "De sticker blijft in je album, dus je kunt hem zo vaak plakken als je wilt.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Je hebt nog geen stickers. Die krijg je voor missies die je afmaakt!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "Het papier verandert op deze bladzijde.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Patroon",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Kleur",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Lijntjes",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Ruitjes",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Stipjes",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Blanco",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Themakleur",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Crème",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Roze",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Mint",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Lichtblauw",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Lila",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok",
+   "final": {
+    "plural": {
+     "one": "{names} heeft deze missie al. Je kunt die wijzigen met “{button}” bij de missie die al gegeven is. Geef je hem toch, dan krijgt het kind de missie nog een keer.",
+     "other": "{names} hebben deze missie al. Je kunt die wijzigen met “{button}” bij de missie die al gegeven is. Geef je hem toch, dan krijgen de kinderen de missie nog een keer."
+    }
+   },
+   "reason": ""
+  }
+ },
+ "ja": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "自由帳",
+   "final_kana": "じゆうちょう",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "シールを好きなところにはろう",
+   "final_kana": "シールを すきな ところに はろう",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "自由帳",
+   "final_kana": "じゆうちょう",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "シールをはる",
+   "final_kana": "シールを はる",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "ok",
+   "final": "紙をえらぶ",
+   "final_kana": "かみを えらぶ",
+   "reason": ""
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "ページをふやす",
+   "final_kana": "ページを ふやす",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "このページはもういっぱいだよ",
+   "final_kana": "この ページは もう いっぱいだよ",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "自由帳はもういっぱいだよ",
+   "final_kana": "じゆうちょうは もう いっぱいだよ",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "シールは指で動かせるよ。2本の指で、回したり大きさを変えたりできるよ。",
+   "final_kana": "シールは ゆびで うごかせるよ。2ほんの ゆびで、まわしたり おおきさを かえたり できるよ。",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "からっぽのページ。シールをはろう！",
+   "final_kana": "からっぽの ページ。シールを はろう！",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "シール：{name}",
+   "final_kana": "シール：{name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "自由帳の{page}ページ",
+   "final_kana": "じゆうちょうの {page}ページ",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "自由帳のページ",
+   "final_kana": "じゆうちょうの ページ",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "シールの場所・向き・大きさ",
+   "final_kana": "シールの ばしょ・むき・おおきさ",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "左に動かす",
+   "final_kana": "ひだりに うごかす",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "右に動かす",
+   "final_kana": "みぎに うごかす",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "上に動かす",
+   "final_kana": "うえに うごかす",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "下に動かす",
+   "final_kana": "したに うごかす",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "ok",
+   "final": "小さくする",
+   "final_kana": "ちいさく する",
+   "reason": ""
+  },
+  "child_notebook.bigger": {
+   "verdict": "ok",
+   "final": "大きくする",
+   "final_kana": "おおきく する",
+   "reason": ""
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "左に回す",
+   "final_kana": "ひだりに まわす",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "右に回す",
+   "final_kana": "みぎに まわす",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "はがす",
+   "final_kana": "はがす",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "これでOK",
+   "final_kana": "これで OK",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "シールを選ぼう",
+   "final_kana": "シールを えらぼう",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "シールはシール帳に残るから、何回でもはれるよ。",
+   "final_kana": "シールは シールちょうに のこるから、なんかいでも はれるよ。",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "まだシールがないよ。ミッションをクリアするともらえるよ！",
+   "final_kana": "まだ シールが ないよ。ミッションを クリアすると もらえるよ！",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "このページの紙が変わるよ。",
+   "final_kana": "この ページの かみが かわるよ。",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "模様",
+   "final_kana": "もよう",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "色",
+   "final_kana": "いろ",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "横線",
+   "final_kana": "よこせん",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "マス目",
+   "final_kana": "マスめ",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "ドット",
+   "final_kana": "ドット",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "無地",
+   "final_kana": "むじ",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "テーマ色",
+   "final_kana": "テーマいろ",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "クリーム",
+   "final_kana": "クリーム",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "ピンク",
+   "final_kana": "ピンク",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "ミント",
+   "final_kana": "ミント",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "水色",
+   "final_kana": "みずいろ",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "ラベンダー",
+   "final_kana": "ラベンダー",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "final": {
+    "plural": {
+     "other": "{names}には、このミッションをすでに出しています。変更するときは、出しているミッションの「{button}」をタップしてください。このまま出すと、同じミッションがもう1つ増えます。"
+    }
+   },
+   "reason": "krócej jak w propozycji, ale „jeszcze raz” = jedna dodatkowa, nie zawsze łącznie dwie"
+  }
+ },
+ "vi": {
+  "child_profile.notebook_title": {
+   "verdict": "ok",
+   "final": "Sổ dán hình",
+   "reason": ""
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok",
+   "final": "Dán hình dán ở bất cứ chỗ nào bạn thích",
+   "reason": ""
+  },
+  "child_notebook.title": {
+   "verdict": "ok",
+   "final": "Sổ dán hình",
+   "reason": ""
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok",
+   "final": "Dán hình",
+   "reason": ""
+  },
+  "child_notebook.paper": {
+   "verdict": "change",
+   "final": "Chọn giấy",
+   "reason": "propozycja naturalności zachowuje sens"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok",
+   "final": "Thêm trang",
+   "reason": ""
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok",
+   "final": "Trang này đầy rồi",
+   "reason": ""
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok",
+   "final": "Sổ dán hình đầy rồi",
+   "reason": ""
+  },
+  "child_notebook.hint": {
+   "verdict": "ok",
+   "final": "Kéo hình dán bằng một ngón tay để di chuyển. Dùng hai ngón tay để xoay và đổi cỡ hình dán.",
+   "reason": ""
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok",
+   "final": "Trang này còn trống. Dán hình nào!",
+   "reason": ""
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok",
+   "final": "Hình dán: {name}",
+   "reason": ""
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok",
+   "final": "Sổ dán hình, trang {page}",
+   "reason": ""
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok",
+   "final": "Các trang của sổ dán hình",
+   "reason": ""
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok",
+   "final": "Chỉnh hình dán",
+   "reason": ""
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok",
+   "final": "Di chuyển sang trái",
+   "reason": ""
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok",
+   "final": "Di chuyển sang phải",
+   "reason": ""
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok",
+   "final": "Di chuyển lên",
+   "reason": ""
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok",
+   "final": "Di chuyển xuống",
+   "reason": ""
+  },
+  "child_notebook.smaller": {
+   "verdict": "ok",
+   "final": "Thu nhỏ",
+   "reason": ""
+  },
+  "child_notebook.bigger": {
+   "verdict": "ok",
+   "final": "Phóng to",
+   "reason": ""
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok",
+   "final": "Xoay sang trái",
+   "reason": ""
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok",
+   "final": "Xoay sang phải",
+   "reason": ""
+  },
+  "child_notebook.remove": {
+   "verdict": "ok",
+   "final": "Gỡ ra",
+   "reason": ""
+  },
+  "child_notebook.done": {
+   "verdict": "ok",
+   "final": "Được rồi",
+   "reason": ""
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok",
+   "final": "Chọn hình dán",
+   "reason": ""
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok",
+   "final": "Hình dán vẫn còn trong album, nên bạn dán bao nhiêu lần cũng được.",
+   "reason": ""
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok",
+   "final": "Bạn chưa có hình dán nào. Làm xong nhiệm vụ để nhận hình dán nhé!",
+   "reason": ""
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok",
+   "final": "Trang này sẽ đổi sang giấy bạn chọn.",
+   "reason": ""
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok",
+   "final": "Kiểu giấy",
+   "reason": ""
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok",
+   "final": "Màu",
+   "reason": ""
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok",
+   "final": "Kẻ dòng",
+   "reason": ""
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok",
+   "final": "Ô vuông",
+   "reason": ""
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok",
+   "final": "Chấm bi",
+   "reason": ""
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok",
+   "final": "Trơn",
+   "reason": ""
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok",
+   "final": "Giao diện",
+   "reason": ""
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok",
+   "final": "Kem",
+   "reason": ""
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok",
+   "final": "Hồng",
+   "reason": ""
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok",
+   "final": "Bạc hà",
+   "reason": ""
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok",
+   "final": "Xanh trời",
+   "reason": ""
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok",
+   "final": "Tím nhạt",
+   "reason": ""
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "final": {
+    "plural": {
+     "other": "{names} đã có nhiệm vụ này. Muốn thay đổi, nhấn “{button}” ở nhiệm vụ đã giao. Nếu vẫn giao, con sẽ nhận nhiệm vụ này thêm một lần nữa."
+    }
+   },
+   "reason": "przyjęte „ở nhiệm vụ đã giao”; końcówka tłumacza zostaje: „dwa takie same” zmienia sens „jeszcze raz”"
+  }
+ }
+}

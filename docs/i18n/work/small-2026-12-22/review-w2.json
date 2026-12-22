@@ -1,0 +1,916 @@
+{
+ "cs": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "proposed": "Zmenšit",
+   "reason": "aria for a button: infinitive like the other bar buttons (move/rotate), card: buttons in infinitive"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "proposed": "Zvětšit",
+   "reason": "aria for a button: infinitive like the other bar buttons (move/rotate), card: buttons in infinitive"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "change",
+   "proposed": "Lila",
+   "reason": "„šeříkový“ is bookish; children say „lila“"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "proposed": {
+    "one": "{names} už tento úkol má. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostane ho podruhé.",
+    "few": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostanou ho podruhé.",
+    "many": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostanou ho podruhé.",
+    "other": "{names} už tento úkol mají. Změnit ho můžete tlačítkem „{button}“ na stránce úkolu. Když ho přesto zadáte, dostanou ho podruhé."
+   },
+   "reason": "\"odešlete\" (send) -> verb of the Assign button \"Zadat\" + \"přesto\" (anyway)"
+  }
+ },
+ "sk": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "proposed": "Zmenšiť",
+   "reason": "aria for a button: infinitive like the other bar buttons (move/rotate), card: buttons in infinitive"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "proposed": "Zväčšiť",
+   "reason": "aria for a button: infinitive like the other bar buttons (move/rotate), card: buttons in infinitive"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "proposed": {
+    "one": "{names} už túto úlohu má. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju aj tak priradíte, dostane ju druhýkrát.",
+    "few": "{names} už túto úlohu majú. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju aj tak priradíte, dostanú ju druhýkrát.",
+    "many": "{names} už túto úlohu majú. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju aj tak priradíte, dostanú ju druhýkrát.",
+    "other": "{names} už túto úlohu majú. Zmeniť ju môžete tlačidlom „{button}“ na stránke úlohy. Ak ju aj tak priradíte, dostanú ju druhýkrát."
+   },
+   "reason": "\"odošlete\" (send) -> verb of the Assign button \"Priradiť\" + \"aj tak\""
+  }
+ },
+ "lt": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "proposed": "Sumažinti",
+   "reason": "aria for a button: infinitive like the other bar buttons (move/rotate), card: buttons in infinitive"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "proposed": "Padidinti",
+   "reason": "aria for a button: infinitive like the other bar buttons (move/rotate), card: buttons in infinitive"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "change",
+   "proposed": {
+    "one": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei vis tiek skirsite, vaikas ją gaus dar kartą.",
+    "few": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei vis tiek skirsite, vaikai ją gaus dar kartą.",
+    "many": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei vis tiek skirsite, vaikai ją gaus dar kartą.",
+    "other": "{names} jau turi šią užduotį. Pakeisti ją galite mygtuku „{button}“ užduoties puslapyje. Jei vis tiek skirsite, vaikai ją gaus dar kartą."
+   },
+   "reason": "\"išsiųsite\" (send) -> verb of the Assign button \"Skirti\" + \"vis tiek\""
+  }
+ },
+ "nb": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "ok"
+  },
+  "child_notebook.bigger": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok"
+  }
+ },
+ "sv": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "ok"
+  },
+  "child_notebook.bigger": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok"
+  }
+ },
+ "da": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "ok"
+  },
+  "child_notebook.bigger": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok"
+  }
+ },
+ "fi": {
+  "child_profile.notebook_title": {
+   "verdict": "ok"
+  },
+  "child_profile.notebook_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.title": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_sticker": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper": {
+   "verdict": "ok"
+  },
+  "child_notebook.add_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.notebook_full": {
+   "verdict": "ok"
+  },
+  "child_notebook.hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.empty_page": {
+   "verdict": "ok"
+  },
+  "child_notebook.sticker_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.page_region_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.pager_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.edit_aria": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_up": {
+   "verdict": "ok"
+  },
+  "child_notebook.move_down": {
+   "verdict": "ok"
+  },
+  "child_notebook.smaller": {
+   "verdict": "change",
+   "proposed": "Pienennä",
+   "reason": "standard imperative button verb (card: buttons in imperative); translative reads like a fragment"
+  },
+  "child_notebook.bigger": {
+   "verdict": "change",
+   "proposed": "Suurenna",
+   "reason": "standard imperative button verb (card: buttons in imperative); translative reads like a fragment"
+  },
+  "child_notebook.rotate_left": {
+   "verdict": "ok"
+  },
+  "child_notebook.rotate_right": {
+   "verdict": "ok"
+  },
+  "child_notebook.remove": {
+   "verdict": "ok"
+  },
+  "child_notebook.done": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_title": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.picker_empty": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_hint": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_pattern": {
+   "verdict": "ok"
+  },
+  "child_notebook.paper_color": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_lines": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_grid": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_dots": {
+   "verdict": "ok"
+  },
+  "child_notebook.pattern_plain": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_theme": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_cream": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_pink": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_mint": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_sky": {
+   "verdict": "ok"
+  },
+  "child_notebook.color_lilac": {
+   "verdict": "ok"
+  },
+  "parent_tasks_assign.already_has_note": {
+   "verdict": "ok"
+  }
+ }
+}

@@ -10,10 +10,16 @@
   }: { open?: boolean; title?: string; children: Snippet; onclose?: () => void } = $props();
 
   let dialog: HTMLDialogElement | undefined = $state();
+  /** When the sheet opened: a tap's late click on the backdrop right after does not close it. */
+  let openedAt = 0;
+  const LATE_CLICK_MS = 350;
 
   $effect(() => {
     if (!dialog) return;
-    if (open && !dialog.open) dialog.showModal();
+    if (open && !dialog.open) {
+      dialog.showModal();
+      openedAt = Date.now();
+    }
     if (!open && dialog.open) dialog.close();
   });
 
@@ -27,7 +33,7 @@
   bind:this={dialog}
   onclose={close}
   onclick={(e) => {
-    if (e.target === dialog) close();
+    if (e.target === dialog && Date.now() - openedAt > LATE_CLICK_MS) close();
   }}
 >
   <div class="sheet">

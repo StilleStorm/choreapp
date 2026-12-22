@@ -1,0 +1,2258 @@
+{
+ "it": {
+  "page_privacy.s2_row6_data": {
+   "text": "Missioni, segnalazioni di completamento, approvazioni, commenti del genitore, punti, figurine, premi e loro consegna, quaderno del bambino (posizione di figurine e timbri, disegni e scritte del bambino)",
+   "who": "public",
+   "where": "Privacy policy page, table of collected data: row 6, column 'data'",
+   "max": null
+  },
+  "page_privacy.s3_item5": {
+   "text": "Il genitore può permettere al bambino di condividere le pagine del quaderno (per impostazione predefinita l’opzione è disattivata). In questo caso l’immagine della pagina viene creata sul telefono del bambino ed è il bambino stesso a inviarla all’app che sceglie, ad esempio un’app di messaggi. L’immagine non contiene il nome del bambino né quello della famiglia, non passa dal nostro server e non la conserviamo.",
+   "who": "public",
+   "where": "Privacy policy page, section 3 (Children): list item",
+   "max": null
+  },
+  "parent_settings.notebook_share_label": {
+   "text": "Consenti di condividere le pagine del quaderno",
+   "who": "parent",
+   "where": "Child panel in Settings, label of an on/off checkbox; off by default, saved at once",
+   "max": 48
+  },
+  "parent_settings.notebook_share_hint": {
+   "text": "Nel quaderno comparirà il pulsante «Condividi». La pagina verrà salvata come immagine sul telefono del bambino, senza il suo nome né quello della famiglia, e arriverà all’app scelta dal bambino (ad esempio un’app di messaggi). Nulla passa dal nostro server.",
+   "who": "parent",
+   "where": "Child panel in Settings, grey text under the checkbox that lets the child share notebook pages",
+   "max": null
+  },
+  "child_notebook.modes_aria": {
+   "text": "Cosa vuoi fare nel quaderno?",
+   "who": "child",
+   "where": "aria-label of the mode switch above the notebook page (stickers, drawing, stamps, texts)",
+   "max": null
+  },
+  "child_notebook.mode_stickers": {
+   "text": "Figurine",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): sticking and moving stickers",
+   "max": 13
+  },
+  "child_notebook.mode_draw": {
+   "text": "Disegna",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): drawing with a finger (crayons, felt-tips, brush…)",
+   "max": 13
+  },
+  "child_notebook.mode_stamps": {
+   "text": "Timbri",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): putting little built-in pictures (stars, faces…) with a tap",
+   "max": 13
+  },
+  "child_notebook.mode_text": {
+   "text": "Scritte",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): writing a short text with the phone keyboard",
+   "max": 13
+  },
+  "child_notebook.undo": {
+   "text": "Annulla",
+   "who": "child",
+   "where": "aria-label of the arrow button in the notebook header: undoes the last change of the page",
+   "max": null
+  },
+  "child_notebook.redo": {
+   "text": "Ripeti",
+   "who": "child",
+   "where": "aria-label of the arrow button in the notebook header: redoes the undone change",
+   "max": null
+  },
+  "child_notebook.tools_title": {
+   "text": "Con cosa disegni?",
+   "who": "child",
+   "where": "Title of the sheet with drawing tools (tiles: pen, felt-tip…, then thickness)",
+   "max": 24
+  },
+  "child_notebook.tool_pen": {
+   "text": "Penna",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (thin, even line)",
+   "max": 14
+  },
+  "child_notebook.tool_felt": {
+   "text": "Pennarello",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (thick solid line, round tip)",
+   "max": 14
+  },
+  "child_notebook.tool_marker": {
+   "text": "Fluo",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (wide see-through line, like a highlighter)",
+   "max": 14
+  },
+  "child_notebook.tool_crayon": {
+   "text": "Pastello",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (grainy line, wax or coloured pencil crayon)",
+   "max": 14
+  },
+  "child_notebook.tool_brush": {
+   "text": "Pennello",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (line thicker when drawn slowly, thinner when fast)",
+   "max": 14
+  },
+  "child_notebook.tool_paint": {
+   "text": "Acquerelli",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (watercolours: soft, see-through, overlapping layers get darker)",
+   "max": 14
+  },
+  "child_notebook.tool_eraser": {
+   "text": "Gomma",
+   "who": "child",
+   "where": "Notebook, drawing mode: button under the page that turns on the eraser (a touched line disappears whole)",
+   "max": 14
+  },
+  "child_notebook.size_title": {
+   "text": "Spessore",
+   "who": "child",
+   "where": "Drawing tools sheet: heading over three dots of different sizes",
+   "max": 20
+  },
+  "child_notebook.size_thin": {
+   "text": "Sottile",
+   "who": "child",
+   "where": "aria-label of the smallest dot in the tools sheet (thin line)",
+   "max": null
+  },
+  "child_notebook.size_medium": {
+   "text": "Medio",
+   "who": "child",
+   "where": "aria-label of the middle dot in the tools sheet (medium line)",
+   "max": null
+  },
+  "child_notebook.size_thick": {
+   "text": "Spesso",
+   "who": "child",
+   "where": "aria-label of the biggest dot in the tools sheet (thick line)",
+   "max": null
+  },
+  "child_notebook.color": {
+   "text": "Colore",
+   "who": "child",
+   "where": "Notebook: button with a colour dot under the page (drawing, stamps, texts) and title of the sheet with 12 colours; also aria-label of the colour button on the bar of a selected stamp or text",
+   "max": 12
+  },
+  "child_notebook.ink_black": {
+   "text": "Nero",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet (the first colour on a light page)",
+   "max": null
+  },
+  "child_notebook.ink_white": {
+   "text": "Bianco",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet (the first colour on a dark page: draws white)",
+   "max": null
+  },
+  "child_notebook.ink_grey": {
+   "text": "Grigio",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_brown": {
+   "text": "Marrone",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_red": {
+   "text": "Rosso",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_orange": {
+   "text": "Arancione",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_yellow": {
+   "text": "Giallo",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_lime": {
+   "text": "Verde chiaro",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_green": {
+   "text": "Verde",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_sky": {
+   "text": "Azzurro",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_blue": {
+   "text": "Blu",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_purple": {
+   "text": "Viola",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_pink": {
+   "text": "Rosa",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.draw_full": {
+   "text": "In questa pagina non c’è più spazio per disegnare",
+   "who": "child",
+   "where": "Notebook, drawing mode: short notice in place of the tool button when the page holds the most lines it can",
+   "max": 50
+  },
+  "child_notebook.stamps_full": {
+   "text": "Questa pagina ha già tanti timbri",
+   "who": "child",
+   "where": "Notebook, stamps mode: short notice under the page (60 stamps on the page)",
+   "max": 50
+  },
+  "child_notebook.texts_full": {
+   "text": "Questa pagina ha già tante scritte",
+   "who": "child",
+   "where": "Notebook, text mode: short notice in place of the write button (20 texts on the page)",
+   "max": 50
+  },
+  "child_notebook.draw_hint": {
+   "text": "Disegna con il dito sulla pagina. Con i pulsanti cambi colore e strumento.",
+   "who": "child",
+   "where": "Notebook, drawing mode: grey text under the page",
+   "max": null
+  },
+  "child_notebook.eraser_hint": {
+   "text": "Tocca una linea e sparisce tutta.",
+   "who": "child",
+   "where": "Notebook, eraser on: grey text under the page",
+   "max": null
+  },
+  "child_notebook.stamps_hint": {
+   "text": "Tocca la pagina per mettere un timbro. Tocca un timbro per spostarlo.",
+   "who": "child",
+   "where": "Notebook, stamps mode: grey text under the page",
+   "max": null
+  },
+  "child_notebook.text_hint": {
+   "text": "Tocca la pagina e scrivi qualcosa con la tastiera.",
+   "who": "child",
+   "where": "Notebook, text mode: grey text under the page",
+   "max": null
+  },
+  "child_notebook.stamps_title": {
+   "text": "Timbri",
+   "who": "child",
+   "where": "Title of the stamps sheet (category tabs, grid of pictures)",
+   "max": 24
+  },
+  "child_notebook.stamps_picker_hint": {
+   "text": "I timbri non finiscono mai. Scegline uno e tocca la pagina.",
+   "who": "child",
+   "where": "Stamps sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.stamp_pick": {
+   "text": "Timbro",
+   "who": "child",
+   "where": "Notebook, stamps mode: button under the page showing the chosen stamp (opens the stamps sheet)",
+   "max": 12
+  },
+  "child_notebook.stamp_cat_faces": {
+   "text": "Faccine",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): faces",
+   "max": null
+  },
+  "child_notebook.stamp_cat_symbols": {
+   "text": "Simboli",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): symbols (star, heart, bolt…)",
+   "max": null
+  },
+  "child_notebook.stamp_cat_nature": {
+   "text": "Natura",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): nature",
+   "max": null
+  },
+  "child_notebook.stamp_cat_adventure": {
+   "text": "Avventura",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): adventure (rocket, treasure, crown…)",
+   "max": null
+  },
+  "child_notebook.stamp_cat_animals": {
+   "text": "Animali",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): animals",
+   "max": null
+  },
+  "child_notebook.stamp_cat_food": {
+   "text": "Cibo",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): food",
+   "max": null
+  },
+  "child_notebook.stamp_aria": {
+   "text": "Timbro: {name}",
+   "who": "child",
+   "where": "aria-label of a stamp on a notebook page (a tap in stamps mode selects it)",
+   "max": null
+  },
+  "child_notebook.text_title": {
+   "text": "Scritta",
+   "who": "child",
+   "where": "Title of the sheet with the text field (a short text for the page, up to 40 characters, 1–2 lines) and aria-label of that field",
+   "max": 24
+  },
+  "child_notebook.text_placeholder": {
+   "text": "Scrivi qualcosa…",
+   "who": "child",
+   "where": "Text sheet: placeholder in the empty text field",
+   "max": 30
+  },
+  "child_notebook.text_write": {
+   "text": "Scrivi",
+   "who": "child",
+   "where": "Notebook, text mode: main button under the page (opens the text field; the text goes to the middle of the page)",
+   "max": 14
+  },
+  "child_notebook.text_edit": {
+   "text": "Modifica la scritta",
+   "who": "child",
+   "where": "aria-label of the pencil button on the bar of a selected text (opens the field with that text)",
+   "max": null
+  },
+  "child_notebook.text_aria": {
+   "text": "Scritta: {text}",
+   "who": "child",
+   "where": "aria-label of a text on a notebook page (a tap in text mode selects it)",
+   "max": null
+  },
+  "child_notebook.edit_stamp_aria": {
+   "text": "Modifica il timbro",
+   "who": "child",
+   "where": "aria-label of the button bar under the page while a stamp is selected",
+   "max": null
+  },
+  "child_notebook.edit_text_aria": {
+   "text": "Modifica la scritta",
+   "who": "child",
+   "where": "aria-label of the button bar under the page while a text is selected",
+   "max": null
+  },
+  "child_notebook.delete": {
+   "text": "Elimina",
+   "who": "child",
+   "where": "aria-label of the trash button on the bar of a selected stamp or text (removes it from the page)",
+   "max": null
+  },
+  "child_notebook.pages_title": {
+   "text": "Pagine",
+   "who": "child",
+   "where": "Title of the sheet with numbers of all notebook pages (go to a page, new page, delete the page)",
+   "max": 24
+  },
+  "child_notebook.pages_aria": {
+   "text": "Tutte le pagine",
+   "who": "child",
+   "where": "aria-label of the page counter button under the notebook (opens the sheet with all pages)",
+   "max": null
+  },
+  "child_notebook.share": {
+   "text": "Condividi",
+   "who": "child",
+   "where": "Button with a share icon under the notebook page (when the notebook has one page); opens the system share sheet. Shown only when a parent allowed it",
+   "max": 16
+  },
+  "child_notebook.share_aria": {
+   "text": "Condividi questa pagina",
+   "who": "child",
+   "where": "aria-label of the share button under the notebook (an icon next to the page arrows, or the Share button)",
+   "max": null
+  },
+  "child_notebook.share_sheet_title": {
+   "text": "Condividi la pagina",
+   "who": "child",
+   "where": "Title of Android's system share sheet (the list of apps the child sends the notebook page picture to)",
+   "max": 30
+  },
+  "child_notebook.share_preparing": {
+   "text": "Sto preparando l’immagine…",
+   "who": "child",
+   "where": "Grey text under the notebook while the page is being turned into a picture after tapping Share (a moment, a spinning duck)",
+   "max": 40
+  },
+  "child_notebook.share_error": {
+   "text": "Non è stato possibile preparare l’immagine. Riprova.",
+   "who": "child",
+   "where": "Red text under the notebook for a few seconds when the page picture could not be made or sent",
+   "max": 70
+  },
+  "child_notebook.delete_page": {
+   "text": "Elimina questa pagina",
+   "who": "child",
+   "where": "Notebook pages sheet: red button that deletes the page the child is on",
+   "max": 30
+  },
+  "child_notebook.delete_page_confirm": {
+   "text": "Davvero? Tocca di nuovo",
+   "who": "child",
+   "where": "Notebook pages sheet: the same button after the first tap (a second tap deletes the page with everything on it)",
+   "max": 30
+  },
+  "child_notebook.stamp.face-happy": {
+   "text": "Sorriso",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-laugh": {
+   "text": "Risata",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-wow": {
+   "text": "Wow",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-cool": {
+   "text": "Occhiali da sole",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-tongue": {
+   "text": "Linguaccia",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-love": {
+   "text": "Faccina innamorata",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-wink": {
+   "text": "Occhiolino",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-surprised": {
+   "text": "Sorpresa",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-sleepy": {
+   "text": "Che sonno",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-hero": {
+   "text": "Supereroe",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.star": {
+   "text": "Stella",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.heart": {
+   "text": "Cuore",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.bolt": {
+   "text": "Fulmine",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.sparkle": {
+   "text": "Scintilla",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.fire": {
+   "text": "Fuoco",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.check": {
+   "text": "Spunta",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.exclaim": {
+   "text": "Punto esclamativo",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.note": {
+   "text": "Note musicali",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.confetti": {
+   "text": "Coriandoli",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.crown": {
+   "text": "Corona",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.trophy": {
+   "text": "Coppa",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.medal": {
+   "text": "Medaglia",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.thumbs-up": {
+   "text": "Pollice in su",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.sun": {
+   "text": "Sole",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.moon": {
+   "text": "Luna",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.cloud": {
+   "text": "Nuvola",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.rainbow": {
+   "text": "Arcobaleno",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.flower": {
+   "text": "Fiore",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.leaf": {
+   "text": "Foglia",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.tree": {
+   "text": "Albero",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.snowflake": {
+   "text": "Fiocco di neve",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.rocket": {
+   "text": "Razzo",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.planet": {
+   "text": "Pianeta",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.ufo": {
+   "text": "UFO",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.race-car": {
+   "text": "Auto da corsa",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.finish-flag": {
+   "text": "Bandiera a scacchi",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.soccer": {
+   "text": "Pallone da calcio",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.basketball": {
+   "text": "Pallone da basket",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.dino": {
+   "text": "Dinosauro",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.robot": {
+   "text": "Robot",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.dragon": {
+   "text": "Drago",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.shield": {
+   "text": "Scudo",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.treasure-map": {
+   "text": "Mappa del tesoro",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.gamepad": {
+   "text": "Controller",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.cat": {
+   "text": "Gatto",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.dog": {
+   "text": "Cane",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.paw": {
+   "text": "Zampetta",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.fox": {
+   "text": "Volpe",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.fish": {
+   "text": "Pesciolino",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.butterfly": {
+   "text": "Farfalla",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.pizza": {
+   "text": "Pizza",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.ice-cream": {
+   "text": "Gelato",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.cupcake": {
+   "text": "Cupcake",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.watermelon": {
+   "text": "Anguria",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  }
+ },
+ "pt": {
+  "page_privacy.s2_row6_data": {
+   "text": "Missões, avisos de missão cumprida, aprovações, comentários dos pais, pontos, stickers, recompensas e a sua entrega, caderno da criança (disposição dos stickers e carimbos, desenhos e textos escritos pela criança)",
+   "who": "public",
+   "where": "Privacy policy page, table of collected data: row 6, column 'data'",
+   "max": null
+  },
+  "page_privacy.s3_item5": {
+   "text": "Os pais podem permitir que a criança envie páginas do caderno (esta opção começa desativada). Nesse caso, a imagem da página é criada no telefone da criança e é a própria criança que a envia para o serviço que escolher, por exemplo, um serviço de mensagens. A imagem não contém o nome da criança nem o da família, não passa pelo nosso servidor e não a guardamos.",
+   "who": "public",
+   "where": "Privacy policy page, section 3 (Children): list item",
+   "max": null
+  },
+  "parent_settings.notebook_share_label": {
+   "text": "Permitir enviar páginas do caderno",
+   "who": "parent",
+   "where": "Child panel in Settings, label of an on/off checkbox; off by default, saved at once",
+   "max": 48
+  },
+  "parent_settings.notebook_share_hint": {
+   "text": "No caderno aparece o botão “Enviar”. A página fica guardada como imagem no telefone da criança, sem o nome da criança nem o da família, e segue para onde a criança escolher (por exemplo, um serviço de mensagens). Nada passa pelo nosso servidor.",
+   "who": "parent",
+   "where": "Child panel in Settings, grey text under the checkbox that lets the child share notebook pages",
+   "max": null
+  },
+  "child_notebook.modes_aria": {
+   "text": "O que fazer no caderno?",
+   "who": "child",
+   "where": "aria-label of the mode switch above the notebook page (stickers, drawing, stamps, texts)",
+   "max": null
+  },
+  "child_notebook.mode_stickers": {
+   "text": "Stickers",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): sticking and moving stickers",
+   "max": 13
+  },
+  "child_notebook.mode_draw": {
+   "text": "Desenhar",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): drawing with a finger (crayons, felt-tips, brush…)",
+   "max": 13
+  },
+  "child_notebook.mode_stamps": {
+   "text": "Carimbos",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): putting little built-in pictures (stars, faces…) with a tap",
+   "max": 13
+  },
+  "child_notebook.mode_text": {
+   "text": "Texto",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): writing a short text with the phone keyboard",
+   "max": 13
+  },
+  "child_notebook.undo": {
+   "text": "Desfazer",
+   "who": "child",
+   "where": "aria-label of the arrow button in the notebook header: undoes the last change of the page",
+   "max": null
+  },
+  "child_notebook.redo": {
+   "text": "Refazer",
+   "who": "child",
+   "where": "aria-label of the arrow button in the notebook header: redoes the undone change",
+   "max": null
+  },
+  "child_notebook.tools_title": {
+   "text": "Com que vamos desenhar?",
+   "who": "child",
+   "where": "Title of the sheet with drawing tools (tiles: pen, felt-tip…, then thickness)",
+   "max": 24
+  },
+  "child_notebook.tool_pen": {
+   "text": "Caneta",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (thin, even line)",
+   "max": 14
+  },
+  "child_notebook.tool_felt": {
+   "text": "Marcador",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (thick solid line, round tip)",
+   "max": 14
+  },
+  "child_notebook.tool_marker": {
+   "text": "Marca-texto",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (wide see-through line, like a highlighter)",
+   "max": 14
+  },
+  "child_notebook.tool_crayon": {
+   "text": "Giz de cera",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (grainy line, wax or coloured pencil crayon)",
+   "max": 14
+  },
+  "child_notebook.tool_brush": {
+   "text": "Pincel",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (line thicker when drawn slowly, thinner when fast)",
+   "max": 14
+  },
+  "child_notebook.tool_paint": {
+   "text": "Tintas",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (watercolours: soft, see-through, overlapping layers get darker)",
+   "max": 14
+  },
+  "child_notebook.tool_eraser": {
+   "text": "Borracha",
+   "who": "child",
+   "where": "Notebook, drawing mode: button under the page that turns on the eraser (a touched line disappears whole)",
+   "max": 14
+  },
+  "child_notebook.size_title": {
+   "text": "Espessura",
+   "who": "child",
+   "where": "Drawing tools sheet: heading over three dots of different sizes",
+   "max": 20
+  },
+  "child_notebook.size_thin": {
+   "text": "Fino",
+   "who": "child",
+   "where": "aria-label of the smallest dot in the tools sheet (thin line)",
+   "max": null
+  },
+  "child_notebook.size_medium": {
+   "text": "Médio",
+   "who": "child",
+   "where": "aria-label of the middle dot in the tools sheet (medium line)",
+   "max": null
+  },
+  "child_notebook.size_thick": {
+   "text": "Grosso",
+   "who": "child",
+   "where": "aria-label of the biggest dot in the tools sheet (thick line)",
+   "max": null
+  },
+  "child_notebook.color": {
+   "text": "Cor",
+   "who": "child",
+   "where": "Notebook: button with a colour dot under the page (drawing, stamps, texts) and title of the sheet with 12 colours; also aria-label of the colour button on the bar of a selected stamp or text",
+   "max": 12
+  },
+  "child_notebook.ink_black": {
+   "text": "Preto",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet (the first colour on a light page)",
+   "max": null
+  },
+  "child_notebook.ink_white": {
+   "text": "Branco",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet (the first colour on a dark page: draws white)",
+   "max": null
+  },
+  "child_notebook.ink_grey": {
+   "text": "Cinza",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_brown": {
+   "text": "Castanho",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_red": {
+   "text": "Vermelho",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_orange": {
+   "text": "Laranja",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_yellow": {
+   "text": "Amarelo",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_lime": {
+   "text": "Verde-claro",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_green": {
+   "text": "Verde",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_sky": {
+   "text": "Azul-claro",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_blue": {
+   "text": "Azul",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_purple": {
+   "text": "Roxo",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_pink": {
+   "text": "Rosa",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.draw_full": {
+   "text": "Não cabem mais desenhos nesta página",
+   "who": "child",
+   "where": "Notebook, drawing mode: short notice in place of the tool button when the page holds the most lines it can",
+   "max": 50
+  },
+  "child_notebook.stamps_full": {
+   "text": "Esta página já tem muitos carimbos",
+   "who": "child",
+   "where": "Notebook, stamps mode: short notice under the page (60 stamps on the page)",
+   "max": 50
+  },
+  "child_notebook.texts_full": {
+   "text": "Esta página já tem muitos textos",
+   "who": "child",
+   "where": "Notebook, text mode: short notice in place of the write button (20 texts on the page)",
+   "max": 50
+  },
+  "child_notebook.draw_hint": {
+   "text": "Para desenhar, basta passar o dedo na página. Os botões mudam a cor e a ferramenta.",
+   "who": "child",
+   "where": "Notebook, drawing mode: grey text under the page",
+   "max": null
+  },
+  "child_notebook.eraser_hint": {
+   "text": "Um toque numa linha e ela desaparece toda.",
+   "who": "child",
+   "where": "Notebook, eraser on: grey text under the page",
+   "max": null
+  },
+  "child_notebook.stamps_hint": {
+   "text": "Um toque na página põe um carimbo. Para mudar um carimbo de lugar, basta tocar nele.",
+   "who": "child",
+   "where": "Notebook, stamps mode: grey text under the page",
+   "max": null
+  },
+  "child_notebook.text_hint": {
+   "text": "Um toque na página e é só escrever com o teclado.",
+   "who": "child",
+   "where": "Notebook, text mode: grey text under the page",
+   "max": null
+  },
+  "child_notebook.stamps_title": {
+   "text": "Carimbos",
+   "who": "child",
+   "where": "Title of the stamps sheet (category tabs, grid of pictures)",
+   "max": 24
+  },
+  "child_notebook.stamps_picker_hint": {
+   "text": "Os carimbos nunca acabam. É só escolher um e tocar na página.",
+   "who": "child",
+   "where": "Stamps sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.stamp_pick": {
+   "text": "Carimbo",
+   "who": "child",
+   "where": "Notebook, stamps mode: button under the page showing the chosen stamp (opens the stamps sheet)",
+   "max": 12
+  },
+  "child_notebook.stamp_cat_faces": {
+   "text": "Carinhas",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): faces",
+   "max": null
+  },
+  "child_notebook.stamp_cat_symbols": {
+   "text": "Símbolos",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): symbols (star, heart, bolt…)",
+   "max": null
+  },
+  "child_notebook.stamp_cat_nature": {
+   "text": "Natureza",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): nature",
+   "max": null
+  },
+  "child_notebook.stamp_cat_adventure": {
+   "text": "Aventura",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): adventure (rocket, treasure, crown…)",
+   "max": null
+  },
+  "child_notebook.stamp_cat_animals": {
+   "text": "Animais",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): animals",
+   "max": null
+  },
+  "child_notebook.stamp_cat_food": {
+   "text": "Comida",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): food",
+   "max": null
+  },
+  "child_notebook.stamp_aria": {
+   "text": "Carimbo: {name}",
+   "who": "child",
+   "where": "aria-label of a stamp on a notebook page (a tap in stamps mode selects it)",
+   "max": null
+  },
+  "child_notebook.text_title": {
+   "text": "Texto",
+   "who": "child",
+   "where": "Title of the sheet with the text field (a short text for the page, up to 40 characters, 1–2 lines) and aria-label of that field",
+   "max": 24
+  },
+  "child_notebook.text_placeholder": {
+   "text": "Escrever algo…",
+   "who": "child",
+   "where": "Text sheet: placeholder in the empty text field",
+   "max": 30
+  },
+  "child_notebook.text_write": {
+   "text": "Escrever",
+   "who": "child",
+   "where": "Notebook, text mode: main button under the page (opens the text field; the text goes to the middle of the page)",
+   "max": 14
+  },
+  "child_notebook.text_edit": {
+   "text": "Editar texto",
+   "who": "child",
+   "where": "aria-label of the pencil button on the bar of a selected text (opens the field with that text)",
+   "max": null
+  },
+  "child_notebook.text_aria": {
+   "text": "Texto: {text}",
+   "who": "child",
+   "where": "aria-label of a text on a notebook page (a tap in text mode selects it)",
+   "max": null
+  },
+  "child_notebook.edit_stamp_aria": {
+   "text": "Ajustar carimbo",
+   "who": "child",
+   "where": "aria-label of the button bar under the page while a stamp is selected",
+   "max": null
+  },
+  "child_notebook.edit_text_aria": {
+   "text": "Ajustar texto",
+   "who": "child",
+   "where": "aria-label of the button bar under the page while a text is selected",
+   "max": null
+  },
+  "child_notebook.delete": {
+   "text": "Apagar",
+   "who": "child",
+   "where": "aria-label of the trash button on the bar of a selected stamp or text (removes it from the page)",
+   "max": null
+  },
+  "child_notebook.pages_title": {
+   "text": "Páginas",
+   "who": "child",
+   "where": "Title of the sheet with numbers of all notebook pages (go to a page, new page, delete the page)",
+   "max": 24
+  },
+  "child_notebook.pages_aria": {
+   "text": "Todas as páginas",
+   "who": "child",
+   "where": "aria-label of the page counter button under the notebook (opens the sheet with all pages)",
+   "max": null
+  },
+  "child_notebook.share": {
+   "text": "Enviar",
+   "who": "child",
+   "where": "Button with a share icon under the notebook page (when the notebook has one page); opens the system share sheet. Shown only when a parent allowed it",
+   "max": 16
+  },
+  "child_notebook.share_aria": {
+   "text": "Enviar esta página",
+   "who": "child",
+   "where": "aria-label of the share button under the notebook (an icon next to the page arrows, or the Share button)",
+   "max": null
+  },
+  "child_notebook.share_sheet_title": {
+   "text": "Enviar a página",
+   "who": "child",
+   "where": "Title of Android's system share sheet (the list of apps the child sends the notebook page picture to)",
+   "max": 30
+  },
+  "child_notebook.share_preparing": {
+   "text": "A imagem está quase pronta…",
+   "who": "child",
+   "where": "Grey text under the notebook while the page is being turned into a picture after tapping Share (a moment, a spinning duck)",
+   "max": 40
+  },
+  "child_notebook.share_error": {
+   "text": "Não foi possível preparar a imagem. Vamos tentar outra vez?",
+   "who": "child",
+   "where": "Red text under the notebook for a few seconds when the page picture could not be made or sent",
+   "max": 70
+  },
+  "child_notebook.delete_page": {
+   "text": "Apagar esta página",
+   "who": "child",
+   "where": "Notebook pages sheet: red button that deletes the page the child is on",
+   "max": 30
+  },
+  "child_notebook.delete_page_confirm": {
+   "text": "Apagar mesmo? Mais um toque",
+   "who": "child",
+   "where": "Notebook pages sheet: the same button after the first tap (a second tap deletes the page with everything on it)",
+   "max": 30
+  },
+  "child_notebook.stamp.face-happy": {
+   "text": "Sorriso",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-laugh": {
+   "text": "Gargalhada",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-wow": {
+   "text": "Uau",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-cool": {
+   "text": "Óculos escuros",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-tongue": {
+   "text": "Língua de fora",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-love": {
+   "text": "Carinha apaixonada",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-wink": {
+   "text": "Piscar de olho",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-surprised": {
+   "text": "Surpresa",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-sleepy": {
+   "text": "Com sono",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-hero": {
+   "text": "Super-herói",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.star": {
+   "text": "Estrela",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.heart": {
+   "text": "Coração",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.bolt": {
+   "text": "Raio",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.sparkle": {
+   "text": "Brilho",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.fire": {
+   "text": "Fogo",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.check": {
+   "text": "Certo",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.exclaim": {
+   "text": "Ponto de exclamação",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.note": {
+   "text": "Notas musicais",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.confetti": {
+   "text": "Confetes",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.crown": {
+   "text": "Coroa",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.trophy": {
+   "text": "Troféu",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.medal": {
+   "text": "Medalha",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.thumbs-up": {
+   "text": "Polegar para cima",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.sun": {
+   "text": "Sol",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.moon": {
+   "text": "Lua",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.cloud": {
+   "text": "Nuvem",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.rainbow": {
+   "text": "Arco-íris",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.flower": {
+   "text": "Flor",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.leaf": {
+   "text": "Folha",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.tree": {
+   "text": "Árvore",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.snowflake": {
+   "text": "Floco de neve",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.rocket": {
+   "text": "Foguete",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.planet": {
+   "text": "Planeta",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.ufo": {
+   "text": "Disco voador",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.race-car": {
+   "text": "Carro de corrida",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.finish-flag": {
+   "text": "Bandeira de chegada",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.soccer": {
+   "text": "Bola de futebol",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.basketball": {
+   "text": "Bola de basquetebol",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.dino": {
+   "text": "Dinossauro",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.robot": {
+   "text": "Robô",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.dragon": {
+   "text": "Dragão",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.shield": {
+   "text": "Escudo",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.treasure-map": {
+   "text": "Mapa do tesouro",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.gamepad": {
+   "text": "Joystick",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.cat": {
+   "text": "Gato",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.dog": {
+   "text": "Cão",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.paw": {
+   "text": "Patinha",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.fox": {
+   "text": "Raposa",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.fish": {
+   "text": "Peixinho",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.butterfly": {
+   "text": "Borboleta",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.pizza": {
+   "text": "Pizza",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.ice-cream": {
+   "text": "Gelato",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.cupcake": {
+   "text": "Cupcake",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.watermelon": {
+   "text": "Melancia",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  }
+ },
+ "nl": {
+  "page_privacy.s2_row6_data": {
+   "text": "Missies, meldingen dat ze gelukt zijn, goedkeuringen, opmerkingen van ouders, punten, stickers, beloningen en het ontvangen ervan, het plakboek van het kind (plaats van stickers en stempels, tekeningen en teksten die het kind heeft getypt)",
+   "who": "public",
+   "where": "Privacy policy page, table of collected data: row 6, column 'data'",
+   "max": null
+  },
+  "page_privacy.s3_item5": {
+   "text": "Een ouder kan het kind toestaan om bladzijden uit het plakboek te delen (standaard staat dit uit). De afbeelding van de bladzijde wordt dan op de telefoon van het kind gemaakt en het kind stuurt die zelf naar een app naar keuze, bijvoorbeeld een berichtenapp. De afbeelding bevat geen naam van het kind of het gezin, gaat niet via onze server en wordt niet door ons bewaard.",
+   "who": "public",
+   "where": "Privacy policy page, section 3 (Children): list item",
+   "max": null
+  },
+  "parent_settings.notebook_share_label": {
+   "text": "Je kind mag bladzijden uit het plakboek delen",
+   "who": "parent",
+   "where": "Child panel in Settings, label of an on/off checkbox; off by default, saved at once",
+   "max": 48
+  },
+  "parent_settings.notebook_share_hint": {
+   "text": "Je kind ziet in het plakboek de knop “Delen”. De bladzijde wordt als afbeelding op de telefoon van je kind opgeslagen, zonder de naam van je kind of je gezin, en gaat naar de app die je kind kiest (bijvoorbeeld een berichtenapp). Niets gaat via onze server.",
+   "who": "parent",
+   "where": "Child panel in Settings, grey text under the checkbox that lets the child share notebook pages",
+   "max": null
+  },
+  "child_notebook.modes_aria": {
+   "text": "Wat wil je doen in je plakboek?",
+   "who": "child",
+   "where": "aria-label of the mode switch above the notebook page (stickers, drawing, stamps, texts)",
+   "max": null
+  },
+  "child_notebook.mode_stickers": {
+   "text": "Stickers",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): sticking and moving stickers",
+   "max": 13
+  },
+  "child_notebook.mode_draw": {
+   "text": "Tekenen",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): drawing with a finger (crayons, felt-tips, brush…)",
+   "max": 13
+  },
+  "child_notebook.mode_stamps": {
+   "text": "Stempels",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): putting little built-in pictures (stars, faces…) with a tap",
+   "max": 13
+  },
+  "child_notebook.mode_text": {
+   "text": "Tekst",
+   "who": "child",
+   "where": "Notebook screen, mode switch above the page (icon over a short caption, 4 buttons in a row): writing a short text with the phone keyboard",
+   "max": 13
+  },
+  "child_notebook.undo": {
+   "text": "Ongedaan maken",
+   "who": "child",
+   "where": "aria-label of the arrow button in the notebook header: undoes the last change of the page",
+   "max": null
+  },
+  "child_notebook.redo": {
+   "text": "Opnieuw doen",
+   "who": "child",
+   "where": "aria-label of the arrow button in the notebook header: redoes the undone change",
+   "max": null
+  },
+  "child_notebook.tools_title": {
+   "text": "Waarmee teken je?",
+   "who": "child",
+   "where": "Title of the sheet with drawing tools (tiles: pen, felt-tip…, then thickness)",
+   "max": 24
+  },
+  "child_notebook.tool_pen": {
+   "text": "Pen",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (thin, even line)",
+   "max": 14
+  },
+  "child_notebook.tool_felt": {
+   "text": "Viltstift",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (thick solid line, round tip)",
+   "max": 14
+  },
+  "child_notebook.tool_marker": {
+   "text": "Markeerstift",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (wide see-through line, like a highlighter)",
+   "max": 14
+  },
+  "child_notebook.tool_crayon": {
+   "text": "Waskrijt",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (grainy line, wax or coloured pencil crayon)",
+   "max": 14
+  },
+  "child_notebook.tool_brush": {
+   "text": "Penseel",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (line thicker when drawn slowly, thinner when fast)",
+   "max": 14
+  },
+  "child_notebook.tool_paint": {
+   "text": "Waterverf",
+   "who": "child",
+   "where": "Notebook, drawing mode: tool name on the button under the page and on a tile in the tools sheet (watercolours: soft, see-through, overlapping layers get darker)",
+   "max": 14
+  },
+  "child_notebook.tool_eraser": {
+   "text": "Gum",
+   "who": "child",
+   "where": "Notebook, drawing mode: button under the page that turns on the eraser (a touched line disappears whole)",
+   "max": 14
+  },
+  "child_notebook.size_title": {
+   "text": "Dikte",
+   "who": "child",
+   "where": "Drawing tools sheet: heading over three dots of different sizes",
+   "max": 20
+  },
+  "child_notebook.size_thin": {
+   "text": "Dun",
+   "who": "child",
+   "where": "aria-label of the smallest dot in the tools sheet (thin line)",
+   "max": null
+  },
+  "child_notebook.size_medium": {
+   "text": "Middel",
+   "who": "child",
+   "where": "aria-label of the middle dot in the tools sheet (medium line)",
+   "max": null
+  },
+  "child_notebook.size_thick": {
+   "text": "Dik",
+   "who": "child",
+   "where": "aria-label of the biggest dot in the tools sheet (thick line)",
+   "max": null
+  },
+  "child_notebook.color": {
+   "text": "Kleur",
+   "who": "child",
+   "where": "Notebook: button with a colour dot under the page (drawing, stamps, texts) and title of the sheet with 12 colours; also aria-label of the colour button on the bar of a selected stamp or text",
+   "max": 12
+  },
+  "child_notebook.ink_black": {
+   "text": "Zwart",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet (the first colour on a light page)",
+   "max": null
+  },
+  "child_notebook.ink_white": {
+   "text": "Wit",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet (the first colour on a dark page: draws white)",
+   "max": null
+  },
+  "child_notebook.ink_grey": {
+   "text": "Grijs",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_brown": {
+   "text": "Bruin",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_red": {
+   "text": "Rood",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_orange": {
+   "text": "Oranje",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_yellow": {
+   "text": "Geel",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_lime": {
+   "text": "Lichtgroen",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_green": {
+   "text": "Groen",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_sky": {
+   "text": "Lichtblauw",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_blue": {
+   "text": "Blauw",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_purple": {
+   "text": "Paars",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.ink_pink": {
+   "text": "Roze",
+   "who": "child",
+   "where": "aria-label of a colour dot in the notebook colour sheet",
+   "max": null
+  },
+  "child_notebook.draw_full": {
+   "text": "Er passen geen tekeningen meer op deze bladzijde",
+   "who": "child",
+   "where": "Notebook, drawing mode: short notice in place of the tool button when the page holds the most lines it can",
+   "max": 50
+  },
+  "child_notebook.stamps_full": {
+   "text": "Er staan al veel stempels op deze bladzijde",
+   "who": "child",
+   "where": "Notebook, stamps mode: short notice under the page (60 stamps on the page)",
+   "max": 50
+  },
+  "child_notebook.texts_full": {
+   "text": "Er staan al veel teksten op deze bladzijde",
+   "who": "child",
+   "where": "Notebook, text mode: short notice in place of the write button (20 texts on the page)",
+   "max": 50
+  },
+  "child_notebook.draw_hint": {
+   "text": "Teken met je vinger op de bladzijde. Met de knoppen kies je een kleur en waarmee je tekent.",
+   "who": "child",
+   "where": "Notebook, drawing mode: grey text under the page",
+   "max": null
+  },
+  "child_notebook.eraser_hint": {
+   "text": "Tik op een lijn en de hele lijn verdwijnt.",
+   "who": "child",
+   "where": "Notebook, eraser on: grey text under the page",
+   "max": null
+  },
+  "child_notebook.stamps_hint": {
+   "text": "Tik op de bladzijde om een stempel te zetten. Tik op een stempel om hem te verschuiven.",
+   "who": "child",
+   "where": "Notebook, stamps mode: grey text under the page",
+   "max": null
+  },
+  "child_notebook.text_hint": {
+   "text": "Tik op de bladzijde en typ iets.",
+   "who": "child",
+   "where": "Notebook, text mode: grey text under the page",
+   "max": null
+  },
+  "child_notebook.stamps_title": {
+   "text": "Stempels",
+   "who": "child",
+   "where": "Title of the stamps sheet (category tabs, grid of pictures)",
+   "max": 24
+  },
+  "child_notebook.stamps_picker_hint": {
+   "text": "De stempels raken nooit op. Kies er een en tik op de bladzijde.",
+   "who": "child",
+   "where": "Stamps sheet, grey text under the title",
+   "max": null
+  },
+  "child_notebook.stamp_pick": {
+   "text": "Stempel",
+   "who": "child",
+   "where": "Notebook, stamps mode: button under the page showing the chosen stamp (opens the stamps sheet)",
+   "max": 12
+  },
+  "child_notebook.stamp_cat_faces": {
+   "text": "Gezichtjes",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): faces",
+   "max": null
+  },
+  "child_notebook.stamp_cat_symbols": {
+   "text": "Symbolen",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): symbols (star, heart, bolt…)",
+   "max": null
+  },
+  "child_notebook.stamp_cat_nature": {
+   "text": "Natuur",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): nature",
+   "max": null
+  },
+  "child_notebook.stamp_cat_adventure": {
+   "text": "Avontuur",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): adventure (rocket, treasure, crown…)",
+   "max": null
+  },
+  "child_notebook.stamp_cat_animals": {
+   "text": "Dieren",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): animals",
+   "max": null
+  },
+  "child_notebook.stamp_cat_food": {
+   "text": "Eten",
+   "who": "child",
+   "where": "aria-label of a category tab in the stamps sheet (the tab shows its first stamp): food",
+   "max": null
+  },
+  "child_notebook.stamp_aria": {
+   "text": "Stempel: {name}",
+   "who": "child",
+   "where": "aria-label of a stamp on a notebook page (a tap in stamps mode selects it)",
+   "max": null
+  },
+  "child_notebook.text_title": {
+   "text": "Tekst",
+   "who": "child",
+   "where": "Title of the sheet with the text field (a short text for the page, up to 40 characters, 1–2 lines) and aria-label of that field",
+   "max": 24
+  },
+  "child_notebook.text_placeholder": {
+   "text": "Schrijf iets…",
+   "who": "child",
+   "where": "Text sheet: placeholder in the empty text field",
+   "max": 30
+  },
+  "child_notebook.text_write": {
+   "text": "Schrijven",
+   "who": "child",
+   "where": "Notebook, text mode: main button under the page (opens the text field; the text goes to the middle of the page)",
+   "max": 14
+  },
+  "child_notebook.text_edit": {
+   "text": "Tekst aanpassen",
+   "who": "child",
+   "where": "aria-label of the pencil button on the bar of a selected text (opens the field with that text)",
+   "max": null
+  },
+  "child_notebook.text_aria": {
+   "text": "Tekst: {text}",
+   "who": "child",
+   "where": "aria-label of a text on a notebook page (a tap in text mode selects it)",
+   "max": null
+  },
+  "child_notebook.edit_stamp_aria": {
+   "text": "Stempel aanpassen",
+   "who": "child",
+   "where": "aria-label of the button bar under the page while a stamp is selected",
+   "max": null
+  },
+  "child_notebook.edit_text_aria": {
+   "text": "Tekst aanpassen",
+   "who": "child",
+   "where": "aria-label of the button bar under the page while a text is selected",
+   "max": null
+  },
+  "child_notebook.delete": {
+   "text": "Verwijderen",
+   "who": "child",
+   "where": "aria-label of the trash button on the bar of a selected stamp or text (removes it from the page)",
+   "max": null
+  },
+  "child_notebook.pages_title": {
+   "text": "Bladzijden",
+   "who": "child",
+   "where": "Title of the sheet with numbers of all notebook pages (go to a page, new page, delete the page)",
+   "max": 24
+  },
+  "child_notebook.pages_aria": {
+   "text": "Alle bladzijden",
+   "who": "child",
+   "where": "aria-label of the page counter button under the notebook (opens the sheet with all pages)",
+   "max": null
+  },
+  "child_notebook.share": {
+   "text": "Delen",
+   "who": "child",
+   "where": "Button with a share icon under the notebook page (when the notebook has one page); opens the system share sheet. Shown only when a parent allowed it",
+   "max": 16
+  },
+  "child_notebook.share_aria": {
+   "text": "Deze bladzijde delen",
+   "who": "child",
+   "where": "aria-label of the share button under the notebook (an icon next to the page arrows, or the Share button)",
+   "max": null
+  },
+  "child_notebook.share_sheet_title": {
+   "text": "Bladzijde delen",
+   "who": "child",
+   "where": "Title of Android's system share sheet (the list of apps the child sends the notebook page picture to)",
+   "max": 30
+  },
+  "child_notebook.share_preparing": {
+   "text": "Afbeelding wordt gemaakt…",
+   "who": "child",
+   "where": "Grey text under the notebook while the page is being turned into a picture after tapping Share (a moment, a spinning duck)",
+   "max": 40
+  },
+  "child_notebook.share_error": {
+   "text": "De afbeelding kon niet worden gemaakt. Probeer het nog eens.",
+   "who": "child",
+   "where": "Red text under the notebook for a few seconds when the page picture could not be made or sent",
+   "max": 70
+  },
+  "child_notebook.delete_page": {
+   "text": "Deze bladzijde verwijderen",
+   "who": "child",
+   "where": "Notebook pages sheet: red button that deletes the page the child is on",
+   "max": 30
+  },
+  "child_notebook.delete_page_confirm": {
+   "text": "Zeker weten? Tik nog een keer",
+   "who": "child",
+   "where": "Notebook pages sheet: the same button after the first tap (a second tap deletes the page with everything on it)",
+   "max": 30
+  },
+  "child_notebook.stamp.face-happy": {
+   "text": "Glimlach",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-laugh": {
+   "text": "Lachen",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-wow": {
+   "text": "Wauw",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-cool": {
+   "text": "Stoer",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-tongue": {
+   "text": "Tong uitsteken",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-love": {
+   "text": "Verliefd",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-wink": {
+   "text": "Knipoog",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-surprised": {
+   "text": "Verbaasd",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-sleepy": {
+   "text": "Slaperig",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.face-hero": {
+   "text": "Superheld",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.star": {
+   "text": "Ster",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.heart": {
+   "text": "Hart",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.bolt": {
+   "text": "Bliksem",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.sparkle": {
+   "text": "Glitter",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.fire": {
+   "text": "Vuur",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.check": {
+   "text": "Vinkje",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.exclaim": {
+   "text": "Uitroepteken",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.note": {
+   "text": "Muzieknoten",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.confetti": {
+   "text": "Confetti",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.crown": {
+   "text": "Kroon",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.trophy": {
+   "text": "Beker",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.medal": {
+   "text": "Medaille",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.thumbs-up": {
+   "text": "Duim omhoog",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.sun": {
+   "text": "Zon",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.moon": {
+   "text": "Maan",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.cloud": {
+   "text": "Wolk",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.rainbow": {
+   "text": "Regenboog",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.flower": {
+   "text": "Bloem",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.leaf": {
+   "text": "Blad",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.tree": {
+   "text": "Boom",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.snowflake": {
+   "text": "Sneeuwvlok",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.rocket": {
+   "text": "Raket",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.planet": {
+   "text": "Planeet",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.ufo": {
+   "text": "Ufo",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.race-car": {
+   "text": "Raceauto",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.finish-flag": {
+   "text": "Finishvlag",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.soccer": {
+   "text": "Voetbal",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.basketball": {
+   "text": "Basketbal",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.dino": {
+   "text": "Dinosaurus",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.robot": {
+   "text": "Robot",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.dragon": {
+   "text": "Draak",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.shield": {
+   "text": "Schild",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.treasure-map": {
+   "text": "Schatkaart",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.gamepad": {
+   "text": "Controller",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.cat": {
+   "text": "Kat",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.dog": {
+   "text": "Hond",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.paw": {
+   "text": "Pootje",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.fox": {
+   "text": "Vos",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.fish": {
+   "text": "Vis",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.butterfly": {
+   "text": "Vlinder",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.pizza": {
+   "text": "Pizza",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.ice-cream": {
+   "text": "IJsje",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.cupcake": {
+   "text": "Cupcake",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  },
+  "child_notebook.stamp.watermelon": {
+   "text": "Watermeloen",
+   "who": "child",
+   "where": "Notebook › stamps sheet: stamp name for screen readers (image aria-label)",
+   "max": 24
+  }
+ }
+}
