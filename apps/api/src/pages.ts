@@ -13,7 +13,7 @@ import { translator, type PlainKey, type Translator } from './lib/i18n.js';
 const CONTACT = 'hello@stillestormstudio.com';
 const CONTROLLER = 'Stille Storm Studio';
 /** Day of the last change to the policy (UTC noon, so every zone prints the same date). */
-const UPDATED = Date.UTC(2026, 10, 25, 12);
+const UPDATED = Date.UTC(2026, 11, 22, 12);
 
 type PageId = 'privacy' | 'delete-account';
 
@@ -94,7 +94,7 @@ ${rows}
 
 <h2>${t('page_privacy.s3_heading')}</h2>
 <ul>
-${items(t, ['page_privacy.s3_item1', 'page_privacy.s3_item2', 'page_privacy.s3_item3', 'page_privacy.s3_item4'])}
+${items(t, ['page_privacy.s3_item1', 'page_privacy.s3_item2', 'page_privacy.s3_item3', 'page_privacy.s3_item4', 'page_privacy.s3_item5'])}
 </ul>
 
 <h2>${t('page_privacy.s4_heading')}</h2>

@@ -783,6 +783,14 @@
   "file": "apps/api/src/pages.ts:78",
   "note": "Ścieżka w aplikacji (Ustawienia → …) – użyć przetłumaczonych nazw ekranów."
  },
+ "page_privacy.s3_item5": {
+  "pl": "Rodzic może pozwolić dziecku udostępniać strony notesika (domyślnie jest to wyłączone). Wtedy obrazek strony powstaje na telefonie dziecka i dziecko samo wysyła go do wybranej aplikacji, np. komunikatora. Obrazek nie zawiera nazwy dziecka ani rodziny, nie przechodzi przez nasz serwer i go nie przechowujemy.",
+  "who": "public",
+  "where": "Strona /privacy (Polityka prywatności), sekcja 3 „Dzieci” – punkt listy",
+  "where_en": "Privacy policy page, section 3 (Children): list item",
+  "file": "apps/api/src/pages.ts",
+  "note": "Nowe w 1.0.30. „Notesik” = termin glosariusza `notebook` (w polityce użyć tej samej nazwy co w aplikacji). Co dzieje się z obrazkiem w wybranej aplikacji, zależy od tej aplikacji – nie obiecywać nic więcej."
+ },
  "page_privacy.s4_heading": {
   "pl": "4. Podstawa prawna (RODO)",
   "who": "public",

@@ -240,7 +240,7 @@ describe('public pages: language', () => {
     const de = await get('/privacy?lang=de');
     expect(de.html).toContain('<html lang="de">');
     expect(de.html).toContain('Datenschutzerklärung');
-    expect(de.html).toContain('25. November 2026');
+    expect(de.html).toContain('22. Dezember 2026');
     expect(de.html).toContain('hello@stillestormstudio.com');
     expect(de.html).not.toMatch(/\{\w+\}/);
     // Links to the other page keep the language; the switcher offers every language.

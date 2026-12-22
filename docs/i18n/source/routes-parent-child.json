@@ -1495,6 +1495,23 @@
   "where_en": "Panel of another adult (no permissions), grey text",
   "file": "apps/mobile/src/routes/parent/settings/+page.svelte:569"
  },
+ "parent_settings.notebook_share_label": {
+  "pl": "Pozwól udostępniać strony notesika",
+  "who": "parent",
+  "where": "Panel dziecka w Ustawieniach, etykieta pola wyboru (włącz/wyłącz); domyślnie wyłączone, zmiana zapisuje się od razu",
+  "where_en": "Child panel in Settings, label of an on/off checkbox; off by default, saved at once",
+  "max": 48,
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte",
+  "note": "Rodzic pozwala dziecku (nie: prosi dziecko). „Notesik” = termin glosariusza `notebook`."
+ },
+ "parent_settings.notebook_share_hint": {
+  "pl": "Dziecko zobaczy w notesiku przycisk „Udostępnij”. Strona zapisze się na jego telefonie jako obrazek, bez imienia dziecka i nazwy rodziny, i trafi do aplikacji, którą dziecko wybierze (np. komunikatora). Nic nie przechodzi przez nasz serwer.",
+  "who": "parent",
+  "where": "Panel dziecka w Ustawieniach, szary tekst pod polem wyboru „Pozwól udostępniać strony notesika”",
+  "where_en": "Child panel in Settings, grey text under the checkbox that lets the child share notebook pages",
+  "file": "apps/mobile/src/routes/parent/settings/+page.svelte",
+  "note": "Obietnica prywatności: obrazek powstaje na telefonie dziecka, wysyła go system Androida, serwer go nie widzi. Nie obiecywać więcej. „Udostępnij” = ten sam wyraz co przycisk child_notebook.share."
+ },
  "parent_settings.add_device_button": {
   "pl": "Dodaj kolejne urządzenie",
   "who": "parent",
@@ -4866,6 +4883,46 @@
   "who": "child",
   "where": "aria-label przycisku „Strona 2 z 5” pod notesikiem (otwiera arkusz ze wszystkimi stronami)",
   "where_en": "aria-label of the page counter button under the notebook (opens the sheet with all pages)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.share": {
+  "pl": "Udostępnij",
+  "who": "child",
+  "where": "Przycisk z ikoną udostępniania pod stroną notesika (gdy notesik ma jedną stronę); otwiera systemowy arkusz udostępniania. Widoczny tylko, gdy rodzic pozwolił",
+  "where_en": "Button with a share icon under the notebook page (when the notebook has one page); opens the system share sheet. Shown only when a parent allowed it",
+  "max": 16,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.share_aria": {
+  "pl": "Udostępnij tę stronę",
+  "who": "child",
+  "where": "aria-label przycisku udostępniania pod notesikiem (ikona obok strzałek stron albo przycisk „Udostępnij”)",
+  "where_en": "aria-label of the share button under the notebook (an icon next to the page arrows, or the Share button)",
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte",
+  "note": "Musi zawierać wyraz z przycisku child_notebook.share (czytnik ekranu)."
+ },
+ "child_notebook.share_sheet_title": {
+  "pl": "Udostępnij stronę",
+  "who": "child",
+  "where": "Tytuł systemowego arkusza udostępniania Androida (lista aplikacji, do których dziecko wysyła obrazek strony notesika)",
+  "where_en": "Title of Android's system share sheet (the list of apps the child sends the notebook page picture to)",
+  "max": 30,
+  "file": "apps/mobile/src/lib/notebookShare.ts; apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.share_preparing": {
+  "pl": "Przygotowuję obrazek…",
+  "who": "child",
+  "where": "Szary tekst pod notesikiem, gdy po dotknięciu „Udostępnij” strona zamienia się w obrazek (chwilę, kręci się kaczka)",
+  "where_en": "Grey text under the notebook while the page is being turned into a picture after tapping Share (a moment, a spinning duck)",
+  "max": 40,
+  "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
+ },
+ "child_notebook.share_error": {
+  "pl": "Nie udało się przygotować obrazka. Spróbuj jeszcze raz.",
+  "who": "child",
+  "where": "Czerwony tekst pod notesikiem przez kilka sekund, gdy obrazka strony nie udało się zrobić albo wysłać",
+  "where_en": "Red text under the notebook for a few seconds when the page picture could not be made or sent",
+  "max": 70,
   "file": "apps/mobile/src/routes/child/notebook/+page.svelte"
  },
  "child_notebook.delete_page": {

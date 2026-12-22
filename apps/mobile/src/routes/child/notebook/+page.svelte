@@ -7,6 +7,8 @@
    * page's paper. Modes keep the fingers apart: in each mode only its own
    * things move. Undo / redo cover every change of the page while it is open.
    * Edits are kept on the phone and saved page by page (lib/notebook.svelte.ts).
+   * When an adult allows it, the child can share a page as a picture made on
+   * the phone (lib/notebookShare.ts); otherwise there is no share button.
    */
   import {
     NOTEBOOK,
@@ -45,6 +47,8 @@
   import { NOTEBOOK_STAMPS, type NotebookStamp } from '#lib/notebook-stamps/index.js';
   import { notebook } from '#lib/notebook.svelte.js';
   import { DRAW_TOOLS, PALETTE, colorKey, colorOf, type DrawTool } from '#lib/notebookDraw.js';
+  import { lookOf, sharePage } from '#lib/notebookShare.js';
+  import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
 
   let collection = $state<CollectionDto | null>(null);
@@ -269,6 +273,37 @@
     }
   }
 
+  // --- sharing (only when an adult allowed it) ---------------------------------------
+  /**
+   * No button and no "ask a parent" note when it is off: the adult decides in
+   * Settings, and the child is not invited to nag about it.
+   */
+  const canShare = $derived(session.me?.notebookShare === true);
+  let pageView = $state<{ element: () => HTMLElement | null } | null>(null);
+  let sharing = $state(false);
+  let shareError = $state('');
+  let shareErrorTimer: ReturnType<typeof setTimeout> | undefined;
+  /** The page as a picture (made on the phone, off the finger's path) to the system share sheet. */
+  async function share() {
+    const el = pageView?.element();
+    if (sharing || !el) return;
+    const shown = page;
+    sharing = true;
+    shareError = '';
+    clearTimeout(shareErrorTimer);
+    try {
+      // Let "preparing" and the spinner paint before the drawing starts.
+      await new Promise<void>((resolve) => requestAnimationFrame(() => setTimeout(resolve, 0)));
+      await sharePage(shown, lookOf(el, dark, t('app.name')), items, stampsById, t('child_notebook.share_sheet_title'));
+    } catch {
+      shareError = t('child_notebook.share_error');
+      shareErrorTimer = setTimeout(() => (shareError = ''), 6000);
+    } finally {
+      sharing = false;
+    }
+  }
+  onDestroy(() => clearTimeout(shareErrorTimer));
+
   // --- pages sheet ----------------------------------------------------------------
   let pagesOpen = $state(false);
   let confirmDelete = $state(false);
@@ -333,6 +368,7 @@
       {#key cur}
         <div class="nb-turn" class:from-right={turnDir > 0} class:from-left={turnDir < 0}>
           <NotebookPage
+            bind:this={pageView}
             {page}
             pageNo={cur}
             {items}
@@ -454,9 +490,24 @@
         <button class="icon-btn" aria-label={t('child_album.next_page_aria')} disabled={cur === pages.length - 1} onclick={() => go(cur + 1)}>
           <Icon name="chevron" />
         </button>
+        {#if canShare}
+          <button type="button" class="icon-btn share" aria-label={t('child_notebook.share_aria')} use:pending={sharing} onclick={share}>
+            <Icon name="share" />
+          </button>
+        {/if}
       </nav>
+    {:else if canShare}
+      <!-- One page: no pager, the share button alone (the row the pager would take). -->
+      <div class="pager solo">
+        <button type="button" class="btn ghost small share-solo" aria-label={t('child_notebook.share_aria')} use:pending={sharing} onclick={share}>
+          <Icon name="share" size={18} />
+          <span class="one-line">{t('child_notebook.share')}</span>
+        </button>
+      </div>
     {/if}
-    <p class="muted small hint">{hint}</p>
+    <p class="muted small hint" class:share-error={!!shareError && !sharing} aria-live="polite">
+      {sharing ? t('child_notebook.share_preparing') : shareError || hint}
+    </p>
   {:else if !error}
     <BusyDuck />
   {/if}
@@ -678,6 +729,25 @@
     min-height: 44px;
     gap: 6px;
     font-size: 0.85rem;
+  }
+  /* Share: at the end of the pager, a little apart from the page arrows. */
+  .pager .share {
+    flex: none;
+    margin-left: 6px;
+    background: var(--surface-2);
+  }
+  .pager.solo {
+    justify-content: center;
+  }
+  .share-solo {
+    min-height: 44px;
+    min-width: 0;
+    max-width: 100%;
+    gap: 6px;
+  }
+  .hint.share-error {
+    color: var(--danger);
+    font-weight: 700;
   }
   /* --- sheets -------------------------------------------------------------------- */
   .tiles {

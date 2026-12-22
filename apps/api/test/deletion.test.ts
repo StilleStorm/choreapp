@@ -192,7 +192,8 @@ describe('public pages', () => {
     expect(r.status).toBe(200);
     expect(r.body).toContain('Polityka prywatności');
     expect(r.body).toContain('hello@stillestormstudio.com');
-    expect(r.body).toContain('25 listopada 2026');
+    expect(r.body).toContain('22 grudnia 2026');
+    expect(r.body).toContain('udostępniać strony notesika');
     expect(r.body).not.toMatch(/<(script|link)\b|src="http/);
   });
 

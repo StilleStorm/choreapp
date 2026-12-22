@@ -138,6 +138,11 @@
     perfMeasure('nb:render-page', 'nb:change');
   });
 
+  /** The page on screen (sharing reads the theme's paper colours and font from it). */
+  export function element(): HTMLElement | null {
+    return el;
+  }
+
   function emit(next: NotebookPage) {
     perfMark('nb:change');
     onchange(next);
