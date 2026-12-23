@@ -619,11 +619,12 @@
     border-radius: 4px 10px 10px 4px;
     box-shadow:
       0 0 0 1px rgba(0, 0, 0, 0.12),
-      3px 3px 0 -1px var(--card-bg),
+      3px 3px 0 -1px var(--card-bg, var(--surface)),
       3px 3px 0 0 rgba(0, 0, 0, 0.18),
       0 10px 18px -8px rgba(0, 0, 0, 0.45);
     clip-path: none;
-    background: var(--card-bg);
+    /* The adults' screens have no theme (no --card-bg): their cards' colour, never see-through. */
+    background: var(--card-bg, var(--surface));
     color: var(--text);
     overflow: hidden;
     /* No scrolling, zooming or text selection while fingers are on the page. */
