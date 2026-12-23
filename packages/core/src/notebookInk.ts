@@ -177,9 +177,9 @@ export function brushOutline(p: readonly number[], w: readonly number[]): string
 
 // ---------------------------------------------------------------------------
 // The eraser (1.0.31): a line of its own that rubs out, where it passes, the
-// lines drawn before it. On screen each rubbed line gets a mask of the eraser
-// lines over it; the shared picture rubs out with destination-out. Both only
-// need to know which earlier lines an eraser line touches.
+// lines drawn before it. The screen and the shared picture draw the lines in
+// order on one canvas, an eraser line with destination-out. Rubbing out and
+// tidying up only need to know which earlier lines an eraser line touches.
 // ---------------------------------------------------------------------------
 
 export const isEraser = (l: InkLine): boolean => l.k === 'eraser';
@@ -317,18 +317,34 @@ export function coveredBy(line: InkLine, eraser: InkLine): boolean {
  *    (the eraser of 1.0.30), so a full page can always be rubbed out.
  */
 export function rubOut(lines: readonly InkLine[], eraser: InkLine): readonly InkLine[] {
+  return rubOutResult(lines, eraser).lines;
+}
+
+export interface RubResult {
+  lines: readonly InkLine[];
+  /**
+   * The touched lines went whole (over the page's limits). Otherwise the
+   * result looks exactly like the old lines with the eraser line drawn over
+   * them (what went was wholly under it, what was pruned rubbed only that),
+   * so a screen that already rubbed it out needs no full redraw.
+   */
+  whole: boolean;
+}
+
+/** rubOut, telling also whether the touched lines went whole. */
+export function rubOutResult(lines: readonly InkLine[], eraser: InkLine): RubResult {
   const touched = lines.filter((l) => !isEraser(l) && strokesTouch(eraser, l));
-  if (touched.length === 0) return lines;
+  if (touched.length === 0) return { lines, whole: false };
   const gone = new Set(touched.filter((l) => coveredBy(l, eraser)));
   let kept = lines.filter((l) => !gone.has(l));
   if (gone.size === touched.length) {
     // Everything it touched is gone: the eraser line itself is not needed.
-    return pruneErasers(kept);
+    return { lines: pruneErasers(kept), whole: false };
   }
   kept = pruneErasers([...kept, eraser]);
-  if (kept.length <= NOTEBOOK.inkLines && inkPoints(kept) <= NOTEBOOK.inkPoints) return kept;
+  if (kept.length <= NOTEBOOK.inkLines && inkPoints(kept) <= NOTEBOOK.inkPoints) return { lines: kept, whole: false };
   const whole = new Set(touched);
-  return pruneErasers(lines.filter((l) => !whole.has(l)));
+  return { lines: pruneErasers(lines.filter((l) => !whole.has(l))), whole: true };
 }
 
 /** Drops eraser lines that rub nothing any more (what they rubbed is gone). */

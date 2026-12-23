@@ -15,7 +15,7 @@
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import NotebookPage from '#lib/components/NotebookPage.svelte';
-  import { warmInk } from '#lib/components/NotebookInk.svelte';
+  import { warmInk } from '#lib/notebookInkCanvas.js';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { NOTEBOOK_STAMPS } from '#lib/notebook-stamps/index.js';

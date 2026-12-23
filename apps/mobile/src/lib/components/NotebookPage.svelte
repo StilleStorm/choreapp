@@ -49,7 +49,7 @@
     newStamp,
     pinch,
     pointsLeft,
-    rubOut,
+    rubOutResult,
     stampsFull,
     step,
     toGrid,
@@ -122,7 +122,13 @@
 
   const uid = `nb${++pages}`;
   let el = $state<HTMLElement | null>(null);
-  let ink = $state<{ liveStart: (k: InkLine['k'], c: number, s: number) => void; liveSet: (d: string) => void; liveClear: () => void } | null>(null);
+  let ink = $state<{
+    liveStart: (k: InkLine['k'], c: number, s: number) => void;
+    liveSet: (d: string) => void;
+    liveRub: (points: readonly number[]) => void;
+    rubEnd: (eraser: InkLine, next: readonly InkLine[] | null) => void;
+    liveClear: () => void;
+  } | null>(null);
   /** The page while a finger moves something (null = as saved); replaced, never changed in place. */
   let live = $state.raw<NotebookPage | null>(null);
   const shown = $derived(live ?? page);
@@ -247,7 +253,8 @@
   function paint() {
     frame = 0;
     if (!stroke || !ink) return;
-    if (stroke.k === 'brush') ink.liveSet(stroke.p.length >= 4 ? brushOutline(stroke.p, stroke.w ?? []) : '');
+    if (stroke.k === 'eraser') ink.liveRub(stroke.p);
+    else if (stroke.k === 'brush') ink.liveSet(stroke.p.length >= 4 ? brushOutline(stroke.p, stroke.w ?? []) : '');
     else ink.liveSet(stroke.p.length === 2 ? `${strokeD}h0` : strokeD);
   }
   function addPoint(e: { clientX: number; clientY: number; timeStamp: number }) {
@@ -291,9 +298,13 @@
     if (!s) return;
     if (s.k === 'eraser') {
       // Simplified once, when the finger is lifted; the page changes only if something was rubbed.
-      const next = rubOut(page.ink, finishLine(s));
-      if (next !== page.ink) emit({ ...page, ink: [...next] });
-      ink?.liveClear();
+      const line = finishLine(s);
+      const r = rubOutResult(page.ink, line);
+      const changed = r.lines !== page.ink;
+      // The drawing on screen already looks like the new page unless the touched lines went whole.
+      ink?.rubEnd(line, changed && !r.whole ? r.lines : null);
+      if (changed) emit({ ...page, ink: [...r.lines] });
+      perfMeasure('nb:stroke-end', 'nb:stroke-start');
       return;
     }
     // Simplify once, when the finger is lifted (never while drawing).

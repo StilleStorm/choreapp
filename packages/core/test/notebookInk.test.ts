@@ -9,6 +9,7 @@ import {
   halfWidth,
   linesAt,
   rubOut,
+  rubOutResult,
   rubbedBy,
   strokesTouch,
   pathOf,
@@ -137,6 +138,18 @@ describe('the eraser rubs out where it passes (1.0.31)', () => {
     expect(inkPoints(out)).toBeLessThanOrEqual(NOTEBOOK.inkPoints);
     // Lines out of its reach stay.
     expect(out).toContain(lines[NOTEBOOK.inkLines - 1]);
+    // The screen is told: this result does not look like the eraser over the old lines.
+    expect(rubOutResult(lines, e)).toEqual({ lines: out, whole: true });
+  });
+
+  it('rubOutResult: a partial or whole-line rub is not "whole" (the eraser over the old lines looks the same)', () => {
+    const a = line([0, 500, 1000, 500]);
+    const e = eraser([500, 400, 500, 600]);
+    expect(rubOutResult([a], e)).toEqual({ lines: [a, e], whole: false });
+    const small = line([495, 500, 505, 500], { s: 0 });
+    expect(rubOutResult([small], eraser([490, 500, 510, 500], 2))).toEqual({ lines: [], whole: false });
+    const lines = [a];
+    expect(rubOutResult(lines, eraser([500, 900, 600, 900])).lines).toBe(lines);
   });
 
   it('eraser lines are lines of the page: kept by normalizePage and counted in the limits', () => {
