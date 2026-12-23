@@ -1639,22 +1639,6 @@
   "text": "シールの場所・向き・大きさ",
   "kana": "シールの ばしょ・むき・おおきさ"
  },
- "child_notebook.move_left": {
-  "text": "左に動かす",
-  "kana": "ひだりに うごかす"
- },
- "child_notebook.move_right": {
-  "text": "右に動かす",
-  "kana": "みぎに うごかす"
- },
- "child_notebook.move_up": {
-  "text": "上に動かす",
-  "kana": "うえに うごかす"
- },
- "child_notebook.move_down": {
-  "text": "下に動かす",
-  "kana": "したに うごかす"
- },
  "child_notebook.smaller": {
   "text": "小さくする",
   "kana": "ちいさく する"
@@ -1762,14 +1746,6 @@
  "child_notebook.mode_text": {
   "text": "文字",
   "kana": "もじ"
- },
- "child_notebook.undo": {
-  "text": "1つもどす",
-  "kana": "1つ もどす"
- },
- "child_notebook.redo": {
-  "text": "1つすすめる",
-  "kana": "1つ すすめる"
  },
  "child_notebook.tools_title": {
   "text": "どれでかく？",
@@ -1890,10 +1866,6 @@
  "child_notebook.draw_hint": {
   "text": "指でページに絵をかこう。色と道具はボタンでかえられるよ。",
   "kana": "ゆびで ページに えを かこう。いろと どうぐは ボタンで かえられるよ。"
- },
- "child_notebook.eraser_hint": {
-  "text": "線にさわると、その線がぜんぶ消えるよ。",
-  "kana": "せんに さわると、その せんが ぜんぶ きえるよ。"
  },
  "child_notebook.stamps_hint": {
   "text": "ページにさわるとスタンプをおせるよ。スタンプにさわると、動かせるよ。",
@@ -2226,5 +2198,165 @@
  "child_notebook.stamp.watermelon": {
   "text": "スイカ",
   "kana": "スイカ"
+ },
+ "child_week.paused_day": {
+  "text": "ゆっくり休む日！",
+  "kana": "ゆっくり やすむ ひ！"
+ },
+ "parent_today.approve_all_button": {
+  "text": "すべて承認（{count}）"
+ },
+ "parent_today.approve_all_late_note": {
+  "plural": {
+   "other": "期限後の報告（{count}件）は、1件ずつ確認してください。"
+  }
+ },
+ "parent_today.approve_all_sheet_title": {
+  "text": "すべて承認"
+ },
+ "parent_today.approve_all_summary": {
+  "plural": {
+   "other": "{count}件のミッションを承認します。ポイントとシールは、いつもどおり子どもに届きます。"
+  }
+ },
+ "parent_today.praise_label": {
+  "text": "ほめ言葉（任意）"
+ },
+ "parent_today.praise_placeholder": {
+  "text": "例：すごいね、ありがとう！"
+ },
+ "parent_today.praise_hint": {
+  "text": "子どもへの通知と、ミッションのカードに表示されます。"
+ },
+ "parent_today.approve_all_submit": {
+  "text": "承認する（{count}）"
+ },
+ "parent_today.toast_approved_all": {
+  "plural": {
+   "other": "{count}件のミッションを承認しました"
+  }
+ },
+ "parent_today.paused_badge": {
+  "text": "{date}までお休み"
+ },
+ "parent_week.paused_cell_aria": {
+  "text": "{name}、{date}：お休み"
+ },
+ "parent_week.legend_paused": {
+  "text": "お休み"
+ },
+ "parent_kid.notebook_tile_title": {
+  "text": "自由帳"
+ },
+ "parent_kid.notebook_tile_sub": {
+  "text": "子どものページを見る"
+ },
+ "parent_kid.pause_title": {
+  "text": "お休み"
+ },
+ "parent_kid.pause_hint": {
+  "text": "病気や旅行のときに。お休み中はミッションが表示されず、連続記録も途切れません。"
+ },
+ "parent_kid.pause_add_button": {
+  "text": "お休みを追加"
+ },
+ "parent_kid.pause_range": {
+  "text": "{from}〜{to}"
+ },
+ "parent_kid.pause_reason_sick": {
+  "text": "病気"
+ },
+ "parent_kid.pause_reason_trip": {
+  "text": "旅行"
+ },
+ "parent_kid.pause_reason_other": {
+  "text": "その他"
+ },
+ "parent_kid.pause_change_button": {
+  "text": "変更"
+ },
+ "parent_kid.pause_sheet_title": {
+  "text": "お休みを設定"
+ },
+ "parent_kid.pause_sheet_hint": {
+  "text": "この期間のミッションは表示されなくなり、連続記録も途切れません。完了・報告済みのミッションはそのまま残り、ポイントも変わりません。"
+ },
+ "parent_kid.pause_children_label": {
+  "text": "対象の子ども"
+ },
+ "parent_kid.pause_from_label": {
+  "text": "開始日"
+ },
+ "parent_kid.pause_to_label": {
+  "text": "最終日"
+ },
+ "parent_kid.pause_reason_label": {
+  "text": "理由（任意）"
+ },
+ "parent_kid.pause_save_button": {
+  "text": "お休みを保存"
+ },
+ "parent_kid.err_pause_dates": {
+  "text": "子どもと日付を選んでください。最終日を開始日より前にすることはできません。"
+ },
+ "parent_kid.pause_edit_title": {
+  "text": "お休みを変更"
+ },
+ "parent_kid.pause_end_label": {
+  "text": "お休みの最終日"
+ },
+ "parent_kid.pause_end_now_button": {
+  "text": "今すぐお休みを終える"
+ },
+ "parent_kid.pause_end_now_hint": {
+  "text": "ミッションは今日から再開します。すでに過ぎたお休みの日は変わりません。"
+ },
+ "parent_kid.pause_cancel_button": {
+  "text": "お休みを取り消す"
+ },
+ "parent_kid.pause_cancel_hint": {
+  "text": "この期間のミッションは元に戻ります。ただし、以前に手動で削除したミッションは戻りません。"
+ },
+ "parent_kid.toast_pause_saved": {
+  "text": "お休みを保存しました"
+ },
+ "parent_kid.toast_pause_ended": {
+  "text": "お休みを終了しました。ミッションは今日から再開します。"
+ },
+ "parent_kid.toast_pause_cancelled": {
+  "text": "お休みを取り消しました"
+ },
+ "parent_notebook.title": {
+  "text": "{name}の自由帳"
+ },
+ "parent_notebook.read_only_hint": {
+  "text": "閲覧のみです。ページを変更できるのは子ども本人だけです。"
+ },
+ "parent_notebook.empty": {
+  "text": "自由帳にはまだ何もありません。"
+ },
+ "child_today.paused_title": {
+  "text": "お休みだよ！",
+  "kana": "おやすみだよ！"
+ },
+ "child_today.paused_body_tomorrow": {
+  "text": "今日はゆっくり休んでね。明日からまたミッションが始まるよ。",
+  "kana": "きょうは ゆっくり やすんでね。あしたから また ミッションが はじまるよ。"
+ },
+ "child_today.paused_body_date": {
+  "text": "今日はゆっくり休んでね。{date}からまたミッションが始まるよ。",
+  "kana": "きょうは ゆっくり やすんでね。{date}から また ミッションが はじまるよ。"
+ },
+ "child_notebook.undo_button": {
+  "text": "1つもどる",
+  "kana": "1つ もどる"
+ },
+ "child_notebook.redo_button": {
+  "text": "1つすすむ",
+  "kana": "1つ すすむ"
+ },
+ "child_notebook.eraser_rub_hint": {
+  "text": "指でこすったところの絵が消えるよ。",
+  "kana": "ゆびで こすった ところの えが きえるよ。"
  }
 }

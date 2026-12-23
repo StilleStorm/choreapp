@@ -5,7 +5,8 @@
    * with pens, felt-tips, highlighters, crayons, a brush and paints, puts
    * built-in stamps and writes short texts with the keyboard; picks each
    * page's paper. Modes keep the fingers apart: in each mode only its own
-   * things move. Undo / redo cover every change of the page while it is open.
+   * things move. Undo / redo cover every change of the page while it is open
+   * (1.0.31: two labelled buttons right under the page, not in the header).
    * Edits are kept on the phone and saved page by page (lib/notebook.svelte.ts).
    * When an adult allows it, the child can share a page as a picture made on
    * the phone (lib/notebookShare.ts); otherwise there is no share button.
@@ -38,7 +39,7 @@
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import NotebookPage, { type NotebookMode, type ObjectLayer } from '#lib/components/NotebookPage.svelte';
-  import { warmInk } from '#lib/components/NotebookInk.svelte';
+  import { warmInk } from '#lib/notebookInkCanvas.js';
   import NotebookToolIcon from '#lib/components/NotebookToolIcon.svelte';
   import PaperPicker from '#lib/components/PaperPicker.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
@@ -49,6 +50,7 @@
   import { NOTEBOOK_STAMPS, type NotebookStamp } from '#lib/notebook-stamps/index.js';
   import { notebook } from '#lib/notebook.svelte.js';
   import { DRAW_TOOLS, PALETTE, colorKey, colorOf, perfMark, whenIdle, type DrawTool } from '#lib/notebookDraw.js';
+  import { emptyHistory, record, redo as redoPage, undo as undoPage, type History } from '#lib/pageHistory.js';
   import { lookOf, sharePage } from '#lib/notebookShare.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
@@ -111,31 +113,20 @@
   let turned = $state(false);
 
   // --- changes, undo, redo (per page, while it is open) ----------------------------
-  const HISTORY = 60;
   // Whole pages, replaced and never changed in place: raw (no deep proxies over the points).
-  let past = $state.raw<Page[]>([]);
-  let future = $state.raw<Page[]>([]);
+  let history = $state.raw<History<Page>>(emptyHistory());
   function setPage(next: Page) {
-    past = [...past.slice(-(HISTORY - 1)), page];
-    future = [];
+    history = record(history, page);
     notebook.change(cur, next);
   }
-  function undo() {
-    const prev = past[past.length - 1];
-    if (!prev) return;
-    past = past.slice(0, -1);
-    future = [...future, page];
+  function showStep(r: { page: Page; history: History<Page> } | null) {
+    if (!r) return;
+    history = r.history;
     selected = null;
-    notebook.change(cur, prev);
+    notebook.change(cur, r.page);
   }
-  function redo() {
-    const next = future[future.length - 1];
-    if (!next) return;
-    future = future.slice(0, -1);
-    past = [...past, page];
-    selected = null;
-    notebook.change(cur, next);
-  }
+  const undo = () => showStep(undoPage(history, page));
+  const redo = () => showStep(redoPage(history, page));
 
   function go(to: number) {
     if (to < 0 || to >= pages.length || to === cur) return;
@@ -143,8 +134,7 @@
     turned = true;
     turnDir = reduce ? 0 : to > cur ? 1 : -1;
     selected = null;
-    past = [];
-    future = [];
+    history = emptyHistory();
     pageNo = to;
   }
 
@@ -226,7 +216,15 @@
   }
 
   let paperOpen = $state(false);
+  /** The paper sheet already made an undo step: further picks while it is open join it (one Cofnij undoes them all). */
+  let paperStep = false;
+  function openPaper() {
+    paperStep = false;
+    paperOpen = true;
+  }
   function setPaper(bg: Paper) {
+    if (paperOpen && paperStep) return notebook.change(cur, { ...page, bg });
+    paperStep = paperOpen;
     setPage({ ...page, bg });
   }
 
@@ -397,8 +395,7 @@
     perfMark('nb:turn');
     turned = true;
     selected = null;
-    past = [];
-    future = [];
+    history = emptyHistory();
     notebook.removePage(at);
     pageNo = Math.min(at, notebook.pages.length - 1);
   }
@@ -419,7 +416,7 @@
     mode === 'stickers'
       ? t('child_notebook.hint')
       : mode === 'draw'
-        ? t(tool === 'eraser' ? 'child_notebook.eraser_hint' : 'child_notebook.draw_hint')
+        ? t(tool === 'eraser' ? 'child_notebook.eraser_rub_hint' : 'child_notebook.draw_hint')
         : mode === 'stamps'
           ? t('child_notebook.stamps_hint')
           : t('child_notebook.text_hint'),
@@ -437,12 +434,7 @@
 {/snippet}
 
 <main class="screen nb-screen" bind:this={screenEl} style:--nb-top="{screenTop}px">
-  <BackHeader title={t('child_notebook.title')} back="/child/profile">
-    {#snippet action()}
-      <button type="button" class="icon-btn" aria-label={t('child_notebook.undo')} disabled={!past.length} onclick={undo}><Icon name="undo" /></button>
-      <button type="button" class="icon-btn" aria-label={t('child_notebook.redo')} disabled={!future.length} onclick={redo}><Icon name="redo" /></button>
-    {/snippet}
-  </BackHeader>
+  <BackHeader title={t('child_notebook.title')} back="/child/profile" />
   {#if error}<div class="error-box">{error}</div>{/if}
 
   {#if notebook.ready && notebook.member === session.me?.id}
@@ -483,6 +475,18 @@
       </div>
     </div>
 
+    <!-- Right under the page, in every mode (the page keeps its size). -->
+    <div class="history">
+      <button type="button" class="btn small" disabled={!history.past.length} onclick={undo}>
+        <Icon name="undo" size={18} />
+        <span class="one-line">{t('child_notebook.undo_button')}</span>
+      </button>
+      <button type="button" class="btn small" disabled={!history.future.length} onclick={redo}>
+        <Icon name="redo" size={18} />
+        <span class="one-line">{t('child_notebook.redo_button')}</span>
+      </button>
+    </div>
+
     {#if selectedThing && layer}
       <div class="row bar" role="toolbar" aria-label={t(layer === 'stickers' ? 'child_notebook.edit_aria' : layer === 'stamps' ? 'child_notebook.edit_stamp_aria' : 'child_notebook.edit_text_aria')}>
         <button type="button" class="icon-btn tool" aria-label={t('child_notebook.smaller')} onclick={() => apply('smaller')}><Icon name="minus" /></button>
@@ -514,7 +518,7 @@
             <span class="lbl">{t('child_notebook.add_sticker')}</span>
           </button>
         {/if}
-        <button type="button" class="btn small grow" onclick={() => (paperOpen = true)}><Icon name="paper" size={18} /><span class="lbl">{t('child_notebook.paper')}</span></button>
+        <button type="button" class="btn small grow" onclick={openPaper}><Icon name="paper" size={18} /><span class="lbl">{t('child_notebook.paper')}</span></button>
         {#if canAddPage(pages)}
           <button type="button" class="btn small grow" onclick={addPage}><Icon name="book" size={18} /><span class="lbl">{t('child_notebook.add_page')}</span></button>
         {/if}
@@ -781,6 +785,21 @@
   .mode[aria-checked='true'] {
     background: var(--accent);
     color: var(--accent-text);
+  }
+  /* --- undo / redo under the page: two equal buttons, icon and label side by side ----------- */
+  .history {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    height: 40px;
+  }
+  .history .btn {
+    flex: 0 1 50%;
+    min-width: 0;
+    max-width: 200px;
+    min-height: 0;
+    gap: 6px;
+    background: var(--surface-2);
   }
   /* --- one row under the page: equal buttons, icon over a label of up to two lines. One fixed
      height for every mode and for the selection bar, so the page never changes size under the finger. */

@@ -226,6 +226,18 @@ describe('notesik', () => {
     expect(await status({ texts: Array.from({ length: 21 }, () => text()) })).toBe(400);
   });
 
+  it('eraser lines (1.0.31) are stored like any line and count towards the limits', async () => {
+    const { kid } = await setup();
+    const pen = { k: 'pen', c: 3, s: 1, p: [100, 100, 900, 100] };
+    const eraser = { k: 'eraser', c: 0, s: 2, p: [500, 50, 500, 150] };
+    expect((await put(kid.token, P1, { baseRev: 0, page: page({ ink: [pen, eraser] }) })).status).toBe(200);
+    const got = await getPage(kid.token, P1);
+    expect(got.body.page.ink).toEqual([pen, eraser]);
+    // Same checks as other lines.
+    expect((await put(kid.token, P2, { baseRev: 0, page: page({ ink: [{ ...eraser, s: 3 }] }) })).status).toBe(400);
+    expect((await put(kid.token, P2, { baseRev: 0, page: page({ ink: [...Array.from({ length: 200 }, () => pen), eraser] }) })).status).toBe(400);
+  });
+
   it('a page full of everything fits the size limit; a bigger body is refused (413)', async () => {
     const { kid, ids } = await setup();
     const fullPage = page({ stickers: Array.from({ length: 30 }, (_, i) => sticker(ids[i % 3]!, { x: 0.123, y: 0.456, w: 0.321, r: -123 })), ...fullDrawing() });
@@ -267,6 +279,37 @@ describe('notesik', () => {
     expect((await call('GET', `/v1/members/${kid.id}/notebook`, { token: other.parentToken })).status).toBe(404);
     expect((await call('GET', `/v1/members/${fam.parentId}/notebook`, { token: fam.parentToken })).status).toBe(404);
     expect((await call('GET', '/v1/members/me/notebook')).status).toBe(401);
+  });
+
+  it('the parent preview (1.0.31): every adult of the family reads; children of other families never do', async () => {
+    const { fam, kid, ids } = await setup();
+    await put(kid.token, P1, { baseRev: 0, page: page({ stickers: [sticker(ids[0]!)] }) });
+    // A second adult (not the administrator) reads the list, the page and the stickers' pictures.
+    const inv = await call('POST', '/v1/invites', { token: fam.parentToken, json: { role: 'parent' } });
+    const dad = await call('POST', '/v1/invites/redeem', {
+      json: { token: inv.body.token, name: 'Tata', email: `tata${Date.now()}@example.com`, password: 'haslo-taty-123' },
+    });
+    expect(dad.status).toBe(201);
+    const list = await call('GET', `/v1/members/${kid.id}/notebook`, { token: dad.body.token });
+    expect(list.status).toBe(200);
+    expect(list.body.pages.map((p: { id: string }) => p.id)).toEqual([P1]);
+    const one = await call('GET', `/v1/members/${kid.id}/notebook/pages/${P1}`, { token: dad.body.token });
+    expect(one.body.page.stickers[0].item).toBe(ids[0]);
+    const col = await call('GET', `/v1/members/${kid.id}/collection`, { token: dad.body.token });
+    expect(col.status).toBe(200);
+    // A 304 for the copy the preview already has.
+    expect((await call('GET', `/v1/members/${kid.id}/notebook/pages/${P1}`, { token: dad.body.token, headers: { 'If-None-Match': '"1"' } })).status).toBe(304);
+
+    // A child of another family: not by id, and "me" is their own (empty) notebook.
+    const other = await registerFamily('Nowakowie');
+    const stranger = await addChild(other, 'Zosia');
+    expect((await call('GET', `/v1/members/${kid.id}/notebook`, { token: stranger.token })).status).toBe(403);
+    expect((await call('GET', `/v1/members/${kid.id}/notebook/pages/${P1}`, { token: stranger.token })).status).toBe(403);
+    expect((await getPage(stranger.token, P1)).status).toBe(404);
+    expect((await call('GET', `/v1/members/${kid.id}/notebook/pages/${P1}`, { token: other.parentToken })).status).toBe(404);
+    // An adult phone switched into the stranger's account is that child: the same.
+    const swap = await call('POST', `/v1/members/${stranger.id}/session`, { token: other.parentToken });
+    expect((await call('GET', `/v1/members/${kid.id}/notebook`, { token: swap.body.token })).status).toBe(403);
   });
 
   it('works on an adult phone switched into the child (swap)', async () => {

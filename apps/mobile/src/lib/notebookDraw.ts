@@ -37,11 +37,11 @@ export const colorOf = (c: number | undefined, dark: boolean): string => {
 export const colorKey = (c: number, dark: boolean) => `child_notebook.ink_${c === 0 && dark ? 'white' : (PALETTE[c] ?? PALETTE[0]!).name}` as const;
 
 /** Tools in the order of the tool row; the eraser comes last. */
-export const DRAW_TOOLS: readonly InkTool[] = ['pen', 'felt', 'marker', 'crayon', 'brush', 'paint'];
+export const DRAW_TOOLS: readonly Exclude<InkTool, 'eraser'>[] = ['pen', 'felt', 'marker', 'crayon', 'brush', 'paint'];
 export type DrawTool = InkTool | 'eraser';
 
 /** Opacity of a whole line (overlapping lines of see-through tools get darker, like real ones). */
-export const TOOL_OPACITY: Record<InkTool, number> = { pen: 1, felt: 1, marker: 0.45, crayon: 0.92, brush: 1, paint: 0.3 };
+export const TOOL_OPACITY: Record<InkTool, number> = { pen: 1, felt: 1, marker: 0.45, crayon: 0.92, brush: 1, paint: 0.3, eraser: 1 };
 /**
  * On dark paper a see-through colour mixes with the dark page and turns muddy
  * (yellow went olive): there the highlighter and the paints cover more, so

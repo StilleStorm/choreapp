@@ -48,7 +48,7 @@ interface ComplRow {
 }
 
 export interface MemberHistory {
-  occurrences: (MemberOccRow & { due: number; graceEnd: number; own: ComplRow[]; others: ComplRow[] })[];
+  occurrences: (MemberOccRow & { due: number; graceEnd: number; own: ComplRow[]; others: ComplRow[]; paused: boolean })[];
 }
 
 /** The child's occurrences up to today (most recent `days` days), with completions. */
@@ -76,6 +76,18 @@ export async function loadHistory(db: D1Database, family: FamilyRow, memberId: s
   );
   const byOcc = new Map<string, ComplRow[]>();
   for (const c of completions) byOcc.set(c.occurrence_id, [...(byOcc.get(c.occurrence_id) ?? []), c]);
+  // Days under a pause ("Pauza") are neutral for the streak, also the tasks
+  // done that day before the pause began, which stay on it.
+  const pauses = occs.length
+    ? await all<{ start_date: string; end_date: string }>(
+        db,
+        'SELECT start_date, end_date FROM pause WHERE member_id = ? AND cancelled_at IS NULL AND start_date <= ? AND end_date >= ?',
+        memberId,
+        today,
+        addDays(today, -days),
+      )
+    : [];
+  const paused = (date: string) => pauses.some((p) => p.start_date <= date && date <= p.end_date);
   return {
     occurrences: occs.map((o) => {
       const cs = byOcc.get(o.occurrence_id) ?? [];
@@ -85,6 +97,7 @@ export async function loadHistory(db: D1Database, family: FamilyRow, memberId: s
         graceEnd: lateGraceEnd(o.date, family.timezone),
         own: cs.filter((c) => c.member_id === memberId),
         others: cs.filter((c) => c.member_id !== memberId),
+        paused: paused(o.date),
       };
     }),
   };
@@ -100,6 +113,7 @@ export function streakOccurrences(h: MemberHistory): StreakOccurrence[] {
     due: o.due,
     sharedMode: o.shared_mode,
     cancelled: o.cancelled_at !== null,
+    paused: o.paused,
     own: o.own.map(toRecord),
     others: o.others.map(toRecord),
     addedAt: o.created_at,

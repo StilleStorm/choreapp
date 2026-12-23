@@ -1517,18 +1517,6 @@
  "child_notebook.edit_aria": {
   "text": "Muokkaa tarraa"
  },
- "child_notebook.move_left": {
-  "text": "Siirrä vasemmalle"
- },
- "child_notebook.move_right": {
-  "text": "Siirrä oikealle"
- },
- "child_notebook.move_up": {
-  "text": "Siirrä ylös"
- },
- "child_notebook.move_down": {
-  "text": "Siirrä alas"
- },
  "child_notebook.smaller": {
   "text": "Pienennä"
  },
@@ -1609,12 +1597,6 @@
  },
  "child_notebook.mode_text": {
   "text": "Teksti"
- },
- "child_notebook.undo": {
-  "text": "Kumoa"
- },
- "child_notebook.redo": {
-  "text": "Tee uudelleen"
  },
  "child_notebook.tools_title": {
   "text": "Millä piirrät?"
@@ -1705,9 +1687,6 @@
  },
  "child_notebook.draw_hint": {
   "text": "Piirrä sormella sivulle. Väriä ja välinettä voit vaihtaa napeista."
- },
- "child_notebook.eraser_hint": {
-  "text": "Napauta viivaa, niin koko viiva katoaa."
  },
  "child_notebook.stamps_hint": {
   "text": "Napauta sivua, niin siihen tulee leima. Napauta leimaa, niin voit siirtää sitä."
@@ -1957,5 +1936,161 @@
  },
  "child_notebook.stamp.watermelon": {
   "text": "Vesimeloni"
+ },
+ "child_week.paused_day": {
+  "text": "Tauko – saat levätä!"
+ },
+ "parent_today.approve_all_button": {
+  "text": "Hyväksy kaikki ({count})"
+ },
+ "parent_today.approve_all_late_note": {
+  "plural": {
+   "one": "1 tehtävä ilmoitettiin myöhässä – tarkista se erikseen.",
+   "other": "{count} tehtävää ilmoitettiin myöhässä – tarkista ne erikseen."
+  }
+ },
+ "parent_today.approve_all_sheet_title": {
+  "text": "Hyväksy kaikki"
+ },
+ "parent_today.approve_all_summary": {
+  "plural": {
+   "one": "Hyväksyt 1 tehtävän. Lapsi saa pisteet ja tarrat tavalliseen tapaan.",
+   "other": "Hyväksyt {count} tehtävää. Lapset saavat pisteet ja tarrat tavalliseen tapaan."
+  }
+ },
+ "parent_today.praise_label": {
+  "text": "Kehu (valinnainen)"
+ },
+ "parent_today.praise_placeholder": {
+  "text": "esim. Mahtavaa, kiitos!"
+ },
+ "parent_today.praise_hint": {
+  "text": "Lapset näkevät kehun ilmoituksessa ja tehtävän kohdalla."
+ },
+ "parent_today.approve_all_submit": {
+  "text": "Hyväksy ({count})"
+ },
+ "parent_today.toast_approved_all": {
+  "plural": {
+   "one": "Hyväksytty: 1 tehtävä.",
+   "other": "Hyväksytty: {count} tehtävää."
+  }
+ },
+ "parent_today.paused_badge": {
+  "text": "Tauko {date} asti"
+ },
+ "parent_week.paused_cell_aria": {
+  "text": "{name}, {date}: tauko"
+ },
+ "parent_week.legend_paused": {
+  "text": "tauko"
+ },
+ "parent_kid.notebook_tile_title": {
+  "text": "Tarrakirja"
+ },
+ "parent_kid.notebook_tile_sub": {
+  "text": "Katso lapsen sivuja"
+ },
+ "parent_kid.pause_title": {
+  "text": "Tauko"
+ },
+ "parent_kid.pause_hint": {
+  "text": "Sairaana tai matkalla? Niinä päivinä tehtäviä ei ole eikä putki katkea."
+ },
+ "parent_kid.pause_add_button": {
+  "text": "Lisää tauko"
+ },
+ "parent_kid.pause_range": {
+  "text": "{from} – {to}"
+ },
+ "parent_kid.pause_reason_sick": {
+  "text": "Sairaus"
+ },
+ "parent_kid.pause_reason_trip": {
+  "text": "Matka"
+ },
+ "parent_kid.pause_reason_other": {
+  "text": "Muu"
+ },
+ "parent_kid.pause_change_button": {
+  "text": "Muuta"
+ },
+ "parent_kid.pause_sheet_title": {
+  "text": "Uusi tauko"
+ },
+ "parent_kid.pause_sheet_hint": {
+  "text": "Näiden päivien tehtävät poistuvat eikä putki katkea. Tehdyt ja ilmoitetut tehtävät säilyvät eivätkä pisteet muutu."
+ },
+ "parent_kid.pause_children_label": {
+  "text": "Kenelle"
+ },
+ "parent_kid.pause_from_label": {
+  "text": "Alkupäivä"
+ },
+ "parent_kid.pause_to_label": {
+  "text": "Viimeinen päivä"
+ },
+ "parent_kid.pause_reason_label": {
+  "text": "Syy (valinnainen)"
+ },
+ "parent_kid.pause_save_button": {
+  "text": "Tallenna tauko"
+ },
+ "parent_kid.err_pause_dates": {
+  "text": "Valitse lapsi ja päivät. Viimeinen päivä ei voi olla ennen alkupäivää."
+ },
+ "parent_kid.pause_edit_title": {
+  "text": "Muuta taukoa"
+ },
+ "parent_kid.pause_end_label": {
+  "text": "Tauon viimeinen päivä"
+ },
+ "parent_kid.pause_end_now_button": {
+  "text": "Lopeta tauko nyt"
+ },
+ "parent_kid.pause_end_now_hint": {
+  "text": "Tehtävät palaavat tästä päivästä alkaen. Menneet taukopäivät pysyvät ennallaan."
+ },
+ "parent_kid.pause_cancel_button": {
+  "text": "Peru tauko"
+ },
+ "parent_kid.pause_cancel_hint": {
+  "text": "Näiden päivien tehtävät palaavat, paitsi ne, jotka olet aiemmin poistanut itse."
+ },
+ "parent_kid.toast_pause_saved": {
+  "text": "Tauko tallennettu."
+ },
+ "parent_kid.toast_pause_ended": {
+  "text": "Tauko päättyi. Tehtävät palaavat tästä päivästä alkaen."
+ },
+ "parent_kid.toast_pause_cancelled": {
+  "text": "Tauko peruttu."
+ },
+ "parent_notebook.title": {
+  "text": "Tarrakirja: {name}"
+ },
+ "parent_notebook.read_only_hint": {
+  "text": "Voit katsoa sivuja, mutta vain lapsi voi muuttaa niitä."
+ },
+ "parent_notebook.empty": {
+  "text": "Tarrakirja on vielä tyhjä."
+ },
+ "child_today.paused_title": {
+  "text": "Vapaapäivä!"
+ },
+ "child_today.paused_body_tomorrow": {
+  "text": "Tänään saat levätä. Tehtävät palaavat huomenna."
+ },
+ "child_today.paused_body_date": {
+  "text": "Tänään saat levätä. Tehtävät palaavat {date}."
+ },
+ "child_notebook.undo_button": {
+  "text": "Kumoa"
+ },
+ "child_notebook.redo_button": {
+  "text": "Toista"
+ },
+ "child_notebook.eraser_rub_hint": {
+  "text": "Vedä sormella sen päältä, minkä haluat pyyhkiä pois."
  }
 }

@@ -1517,18 +1517,6 @@
  "child_notebook.edit_aria": {
   "text": "Tilpas klistermærket"
  },
- "child_notebook.move_left": {
-  "text": "Flyt til venstre"
- },
- "child_notebook.move_right": {
-  "text": "Flyt til højre"
- },
- "child_notebook.move_up": {
-  "text": "Flyt op"
- },
- "child_notebook.move_down": {
-  "text": "Flyt ned"
- },
  "child_notebook.smaller": {
   "text": "Gør mindre"
  },
@@ -1609,12 +1597,6 @@
  },
  "child_notebook.mode_text": {
   "text": "Tekst"
- },
- "child_notebook.undo": {
-  "text": "Fortryd"
- },
- "child_notebook.redo": {
-  "text": "Gentag"
  },
  "child_notebook.tools_title": {
   "text": "Hvad vil du tegne med?"
@@ -1705,9 +1687,6 @@
  },
  "child_notebook.draw_hint": {
   "text": "Tegn med fingeren på siden. Skift farve og værktøj med knapperne."
- },
- "child_notebook.eraser_hint": {
-  "text": "Tryk på en streg, så forsvinder hele stregen."
  },
  "child_notebook.stamps_hint": {
   "text": "Tryk på siden for at sætte et stempel. Tryk på et stempel for at flytte det."
@@ -1957,5 +1936,161 @@
  },
  "child_notebook.stamp.watermelon": {
   "text": "Vandmelon"
+ },
+ "child_week.paused_day": {
+  "text": "Pause – du slapper af!"
+ },
+ "parent_today.approve_all_button": {
+  "text": "Godkend alle ({count})"
+ },
+ "parent_today.approve_all_late_note": {
+  "plural": {
+   "one": "1 udfordring er sendt for sent – tjek den for sig.",
+   "other": "{count} udfordringer er sendt for sent – tjek dem hver for sig."
+  }
+ },
+ "parent_today.approve_all_sheet_title": {
+  "text": "Godkend alle"
+ },
+ "parent_today.approve_all_summary": {
+  "plural": {
+   "one": "Du godkender 1 udfordring. Barnet får point og klistermærker som sædvanlig.",
+   "other": "Du godkender {count} udfordringer. Børnene får point og klistermærker som sædvanlig."
+  }
+ },
+ "parent_today.praise_label": {
+  "text": "Ros (valgfrit)"
+ },
+ "parent_today.praise_placeholder": {
+  "text": "fx Super, tak!"
+ },
+ "parent_today.praise_hint": {
+  "text": "Børnene ser rosen i notifikationen og ved udfordringen."
+ },
+ "parent_today.approve_all_submit": {
+  "text": "Godkend ({count})"
+ },
+ "parent_today.toast_approved_all": {
+  "plural": {
+   "one": "Godkendt: 1 udfordring.",
+   "other": "Godkendt: {count} udfordringer."
+  }
+ },
+ "parent_today.paused_badge": {
+  "text": "Pause til {date}"
+ },
+ "parent_week.paused_cell_aria": {
+  "text": "{name}, {date}: pause"
+ },
+ "parent_week.legend_paused": {
+  "text": "pause"
+ },
+ "parent_kid.notebook_tile_title": {
+  "text": "Klistermærkebog"
+ },
+ "parent_kid.notebook_tile_sub": {
+  "text": "Se barnets sider"
+ },
+ "parent_kid.pause_title": {
+  "text": "Pause"
+ },
+ "parent_kid.pause_hint": {
+  "text": "Syg eller ude at rejse? Så forsvinder udfordringerne de dage, og serien holder pause."
+ },
+ "parent_kid.pause_add_button": {
+  "text": "Tilføj pause"
+ },
+ "parent_kid.pause_range": {
+  "text": "{from} – {to}"
+ },
+ "parent_kid.pause_reason_sick": {
+  "text": "Sygdom"
+ },
+ "parent_kid.pause_reason_trip": {
+  "text": "Rejse"
+ },
+ "parent_kid.pause_reason_other": {
+  "text": "Andet"
+ },
+ "parent_kid.pause_change_button": {
+  "text": "Ret"
+ },
+ "parent_kid.pause_sheet_title": {
+  "text": "Ny pause"
+ },
+ "parent_kid.pause_sheet_hint": {
+  "text": "Udfordringerne på de dage forsvinder, og serien bliver ikke brudt. Udfordringer der allerede er klaret eller sendt, bliver stående, og pointene ændres ikke."
+ },
+ "parent_kid.pause_children_label": {
+  "text": "For hvem"
+ },
+ "parent_kid.pause_from_label": {
+  "text": "Fra"
+ },
+ "parent_kid.pause_to_label": {
+  "text": "Til og med"
+ },
+ "parent_kid.pause_reason_label": {
+  "text": "Årsag (valgfrit)"
+ },
+ "parent_kid.pause_save_button": {
+  "text": "Gem pausen"
+ },
+ "parent_kid.err_pause_dates": {
+  "text": "Vælg barn og datoer. Slutdatoen kan ikke ligge før startdatoen."
+ },
+ "parent_kid.pause_edit_title": {
+  "text": "Ret pausen"
+ },
+ "parent_kid.pause_end_label": {
+  "text": "Sidste dag i pausen"
+ },
+ "parent_kid.pause_end_now_button": {
+  "text": "Afslut pausen nu"
+ },
+ "parent_kid.pause_end_now_hint": {
+  "text": "Udfordringerne kommer tilbage fra i dag. Pausedage der er gået, ændres ikke."
+ },
+ "parent_kid.pause_cancel_button": {
+  "text": "Aflys pausen"
+ },
+ "parent_kid.pause_cancel_hint": {
+  "text": "Udfordringerne på de dage kommer tilbage, undtagen dem du selv har slettet tidligere."
+ },
+ "parent_kid.toast_pause_saved": {
+  "text": "Pausen er gemt."
+ },
+ "parent_kid.toast_pause_ended": {
+  "text": "Pausen er slut. Udfordringerne er tilbage fra i dag."
+ },
+ "parent_kid.toast_pause_cancelled": {
+  "text": "Pausen er aflyst."
+ },
+ "parent_notebook.title": {
+  "text": "Klistermærkebog: {name}"
+ },
+ "parent_notebook.read_only_hint": {
+  "text": "Her kan du bare kigge. Kun barnet kan ændre siderne."
+ },
+ "parent_notebook.empty": {
+  "text": "Klistermærkebogen er stadig tom."
+ },
+ "child_today.paused_title": {
+  "text": "Fri!"
+ },
+ "child_today.paused_body_tomorrow": {
+  "text": "I dag holder du fri. Udfordringerne kommer tilbage i morgen."
+ },
+ "child_today.paused_body_date": {
+  "text": "I dag holder du fri. Udfordringerne kommer tilbage den {date}."
+ },
+ "child_notebook.undo_button": {
+  "text": "Fortryd"
+ },
+ "child_notebook.redo_button": {
+  "text": "Gentag"
+ },
+ "child_notebook.eraser_rub_hint": {
+  "text": "Træk fingeren hen over det du vil viske ud."
  }
 }

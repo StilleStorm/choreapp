@@ -1,0 +1,1349 @@
+{
+ "en": {
+  "notify.approved_body_praise": {
+   "text": "{title} · {praise}"
+  },
+  "task_card.praise": {
+   "text": "“{praise}”"
+  },
+  "child_week.paused_day": {
+   "text": "Time off — rest up!"
+  },
+  "parent_today.approve_all_button": {
+   "text": "Approve all ({count})"
+  },
+  "parent_today.approve_all_late_note": {
+   "plural": {
+    "one": "Check 1 late mission separately.",
+    "other": "Check {count} late missions separately."
+   }
+  },
+  "parent_today.approve_all_sheet_title": {
+   "text": "Approve all"
+  },
+  "parent_today.approve_all_summary": {
+   "plural": {
+    "one": "You’re approving 1 mission. Kids get their points and stickers as usual.",
+    "other": "You’re approving {count} missions. Kids get their points and stickers as usual."
+   }
+  },
+  "parent_today.praise_label": {
+   "text": "Praise (optional)"
+  },
+  "parent_today.praise_placeholder": {
+   "text": "e.g., Great job, thank you!"
+  },
+  "parent_today.praise_hint": {
+   "text": "Your kids will see it in the notification and on the mission."
+  },
+  "parent_today.approve_all_submit": {
+   "text": "Approve ({count})"
+  },
+  "parent_today.toast_approved_all": {
+   "plural": {
+    "one": "Approved: 1 mission.",
+    "other": "Approved: {count} missions."
+   }
+  },
+  "parent_today.paused_badge": {
+   "text": "Off until {date}"
+  },
+  "parent_week.paused_cell_aria": {
+   "text": "{name}, {date}: time off"
+  },
+  "parent_week.legend_paused": {
+   "text": "time off"
+  },
+  "parent_kid.notebook_tile_title": {
+   "text": "Sticker book"
+  },
+  "parent_kid.notebook_tile_sub": {
+   "text": "See your kid’s pages"
+  },
+  "parent_kid.pause_title": {
+   "text": "Time off",
+   "note": "„Pauza” = „time off” w całej funkcji (Off until…, Add/Edit/End/Cancel time off): naturalniej niż „pause” przy chorobie/wyjeździe. Sheet title = „Add time off” („New time off” brzmi źle). Propozycja do glosariusza: pause → time off."
+  },
+  "parent_kid.pause_hint": {
+   "text": "Sick or away? Missions disappear for those days, and the streak is put on hold."
+  },
+  "parent_kid.pause_add_button": {
+   "text": "Add time off"
+  },
+  "parent_kid.pause_range": {
+   "text": "{from} – {to}"
+  },
+  "parent_kid.pause_reason_sick": {
+   "text": "Sick"
+  },
+  "parent_kid.pause_reason_trip": {
+   "text": "Trip"
+  },
+  "parent_kid.pause_reason_other": {
+   "text": "Other"
+  },
+  "parent_kid.pause_change_button": {
+   "text": "Edit"
+  },
+  "parent_kid.pause_sheet_title": {
+   "text": "Add time off"
+  },
+  "parent_kid.pause_sheet_hint": {
+   "text": "Missions on those days will disappear, and the streak won’t break. Missions already done or sent in stay, and points don’t change."
+  },
+  "parent_kid.pause_children_label": {
+   "text": "Which kids"
+  },
+  "parent_kid.pause_from_label": {
+   "text": "First day"
+  },
+  "parent_kid.pause_to_label": {
+   "text": "Last day"
+  },
+  "parent_kid.pause_reason_label": {
+   "text": "Reason (optional)"
+  },
+  "parent_kid.pause_save_button": {
+   "text": "Save time off"
+  },
+  "parent_kid.err_pause_dates": {
+   "text": "Choose a kid and the dates. The last day can’t be before the first."
+  },
+  "parent_kid.pause_edit_title": {
+   "text": "Edit time off"
+  },
+  "parent_kid.pause_end_label": {
+   "text": "Last day off"
+  },
+  "parent_kid.pause_end_now_button": {
+   "text": "End time off now"
+  },
+  "parent_kid.pause_end_now_hint": {
+   "text": "Missions come back starting today. Past days off stay as they are."
+  },
+  "parent_kid.pause_cancel_button": {
+   "text": "Cancel time off"
+  },
+  "parent_kid.pause_cancel_hint": {
+   "text": "Missions on those days will come back, except any you deleted by hand earlier."
+  },
+  "parent_kid.toast_pause_saved": {
+   "text": "Time off saved."
+  },
+  "parent_kid.toast_pause_ended": {
+   "text": "Time off ended. Missions are back starting today."
+  },
+  "parent_kid.toast_pause_cancelled": {
+   "text": "Time off canceled."
+  },
+  "parent_notebook.title": {
+   "text": "Sticker book: {name}"
+  },
+  "parent_notebook.read_only_hint": {
+   "text": "View only. Only your kid can change the pages."
+  },
+  "parent_notebook.empty": {
+   "text": "The sticker book is still empty."
+  },
+  "child_today.paused_title": {
+   "text": "Day off!"
+  },
+  "child_today.paused_body_tomorrow": {
+   "text": "You’re resting today. Your missions are back tomorrow."
+  },
+  "child_today.paused_body_date": {
+   "text": "You’re resting today. Your missions are back on {date}."
+  },
+  "child_notebook.undo_button": {
+   "text": "Undo"
+  },
+  "child_notebook.redo_button": {
+   "text": "Redo"
+  },
+  "child_notebook.eraser_rub_hint": {
+   "text": "Move your finger and the eraser rubs out the drawing."
+  }
+ },
+ "de": {
+  "notify.approved_body_praise": {
+   "text": "{title} · {praise}"
+  },
+  "task_card.praise": {
+   "text": "„{praise}“"
+  },
+  "child_week.paused_day": {
+   "text": "Pause – du hast frei!"
+  },
+  "parent_today.approve_all_button": {
+   "text": "Alle bestätigen ({count})"
+  },
+  "parent_today.approve_all_late_note": {
+   "plural": {
+    "one": "1 verspätete Mission prüfst du einzeln.",
+    "other": "{count} verspätete Missionen prüfst du einzeln."
+   }
+  },
+  "parent_today.approve_all_sheet_title": {
+   "text": "Alle bestätigen"
+  },
+  "parent_today.approve_all_summary": {
+   "plural": {
+    "one": "Du bestätigst 1 Mission. Punkte und Sticker bekommen die Kinder wie immer.",
+    "other": "Du bestätigst {count} Missionen. Punkte und Sticker bekommen die Kinder wie immer."
+   }
+  },
+  "parent_today.praise_label": {
+   "text": "Lob (optional)"
+  },
+  "parent_today.praise_placeholder": {
+   "text": "z. B. Super, danke!"
+  },
+  "parent_today.praise_hint": {
+   "text": "Die Kinder sehen es in der Benachrichtigung und bei der Mission."
+  },
+  "parent_today.approve_all_submit": {
+   "text": "Bestätigen ({count})"
+  },
+  "parent_today.toast_approved_all": {
+   "plural": {
+    "one": "Bestätigt: 1 Mission.",
+    "other": "Bestätigt: {count} Missionen."
+   }
+  },
+  "parent_today.paused_badge": {
+   "text": "Pause bis {date}"
+  },
+  "parent_week.paused_cell_aria": {
+   "text": "{name}, {date}: Pause"
+  },
+  "parent_week.legend_paused": {
+   "text": "Pause"
+  },
+  "parent_kid.notebook_tile_title": {
+   "text": "Stickerheft"
+  },
+  "parent_kid.notebook_tile_sub": {
+   "text": "Seiten deines Kindes ansehen"
+  },
+  "parent_kid.pause_title": {
+   "text": "Pause"
+  },
+  "parent_kid.pause_hint": {
+   "text": "Krank oder verreist? An diesen Tagen verschwinden die Missionen, und die Serie wartet."
+  },
+  "parent_kid.pause_add_button": {
+   "text": "Pause hinzufügen"
+  },
+  "parent_kid.pause_range": {
+   "text": "{from} – {to}"
+  },
+  "parent_kid.pause_reason_sick": {
+   "text": "Krankheit"
+  },
+  "parent_kid.pause_reason_trip": {
+   "text": "Reise"
+  },
+  "parent_kid.pause_reason_other": {
+   "text": "Sonstiges"
+  },
+  "parent_kid.pause_change_button": {
+   "text": "Ändern"
+  },
+  "parent_kid.pause_sheet_title": {
+   "text": "Neue Pause"
+  },
+  "parent_kid.pause_sheet_hint": {
+   "text": "Die Missionen an diesen Tagen verschwinden, und die Serie reißt nicht ab. Was schon geschafft oder gemeldet ist, bleibt; die Punkte ändern sich nicht."
+  },
+  "parent_kid.pause_children_label": {
+   "text": "Für wen"
+  },
+  "parent_kid.pause_from_label": {
+   "text": "Erster Tag"
+  },
+  "parent_kid.pause_to_label": {
+   "text": "Letzter Tag"
+  },
+  "parent_kid.pause_reason_label": {
+   "text": "Grund (optional)"
+  },
+  "parent_kid.pause_save_button": {
+   "text": "Pause speichern"
+  },
+  "parent_kid.err_pause_dates": {
+   "text": "Wähle ein Kind und die Tage aus. Der letzte Tag darf nicht vor dem ersten liegen."
+  },
+  "parent_kid.pause_edit_title": {
+   "text": "Pause ändern"
+  },
+  "parent_kid.pause_end_label": {
+   "text": "Letzter Tag der Pause"
+  },
+  "parent_kid.pause_end_now_button": {
+   "text": "Pause jetzt beenden"
+  },
+  "parent_kid.pause_end_now_hint": {
+   "text": "Ab heute gibt es wieder Missionen. Vergangene Pausentage bleiben, wie sie sind."
+  },
+  "parent_kid.pause_cancel_button": {
+   "text": "Pause absagen"
+  },
+  "parent_kid.pause_cancel_hint": {
+   "text": "Die Missionen an diesen Tagen kommen zurück, außer denen, die du vorher selbst gelöscht hast."
+  },
+  "parent_kid.toast_pause_saved": {
+   "text": "Pause gespeichert."
+  },
+  "parent_kid.toast_pause_ended": {
+   "text": "Pause beendet. Ab heute gibt es wieder Missionen."
+  },
+  "parent_kid.toast_pause_cancelled": {
+   "text": "Pause abgesagt."
+  },
+  "parent_notebook.title": {
+   "text": "Stickerheft: {name}"
+  },
+  "parent_notebook.read_only_hint": {
+   "text": "Nur zum Ansehen. Die Seiten gestaltet dein Kind selbst."
+  },
+  "parent_notebook.empty": {
+   "text": "Das Stickerheft ist noch leer."
+  },
+  "child_today.paused_title": {
+   "text": "Frei!"
+  },
+  "child_today.paused_body_tomorrow": {
+   "text": "Heute ruhst du dich aus. Ab morgen gibt’s wieder Missionen."
+  },
+  "child_today.paused_body_date": {
+   "text": "Heute ruhst du dich aus. Ab {date} gibt’s wieder Missionen."
+  },
+  "child_notebook.undo_button": {
+   "text": "Rückgängig"
+  },
+  "child_notebook.redo_button": {
+   "text": "Wiederholen"
+  },
+  "child_notebook.eraser_rub_hint": {
+   "text": "Wisch mit dem Finger über das Bild, um es wegzuradieren."
+  }
+ },
+ "uk": {
+  "notify.approved_body_praise": {
+   "text": "{title} · {praise}"
+  },
+  "task_card.praise": {
+   "text": "«{praise}»"
+  },
+  "child_week.paused_day": {
+   "text": "Пауза — відпочиваєш!"
+  },
+  "parent_today.approve_all_button": {
+   "text": "Підтвердити всі ({count})"
+  },
+  "parent_today.approve_all_late_note": {
+   "plural": {
+    "one": "{count} місію із запізненням перевірте окремо.",
+    "few": "{count} місії із запізненням перевірте окремо.",
+    "many": "{count} місій із запізненням перевірте окремо.",
+    "other": "{count} місії із запізненням перевірте окремо."
+   }
+  },
+  "parent_today.approve_all_sheet_title": {
+   "text": "Підтвердити всі"
+  },
+  "parent_today.approve_all_summary": {
+   "plural": {
+    "one": "Ви підтверджуєте {count} місію. Бали й наліпки діти отримають, як завжди.",
+    "few": "Ви підтверджуєте {count} місії. Бали й наліпки діти отримають, як завжди.",
+    "many": "Ви підтверджуєте {count} місій. Бали й наліпки діти отримають, як завжди.",
+    "other": "Ви підтверджуєте {count} місії. Бали й наліпки діти отримають, як завжди."
+   }
+  },
+  "parent_today.praise_label": {
+   "text": "Похвала (за бажанням)"
+  },
+  "parent_today.praise_placeholder": {
+   "text": "Наприклад: Супер, дякую!"
+  },
+  "parent_today.praise_hint": {
+   "text": "Діти побачать її в сповіщенні та біля місії."
+  },
+  "parent_today.approve_all_submit": {
+   "text": "Підтвердити ({count})"
+  },
+  "parent_today.toast_approved_all": {
+   "plural": {
+    "one": "Підтверджено {count} місію.",
+    "few": "Підтверджено {count} місії.",
+    "many": "Підтверджено {count} місій.",
+    "other": "Підтверджено {count} місії."
+   }
+  },
+  "parent_today.paused_badge": {
+   "text": "Пауза до {date}"
+  },
+  "parent_week.paused_cell_aria": {
+   "text": "{name}, {date}: пауза"
+  },
+  "parent_week.legend_paused": {
+   "text": "пауза"
+  },
+  "parent_kid.notebook_tile_title": {
+   "text": "Блокнот"
+  },
+  "parent_kid.notebook_tile_sub": {
+   "text": "Перегляд сторінок дитини"
+  },
+  "parent_kid.pause_title": {
+   "text": "Пауза"
+  },
+  "parent_kid.pause_hint": {
+   "text": "Хвороба чи поїздка? У ці дні місії зникають, а серія чекає."
+  },
+  "parent_kid.pause_add_button": {
+   "text": "Додати паузу"
+  },
+  "parent_kid.pause_range": {
+   "text": "{from} — {to}"
+  },
+  "parent_kid.pause_reason_sick": {
+   "text": "Хвороба"
+  },
+  "parent_kid.pause_reason_trip": {
+   "text": "Поїздка"
+  },
+  "parent_kid.pause_reason_other": {
+   "text": "Інше"
+  },
+  "parent_kid.pause_change_button": {
+   "text": "Змінити"
+  },
+  "parent_kid.pause_sheet_title": {
+   "text": "Нова пауза"
+  },
+  "parent_kid.pause_sheet_hint": {
+   "text": "Місії цих днів зникнуть, а серія не перерветься. Виконані й надіслані на перевірку залишаться, бали не зміняться."
+  },
+  "parent_kid.pause_children_label": {
+   "text": "Для кого"
+  },
+  "parent_kid.pause_from_label": {
+   "text": "З"
+  },
+  "parent_kid.pause_to_label": {
+   "text": "До (включно)"
+  },
+  "parent_kid.pause_reason_label": {
+   "text": "Причина (за бажанням)"
+  },
+  "parent_kid.pause_save_button": {
+   "text": "Зберегти паузу"
+  },
+  "parent_kid.err_pause_dates": {
+   "text": "Виберіть дитину й дати: кінець не може бути раніше за початок."
+  },
+  "parent_kid.pause_edit_title": {
+   "text": "Змінити паузу"
+  },
+  "parent_kid.pause_end_label": {
+   "text": "Останній день паузи"
+  },
+  "parent_kid.pause_end_now_button": {
+   "text": "Завершити паузу зараз"
+  },
+  "parent_kid.pause_end_now_hint": {
+   "text": "Місії повернуться від сьогодні. Минулі дні паузи залишаться без змін."
+  },
+  "parent_kid.pause_cancel_button": {
+   "text": "Скасувати паузу"
+  },
+  "parent_kid.pause_cancel_hint": {
+   "text": "Місії цих днів повернуться, крім тих, які ви раніше видалили вручну."
+  },
+  "parent_kid.toast_pause_saved": {
+   "text": "Паузу збережено."
+  },
+  "parent_kid.toast_pause_ended": {
+   "text": "Паузу завершено. Місії повертаються від сьогодні."
+  },
+  "parent_kid.toast_pause_cancelled": {
+   "text": "Паузу скасовано."
+  },
+  "parent_notebook.title": {
+   "text": "Блокнот: {name}"
+  },
+  "parent_notebook.read_only_hint": {
+   "text": "Лише для перегляду. Сторінки змінює тільки дитина."
+  },
+  "parent_notebook.empty": {
+   "text": "Блокнот поки що порожній."
+  },
+  "child_today.paused_title": {
+   "text": "Вільний день!"
+  },
+  "child_today.paused_body_tomorrow": {
+   "text": "Сьогодні ти відпочиваєш. Місії повернуться завтра."
+  },
+  "child_today.paused_body_date": {
+   "text": "Сьогодні ти відпочиваєш. Місії повернуться {date}."
+  },
+  "child_notebook.undo_button": {
+   "text": "Скасувати"
+  },
+  "child_notebook.redo_button": {
+   "text": "Повторити"
+  },
+  "child_notebook.eraser_rub_hint": {
+   "text": "Веди пальцем — і гумка зітре малюнок."
+  }
+ },
+ "es": {
+  "notify.approved_body_praise": {
+   "text": "{title} · {praise}"
+  },
+  "task_card.praise": {
+   "text": "“{praise}”"
+  },
+  "child_week.paused_day": {
+   "text": "Pausa: ¡a descansar!"
+  },
+  "parent_today.approve_all_button": {
+   "text": "Aprobar todas ({count})"
+  },
+  "parent_today.approve_all_late_note": {
+   "plural": {
+    "one": "Revisa por separado 1 misión con retraso.",
+    "many": "Revisa por separado {count} misiones con retraso.",
+    "other": "Revisa por separado {count} misiones con retraso."
+   }
+  },
+  "parent_today.approve_all_sheet_title": {
+   "text": "Aprobar todas"
+  },
+  "parent_today.approve_all_summary": {
+   "plural": {
+    "one": "Vas a aprobar 1 misión. Los niños reciben sus puntos y stickers como siempre.",
+    "many": "Vas a aprobar {count} misiones. Los niños reciben sus puntos y stickers como siempre.",
+    "other": "Vas a aprobar {count} misiones. Los niños reciben sus puntos y stickers como siempre."
+   }
+  },
+  "parent_today.praise_label": {
+   "text": "Felicitación (opcional)"
+  },
+  "parent_today.praise_placeholder": {
+   "text": "p. ej., ¡Genial, gracias!"
+  },
+  "parent_today.praise_hint": {
+   "text": "Los niños la verán en la notificación y en la misión."
+  },
+  "parent_today.approve_all_submit": {
+   "text": "Aprobar ({count})"
+  },
+  "parent_today.toast_approved_all": {
+   "plural": {
+    "one": "Aprobada: 1 misión.",
+    "many": "Aprobadas: {count} misiones.",
+    "other": "Aprobadas: {count} misiones."
+   }
+  },
+  "parent_today.paused_badge": {
+   "text": "Pausa hasta el {date}"
+  },
+  "parent_week.paused_cell_aria": {
+   "text": "{name}, {date}: pausa"
+  },
+  "parent_week.legend_paused": {
+   "text": "pausa"
+  },
+  "parent_kid.notebook_tile_title": {
+   "text": "Cuaderno"
+  },
+  "parent_kid.notebook_tile_sub": {
+   "text": "Ver sus páginas"
+  },
+  "parent_kid.pause_title": {
+   "text": "Pausa"
+  },
+  "parent_kid.pause_hint": {
+   "text": "¿Enfermedad o viaje? Esos días no hay misiones y la racha queda en espera."
+  },
+  "parent_kid.pause_add_button": {
+   "text": "Añadir pausa"
+  },
+  "parent_kid.pause_range": {
+   "text": "del {from} al {to}"
+  },
+  "parent_kid.pause_reason_sick": {
+   "text": "Enfermedad"
+  },
+  "parent_kid.pause_reason_trip": {
+   "text": "Viaje"
+  },
+  "parent_kid.pause_reason_other": {
+   "text": "Otro"
+  },
+  "parent_kid.pause_change_button": {
+   "text": "Cambiar"
+  },
+  "parent_kid.pause_sheet_title": {
+   "text": "Nueva pausa"
+  },
+  "parent_kid.pause_sheet_hint": {
+   "text": "Las misiones de esos días desaparecen y la racha no se rompe. Lo ya hecho o enviado no se toca y los puntos no cambian."
+  },
+  "parent_kid.pause_children_label": {
+   "text": "Para quién"
+  },
+  "parent_kid.pause_from_label": {
+   "text": "Desde"
+  },
+  "parent_kid.pause_to_label": {
+   "text": "Hasta (incluido)"
+  },
+  "parent_kid.pause_reason_label": {
+   "text": "Motivo (opcional)"
+  },
+  "parent_kid.pause_save_button": {
+   "text": "Guardar pausa"
+  },
+  "parent_kid.err_pause_dates": {
+   "text": "Elige para quién y las fechas: el último día no puede ser antes del primero."
+  },
+  "parent_kid.pause_edit_title": {
+   "text": "Cambiar pausa"
+  },
+  "parent_kid.pause_end_label": {
+   "text": "Último día de pausa"
+  },
+  "parent_kid.pause_end_now_button": {
+   "text": "Terminar la pausa ya"
+  },
+  "parent_kid.pause_end_now_hint": {
+   "text": "Las misiones vuelven desde hoy. Los días de pausa ya pasados no cambian."
+  },
+  "parent_kid.pause_cancel_button": {
+   "text": "Cancelar pausa"
+  },
+  "parent_kid.pause_cancel_hint": {
+   "text": "Las misiones de esos días vuelven, salvo las que borraste a mano antes."
+  },
+  "parent_kid.toast_pause_saved": {
+   "text": "Pausa guardada."
+  },
+  "parent_kid.toast_pause_ended": {
+   "text": "Pausa terminada. Las misiones vuelven desde hoy."
+  },
+  "parent_kid.toast_pause_cancelled": {
+   "text": "Pausa cancelada."
+  },
+  "parent_notebook.title": {
+   "text": "Cuaderno de {name}"
+  },
+  "parent_notebook.read_only_hint": {
+   "text": "Solo para ver. Las páginas solo las puede cambiar tu hijo o hija."
+  },
+  "parent_notebook.empty": {
+   "text": "El cuaderno todavía está vacío."
+  },
+  "child_today.paused_title": {
+   "text": "¡Día libre!"
+  },
+  "child_today.paused_body_tomorrow": {
+   "text": "Hoy descansas. Tus misiones vuelven mañana."
+  },
+  "child_today.paused_body_date": {
+   "text": "Hoy descansas. Tus misiones vuelven el {date}."
+  },
+  "child_notebook.undo_button": {
+   "text": "Deshacer"
+  },
+  "child_notebook.redo_button": {
+   "text": "Rehacer"
+  },
+  "child_notebook.eraser_rub_hint": {
+   "text": "Desliza el dedo y la goma borra el dibujo."
+  }
+ },
+ "fr": {
+  "notify.approved_body_praise": {
+   "text": "{title} · {praise}"
+  },
+  "task_card.praise": {
+   "text": "« {praise} »"
+  },
+  "child_week.paused_day": {
+   "text": "Pause – repose-toi !"
+  },
+  "parent_today.approve_all_button": {
+   "text": "Tout valider ({count})"
+  },
+  "parent_today.approve_all_late_note": {
+   "plural": {
+    "one": "{count} mission en retard : à vérifier séparément.",
+    "many": "{count} de missions en retard : à vérifier séparément.",
+    "other": "{count} missions en retard : à vérifier séparément."
+   }
+  },
+  "parent_today.approve_all_sheet_title": {
+   "text": "Tout valider"
+  },
+  "parent_today.approve_all_summary": {
+   "plural": {
+    "one": "Vous validez {count} mission. Les enfants reçoivent leurs points et autocollants comme d’habitude.",
+    "many": "Vous validez {count} de missions. Les enfants reçoivent leurs points et autocollants comme d’habitude.",
+    "other": "Vous validez {count} missions. Les enfants reçoivent leurs points et autocollants comme d’habitude."
+   }
+  },
+  "parent_today.praise_label": {
+   "text": "Mot de félicitations (facultatif)"
+  },
+  "parent_today.praise_placeholder": {
+   "text": "Ex. : Super, merci !"
+  },
+  "parent_today.praise_hint": {
+   "text": "Les enfants le verront dans la notification et sur la mission."
+  },
+  "parent_today.approve_all_submit": {
+   "text": "Valider ({count})"
+  },
+  "parent_today.toast_approved_all": {
+   "plural": {
+    "one": "{count} mission validée.",
+    "many": "{count} de missions validées.",
+    "other": "{count} missions validées."
+   }
+  },
+  "parent_today.paused_badge": {
+   "text": "Pause jusqu’au {date}"
+  },
+  "parent_week.paused_cell_aria": {
+   "text": "{name}, {date} : pause"
+  },
+  "parent_week.legend_paused": {
+   "text": "pause"
+  },
+  "parent_kid.notebook_tile_title": {
+   "text": "Carnet"
+  },
+  "parent_kid.notebook_tile_sub": {
+   "text": "Voir les pages de votre enfant"
+  },
+  "parent_kid.pause_title": {
+   "text": "Pause"
+  },
+  "parent_kid.pause_hint": {
+   "text": "Malade ou en voyage ? Ces jours-là, les missions disparaissent et la série attend."
+  },
+  "parent_kid.pause_add_button": {
+   "text": "Ajouter une pause"
+  },
+  "parent_kid.pause_range": {
+   "text": "du {from} au {to}"
+  },
+  "parent_kid.pause_reason_sick": {
+   "text": "Maladie"
+  },
+  "parent_kid.pause_reason_trip": {
+   "text": "Voyage"
+  },
+  "parent_kid.pause_reason_other": {
+   "text": "Autre"
+  },
+  "parent_kid.pause_change_button": {
+   "text": "Modifier"
+  },
+  "parent_kid.pause_sheet_title": {
+   "text": "Nouvelle pause"
+  },
+  "parent_kid.pause_sheet_hint": {
+   "text": "Les missions de ces jours-là disparaissent et la série ne s’interrompt pas. Les missions déjà faites ou envoyées sont conservées, et les points ne changent pas."
+  },
+  "parent_kid.pause_children_label": {
+   "text": "Pour qui"
+  },
+  "parent_kid.pause_from_label": {
+   "text": "Premier jour"
+  },
+  "parent_kid.pause_to_label": {
+   "text": "Dernier jour"
+  },
+  "parent_kid.pause_reason_label": {
+   "text": "Motif (facultatif)"
+  },
+  "parent_kid.pause_save_button": {
+   "text": "Enregistrer la pause"
+  },
+  "parent_kid.err_pause_dates": {
+   "text": "Choisissez un enfant et les dates : la fin ne peut pas précéder le début."
+  },
+  "parent_kid.pause_edit_title": {
+   "text": "Modifier la pause"
+  },
+  "parent_kid.pause_end_label": {
+   "text": "Dernier jour de pause"
+  },
+  "parent_kid.pause_end_now_button": {
+   "text": "Arrêter la pause maintenant"
+  },
+  "parent_kid.pause_end_now_hint": {
+   "text": "Les missions reprennent dès aujourd’hui. Les jours de pause déjà passés ne changent pas."
+  },
+  "parent_kid.pause_cancel_button": {
+   "text": "Annuler la pause"
+  },
+  "parent_kid.pause_cancel_hint": {
+   "text": "Les missions de ces jours-là reviennent, sauf celles que vous aviez supprimées vous-même."
+  },
+  "parent_kid.toast_pause_saved": {
+   "text": "Pause enregistrée."
+  },
+  "parent_kid.toast_pause_ended": {
+   "text": "Pause terminée. Les missions reprennent dès aujourd’hui."
+  },
+  "parent_kid.toast_pause_cancelled": {
+   "text": "Pause annulée."
+  },
+  "parent_notebook.title": {
+   "text": "Carnet : {name}"
+  },
+  "parent_notebook.read_only_hint": {
+   "text": "Lecture seule. Seul votre enfant peut modifier les pages."
+  },
+  "parent_notebook.empty": {
+   "text": "Le carnet est encore vide."
+  },
+  "child_today.paused_title": {
+   "text": "Repos !"
+  },
+  "child_today.paused_body_tomorrow": {
+   "text": "Aujourd’hui, tu te reposes. Tes missions reviennent demain."
+  },
+  "child_today.paused_body_date": {
+   "text": "Aujourd’hui, tu te reposes. Tes missions reviennent le {date}.",
+   "note": "Intl fr daje „1 janvier”, nie „1er janvier” – „le 1 janvier” 1 dnia miesiąca; do etapu kodu, jeśli razi."
+  },
+  "child_notebook.undo_button": {
+   "text": "Annuler"
+  },
+  "child_notebook.redo_button": {
+   "text": "Rétablir"
+  },
+  "child_notebook.eraser_rub_hint": {
+   "text": "Glisse ton doigt : la gomme efface le dessin."
+  }
+ },
+ "cs": {
+  "notify.approved_body_praise": {
+   "text": "{title} · {praise}"
+  },
+  "task_card.praise": {
+   "text": "„{praise}“"
+  },
+  "child_week.paused_day": {
+   "text": "Pauza – odpočíváš!"
+  },
+  "parent_today.approve_all_button": {
+   "text": "Schválit vše ({count})"
+  },
+  "parent_today.approve_all_late_note": {
+   "plural": {
+    "one": "1 úkol po termínu zkontrolujte zvlášť.",
+    "few": "{count} úkoly po termínu zkontrolujte zvlášť.",
+    "many": "{count} úkolu po termínu zkontrolujte zvlášť.",
+    "other": "{count} úkolů po termínu zkontrolujte zvlášť."
+   }
+  },
+  "parent_today.approve_all_sheet_title": {
+   "text": "Schválit vše"
+  },
+  "parent_today.approve_all_summary": {
+   "plural": {
+    "one": "Schvalujete 1 úkol. Body a samolepky dostanou děti jako obvykle.",
+    "few": "Schvalujete {count} úkoly. Body a samolepky dostanou děti jako obvykle.",
+    "many": "Schvalujete {count} úkolu. Body a samolepky dostanou děti jako obvykle.",
+    "other": "Schvalujete {count} úkolů. Body a samolepky dostanou děti jako obvykle."
+   }
+  },
+  "parent_today.praise_label": {
+   "text": "Pochvala (nepovinné)"
+  },
+  "parent_today.praise_placeholder": {
+   "text": "např. Super, děkuju!"
+  },
+  "parent_today.praise_hint": {
+   "text": "Děti ji uvidí v oznámení a u úkolu."
+  },
+  "parent_today.approve_all_submit": {
+   "text": "Schválit ({count})"
+  },
+  "parent_today.toast_approved_all": {
+   "plural": {
+    "one": "Schválen 1 úkol.",
+    "few": "Schváleny {count} úkoly.",
+    "many": "Schváleno {count} úkolu.",
+    "other": "Schváleno {count} úkolů."
+   }
+  },
+  "parent_today.paused_badge": {
+   "text": "Pauza do {date}"
+  },
+  "parent_week.paused_cell_aria": {
+   "text": "{name}, {date}: pauza"
+  },
+  "parent_week.legend_paused": {
+   "text": "pauza"
+  },
+  "parent_kid.notebook_tile_title": {
+   "text": "Notýsek"
+  },
+  "parent_kid.notebook_tile_sub": {
+   "text": "Prohlédnout strany dítěte"
+  },
+  "parent_kid.pause_title": {
+   "text": "Pauza"
+  },
+  "parent_kid.pause_hint": {
+   "text": "Nemoc nebo cesta? Na tyto dny úkoly zmizí a série počká."
+  },
+  "parent_kid.pause_add_button": {
+   "text": "Přidat pauzu"
+  },
+  "parent_kid.pause_range": {
+   "text": "{from} – {to}"
+  },
+  "parent_kid.pause_reason_sick": {
+   "text": "Nemoc"
+  },
+  "parent_kid.pause_reason_trip": {
+   "text": "Cesta",
+   "note": "„Wyjazd” = „Cesta” (krótko, neutralnie); „Dovolená” zawęziłaby do urlopu."
+  },
+  "parent_kid.pause_reason_other": {
+   "text": "Jiné"
+  },
+  "parent_kid.pause_change_button": {
+   "text": "Změnit"
+  },
+  "parent_kid.pause_sheet_title": {
+   "text": "Nová pauza"
+  },
+  "parent_kid.pause_sheet_hint": {
+   "text": "Úkoly z těchto dnů zmizí a série se nepřeruší. Splněné a odeslané úkoly zůstanou, body se nezmění."
+  },
+  "parent_kid.pause_children_label": {
+   "text": "Pro koho"
+  },
+  "parent_kid.pause_from_label": {
+   "text": "Od"
+  },
+  "parent_kid.pause_to_label": {
+   "text": "Do (včetně)"
+  },
+  "parent_kid.pause_reason_label": {
+   "text": "Důvod (nepovinné)"
+  },
+  "parent_kid.pause_save_button": {
+   "text": "Uložit pauzu"
+  },
+  "parent_kid.err_pause_dates": {
+   "text": "Vyberte dítě a data: konec nemůže být před začátkem."
+  },
+  "parent_kid.pause_edit_title": {
+   "text": "Změnit pauzu"
+  },
+  "parent_kid.pause_end_label": {
+   "text": "Poslední den pauzy"
+  },
+  "parent_kid.pause_end_now_button": {
+   "text": "Ukončit pauzu hned"
+  },
+  "parent_kid.pause_end_now_hint": {
+   "text": "Úkoly se vrátí od dneška. Uplynulé dny pauzy zůstanou beze změny."
+  },
+  "parent_kid.pause_cancel_button": {
+   "text": "Zrušit pauzu"
+  },
+  "parent_kid.pause_cancel_hint": {
+   "text": "Úkoly z těchto dnů se vrátí, kromě těch, které byly dříve ručně smazány."
+  },
+  "parent_kid.toast_pause_saved": {
+   "text": "Pauza uložena."
+  },
+  "parent_kid.toast_pause_ended": {
+   "text": "Pauza ukončena. Úkoly se vracejí od dneška."
+  },
+  "parent_kid.toast_pause_cancelled": {
+   "text": "Pauza zrušena."
+  },
+  "parent_notebook.title": {
+   "text": "Notýsek: {name}"
+  },
+  "parent_notebook.read_only_hint": {
+   "text": "Jen k prohlížení. Strany může měnit jen dítě."
+  },
+  "parent_notebook.empty": {
+   "text": "Notýsek je zatím prázdný."
+  },
+  "child_today.paused_title": {
+   "text": "Volno!"
+  },
+  "child_today.paused_body_tomorrow": {
+   "text": "Dnes odpočíváš. Mise se vrátí zítra."
+  },
+  "child_today.paused_body_date": {
+   "text": "Dnes odpočíváš. Mise se vrátí {date}."
+  },
+  "child_notebook.undo_button": {
+   "text": "Zpět"
+  },
+  "child_notebook.redo_button": {
+   "text": "Znovu"
+  },
+  "child_notebook.eraser_rub_hint": {
+   "text": "Přejeď prstem a guma kresbu vygumuje."
+  }
+ },
+ "sk": {
+  "notify.approved_body_praise": {
+   "text": "{title} · {praise}"
+  },
+  "task_card.praise": {
+   "text": "„{praise}“"
+  },
+  "child_week.paused_day": {
+   "text": "Pauza – oddychuješ!"
+  },
+  "parent_today.approve_all_button": {
+   "text": "Schváliť všetky ({count})"
+  },
+  "parent_today.approve_all_late_note": {
+   "plural": {
+    "one": "1 úlohu po termíne skontrolujte zvlášť.",
+    "few": "{count} úlohy po termíne skontrolujte zvlášť.",
+    "many": "{count} úlohy po termíne skontrolujte zvlášť.",
+    "other": "{count} úloh po termíne skontrolujte zvlášť."
+   }
+  },
+  "parent_today.approve_all_sheet_title": {
+   "text": "Schváliť všetky"
+  },
+  "parent_today.approve_all_summary": {
+   "plural": {
+    "one": "Schvaľujete 1 úlohu. Body a nálepky dostanú deti ako zvyčajne.",
+    "few": "Schvaľujete {count} úlohy. Body a nálepky dostanú deti ako zvyčajne.",
+    "many": "Schvaľujete {count} úlohy. Body a nálepky dostanú deti ako zvyčajne.",
+    "other": "Schvaľujete {count} úloh. Body a nálepky dostanú deti ako zvyčajne."
+   }
+  },
+  "parent_today.praise_label": {
+   "text": "Pochvala (nepovinné)"
+  },
+  "parent_today.praise_placeholder": {
+   "text": "napr. Super, ďakujem!"
+  },
+  "parent_today.praise_hint": {
+   "text": "Deti ju uvidia v upozornení a pri úlohe."
+  },
+  "parent_today.approve_all_submit": {
+   "text": "Schváliť ({count})"
+  },
+  "parent_today.toast_approved_all": {
+   "plural": {
+    "one": "Schválená 1 úloha.",
+    "few": "Schválené {count} úlohy.",
+    "many": "Schválené {count} úlohy.",
+    "other": "Schválených {count} úloh."
+   }
+  },
+  "parent_today.paused_badge": {
+   "text": "Pauza do {date}"
+  },
+  "parent_week.paused_cell_aria": {
+   "text": "{name}, {date}: pauza"
+  },
+  "parent_week.legend_paused": {
+   "text": "pauza"
+  },
+  "parent_kid.notebook_tile_title": {
+   "text": "Notesík"
+  },
+  "parent_kid.notebook_tile_sub": {
+   "text": "Pozrieť si strany dieťaťa"
+  },
+  "parent_kid.pause_title": {
+   "text": "Pauza"
+  },
+  "parent_kid.pause_hint": {
+   "text": "Choroba alebo cesta? Na tie dni úlohy zmiznú a séria počká."
+  },
+  "parent_kid.pause_add_button": {
+   "text": "Pridať pauzu"
+  },
+  "parent_kid.pause_range": {
+   "text": "{from} – {to}"
+  },
+  "parent_kid.pause_reason_sick": {
+   "text": "Choroba"
+  },
+  "parent_kid.pause_reason_trip": {
+   "text": "Cesta",
+   "note": "„Wyjazd” = „Cesta”; „Dovolenka” zawęziłaby do urlopu."
+  },
+  "parent_kid.pause_reason_other": {
+   "text": "Iné"
+  },
+  "parent_kid.pause_change_button": {
+   "text": "Zmeniť"
+  },
+  "parent_kid.pause_sheet_title": {
+   "text": "Nová pauza"
+  },
+  "parent_kid.pause_sheet_hint": {
+   "text": "Úlohy z týchto dní zmiznú a séria sa nepreruší. Splnené a odoslané úlohy zostanú, body sa nezmenia."
+  },
+  "parent_kid.pause_children_label": {
+   "text": "Pre koho"
+  },
+  "parent_kid.pause_from_label": {
+   "text": "Od"
+  },
+  "parent_kid.pause_to_label": {
+   "text": "Do (vrátane)"
+  },
+  "parent_kid.pause_reason_label": {
+   "text": "Dôvod (nepovinné)"
+  },
+  "parent_kid.pause_save_button": {
+   "text": "Uložiť pauzu"
+  },
+  "parent_kid.err_pause_dates": {
+   "text": "Vyberte dieťa a dátumy: koniec nemôže byť pred začiatkom."
+  },
+  "parent_kid.pause_edit_title": {
+   "text": "Zmeniť pauzu"
+  },
+  "parent_kid.pause_end_label": {
+   "text": "Posledný deň pauzy"
+  },
+  "parent_kid.pause_end_now_button": {
+   "text": "Ukončiť pauzu teraz"
+  },
+  "parent_kid.pause_end_now_hint": {
+   "text": "Úlohy sa vrátia od dnes. Uplynulé dni pauzy zostanú bez zmeny."
+  },
+  "parent_kid.pause_cancel_button": {
+   "text": "Zrušiť pauzu"
+  },
+  "parent_kid.pause_cancel_hint": {
+   "text": "Úlohy z týchto dní sa vrátia, okrem tých, ktoré ste predtým ručne odstránili."
+  },
+  "parent_kid.toast_pause_saved": {
+   "text": "Pauza je uložená."
+  },
+  "parent_kid.toast_pause_ended": {
+   "text": "Pauza je ukončená. Úlohy sa vracajú od dnes."
+  },
+  "parent_kid.toast_pause_cancelled": {
+   "text": "Pauza je zrušená."
+  },
+  "parent_notebook.title": {
+   "text": "Notesík: {name}"
+  },
+  "parent_notebook.read_only_hint": {
+   "text": "Len na prezeranie. Strany môže meniť iba dieťa."
+  },
+  "parent_notebook.empty": {
+   "text": "Notesík je zatiaľ prázdny."
+  },
+  "child_today.paused_title": {
+   "text": "Voľno!"
+  },
+  "child_today.paused_body_tomorrow": {
+   "text": "Dnes oddychuješ. Úlohy sa vrátia zajtra."
+  },
+  "child_today.paused_body_date": {
+   "text": "Dnes oddychuješ. Úlohy sa vrátia {date}."
+  },
+  "child_notebook.undo_button": {
+   "text": "Späť"
+  },
+  "child_notebook.redo_button": {
+   "text": "Znova"
+  },
+  "child_notebook.eraser_rub_hint": {
+   "text": "Prejdi prstom a guma zotrie kresbu."
+  }
+ },
+ "lt": {
+  "notify.approved_body_praise": {
+   "text": "{title} · {praise}"
+  },
+  "task_card.praise": {
+   "text": "„{praise}“"
+  },
+  "child_week.paused_day": {
+   "text": "Pertrauka – ilsiesi!"
+  },
+  "parent_today.approve_all_button": {
+   "text": "Patvirtinti visas ({count})"
+  },
+  "parent_today.approve_all_late_note": {
+   "plural": {
+    "one": "{count} pavėluotą užduotį patikrinkite atskirai.",
+    "few": "{count} pavėluotas užduotis patikrinkite atskirai.",
+    "many": "{count} pavėluotos užduoties patikrinkite atskirai.",
+    "other": "{count} pavėluotų užduočių patikrinkite atskirai."
+   }
+  },
+  "parent_today.approve_all_sheet_title": {
+   "text": "Patvirtinti visas"
+  },
+  "parent_today.approve_all_summary": {
+   "plural": {
+    "one": "Tvirtinate {count} užduotį. Taškus ir lipdukus vaikai gaus kaip įprasta.",
+    "few": "Tvirtinate {count} užduotis. Taškus ir lipdukus vaikai gaus kaip įprasta.",
+    "many": "Tvirtinate {count} užduoties. Taškus ir lipdukus vaikai gaus kaip įprasta.",
+    "other": "Tvirtinate {count} užduočių. Taškus ir lipdukus vaikai gaus kaip įprasta."
+   }
+  },
+  "parent_today.praise_label": {
+   "text": "Pagyrimas (nebūtina)"
+  },
+  "parent_today.praise_placeholder": {
+   "text": "pvz., Puiku, ačiū!"
+  },
+  "parent_today.praise_hint": {
+   "text": "Vaikai jį matys pranešime ir prie užduoties."
+  },
+  "parent_today.approve_all_submit": {
+   "text": "Patvirtinti ({count})"
+  },
+  "parent_today.toast_approved_all": {
+   "plural": {
+    "one": "Patvirtinta {count} užduotis.",
+    "few": "Patvirtintos {count} užduotys.",
+    "many": "Patvirtinta {count} užduoties.",
+    "other": "Patvirtinta {count} užduočių."
+   }
+  },
+  "parent_today.paused_badge": {
+   "text": "Pertrauka iki {date}"
+  },
+  "parent_week.paused_cell_aria": {
+   "text": "{name}, {date}: pertrauka"
+  },
+  "parent_week.legend_paused": {
+   "text": "pertrauka"
+  },
+  "parent_kid.notebook_tile_title": {
+   "text": "Lipdukų knygelė"
+  },
+  "parent_kid.notebook_tile_sub": {
+   "text": "Peržiūrėti vaiko puslapius"
+  },
+  "parent_kid.pause_title": {
+   "text": "Pertrauka",
+   "note": "„Pauza” = „pertrauka” (lit. „pauzė” brzmi jak pauza w muzyce/odtwarzaniu). Propozycja do glosariusza."
+  },
+  "parent_kid.pause_hint": {
+   "text": "Liga ar kelionė? Tomis dienomis užduočių nebus, o serija palauks."
+  },
+  "parent_kid.pause_add_button": {
+   "text": "Pridėti pertrauką"
+  },
+  "parent_kid.pause_range": {
+   "text": "{from} – {to}"
+  },
+  "parent_kid.pause_reason_sick": {
+   "text": "Liga"
+  },
+  "parent_kid.pause_reason_trip": {
+   "text": "Kelionė"
+  },
+  "parent_kid.pause_reason_other": {
+   "text": "Kita"
+  },
+  "parent_kid.pause_change_button": {
+   "text": "Keisti"
+  },
+  "parent_kid.pause_sheet_title": {
+   "text": "Nauja pertrauka"
+  },
+  "parent_kid.pause_sheet_hint": {
+   "text": "Šių dienų užduotys dings, o serija nenutrūks. Atliktos ir pateiktos užduotys liks, taškai nepasikeis."
+  },
+  "parent_kid.pause_children_label": {
+   "text": "Kuriems vaikams"
+  },
+  "parent_kid.pause_from_label": {
+   "text": "Nuo"
+  },
+  "parent_kid.pause_to_label": {
+   "text": "Iki (imtinai)"
+  },
+  "parent_kid.pause_reason_label": {
+   "text": "Priežastis (nebūtina)"
+  },
+  "parent_kid.pause_save_button": {
+   "text": "Išsaugoti pertrauką"
+  },
+  "parent_kid.err_pause_dates": {
+   "text": "Pasirinkite vaiką ir datas: pabaiga negali būti anksčiau už pradžią."
+  },
+  "parent_kid.pause_edit_title": {
+   "text": "Keisti pertrauką"
+  },
+  "parent_kid.pause_end_label": {
+   "text": "Paskutinė pertraukos diena"
+  },
+  "parent_kid.pause_end_now_button": {
+   "text": "Baigti pertrauką dabar"
+  },
+  "parent_kid.pause_end_now_hint": {
+   "text": "Užduotys grįš nuo šiandien. Praėjusios pertraukos dienos nesikeis."
+  },
+  "parent_kid.pause_cancel_button": {
+   "text": "Atšaukti pertrauką"
+  },
+  "parent_kid.pause_cancel_hint": {
+   "text": "Šių dienų užduotys grįš, išskyrus tas, kurias anksčiau ištrynėte rankiniu būdu."
+  },
+  "parent_kid.toast_pause_saved": {
+   "text": "Pertrauka išsaugota."
+  },
+  "parent_kid.toast_pause_ended": {
+   "text": "Pertrauka baigta. Užduotys grįžta nuo šiandien."
+  },
+  "parent_kid.toast_pause_cancelled": {
+   "text": "Pertrauka atšaukta."
+  },
+  "parent_notebook.title": {
+   "text": "Lipdukų knygelė: {name}"
+  },
+  "parent_notebook.read_only_hint": {
+   "text": "Tik peržiūrai. Puslapius keisti gali tik vaikas."
+  },
+  "parent_notebook.empty": {
+   "text": "Lipdukų knygelė dar tuščia."
+  },
+  "child_today.paused_title": {
+   "text": "Laisva diena!"
+  },
+  "child_today.paused_body_tomorrow": {
+   "text": "Šiandien ilsiesi. Užduotys grįš rytoj."
+  },
+  "child_today.paused_body_date": {
+   "text": "Šiandien ilsiesi. Užduotys grįš {date}."
+  },
+  "child_notebook.undo_button": {
+   "text": "Atšaukti"
+  },
+  "child_notebook.redo_button": {
+   "text": "Pakartoti"
+  },
+  "child_notebook.eraser_rub_hint": {
+   "text": "Braukyk pirštu – trintukas ištrins piešinį."
+  }
+ }
+}

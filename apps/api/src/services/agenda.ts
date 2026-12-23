@@ -146,6 +146,7 @@ export async function buildAgenda(db: D1Database, family: FamilyRow, opts: Agend
         completionId: latest?.id ?? null,
         reportedAt: latest && latest.status !== 'rejected' ? latest.reported_at : null,
         rejection: s.rejection,
+        praise: latest?.status === 'approved' ? (latest.comment ?? null) : null,
       };
     });
 

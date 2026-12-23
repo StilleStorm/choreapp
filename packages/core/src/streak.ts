@@ -15,6 +15,9 @@
  *  - Shared "any one of you" tasks done on time by a sibling are neutral.
  *  - Days still in progress (something not yet due) neither count nor break.
  *  - A held shield ("Tarcza", below) turns a failed day into a neutral one.
+ *  - A day covered by a pause ("Pauza", illness or a trip) is neutral as a
+ *    whole: it neither extends nor breaks the streak ("seria czeka"), even
+ *    when the tasks the child had already done that day stay on it.
  *  - A task added at or after its due instant (a parent adding a task today
  *    on a past day) never breaks a streak: done on time (a parent's
  *    "Zrobione" vouches the due instant) it counts, otherwise it is neutral.
@@ -29,6 +32,11 @@ export interface StreakOccurrence {
   sharedMode: 'each' | 'any';
   /** Cancelled occurrences are ignored. */
   cancelled?: boolean;
+  /**
+   * The day is covered by a pause for this child: the whole day is neutral
+   * (set on every occurrence of that day; one is enough).
+   */
+  paused?: boolean;
   /** This child's completions. */
   own: readonly CompletionRecord[];
   /** Siblings' completions (only relevant for "any" tasks). */
@@ -92,11 +100,12 @@ export function dayResults(occurrences: readonly StreakOccurrence[], opts: Strea
     list.push(occurrenceResult(o, opts));
     byDay.set(o.date, list);
   }
+  const paused = new Set(occurrences.filter((o) => o.paused).map((o) => o.date));
   const out = new Map<LocalDate, DayResult>();
   for (const [date, results] of byDay) {
     const relevant = results.filter((r) => r !== 'neutral');
     let day: DayResult;
-    if (relevant.length === 0) day = 'empty';
+    if (relevant.length === 0 || paused.has(date)) day = 'empty';
     else if (relevant.includes('failed')) day = 'failed';
     else if (relevant.includes('pending')) day = 'pending';
     else day = 'complete';
@@ -114,6 +123,8 @@ export function dayResults(occurrences: readonly StreakOccurrence[], opts: Strea
  */
 export function tasksLeftToday(occurrences: readonly StreakOccurrence[], today: LocalDate, now: number): number {
   const todays = occurrences.filter((o) => o.date === today);
+  // A paused day can't grow the streak: nothing is "left" for it.
+  if (todays.some((o) => o.paused)) return 0;
   if (todays.some((o) => occurrenceResult(o, { now }) === 'failed')) return 0;
   // A late report waiting for the parent is pending too, but nothing is left to do.
   return todays.filter((o) => occurrenceResult(o, { now }) === 'pending' && !o.own.some((c) => c.status === 'reported')).length;
@@ -135,7 +146,7 @@ export function tasksLeftToday(occurrences: readonly StreakOccurrence[], today: 
  *    does not add to its length, so it never moves the child closer to a
  *    streak pack (7/14/30...). Packs follow `current`, which counts complete
  *    days only, so no pack is ever handed out for a shielded day.
- *  - Empty and pending days never consume (or earn) a shield.
+ *  - Empty (also paused) and pending days never consume (or earn) a shield.
  *  - Computed from history like the streak itself; nothing is stored.
  *
  * Strict vs display mode: shields are computed per mode from that mode's

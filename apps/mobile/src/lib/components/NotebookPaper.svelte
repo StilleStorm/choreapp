@@ -23,7 +23,8 @@
     border-radius: inherit;
     overflow: hidden;
     pointer-events: none;
-    background: var(--card-bg);
+    /* The adults' screens have no theme (no --card-bg): their cards' colour, never see-through. */
+    background: var(--card-bg, var(--surface));
   }
   .c-cream {
     background: #fff6dc;

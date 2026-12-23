@@ -1509,18 +1509,6 @@
  "child_notebook.edit_aria": {
   "text": "Chỉnh hình dán"
  },
- "child_notebook.move_left": {
-  "text": "Di chuyển sang trái"
- },
- "child_notebook.move_right": {
-  "text": "Di chuyển sang phải"
- },
- "child_notebook.move_up": {
-  "text": "Di chuyển lên"
- },
- "child_notebook.move_down": {
-  "text": "Di chuyển xuống"
- },
  "child_notebook.smaller": {
   "text": "Thu nhỏ"
  },
@@ -1601,12 +1589,6 @@
  },
  "child_notebook.mode_text": {
   "text": "Chữ"
- },
- "child_notebook.undo": {
-  "text": "Hủy bước vừa làm"
- },
- "child_notebook.redo": {
-  "text": "Làm lại bước vừa hủy"
  },
  "child_notebook.tools_title": {
   "text": "Vẽ bằng gì?"
@@ -1697,9 +1679,6 @@
  },
  "child_notebook.draw_hint": {
   "text": "Dùng ngón tay vẽ lên trang nhé. Đổi màu và dụng cụ vẽ bằng các nút bên dưới."
- },
- "child_notebook.eraser_hint": {
-  "text": "Chạm vào một nét, cả nét đó sẽ biến mất."
  },
  "child_notebook.stamps_hint": {
   "text": "Chạm vào trang để đóng dấu. Chạm vào con dấu để di chuyển nó."
@@ -1949,5 +1928,158 @@
  },
  "child_notebook.stamp.watermelon": {
   "text": "Dưa hấu"
+ },
+ "child_week.paused_day": {
+  "text": "Tạm nghỉ – thư giãn nhé!"
+ },
+ "parent_today.approve_all_button": {
+  "text": "Duyệt tất cả ({count})"
+ },
+ "parent_today.approve_all_late_note": {
+  "plural": {
+   "other": "Có {count} nhiệm vụ báo xong trễ hạn, hãy xem riêng từng nhiệm vụ."
+  }
+ },
+ "parent_today.approve_all_sheet_title": {
+  "text": "Duyệt tất cả"
+ },
+ "parent_today.approve_all_summary": {
+  "plural": {
+   "other": "Bạn sẽ duyệt {count} nhiệm vụ. Con vẫn nhận điểm và hình dán như mọi khi."
+  }
+ },
+ "parent_today.praise_label": {
+  "text": "Lời khen (không bắt buộc)"
+ },
+ "parent_today.praise_placeholder": {
+  "text": "Ví dụ: Giỏi quá, cảm ơn con!"
+ },
+ "parent_today.praise_hint": {
+  "text": "Con sẽ thấy lời khen trong thông báo và bên cạnh nhiệm vụ."
+ },
+ "parent_today.approve_all_submit": {
+  "text": "Duyệt ({count})"
+ },
+ "parent_today.toast_approved_all": {
+  "plural": {
+   "other": "Đã duyệt {count} nhiệm vụ."
+  }
+ },
+ "parent_today.paused_badge": {
+  "text": "Nghỉ đến {date}"
+ },
+ "parent_week.paused_cell_aria": {
+  "text": "{name}, {date}: tạm nghỉ"
+ },
+ "parent_week.legend_paused": {
+  "text": "tạm nghỉ"
+ },
+ "parent_kid.notebook_tile_title": {
+  "text": "Sổ dán hình"
+ },
+ "parent_kid.notebook_tile_sub": {
+  "text": "Xem các trang của con"
+ },
+ "parent_kid.pause_title": {
+  "text": "Tạm nghỉ"
+ },
+ "parent_kid.pause_hint": {
+  "text": "Con không khỏe hay đi xa? Những ngày đó sẽ không có nhiệm vụ, chuỗi ngày vẫn được giữ."
+ },
+ "parent_kid.pause_add_button": {
+  "text": "Thêm đợt tạm nghỉ"
+ },
+ "parent_kid.pause_range": {
+  "text": "{from} – {to}"
+ },
+ "parent_kid.pause_reason_sick": {
+  "text": "Không khỏe"
+ },
+ "parent_kid.pause_reason_trip": {
+  "text": "Đi xa"
+ },
+ "parent_kid.pause_reason_other": {
+  "text": "Khác"
+ },
+ "parent_kid.pause_change_button": {
+  "text": "Sửa"
+ },
+ "parent_kid.pause_sheet_title": {
+  "text": "Đợt tạm nghỉ mới"
+ },
+ "parent_kid.pause_sheet_hint": {
+  "text": "Nhiệm vụ trong những ngày này sẽ ẩn đi, chuỗi ngày không bị đứt. Nhiệm vụ đã làm xong hoặc đã báo xong vẫn giữ nguyên, điểm không thay đổi."
+ },
+ "parent_kid.pause_children_label": {
+  "text": "Cho ai"
+ },
+ "parent_kid.pause_from_label": {
+  "text": "Từ ngày"
+ },
+ "parent_kid.pause_to_label": {
+  "text": "Đến hết ngày"
+ },
+ "parent_kid.pause_reason_label": {
+  "text": "Lý do (không bắt buộc)"
+ },
+ "parent_kid.pause_save_button": {
+  "text": "Lưu đợt tạm nghỉ"
+ },
+ "parent_kid.err_pause_dates": {
+  "text": "Hãy chọn con và ngày. Ngày kết thúc không thể trước ngày bắt đầu."
+ },
+ "parent_kid.pause_edit_title": {
+  "text": "Sửa đợt tạm nghỉ"
+ },
+ "parent_kid.pause_end_label": {
+  "text": "Ngày cuối của đợt tạm nghỉ"
+ },
+ "parent_kid.pause_end_now_button": {
+  "text": "Kết thúc tạm nghỉ ngay"
+ },
+ "parent_kid.pause_end_now_hint": {
+  "text": "Nhiệm vụ sẽ trở lại từ hôm nay. Những ngày tạm nghỉ đã qua vẫn giữ nguyên."
+ },
+ "parent_kid.pause_cancel_button": {
+  "text": "Hủy đợt tạm nghỉ"
+ },
+ "parent_kid.pause_cancel_hint": {
+  "text": "Nhiệm vụ trong những ngày này sẽ trở lại, trừ những nhiệm vụ bạn đã tự xóa trước đó."
+ },
+ "parent_kid.toast_pause_saved": {
+  "text": "Đã lưu đợt tạm nghỉ."
+ },
+ "parent_kid.toast_pause_ended": {
+  "text": "Đã kết thúc tạm nghỉ. Nhiệm vụ trở lại từ hôm nay."
+ },
+ "parent_kid.toast_pause_cancelled": {
+  "text": "Đã hủy đợt tạm nghỉ."
+ },
+ "parent_notebook.title": {
+  "text": "Sổ dán hình của {name}"
+ },
+ "parent_notebook.read_only_hint": {
+  "text": "Chỉ để xem. Chỉ con mới thay đổi được các trang."
+ },
+ "parent_notebook.empty": {
+  "text": "Sổ dán hình vẫn còn trống."
+ },
+ "child_today.paused_title": {
+  "text": "Nghỉ ngơi thôi!"
+ },
+ "child_today.paused_body_tomorrow": {
+  "text": "Hôm nay nghỉ ngơi nhé. Ngày mai nhiệm vụ sẽ trở lại."
+ },
+ "child_today.paused_body_date": {
+  "text": "Hôm nay nghỉ ngơi nhé. Nhiệm vụ sẽ trở lại vào ngày {date}."
+ },
+ "child_notebook.undo_button": {
+  "text": "Lùi 1 bước"
+ },
+ "child_notebook.redo_button": {
+  "text": "Tiến 1 bước"
+ },
+ "child_notebook.eraser_rub_hint": {
+  "text": "Di ngón tay đến đâu, cục tẩy xóa đến đó nhé."
  }
 }

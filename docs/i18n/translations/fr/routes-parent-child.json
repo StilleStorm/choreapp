@@ -1525,18 +1525,6 @@
  "child_notebook.edit_aria": {
   "text": "Modifier l’autocollant"
  },
- "child_notebook.move_left": {
-  "text": "Déplacer vers la gauche"
- },
- "child_notebook.move_right": {
-  "text": "Déplacer vers la droite"
- },
- "child_notebook.move_up": {
-  "text": "Déplacer vers le haut"
- },
- "child_notebook.move_down": {
-  "text": "Déplacer vers le bas"
- },
  "child_notebook.smaller": {
   "text": "Réduire"
  },
@@ -1617,12 +1605,6 @@
  },
  "child_notebook.mode_text": {
   "text": "Texte"
- },
- "child_notebook.undo": {
-  "text": "Annuler"
- },
- "child_notebook.redo": {
-  "text": "Rétablir"
  },
  "child_notebook.tools_title": {
   "text": "Avec quoi dessines-tu ?"
@@ -1713,9 +1695,6 @@
  },
  "child_notebook.draw_hint": {
   "text": "Dessine sur la page avec ton doigt. Les boutons te permettent de changer de couleur et d’outil."
- },
- "child_notebook.eraser_hint": {
-  "text": "Appuie sur un trait : il disparaît en entier."
  },
  "child_notebook.stamps_hint": {
   "text": "Appuie sur la page pour poser un tampon. Appuie sur un tampon pour le déplacer."
@@ -1965,5 +1944,164 @@
  },
  "child_notebook.stamp.watermelon": {
   "text": "Pastèque"
+ },
+ "child_week.paused_day": {
+  "text": "Pause – repose-toi !"
+ },
+ "parent_today.approve_all_button": {
+  "text": "Tout valider ({count})"
+ },
+ "parent_today.approve_all_late_note": {
+  "plural": {
+   "one": "{count} mission en retard : à vérifier séparément.",
+   "many": "{count} de missions en retard : à vérifier séparément.",
+   "other": "{count} missions en retard : à vérifier séparément."
+  }
+ },
+ "parent_today.approve_all_sheet_title": {
+  "text": "Tout valider"
+ },
+ "parent_today.approve_all_summary": {
+  "plural": {
+   "one": "Vous validez {count} mission. Les enfants reçoivent leurs points et autocollants comme d’habitude.",
+   "many": "Vous validez {count} de missions. Les enfants reçoivent leurs points et autocollants comme d’habitude.",
+   "other": "Vous validez {count} missions. Les enfants reçoivent leurs points et autocollants comme d’habitude."
+  }
+ },
+ "parent_today.praise_label": {
+  "text": "Mot de félicitations (facultatif)"
+ },
+ "parent_today.praise_placeholder": {
+  "text": "Ex. : Super, merci !"
+ },
+ "parent_today.praise_hint": {
+  "text": "Les enfants le verront dans la notification et sur la mission."
+ },
+ "parent_today.approve_all_submit": {
+  "text": "Valider ({count})"
+ },
+ "parent_today.toast_approved_all": {
+  "plural": {
+   "one": "{count} mission validée.",
+   "many": "{count} de missions validées.",
+   "other": "{count} missions validées."
+  }
+ },
+ "parent_today.paused_badge": {
+  "text": "Jusqu’au {date}"
+ },
+ "parent_week.paused_cell_aria": {
+  "text": "{name}, {date} : pause"
+ },
+ "parent_week.legend_paused": {
+  "text": "pause"
+ },
+ "parent_kid.notebook_tile_title": {
+  "text": "Carnet"
+ },
+ "parent_kid.notebook_tile_sub": {
+  "text": "Voir les pages de votre enfant"
+ },
+ "parent_kid.pause_title": {
+  "text": "Pause"
+ },
+ "parent_kid.pause_hint": {
+  "text": "Malade ou en voyage ? Ces jours-là, les missions disparaissent et la série attend."
+ },
+ "parent_kid.pause_add_button": {
+  "text": "Ajouter une pause"
+ },
+ "parent_kid.pause_range": {
+  "text": "du {from} au {to}"
+ },
+ "parent_kid.pause_reason_sick": {
+  "text": "Maladie"
+ },
+ "parent_kid.pause_reason_trip": {
+  "text": "Voyage"
+ },
+ "parent_kid.pause_reason_other": {
+  "text": "Autre"
+ },
+ "parent_kid.pause_change_button": {
+  "text": "Modifier"
+ },
+ "parent_kid.pause_sheet_title": {
+  "text": "Nouvelle pause"
+ },
+ "parent_kid.pause_sheet_hint": {
+  "text": "Les missions de ces jours-là disparaissent et la série ne s’interrompt pas. Les missions déjà faites ou envoyées sont conservées, et les points ne changent pas."
+ },
+ "parent_kid.pause_children_label": {
+  "text": "Pour qui"
+ },
+ "parent_kid.pause_from_label": {
+  "text": "Premier jour"
+ },
+ "parent_kid.pause_to_label": {
+  "text": "Dernier jour"
+ },
+ "parent_kid.pause_reason_label": {
+  "text": "Motif (facultatif)"
+ },
+ "parent_kid.pause_save_button": {
+  "text": "Enregistrer la pause"
+ },
+ "parent_kid.err_pause_dates": {
+  "text": "Choisissez un enfant et les dates : la fin ne peut pas précéder le début."
+ },
+ "parent_kid.pause_edit_title": {
+  "text": "Modifier la pause"
+ },
+ "parent_kid.pause_end_label": {
+  "text": "Dernier jour de pause"
+ },
+ "parent_kid.pause_end_now_button": {
+  "text": "Arrêter la pause maintenant"
+ },
+ "parent_kid.pause_end_now_hint": {
+  "text": "Les missions reprennent dès aujourd’hui. Les jours de pause déjà passés ne changent pas."
+ },
+ "parent_kid.pause_cancel_button": {
+  "text": "Annuler la pause"
+ },
+ "parent_kid.pause_cancel_hint": {
+  "text": "Les missions de ces jours-là reviennent, sauf celles que vous aviez supprimées vous-même."
+ },
+ "parent_kid.toast_pause_saved": {
+  "text": "Pause enregistrée."
+ },
+ "parent_kid.toast_pause_ended": {
+  "text": "Pause terminée. Les missions reprennent dès aujourd’hui."
+ },
+ "parent_kid.toast_pause_cancelled": {
+  "text": "Pause annulée."
+ },
+ "parent_notebook.title": {
+  "text": "Carnet : {name}"
+ },
+ "parent_notebook.read_only_hint": {
+  "text": "Lecture seule. Seul votre enfant peut modifier les pages."
+ },
+ "parent_notebook.empty": {
+  "text": "Le carnet est encore vide."
+ },
+ "child_today.paused_title": {
+  "text": "Repos !"
+ },
+ "child_today.paused_body_tomorrow": {
+  "text": "Aujourd’hui, tu te reposes. Tes missions reviennent demain."
+ },
+ "child_today.paused_body_date": {
+  "text": "Aujourd’hui, tu te reposes. Tes missions reviennent le {date}."
+ },
+ "child_notebook.undo_button": {
+  "text": "Annuler"
+ },
+ "child_notebook.redo_button": {
+  "text": "Rétablir"
+ },
+ "child_notebook.eraser_rub_hint": {
+  "text": "Passe ton doigt là où tu veux effacer."
  }
 }

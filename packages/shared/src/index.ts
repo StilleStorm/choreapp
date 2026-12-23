@@ -300,6 +300,47 @@ export type ApproveBody = z.infer<typeof approveBody>;
 
 export const rejectBody = z.object({ comment: z.string().trim().max(300).nullable().optional() });
 
+/** Longest praise an adult can add to "Zatwierdź wszystkie" (completion.comment). */
+export const PRAISE_MAX = 80;
+/** Most reports one "Zatwierdź wszystkie" request approves (each runs the full approval; the app sends more in turn). */
+export const APPROVE_ALL_MAX = 15;
+
+/**
+ * "Zatwierdź wszystkie" (1.0.31): the reports the adult saw on screen, approved
+ * one by one through the same path as a single approval. Late reports are
+ * skipped (they need "Zalicz" / "Za mniej" / "Odrzuć" one at a time).
+ */
+export const approveAllBody = z.object({
+  completionIds: z.array(id).min(1).max(APPROVE_ALL_MAX),
+  /** Optional praise for every one of them, shown to the child. */
+  comment: z.string().trim().max(PRAISE_MAX).nullable().optional(),
+  /** Idempotency key generated when the button is shown, so a retry approves once. */
+  clientOpId: z.string().min(8).max(64),
+});
+export type ApproveAllBody = z.infer<typeof approveAllBody>;
+
+// ---------------------------------------------------------------------------
+// Pauza (1.0.31): illness or a trip, the child's tasks are off for some days
+// ---------------------------------------------------------------------------
+
+export const PAUSE_REASONS = ['sick', 'trip', 'other'] as const;
+export type PauseReason = (typeof PAUSE_REASONS)[number];
+/** Longest pause (days, both ends included): long summer holidays. */
+export const PAUSE_MAX_DAYS = 92;
+/** How far back a pause may start (a parent catching up on a sick day). */
+export const PAUSE_PAST_DAYS = 7;
+
+export const pauseBody = z.object({
+  memberIds: z.array(id).min(1).max(20),
+  startDate: localDate,
+  endDate: localDate,
+  reason: z.enum(PAUSE_REASONS).nullable().optional(),
+});
+export type PauseBody = z.infer<typeof pauseBody>;
+
+/** Moves the end of a pause (shorter or longer). Ending it yesterday ends it now. */
+export const pausePatch = z.object({ endDate: localDate });
+
 // ---------------------------------------------------------------------------
 // Notesik (the child's notebook, 1.0.30): stored and sent one page at a time
 // ---------------------------------------------------------------------------

@@ -63,8 +63,15 @@ export interface Paper {
 }
 export const DEFAULT_PAPER: Paper = { p: 'lines', c: 'theme' };
 
-/** Drawing tools; how each looks is decided when drawing on screen, only the tool is stored. */
-export const INK_TOOLS = ['pen', 'felt', 'marker', 'crayon', 'brush', 'paint'] as const;
+/**
+ * Drawing tools; how each looks is decided when drawing on screen, only the
+ * tool is stored. 'eraser' (1.0.31) is a line too: it rubs out the lines
+ * drawn before it where it passes (stickers, stamps and texts never), and
+ * counts towards the page's lines and points like any line. Apps of 1.0.30
+ * drop lines of a tool they don't know (normalizePage), so they show such a
+ * page without the rubbing out and never fail on it.
+ */
+export const INK_TOOLS = ['pen', 'felt', 'marker', 'crayon', 'brush', 'paint', 'eraser'] as const;
 export type InkTool = (typeof INK_TOOLS)[number];
 /** Colours are indexes into the app's palette (one palette for all tools, stamps and texts). */
 export const INK_COLORS = 12;

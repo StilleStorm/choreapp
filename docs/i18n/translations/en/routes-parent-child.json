@@ -1517,18 +1517,6 @@
  "child_notebook.edit_aria": {
   "text": "Edit sticker"
  },
- "child_notebook.move_left": {
-  "text": "Move left"
- },
- "child_notebook.move_right": {
-  "text": "Move right"
- },
- "child_notebook.move_up": {
-  "text": "Move up"
- },
- "child_notebook.move_down": {
-  "text": "Move down"
- },
  "child_notebook.smaller": {
   "text": "Make smaller"
  },
@@ -1609,12 +1597,6 @@
  },
  "child_notebook.mode_text": {
   "text": "Text"
- },
- "child_notebook.undo": {
-  "text": "Undo"
- },
- "child_notebook.redo": {
-  "text": "Redo"
  },
  "child_notebook.tools_title": {
   "text": "What will you draw with?"
@@ -1705,9 +1687,6 @@
  },
  "child_notebook.draw_hint": {
   "text": "Draw on the page with your finger. Use the buttons to change the color and tool."
- },
- "child_notebook.eraser_hint": {
-  "text": "Tap a line and the whole line disappears."
  },
  "child_notebook.stamps_hint": {
   "text": "Tap the page to add a stamp. Tap a stamp to move it."
@@ -1957,5 +1936,161 @@
  },
  "child_notebook.stamp.watermelon": {
   "text": "Watermelon"
+ },
+ "child_week.paused_day": {
+  "text": "Time off — rest up!"
+ },
+ "parent_today.approve_all_button": {
+  "text": "Approve all ({count})"
+ },
+ "parent_today.approve_all_late_note": {
+  "plural": {
+   "one": "Check 1 late mission separately.",
+   "other": "Check {count} late missions separately."
+  }
+ },
+ "parent_today.approve_all_sheet_title": {
+  "text": "Approve all"
+ },
+ "parent_today.approve_all_summary": {
+  "plural": {
+   "one": "You’re approving 1 mission. Kids get their points and stickers as usual.",
+   "other": "You’re approving {count} missions. Kids get their points and stickers as usual."
+  }
+ },
+ "parent_today.praise_label": {
+  "text": "Praise (optional)"
+ },
+ "parent_today.praise_placeholder": {
+  "text": "e.g., Great job, thank you!"
+ },
+ "parent_today.praise_hint": {
+  "text": "Your kids will see it in the notification and on the mission."
+ },
+ "parent_today.approve_all_submit": {
+  "text": "Approve ({count})"
+ },
+ "parent_today.toast_approved_all": {
+  "plural": {
+   "one": "1 mission approved.",
+   "other": "{count} missions approved."
+  }
+ },
+ "parent_today.paused_badge": {
+  "text": "Off until {date}"
+ },
+ "parent_week.paused_cell_aria": {
+  "text": "{name}, {date}: time off"
+ },
+ "parent_week.legend_paused": {
+  "text": "time off"
+ },
+ "parent_kid.notebook_tile_title": {
+  "text": "Sticker book"
+ },
+ "parent_kid.notebook_tile_sub": {
+  "text": "See your kid’s pages"
+ },
+ "parent_kid.pause_title": {
+  "text": "Time off"
+ },
+ "parent_kid.pause_hint": {
+  "text": "Sick or away? Missions disappear for those days, and the streak is put on hold."
+ },
+ "parent_kid.pause_add_button": {
+  "text": "Add time off"
+ },
+ "parent_kid.pause_range": {
+  "text": "{from} – {to}"
+ },
+ "parent_kid.pause_reason_sick": {
+  "text": "Sick"
+ },
+ "parent_kid.pause_reason_trip": {
+  "text": "Trip"
+ },
+ "parent_kid.pause_reason_other": {
+  "text": "Other"
+ },
+ "parent_kid.pause_change_button": {
+  "text": "Edit"
+ },
+ "parent_kid.pause_sheet_title": {
+  "text": "Add time off"
+ },
+ "parent_kid.pause_sheet_hint": {
+  "text": "Missions on those days will disappear, and the streak won’t break. Missions already done or sent in aren’t affected, and points don’t change."
+ },
+ "parent_kid.pause_children_label": {
+  "text": "Which kids"
+ },
+ "parent_kid.pause_from_label": {
+  "text": "First day"
+ },
+ "parent_kid.pause_to_label": {
+  "text": "Last day"
+ },
+ "parent_kid.pause_reason_label": {
+  "text": "Reason (optional)"
+ },
+ "parent_kid.pause_save_button": {
+  "text": "Save time off"
+ },
+ "parent_kid.err_pause_dates": {
+  "text": "Choose a kid and the dates. The last day can’t be before the first."
+ },
+ "parent_kid.pause_edit_title": {
+  "text": "Edit time off"
+ },
+ "parent_kid.pause_end_label": {
+  "text": "Last day off"
+ },
+ "parent_kid.pause_end_now_button": {
+  "text": "End time off now"
+ },
+ "parent_kid.pause_end_now_hint": {
+  "text": "Missions come back starting today. Past days off stay as they are."
+ },
+ "parent_kid.pause_cancel_button": {
+  "text": "Cancel time off"
+ },
+ "parent_kid.pause_cancel_hint": {
+  "text": "Missions on those days will come back, except any you deleted by hand earlier."
+ },
+ "parent_kid.toast_pause_saved": {
+  "text": "Time off saved."
+ },
+ "parent_kid.toast_pause_ended": {
+  "text": "Time off ended. Missions are back starting today."
+ },
+ "parent_kid.toast_pause_cancelled": {
+  "text": "Time off canceled."
+ },
+ "parent_notebook.title": {
+  "text": "Sticker book: {name}"
+ },
+ "parent_notebook.read_only_hint": {
+  "text": "View only. Only your kid can change the pages."
+ },
+ "parent_notebook.empty": {
+  "text": "The sticker book is still empty."
+ },
+ "child_today.paused_title": {
+  "text": "Day off!"
+ },
+ "child_today.paused_body_tomorrow": {
+  "text": "You’re resting today. Your missions are back tomorrow."
+ },
+ "child_today.paused_body_date": {
+  "text": "You’re resting today. Your missions are back on {date}."
+ },
+ "child_notebook.undo_button": {
+  "text": "Undo"
+ },
+ "child_notebook.redo_button": {
+  "text": "Redo"
+ },
+ "child_notebook.eraser_rub_hint": {
+  "text": "Rub your finger over the parts you want to erase."
  }
 }

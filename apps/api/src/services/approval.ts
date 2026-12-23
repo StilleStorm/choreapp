@@ -3,7 +3,7 @@
  * points land in the ledger, a shared "any" task closes for the siblings,
  * and rewards (random sticker, streak pack) are evaluated.
  */
-import { approvedReportTime, lateGraceEnd } from '@choreapp/core';
+import { addedAfterDue, approvedReportTime, dueInstant, lateGraceEnd } from '@choreapp/core';
 import type { DropResultDto } from '@choreapp/shared';
 import type { Env } from '../env.js';
 import { newId } from '../lib/crypto.js';
@@ -32,12 +32,14 @@ export interface PendingCompletion {
   due_time: string | null;
   /** The language to write to the child in (`readerLocaleSql`), for the notification about the review. */
   locale: string;
+  /** When the task was created (a task added after its deadline is never late). */
+  task_created_at: number;
 }
 
 export async function loadPendingCompletion(env: Env, familyId: string, completionId: string): Promise<PendingCompletion> {
   const c = await first<PendingCompletion>(
     env.DB,
-    `SELECT c.id, c.occurrence_id, c.member_id, c.status, c.reported_at, t.points, t.shared_mode, t.title, o.date, t.due_time, ${readerLocaleSql('m')} AS locale
+    `SELECT c.id, c.occurrence_id, c.member_id, c.status, c.reported_at, t.points, t.shared_mode, t.title, o.date, t.due_time, ${readerLocaleSql('m')} AS locale, t.created_at AS task_created_at
        FROM completion c JOIN occurrence o ON o.id = c.occurrence_id JOIN task t ON t.id = o.task_id
        JOIN member m ON m.id = c.member_id
       WHERE c.id = ? AND t.family_id = ?`,
@@ -49,6 +51,16 @@ export async function loadPendingCompletion(env: Env, familyId: string, completi
   return c;
 }
 
+/**
+ * Reported after its due time (and not a task added after it): the adult
+ * decides one by one ("Zalicz", "Za mniej", "Odrzuć"), so "Zatwierdź
+ * wszystkie" leaves it. The same rule as ApprovalDto.late.
+ */
+export function isLateReport(c: Pick<PendingCompletion, 'reported_at' | 'date' | 'due_time' | 'task_created_at'>, tz: string): boolean {
+  const due = dueInstant(c.date, c.due_time, tz);
+  return c.reported_at > due && !addedAfterDue(c.task_created_at, due);
+}
+
 export async function approve(
   env: Env,
   family: FamilyRow,
@@ -58,6 +70,8 @@ export async function approve(
   now = Date.now(),
   /** "Zalicz za mniej": 0..task points (checked by the caller). Default: the task's points. */
   points?: number,
+  /** "Zatwierdź wszystkie" (1.0.31): the adult's praise for the child and the batch's idempotency key. */
+  batch?: { comment: string | null; opId: string },
 ): Promise<DropResultDto> {
   // Reported after the grace (from 05:00 the next morning): the day is past. The
   // parent may still reject it, but to approve it they move it to today first.
@@ -66,11 +80,14 @@ export async function approve(
   // A report late but on the occurrence's own day counts on time once approved (the parent decided).
   const reportedAt = approvedReportTime(completion.reported_at, completion.date, completion.due_time, family.timezone);
   // Claim the review atomically so two parents tapping at once can't double-pay.
-  const claimed = await env.DB.prepare(
-    "UPDATE completion SET status = 'approved', reviewed_at = ?, reviewed_by = ?, reported_at = ? WHERE id = ? AND status = 'reported'",
-  )
-    .bind(now, reviewerId, reportedAt, completion.id)
-    .run();
+  const claimed = await (batch
+    ? env.DB.prepare(
+        "UPDATE completion SET status = 'approved', reviewed_at = ?, reviewed_by = ?, reported_at = ?, comment = ?, approve_op_id = ? WHERE id = ? AND status = 'reported'",
+      ).bind(now, reviewerId, reportedAt, batch.comment, batch.opId, completion.id)
+    : env.DB.prepare(
+        "UPDATE completion SET status = 'approved', reviewed_at = ?, reviewed_by = ?, reported_at = ? WHERE id = ? AND status = 'reported'",
+      ).bind(now, reviewerId, reportedAt, completion.id)
+  ).run();
   if (claimed.meta.changes !== 1) throw new ApiError(409, 'not_pending');
 
   const stmts = [

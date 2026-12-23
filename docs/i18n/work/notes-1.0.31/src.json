@@ -1,0 +1,17 @@
+{
+ "_about": "Release notes for version 1.0.31. Two texts per language. Names of screens, tabs, buttons and settings in quotes MUST be the exact strings the app shows in that language (look them up in docs/i18n/translations/<lang>/): tab parent_layout.tab_kids, tab parent_layout.tab_today, button parent_today.approve_all_button (without the count), tile parent_kid.notebook_tile_title / child_profile.notebook_title, buttons child_notebook.undo_button and child_notebook.redo_button, setting parent_settings.quiet_hours_label. 'Pause' = glossary term pause. The streak (glossary streak) is not broken by a pause. Do not mention Christmas/holidays or countries.",
+ "notes.play": {
+  "pl": "Nowości:\n• Pauza na chorobę albo wyjazd: w zakładce „Dzieci” wyłączasz zadania dziecka na kilka dni, a seria czeka.\n• „Zatwierdź wszystkie” na ekranie „Dziś” – zgłoszenia za jednym razem, z pochwałą dla dziecka.\n• Rodzic może obejrzeć „Notesik” dziecka (tylko do oglądania).\n• Gumka ściera tylko tam, gdzie przesuniesz palcem. Pod stroną są przyciski „Cofnij” i „Powtórz”.\n• „Godziny ciszy” włączasz przełącznikiem.",
+  "who": "parent",
+  "max": 500,
+  "where": "Google Play, pole „Co nowego”.",
+  "where_en": "Google Play 'What's new' field of the test release. Plain text, bullets with '•', no formatting."
+ },
+ "notes.email": {
+  "pl": "Dziecko się rozchorowało albo jedziecie na wyjazd? W zakładce „Dzieci”, na karcie dziecka, dodacie pauzę: zadania z tych dni znikają, a seria czeka na powrót.\nNa ekranie „Dziś” zatwierdzicie wszystkie zgłoszenia za jednym razem i dopiszecie pochwałę – dziecko zobaczy ją przy zadaniu. Na karcie dziecka obejrzycie też jego „Notesik”.\nW notesiku gumka ściera teraz tylko tam, gdzie przesunie się palec, a pod stroną są wyraźne przyciski „Cofnij” i „Powtórz” (dziękujemy za zgłoszenie!).",
+  "who": "parent",
+  "max": 650,
+  "where": "E-mail do testerów, akapit „co nowego”.",
+  "where_en": "E-mail to testers, the 'what's new' paragraph between the greeting and the links. Addressed to the testers (parents) in the plural, warm tone; three short paragraphs."
+ }
+}

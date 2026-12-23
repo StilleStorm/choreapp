@@ -1533,18 +1533,6 @@
  "child_notebook.edit_aria": {
   "text": "Upravit samolepku"
  },
- "child_notebook.move_left": {
-  "text": "Posunout doleva"
- },
- "child_notebook.move_right": {
-  "text": "Posunout doprava"
- },
- "child_notebook.move_up": {
-  "text": "Posunout nahoru"
- },
- "child_notebook.move_down": {
-  "text": "Posunout dolů"
- },
  "child_notebook.smaller": {
   "text": "Zmenšit"
  },
@@ -1625,12 +1613,6 @@
  },
  "child_notebook.mode_text": {
   "text": "Nápis"
- },
- "child_notebook.undo": {
-  "text": "Zpět"
- },
- "child_notebook.redo": {
-  "text": "Znovu"
  },
  "child_notebook.tools_title": {
   "text": "Čím kreslíš?"
@@ -1721,9 +1703,6 @@
  },
  "child_notebook.draw_hint": {
   "text": "Kresli prstem na stranu. Barvu a nástroj změníš tlačítky."
- },
- "child_notebook.eraser_hint": {
-  "text": "Klepni na čáru a celá zmizí."
  },
  "child_notebook.stamps_hint": {
   "text": "Klepni na stranu a přidáš razítko. Klepni na razítko a můžeš ho posunout."
@@ -1973,5 +1952,167 @@
  },
  "child_notebook.stamp.watermelon": {
   "text": "Meloun"
+ },
+ "child_week.paused_day": {
+  "text": "Pauza – odpočíváš!"
+ },
+ "parent_today.approve_all_button": {
+  "text": "Schválit vše ({count})"
+ },
+ "parent_today.approve_all_late_note": {
+  "plural": {
+   "one": "1 úkol po termínu zkontrolujte zvlášť.",
+   "few": "{count} úkoly po termínu zkontrolujte zvlášť.",
+   "many": "{count} úkolu po termínu zkontrolujte zvlášť.",
+   "other": "{count} úkolů po termínu zkontrolujte zvlášť."
+  }
+ },
+ "parent_today.approve_all_sheet_title": {
+  "text": "Schválit vše"
+ },
+ "parent_today.approve_all_summary": {
+  "plural": {
+   "one": "Schvalujete 1 úkol. Body a samolepky dostanou děti jako obvykle.",
+   "few": "Schvalujete {count} úkoly. Body a samolepky dostanou děti jako obvykle.",
+   "many": "Schvalujete {count} úkolu. Body a samolepky dostanou děti jako obvykle.",
+   "other": "Schvalujete {count} úkolů. Body a samolepky dostanou děti jako obvykle."
+  }
+ },
+ "parent_today.praise_label": {
+  "text": "Pochvala (nepovinné)"
+ },
+ "parent_today.praise_placeholder": {
+  "text": "např. Super, děkuju!"
+ },
+ "parent_today.praise_hint": {
+  "text": "Děti ji uvidí v oznámení a u úkolu."
+ },
+ "parent_today.approve_all_submit": {
+  "text": "Schválit ({count})"
+ },
+ "parent_today.toast_approved_all": {
+  "plural": {
+   "one": "Schválen 1 úkol.",
+   "few": "Schváleny {count} úkoly.",
+   "many": "Schváleno {count} úkolu.",
+   "other": "Schváleno {count} úkolů."
+  }
+ },
+ "parent_today.paused_badge": {
+  "text": "Pauza do {date}"
+ },
+ "parent_week.paused_cell_aria": {
+  "text": "{name}, {date}: pauza"
+ },
+ "parent_week.legend_paused": {
+  "text": "pauza"
+ },
+ "parent_kid.notebook_tile_title": {
+  "text": "Notýsek"
+ },
+ "parent_kid.notebook_tile_sub": {
+  "text": "Prohlédnout strany dítěte"
+ },
+ "parent_kid.pause_title": {
+  "text": "Pauza"
+ },
+ "parent_kid.pause_hint": {
+  "text": "Nemoc nebo výlet? Na ty dny úkoly zmizí a série počká."
+ },
+ "parent_kid.pause_add_button": {
+  "text": "Přidat pauzu"
+ },
+ "parent_kid.pause_range": {
+  "text": "{from} – {to}"
+ },
+ "parent_kid.pause_reason_sick": {
+  "text": "Nemoc"
+ },
+ "parent_kid.pause_reason_trip": {
+  "text": "Výlet"
+ },
+ "parent_kid.pause_reason_other": {
+  "text": "Jiné"
+ },
+ "parent_kid.pause_change_button": {
+  "text": "Změnit"
+ },
+ "parent_kid.pause_sheet_title": {
+  "text": "Nová pauza"
+ },
+ "parent_kid.pause_sheet_hint": {
+  "text": "Úkoly z těchto dnů zmizí a série se nepřeruší. Splněné a odeslané úkoly zůstanou, body se nezmění."
+ },
+ "parent_kid.pause_children_label": {
+  "text": "Pro koho"
+ },
+ "parent_kid.pause_from_label": {
+  "text": "Od"
+ },
+ "parent_kid.pause_to_label": {
+  "text": "Do (včetně)"
+ },
+ "parent_kid.pause_reason_label": {
+  "text": "Důvod (nepovinné)"
+ },
+ "parent_kid.pause_save_button": {
+  "text": "Uložit pauzu"
+ },
+ "parent_kid.err_pause_dates": {
+  "text": "Vyberte dítě a termín. Konec nemůže být před začátkem."
+ },
+ "parent_kid.pause_edit_title": {
+  "text": "Změnit pauzu"
+ },
+ "parent_kid.pause_end_label": {
+  "text": "Poslední den pauzy"
+ },
+ "parent_kid.pause_end_now_button": {
+  "text": "Ukončit pauzu hned"
+ },
+ "parent_kid.pause_end_now_hint": {
+  "text": "Úkoly se vrátí od dneška. Uplynulé dny pauzy zůstanou beze změny."
+ },
+ "parent_kid.pause_cancel_button": {
+  "text": "Zrušit pauzu"
+ },
+ "parent_kid.pause_cancel_hint": {
+  "text": "Úkoly z těchto dnů se vrátí, kromě těch, které byly dříve ručně smazány."
+ },
+ "parent_kid.toast_pause_saved": {
+  "text": "Pauza uložena."
+ },
+ "parent_kid.toast_pause_ended": {
+  "text": "Pauza ukončena. Úkoly se vracejí od dneška."
+ },
+ "parent_kid.toast_pause_cancelled": {
+  "text": "Pauza zrušena."
+ },
+ "parent_notebook.title": {
+  "text": "Notýsek: {name}"
+ },
+ "parent_notebook.read_only_hint": {
+  "text": "Jen k prohlížení. Strany může měnit jen dítě."
+ },
+ "parent_notebook.empty": {
+  "text": "Notýsek je zatím prázdný."
+ },
+ "child_today.paused_title": {
+  "text": "Volno!"
+ },
+ "child_today.paused_body_tomorrow": {
+  "text": "Dnes odpočíváš. Úkoly se vrátí zítra."
+ },
+ "child_today.paused_body_date": {
+  "text": "Dnes odpočíváš. Úkoly se vrátí {date}."
+ },
+ "child_notebook.undo_button": {
+  "text": "Zpět"
+ },
+ "child_notebook.redo_button": {
+  "text": "Znovu"
+ },
+ "child_notebook.eraser_rub_hint": {
+  "text": "Přejeď prstem tam, kde chceš kresbu vygumovat."
  }
 }

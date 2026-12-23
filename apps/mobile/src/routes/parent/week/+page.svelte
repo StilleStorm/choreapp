@@ -12,6 +12,7 @@
   import { dayMonth, longDate, weekdayShort } from '#lib/format.js';
   import { t } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
+  import { pauseOn } from '#lib/pause.js';
   import { session } from '#lib/session.svelte.js';
 
   let start = $state<LocalDate>(startOfIsoWeek(session.today));
@@ -107,6 +108,11 @@
                       >
                         {c.done}/{total(c)}
                       </button>
+                    {:else if pauseOn(week.pauses, row.memberId, c.date)}
+                      <!-- A pause (illness, a trip): the child's tasks are off that day. -->
+                      <span class="cell empty-cell paused-cell" role="img" aria-label={t('parent_week.paused_cell_aria', { name: m?.name ?? '', date: longDate(c.date) })}>
+                        <Icon name="moon" size={16} />
+                      </span>
                     {:else}
                       <span class="cell empty-cell">·</span>
                     {/if}
@@ -121,6 +127,7 @@
         <span><i class="sw done"></i> {t('parent_week.legend_all_done')}</span>
         <span><i class="sw waiting"></i> {t('parent_week.legend_waiting')}</span>
         <span><i class="sw overdue"></i> {t('parent_week.legend_overdue')}</span>
+        {#if week.pauses?.length}<span class="paused-legend"><Icon name="moon" size={12} /> {t('parent_week.legend_paused')}</span>{/if}
       </div>
     {/if}
   {:else if !error}
@@ -221,6 +228,14 @@
     background: transparent;
     color: var(--border);
     cursor: default;
+  }
+  .paused-cell {
+    color: var(--accent);
+  }
+  .paused-legend {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
   }
   .legend {
     display: flex;

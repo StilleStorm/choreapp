@@ -25,6 +25,7 @@ import { buildAgenda } from '../services/agenda.js';
 import { plMessage } from '../lib/i18n.js';
 import { notifyNewTask } from '../services/notify.js';
 import { generateForTask } from '../services/occurrences.js';
+import { pausesInRange } from '../services/pauses.js';
 import {
   dropUnreportedOccurrences,
   editSeries,
@@ -380,7 +381,7 @@ export const tasks = new Hono<AppBindings>()
       memberId: member,
       includeOverdue: q.overdue === '1',
     });
-    const dto: AgendaDto = { today, now, items };
+    const dto: AgendaDto = { today, now, items, pauses: await pausesInRange(c.env.DB, family.id, from, to, member) };
     return c.json(dto);
   })
 
@@ -414,6 +415,6 @@ export const tasks = new Hono<AppBindings>()
         return cell;
       }),
     }));
-    const dto: WeekDto = { start, days, rows };
+    const dto: WeekDto = { start, days, rows, pauses: await pausesInRange(c.env.DB, family.id, start, days[6]!) };
     return c.json(dto);
   });

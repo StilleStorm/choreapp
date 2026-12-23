@@ -1,4 +1,4 @@
-import { localDateAt } from '@choreapp/core';
+import { addDays, localDateAt } from '@choreapp/core';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { addChild, call, env, legacyChildPhoto, registerFamily, uniqueEmail, withCustomPacks, type Family } from './helpers.js';
 
@@ -38,6 +38,14 @@ async function busyFamily() {
   await call('PUT', '/v1/me/avatar', { token: dad.token, raw: new Uint8Array([4, 5, 6]), contentType: 'image/png' });
   await call('POST', '/v1/devices', { token: kid.token, json: { pushToken: `tok-${Date.now()}-${op++}` } });
   await call('PUT', '/v1/me/notebook/pages/page-0001', { token: kid.token, json: { baseRev: 0, page: { stickers: [] } } });
+  // A pause by the second adult, over days of a daily task (skips that point at the pause).
+  await call('POST', '/v1/tasks', {
+    token: dad.token,
+    json: { title: 'Zęby', icon: 'tooth', assignees: [kid.id], startDate: today, recurrence: { kind: 'daily' }, points: 5 },
+  });
+  const tomorrow = addDays(today, 1);
+  const paused = await call('POST', '/v1/pauses', { token: dad.token, json: { memberIds: [kid.id], startDate: tomorrow, endDate: tomorrow, reason: 'trip' } });
+  if (paused.status !== 201) throw new Error(`pause failed: ${JSON.stringify(paused.body)}`);
   return { fam, dad, kid };
 }
 
@@ -60,6 +68,8 @@ async function leftovers(memberId: string): Promise<Record<string, number>> {
     notebook_page: 'SELECT COUNT(*) AS n FROM notebook_page WHERE member_id = ?1',
     notification_outbox: 'SELECT COUNT(*) AS n FROM notification_outbox WHERE member_id = ?1',
     password_reset: 'SELECT COUNT(*) AS n FROM password_reset WHERE member_id = ?1',
+    pause: 'SELECT COUNT(*) AS n FROM pause WHERE member_id = ?1 OR created_by = ?1',
+    occurrence_skip: 'SELECT COUNT(*) AS n FROM occurrence_skip WHERE member_id = ?1',
     rate_limit: "SELECT COUNT(*) AS n FROM rate_limit WHERE key LIKE '%' || ?1",
   };
   const out: Record<string, number> = {};
@@ -170,7 +180,7 @@ describe('the administrator deletes the family', () => {
 
     for (const id of [fam.parentId, dad.id, kid.id]) expect(await leftovers(id)).toEqual({});
     for (const token of [fam.parentToken, dad.token, kid.token]) expect((await call('GET', '/v1/me', { token })).status).toBe(401);
-    for (const table of ['family WHERE id', 'member WHERE family_id', 'task WHERE family_id', 'reward WHERE family_id', 'pack WHERE family_id', 'invite WHERE family_id', 'pack_setting WHERE family_id']) {
+    for (const table of ['family WHERE id', 'member WHERE family_id', 'task WHERE family_id', 'reward WHERE family_id', 'pack WHERE family_id', 'invite WHERE family_id', 'pack_setting WHERE family_id', 'pause WHERE family_id']) {
       const n = await env.DB.prepare(`SELECT COUNT(*) AS n FROM ${table} = ?`).bind(fam.familyId).first<{ n: number }>();
       expect(n?.n, table).toBe(0);
     }

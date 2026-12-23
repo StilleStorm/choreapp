@@ -1,5 +1,17 @@
 <script lang="ts">
-  import { BONUS_MAX, BONUS_REASON_MAX, type BonusResultDto, type HistoryEntryDto, type PointsDto, type StatsDto } from '@choreapp/shared';
+  import { addDays } from '@choreapp/core';
+  import {
+    BONUS_MAX,
+    BONUS_REASON_MAX,
+    PAUSE_PAST_DAYS,
+    PAUSE_REASONS,
+    type BonusResultDto,
+    type HistoryEntryDto,
+    type PauseDto,
+    type PauseReason,
+    type PointsDto,
+    type StatsDto,
+  } from '@choreapp/shared';
   import { escapeVars } from '@choreapp/i18n';
   import { page } from '$app/state';
   import { api } from '#lib/api.js';
@@ -13,6 +25,7 @@
   import { dateTime, dayMonth, nameList } from '#lib/format.js';
   import { t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
+  import { pauseStarted } from '#lib/pause.js';
   import { pending } from '#lib/pending.js';
   import { session } from '#lib/session.svelte.js';
 
@@ -34,6 +47,113 @@
   $effect(() => {
     void load(page.params.id!);
   });
+
+  // --- "Pauza" (1.0.31): illness or a trip, the child's tasks are off for some days -------------
+  let pauses = $state<PauseDto[]>([]);
+  const today = $derived(session.today);
+  function loadPauses(id: string) {
+    return api
+      .get<PauseDto[]>(`/v1/pauses?member=${encodeURIComponent(id)}`)
+      .then((p) => (pauses = p))
+      .catch((e) => (error = errorMessage(e)));
+  }
+  $effect(() => {
+    void loadPauses(page.params.id!);
+  });
+  const REASON_KEYS = {
+    sick: 'parent_kid.pause_reason_sick',
+    trip: 'parent_kid.pause_reason_trip',
+    other: 'parent_kid.pause_reason_other',
+  } as const satisfies Record<PauseReason, string>;
+  function rangeText(p: { startDate: string; endDate: string }): string {
+    return p.startDate === p.endDate ? dayMonth(p.startDate) : t('parent_kid.pause_range', { from: dayMonth(p.startDate), to: dayMonth(p.endDate) });
+  }
+
+  let pauseOpen = $state(false);
+  let pauseKids = $state<string[]>([]);
+  let pauseFrom = $state('');
+  let pauseTo = $state('');
+  let pauseReason = $state<PauseReason | null>(null);
+  let pauseError = $state('');
+  let pauseBusy = $state(false);
+  function openPause() {
+    pauseKids = child ? [child.id] : [];
+    pauseFrom = today;
+    pauseTo = today;
+    pauseReason = null;
+    pauseError = '';
+    pauseOpen = true;
+  }
+  function toggleKid(id: string) {
+    pauseKids = pauseKids.includes(id) ? pauseKids.filter((k) => k !== id) : [...pauseKids, id];
+  }
+  async function savePause(e: SubmitEvent) {
+    e.preventDefault();
+    if (pauseBusy || !child) return;
+    if (!pauseKids.length || !pauseFrom || !pauseTo || pauseTo < pauseFrom) return void (pauseError = t('parent_kid.err_pause_dates'));
+    pauseBusy = true;
+    try {
+      await api.post('/v1/pauses', { memberIds: pauseKids, startDate: pauseFrom, endDate: pauseTo, reason: pauseReason });
+      pauseOpen = false;
+      showToast(t('parent_kid.toast_pause_saved'));
+      await Promise.all([loadPauses(child.id), load(child.id)]);
+    } catch (err) {
+      pauseError = errorMessage(err);
+    } finally {
+      pauseBusy = false;
+    }
+  }
+
+  // Changing one: a new last day (shorter or longer), or ending / cancelling it.
+  let editOpen = $state(false);
+  let editing = $state<PauseDto | null>(null);
+  let editTo = $state('');
+  let editError = $state('');
+  let editBusy = $state(false);
+  /** The earliest last day: yesterday ends it now (past days stay paused). */
+  const editMin = $derived(editing ? (editing.startDate > addDays(today, -1) ? editing.startDate : addDays(today, -1)) : today);
+  function openEdit(p: PauseDto) {
+    editing = p;
+    editTo = p.endDate;
+    editError = '';
+    editOpen = true;
+  }
+  async function saveEdit(e: SubmitEvent) {
+    e.preventDefault();
+    if (editBusy || !editing || !child) return;
+    if (!editTo || editTo < editMin) return void (editError = t('parent_kid.err_pause_dates'));
+    editBusy = true;
+    try {
+      await api.patch(`/v1/pauses/${editing.id}`, { endDate: editTo });
+      editOpen = false;
+      showToast(t('parent_kid.toast_pause_saved'));
+      await Promise.all([loadPauses(child.id), load(child.id)]);
+    } catch (err) {
+      editError = errorMessage(err);
+    } finally {
+      editBusy = false;
+    }
+  }
+  async function stopPause() {
+    if (editBusy || !editing || !child) return;
+    const started = pauseStarted(editing, today);
+    editBusy = true;
+    try {
+      await api.del(`/v1/pauses/${editing.id}`);
+      editOpen = false;
+      showToast(t(started ? 'parent_kid.toast_pause_ended' : 'parent_kid.toast_pause_cancelled'));
+      await Promise.all([loadPauses(child.id), load(child.id)]);
+    } catch (err) {
+      editError = errorMessage(err);
+    } finally {
+      editBusy = false;
+    }
+  }
+
+  function showToast(msg: string) {
+    toast = msg;
+    setTimeout(() => (toast = ''), 3000);
+  }
 
   // "Daj punkty": only adding. Form first, then a summary to confirm.
   const QUICK = [5, 10, 20, 50];
@@ -150,6 +270,32 @@
 
     <button class="btn primary block" onclick={openBonus}><Icon name="plus" size={20} /> {t('parent_kid.give_points')}</button>
 
+    <!-- The child's notesik, to look at only (1.0.31). -->
+    <a class="card tile" href="/parent/kids/{child.id}/notebook">
+      <span class="tile-icon"><Icon name="book" /></span>
+      <span class="grow">
+        <span class="title">{t('parent_kid.notebook_tile_title')}</span>
+        <span class="muted small">{t('parent_kid.notebook_tile_sub')}</span>
+      </span>
+      <Icon name="chevron" />
+    </a>
+
+    <section class="card pause-card">
+      <h2 class="pause-head"><Icon name="moon" size={20} /> {t('parent_kid.pause_title')}</h2>
+      {#each pauses as p (p.id)}
+        <div class="pause-row">
+          <span class="grow">
+            <span class="title">{rangeText(p)}</span>
+            {#if p.reason}<span class="muted small">{t(REASON_KEYS[p.reason])}</span>{/if}
+          </span>
+          <button class="btn small" onclick={() => openEdit(p)}>{t('parent_kid.pause_change_button')}</button>
+        </div>
+      {:else}
+        <p class="muted small">{t('parent_kid.pause_hint')}</p>
+      {/each}
+      <button class="btn block" onclick={openPause}><Icon name="plus" size={20} /> {t('parent_kid.pause_add_button')}</button>
+    </section>
+
     <div class="segmented" role="tablist">
       <button aria-pressed={tab === 'tasks'} onclick={() => (tab = 'tasks')}>{t('parent_kid.tab_tasks')}</button>
       <button aria-pressed={tab === 'points'} onclick={() => (tab = 'points')}>{t('parent_kid.tab_points')}</button>
@@ -235,6 +381,55 @@
   {/if}
 </Sheet>
 
+<Sheet bind:open={pauseOpen} title={t('parent_kid.pause_sheet_title')}>
+  <form class="stack" onsubmit={savePause}>
+    <p class="muted small">{t('parent_kid.pause_sheet_hint')}</p>
+    {#if session.children.length > 1}
+      <div class="field">
+        <span>{t('parent_kid.pause_children_label')}</span>
+        <div class="chips">
+          {#each session.children as k (k.id)}
+            <button type="button" class="chip" aria-pressed={pauseKids.includes(k.id)} onclick={() => toggleKid(k.id)}>{k.name}</button>
+          {/each}
+        </div>
+      </div>
+    {/if}
+    <div class="inline dates">
+      <label class="field"><span>{t('parent_kid.pause_from_label')}</span><input type="date" bind:value={pauseFrom} min={addDays(today, -PAUSE_PAST_DAYS)} required /></label>
+      <label class="field"><span>{t('parent_kid.pause_to_label')}</span><input type="date" bind:value={pauseTo} min={pauseFrom || today} required /></label>
+    </div>
+    <div class="field">
+      <span>{t('parent_kid.pause_reason_label')}</span>
+      <div class="chips">
+        {#each PAUSE_REASONS as r (r)}
+          <button type="button" class="chip" aria-pressed={pauseReason === r} onclick={() => (pauseReason = pauseReason === r ? null : r)}>{t(REASON_KEYS[r])}</button>
+        {/each}
+      </div>
+    </div>
+    {#if pauseError}<div class="error-box">{pauseError}</div>{/if}
+    <button class="btn primary block" use:pending={pauseBusy} disabled={!pauseKids.length}>{t('parent_kid.pause_save_button')}</button>
+  </form>
+</Sheet>
+
+<Sheet bind:open={editOpen} title={t('parent_kid.pause_edit_title')}>
+  {#if editing}
+    {@const started = pauseStarted(editing, today)}
+    <form class="stack" onsubmit={saveEdit}>
+      <p><strong>{rangeText(editing)}</strong>{#if editing.reason} · {t(REASON_KEYS[editing.reason])}{/if}</p>
+      <label class="field">
+        <span>{t('parent_kid.pause_end_label')}</span>
+        <input type="date" bind:value={editTo} min={editMin} required />
+      </label>
+      {#if editError}<div class="error-box">{editError}</div>{/if}
+      <button class="btn primary block" use:pending={editBusy}>{t('parent_kid.pause_save_button')}</button>
+      <button type="button" class="btn danger block" disabled={editBusy} onclick={stopPause}>
+        {t(started ? 'parent_kid.pause_end_now_button' : 'parent_kid.pause_cancel_button')}
+      </button>
+      <p class="muted small">{t(started ? 'parent_kid.pause_end_now_hint' : 'parent_kid.pause_cancel_hint')}</p>
+    </form>
+  {/if}
+</Sheet>
+
 {#if toast}<div class="toast" role="status">{toast}</div>{/if}
 
 <style>
@@ -250,6 +445,54 @@
     padding: 12px 16px;
     text-align: center;
     font-weight: 600;
+  }
+  .tile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--text);
+    text-decoration: none;
+  }
+  .tile-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+  }
+  .tile .title,
+  .pause-row .title {
+    font-weight: 700;
+  }
+  .pause-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .pause-card p {
+    margin: 0;
+  }
+  .pause-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.05rem;
+  }
+  .pause-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .dates {
+    flex-wrap: nowrap;
+  }
+  .dates .field {
+    flex: 1;
+    min-width: 0;
   }
   .summary {
     text-align: center;

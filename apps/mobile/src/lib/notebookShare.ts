@@ -16,19 +16,18 @@
  * Web Share with files, so the native Share plugin is used.
  */
 import {
-  GRID_H,
-  GRID_W,
   PAGE_RATIO,
-  TOOL_WIDTH,
-  brushOutline,
-  pathOf,
+  isEraser,
   type InkLine,
   type NoteText,
   type NotebookPage,
 } from '@choreapp/core';
 import type { ItemDto } from '@choreapp/shared';
 import type { NotebookStamp } from './notebook-stamps/index.js';
-import { CRAYON_DOTS, CRAYON_TILE, PALETTE, colorOf, paintLayers, perfMark, perfMeasure, toolOpacity } from './notebookDraw.js';
+import { PALETTE, colorOf, perfMark, perfMeasure } from './notebookDraw.js';
+import { drawLines } from './notebookInkCanvas.js';
+
+export { drawLines };
 
 /** Width of the shared image in pixels (height 1:√2). */
 export const SHARE_WIDTH = 1080;
@@ -305,83 +304,27 @@ function drawStickers(ctx: Ctx, page: NotebookPage, images: Map<string, HTMLImag
   }
 }
 
-/** The crayon's grain for one colour: the same dot tile as on screen, drawn at twice the size for sharpness. */
-function crayonPattern(ctx: Ctx, color: string): CanvasPattern | string {
-  const q = 2;
-  const tile = document.createElement('canvas');
-  tile.width = tile.height = CRAYON_TILE * q;
-  const t = tile.getContext('2d');
-  if (!t) return color;
-  t.scale(q, q);
-  t.fillStyle = color;
-  t.globalAlpha = 0.55;
-  t.fillRect(0, 0, CRAYON_TILE, CRAYON_TILE);
-  t.globalAlpha = 1;
-  t.beginPath();
-  for (const [x, y, r] of CRAYON_DOTS) {
-    t.moveTo(x + r, y);
-    t.arc(x, y, r, 0, Math.PI * 2);
-  }
-  t.fill();
-  const pattern = ctx.createPattern(tile, 'repeat');
-  if (!pattern) return color;
-  if (typeof pattern.setTransform === 'function' && typeof DOMMatrix === 'function') pattern.setTransform(new DOMMatrix([1 / q, 0, 0, 1 / q, 0, 0]));
-  return pattern;
-}
-
-/** A single point (a tap): the dot a round or square line end makes. */
-function dotPath(x: number, y: number, w: number, square: boolean): Path2D {
-  const p = new Path2D();
-  if (square) p.rect(x - w / 2, y - w / 2, w, w);
-  else p.arc(x, y, w / 2, 0, Math.PI * 2);
-  return p;
-}
-
-/** The drawing, in the page grid (1000 × 1414) stretched over the image, as NotebookInk draws it. */
+/**
+ * The drawing, in the page grid (1000 × 1414) stretched over the image, with
+ * the same code as NotebookInk on screen (notebookInkCanvas). With eraser
+ * lines (1.0.31) the drawing is made on a layer of its own first, where each
+ * eraser line rubs out (destination-out) the lines drawn before it, the
+ * paper and stickers under it untouched.
+ */
 function drawInk(ctx: Ctx, lines: readonly InkLine[], dark: boolean, W: number, H: number): void {
-  const crayons = new Map<number, CanvasPattern | string>();
-  const crayon = (c: number) => {
-    let p = crayons.get(c);
-    if (!p) crayons.set(c, (p = crayonPattern(ctx, colorOf(c, dark))));
-    return p;
-  };
-  ctx.save();
-  ctx.scale(W / GRID_W, H / GRID_H);
-  ctx.lineJoin = 'round';
-  for (const l of lines) {
-    const n = l.p.length;
-    if (n < 2) continue;
-    const color = colorOf(l.c, dark);
-    const width = TOOL_WIDTH[l.k][l.s] ?? 10;
-    const x0 = l.p[0]!;
-    const y0 = l.p[1]!;
-    if (l.k === 'brush') {
-      const w = l.w && l.w.length * 2 === n ? l.w : l.p.filter((_, i) => i % 2 === 0).map(() => width);
-      ctx.globalAlpha = 1;
-      ctx.fillStyle = color;
-      if (n >= 4) ctx.fill(new Path2D(brushOutline(l.p, w)));
-      ctx.fill(dotPath(x0, y0, w[0] ?? 10, false));
-      if (n >= 4) ctx.fill(dotPath(l.p[n - 2]!, l.p[n - 1]!, w[w.length - 1] ?? 10, false));
-      continue;
-    }
-    // Paint: two see-through strokes, a wide one and a narrower one on top.
-    const strokes: [number, number][] = l.k === 'paint' ? paintLayers(dark).map(([f, o]) => [width * f, o]) : [[width, toolOpacity(l.k, dark)]];
-    const square = l.k === 'marker';
-    const style = l.k === 'crayon' ? crayon(l.c) : color;
-    for (const [w, alpha] of strokes) {
-      ctx.globalAlpha = alpha;
-      if (n < 4) {
-        ctx.fillStyle = style;
-        ctx.fill(dotPath(x0, y0, w, square));
-      } else {
-        ctx.strokeStyle = style;
-        ctx.lineWidth = w;
-        ctx.lineCap = square ? 'square' : 'round';
-        ctx.stroke(new Path2D(pathOf(l.p)));
-      }
+  if (lines.some(isEraser)) {
+    const layer = document.createElement('canvas');
+    layer.width = W;
+    layer.height = H;
+    const lctx = layer.getContext('2d');
+    if (lctx) {
+      drawLines(lctx, lines, dark, W, H);
+      ctx.drawImage(layer, 0, 0);
+      layer.width = layer.height = 0;
+      return;
     }
   }
-  ctx.restore();
+  drawLines(ctx, lines, dark, W, H);
 }
 
 async function drawStamps(

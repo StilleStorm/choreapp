@@ -156,6 +156,8 @@ export interface AgendaChildDto {
   completionId: string | null;
   reportedAt: number | null;
   rejection: { comment: string | null; at: number } | null;
+  /** Praise the adult added when approving (1.0.31+), shown at the done task. */
+  praise?: string | null;
 }
 
 export interface AgendaItemDto {
@@ -185,6 +187,34 @@ export interface AgendaDto {
   today: LocalDate;
   now: number;
   items: AgendaItemDto[];
+  /** Pauses of the shown children that touch the range (1.0.31+). */
+  pauses?: PauseDto[];
+}
+
+/** A child's pause (illness, a trip): no tasks from startDate to endDate, both included. Since 1.0.31. */
+export interface PauseDto {
+  id: string;
+  memberId: string;
+  startDate: LocalDate;
+  endDate: LocalDate;
+  reason: 'sick' | 'trip' | 'other' | null;
+}
+
+/** One report of a "Zatwierdź wszystkie" batch. */
+export interface ApproveAllItemDto {
+  completionId: string;
+  /**
+   * approved: approved now (or by the first try of this batch, then drop is null);
+   * late: left for a decision one by one; gone: not waiting any more (another adult, removed).
+   */
+  status: 'approved' | 'late' | 'gone';
+  /** Points given (approved only). */
+  points?: number;
+  drop?: DropResultDto | null;
+}
+
+export interface ApproveAllResultDto {
+  items: ApproveAllItemDto[];
 }
 
 export interface ApprovalDto {
@@ -353,6 +383,8 @@ export interface WeekDto {
   start: LocalDate;
   days: LocalDate[];
   rows: { memberId: string; cells: WeekCellDto[] }[];
+  /** Pauses that touch the week (1.0.31+). */
+  pauses?: PauseDto[];
 }
 
 export interface RewardDto {

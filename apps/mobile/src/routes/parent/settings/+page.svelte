@@ -18,6 +18,7 @@
   import { i18n, intlTag, t, tHtml } from '#lib/i18n.svelte.js';
   import { errorMessage } from '#lib/messages.js';
   import { pending } from '#lib/pending.js';
+  import { quietHoursForm } from '#lib/quietHours.js';
   import { session } from '#lib/session.svelte.js';
   import { ADULT_THEMES, NEUTRAL, themeTitle } from '#lib/themes/pickable.js';
   import { selfUpdates } from '#lib/update.svelte.js';
@@ -349,10 +350,12 @@
   // Family settings
   const f = session.family!;
   let familyName = $state(f.name);
-  let quietFrom = $state(f.quietFrom);
-  let quietTo = $state(f.quietTo);
+  // Off is stored as the same start and end: the fields then start at 22:00–07:00.
+  const quiet = quietHoursForm(f.quietFrom, f.quietTo);
+  let quietFrom = $state(quiet.from);
+  let quietTo = $state(quiet.to);
   let reminderTime = $state(f.reminderTime);
-  let quietEnabled = $state(f.quietFrom !== f.quietTo);
+  let quietEnabled = $state(quiet.enabled);
   let saved = $state(false);
   let settingsError = $state('');
 
@@ -443,9 +446,12 @@
           <input type="time" bind:value={reminderTime} required />
           <span class="hint">{t('parent_settings.reminder_hint')}</span>
         </label>
-        <label class="inline">
-          <input type="checkbox" bind:checked={quietEnabled} />
-          <span>{t('parent_settings.quiet_hours_label')}</span>
+        <label class="inline switch-row">
+          <span class="grow">{t('parent_settings.quiet_hours_label')}</span>
+          <span class="switch">
+            <input type="checkbox" bind:checked={quietEnabled} />
+            <span></span>
+          </span>
         </label>
         {#if quietEnabled}
           <div class="inline times">
@@ -860,7 +866,8 @@
   }
   /* The checkbox lines up with the first line of its label; the hint under the label. */
   /* The label, and the same on/off switch as the sticker packs (app.css), on the right. */
-  .share-setting .inline {
+  .share-setting .inline,
+  .switch-row {
     flex-wrap: nowrap;
     align-items: center;
     gap: 12px;

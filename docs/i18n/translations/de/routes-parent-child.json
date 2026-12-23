@@ -1517,18 +1517,6 @@
  "child_notebook.edit_aria": {
   "text": "Sticker bearbeiten"
  },
- "child_notebook.move_left": {
-  "text": "Nach links schieben"
- },
- "child_notebook.move_right": {
-  "text": "Nach rechts schieben"
- },
- "child_notebook.move_up": {
-  "text": "Nach oben schieben"
- },
- "child_notebook.move_down": {
-  "text": "Nach unten schieben"
- },
  "child_notebook.smaller": {
   "text": "Verkleinern"
  },
@@ -1609,12 +1597,6 @@
  },
  "child_notebook.mode_text": {
   "text": "Text"
- },
- "child_notebook.undo": {
-  "text": "Rückgängig"
- },
- "child_notebook.redo": {
-  "text": "Wiederholen"
  },
  "child_notebook.tools_title": {
   "text": "Womit malst du?"
@@ -1705,9 +1687,6 @@
  },
  "child_notebook.draw_hint": {
   "text": "Mal mit dem Finger auf die Seite. Farbe und Werkzeug wechselst du mit den Knöpfen."
- },
- "child_notebook.eraser_hint": {
-  "text": "Tippe auf eine Linie, dann verschwindet sie ganz."
  },
  "child_notebook.stamps_hint": {
   "text": "Tippe auf die Seite, um einen Stempel zu setzen. Tippe auf einen Stempel, um ihn zu verschieben."
@@ -1957,5 +1936,161 @@
  },
  "child_notebook.stamp.watermelon": {
   "text": "Wassermelone"
+ },
+ "child_week.paused_day": {
+  "text": "Pause – du hast frei!"
+ },
+ "parent_today.approve_all_button": {
+  "text": "Alle bestätigen ({count})"
+ },
+ "parent_today.approve_all_late_note": {
+  "plural": {
+   "one": "1 verspätete Mission prüfst du einzeln.",
+   "other": "{count} verspätete Missionen prüfst du einzeln."
+  }
+ },
+ "parent_today.approve_all_sheet_title": {
+  "text": "Alle bestätigen"
+ },
+ "parent_today.approve_all_summary": {
+  "plural": {
+   "one": "Du bestätigst 1 Mission. Punkte und Sticker bekommen die Kinder wie immer.",
+   "other": "Du bestätigst {count} Missionen. Punkte und Sticker bekommen die Kinder wie immer."
+  }
+ },
+ "parent_today.praise_label": {
+  "text": "Lob (optional)"
+ },
+ "parent_today.praise_placeholder": {
+  "text": "z. B. Super, danke!"
+ },
+ "parent_today.praise_hint": {
+  "text": "Die Kinder sehen es in der Benachrichtigung und bei der Mission."
+ },
+ "parent_today.approve_all_submit": {
+  "text": "Bestätigen ({count})"
+ },
+ "parent_today.toast_approved_all": {
+  "plural": {
+   "one": "1 Mission bestätigt.",
+   "other": "{count} Missionen bestätigt."
+  }
+ },
+ "parent_today.paused_badge": {
+  "text": "Pause bis {date}"
+ },
+ "parent_week.paused_cell_aria": {
+  "text": "{name}, {date}: Pause"
+ },
+ "parent_week.legend_paused": {
+  "text": "Pause"
+ },
+ "parent_kid.notebook_tile_title": {
+  "text": "Stickerheft"
+ },
+ "parent_kid.notebook_tile_sub": {
+  "text": "Seiten deines Kindes ansehen"
+ },
+ "parent_kid.pause_title": {
+  "text": "Pause"
+ },
+ "parent_kid.pause_hint": {
+  "text": "Krank oder verreist? An diesen Tagen verschwinden die Missionen, und die Serie wartet."
+ },
+ "parent_kid.pause_add_button": {
+  "text": "Pause hinzufügen"
+ },
+ "parent_kid.pause_range": {
+  "text": "{from} – {to}"
+ },
+ "parent_kid.pause_reason_sick": {
+  "text": "Krankheit"
+ },
+ "parent_kid.pause_reason_trip": {
+  "text": "Reise"
+ },
+ "parent_kid.pause_reason_other": {
+  "text": "Sonstiges"
+ },
+ "parent_kid.pause_change_button": {
+  "text": "Ändern"
+ },
+ "parent_kid.pause_sheet_title": {
+  "text": "Neue Pause"
+ },
+ "parent_kid.pause_sheet_hint": {
+  "text": "Die Missionen an diesen Tagen verschwinden, und die Serie reißt nicht ab. Was schon geschafft oder gemeldet ist, bleibt; die Punkte ändern sich nicht."
+ },
+ "parent_kid.pause_children_label": {
+  "text": "Für wen"
+ },
+ "parent_kid.pause_from_label": {
+  "text": "Erster Tag"
+ },
+ "parent_kid.pause_to_label": {
+  "text": "Letzter Tag"
+ },
+ "parent_kid.pause_reason_label": {
+  "text": "Grund (optional)"
+ },
+ "parent_kid.pause_save_button": {
+  "text": "Pause speichern"
+ },
+ "parent_kid.err_pause_dates": {
+  "text": "Wähle ein Kind und die Tage aus. Der letzte Tag darf nicht vor dem ersten liegen."
+ },
+ "parent_kid.pause_edit_title": {
+  "text": "Pause ändern"
+ },
+ "parent_kid.pause_end_label": {
+  "text": "Letzter Tag der Pause"
+ },
+ "parent_kid.pause_end_now_button": {
+  "text": "Pause jetzt beenden"
+ },
+ "parent_kid.pause_end_now_hint": {
+  "text": "Ab heute gibt es wieder Missionen. Vergangene Pausentage bleiben, wie sie sind."
+ },
+ "parent_kid.pause_cancel_button": {
+  "text": "Pause absagen"
+ },
+ "parent_kid.pause_cancel_hint": {
+  "text": "Die Missionen an diesen Tagen kommen zurück, außer denen, die du vorher selbst gelöscht hast."
+ },
+ "parent_kid.toast_pause_saved": {
+  "text": "Pause gespeichert."
+ },
+ "parent_kid.toast_pause_ended": {
+  "text": "Pause beendet. Ab heute gibt es wieder Missionen."
+ },
+ "parent_kid.toast_pause_cancelled": {
+  "text": "Pause abgesagt."
+ },
+ "parent_notebook.title": {
+  "text": "Stickerheft: {name}"
+ },
+ "parent_notebook.read_only_hint": {
+  "text": "Nur zum Ansehen. Die Seiten gestaltet dein Kind selbst."
+ },
+ "parent_notebook.empty": {
+  "text": "Das Stickerheft ist noch leer."
+ },
+ "child_today.paused_title": {
+  "text": "Frei!"
+ },
+ "child_today.paused_body_tomorrow": {
+  "text": "Heute ruhst du dich aus. Ab morgen gibt’s wieder Missionen."
+ },
+ "child_today.paused_body_date": {
+  "text": "Heute ruhst du dich aus. Ab {date} gibt’s wieder Missionen."
+ },
+ "child_notebook.undo_button": {
+  "text": "Rückgängig"
+ },
+ "child_notebook.redo_button": {
+  "text": "Wiederholen"
+ },
+ "child_notebook.eraser_rub_hint": {
+  "text": "Wisch mit dem Finger über das, was weg soll."
  }
 }

@@ -1212,6 +1212,17 @@
   "where_en": "Child's Today screen, mission card, rejected submission with the parent's comment",
   "file": "apps/mobile/src/lib/components/TaskCard.svelte:48"
  },
+ "task_card.praise": {
+  "pl": "„{praise}”",
+  "vars": {
+   "praise": "pochwała wpisana przez rodzica (treść użytkownika, do 80 znaków)"
+  },
+  "who": "child",
+  "where": "Karta zadania dziecka po zatwierdzeniu: pochwała od rodzica w zielonym pasku z serduszkiem",
+  "where_en": "Child's mission card after approval: the parent's praise in a green strip with a heart",
+  "file": "apps/mobile/src/lib/components/TaskCard.svelte:55",
+  "note": "Tylko cudzysłów właściwy dla języka wokół tekstu rodzica."
+ },
  "task_card.sending": {
   "pl": "Wysyłam…",
   "who": "child",
