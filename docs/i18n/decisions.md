@@ -469,3 +469,8 @@ Klucz `task_card.waiting_for` (etykieta na karcie misji dziecka po zgłoszeniu).
 - Do kart języków: zmienna z datą sprawdzać z prawdziwą datą (`dayMonth` pisze miesiąc słownie – vi „28 tháng 12”); seria nie „czeka” (kalka) – „nie przerywa się”; nb/sv/da/fi „jedna misja = jedno dziecko” w formie one; nl bez słów tylko z Holandii (uitgummen); cs/sk twarda spacja po jednoliterowych przyimkach.
 - Znane drobiazgi: fr „le 1 janvier” zamiast „1er” (Intl); de plakietka „Pause bis 30. Sept.” 19/18 znaków we wrześniu; `parent_notebook.title` sv/da zawija się przy długich imionach (nagłówek, dopuszczalne).
 - Po QA na Złomku (pl, bez zmiany sensu tłumaczeń): `child_notebook.eraser_rub_hint` „Pocieraj palcem tam, gdzie chcesz zetrzeć.” (stare „zetrze rysunek” brzmiało jak cały rysunek – tłumaczenia już mówiły to nowe); `parent_kid.pause_cancel_hint` bez rodzaju („oprócz tych usuniętych wcześniej ręcznie”).
+
+## 2026-12-23 – mała zmiana: notatki wydania 1.0.31 (Google Play, mail do testerów)
+- `docs/play/release-notes/1.0.31.json` i `1.0.31-email/<kod>.txt` (pl + 17). Pliki robocze: `work/notes-1.0.31/`.
+- Tłumacze 2, recenzenci naturalności 2, recenzent znaczenia 1, arbiter 0. Zmiany po naturalności 16; znaczenie: accept 16, keep_translator 14, fix 4, spory 0.
+- Ustalenia: fr ekran „Aujourd’hui” (tytuł ekranu), nie etykieta zakładki „Jour”; nb/sv/da „på barnets side”, nie „hos barnet”; seria „nie przerywa się”, nie „czeka” (sv/da); pt neutralnie dla PT i BR; lt nazwy w cudzysłowie bez odmiany – zdanie przebudowane.
