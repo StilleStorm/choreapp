@@ -39,7 +39,7 @@
   import BusyDuck from '#lib/components/BusyDuck.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import NotebookPage, { type NotebookMode, type ObjectLayer } from '#lib/components/NotebookPage.svelte';
-  import { warmInk } from '#lib/components/NotebookInk.svelte';
+  import { warmInk } from '#lib/notebookInkCanvas.js';
   import NotebookToolIcon from '#lib/components/NotebookToolIcon.svelte';
   import PaperPicker from '#lib/components/PaperPicker.svelte';
   import Sheet from '#lib/components/Sheet.svelte';
@@ -216,7 +216,15 @@
   }
 
   let paperOpen = $state(false);
+  /** The paper sheet already made an undo step: further picks while it is open join it (one Cofnij undoes them all). */
+  let paperStep = false;
+  function openPaper() {
+    paperStep = false;
+    paperOpen = true;
+  }
   function setPaper(bg: Paper) {
+    if (paperOpen && paperStep) return notebook.change(cur, { ...page, bg });
+    paperStep = paperOpen;
     setPage({ ...page, bg });
   }
 
@@ -510,7 +518,7 @@
             <span class="lbl">{t('child_notebook.add_sticker')}</span>
           </button>
         {/if}
-        <button type="button" class="btn small grow" onclick={() => (paperOpen = true)}><Icon name="paper" size={18} /><span class="lbl">{t('child_notebook.paper')}</span></button>
+        <button type="button" class="btn small grow" onclick={openPaper}><Icon name="paper" size={18} /><span class="lbl">{t('child_notebook.paper')}</span></button>
         {#if canAddPage(pages)}
           <button type="button" class="btn small grow" onclick={addPage}><Icon name="book" size={18} /><span class="lbl">{t('child_notebook.add_page')}</span></button>
         {/if}
