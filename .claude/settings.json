@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(apps/mobile/.env.production)",
+      "Edit(apps/mobile/android/keystore.properties)",
+      "Edit(**/*.keystore)",
+      "Edit(**/*.jks)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/.claude/hooks/straznik.py\""
+          }
+        ]
+      }
+    ]
+  }
+}
