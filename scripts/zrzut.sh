@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Zrzut ekranu Złomka (telefon testowy studia) do obejrzenia po zmianie w aplikacji.
 # Użycie: scripts/zrzut.sh [nazwa]   → wypisuje ścieżkę PNG w local-assets/zrzuty/
-# Telefon trzeba najpierw zająć: centrala urzadzenie wez zlomek --cel "…" (potem oddaj).
+# Telefon trzeba najpierw zająć: centrala urzadzenie wez zlomek --cel "…".
+# Po teście: scripts/zlomek-sprzatnij.sh (ubija aplikacje, czyści ostatnie), potem oddaj.
 # Ekrany z FLAG_SECURE wychodzą czarne; układ wtedy z: adb -s "$ZLOMEK" shell uiautomator dump.
 set -euo pipefail
 ZLOMEK="${ZLOMEK:-eb5e48bd}"
